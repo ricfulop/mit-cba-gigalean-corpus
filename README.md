@@ -2,10 +2,10 @@
 
 Full Lean 4 source archive (`.lean` files + `lean-toolchain` / `lakefile.*` / `formalization.yaml`) for the repositories indexed by **[MIT CBA GigaLean](https://github.com/ricfulop/mit-cba-gigalean)**.
 
-- **Updated UTC:** `2026-12-06T22:09:47Z`
-- **Mirrored Lean 4 Archives:** `29` active bundles across `31` Lean 4 repositories
-- **Indexed `.lean` Files:** `756`
-- **Total Compressed LFS Bundle Size:** `12.55 MiB` (`0.01 GiB`)
+- **Updated UTC:** `2026-12-06T22:09:55Z`
+- **Mirrored Lean 4 Archives:** `42` active bundles across `46` Lean 4 repositories
+- **Indexed `.lean` Files:** `7,147`
+- **Total Compressed LFS Bundle Size:** `66.90 MiB` (`0.07 GiB`)
 - **CBA Forgejo Pull-Mirror:** `https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus`
 
 ## Quick Usage
@@ -29,8 +29,20 @@ git clone https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus.git
 
 | Repository | `.lean` Files | Bundle Size | Pinned Head | Bundle |
 |---|---:|---:|---|---|
+| `google-deepmind/formal-papers-2015` | 1,107 | 10.83 MiB | `86526e0c` | `bundles/google-deepmind__formal-papers-2015.tar.gz` |
+| `google-deepmind/formal-papers-2014` | 1,012 | 9.82 MiB | `ebc9ccaf` | `bundles/google-deepmind__formal-papers-2014.tar.gz` |
+| `google-deepmind/formal-papers-2012` | 727 | 6.73 MiB | `8fd37c9a` | `bundles/google-deepmind__formal-papers-2012.tar.gz` |
+| `google-deepmind/formal-papers-2013` | 722 | 6.69 MiB | `550824a9` | `bundles/google-deepmind__formal-papers-2013.tar.gz` |
+| `google-deepmind/formal-papers-2010` | 658 | 6.54 MiB | `fce07941` | `bundles/google-deepmind__formal-papers-2010.tar.gz` |
+| `google-deepmind/formal-papers-2009` | 489 | 4.59 MiB | `98439247` | `bundles/google-deepmind__formal-papers-2009.tar.gz` |
+| `google-deepmind/formal-papers-2011` | 454 | 4.32 MiB | `21319a76` | `bundles/google-deepmind__formal-papers-2011.tar.gz` |
+| `leanprover-community/lean-liquid` | 412 | 0.80 MiB | `ee479587` | `bundles/leanprover-community__lean-liquid.tar.gz` |
+| `AxiomMath/AreaLaw2D` | 335 | 1.37 MiB | `7768136b` | `bundles/AxiomMath__AreaLaw2D.tar.gz` |
 | `google-deepmind/formal-papers-2008` | 314 | 2.92 MiB | `f350ee08` | `bundles/google-deepmind__formal-papers-2008.tar.gz` |
 | `ricfulop/fuzzy-null-cone-gravity` | 276 | 7.93 MiB | `1dcaa9a6` | `bundles/ricfulop__fuzzy-null-cone-gravity.tar.gz` |
+| `AlexKontorovich/PrimeNumberTheoremAnd` | 235 | 1.66 MiB | `471f10c8` | `bundles/AlexKontorovich__PrimeNumberTheoremAnd.tar.gz` |
+| `fpvandoorn/carleson` | 129 | 0.54 MiB | `cda88b75` | `bundles/fpvandoorn__carleson.tar.gz` |
+| `teorth/analysis` | 109 | 0.46 MiB | `554b68e7` | `bundles/teorth__analysis.tar.gz` |
 | `google-deepmind/formal-papers-2007` | 20 | 0.11 MiB | `e2df9586` | `bundles/google-deepmind__formal-papers-2007.tar.gz` |
 | `google-deepmind/formal-papers-2001` | 17 | 0.21 MiB | `3ee79061` | `bundles/google-deepmind__formal-papers-2001.tar.gz` |
 | `google-deepmind/formal-papers-2006` | 15 | 0.17 MiB | `757af3fa` | `bundles/google-deepmind__formal-papers-2006.tar.gz` |
@@ -50,6 +62,7 @@ git clone https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus.git
 | `google-deepmind/formal-papers-1600s` | 2 | 0.03 MiB | `a2533c9e` | `bundles/google-deepmind__formal-papers-1600s.tar.gz` |
 | `google-deepmind/formal-papers-1900s` | 2 | 0.02 MiB | `118d8141` | `bundles/google-deepmind__formal-papers-1900s.tar.gz` |
 | `google-deepmind/formal-papers-1910s` | 2 | 0.02 MiB | `96058be6` | `bundles/google-deepmind__formal-papers-1910s.tar.gz` |
+| `lean-dojo/LeanDojo` | 2 | 0.01 MiB | `7a9f600b` | `bundles/lean-dojo__LeanDojo.tar.gz` |
 | `InternLM/InternLM-Math` | 1 | 0.01 MiB | `eaead17b` | `bundles/InternLM__InternLM-Math.tar.gz` |
 | `google-deepmind/formal-papers-1500s` | 1 | 0.02 MiB | `a49f5de4` | `bundles/google-deepmind__formal-papers-1500s.tar.gz` |
 | `google-deepmind/formal-papers-1700s` | 1 | 0.02 MiB | `b1e3dfc0` | `bundles/google-deepmind__formal-papers-1700s.tar.gz` |
@@ -59,4 +72,6 @@ git clone https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus.git
 | `google-deepmind/formal-papers-1970s` | 1 | 0.02 MiB | `e0f57c34` | `bundles/google-deepmind__formal-papers-1970s.tar.gz` |
 | `google-deepmind/formal-papers-pre1500` | 1 | 0.01 MiB | `ff987f67` | `bundles/google-deepmind__formal-papers-pre1500.tar.gz` |
 | `Goedel-LM/Goedel-Prover` | 0 | — | `d80349d9` | `empty_no_lean` |
+| `deepseek-ai/DeepSeek-Prover-V2` | 0 | — | `e598a57e` | `empty_no_lean` |
+| `harmonic-ai/aristotle` | 0 | — | `b122f1cb` | `empty_no_lean` |
 | `mathlib-initiative/formalization.yaml` | 0 | — | `99c678e5` | `empty_no_lean` |

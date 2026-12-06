@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-06T22:09:47Z",
+  "updated_at_utc": "2026-12-06T22:09:55Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -308,6 +308,154 @@
       "sha256": "8da4d6e6fe2cbe60e6e41192f0e897f3513766d607cda7ebdf7c1a317829c229",
       "status": "updated",
       "updated_at_utc": "2026-12-06T22:09:46Z"
+    },
+    "google-deepmind/formal-papers-2009": {
+      "full_name": "google-deepmind/formal-papers-2009",
+      "head_sha": "984392471057eaae920a53ee1d17efe5a0e58224",
+      "bundle": "bundles/google-deepmind__formal-papers-2009.tar.gz",
+      "bundle_bytes": 4811531,
+      "lean_files": 489,
+      "sha256": "836cb7849ed2b1c9621d0ff7cd20bff4fd7b298eb3ecfcc58cbce1a50a9fe86f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-06T22:09:47Z"
+    },
+    "google-deepmind/formal-papers-2011": {
+      "full_name": "google-deepmind/formal-papers-2011",
+      "head_sha": "21319a761c2cd4756ca2b5c301849058c6bc8737",
+      "bundle": "bundles/google-deepmind__formal-papers-2011.tar.gz",
+      "bundle_bytes": 4531668,
+      "lean_files": 454,
+      "sha256": "97668e47f5830a263e179002ed490ef13d4118a311af392a6461aa73dc9773df",
+      "status": "updated",
+      "updated_at_utc": "2026-12-06T22:09:47Z"
+    },
+    "deepseek-ai/DeepSeek-Prover-V2": {
+      "full_name": "deepseek-ai/DeepSeek-Prover-V2",
+      "head_sha": "e598a57ea3284997d4a2a168a069fdd5064afbc8",
+      "bundle": null,
+      "bundle_bytes": 0,
+      "lean_files": 0,
+      "status": "empty_no_lean",
+      "updated_at_utc": "2026-12-06T22:09:47Z"
+    },
+    "lean-dojo/LeanDojo": {
+      "full_name": "lean-dojo/LeanDojo",
+      "head_sha": "7a9f600b250a89a62e991c05ffe81ba033018e6e",
+      "bundle": "bundles/lean-dojo__LeanDojo.tar.gz",
+      "bundle_bytes": 11677,
+      "lean_files": 2,
+      "sha256": "68b2072beed05bf3e562d611d779acabd2e6d083cf411ba02deffdb8db7d0f36",
+      "status": "updated",
+      "updated_at_utc": "2026-12-06T22:09:47Z"
+    },
+    "teorth/analysis": {
+      "full_name": "teorth/analysis",
+      "head_sha": "554b68e71ada4b4af7d48e860179a67400fc4ec7",
+      "bundle": "bundles/teorth__analysis.tar.gz",
+      "bundle_bytes": 483666,
+      "lean_files": 109,
+      "sha256": "2a3a2177cab0e5221b9cc3c07f62e11ec7c214b87ce691866d6b773335b22ff9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-06T22:09:48Z"
+    },
+    "google-deepmind/formal-papers-2010": {
+      "full_name": "google-deepmind/formal-papers-2010",
+      "head_sha": "fce07941ab404b8455757e9f1cc73bd5e43565b3",
+      "bundle": "bundles/google-deepmind__formal-papers-2010.tar.gz",
+      "bundle_bytes": 6852719,
+      "lean_files": 658,
+      "sha256": "fc30ffb8e20f328bf5fb291c764ad1456b2f27a098b8603ab4959b96fba1493e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-06T22:09:48Z"
+    },
+    "harmonic-ai/aristotle": {
+      "full_name": "harmonic-ai/aristotle",
+      "head_sha": "b122f1cb4d00be5b0e05ffb2f5a20659e36ad0f1",
+      "bundle": null,
+      "bundle_bytes": 0,
+      "lean_files": 0,
+      "status": "empty_no_lean",
+      "updated_at_utc": "2026-12-06T22:09:48Z"
+    },
+    "google-deepmind/formal-papers-2013": {
+      "full_name": "google-deepmind/formal-papers-2013",
+      "head_sha": "550824a976dc26769b432fc5d66efff5976c7eb6",
+      "bundle": "bundles/google-deepmind__formal-papers-2013.tar.gz",
+      "bundle_bytes": 7009853,
+      "lean_files": 722,
+      "sha256": "237d7ebdd78dfdef0d843ff8f9147e2a901ae9f25db859a11d8ef74c00a8c14f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-06T22:09:51Z"
+    },
+    "google-deepmind/formal-papers-2012": {
+      "full_name": "google-deepmind/formal-papers-2012",
+      "head_sha": "8fd37c9adafdec579e1d0cce4bcc3e158d14b907",
+      "bundle": "bundles/google-deepmind__formal-papers-2012.tar.gz",
+      "bundle_bytes": 7053868,
+      "lean_files": 727,
+      "sha256": "a3ee7965bb68e3b1bb3f9d878d29ec6a4f9808836f44e53e0737313d4bc63158",
+      "status": "updated",
+      "updated_at_utc": "2026-12-06T22:09:51Z"
+    },
+    "AxiomMath/AreaLaw2D": {
+      "full_name": "AxiomMath/AreaLaw2D",
+      "head_sha": "7768136b2e90d736e5de25a6d857b2ea4fdea7b2",
+      "bundle": "bundles/AxiomMath__AreaLaw2D.tar.gz",
+      "bundle_bytes": 1440823,
+      "lean_files": 335,
+      "sha256": "bc130fb398abd0fccfa4c12154ca1ad13db69559a4339b60e4028dc3b789ec92",
+      "status": "updated",
+      "updated_at_utc": "2026-12-06T22:09:53Z"
+    },
+    "leanprover-community/lean-liquid": {
+      "full_name": "leanprover-community/lean-liquid",
+      "head_sha": "ee4795874a99ea5f9d85bd0b364425f07b932377",
+      "bundle": "bundles/leanprover-community__lean-liquid.tar.gz",
+      "bundle_bytes": 840872,
+      "lean_files": 412,
+      "sha256": "c163514d36bf2427dae5e6f8396407c716220ed45757d7cba6af028bd240f7ed",
+      "status": "updated",
+      "updated_at_utc": "2026-12-06T22:09:54Z"
+    },
+    "google-deepmind/formal-papers-2014": {
+      "full_name": "google-deepmind/formal-papers-2014",
+      "head_sha": "ebc9ccaf8547b33b47219f47a4171d6a061847c5",
+      "bundle": "bundles/google-deepmind__formal-papers-2014.tar.gz",
+      "bundle_bytes": 10296282,
+      "lean_files": 1012,
+      "sha256": "84d31e2b28d55caf897e7a67ea96207ad5eaa0cf36fd909b3d81b36a6c47b3a7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-06T22:09:54Z"
+    },
+    "fpvandoorn/carleson": {
+      "full_name": "fpvandoorn/carleson",
+      "head_sha": "cda88b755539ed32a86b5af7de69cd04f80750e0",
+      "bundle": "bundles/fpvandoorn__carleson.tar.gz",
+      "bundle_bytes": 565500,
+      "lean_files": 129,
+      "sha256": "b9d1fff556a57f91b3fef2b9d3de2bdd5775835af97cd6a595222f608b3e86b9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-06T22:09:54Z"
+    },
+    "google-deepmind/formal-papers-2015": {
+      "full_name": "google-deepmind/formal-papers-2015",
+      "head_sha": "86526e0c537b5df6b755a4ef734b7e76619cf309",
+      "bundle": "bundles/google-deepmind__formal-papers-2015.tar.gz",
+      "bundle_bytes": 11351092,
+      "lean_files": 1107,
+      "sha256": "2ac1c723830999a0456d3fa5afd40cb8bc914c499942ac818c753db771b62ed1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-06T22:09:55Z"
+    },
+    "AlexKontorovich/PrimeNumberTheoremAnd": {
+      "full_name": "AlexKontorovich/PrimeNumberTheoremAnd",
+      "head_sha": "471f10c8164d59ed782680c5cd5d884e632e43c9",
+      "bundle": "bundles/AlexKontorovich__PrimeNumberTheoremAnd.tar.gz",
+      "bundle_bytes": 1738294,
+      "lean_files": 235,
+      "sha256": "ee31d46329620faa1f4f03633a2530794d396688e0225d80a87f507f7f6bf5de",
+      "status": "updated",
+      "updated_at_utc": "2026-12-06T22:09:55Z"
     }
   }
 }
