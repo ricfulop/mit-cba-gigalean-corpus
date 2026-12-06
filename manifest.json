@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-06T22:09:43Z",
+  "updated_at_utc": "2026-12-06T22:09:47Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -160,6 +160,154 @@
       "sha256": "06dbef1fa3a3ffd69e6c1a29e52d869337c2ad79172297ca7c73a89d1bfe4abb",
       "status": "updated",
       "updated_at_utc": "2026-12-06T22:09:43Z"
+    },
+    "google-deepmind/formal-papers-1600s": {
+      "full_name": "google-deepmind/formal-papers-1600s",
+      "head_sha": "a2533c9edb3492c9cf3045e0582d6b6122f28ee6",
+      "bundle": "bundles/google-deepmind__formal-papers-1600s.tar.gz",
+      "bundle_bytes": 31611,
+      "lean_files": 2,
+      "sha256": "0c5d450d080a377d34c0256bf9b97cbd83011b13ac84cdb180465f624f1f808a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-06T22:09:43Z"
+    },
+    "mathlib-initiative/formalization.yaml": {
+      "full_name": "mathlib-initiative/formalization.yaml",
+      "head_sha": "99c678e569c7c4c0772db297c5ddd5e4c9b6322e",
+      "bundle": null,
+      "bundle_bytes": 0,
+      "lean_files": 0,
+      "status": "empty_no_lean",
+      "updated_at_utc": "2026-12-06T22:09:43Z"
+    },
+    "google-deepmind/formal-papers-1950s": {
+      "full_name": "google-deepmind/formal-papers-1950s",
+      "head_sha": "246fa7c2bb8732909f4470416ec3585868e5aa2e",
+      "bundle": "bundles/google-deepmind__formal-papers-1950s.tar.gz",
+      "bundle_bytes": 43427,
+      "lean_files": 3,
+      "sha256": "272ac294af62f8f4df9992e16c0190f5d3d80371c3e7ec14e6fe757038339f3d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-06T22:09:43Z"
+    },
+    "google-deepmind/formal-papers-2003": {
+      "full_name": "google-deepmind/formal-papers-2003",
+      "head_sha": "6d15decc6cf69f74a7602cd03658a45daee55fe0",
+      "bundle": "bundles/google-deepmind__formal-papers-2003.tar.gz",
+      "bundle_bytes": 46972,
+      "lean_files": 5,
+      "sha256": "e9e2ddd6012abf6a697e2172cf8b35dbd8e6ba65505808a4ed7300c61334c3ae",
+      "status": "updated",
+      "updated_at_utc": "2026-12-06T22:09:43Z"
+    },
+    "google-deepmind/formal-papers-1930s": {
+      "full_name": "google-deepmind/formal-papers-1930s",
+      "head_sha": "2c6f4c640b8b4476e33b6a16f192b2d7f719846b",
+      "bundle": "bundles/google-deepmind__formal-papers-1930s.tar.gz",
+      "bundle_bytes": 44053,
+      "lean_files": 4,
+      "sha256": "59b937cafadcd47c3c430973c02a12562171f4426282d9bee630353ccd0080a4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-06T22:09:43Z"
+    },
+    "google-deepmind/formal-papers-1980s": {
+      "full_name": "google-deepmind/formal-papers-1980s",
+      "head_sha": "b1afa63019f3e5dfa6d504b8027203fa4c617967",
+      "bundle": "bundles/google-deepmind__formal-papers-1980s.tar.gz",
+      "bundle_bytes": 56694,
+      "lean_files": 8,
+      "sha256": "68877ad9a581868ca12649a4b23be10887e720a44bbbf802b077855e3bde7e6c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-06T22:09:43Z"
+    },
+    "google-deepmind/formal-papers-1940s": {
+      "full_name": "google-deepmind/formal-papers-1940s",
+      "head_sha": "6a915694333b15777301311d60ef9cdfc3259baf",
+      "bundle": "bundles/google-deepmind__formal-papers-1940s.tar.gz",
+      "bundle_bytes": 85892,
+      "lean_files": 5,
+      "sha256": "d23645d7e04427d5ee6033c3cfdbea1479c9036118fa4852489da5b51bbe3f20",
+      "status": "updated",
+      "updated_at_utc": "2026-12-06T22:09:43Z"
+    },
+    "BruceLoveLee000/erdos-lean-proofs": {
+      "full_name": "BruceLoveLee000/erdos-lean-proofs",
+      "head_sha": "80247e42e2e54148667da9bd5cfe6ff62e633569",
+      "bundle": "bundles/BruceLoveLee000__erdos-lean-proofs.tar.gz",
+      "bundle_bytes": 131839,
+      "lean_files": 14,
+      "sha256": "631ca26ff493d618af007f38e122e1ebd20d5ff499438f9d762892a0d081b718",
+      "status": "updated",
+      "updated_at_utc": "2026-12-06T22:09:43Z"
+    },
+    "google-deepmind/formal-papers-2002": {
+      "full_name": "google-deepmind/formal-papers-2002",
+      "head_sha": "d094cce4294edbe082ba961c4bfffc83d34253d4",
+      "bundle": "bundles/google-deepmind__formal-papers-2002.tar.gz",
+      "bundle_bytes": 96434,
+      "lean_files": 9,
+      "sha256": "4c6e9268b17c4c05ab61afb956d422a62e9e9f4a4ca5944bbe951bb5c38b4e79",
+      "status": "updated",
+      "updated_at_utc": "2026-12-06T22:09:44Z"
+    },
+    "Goedel-LM/Goedel-Prover": {
+      "full_name": "Goedel-LM/Goedel-Prover",
+      "head_sha": "d80349d93a80305765492014f0b395cec46e5023",
+      "bundle": null,
+      "bundle_bytes": 0,
+      "lean_files": 0,
+      "status": "empty_no_lean",
+      "updated_at_utc": "2026-12-06T22:09:44Z"
+    },
+    "google-deepmind/formal-papers-1990s": {
+      "full_name": "google-deepmind/formal-papers-1990s",
+      "head_sha": "b7d574de39a34abc00f1770daaf1a3cda42aa588",
+      "bundle": "bundles/google-deepmind__formal-papers-1990s.tar.gz",
+      "bundle_bytes": 123743,
+      "lean_files": 9,
+      "sha256": "6a8773a96280c1b6b96e13eecf3319b44fdbee156ab3524db381bc905bf43143",
+      "status": "updated",
+      "updated_at_utc": "2026-12-06T22:09:44Z"
+    },
+    "google-deepmind/formal-papers-2000": {
+      "full_name": "google-deepmind/formal-papers-2000",
+      "head_sha": "73e6f75e0a15d451610945b21d6dfc7932efaa57",
+      "bundle": "bundles/google-deepmind__formal-papers-2000.tar.gz",
+      "bundle_bytes": 121390,
+      "lean_files": 11,
+      "sha256": "70e71c743c6b478bad1149e86ee6826d449aea9184343536eb0affef30781640",
+      "status": "updated",
+      "updated_at_utc": "2026-12-06T22:09:44Z"
+    },
+    "google-deepmind/formal-papers-2001": {
+      "full_name": "google-deepmind/formal-papers-2001",
+      "head_sha": "3ee79061ba12c2bb12830076bc77b23c5e0c3fdb",
+      "bundle": "bundles/google-deepmind__formal-papers-2001.tar.gz",
+      "bundle_bytes": 219237,
+      "lean_files": 17,
+      "sha256": "ef07904c64a095c0d6ec45af8b7100060d915ff25201a58c46d07a5feddc6f25",
+      "status": "updated",
+      "updated_at_utc": "2026-12-06T22:09:44Z"
+    },
+    "google-deepmind/formal-papers-2008": {
+      "full_name": "google-deepmind/formal-papers-2008",
+      "head_sha": "f350ee0841943bc3517626f0c3b6fc75730b0f26",
+      "bundle": "bundles/google-deepmind__formal-papers-2008.tar.gz",
+      "bundle_bytes": 3057965,
+      "lean_files": 314,
+      "sha256": "2bddf74ff9169c391602558937399960b6a265159d29435b00c66998eb60c309",
+      "status": "updated",
+      "updated_at_utc": "2026-12-06T22:09:46Z"
+    },
+    "InternLM/InternLM-Math": {
+      "full_name": "InternLM/InternLM-Math",
+      "head_sha": "eaead17b7b95670f0592f5b818080fb6762f3fdf",
+      "bundle": "bundles/InternLM__InternLM-Math.tar.gz",
+      "bundle_bytes": 8085,
+      "lean_files": 1,
+      "sha256": "8da4d6e6fe2cbe60e6e41192f0e897f3513766d607cda7ebdf7c1a317829c229",
+      "status": "updated",
+      "updated_at_utc": "2026-12-06T22:09:46Z"
     }
   }
 }
