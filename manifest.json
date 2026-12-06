@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-06T22:09:55Z",
+  "updated_at_utc": "2026-12-06T22:12:32Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -456,6 +456,155 @@
       "sha256": "ee31d46329620faa1f4f03633a2530794d396688e0225d80a87f507f7f6bf5de",
       "status": "updated",
       "updated_at_utc": "2026-12-06T22:09:55Z"
+    },
+    "google-deepmind/formal-papers-2016": {
+      "full_name": "google-deepmind/formal-papers-2016",
+      "head_sha": "3d3df5b702825f17f4224e2964643138b20abd8e",
+      "bundle": "bundles/google-deepmind__formal-papers-2016.tar.gz",
+      "bundle_bytes": 9371600,
+      "lean_files": 955,
+      "sha256": "04a0c53f16826396e6098f3bbdef0e16a7aecc936416f8537676f6bd31f4a375",
+      "status": "updated",
+      "updated_at_utc": "2026-12-06T22:09:56Z"
+    },
+    "alpha-squared-labs/Lean-Goldbach": {
+      "full_name": "alpha-squared-labs/Lean-Goldbach",
+      "head_sha": "a6bda044bbd8c179aca1031c19e93a379beed934",
+      "bundle": "bundles/alpha-squared-labs__Lean-Goldbach.tar.gz",
+      "bundle_bytes": 11835957,
+      "lean_files": 1026,
+      "sha256": "c1b5a7e05e42be8e5f6dd819f5bb5622e6109d131743d201b67fa2a40fb67928",
+      "status": "updated",
+      "updated_at_utc": "2026-12-06T22:09:58Z"
+    },
+    "plby/Erdos90": {
+      "full_name": "plby/Erdos90",
+      "head_sha": "2062b0e6c9770c81e397bfe41148e90b92ca0567",
+      "bundle": "bundles/plby__Erdos90.tar.gz",
+      "bundle_bytes": 14810517,
+      "lean_files": 5271,
+      "sha256": "ca617a3662794f66a3e2a8125caecde5901ffdfb6f01249fca39f1e2071290ea",
+      "status": "updated",
+      "updated_at_utc": "2026-12-06T22:09:59Z"
+    },
+    "ByteDance-Seed/Seed-Prover": {
+      "full_name": "ByteDance-Seed/Seed-Prover",
+      "head_sha": "38c59cebaf969ac259196eb091757518d5b54c67",
+      "bundle": "bundles/ByteDance-Seed__Seed-Prover.tar.gz",
+      "bundle_bytes": 708850,
+      "lean_files": 503,
+      "sha256": "413a48ae68b385e98e907485d6cbe637a39903982f2250962c8404b40a17a932",
+      "status": "updated",
+      "updated_at_utc": "2026-12-06T22:10:00Z"
+    },
+    "google-deepmind/formal-papers-2017": {
+      "full_name": "google-deepmind/formal-papers-2017",
+      "head_sha": "694903d867ac6dd71a1f6e1deead8a460dfb68af",
+      "bundle": "bundles/google-deepmind__formal-papers-2017.tar.gz",
+      "bundle_bytes": 11983819,
+      "lean_files": 1194,
+      "sha256": "ee9ab7e05195b7e42c70d4ef64aa0b1895f045b15c14a49b8a4b6c04b71f2d17",
+      "status": "updated",
+      "updated_at_utc": "2026-12-06T22:10:00Z"
+    },
+    "leanprover/cslib": {
+      "full_name": "leanprover/cslib",
+      "head_sha": "63e8565ceb0f89a64f8323371b8d014c39eadd7a",
+      "bundle": "bundles/leanprover__cslib.tar.gz",
+      "bundle_bytes": 599140,
+      "lean_files": 380,
+      "sha256": "60b7bb10e5c43e9a5fd64187cddb8ddcf6543367e61b57e4503b16a461335fa9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-06T22:10:01Z"
+    },
+    "google-deepmind/formal-conjectures": {
+      "full_name": "google-deepmind/formal-conjectures",
+      "head_sha": "e1528c85e79cbeb98f16943eeef9079c068c79e7",
+      "bundle": "bundles/google-deepmind__formal-conjectures.tar.gz",
+      "bundle_bytes": 2180222,
+      "lean_files": 2227,
+      "sha256": "aa557f76c802e5c91472b22f2e0d3e65659b76767cfdb93fd5bf82863eb76e64",
+      "status": "updated",
+      "updated_at_utc": "2026-12-06T22:10:02Z"
+    },
+    "teorth/erdosproblems": {
+      "full_name": "teorth/erdosproblems",
+      "head_sha": "3c68f89625581208d3f2b47d754403d5893ee74b",
+      "bundle": null,
+      "bundle_bytes": 0,
+      "lean_files": 0,
+      "status": "empty_no_lean",
+      "updated_at_utc": "2026-12-06T22:10:02Z"
+    },
+    "leanprover-community/physlib": {
+      "full_name": "leanprover-community/physlib",
+      "head_sha": "1381c143267c0fbc541750aea316389c9ecb30bb",
+      "bundle": "bundles/leanprover-community__physlib.tar.gz",
+      "bundle_bytes": 4259911,
+      "lean_files": 1746,
+      "sha256": "de9517c724c96c868adbde38949791af177b353e52e6c18e387fb47a45b57375",
+      "status": "updated",
+      "updated_at_utc": "2026-12-06T22:10:04Z"
+    },
+    "google-deepmind/formal-papers-2018": {
+      "full_name": "google-deepmind/formal-papers-2018",
+      "head_sha": "f049b067bc61c28892c6aa83ca78c45e88ed4389",
+      "bundle": "bundles/google-deepmind__formal-papers-2018.tar.gz",
+      "bundle_bytes": 17953474,
+      "lean_files": 1790,
+      "sha256": "d3ac64f3713d43a4ee045b5ac468f11d1d54179bd742c437a3cda5bca7caa4e3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-06T22:10:04Z"
+    },
+    "leanprover-community/batteries": {
+      "full_name": "leanprover-community/batteries",
+      "head_sha": "647da92a5d4481809bf0f1d3fbe6165a219efbe2",
+      "bundle": "bundles/leanprover-community__batteries.tar.gz",
+      "bundle_bytes": 360391,
+      "lean_files": 285,
+      "sha256": "e044bc0a0896b1d4456d65e30c72faaa0b6b8aa081d182db9dad4f9f77a7b342",
+      "status": "updated",
+      "updated_at_utc": "2026-12-06T22:10:05Z"
+    },
+    "ImperialCollegeLondon/FLT": {
+      "full_name": "ImperialCollegeLondon/FLT",
+      "head_sha": "9b206551518fab091d7c5170fece4e0f414646cc",
+      "bundle": "bundles/ImperialCollegeLondon__FLT.tar.gz",
+      "bundle_bytes": 680679,
+      "lean_files": 271,
+      "sha256": "50f7bac5de5a9d95199b5a46df09142c7594ee1dc8a9c19510257d9c16d925dd",
+      "status": "updated",
+      "updated_at_utc": "2026-12-06T22:10:05Z"
+    },
+    "google-deepmind/formal-papers-2019": {
+      "full_name": "google-deepmind/formal-papers-2019",
+      "head_sha": "9274a67ceb38922703dd3db367e7e84302c83026",
+      "bundle": "bundles/google-deepmind__formal-papers-2019.tar.gz",
+      "bundle_bytes": 26540943,
+      "lean_files": 2579,
+      "sha256": "d4df59366930f162e227bcc253fbf30ca737bcffd52644599572bd8bdb50dba7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-06T22:10:11Z"
+    },
+    "google-deepmind/formal-papers-2020": {
+      "full_name": "google-deepmind/formal-papers-2020",
+      "head_sha": "342492a20651e670a8f1390efded7cc0f9f37a10",
+      "bundle": "bundles/google-deepmind__formal-papers-2020.tar.gz",
+      "bundle_bytes": 57898802,
+      "lean_files": 5681,
+      "sha256": "ea6f2a88a1205a80b5e186f482711494a6d978492338d422c27de116c4e59fbe",
+      "status": "updated",
+      "updated_at_utc": "2026-12-06T22:10:32Z"
+    },
+    "google-deepmind/formal-papers-2021": {
+      "full_name": "google-deepmind/formal-papers-2021",
+      "head_sha": "d4ca9d07245d647a7eda14468002f2cd8b870042",
+      "bundle": "bundles/google-deepmind__formal-papers-2021.tar.gz",
+      "bundle_bytes": 241843987,
+      "lean_files": 24016,
+      "sha256": "3e7d0396d927cc3fd8bdbcbeff5882df7440ad891b8a77d627a906d299d25a29",
+      "status": "updated",
+      "updated_at_utc": "2026-12-06T22:12:32Z"
     }
   }
 }

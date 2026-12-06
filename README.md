@@ -2,10 +2,10 @@
 
 Full Lean 4 source archive (`.lean` files + `lean-toolchain` / `lakefile.*` / `formalization.yaml`) for the repositories indexed by **[MIT CBA GigaLean](https://github.com/ricfulop/mit-cba-gigalean)**.
 
-- **Updated UTC:** `2026-12-06T22:09:55Z`
-- **Mirrored Lean 4 Archives:** `42` active bundles across `46` Lean 4 repositories
-- **Indexed `.lean` Files:** `7,147`
-- **Total Compressed LFS Bundle Size:** `66.90 MiB` (`0.07 GiB`)
+- **Updated UTC:** `2026-12-06T22:12:32Z`
+- **Mirrored Lean 4 Archives:** `56` active bundles across `61` Lean 4 repositories
+- **Indexed `.lean` Files:** `55,071`
+- **Total Compressed LFS Bundle Size:** `449.35 MiB` (`0.44 GiB`)
 - **CBA Forgejo Pull-Mirror:** `https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus`
 
 ## Quick Usage
@@ -29,17 +29,31 @@ git clone https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus.git
 
 | Repository | `.lean` Files | Bundle Size | Pinned Head | Bundle |
 |---|---:|---:|---|---|
+| `google-deepmind/formal-papers-2021` | 24,016 | 230.64 MiB | `d4ca9d07` | `bundles/google-deepmind__formal-papers-2021.tar.gz` |
+| `google-deepmind/formal-papers-2020` | 5,681 | 55.22 MiB | `342492a2` | `bundles/google-deepmind__formal-papers-2020.tar.gz` |
+| `plby/Erdos90` | 5,271 | 14.12 MiB | `2062b0e6` | `bundles/plby__Erdos90.tar.gz` |
+| `google-deepmind/formal-papers-2019` | 2,579 | 25.31 MiB | `9274a67c` | `bundles/google-deepmind__formal-papers-2019.tar.gz` |
+| `google-deepmind/formal-conjectures` | 2,227 | 2.08 MiB | `e1528c85` | `bundles/google-deepmind__formal-conjectures.tar.gz` |
+| `google-deepmind/formal-papers-2018` | 1,790 | 17.12 MiB | `f049b067` | `bundles/google-deepmind__formal-papers-2018.tar.gz` |
+| `leanprover-community/physlib` | 1,746 | 4.06 MiB | `1381c143` | `bundles/leanprover-community__physlib.tar.gz` |
+| `google-deepmind/formal-papers-2017` | 1,194 | 11.43 MiB | `694903d8` | `bundles/google-deepmind__formal-papers-2017.tar.gz` |
 | `google-deepmind/formal-papers-2015` | 1,107 | 10.83 MiB | `86526e0c` | `bundles/google-deepmind__formal-papers-2015.tar.gz` |
+| `alpha-squared-labs/Lean-Goldbach` | 1,026 | 11.29 MiB | `a6bda044` | `bundles/alpha-squared-labs__Lean-Goldbach.tar.gz` |
 | `google-deepmind/formal-papers-2014` | 1,012 | 9.82 MiB | `ebc9ccaf` | `bundles/google-deepmind__formal-papers-2014.tar.gz` |
+| `google-deepmind/formal-papers-2016` | 955 | 8.94 MiB | `3d3df5b7` | `bundles/google-deepmind__formal-papers-2016.tar.gz` |
 | `google-deepmind/formal-papers-2012` | 727 | 6.73 MiB | `8fd37c9a` | `bundles/google-deepmind__formal-papers-2012.tar.gz` |
 | `google-deepmind/formal-papers-2013` | 722 | 6.69 MiB | `550824a9` | `bundles/google-deepmind__formal-papers-2013.tar.gz` |
 | `google-deepmind/formal-papers-2010` | 658 | 6.54 MiB | `fce07941` | `bundles/google-deepmind__formal-papers-2010.tar.gz` |
+| `ByteDance-Seed/Seed-Prover` | 503 | 0.68 MiB | `38c59ceb` | `bundles/ByteDance-Seed__Seed-Prover.tar.gz` |
 | `google-deepmind/formal-papers-2009` | 489 | 4.59 MiB | `98439247` | `bundles/google-deepmind__formal-papers-2009.tar.gz` |
 | `google-deepmind/formal-papers-2011` | 454 | 4.32 MiB | `21319a76` | `bundles/google-deepmind__formal-papers-2011.tar.gz` |
 | `leanprover-community/lean-liquid` | 412 | 0.80 MiB | `ee479587` | `bundles/leanprover-community__lean-liquid.tar.gz` |
+| `leanprover/cslib` | 380 | 0.57 MiB | `63e8565c` | `bundles/leanprover__cslib.tar.gz` |
 | `AxiomMath/AreaLaw2D` | 335 | 1.37 MiB | `7768136b` | `bundles/AxiomMath__AreaLaw2D.tar.gz` |
 | `google-deepmind/formal-papers-2008` | 314 | 2.92 MiB | `f350ee08` | `bundles/google-deepmind__formal-papers-2008.tar.gz` |
+| `leanprover-community/batteries` | 285 | 0.34 MiB | `647da92a` | `bundles/leanprover-community__batteries.tar.gz` |
 | `ricfulop/fuzzy-null-cone-gravity` | 276 | 7.93 MiB | `1dcaa9a6` | `bundles/ricfulop__fuzzy-null-cone-gravity.tar.gz` |
+| `ImperialCollegeLondon/FLT` | 271 | 0.65 MiB | `9b206551` | `bundles/ImperialCollegeLondon__FLT.tar.gz` |
 | `AlexKontorovich/PrimeNumberTheoremAnd` | 235 | 1.66 MiB | `471f10c8` | `bundles/AlexKontorovich__PrimeNumberTheoremAnd.tar.gz` |
 | `fpvandoorn/carleson` | 129 | 0.54 MiB | `cda88b75` | `bundles/fpvandoorn__carleson.tar.gz` |
 | `teorth/analysis` | 109 | 0.46 MiB | `554b68e7` | `bundles/teorth__analysis.tar.gz` |
@@ -75,3 +89,4 @@ git clone https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus.git
 | `deepseek-ai/DeepSeek-Prover-V2` | 0 | — | `e598a57e` | `empty_no_lean` |
 | `harmonic-ai/aristotle` | 0 | — | `b122f1cb` | `empty_no_lean` |
 | `mathlib-initiative/formalization.yaml` | 0 | — | `99c678e5` | `empty_no_lean` |
+| `teorth/erdosproblems` | 0 | — | `3c68f896` | `empty_no_lean` |
