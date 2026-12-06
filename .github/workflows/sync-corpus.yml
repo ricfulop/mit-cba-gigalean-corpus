@@ -1,0 +1,52 @@
+name: Sync GigaLean Lean 4 LFS Corpus
+
+on:
+  schedule:
+    - cron: '30 */6 * * *'
+  workflow_dispatch:
+    inputs:
+      max_repos:
+        description: 'Optional cap on changed repos per run (0 = all)'
+        required: false
+        default: '0'
+
+permissions:
+  contents: write
+
+jobs:
+  sync-corpus:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout corpus metadata without fetching old LFS blobs
+        uses: actions/checkout@v4
+        with:
+          lfs: false
+          fetch-depth: 1
+
+      - name: Initialize Git LFS
+        run: git lfs install --local
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Build and push updated Lean 4 LFS bundles
+        env:
+          MAX_REPOS: ${{ inputs.max_repos || '0' }}
+        run: |
+          git config user.name "gigalean-bot"
+          git config user.email "gigalean-bot@cba.mit.edu"
+          python3 scripts/sync_corpus.py --max-workers 4 --commit-every 15 --max-repos "${MAX_REPOS}" --push
+
+      - name: Trigger CBA Forgejo LFS pull-mirror sync
+        env:
+          FORGEJO_TOKEN: ${{ secrets.FORGEJO_TOKEN }}
+        run: |
+          if [ -z "$FORGEJO_TOKEN" ]; then
+            echo "FORGEJO_TOKEN secret not set; skipping Forgejo mirror-sync trigger."
+            exit 0
+          fi
+          curl -sf -X POST \
+            -H "Authorization: token ${FORGEJO_TOKEN}" \
+            "https://forge.cba.mit.edu/api/v1/repos/ric.fulop/mit-cba-gigalean-corpus/mirror-sync" || true
