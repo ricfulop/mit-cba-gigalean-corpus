@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-07T00:51:17Z",
+  "updated_at_utc": "2026-12-07T06:53:38Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -23,13 +23,13 @@
     },
     "Sanexxxx777/ProofForge": {
       "full_name": "Sanexxxx777/ProofForge",
-      "head_sha": "d25b797a8330716d8d08148269bd159fa290858f",
+      "head_sha": "4c07d6fa72660ac3370df509cbb7efd0386cc869",
       "bundle": "bundles/Sanexxxx777__ProofForge.tar.gz",
-      "bundle_bytes": 12779,
+      "bundle_bytes": 13054,
       "lean_files": 2,
-      "sha256": "d924c606fcf3e763c5ad532db1380fb4fe1c03b86abd7dd6761212e55907e2c7",
+      "sha256": "a8e47c465a354e77f19356c71a2f9d4c1dc454dfc91bb62ab02c104350443195",
       "status": "updated",
-      "updated_at_utc": "2026-12-06T22:09:41Z"
+      "updated_at_utc": "2026-12-07T06:52:16Z"
     },
     "google-deepmind/formal-papers-2007": {
       "full_name": "google-deepmind/formal-papers-2007",
@@ -519,22 +519,22 @@
     },
     "google-deepmind/formal-conjectures": {
       "full_name": "google-deepmind/formal-conjectures",
-      "head_sha": "e1528c85e79cbeb98f16943eeef9079c068c79e7",
+      "head_sha": "28503fd490f4419ab2301b0503d9223ed764ef8a",
       "bundle": "bundles/google-deepmind__formal-conjectures.tar.gz",
-      "bundle_bytes": 2180222,
-      "lean_files": 2227,
-      "sha256": "aa557f76c802e5c91472b22f2e0d3e65659b76767cfdb93fd5bf82863eb76e64",
+      "bundle_bytes": 2181306,
+      "lean_files": 2229,
+      "sha256": "2264f3eadea457966d19d8e83fc7bbb11c4f0f928b5a8f859481656398cddba0",
       "status": "updated",
-      "updated_at_utc": "2026-12-06T22:10:02Z"
+      "updated_at_utc": "2026-12-07T06:52:17Z"
     },
     "teorth/erdosproblems": {
       "full_name": "teorth/erdosproblems",
-      "head_sha": "3c68f89625581208d3f2b47d754403d5893ee74b",
+      "head_sha": "7d339eaf336c38d06859b3eb533efacc4b9e7cc3",
       "bundle": null,
       "bundle_bytes": 0,
       "lean_files": 0,
       "status": "empty_no_lean",
-      "updated_at_utc": "2026-12-06T22:10:02Z"
+      "updated_at_utc": "2026-12-07T06:52:16Z"
     },
     "leanprover-community/physlib": {
       "full_name": "leanprover-community/physlib",
@@ -638,23 +638,23 @@
     },
     "TauCetiProject/TauCetiRoadmap": {
       "full_name": "TauCetiProject/TauCetiRoadmap",
-      "head_sha": "fcce25c45473bc1586d4b2277c9ca942e979225a",
+      "head_sha": "66b621bf519023aa2ae040058197f45a85bb35a5",
       "bundle": "bundles/TauCetiProject__TauCetiRoadmap.tar.gz",
-      "bundle_bytes": 5362545,
+      "bundle_bytes": 5363673,
       "lean_files": 1059,
-      "sha256": "28967d496900865b55b4cc82f345248e3e504d544a277f400a7000a5811403c2",
+      "sha256": "8e67a0bb089cfcad44d5af3aba6f662963f9f782a2fc30f33e6f44eb2685c17b",
       "status": "updated",
-      "updated_at_utc": "2026-12-07T00:50:20Z"
+      "updated_at_utc": "2026-12-07T06:52:25Z"
     },
     "TauCetiProject/TauCetiRoadmapJobs": {
       "full_name": "TauCetiProject/TauCetiRoadmapJobs",
-      "head_sha": "2e45750fc0edc608a46b1f6e29e80bfbef410b71",
+      "head_sha": "d6b7317a0801e9b35c68d36397116c18bd211b80",
       "bundle": "bundles/TauCetiProject__TauCetiRoadmapJobs.tar.gz",
-      "bundle_bytes": 777589,
+      "bundle_bytes": 777571,
       "lean_files": 234,
-      "sha256": "66f1c5fdfc8d9235d1055c7bbe1da425720e98a81e1528d912094736bac938ab",
+      "sha256": "8c3beea1d7eb01f700c3a59306769982277cd4783909e5158ef82553ea6023ba",
       "status": "updated",
-      "updated_at_utc": "2026-12-07T00:50:20Z"
+      "updated_at_utc": "2026-12-07T06:52:26Z"
     },
     "google-deepmind/formal-papers-2024": {
       "full_name": "google-deepmind/formal-papers-2024",
@@ -668,33 +668,33 @@
     },
     "leanprover-community/mathlib4": {
       "full_name": "leanprover-community/mathlib4",
-      "head_sha": "e47bb54395afdff63598e17ec9949c29f2c26a0d",
+      "head_sha": "4db97fd673f3ae9cf35fdb2f55872bfa1bbd5699",
       "bundle": "bundles/leanprover-community__mathlib4.tar.gz",
-      "bundle_bytes": 24125414,
+      "bundle_bytes": 24124693,
       "lean_files": 9374,
-      "sha256": "7b7fe866e39d9c2edaf0a0e6c3763641e3172224cbe296f2d766166e90b826f0",
+      "sha256": "d0cea1e91d6cb2e6a09ea1936008e0ed55b3dc3e7ac7e4cf347438b5b67c5d82",
       "status": "updated",
-      "updated_at_utc": "2026-12-06T22:14:05Z"
+      "updated_at_utc": "2026-12-07T06:52:29Z"
     },
     "cslib-community/cslib-frontier": {
       "full_name": "cslib-community/cslib-frontier",
-      "head_sha": "805819a8edba03bab7ca8da5233657f11619cb00",
+      "head_sha": "f31d729a30c8bcaa594e4838657a4c30d7b64314",
       "bundle": "bundles/cslib-community__cslib-frontier.tar.gz",
-      "bundle_bytes": 64892979,
-      "lean_files": 18524,
-      "sha256": "38e1ba9a53800b61ca260ba9aac0208dec6b849a1a82608e15bca32c5cf54aa7",
+      "bundle_bytes": 66046548,
+      "lean_files": 18635,
+      "sha256": "3e9c3932d0a2377c9212becf85367eae8de62b5a876a14ec03044dab49a22bcc",
       "status": "updated",
-      "updated_at_utc": "2026-12-07T00:50:35Z"
+      "updated_at_utc": "2026-12-07T06:52:43Z"
     },
     "TauCetiProject/TauCeti": {
       "full_name": "TauCetiProject/TauCeti",
-      "head_sha": "938c60721c6ee6634b29adb1984d9e623ac4fb29",
+      "head_sha": "92cc74725f291a753c2e245707612febb2cfbd17",
       "bundle": "bundles/TauCetiProject__TauCeti.tar.gz",
-      "bundle_bytes": 173593460,
-      "lean_files": 61591,
-      "sha256": "d398719f535a6d2a4ec004ba1bbab27a2488f7050517d670a42aecc9e5a745b4",
+      "bundle_bytes": 174799725,
+      "lean_files": 61930,
+      "sha256": "ea9885a8f1d77d32c8c59c9d86f89bc0c736719582ab85f5c3b9ba7745fc2633",
       "status": "updated",
-      "updated_at_utc": "2026-12-07T00:51:17Z"
+      "updated_at_utc": "2026-12-07T06:53:38Z"
     },
     "google-deepmind/formal-papers-2025": {
       "full_name": "google-deepmind/formal-papers-2025",
@@ -728,12 +728,12 @@
     },
     "ricfulop/mit-cba-gigalean-corpus": {
       "full_name": "ricfulop/mit-cba-gigalean-corpus",
-      "head_sha": "d6a141d3fd8149f643447080b94810d30cde2f43",
+      "head_sha": "a0f6a26c18b3cbc07fefbf36502b5e2ff59e3fae",
       "bundle": null,
       "bundle_bytes": 0,
       "lean_files": 0,
       "status": "empty_no_lean",
-      "updated_at_utc": "2026-12-07T00:50:10Z"
+      "updated_at_utc": "2026-12-07T06:52:16Z"
     }
   }
 }

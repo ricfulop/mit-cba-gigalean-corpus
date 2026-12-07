@@ -2,10 +2,10 @@
 
 Full Lean 4 source archive (`.lean` files + `lean-toolchain` / `lakefile.*` / `formalization.yaml`) for the repositories indexed by **[MIT CBA GigaLean](https://github.com/ricfulop/mit-cba-gigalean)**.
 
-- **Updated UTC:** `2026-12-07T00:51:17Z`
+- **Updated UTC:** `2026-12-07T06:53:38Z`
 - **Mirrored Lean 4 Archives:** `68` active bundles across `74` Lean 4 repositories
-- **Indexed `.lean` Files:** `402,373`
-- **Total Compressed LFS Bundle Size:** `3227.40 MiB` (`3.15 GiB`)
+- **Indexed `.lean` Files:** `402,825`
+- **Total Compressed LFS Bundle Size:** `3229.65 MiB` (`3.15 GiB`)
 - **CBA Forgejo Pull-Mirror:** `https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus`
 
 ## Quick Usage
@@ -30,25 +30,25 @@ git clone https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus.git
 | Repository | `.lean` Files | Bundle Size | Pinned Head | Bundle |
 |---|---:|---:|---|---|
 | `google-deepmind/formal-papers` | 84,024 | 883.00 MiB | `91adefe6` | `bundles/google-deepmind__formal-papers.tar.gz` |
-| `TauCetiProject/TauCeti` | 61,591 | 165.55 MiB | `938c6072` | `bundles/TauCetiProject__TauCeti.tar.gz` |
+| `TauCetiProject/TauCeti` | 61,930 | 166.70 MiB | `92cc7472` | `bundles/TauCetiProject__TauCeti.tar.gz` |
 | `google-deepmind/formal-papers-2026` | 42,092 | 402.71 MiB | `8cd73cea` | `bundles/google-deepmind__formal-papers-2026.tar.gz` |
 | `google-deepmind/formal-papers-2025` | 36,817 | 350.08 MiB | `9723d7c6` | `bundles/google-deepmind__formal-papers-2025.tar.gz` |
 | `google-deepmind/formal-papers-2024` | 35,021 | 341.50 MiB | `f5424021` | `bundles/google-deepmind__formal-papers-2024.tar.gz` |
 | `google-deepmind/formal-papers-2023` | 30,777 | 293.76 MiB | `1e4c7d23` | `bundles/google-deepmind__formal-papers-2023.tar.gz` |
 | `google-deepmind/formal-papers-2022` | 26,442 | 249.51 MiB | `52d0e0da` | `bundles/google-deepmind__formal-papers-2022.tar.gz` |
 | `google-deepmind/formal-papers-2021` | 24,016 | 230.64 MiB | `d4ca9d07` | `bundles/google-deepmind__formal-papers-2021.tar.gz` |
-| `cslib-community/cslib-frontier` | 18,524 | 61.89 MiB | `805819a8` | `bundles/cslib-community__cslib-frontier.tar.gz` |
-| `leanprover-community/mathlib4` | 9,374 | 23.01 MiB | `e47bb543` | `bundles/leanprover-community__mathlib4.tar.gz` |
+| `cslib-community/cslib-frontier` | 18,635 | 62.99 MiB | `f31d729a` | `bundles/cslib-community__cslib-frontier.tar.gz` |
+| `leanprover-community/mathlib4` | 9,374 | 23.01 MiB | `4db97fd6` | `bundles/leanprover-community__mathlib4.tar.gz` |
 | `google-deepmind/formal-papers-2020` | 5,681 | 55.22 MiB | `342492a2` | `bundles/google-deepmind__formal-papers-2020.tar.gz` |
 | `plby/Erdos90` | 5,271 | 14.12 MiB | `2062b0e6` | `bundles/plby__Erdos90.tar.gz` |
 | `google-deepmind/formal-papers-2019` | 2,579 | 25.31 MiB | `9274a67c` | `bundles/google-deepmind__formal-papers-2019.tar.gz` |
-| `google-deepmind/formal-conjectures` | 2,227 | 2.08 MiB | `e1528c85` | `bundles/google-deepmind__formal-conjectures.tar.gz` |
+| `google-deepmind/formal-conjectures` | 2,229 | 2.08 MiB | `28503fd4` | `bundles/google-deepmind__formal-conjectures.tar.gz` |
 | `google-deepmind/formal-papers-2018` | 1,790 | 17.12 MiB | `f049b067` | `bundles/google-deepmind__formal-papers-2018.tar.gz` |
 | `leanprover-community/physlib` | 1,746 | 4.06 MiB | `1381c143` | `bundles/leanprover-community__physlib.tar.gz` |
 | `teorth/equational_theories` | 1,347 | 1.19 MiB | `8328d767` | `bundles/teorth__equational_theories.tar.gz` |
 | `google-deepmind/formal-papers-2017` | 1,194 | 11.43 MiB | `694903d8` | `bundles/google-deepmind__formal-papers-2017.tar.gz` |
 | `google-deepmind/formal-papers-2015` | 1,107 | 10.83 MiB | `86526e0c` | `bundles/google-deepmind__formal-papers-2015.tar.gz` |
-| `TauCetiProject/TauCetiRoadmap` | 1,059 | 5.11 MiB | `fcce25c4` | `bundles/TauCetiProject__TauCetiRoadmap.tar.gz` |
+| `TauCetiProject/TauCetiRoadmap` | 1,059 | 5.12 MiB | `66b621bf` | `bundles/TauCetiProject__TauCetiRoadmap.tar.gz` |
 | `alpha-squared-labs/Lean-Goldbach` | 1,026 | 11.29 MiB | `a6bda044` | `bundles/alpha-squared-labs__Lean-Goldbach.tar.gz` |
 | `google-deepmind/formal-papers-2014` | 1,012 | 9.82 MiB | `ebc9ccaf` | `bundles/google-deepmind__formal-papers-2014.tar.gz` |
 | `google-deepmind/formal-papers-2016` | 955 | 8.94 MiB | `3d3df5b7` | `bundles/google-deepmind__formal-papers-2016.tar.gz` |
@@ -66,7 +66,7 @@ git clone https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus.git
 | `ricfulop/fuzzy-null-cone-gravity` | 276 | 7.93 MiB | `1dcaa9a6` | `bundles/ricfulop__fuzzy-null-cone-gravity.tar.gz` |
 | `ImperialCollegeLondon/FLT` | 271 | 0.65 MiB | `9b206551` | `bundles/ImperialCollegeLondon__FLT.tar.gz` |
 | `AlexKontorovich/PrimeNumberTheoremAnd` | 235 | 1.66 MiB | `471f10c8` | `bundles/AlexKontorovich__PrimeNumberTheoremAnd.tar.gz` |
-| `TauCetiProject/TauCetiRoadmapJobs` | 234 | 0.74 MiB | `2e45750f` | `bundles/TauCetiProject__TauCetiRoadmapJobs.tar.gz` |
+| `TauCetiProject/TauCetiRoadmapJobs` | 234 | 0.74 MiB | `d6b7317a` | `bundles/TauCetiProject__TauCetiRoadmapJobs.tar.gz` |
 | `fpvandoorn/carleson` | 129 | 0.54 MiB | `cda88b75` | `bundles/fpvandoorn__carleson.tar.gz` |
 | `teorth/analysis` | 109 | 0.46 MiB | `554b68e7` | `bundles/teorth__analysis.tar.gz` |
 | `google-deepmind/formal-papers-2007` | 20 | 0.11 MiB | `e2df9586` | `bundles/google-deepmind__formal-papers-2007.tar.gz` |
@@ -84,7 +84,7 @@ git clone https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus.git
 | `google-deepmind/formal-papers-2003` | 5 | 0.04 MiB | `6d15decc` | `bundles/google-deepmind__formal-papers-2003.tar.gz` |
 | `google-deepmind/formal-papers-1930s` | 4 | 0.04 MiB | `2c6f4c64` | `bundles/google-deepmind__formal-papers-1930s.tar.gz` |
 | `google-deepmind/formal-papers-1950s` | 3 | 0.04 MiB | `246fa7c2` | `bundles/google-deepmind__formal-papers-1950s.tar.gz` |
-| `Sanexxxx777/ProofForge` | 2 | 0.01 MiB | `d25b797a` | `bundles/Sanexxxx777__ProofForge.tar.gz` |
+| `Sanexxxx777/ProofForge` | 2 | 0.01 MiB | `4c07d6fa` | `bundles/Sanexxxx777__ProofForge.tar.gz` |
 | `google-deepmind/formal-papers-1600s` | 2 | 0.03 MiB | `a2533c9e` | `bundles/google-deepmind__formal-papers-1600s.tar.gz` |
 | `google-deepmind/formal-papers-1900s` | 2 | 0.02 MiB | `118d8141` | `bundles/google-deepmind__formal-papers-1900s.tar.gz` |
 | `google-deepmind/formal-papers-1910s` | 2 | 0.02 MiB | `96058be6` | `bundles/google-deepmind__formal-papers-1910s.tar.gz` |
@@ -101,5 +101,5 @@ git clone https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus.git
 | `deepseek-ai/DeepSeek-Prover-V2` | 0 | — | `e598a57e` | `empty_no_lean` |
 | `harmonic-ai/aristotle` | 0 | — | `b122f1cb` | `empty_no_lean` |
 | `mathlib-initiative/formalization.yaml` | 0 | — | `99c678e5` | `empty_no_lean` |
-| `ricfulop/mit-cba-gigalean-corpus` | 0 | — | `d6a141d3` | `empty_no_lean` |
-| `teorth/erdosproblems` | 0 | — | `3c68f896` | `empty_no_lean` |
+| `ricfulop/mit-cba-gigalean-corpus` | 0 | — | `a0f6a26c` | `empty_no_lean` |
+| `teorth/erdosproblems` | 0 | — | `7d339eaf` | `empty_no_lean` |
