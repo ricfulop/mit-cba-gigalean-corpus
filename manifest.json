@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-07T12:40:49Z",
+  "updated_at_utc": "2026-12-07T18:39:16Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -509,13 +509,13 @@
     },
     "leanprover/cslib": {
       "full_name": "leanprover/cslib",
-      "head_sha": "25276c4f91decbefca686493af028a1319b293a0",
+      "head_sha": "573984db555153fe8e6a7e29687753107ba388e4",
       "bundle": "bundles/leanprover__cslib.tar.gz",
-      "bundle_bytes": 599613,
-      "lean_files": 380,
-      "sha256": "fa393b606176de78ace2fabf7dccc423f918c1c8dc3ca376757d775f30b2bbce",
+      "bundle_bytes": 602619,
+      "lean_files": 381,
+      "sha256": "92a92521beeaa51f6140f0aca1040bb1f285ef7969ca90fdcf26f0dfd763841a",
       "status": "updated",
-      "updated_at_utc": "2026-12-07T12:39:27Z"
+      "updated_at_utc": "2026-12-07T18:36:06Z"
     },
     "google-deepmind/formal-conjectures": {
       "full_name": "google-deepmind/formal-conjectures",
@@ -638,23 +638,23 @@
     },
     "TauCetiProject/TauCetiRoadmap": {
       "full_name": "TauCetiProject/TauCetiRoadmap",
-      "head_sha": "aad422fad1249a656c9d0c132a7be9f95e39eb6c",
+      "head_sha": "0a7d56726a49f82f98acd96e1454aed3a10a2cb3",
       "bundle": "bundles/TauCetiProject__TauCetiRoadmap.tar.gz",
-      "bundle_bytes": 5385872,
-      "lean_files": 1066,
-      "sha256": "fa366b165aa953c45c7ab8899de1e2a844c37b5766285da458882a4d382c9144",
+      "bundle_bytes": 5459074,
+      "lean_files": 1078,
+      "sha256": "f47756c98a1e63a894be911984fa761a5701371bf9b73b988035cfd8c485372c",
       "status": "updated",
-      "updated_at_utc": "2026-12-07T12:39:37Z"
+      "updated_at_utc": "2026-12-07T18:36:15Z"
     },
     "TauCetiProject/TauCetiRoadmapJobs": {
       "full_name": "TauCetiProject/TauCetiRoadmapJobs",
-      "head_sha": "d32cefced49f49a85a56daa5556846abdef88fd9",
+      "head_sha": "f20523e2dc3562056d8b4e9d5c3f96f478bfa61e",
       "bundle": "bundles/TauCetiProject__TauCetiRoadmapJobs.tar.gz",
-      "bundle_bytes": 777568,
-      "lean_files": 234,
-      "sha256": "600863c7fbb82bfa9516e97d22eeaa7d85856a8d1f4a24489f8a3bd5c9e1242e",
+      "bundle_bytes": 787562,
+      "lean_files": 236,
+      "sha256": "749dbacd571c41c1480b7ea7e26833de235dc59f6337014be7587645924ee45b",
       "status": "updated",
-      "updated_at_utc": "2026-12-07T12:39:40Z"
+      "updated_at_utc": "2026-12-07T18:36:22Z"
     },
     "google-deepmind/formal-papers-2024": {
       "full_name": "google-deepmind/formal-papers-2024",
@@ -668,33 +668,33 @@
     },
     "leanprover-community/mathlib4": {
       "full_name": "leanprover-community/mathlib4",
-      "head_sha": "d22dddbed6cfdf9b98ed2218ee36f9a316362226",
+      "head_sha": "475d1b919b5edd716dfb8217c4495a632616e700",
       "bundle": "bundles/leanprover-community__mathlib4.tar.gz",
-      "bundle_bytes": 24135817,
+      "bundle_bytes": 24136173,
       "lean_files": 9375,
-      "sha256": "309a991c643d8b81b4b97f5a84a1f83fc60c2b7d85b0736b656e0904c6b69539",
+      "sha256": "2586a0464ed7626197ce7504d00dd9c1803db62ccecda860d1a0ad8fb81082f8",
       "status": "updated",
-      "updated_at_utc": "2026-12-07T12:39:40Z"
+      "updated_at_utc": "2026-12-07T18:36:19Z"
     },
     "cslib-community/cslib-frontier": {
       "full_name": "cslib-community/cslib-frontier",
-      "head_sha": "a4742c40b85d5548f72b82afb86c52c8cdd19f61",
+      "head_sha": "d2f8929b5b497fc4208ba5e91b23151afa66af5c",
       "bundle": "bundles/cslib-community__cslib-frontier.tar.gz",
-      "bundle_bytes": 67009934,
-      "lean_files": 18887,
-      "sha256": "2d0c8bbd10b2ef6006a37c93bdfdbb1735193201582b0761a18ae1bfeecdf474",
+      "bundle_bytes": 69295456,
+      "lean_files": 19230,
+      "sha256": "9749fa71930b748b7c24c65c4c4fdae2d2f51e8a3b31f9efbeb59ce0b741d595",
       "status": "updated",
-      "updated_at_utc": "2026-12-07T12:39:55Z"
+      "updated_at_utc": "2026-12-07T18:36:34Z"
     },
     "TauCetiProject/TauCeti": {
       "full_name": "TauCetiProject/TauCeti",
-      "head_sha": "a5b57aa5bbe0c7fd2a030fab9563c5d2ff625011",
+      "head_sha": "f98bd9c3c208db35fc8f57a4d28b8c152fb83008",
       "bundle": "bundles/TauCetiProject__TauCeti.tar.gz",
-      "bundle_bytes": 175876437,
-      "lean_files": 62236,
-      "sha256": "82c9831ff275e45d6d816626dc0936da74da1e78501d419167bc616cfd03a964",
+      "bundle_bytes": 176661452,
+      "lean_files": 62456,
+      "sha256": "d9fe41f71d41dffb8868c994631bfcd996fee48547afb7f5f33fe398e90946f0",
       "status": "updated",
-      "updated_at_utc": "2026-12-07T12:40:49Z"
+      "updated_at_utc": "2026-12-07T18:37:34Z"
     },
     "google-deepmind/formal-papers-2025": {
       "full_name": "google-deepmind/formal-papers-2025",
@@ -708,13 +708,13 @@
     },
     "google-deepmind/formal-papers": {
       "full_name": "google-deepmind/formal-papers",
-      "head_sha": "91adefe6461210c45db016e24d90cbff62062886",
+      "head_sha": "c28811be418dce558b225fd513bc3756df808472",
       "bundle": "bundles/google-deepmind__formal-papers.tar.gz",
-      "bundle_bytes": 925895134,
+      "bundle_bytes": 925889675,
       "lean_files": 84024,
-      "sha256": "0ae3d446259bac92e070d1c7928f33cc1a4363f4344177349f8c014c0926ec23",
+      "sha256": "63a62c1532395b7c09587b38997237c629f757e61a6e1df75d164596632d9eff",
       "status": "updated",
-      "updated_at_utc": "2026-12-06T22:17:11Z"
+      "updated_at_utc": "2026-12-07T18:39:16Z"
     },
     "google-deepmind/formal-papers-2026": {
       "full_name": "google-deepmind/formal-papers-2026",
@@ -728,12 +728,12 @@
     },
     "ricfulop/mit-cba-gigalean-corpus": {
       "full_name": "ricfulop/mit-cba-gigalean-corpus",
-      "head_sha": "cbe2a11f5e0e733a5431b96177e25bb344d314d3",
+      "head_sha": "81357d3f105bd27591c129cce9daf2a20c3b4a0c",
       "bundle": null,
       "bundle_bytes": 0,
       "lean_files": 0,
       "status": "empty_no_lean",
-      "updated_at_utc": "2026-12-07T12:39:26Z"
+      "updated_at_utc": "2026-12-07T18:36:05Z"
     }
   }
 }
