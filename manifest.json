@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-08T00:46:51Z",
+  "updated_at_utc": "2026-12-08T00:46:55Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -321,13 +321,13 @@
     },
     "google-deepmind/formal-papers-2011": {
       "full_name": "google-deepmind/formal-papers-2011",
-      "head_sha": "21319a761c2cd4756ca2b5c301849058c6bc8737",
+      "head_sha": "57dc3db1d97b43ad1e107aedaa686b0e334541e4",
       "bundle": "bundles/google-deepmind__formal-papers-2011.tar.gz",
-      "bundle_bytes": 4531668,
+      "bundle_bytes": 4535022,
       "lean_files": 454,
-      "sha256": "97668e47f5830a263e179002ed490ef13d4118a311af392a6461aa73dc9773df",
+      "sha256": "8842efd55c1ab52dd79529fbab2c1c77fff35718d8ce4ae891d1084e78f6b570",
       "status": "updated",
-      "updated_at_utc": "2026-12-06T22:09:47Z"
+      "updated_at_utc": "2026-12-08T00:46:34Z"
     },
     "deepseek-ai/DeepSeek-Prover-V2": {
       "full_name": "deepseek-ai/DeepSeek-Prover-V2",
@@ -360,13 +360,13 @@
     },
     "google-deepmind/formal-papers-2010": {
       "full_name": "google-deepmind/formal-papers-2010",
-      "head_sha": "fce07941ab404b8455757e9f1cc73bd5e43565b3",
+      "head_sha": "51564705e8e013a69b20f48e616601b783d56412",
       "bundle": "bundles/google-deepmind__formal-papers-2010.tar.gz",
-      "bundle_bytes": 6852719,
+      "bundle_bytes": 6854981,
       "lean_files": 658,
-      "sha256": "fc30ffb8e20f328bf5fb291c764ad1456b2f27a098b8603ab4959b96fba1493e",
+      "sha256": "f853bd9c5a3a645bf1851c3cf1d72c437182a8289c90a0d7dd1752230aa91095",
       "status": "updated",
-      "updated_at_utc": "2026-12-06T22:09:48Z"
+      "updated_at_utc": "2026-12-08T00:46:35Z"
     },
     "harmonic-ai/aristotle": {
       "full_name": "harmonic-ai/aristotle",
@@ -379,23 +379,23 @@
     },
     "google-deepmind/formal-papers-2013": {
       "full_name": "google-deepmind/formal-papers-2013",
-      "head_sha": "550824a976dc26769b432fc5d66efff5976c7eb6",
+      "head_sha": "75d5e89d3d3b37feb1da59346fcfed71114c701d",
       "bundle": "bundles/google-deepmind__formal-papers-2013.tar.gz",
-      "bundle_bytes": 7009853,
-      "lean_files": 722,
-      "sha256": "237d7ebdd78dfdef0d843ff8f9147e2a901ae9f25db859a11d8ef74c00a8c14f",
+      "bundle_bytes": 7097377,
+      "lean_files": 726,
+      "sha256": "468852cf609dda65c455cf261d364ef083c9b6e825df47f9893c2ca43e1a353c",
       "status": "updated",
-      "updated_at_utc": "2026-12-06T22:09:51Z"
+      "updated_at_utc": "2026-12-08T00:46:38Z"
     },
     "google-deepmind/formal-papers-2012": {
       "full_name": "google-deepmind/formal-papers-2012",
-      "head_sha": "8fd37c9adafdec579e1d0cce4bcc3e158d14b907",
+      "head_sha": "bb9de96ca10c05c6dd73647eca13d199cf4cb570",
       "bundle": "bundles/google-deepmind__formal-papers-2012.tar.gz",
-      "bundle_bytes": 7053868,
-      "lean_files": 727,
-      "sha256": "a3ee7965bb68e3b1bb3f9d878d29ec6a4f9808836f44e53e0737313d4bc63158",
+      "bundle_bytes": 7066152,
+      "lean_files": 728,
+      "sha256": "e957d03b61b6caf87e2f428370685fda865547181f2355c9c92457ecc9c3b9b7",
       "status": "updated",
-      "updated_at_utc": "2026-12-06T22:09:51Z"
+      "updated_at_utc": "2026-12-08T00:46:39Z"
     },
     "AxiomMath/AreaLaw2D": {
       "full_name": "AxiomMath/AreaLaw2D",
@@ -1534,6 +1534,116 @@
       "sha256": "458eab4362de51d77a144bd1609468a7d7776f256551e7a1e3cb42e6d1358950",
       "status": "updated",
       "updated_at_utc": "2026-12-08T00:46:33Z"
+    },
+    "openai/ten-proofs": {
+      "full_name": "openai/ten-proofs",
+      "head_sha": "94bc0feb6a9ff12c7d31d6de640a725c9d43d2b6",
+      "bundle": "bundles/openai__ten-proofs.tar.gz",
+      "bundle_bytes": 3109046,
+      "lean_files": 23,
+      "sha256": "6f355e4ff21ae32ad90ef8a4a3eaa6cb496fec0d1798bdb2e2f84bf1ef1110db",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:33Z"
+    },
+    "haimengzhao/quantum-oracle-sketching": {
+      "full_name": "haimengzhao/quantum-oracle-sketching",
+      "head_sha": "f9989f0b33ec6fb6bc95b1924e799fe6e2c9c72c",
+      "bundle": "bundles/haimengzhao__quantum-oracle-sketching.tar.gz",
+      "bundle_bytes": 2101283,
+      "lean_files": 1319,
+      "sha256": "a430e3b947d93fb03275a2c1873ab21df661e7a0b6cb37884ef146ab3442e834",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:34Z"
+    },
+    "midspiral/LemmaScript": {
+      "full_name": "midspiral/LemmaScript",
+      "head_sha": "f68e257b42b18507f50c0d6cbdb2abcaf5f3ebbe",
+      "bundle": "bundles/midspiral__LemmaScript.tar.gz",
+      "bundle_bytes": 40038,
+      "lean_files": 125,
+      "sha256": "c77be8183a1d67084e690c2df11e3a752a7c2a6ed40e22e2342ae9de37e597eb",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:35Z"
+    },
+    "AndrasKovacs/smalltt": {
+      "full_name": "AndrasKovacs/smalltt",
+      "head_sha": "ea99b0f478e50dcb81ea19e40bfb4262339b22aa",
+      "bundle": "bundles/AndrasKovacs__smalltt.tar.gz",
+      "bundle_bytes": 996134,
+      "lean_files": 13,
+      "sha256": "f42c02f23bc8e48bd5d1213cd406cf558a4aa9e6b5821d112664917f44d88ee6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:35Z"
+    },
+    "VCA-EPFL/graphiti": {
+      "full_name": "VCA-EPFL/graphiti",
+      "head_sha": "6fde142e1ded3b7ff214f1ecaa816b140e4ecb9a",
+      "bundle": "bundles/VCA-EPFL__graphiti.tar.gz",
+      "bundle_bytes": 292967,
+      "lean_files": 150,
+      "sha256": "9f39d0071951598f3bf9773dda251ab518c24911dd5392f2557c1fa63bf33d92",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:35Z"
+    },
+    "TensorLean/TensorLean": {
+      "full_name": "TensorLean/TensorLean",
+      "head_sha": "2f70cfcd6bdf9ef804e23318dd339e2d5136addd",
+      "bundle": "bundles/TensorLean__TensorLean.tar.gz",
+      "bundle_bytes": 3634651,
+      "lean_files": 176,
+      "sha256": "8bcf84f9a9f9c3b7dcdcb798754a0aca9087c9a25d327436675d7982578b5f24",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:36Z"
+    },
+    "leanprover-community/flt-regular": {
+      "full_name": "leanprover-community/flt-regular",
+      "head_sha": "e66a0cf8a2a9712c414788a98d1020fd8fa52d32",
+      "bundle": "bundles/leanprover-community__flt-regular.tar.gz",
+      "bundle_bytes": 44701,
+      "lean_files": 21,
+      "sha256": "0734c5481359e7f1e36bd91dcc2a12158a573f2bc1bc7ca84a6ef468d1fd5d27",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:36Z"
+    },
+    "loganrjmurphy/LeanEuclid": {
+      "full_name": "loganrjmurphy/LeanEuclid",
+      "head_sha": "33a72c0fa83914202532998a2e7b8771295c3cc7",
+      "bundle": "bundles/loganrjmurphy__LeanEuclid.tar.gz",
+      "bundle_bytes": 70367,
+      "lean_files": 235,
+      "sha256": "d26d3aad675f458851e78be2b293f1141b84688edd27c12c9a3787a4050b01ca",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:37Z"
+    },
+    "AxiomMath/RamanujanPetersson": {
+      "full_name": "AxiomMath/RamanujanPetersson",
+      "head_sha": "dd91d581966c5c49e9b1221afe2530e326718dba",
+      "bundle": "bundles/AxiomMath__RamanujanPetersson.tar.gz",
+      "bundle_bytes": 2687155,
+      "lean_files": 1261,
+      "sha256": "04ed8edcd87cf162c5bbb48d78c56a4dc25eb33108049cbb640a91978ace77ef",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:38Z"
+    },
+    "leanprover-community/ProofWidgets4": {
+      "full_name": "leanprover-community/ProofWidgets4",
+      "head_sha": "5ba14dbfd751c6cabd0e00ec7e483dbb058a4d1a",
+      "bundle": "bundles/leanprover-community__ProofWidgets4.tar.gz",
+      "bundle_bytes": 57890,
+      "lean_files": 49,
+      "sha256": "5db529969cdce5e5e11b214b09f52c4dbe6dfb2d8bd33a48e5db62c5a90b7b06",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:38Z"
+    },
+    "leanprover-community/NNG4": {
+      "full_name": "leanprover-community/NNG4",
+      "head_sha": "e32d568da864ea82931023609f6f9fff833e7db5",
+      "bundle": "bundles/leanprover-community__NNG4.tar.gz",
+      "bundle_bytes": 77944,
+      "lean_files": 182,
+      "sha256": "32b62c0ef67b1007b5948b8747bd5d7af00072cecd803dfa6b925e2c4d3fc11d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:39Z"
     }
   }
 }
