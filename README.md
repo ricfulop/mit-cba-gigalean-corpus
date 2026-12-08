@@ -2,10 +2,10 @@
 
 Full Lean 4 source archive (`.lean` files + `lean-toolchain` / `lakefile.*` / `formalization.yaml`) for the repositories indexed by **[MIT CBA GigaLean](https://github.com/ricfulop/mit-cba-gigalean)**.
 
-- **Updated UTC:** `2026-12-08T00:58:49Z`
-- **Mirrored Lean 4 Archives:** `260` active bundles across `266` Lean 4 repositories
-- **Indexed `.lean` Files:** `1,228,807`
-- **Total Compressed LFS Bundle Size:** `5847.68 MiB` (`5.71 GiB`)
+- **Updated UTC:** `2026-12-08T01:02:11Z`
+- **Mirrored Lean 4 Archives:** `262` active bundles across `268` Lean 4 repositories
+- **Indexed `.lean` Files:** `1,578,442`
+- **Total Compressed LFS Bundle Size:** `7003.40 MiB` (`6.84 GiB`)
 - **CBA Forgejo Pull-Mirror:** `https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus`
 
 ## Quick Usage
@@ -29,8 +29,10 @@ git clone https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus.git
 
 | Repository | `.lean` Files | Bundle Size | Pinned Head | Bundle |
 |---|---:|---:|---|---|
+| `AxiomMath/CFSG` | 229,751 | 472.42 MiB | `b74053fd` | `bundles/AxiomMath__CFSG.tar.gz` |
 | `openai/math` | 191,855 | 344.81 MiB | `231fff3d` | `bundles/openai__math.tar.gz` |
 | `CocoSgt/riemann-hypothesis-lean` | 174,793 | 224.24 MiB | `7cbf7a0c` | `bundles/CocoSgt__riemann-hypothesis-lean.tar.gz` |
+| `lefttosolve2/open-math-agents` | 119,884 | 683.30 MiB | `fb04bac8` | `bundles/lefttosolve2__open-math-agents.tar.gz` |
 | `AxiomMath/LeanEval-solutions` | 89,563 | 257.67 MiB | `88fe48fb` | `bundles/AxiomMath__LeanEval-solutions.tar.gz` |
 | `google-deepmind/formal-papers` | 84,024 | 883.03 MiB | `e40841e3` | `bundles/google-deepmind__formal-papers.tar.gz` |
 | `LeanPool/lean-pool` | 75,695 | 229.86 MiB | `31d0a617` | `bundles/LeanPool__lean-pool.tar.gz` |

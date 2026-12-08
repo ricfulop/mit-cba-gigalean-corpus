@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-08T00:58:49Z",
+  "updated_at_utc": "2026-12-08T01:02:11Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -2654,6 +2654,26 @@
       "sha256": "f35d6feef70a786813cd25d5b7fa71996b20489c053054d0a7040171aa66f043",
       "status": "updated",
       "updated_at_utc": "2026-12-08T00:57:24Z"
+    },
+    "lefttosolve2/open-math-agents": {
+      "full_name": "lefttosolve2/open-math-agents",
+      "head_sha": "fb04bac8e4e4ff99363db310b5ad021134be244a",
+      "bundle": "bundles/lefttosolve2__open-math-agents.tar.gz",
+      "bundle_bytes": 716491805,
+      "lean_files": 119884,
+      "sha256": "d863a7bff8a72a98654fbbdae0fc24053907ba5bec1ba929ce0425286ed11cf7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:59:08Z"
+    },
+    "AxiomMath/CFSG": {
+      "full_name": "AxiomMath/CFSG",
+      "head_sha": "b74053fde8c09f763d5537cedc5270ef8a8676b0",
+      "bundle": "bundles/AxiomMath__CFSG.tar.gz",
+      "bundle_bytes": 495372694,
+      "lean_files": 229751,
+      "sha256": "c0fd71a362ad85daa78dac75e16551060dbc7a4b4bf56593abf98c64547d55fb",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T01:02:11Z"
     }
   }
 }
