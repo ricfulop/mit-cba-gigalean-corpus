@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-08T06:41:56Z",
+  "updated_at_utc": "2026-12-08T06:42:00Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -2824,6 +2824,156 @@
       "sha256": "188fce0ad91e2964f4d40de81d838ada4636b246ce713542a035f56249e2b23f",
       "status": "updated",
       "updated_at_utc": "2026-12-08T06:41:56Z"
+    },
+    "leanprover/lean4checker": {
+      "full_name": "leanprover/lean4checker",
+      "head_sha": "91a7f0e8e9dffe927089f5a6edcfeeb8a0e07709",
+      "bundle": "bundles/leanprover__lean4checker.tar.gz",
+      "bundle_bytes": 14423,
+      "lean_files": 16,
+      "sha256": "2581ec4dd5b4c32a9444ab86cd8645a444d8f432d75146f7618b086554880f19",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:41:56Z"
+    },
+    "vihdzp/rubik-lean4": {
+      "full_name": "vihdzp/rubik-lean4",
+      "head_sha": "b8a5a09c8fa715f643d936230852059cc82462f2",
+      "bundle": "bundles/vihdzp__rubik-lean4.tar.gz",
+      "bundle_bytes": 37357,
+      "lean_files": 11,
+      "sha256": "1d0ad51a569302189352a74d6e88eb8f5c36a94dad0f7676bd2e958d376e02d7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:41:56Z"
+    },
+    "kim-em/lean-training-data": {
+      "full_name": "kim-em/lean-training-data",
+      "head_sha": "d5d682a6c5b47c544815c37be9aa4017c88a056f",
+      "bundle": "bundles/kim-em__lean-training-data.tar.gz",
+      "bundle_bytes": 22340,
+      "lean_files": 14,
+      "sha256": "1126dee7cd6ed22c8ae0d591a780ec5d931efd844c4958327538a2e9f51875d0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:41:56Z"
+    },
+    "GasStationManager/SafeVerify": {
+      "full_name": "GasStationManager/SafeVerify",
+      "head_sha": "b291b588a53999a7e837dda61c7dbfe8c550c814",
+      "bundle": "bundles/GasStationManager__SafeVerify.tar.gz",
+      "bundle_bytes": 16221,
+      "lean_files": 28,
+      "sha256": "46284a6406d5c4d9ef7086729c96c1dd41067624b9b49b3f63fe3c399706a00c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:41:56Z"
+    },
+    "verse-lab/lean-ssr": {
+      "full_name": "verse-lab/lean-ssr",
+      "head_sha": "4ed25fe66779294c4e13d2344e3a58cc48b3266b",
+      "bundle": "bundles/verse-lab__lean-ssr.tar.gz",
+      "bundle_bytes": 29079,
+      "lean_files": 21,
+      "sha256": "6a7b975119036aa2b9e3e45c8f0441014f0111821e61167435f39375c453017d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:41:56Z"
+    },
+    "ShangtongZhang/rl-theory-in-lean": {
+      "full_name": "ShangtongZhang/rl-theory-in-lean",
+      "head_sha": "fec0b5d1a03e90479945286532f89e4f22cfcd1e",
+      "bundle": "bundles/ShangtongZhang__rl-theory-in-lean.tar.gz",
+      "bundle_bytes": 68304,
+      "lean_files": 36,
+      "sha256": "e4aab5d64d552d2f0cf2ac3dd67fa0fd40280dd230942ae8553421af9720287f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:41:56Z"
+    },
+    "Timeroot/ComputableReal": {
+      "full_name": "Timeroot/ComputableReal",
+      "head_sha": "61221e0d67648119919bc51b27e693766f48c791",
+      "bundle": "bundles/Timeroot__ComputableReal.tar.gz",
+      "bundle_bytes": 41416,
+      "lean_files": 13,
+      "sha256": "64983198dfffb0fd9520f579879162378f0a7e8b49a7423b6972f0a606c8491e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:41:56Z"
+    },
+    "leanprover-community/add-combi": {
+      "full_name": "leanprover-community/add-combi",
+      "head_sha": "e9e0a67d2cbe745761df8c95eea029a735c2b509",
+      "bundle": "bundles/leanprover-community__add-combi.tar.gz",
+      "bundle_bytes": 46743,
+      "lean_files": 26,
+      "sha256": "e9bfada9409d17a61679f51698f2af8afa19682feed8bc5ddfb8fcd4fe225c54",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:41:56Z"
+    },
+    "mirefek/lean-tactic-programming-guide": {
+      "full_name": "mirefek/lean-tactic-programming-guide",
+      "head_sha": "a6c1b880df9fb938619832f5a043966bcb8c636c",
+      "bundle": "bundles/mirefek__lean-tactic-programming-guide.tar.gz",
+      "bundle_bytes": 28672,
+      "lean_files": 4,
+      "sha256": "2107d0db96c7f640eb03ad72837bc84924ea01afbca9740db40358f16322e00e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:41:57Z"
+    },
+    "leanprover/verso-templates": {
+      "full_name": "leanprover/verso-templates",
+      "head_sha": "64ae35bc7bb8092f6d07905946012bbe163fd441",
+      "bundle": "bundles/leanprover__verso-templates.tar.gz",
+      "bundle_bytes": 21029,
+      "lean_files": 35,
+      "sha256": "f8d9b31f635b075f18ce2bd110faac4e99c590759b4d30ea5efc0252dadcba7e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:41:57Z"
+    },
+    "argumentcomputer/LSpec": {
+      "full_name": "argumentcomputer/LSpec",
+      "head_sha": "b12338b60c87cc2d2dfeeeaa16d859100ec038c8",
+      "bundle": "bundles/argumentcomputer__LSpec.tar.gz",
+      "bundle_bytes": 55207,
+      "lean_files": 18,
+      "sha256": "fb6a8018f570ef661c15528aec42e6fa865cec1a1cf06754c04ba847d83844f6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:41:57Z"
+    },
+    "T-Brick/lean-wasm": {
+      "full_name": "T-Brick/lean-wasm",
+      "head_sha": "c4606a39059256ae1281971cd24180f3e3abef80",
+      "bundle": "bundles/T-Brick__lean-wasm.tar.gz",
+      "bundle_bytes": 63471,
+      "lean_files": 44,
+      "sha256": "3f5b3da8e4cae207b7453773ba4c57f5dd97640c8f755f8bd1e3427c1715aa57",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:41:57Z"
+    },
+    "tydeu/lean4-alloy": {
+      "full_name": "tydeu/lean4-alloy",
+      "head_sha": "be37dab91e3b0d62c64d180fa29ed3d3c4d8bf8b",
+      "bundle": "bundles/tydeu__lean4-alloy.tar.gz",
+      "bundle_bytes": 52417,
+      "lean_files": 55,
+      "sha256": "b20f8cfeb87f5a034df03a6d6af27383405b175b215a1dcf34a95633c7ba54a3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:41:57Z"
+    },
+    "hanwenzhu/LeanArchitect": {
+      "full_name": "hanwenzhu/LeanArchitect",
+      "head_sha": "9ff18aabc1467ec0297bdaed59000cd603d6a96a",
+      "bundle": "bundles/hanwenzhu__LeanArchitect.tar.gz",
+      "bundle_bytes": 24817,
+      "lean_files": 15,
+      "sha256": "89f6ac4b4172490494173b1464da6dd2f41abced939e2add6b0fbd3070260804",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:41:57Z"
+    },
+    "dselsam/certigrad": {
+      "full_name": "dselsam/certigrad",
+      "head_sha": "c9a06e93f1ec58196d6d3b8563b29868d916727f",
+      "bundle": "bundles/dselsam__certigrad.tar.gz",
+      "bundle_bytes": 83362,
+      "lean_files": 41,
+      "sha256": "0abf7aa1cc8af86481a6cf9e16b1a1fe0485d476a977a9f03ff44cacf1e2e67b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:41:57Z"
     }
   }
 }
