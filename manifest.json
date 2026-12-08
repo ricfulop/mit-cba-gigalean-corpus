@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-08T00:47:14Z",
+  "updated_at_utc": "2026-12-08T00:47:23Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -2184,6 +2184,156 @@
       "sha256": "c22105064bfd3c16e3dedf9c0f89aecf215848f559943e03f814ffaec9efba06",
       "status": "updated",
       "updated_at_utc": "2026-12-08T00:47:14Z"
+    },
+    "AxiomMath/MMP": {
+      "full_name": "AxiomMath/MMP",
+      "head_sha": "53e5ba1a99cff54a19cae10b910942ef991710e2",
+      "bundle": "bundles/AxiomMath__MMP.tar.gz",
+      "bundle_bytes": 26889354,
+      "lean_files": 2269,
+      "sha256": "55104807c81660881b0b6099e90c2a366885d7db1cd8cf0719f11ba105f1e055",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:47:15Z"
+    },
+    "Verilean/sparkle": {
+      "full_name": "Verilean/sparkle",
+      "head_sha": "636ff38e80892745d608f2532952f358181fd53b",
+      "bundle": "bundles/Verilean__sparkle.tar.gz",
+      "bundle_bytes": 3029534,
+      "lean_files": 1377,
+      "sha256": "efec7fe2e9aee11569aa3be8a726aa541c38af100f77efd530e042183647bd04",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:47:16Z"
+    },
+    "Verilean/lean-tea": {
+      "full_name": "Verilean/lean-tea",
+      "head_sha": "fe0357337767c7cc61f5b77f8d6d9fa3db6353f9",
+      "bundle": "bundles/Verilean__lean-tea.tar.gz",
+      "bundle_bytes": 615739,
+      "lean_files": 206,
+      "sha256": "71cba0579b666e53b37d1d311dc0032c0e54fccd3099eea25d8972d3fd77a730",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:47:16Z"
+    },
+    "QudeLeap/Lean-QuantumAlg": {
+      "full_name": "QudeLeap/Lean-QuantumAlg",
+      "head_sha": "971dc8be8a153a116b6d7cd748f984d545861b00",
+      "bundle": "bundles/QudeLeap__Lean-QuantumAlg.tar.gz",
+      "bundle_bytes": 8933348,
+      "lean_files": 6307,
+      "sha256": "66689cc40323227e45c102556c1708de413551c3fcffed8de4bafbb89e65e06d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:47:16Z"
+    },
+    "jongwony/epistemic-protocols": {
+      "full_name": "jongwony/epistemic-protocols",
+      "head_sha": "9c7fb8c6a5950fd4125130683e74f678ccf97226",
+      "bundle": "bundles/jongwony__epistemic-protocols.tar.gz",
+      "bundle_bytes": 45391,
+      "lean_files": 31,
+      "sha256": "a1a2ad11a140d73f9216ea251c28eb73d986f7cb70ab740cf8109ecbed5a786b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:47:17Z"
+    },
+    "cmu-l3/llmlean": {
+      "full_name": "cmu-l3/llmlean",
+      "head_sha": "dd16b8c85eff4bb59f89741fb2d25893614f67ed",
+      "bundle": "bundles/cmu-l3__llmlean.tar.gz",
+      "bundle_bytes": 76112,
+      "lean_files": 66,
+      "sha256": "b9733d5e718c521b2257ec5a5f10f665bf1380fc668ab6cda5690749233478a6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:47:17Z"
+    },
+    "leanprover-community/lean4game": {
+      "full_name": "leanprover-community/lean4game",
+      "head_sha": "8bbd34e708c66138642a7f1b9a9817d12ea8b893",
+      "bundle": "bundles/leanprover-community__lean4game.tar.gz",
+      "bundle_bytes": 68150,
+      "lean_files": 64,
+      "sha256": "819d3ec8f5757ebd1c6f58ae19780570280f81ae94fb5202ac0c0c177a1347cb",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:47:18Z"
+    },
+    "verse-lab/veil": {
+      "full_name": "verse-lab/veil",
+      "head_sha": "b1128cc5e0df337443b268e3c78dd2aaabf2706e",
+      "bundle": "bundles/verse-lab__veil.tar.gz",
+      "bundle_bytes": 996293,
+      "lean_files": 509,
+      "sha256": "ad3ab5ceabf3ef288c7fa76837f528939bc8bf972d0ee2e9353126cc4436a66c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:47:19Z"
+    },
+    "LionSR/QICLean": {
+      "full_name": "LionSR/QICLean",
+      "head_sha": "04add4b436f1c746c9beb76b8f27e56871cb6da2",
+      "bundle": "bundles/LionSR__QICLean.tar.gz",
+      "bundle_bytes": 8216151,
+      "lean_files": 2466,
+      "sha256": "03e2a90929842d37a09e6a9183f26eda38f1755502215d8b1dfcbd24d2aef51a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:47:19Z"
+    },
+    "Verified-zkEVM/clean": {
+      "full_name": "Verified-zkEVM/clean",
+      "head_sha": "f8b5502aa4d96a9c06a0e8ae1261e869ecc3fb6f",
+      "bundle": "bundles/Verified-zkEVM__clean.tar.gz",
+      "bundle_bytes": 1097924,
+      "lean_files": 335,
+      "sha256": "43ad38ccaf8bdeb464b5565b854a323f8cecab99a3da9a3341dad8770a9e9a6c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:47:20Z"
+    },
+    "Paper-Proof/paperproof": {
+      "full_name": "Paper-Proof/paperproof",
+      "head_sha": "86dd2b804aec63768b6f2359f570c912abfdbf06",
+      "bundle": "bundles/Paper-Proof__paperproof.tar.gz",
+      "bundle_bytes": 34494,
+      "lean_files": 23,
+      "sha256": "62b602563a56ac27538e330ee2afcb3ec99fa48be7accecc88e533521c9472c9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:47:20Z"
+    },
+    "leanprover-community/mathematics_in_lean": {
+      "full_name": "leanprover-community/mathematics_in_lean",
+      "head_sha": "cff01285931648054c4fe6817baed0ccd45c0372",
+      "bundle": "bundles/leanprover-community__mathematics_in_lean.tar.gz",
+      "bundle_bytes": 68986,
+      "lean_files": 89,
+      "sha256": "16beb45fa09a7eebc50ead458176349fb503bb931c0ee9d192e53f8b624ba3ce",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:47:21Z"
+    },
+    "longfellow-zk/longfellow-zk": {
+      "full_name": "longfellow-zk/longfellow-zk",
+      "head_sha": "fde2947ad7d3b9a7ea603711da63739faf26ae21",
+      "bundle": "bundles/longfellow-zk__longfellow-zk.tar.gz",
+      "bundle_bytes": 2690420,
+      "lean_files": 1214,
+      "sha256": "f60bc39a9aa10703090c2b6fbe7059d90de5997b1f691b123079ff8a25ab71ee",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:47:22Z"
+    },
+    "lean-dojo/TorchLean": {
+      "full_name": "lean-dojo/TorchLean",
+      "head_sha": "71f513f8868bc2e9529fa13a4692b9992d27f0db",
+      "bundle": "bundles/lean-dojo__TorchLean.tar.gz",
+      "bundle_bytes": 5866834,
+      "lean_files": 1464,
+      "sha256": "207e61a3d3d13ee9c65202ba2148719165ff774a04c21b8ad71f6f9b34bc4469",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:47:23Z"
+    },
+    "QECLean/bb-distance-lean": {
+      "full_name": "QECLean/bb-distance-lean",
+      "head_sha": "a83cafad4d041427af4ddb54085493d3f9dd02d2",
+      "bundle": "bundles/QECLean__bb-distance-lean.tar.gz",
+      "bundle_bytes": 22638211,
+      "lean_files": 351,
+      "sha256": "a2ff5476814a35896df0d452647c497db9763c788934920234ecdbe640c7dd95",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:47:23Z"
     }
   }
 }
