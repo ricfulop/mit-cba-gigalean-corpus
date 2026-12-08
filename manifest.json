@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-08T00:46:59Z",
+  "updated_at_utc": "2026-12-08T00:47:03Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -439,13 +439,13 @@
     },
     "google-deepmind/formal-papers-2015": {
       "full_name": "google-deepmind/formal-papers-2015",
-      "head_sha": "86526e0c537b5df6b755a4ef734b7e76619cf309",
+      "head_sha": "f11405880cc937c0656bb73eeb2af13a0a11acce",
       "bundle": "bundles/google-deepmind__formal-papers-2015.tar.gz",
-      "bundle_bytes": 11351092,
-      "lean_files": 1107,
-      "sha256": "2ac1c723830999a0456d3fa5afd40cb8bc914c499942ac818c753db771b62ed1",
+      "bundle_bytes": 11436268,
+      "lean_files": 1110,
+      "sha256": "b6a4e607536496e1b2e81251c1f96f6d34b7a27cc195f83b4109c83b08b17bd5",
       "status": "updated",
-      "updated_at_utc": "2026-12-06T22:09:55Z"
+      "updated_at_utc": "2026-12-08T00:46:49Z"
     },
     "AlexKontorovich/PrimeNumberTheoremAnd": {
       "full_name": "AlexKontorovich/PrimeNumberTheoremAnd",
@@ -459,13 +459,13 @@
     },
     "google-deepmind/formal-papers-2016": {
       "full_name": "google-deepmind/formal-papers-2016",
-      "head_sha": "3d3df5b702825f17f4224e2964643138b20abd8e",
+      "head_sha": "86e212049a9d8af256d1cea962903ae415b52f66",
       "bundle": "bundles/google-deepmind__formal-papers-2016.tar.gz",
-      "bundle_bytes": 9371600,
-      "lean_files": 955,
-      "sha256": "04a0c53f16826396e6098f3bbdef0e16a7aecc936416f8537676f6bd31f4a375",
+      "bundle_bytes": 9488010,
+      "lean_files": 963,
+      "sha256": "1eed1d1dd01cd5524674797446859deb8191bee78a5d92957f671120e9ead68f",
       "status": "updated",
-      "updated_at_utc": "2026-12-06T22:09:56Z"
+      "updated_at_utc": "2026-12-08T00:46:49Z"
     },
     "alpha-squared-labs/Lean-Goldbach": {
       "full_name": "alpha-squared-labs/Lean-Goldbach",
@@ -1784,6 +1784,136 @@
       "sha256": "48e9dc4599ec8c44c4dc02c2440e4b2c38e271ca8c08d87566204b664dc54fe3",
       "status": "updated",
       "updated_at_utc": "2026-12-08T00:46:42Z"
+    },
+    "VerifiedQC/Lean-QEC": {
+      "full_name": "VerifiedQC/Lean-QEC",
+      "head_sha": "3ecc50283caaa257c9da3a000ab57c5401039e2e",
+      "bundle": "bundles/VerifiedQC__Lean-QEC.tar.gz",
+      "bundle_bytes": 171578,
+      "lean_files": 80,
+      "sha256": "7dab7d5c653e6838e497751398f72d7a81022b1128f59a89909ae878b5404fb9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:42Z"
+    },
+    "leanprover-community/iris-lean": {
+      "full_name": "leanprover-community/iris-lean",
+      "head_sha": "75ee3f3d592baa81922247313addbab4c7f49912",
+      "bundle": "bundles/leanprover-community__iris-lean.tar.gz",
+      "bundle_bytes": 892145,
+      "lean_files": 350,
+      "sha256": "96d8d4e9608286a8e8318cf7c3d7f713a8f9b600d69f723bf62c73324ba71e20",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:42Z"
+    },
+    "optsuite/optlib": {
+      "full_name": "optsuite/optlib",
+      "head_sha": "5da27c5f95aa6a8a45b8c14b968ade4c13ff18c3",
+      "bundle": "bundles/optsuite__optlib.tar.gz",
+      "bundle_bytes": 178952,
+      "lean_files": 43,
+      "sha256": "1d60e881a5ee4c284171214e9c5cf2189e60c58a1eaf861772a1a53538f4eb18",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:43Z"
+    },
+    "tinyobjloader/tinyobjloader": {
+      "full_name": "tinyobjloader/tinyobjloader",
+      "head_sha": "169783018c3761721de3e5c2fd68b4ea9b76d178",
+      "bundle": "bundles/tinyobjloader__tinyobjloader.tar.gz",
+      "bundle_bytes": 830561,
+      "lean_files": 346,
+      "sha256": "8fa4c3c37437a93a651af08ef38e3c42ee1b08fc56366fc4222f2d473d94ec2e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:43Z"
+    },
+    "Verilean/hesper": {
+      "full_name": "Verilean/hesper",
+      "head_sha": "38fba72000a0d39a0421c5911378df9d28f6aca9",
+      "bundle": "bundles/Verilean__hesper.tar.gz",
+      "bundle_bytes": 1199068,
+      "lean_files": 442,
+      "sha256": "f7141d44297fa8aaab76522bb809baaf93f1aac38c456c60bee08cc68b427254",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:43Z"
+    },
+    "emilyriehl/infinity-cosmos": {
+      "full_name": "emilyriehl/infinity-cosmos",
+      "head_sha": "d5b7e3ca91c8fe51cacbdf580d7e39ead4945ec6",
+      "bundle": "bundles/emilyriehl__infinity-cosmos.tar.gz",
+      "bundle_bytes": 51639,
+      "lean_files": 32,
+      "sha256": "cfbd4af1f4ffaf03ba58870e56b683a889473a690fd08512a334f3833f300639",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:43Z"
+    },
+    "dwrensha/compfiles": {
+      "full_name": "dwrensha/compfiles",
+      "head_sha": "22f11a38b05fa8ef4d0a0cef96e9fe4a7dd6cdf9",
+      "bundle": "bundles/dwrensha__compfiles.tar.gz",
+      "bundle_bytes": 1842234,
+      "lean_files": 569,
+      "sha256": "4c620506e9fc3d47ac2de09a397b4c190a0d97b2f6408d9b5292a5f0436a6832",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:44Z"
+    },
+    "AxiomMath/ClusterAlgebras": {
+      "full_name": "AxiomMath/ClusterAlgebras",
+      "head_sha": "c597eceb9b394614005208ea9c62fd4cfff7b589",
+      "bundle": "bundles/AxiomMath__ClusterAlgebras.tar.gz",
+      "bundle_bytes": 6985341,
+      "lean_files": 505,
+      "sha256": "2230549777202e22d07201d4c4c155a41812d0baae34f5ef9ec569eae1543001",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:45Z"
+    },
+    "openai/NavierStokesAndEuler": {
+      "full_name": "openai/NavierStokesAndEuler",
+      "head_sha": "f9e8bc5b38b6e212696e8a30e3e91517af887bbd",
+      "bundle": "bundles/openai__NavierStokesAndEuler.tar.gz",
+      "bundle_bytes": 6534776,
+      "lean_files": 2659,
+      "sha256": "6f17c3d5effa9215a6f5c6e3546729eca70b7fabecacc0ee93b6ef7e739a6d4f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:48Z"
+    },
+    "chasenorman/CanonicalLean": {
+      "full_name": "chasenorman/CanonicalLean",
+      "head_sha": "7f5dcd9e0c413d677607664e2b49f70a59a39d45",
+      "bundle": "bundles/chasenorman__CanonicalLean.tar.gz",
+      "bundle_bytes": 41905,
+      "lean_files": 27,
+      "sha256": "9a9a8e50e1f0b48af274165426e5433d6ba65f2d0d2d8c6721ea5d4b8bf43bda",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:48Z"
+    },
+    "ulfjack/ryu": {
+      "full_name": "ulfjack/ryu",
+      "head_sha": "4c0618b0e44f7ef027ebae05d2cc7812048f7c8f",
+      "bundle": "bundles/ulfjack__ryu.tar.gz",
+      "bundle_bytes": 11668,
+      "lean_files": 4,
+      "sha256": "2fb55494449691340f38b4c5a66fb082e2b8119fbabcda62195859594ad42c01",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:49Z"
+    },
+    "Timeroot/Lean-QuantumInfo": {
+      "full_name": "Timeroot/Lean-QuantumInfo",
+      "head_sha": "56e83a9288a3c616285038748e273b3c0e1a36bf",
+      "bundle": "bundles/Timeroot__Lean-QuantumInfo.tar.gz",
+      "bundle_bytes": 445855,
+      "lean_files": 94,
+      "sha256": "723f54157a5037dd8f3117a54c7f8a14a67a817ef6dda9f3598c4e1bad5b05be",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:49Z"
+    },
+    "kmill/lean4-raytracer": {
+      "full_name": "kmill/lean4-raytracer",
+      "head_sha": "205143b32c006199c914cf6f340004137aaaa72a",
+      "bundle": "bundles/kmill__lean4-raytracer.tar.gz",
+      "bundle_bytes": 9107,
+      "lean_files": 7,
+      "sha256": "adc4a7ef140535b29a840da13810d6cf35f0d09e72a1c1c1bf1f97aeecc088e7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:49Z"
     }
   }
 }
