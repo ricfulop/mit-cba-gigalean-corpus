@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-08T00:53:13Z",
+  "updated_at_utc": "2026-12-08T00:58:49Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -668,13 +668,13 @@
     },
     "leanprover-community/mathlib4": {
       "full_name": "leanprover-community/mathlib4",
-      "head_sha": "475d1b919b5edd716dfb8217c4495a632616e700",
+      "head_sha": "9f5e3ee2890d150b4b0cd169c90365256c03287b",
       "bundle": "bundles/leanprover-community__mathlib4.tar.gz",
-      "bundle_bytes": 24136173,
+      "bundle_bytes": 24137246,
       "lean_files": 9375,
-      "sha256": "2586a0464ed7626197ce7504d00dd9c1803db62ccecda860d1a0ad8fb81082f8",
+      "sha256": "d84c585f21eeb8a47bdd337fe52cad14c1f6fdfa223a2b9bea190aefb63de359",
       "status": "updated",
-      "updated_at_utc": "2026-12-07T18:36:19Z"
+      "updated_at_utc": "2026-12-08T00:55:01Z"
     },
     "cslib-community/cslib-frontier": {
       "full_name": "cslib-community/cslib-frontier",
@@ -698,33 +698,33 @@
     },
     "google-deepmind/formal-papers-2025": {
       "full_name": "google-deepmind/formal-papers-2025",
-      "head_sha": "9723d7c647bd42b3c8f451f3913d535195da94a2",
+      "head_sha": "6ef2753ce1aa0af97ab518e696ca3cd9f6a75421",
       "bundle": "bundles/google-deepmind__formal-papers-2025.tar.gz",
-      "bundle_bytes": 367080953,
-      "lean_files": 36817,
-      "sha256": "5e1a291057ebb1cfd90994f75aa974977166fd2ae1a83bc8032a2b9a0a9bb6f8",
+      "bundle_bytes": 371569000,
+      "lean_files": 37162,
+      "sha256": "4bc2562c610516165b4a7146401557a1c47907b5801c0dd74ae1809c3e36f23b",
       "status": "updated",
-      "updated_at_utc": "2026-12-06T22:16:19Z"
+      "updated_at_utc": "2026-12-08T00:54:47Z"
     },
     "google-deepmind/formal-papers": {
       "full_name": "google-deepmind/formal-papers",
-      "head_sha": "c28811be418dce558b225fd513bc3756df808472",
+      "head_sha": "e40841e338ca701766205118b02a9f4339ceef94",
       "bundle": "bundles/google-deepmind__formal-papers.tar.gz",
-      "bundle_bytes": 925889675,
+      "bundle_bytes": 925925262,
       "lean_files": 84024,
-      "sha256": "63a62c1532395b7c09587b38997237c629f757e61a6e1df75d164596632d9eff",
+      "sha256": "7300d0bef6329617e66051f3e20d4d12e859be3f0294d88954ce4aff14d3e653",
       "status": "updated",
-      "updated_at_utc": "2026-12-07T18:39:16Z"
+      "updated_at_utc": "2026-12-08T00:58:49Z"
     },
     "google-deepmind/formal-papers-2026": {
       "full_name": "google-deepmind/formal-papers-2026",
-      "head_sha": "8cd73ceae7ea5b64c09aafdc37ce69971b5175cc",
+      "head_sha": "74af66e0efa81b88015ad1a417c9749fe05e2636",
       "bundle": "bundles/google-deepmind__formal-papers-2026.tar.gz",
-      "bundle_bytes": 422271059,
-      "lean_files": 42092,
-      "sha256": "306f69a96cf848164a45ee19f89eee39c86622ee21a5b043d4fe0b3ab0c07f00",
+      "bundle_bytes": 424857823,
+      "lean_files": 42257,
+      "sha256": "0bf72b947ac996e08155e1c45e5ac26da1f299f627b51fdaac17c24c76a858c6",
       "status": "updated",
-      "updated_at_utc": "2026-12-06T22:17:27Z"
+      "updated_at_utc": "2026-12-08T00:54:34Z"
     },
     "ricfulop/mit-cba-gigalean-corpus": {
       "full_name": "ricfulop/mit-cba-gigalean-corpus",
@@ -2544,6 +2544,116 @@
       "sha256": "ff0f32a3a2b09edb276baba6f88699786743afe415122107792cb402f0c98d55",
       "status": "updated",
       "updated_at_utc": "2026-12-08T00:53:13Z"
+    },
+    "AxiomMath/Stacks": {
+      "full_name": "AxiomMath/Stacks",
+      "head_sha": "0fda22615cc667db43a1f335ab21abba659c976e",
+      "bundle": "bundles/AxiomMath__Stacks.tar.gz",
+      "bundle_bytes": 208372419,
+      "lean_files": 64216,
+      "sha256": "5fcbbe1409aadda768b471e1c4a137bc42f875acb503561a0206e9b3cf531503",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:54:39Z"
+    },
+    "leanprover/LNSym": {
+      "full_name": "leanprover/LNSym",
+      "head_sha": "9dbef107d4ffc5d1e9b0816c5b3f70d97c4de57e",
+      "bundle": "bundles/leanprover__LNSym.tar.gz",
+      "bundle_bytes": 389396,
+      "lean_files": 214,
+      "sha256": "d302cc798008e2ceb88c2e6435edc4fc49852662a2bea813a85706b7cef96278",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:54:41Z"
+    },
+    "leanprover/reference-manual": {
+      "full_name": "leanprover/reference-manual",
+      "head_sha": "97eb09365d9ec86e291ba596542ab4a58b6200f2",
+      "bundle": "bundles/leanprover__reference-manual.tar.gz",
+      "bundle_bytes": 1330257,
+      "lean_files": 283,
+      "sha256": "532abaea99d9a1dab1faac9967fc78d04f171a81d933636194f81023b17f83dd",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:54:49Z"
+    },
+    "LFDT-Nightstream/SuperNeo-deprecated": {
+      "full_name": "LFDT-Nightstream/SuperNeo-deprecated",
+      "head_sha": "96fddfbc260ae200ef2796ad1af672c6315b38c1",
+      "bundle": "bundles/LFDT-Nightstream__SuperNeo-deprecated.tar.gz",
+      "bundle_bytes": 2176417,
+      "lean_files": 1052,
+      "sha256": "7b3c1ca7b939657e32af2a8528bdb4ff8b2a56a86c12338c8900b4904e84f6b7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:55:09Z"
+    },
+    "emberian/dregg": {
+      "full_name": "emberian/dregg",
+      "head_sha": "83908efd5970337cf33cb9bbc33970d1c408fad0",
+      "bundle": "bundles/emberian__dregg.tar.gz",
+      "bundle_bytes": 33207091,
+      "lean_files": 3656,
+      "sha256": "ed48794de8359522ee6161a060a2357311f9665cd76eebade1f31abc08c47823",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:55:12Z"
+    },
+    "Pauli-Group/Hegemon": {
+      "full_name": "Pauli-Group/Hegemon",
+      "head_sha": "b3a9582e3288cf582b8a65a9a67d2609dfe6b6ba",
+      "bundle": "bundles/Pauli-Group__Hegemon.tar.gz",
+      "bundle_bytes": 10126822,
+      "lean_files": 4027,
+      "sha256": "cb6ae8079027a044f171d191bd0768df6b55b7d2f54c16df6ba1391a7751e45c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:55:31Z"
+    },
+    "TensorLean/TensorLean.proof": {
+      "full_name": "TensorLean/TensorLean.proof",
+      "head_sha": "948dc9e985b96bd908e6a716c627393b2a728504",
+      "bundle": "bundles/TensorLean__TensorLean.proof.tar.gz",
+      "bundle_bytes": 514223313,
+      "lean_files": 6349,
+      "sha256": "59eae497cdcfc16bcc1f74cbfcb6b6f2c8925515c0dced517ca306c581c1f37a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:55:45Z"
+    },
+    "leanprover-community/riemann-hypothesis": {
+      "full_name": "leanprover-community/riemann-hypothesis",
+      "head_sha": "ff0f2329855ef3f551981eaaf53c86d79e44be10",
+      "bundle": "bundles/leanprover-community__riemann-hypothesis.tar.gz",
+      "bundle_bytes": 8211712,
+      "lean_files": 816,
+      "sha256": "6a2a64e7382680b847eb110c7159cb9746eadca87bda2768838cb9adac366872",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:55:50Z"
+    },
+    "LeanPool/lean-pool": {
+      "full_name": "LeanPool/lean-pool",
+      "head_sha": "31d0a61798db2e960caa174c04ab7ba440a7962d",
+      "bundle": "bundles/LeanPool__lean-pool.tar.gz",
+      "bundle_bytes": 241030537,
+      "lean_files": 75695,
+      "sha256": "1993dab5ee667d0ef5c9edb47a2ab71c9ae8697bb4631c26bf483382bc2ae7ee",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:56:07Z"
+    },
+    "openai/math": {
+      "full_name": "openai/math",
+      "head_sha": "231fff3d84657fd4e36282e32c099d048bbe6b68",
+      "bundle": "bundles/openai__math.tar.gz",
+      "bundle_bytes": 361557604,
+      "lean_files": 191855,
+      "sha256": "66ee4cb64485f9c067cdf8bc67566a8821169eabd3351050d51d2d0b5a03381f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:57:06Z"
+    },
+    "leanprover/lean4": {
+      "full_name": "leanprover/lean4",
+      "head_sha": "08bd312e068eb242a26dc592890bca021fd4b9e1",
+      "bundle": "bundles/leanprover__lean4.tar.gz",
+      "bundle_bytes": 10459568,
+      "lean_files": 8546,
+      "sha256": "f35d6feef70a786813cd25d5b7fa71996b20489c053054d0a7040171aa66f043",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:57:24Z"
     }
   }
 }
