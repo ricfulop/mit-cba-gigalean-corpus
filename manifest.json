@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-08T01:02:11Z",
+  "updated_at_utc": "2026-12-08T06:41:56Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -2674,6 +2674,156 @@
       "sha256": "c0fd71a362ad85daa78dac75e16551060dbc7a4b4bf56593abf98c64547d55fb",
       "status": "updated",
       "updated_at_utc": "2026-12-08T01:02:11Z"
+    },
+    "FibonacciAi/pnp-lean": {
+      "full_name": "FibonacciAi/pnp-lean",
+      "head_sha": "b75efe5e6115ed09064ddc7d46923b491370e2f6",
+      "bundle": "bundles/FibonacciAi__pnp-lean.tar.gz",
+      "bundle_bytes": 17487,
+      "lean_files": 12,
+      "sha256": "e20ff838d280c92a3e631bcc6d6ab4127c57f30ca34ba7f6858910de5227aa42",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:41:54Z"
+    },
+    "rkirov/category-theory-in-context-lean": {
+      "full_name": "rkirov/category-theory-in-context-lean",
+      "head_sha": "cae97fae75665bb93d36ff763c9243346806d12a",
+      "bundle": "bundles/rkirov__category-theory-in-context-lean.tar.gz",
+      "bundle_bytes": 11186,
+      "lean_files": 6,
+      "sha256": "e3beef9392e5ed4eaa2697ae29f6f51a9ee3c4698066a301c7cbcc03bddb5100",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:41:54Z"
+    },
+    "sdiehl/kitty-cats": {
+      "full_name": "sdiehl/kitty-cats",
+      "head_sha": "81d93fa60002e115c6866d93e96490739237c524",
+      "bundle": "bundles/sdiehl__kitty-cats.tar.gz",
+      "bundle_bytes": 9646,
+      "lean_files": 17,
+      "sha256": "eaaf4d32923fa0252e03137bd5963db72e5d5e1024ee55abd972ba402396c8d8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:41:54Z"
+    },
+    "hirosassa/lean-verify": {
+      "full_name": "hirosassa/lean-verify",
+      "head_sha": "36f077613b91593a5558240e5afe455f36459f9d",
+      "bundle": "bundles/hirosassa__lean-verify.tar.gz",
+      "bundle_bytes": 2978,
+      "lean_files": 2,
+      "sha256": "8562b1966e928f4f1b7db38ab6197ec97ddac40e097edc60ec86395549b8f163",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:41:55Z"
+    },
+    "dwrensha/lean4-maze": {
+      "full_name": "dwrensha/lean4-maze",
+      "head_sha": "fb7e61cb1a224ead7eac95de1511620861cd44fe",
+      "bundle": "bundles/dwrensha__lean4-maze.tar.gz",
+      "bundle_bytes": 8691,
+      "lean_files": 2,
+      "sha256": "c73343db41136038fa5eb75aa4e513108b30152678b09528e3b2f853c7504a16",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:41:55Z"
+    },
+    "model-checking/rust-lean-models": {
+      "full_name": "model-checking/rust-lean-models",
+      "head_sha": "ce44f0266495ef4758b6528cb5d979b9b20ce23f",
+      "bundle": "bundles/model-checking__rust-lean-models.tar.gz",
+      "bundle_bytes": 56846,
+      "lean_files": 7,
+      "sha256": "f31370750b15a7ff11c4aa0ef044cc22d0e73a715e98fd432f12fa8eabd634c3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:41:55Z"
+    },
+    "haruhisa-enomoto/mathlib4-all-tactics": {
+      "full_name": "haruhisa-enomoto/mathlib4-all-tactics",
+      "head_sha": "1343083658c1488b9afc7a1dbe1b3d69681b85f7",
+      "bundle": "bundles/haruhisa-enomoto__mathlib4-all-tactics.tar.gz",
+      "bundle_bytes": 4908,
+      "lean_files": 2,
+      "sha256": "49eeb99422fb5141da065829299e624f143f6a3a40132cda43cdebd0307abbcc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:41:55Z"
+    },
+    "dwrensha/Chess.lean": {
+      "full_name": "dwrensha/Chess.lean",
+      "head_sha": "4f0c2887128b6c669509df8647fd8c98012e28af",
+      "bundle": "bundles/dwrensha__Chess.lean.tar.gz",
+      "bundle_bytes": 18817,
+      "lean_files": 12,
+      "sha256": "acbbefb0c7bc9c39d6c75197013069367fdfb7ec19931758d97a5687865e1418",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:41:55Z"
+    },
+    "kmill/LeanTeX": {
+      "full_name": "kmill/LeanTeX",
+      "head_sha": "d66db4582b6cb4d9fa0b6309168103a248a5fd46",
+      "bundle": "bundles/kmill__LeanTeX.tar.gz",
+      "bundle_bytes": 22401,
+      "lean_files": 14,
+      "sha256": "f193d2eb0650589aee9796c04bc0f3015f26d5e74d6623c52b5cc313331b1541",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:41:55Z"
+    },
+    "dwrensha/tryAtEachStep": {
+      "full_name": "dwrensha/tryAtEachStep",
+      "head_sha": "8f80e6101b208f66806c7e5bfbfd9996eb23ae63",
+      "bundle": "bundles/dwrensha__tryAtEachStep.tar.gz",
+      "bundle_bytes": 14931,
+      "lean_files": 5,
+      "sha256": "5df15060a56787090be818a341d16153f8423789a8623d593467df980c71a21d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:41:55Z"
+    },
+    "math-inc/FrontierMathOpen-Hypergraphs": {
+      "full_name": "math-inc/FrontierMathOpen-Hypergraphs",
+      "head_sha": "0f5a301e61492e0751a9ed8a04dc946f706941a5",
+      "bundle": "bundles/math-inc__FrontierMathOpen-Hypergraphs.tar.gz",
+      "bundle_bytes": 58930,
+      "lean_files": 5,
+      "sha256": "79f5cbb23af17b6c7596b021ade74c71a444d49a515a958de608573449ec3c76",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:41:55Z"
+    },
+    "algebraic-dev/http": {
+      "full_name": "algebraic-dev/http",
+      "head_sha": "49de3c39d2161cafeb90266fc9f7cd9e132c7278",
+      "bundle": "bundles/algebraic-dev__http.tar.gz",
+      "bundle_bytes": 34981,
+      "lean_files": 78,
+      "sha256": "27d3d14a0b2c0a565b47fa4d02cf6bb5475c1fc66466e7b88c7a47b9b97de46b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:41:55Z"
+    },
+    "leanprover/hex": {
+      "full_name": "leanprover/hex",
+      "head_sha": "7750a15d0c076fce443ffc84f855a7ecaca0aff7",
+      "bundle": "bundles/leanprover__hex.tar.gz",
+      "bundle_bytes": 7806,
+      "lean_files": 1,
+      "sha256": "a277c5cca96bc808d91e5a5e4c383c8eeecb3303ad7e7fe86fe6aaa2e26aaa2e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:41:55Z"
+    },
+    "riccardobrasca/flt3": {
+      "full_name": "riccardobrasca/flt3",
+      "head_sha": "e7f8239dc11ee1734bdc597131d76fb780bcf3ba",
+      "bundle": "bundles/riccardobrasca__flt3.tar.gz",
+      "bundle_bytes": 13463,
+      "lean_files": 4,
+      "sha256": "8d20730b83f4e55c2f77c37bc3608d8b0f535815bd7fe2aabf4212c9c0a910e9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:41:55Z"
+    },
+    "leanprover/SHerLOC": {
+      "full_name": "leanprover/SHerLOC",
+      "head_sha": "1d5ed5e91a4357f5e3718ff1edf02a9ee5fd4ce8",
+      "bundle": "bundles/leanprover__SHerLOC.tar.gz",
+      "bundle_bytes": 20064,
+      "lean_files": 19,
+      "sha256": "188fce0ad91e2964f4d40de81d838ada4636b246ce713542a035f56249e2b23f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:41:56Z"
     }
   }
 }
