@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-08T00:46:42Z",
+  "updated_at_utc": "2026-12-08T00:46:47Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -1254,6 +1254,156 @@
       "sha256": "babf9b01aa7ef55c165d92a4a7a9ac03ba6e366f8ec5896f307ac4cba532ffc6",
       "status": "updated",
       "updated_at_utc": "2026-12-08T00:46:27Z"
+    },
+    "AxiomMath/Putnam2025": {
+      "full_name": "AxiomMath/Putnam2025",
+      "head_sha": "2653cded72f5112acdc935b4f674711a780af95d",
+      "bundle": "bundles/AxiomMath__Putnam2025.tar.gz",
+      "bundle_bytes": 110022,
+      "lean_files": 26,
+      "sha256": "ac40e818edb9385f3508d056de006900f5d2da4a1973abbd0952905930e50322",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:27Z"
+    },
+    "ShirleyLIYuxin/Lean4PHYS": {
+      "full_name": "ShirleyLIYuxin/Lean4PHYS",
+      "head_sha": "cae90192085dda428a47af46766f7c738d9624f2",
+      "bundle": "bundles/ShirleyLIYuxin__Lean4PHYS.tar.gz",
+      "bundle_bytes": 36872,
+      "lean_files": 30,
+      "sha256": "a2ec17c1c05947372cda337043287eec67c126d6afd515397a3120b1e449a987",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:27Z"
+    },
+    "leanprover-community/import-graph": {
+      "full_name": "leanprover-community/import-graph",
+      "head_sha": "8ed31b1765ebc5b43f2076e6c166c578db04cc12",
+      "bundle": "bundles/leanprover-community__import-graph.tar.gz",
+      "bundle_bytes": 120870,
+      "lean_files": 117,
+      "sha256": "91e7a46427c8cba5ec687bb1636ed3ba74a3d156112ce70e40fdbcc94bae75a0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:27Z"
+    },
+    "Verilean/xeus-lean": {
+      "full_name": "Verilean/xeus-lean",
+      "head_sha": "3206fadace3960ed5b566cf17492acf959c136d3",
+      "bundle": "bundles/Verilean__xeus-lean.tar.gz",
+      "bundle_bytes": 115736,
+      "lean_files": 33,
+      "sha256": "43a99a4bbce8bf1d758c0c96f24886d16c90ea078f827979d80fe72f293a10b1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:27Z"
+    },
+    "BoltonBailey/formal-snarks-project": {
+      "full_name": "BoltonBailey/formal-snarks-project",
+      "head_sha": "4661ae3bc28443eceb5929cc91f7afa587e2c2d4",
+      "bundle": "bundles/BoltonBailey__formal-snarks-project.tar.gz",
+      "bundle_bytes": 123724,
+      "lean_files": 60,
+      "sha256": "af8da1dd6a7bd7cc044fb4c825491962dec14c156c86712825a55d156a036f68",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:27Z"
+    },
+    "verse-lab/loom": {
+      "full_name": "verse-lab/loom",
+      "head_sha": "78928abc9054b31d0bea85985496490baae95244",
+      "bundle": "bundles/verse-lab__loom.tar.gz",
+      "bundle_bytes": 97853,
+      "lean_files": 38,
+      "sha256": "a1877cbaeca574aad7345c70e276c3a5fd939b389884a7495fe1f8fc06ccce25",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:27Z"
+    },
+    "QECLean/mitten-distance-lean": {
+      "full_name": "QECLean/mitten-distance-lean",
+      "head_sha": "affa3623756970e0d8f2828e6e2d36bc8c49fa42",
+      "bundle": "bundles/QECLean__mitten-distance-lean.tar.gz",
+      "bundle_bytes": 831413,
+      "lean_files": 66,
+      "sha256": "6ca24c1cc503589290a2daef1cbd7f5e98a4297151044b7e039eaac3215e9e1f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:28Z"
+    },
+    "AxiomMath/ZetaZerosV2": {
+      "full_name": "AxiomMath/ZetaZerosV2",
+      "head_sha": "1d7edeb4e67096f9da1b37cd4b763e8b73886655",
+      "bundle": "bundles/AxiomMath__ZetaZerosV2.tar.gz",
+      "bundle_bytes": 324318,
+      "lean_files": 96,
+      "sha256": "60cc4f3e6f8887be3e4456ac09089ef914c00484d35c58ad92740f2f62f30bb9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:28Z"
+    },
+    "AxiomMath/PrimeGapsLib": {
+      "full_name": "AxiomMath/PrimeGapsLib",
+      "head_sha": "1faa7b14e82ddebc2772dfb9153922f01b106477",
+      "bundle": "bundles/AxiomMath__PrimeGapsLib.tar.gz",
+      "bundle_bytes": 879949,
+      "lean_files": 420,
+      "sha256": "0ed84378614dec4e37dab80004a627d9933a4e38210ec46951d4f33c0308ecb2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:28Z"
+    },
+    "leanprover/doc-gen4": {
+      "full_name": "leanprover/doc-gen4",
+      "head_sha": "3a97c5d2f472b627f6a28da2ff4aff6ad7949331",
+      "bundle": "bundles/leanprover__doc-gen4.tar.gz",
+      "bundle_bytes": 81194,
+      "lean_files": 50,
+      "sha256": "5f22666e529657ace608f69151799c76f11b27a1c1299722ab48e6e6be28679e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:28Z"
+    },
+    "lean-dojo/LeanCopilot": {
+      "full_name": "lean-dojo/LeanCopilot",
+      "head_sha": "ee9eb62cf3357d0991ce942f718ce0dafc75dc73",
+      "bundle": "bundles/lean-dojo__LeanCopilot.tar.gz",
+      "bundle_bytes": 24590,
+      "lean_files": 25,
+      "sha256": "7d7c94b2bb32166abc6eea58aa351a137d0f8d9c015c119941c75b2dc657f7de",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:28Z"
+    },
+    "leanprover/SampCert": {
+      "full_name": "leanprover/SampCert",
+      "head_sha": "a2c53bb5ff790e729e252958060699b7eff898b9",
+      "bundle": "bundles/leanprover__SampCert.tar.gz",
+      "bundle_bytes": 138469,
+      "lean_files": 108,
+      "sha256": "f3c6864afbe7ee2b1ee0f0ed16bcd2a12044d4c80f26bc2a60d785c9db9b09ea",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:28Z"
+    },
+    "digama0/lean4lean": {
+      "full_name": "digama0/lean4lean",
+      "head_sha": "23fd0341e823a332ce5df21a1897c8afcbf34471",
+      "bundle": "bundles/digama0__lean4lean.tar.gz",
+      "bundle_bytes": 585738,
+      "lean_files": 113,
+      "sha256": "3ca90affe230b5c0042f1a476d918a9524e078b6eda83509c2a68630b19cb357",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:28Z"
+    },
+    "avigad/mathematics_in_lean_source": {
+      "full_name": "avigad/mathematics_in_lean_source",
+      "head_sha": "645b5a4d754e3c68a54fc2a7ea0c5327c6bf1939",
+      "bundle": "bundles/avigad__mathematics_in_lean_source.tar.gz",
+      "bundle_bytes": 196779,
+      "lean_files": 45,
+      "sha256": "369277733889d398e30dbc83d69c482bb0c2a355a72a9bd980bad5c404a23214",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:29Z"
+    },
+    "wellecks/llmstep": {
+      "full_name": "wellecks/llmstep",
+      "head_sha": "88f4107d14f1ff94762ef7ff528654b44a322973",
+      "bundle": "bundles/wellecks__llmstep.tar.gz",
+      "bundle_bytes": 7110,
+      "lean_files": 4,
+      "sha256": "f0fe919f6d26b27534f4eef8d723c4df8bcab0ad625d406120b26237fd7f88bc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:29Z"
     }
   }
 }
