@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-08T00:47:08Z",
+  "updated_at_utc": "2026-12-08T00:47:14Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -548,13 +548,13 @@
     },
     "google-deepmind/formal-papers-2018": {
       "full_name": "google-deepmind/formal-papers-2018",
-      "head_sha": "f049b067bc61c28892c6aa83ca78c45e88ed4389",
+      "head_sha": "e4ec360a2cca9849acaff18b6211ed818dce6e45",
       "bundle": "bundles/google-deepmind__formal-papers-2018.tar.gz",
-      "bundle_bytes": 17953474,
-      "lean_files": 1790,
-      "sha256": "d3ac64f3713d43a4ee045b5ac468f11d1d54179bd742c437a3cda5bca7caa4e3",
+      "bundle_bytes": 18040043,
+      "lean_files": 1794,
+      "sha256": "fb7c663b8607c445ba49114773433e6c6df8bc285188d6abb12d61d148030c52",
       "status": "updated",
-      "updated_at_utc": "2026-12-06T22:10:04Z"
+      "updated_at_utc": "2026-12-08T00:47:01Z"
     },
     "leanprover-community/batteries": {
       "full_name": "leanprover-community/batteries",
@@ -578,13 +578,13 @@
     },
     "google-deepmind/formal-papers-2019": {
       "full_name": "google-deepmind/formal-papers-2019",
-      "head_sha": "9274a67ceb38922703dd3db367e7e84302c83026",
+      "head_sha": "3345dc9d42e49acc6b62889c2b99f7de6d555683",
       "bundle": "bundles/google-deepmind__formal-papers-2019.tar.gz",
-      "bundle_bytes": 26540943,
-      "lean_files": 2579,
-      "sha256": "d4df59366930f162e227bcc253fbf30ca737bcffd52644599572bd8bdb50dba7",
+      "bundle_bytes": 26610354,
+      "lean_files": 2581,
+      "sha256": "0122ade2dd85b3d2b87bd6ba7b7c4441f67638832e99f10e7a48961f2341fd1b",
       "status": "updated",
-      "updated_at_utc": "2026-12-06T22:10:11Z"
+      "updated_at_utc": "2026-12-08T00:47:07Z"
     },
     "google-deepmind/formal-papers-2020": {
       "full_name": "google-deepmind/formal-papers-2020",
@@ -2054,6 +2054,136 @@
       "sha256": "7147e109dcd43276f4e91a00c8821da455e664e1498f319f768373bb324b6717",
       "status": "updated",
       "updated_at_utc": "2026-12-08T00:46:59Z"
+    },
+    "leanprover/verso": {
+      "full_name": "leanprover/verso",
+      "head_sha": "b9736f9980458b626c6619603ed310d4160de114",
+      "bundle": "bundles/leanprover__verso.tar.gz",
+      "bundle_bytes": 776804,
+      "lean_files": 491,
+      "sha256": "b1fc5ee669fdd7f7bbd28d1e455b09217a04582c7e167d331dc46e509ed7f256",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:47:00Z"
+    },
+    "google-deepmind/cryptids": {
+      "full_name": "google-deepmind/cryptids",
+      "head_sha": "272ee417001e81d245a497d6b3ceb1e8ecd0a380",
+      "bundle": "bundles/google-deepmind__cryptids.tar.gz",
+      "bundle_bytes": 15191268,
+      "lean_files": 1347,
+      "sha256": "91bad8fb180ebe13d6b8f12190ad9442c653d6bfdfc4bb6a989413fcd8875638",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:47:02Z"
+    },
+    "AxiomMath/erh-totally-real": {
+      "full_name": "AxiomMath/erh-totally-real",
+      "head_sha": "c578e9b1b80b7d649bde82eb8f0ff02d176ae301",
+      "bundle": "bundles/AxiomMath__erh-totally-real.tar.gz",
+      "bundle_bytes": 19348082,
+      "lean_files": 2613,
+      "sha256": "9e2c84751f9b62446652e2a187347983dfc14a0d43d6469b98c495415e584db3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:47:04Z"
+    },
+    "rhovision-org/quantum-logical-framework": {
+      "full_name": "rhovision-org/quantum-logical-framework",
+      "head_sha": "a95334f1a13674f9cf89134146a95dfdfd47833e",
+      "bundle": "bundles/rhovision-org__quantum-logical-framework.tar.gz",
+      "bundle_bytes": 1347363,
+      "lean_files": 410,
+      "sha256": "2f1cb9c6d103948a574919be5d031bb9f9bc88b22c3ad477b664ede25147763d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:47:06Z"
+    },
+    "isitsolved/lean-receipts": {
+      "full_name": "isitsolved/lean-receipts",
+      "head_sha": "33588d7472d34dfedffc517d4fd8343255ac314f",
+      "bundle": "bundles/isitsolved__lean-receipts.tar.gz",
+      "bundle_bytes": 16336059,
+      "lean_files": 10150,
+      "sha256": "fe847b3f6b1caae6bba15820d5bf2ec89f560b74b1aa76a9d96b31ef8c197088",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:47:06Z"
+    },
+    "konne88/functorio": {
+      "full_name": "konne88/functorio",
+      "head_sha": "d4d09d0c7ee9d76eedf852b322022a979ec7063f",
+      "bundle": "bundles/konne88__functorio.tar.gz",
+      "bundle_bytes": 71691,
+      "lean_files": 33,
+      "sha256": "5c58c33ad738df0da7dd633bf5cb9ad7fcdeabe453d6be08dcf2709214a285d9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:47:07Z"
+    },
+    "physical-superintelligence/oqp-batch-2026": {
+      "full_name": "physical-superintelligence/oqp-batch-2026",
+      "head_sha": "e5dd29ca987a15c883f3a19a97372acf155b617c",
+      "bundle": "bundles/physical-superintelligence__oqp-batch-2026.tar.gz",
+      "bundle_bytes": 13582867,
+      "lean_files": 5230,
+      "sha256": "73244f8ed4e136d8ece7ae41a054e260dedb25d9e67771034d98e0f17a617fc7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:47:11Z"
+    },
+    "anthropics/formal-math": {
+      "full_name": "anthropics/formal-math",
+      "head_sha": "6bb031d7ecd6f25331359cd20e5d4333f389da9b",
+      "bundle": "bundles/anthropics__formal-math.tar.gz",
+      "bundle_bytes": 19344236,
+      "lean_files": 6480,
+      "sha256": "afd973e69150365c8df1e70f578e48f5a355e564d0d2c3d8fb1d0384465c04a3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:47:12Z"
+    },
+    "plclub/sf-in-lean": {
+      "full_name": "plclub/sf-in-lean",
+      "head_sha": "712dd01e1b4b4ff8956368ce9a995c2d4b892055",
+      "bundle": "bundles/plclub__sf-in-lean.tar.gz",
+      "bundle_bytes": 710334,
+      "lean_files": 90,
+      "sha256": "df60edc55fe3883fe38313512cc87f8fa83e492cfd4ec3980b843e8fcc9bfbfe",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:47:12Z"
+    },
+    "google-deepmind/formal-quantum-computation": {
+      "full_name": "google-deepmind/formal-quantum-computation",
+      "head_sha": "489edc7039aa4cdded53724b39ea90e33d2c88b4",
+      "bundle": "bundles/google-deepmind__formal-quantum-computation.tar.gz",
+      "bundle_bytes": 194382,
+      "lean_files": 67,
+      "sha256": "88fb3da8f6737064dca37545cd3ee7bbf3f7819f2a06129f796706e2907f69aa",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:47:12Z"
+    },
+    "ufmg-smite/lean-smt": {
+      "full_name": "ufmg-smite/lean-smt",
+      "head_sha": "253c9233ae636fb2665b44f05f72909019eb8f7d",
+      "bundle": "bundles/ufmg-smite__lean-smt.tar.gz",
+      "bundle_bytes": 244182,
+      "lean_files": 287,
+      "sha256": "c49214c774e79d8bee0384352a9d65601ecfa52148c9d796ff602a45f1d01b31",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:47:13Z"
+    },
+    "Clap-lang/clap-lean": {
+      "full_name": "Clap-lang/clap-lean",
+      "head_sha": "c1a92e7877bb037d1e3cce802dc5c84007bbcc35",
+      "bundle": "bundles/Clap-lang__clap-lean.tar.gz",
+      "bundle_bytes": 1009231,
+      "lean_files": 52,
+      "sha256": "e5793066283bb37e1412da10430a4309cf13921c4bddd5cc301f0d78b9fb7611",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:47:13Z"
+    },
+    "Verilean/lean-tea-chuhan": {
+      "full_name": "Verilean/lean-tea-chuhan",
+      "head_sha": "f25e142230541ac619da90025e268005f41387bb",
+      "bundle": "bundles/Verilean__lean-tea-chuhan.tar.gz",
+      "bundle_bytes": 22914,
+      "lean_files": 4,
+      "sha256": "c22105064bfd3c16e3dedf9c0f89aecf215848f559943e03f814ffaec9efba06",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:47:14Z"
     }
   }
 }
