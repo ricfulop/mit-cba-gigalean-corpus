@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-08T00:46:25Z",
+  "updated_at_utc": "2026-12-08T00:46:32Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -222,13 +222,13 @@
     },
     "google-deepmind/formal-papers-1940s": {
       "full_name": "google-deepmind/formal-papers-1940s",
-      "head_sha": "6a915694333b15777301311d60ef9cdfc3259baf",
+      "head_sha": "4c629031561efb545b5668ba5663f1da27b030e1",
       "bundle": "bundles/google-deepmind__formal-papers-1940s.tar.gz",
-      "bundle_bytes": 85892,
+      "bundle_bytes": 85896,
       "lean_files": 5,
-      "sha256": "d23645d7e04427d5ee6033c3cfdbea1479c9036118fa4852489da5b51bbe3f20",
+      "sha256": "0a6b02be9e8350b14850823ee748573ebc2aad8a27b54d3ad2614bd27958ce0f",
       "status": "updated",
-      "updated_at_utc": "2026-12-06T22:09:43Z"
+      "updated_at_utc": "2026-12-08T00:46:23Z"
     },
     "BruceLoveLee000/erdos-lean-proofs": {
       "full_name": "BruceLoveLee000/erdos-lean-proofs",
@@ -242,13 +242,13 @@
     },
     "google-deepmind/formal-papers-2002": {
       "full_name": "google-deepmind/formal-papers-2002",
-      "head_sha": "d094cce4294edbe082ba961c4bfffc83d34253d4",
+      "head_sha": "330f9da335c602aa8d405329218a32297d659bfd",
       "bundle": "bundles/google-deepmind__formal-papers-2002.tar.gz",
-      "bundle_bytes": 96434,
+      "bundle_bytes": 96432,
       "lean_files": 9,
-      "sha256": "4c6e9268b17c4c05ab61afb956d422a62e9e9f4a4ca5944bbe951bb5c38b4e79",
+      "sha256": "e8cfa267aa1c72836dfc02c96f8d7ecd0ff902488d34d02b11bf8147809a91be",
       "status": "updated",
-      "updated_at_utc": "2026-12-06T22:09:44Z"
+      "updated_at_utc": "2026-12-08T00:46:23Z"
     },
     "Goedel-LM/Goedel-Prover": {
       "full_name": "Goedel-LM/Goedel-Prover",
@@ -271,13 +271,13 @@
     },
     "google-deepmind/formal-papers-2000": {
       "full_name": "google-deepmind/formal-papers-2000",
-      "head_sha": "73e6f75e0a15d451610945b21d6dfc7932efaa57",
+      "head_sha": "bf31da00073de38df39bb57ef7503d84e13124cd",
       "bundle": "bundles/google-deepmind__formal-papers-2000.tar.gz",
-      "bundle_bytes": 121390,
+      "bundle_bytes": 121388,
       "lean_files": 11,
-      "sha256": "70e71c743c6b478bad1149e86ee6826d449aea9184343536eb0affef30781640",
+      "sha256": "7d89ea0f679a5a2fabb9aa12e91fc85aface44463c767ebb0df77e62d3ddce03",
       "status": "updated",
-      "updated_at_utc": "2026-12-06T22:09:44Z"
+      "updated_at_utc": "2026-12-08T00:46:24Z"
     },
     "google-deepmind/formal-papers-2001": {
       "full_name": "google-deepmind/formal-papers-2001",
@@ -854,6 +854,126 @@
       "sha256": "c6dac6888381c1c2b0c2cba16f841db3cc0fa2a657d72d387e258122b5ada843",
       "status": "updated",
       "updated_at_utc": "2026-12-08T00:46:23Z"
+    },
+    "leanprover-community/LeanSearchClient": {
+      "full_name": "leanprover-community/LeanSearchClient",
+      "head_sha": "ea7f49dfb79d83c4be55752d361cac9a90586fb4",
+      "bundle": "bundles/leanprover-community__LeanSearchClient.tar.gz",
+      "bundle_bytes": 12856,
+      "lean_files": 8,
+      "sha256": "20c7fe2eb0286f95329f103a618dd476d8387fc614b02541aeef874f6deea22a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:23Z"
+    },
+    "AxiomMath/dead-ends": {
+      "full_name": "AxiomMath/dead-ends",
+      "head_sha": "80fc9124841a1f37a167d227d00780479d04f701",
+      "bundle": "bundles/AxiomMath__dead-ends.tar.gz",
+      "bundle_bytes": 44621,
+      "lean_files": 2,
+      "sha256": "10b2726bfa3914e46dbfc006089ec5cde0c3b8178561fe047735306fdbbbc363",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:23Z"
+    },
+    "AxiomMath/lattice-triangle": {
+      "full_name": "AxiomMath/lattice-triangle",
+      "head_sha": "102f7c7e511c65080ae26639c04af2d4c2571b4c",
+      "bundle": "bundles/AxiomMath__lattice-triangle.tar.gz",
+      "bundle_bytes": 78048,
+      "lean_files": 2,
+      "sha256": "d0ffe8d09c1d316301e3715b411fcb2e2cf2ca9eacbe728c3b8cb4eac544a540",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:23Z"
+    },
+    "AxiomMath/partial-regularity": {
+      "full_name": "AxiomMath/partial-regularity",
+      "head_sha": "90e9fef30ec4deaab84034917424b011f4341ec7",
+      "bundle": "bundles/AxiomMath__partial-regularity.tar.gz",
+      "bundle_bytes": 46896,
+      "lean_files": 4,
+      "sha256": "3981ca1c6f0d1210273852712de3ba78fe160d8c6acf934848629851283da4a3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:23Z"
+    },
+    "AxiomMath/IMO2026": {
+      "full_name": "AxiomMath/IMO2026",
+      "head_sha": "c5a6a089d06d3619afe7ff45c5ccab9e2a30d5d2",
+      "bundle": "bundles/AxiomMath__IMO2026.tar.gz",
+      "bundle_bytes": 95478,
+      "lean_files": 13,
+      "sha256": "1cd8ff235447e98e3876fbba2183ccef802680ae7e8400f30b42942eaac76227",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:23Z"
+    },
+    "google-deepmind/formal-putnam-like": {
+      "full_name": "google-deepmind/formal-putnam-like",
+      "head_sha": "636c2d46b3a7d7e77a9f58209b0c17816f8d172b",
+      "bundle": "bundles/google-deepmind__formal-putnam-like.tar.gz",
+      "bundle_bytes": 31293,
+      "lean_files": 97,
+      "sha256": "6c6b95d44a3a8377acd67431b432e901fb76b8441b3a91287701cdd180e610aa",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:23Z"
+    },
+    "leanprover/comparator": {
+      "full_name": "leanprover/comparator",
+      "head_sha": "865edc14486c3388e9225daa971da8e157488c3e",
+      "bundle": "bundles/leanprover__comparator.tar.gz",
+      "bundle_bytes": 18679,
+      "lean_files": 46,
+      "sha256": "01d78e04765eac31ceaacf6f48f9f8dfd22c6e0cfcb8d7ef5ccc93258b4e12ac",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:23Z"
+    },
+    "AxiomMath/ZetaZeros": {
+      "full_name": "AxiomMath/ZetaZeros",
+      "head_sha": "4bcaf70e544506c311d83a5a5b143a134b9fc5f7",
+      "bundle": "bundles/AxiomMath__ZetaZeros.tar.gz",
+      "bundle_bytes": 88433,
+      "lean_files": 37,
+      "sha256": "2e160d9b7ed1e97461c6b592404f894cc33f60c90e745df3c9cc76c72ddeb40c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:23Z"
+    },
+    "frenzymath/jixia": {
+      "full_name": "frenzymath/jixia",
+      "head_sha": "3a950848e9b89b7be25803f936c6e68edf778851",
+      "bundle": "bundles/frenzymath__jixia.tar.gz",
+      "bundle_bytes": 20619,
+      "lean_files": 14,
+      "sha256": "615b2ed3775fb3d4ef3ab6d2d113ed9bdc4e950ade8839dbe41906c2c16ec378",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:24Z"
+    },
+    "AxiomMath/ramanujan-tau-misses-primes": {
+      "full_name": "AxiomMath/ramanujan-tau-misses-primes",
+      "head_sha": "58669f754852dbd4b7afa061b0272bd93ecf35b4",
+      "bundle": "bundles/AxiomMath__ramanujan-tau-misses-primes.tar.gz",
+      "bundle_bytes": 55322,
+      "lean_files": 2,
+      "sha256": "4b12b2787a9336956e4ddc12aa09cf31e04e24704649173aadd0d27accf44422",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:24Z"
+    },
+    "inQWIRE/LeanQuantum": {
+      "full_name": "inQWIRE/LeanQuantum",
+      "head_sha": "44fc4eb1f4ba512e659deacd3468fda0a764d162",
+      "bundle": "bundles/inQWIRE__LeanQuantum.tar.gz",
+      "bundle_bytes": 23994,
+      "lean_files": 31,
+      "sha256": "3aa7d873471dcffa0afdf9e0d4b38382e9b2dc5b71848a4071d41f18055f2b6c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:24Z"
+    },
+    "verilog-proof/VerilLean": {
+      "full_name": "verilog-proof/VerilLean",
+      "head_sha": "d13650b8b8b6bee64f06a4f045e464d1916062e8",
+      "bundle": "bundles/verilog-proof__VerilLean.tar.gz",
+      "bundle_bytes": 48021,
+      "lean_files": 14,
+      "sha256": "4ad2d6024d7f05b79c87eaa225decbe10515793baa96e329f091c97fab6e4d11",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:24Z"
     }
   }
 }
