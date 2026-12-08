@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-08T00:50:21Z",
+  "updated_at_utc": "2026-12-08T00:53:13Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -618,13 +618,13 @@
     },
     "google-deepmind/formal-papers-2023": {
       "full_name": "google-deepmind/formal-papers-2023",
-      "head_sha": "1e4c7d23e361139bdff36f2cbcafacf8fba34ad2",
+      "head_sha": "1e0b608323a5860a2ef6a01a9333cda5214e44a7",
       "bundle": "bundles/google-deepmind__formal-papers-2023.tar.gz",
-      "bundle_bytes": 308033538,
-      "lean_files": 30777,
-      "sha256": "12c811e781fc7496852f14339db99c2f34099c4fecfb5beeb5422b7310867b45",
+      "bundle_bytes": 310513598,
+      "lean_files": 30950,
+      "sha256": "35e726613c6a067de6200e2f75356ea5b61089a241ffbc2fe88df1d1bee9d8a6",
       "status": "updated",
-      "updated_at_utc": "2026-12-06T22:13:18Z"
+      "updated_at_utc": "2026-12-08T00:50:46Z"
     },
     "teorth/equational_theories": {
       "full_name": "teorth/equational_theories",
@@ -638,33 +638,33 @@
     },
     "TauCetiProject/TauCetiRoadmap": {
       "full_name": "TauCetiProject/TauCetiRoadmap",
-      "head_sha": "0a7d56726a49f82f98acd96e1454aed3a10a2cb3",
+      "head_sha": "e3d2722d6e7ffe2c921a818905c966b30d429f65",
       "bundle": "bundles/TauCetiProject__TauCetiRoadmap.tar.gz",
-      "bundle_bytes": 5459074,
-      "lean_files": 1078,
-      "sha256": "f47756c98a1e63a894be911984fa761a5701371bf9b73b988035cfd8c485372c",
+      "bundle_bytes": 5494879,
+      "lean_files": 1085,
+      "sha256": "8bf72449fa4327b32bade62e4364412a2d91980276490729ca8ba34593bf8bbe",
       "status": "updated",
-      "updated_at_utc": "2026-12-07T18:36:15Z"
+      "updated_at_utc": "2026-12-08T00:51:05Z"
     },
     "TauCetiProject/TauCetiRoadmapJobs": {
       "full_name": "TauCetiProject/TauCetiRoadmapJobs",
-      "head_sha": "f20523e2dc3562056d8b4e9d5c3f96f478bfa61e",
+      "head_sha": "b37d61addaf2c04934e4a1c9bb7edd482950b800",
       "bundle": "bundles/TauCetiProject__TauCetiRoadmapJobs.tar.gz",
-      "bundle_bytes": 787562,
-      "lean_files": 236,
-      "sha256": "749dbacd571c41c1480b7ea7e26833de235dc59f6337014be7587645924ee45b",
+      "bundle_bytes": 804115,
+      "lean_files": 239,
+      "sha256": "ca036df841da218b0755f7aadc274f85b61c8a75fe8b66fa569ebcbef73ee3f7",
       "status": "updated",
-      "updated_at_utc": "2026-12-07T18:36:22Z"
+      "updated_at_utc": "2026-12-08T00:51:36Z"
     },
     "google-deepmind/formal-papers-2024": {
       "full_name": "google-deepmind/formal-papers-2024",
-      "head_sha": "f54240219dccbd2a3aeddb0ced92be0e4e48a41e",
+      "head_sha": "8c34f76dd2f3b34eb1690de3e4c723a8941a48f1",
       "bundle": "bundles/google-deepmind__formal-papers-2024.tar.gz",
-      "bundle_bytes": 358089227,
-      "lean_files": 35021,
-      "sha256": "9307ae588b78c1b52931cc8a6135eb0252fd7b89ec1e8aac81c2b2db405a7d89",
+      "bundle_bytes": 361907854,
+      "lean_files": 35266,
+      "sha256": "b956e8c753ade30aa85e44c2167f3e581b07598656d428ac4b1ed271117cbf5f",
       "status": "updated",
-      "updated_at_utc": "2026-12-06T22:13:54Z"
+      "updated_at_utc": "2026-12-08T00:51:24Z"
     },
     "leanprover-community/mathlib4": {
       "full_name": "leanprover-community/mathlib4",
@@ -678,13 +678,13 @@
     },
     "cslib-community/cslib-frontier": {
       "full_name": "cslib-community/cslib-frontier",
-      "head_sha": "d2f8929b5b497fc4208ba5e91b23151afa66af5c",
+      "head_sha": "647ea2c216fee878cee3bb5dc655bdd4fe86b5c1",
       "bundle": "bundles/cslib-community__cslib-frontier.tar.gz",
-      "bundle_bytes": 69295456,
-      "lean_files": 19230,
-      "sha256": "9749fa71930b748b7c24c65c4c4fdae2d2f51e8a3b31f9efbeb59ce0b741d595",
+      "bundle_bytes": 71787017,
+      "lean_files": 19601,
+      "sha256": "6228bd4896ec36bc2b74bf921e1d32de6a66cf41a4922c3263799e382c20f66e",
       "status": "updated",
-      "updated_at_utc": "2026-12-07T18:36:34Z"
+      "updated_at_utc": "2026-12-08T00:52:58Z"
     },
     "TauCetiProject/TauCeti": {
       "full_name": "TauCetiProject/TauCeti",
@@ -2444,6 +2444,106 @@
       "sha256": "0176818f6292cabb8d12939087e3126b3ff5bff85bdcee6178a578e11104c492",
       "status": "updated",
       "updated_at_utc": "2026-12-08T00:50:21Z"
+    },
+    "google-deepmind/code-verification": {
+      "full_name": "google-deepmind/code-verification",
+      "head_sha": "4cdd81c5efb0751f32b1871545e1c4cb3158473e",
+      "bundle": "bundles/google-deepmind__code-verification.tar.gz",
+      "bundle_bytes": 101255258,
+      "lean_files": 9582,
+      "sha256": "2400bc13de65bc51b0078c9aed0dcf0209ace3b8ffca6fd0831d5bafd0a60bb9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:50:26Z"
+    },
+    "siddhartha-gadgil/LeanAide": {
+      "full_name": "siddhartha-gadgil/LeanAide",
+      "head_sha": "856babc4344587e3d1b5ebb4eee04a75d67086db",
+      "bundle": "bundles/siddhartha-gadgil__LeanAide.tar.gz",
+      "bundle_bytes": 518741,
+      "lean_files": 313,
+      "sha256": "1c0930a01c51ccdea00fc34dfaa93e86ce8965c1b8b5c0a2d5662e4b72c68bd5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:50:50Z"
+    },
+    "LionSR/TNLean": {
+      "full_name": "LionSR/TNLean",
+      "head_sha": "b00980b4cb577b48f43adc5b6b35b1f3948ef898",
+      "bundle": "bundles/LionSR__TNLean.tar.gz",
+      "bundle_bytes": 13974741,
+      "lean_files": 4251,
+      "sha256": "76c123bfcfac9096b79542d8d5271deaca62a0ba13af9b08fb818310dceb5f89",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:50:54Z"
+    },
+    "isitsolved/journal": {
+      "full_name": "isitsolved/journal",
+      "head_sha": "52e9bf53234a28670bb40b776d28b33cf60f06ee",
+      "bundle": "bundles/isitsolved__journal.tar.gz",
+      "bundle_bytes": 258760,
+      "lean_files": 457,
+      "sha256": "ce8d2afab8113fe333683e83a981daee3818976d2346cb5d8686a395669cb664",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:51:06Z"
+    },
+    "anthropics/fermats-last-theorem": {
+      "full_name": "anthropics/fermats-last-theorem",
+      "head_sha": "6e837e75355538c7f80bab5b956861e86c4eacc2",
+      "bundle": "bundles/anthropics__fermats-last-theorem.tar.gz",
+      "bundle_bytes": 195250953,
+      "lean_files": 60478,
+      "sha256": "23b107d3baa3c310a503703de8cf7b73a35a44c8d709c66a7ebd753953e6226b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:51:55Z"
+    },
+    "Th0rgal/orb": {
+      "full_name": "Th0rgal/orb",
+      "head_sha": "39a69175750be3699dcd145061c7cfe56b6b952e",
+      "bundle": "bundles/Th0rgal__orb.tar.gz",
+      "bundle_bytes": 3232655,
+      "lean_files": 333,
+      "sha256": "97c315a75e7e943fdc931e4d93da673aace93989ab10c59245a9a3fe816c55cb",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:51:59Z"
+    },
+    "MachinaIO/mxx": {
+      "full_name": "MachinaIO/mxx",
+      "head_sha": "1ddf8d93ce471bb9fec31de179604b6c613d8115",
+      "bundle": "bundles/MachinaIO__mxx.tar.gz",
+      "bundle_bytes": 3209690,
+      "lean_files": 607,
+      "sha256": "e87489293484bbbebdfea72c2e8bdfa09bbf80914e61ec4b2af09bf9002bc6c4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:52:03Z"
+    },
+    "AxiomMath/LeanEval-solutions": {
+      "full_name": "AxiomMath/LeanEval-solutions",
+      "head_sha": "88fe48fb09ede5083add0877f1b2247f68c7a5dd",
+      "bundle": "bundles/AxiomMath__LeanEval-solutions.tar.gz",
+      "bundle_bytes": 270185424,
+      "lean_files": 89563,
+      "sha256": "5a0eb863f55f5040a8cd376cc528041b5d7232c8c6238233f53e763a983dca33",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:52:28Z"
+    },
+    "argumentcomputer/ix": {
+      "full_name": "argumentcomputer/ix",
+      "head_sha": "5cb576130e368f3427a7ebe46b0ba8118f09f7dd",
+      "bundle": "bundles/argumentcomputer__ix.tar.gz",
+      "bundle_bytes": 17613274,
+      "lean_files": 3510,
+      "sha256": "417f8c86a4e65bb70f865c4e7f61ae5894c598a13e6bc8f2bdb254dcb561551c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:53:10Z"
+    },
+    "CocoSgt/riemann-hypothesis-lean": {
+      "full_name": "CocoSgt/riemann-hypothesis-lean",
+      "head_sha": "7cbf7a0c32fca1badf05931879a37c3f8a2b03b4",
+      "bundle": "bundles/CocoSgt__riemann-hypothesis-lean.tar.gz",
+      "bundle_bytes": 235135961,
+      "lean_files": 174793,
+      "sha256": "ff0f32a3a2b09edb276baba6f88699786743afe415122107792cb402f0c98d55",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:53:13Z"
     }
   }
 }
