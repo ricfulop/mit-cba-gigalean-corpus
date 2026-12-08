@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-08T00:46:21Z",
+  "updated_at_utc": "2026-12-08T00:46:25Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -93,13 +93,13 @@
     },
     "google-deepmind/formal-papers-2005": {
       "full_name": "google-deepmind/formal-papers-2005",
-      "head_sha": "652a0aa3789797ea6e9a5fe0b15efe837a1cb026",
+      "head_sha": "7b98380783cbec26da176ca95e66f52f4065b796",
       "bundle": "bundles/google-deepmind__formal-papers-2005.tar.gz",
-      "bundle_bytes": 169882,
+      "bundle_bytes": 180434,
       "lean_files": 13,
-      "sha256": "01780e6dfe2adab0489c760d93d37d9f4870d6d46aeb51ea56c9757843afa096",
+      "sha256": "51ed09dffbe2f03412fdf5636ba904d0444815ed9f5559a23971f22087852f85",
       "status": "updated",
-      "updated_at_utc": "2026-12-06T22:09:42Z"
+      "updated_at_utc": "2026-12-08T00:46:22Z"
     },
     "google-deepmind/formal-papers-1970s": {
       "full_name": "google-deepmind/formal-papers-1970s",
@@ -163,13 +163,13 @@
     },
     "google-deepmind/formal-papers-1600s": {
       "full_name": "google-deepmind/formal-papers-1600s",
-      "head_sha": "a2533c9edb3492c9cf3045e0582d6b6122f28ee6",
+      "head_sha": "975a5188d7c73d403da3d5a9e445a6cf542f8822",
       "bundle": "bundles/google-deepmind__formal-papers-1600s.tar.gz",
-      "bundle_bytes": 31611,
+      "bundle_bytes": 31610,
       "lean_files": 2,
-      "sha256": "0c5d450d080a377d34c0256bf9b97cbd83011b13ac84cdb180465f624f1f808a",
+      "sha256": "e6eaef20b9eb13da330234dba4f773293de653bd00c60bd83952380036d3d929",
       "status": "updated",
-      "updated_at_utc": "2026-12-06T22:09:43Z"
+      "updated_at_utc": "2026-12-08T00:46:21Z"
     },
     "mathlib-initiative/formalization.yaml": {
       "full_name": "mathlib-initiative/formalization.yaml",
@@ -182,43 +182,43 @@
     },
     "google-deepmind/formal-papers-1950s": {
       "full_name": "google-deepmind/formal-papers-1950s",
-      "head_sha": "246fa7c2bb8732909f4470416ec3585868e5aa2e",
+      "head_sha": "af772a0f9db51cef72ed2353671f9b4ff45167ad",
       "bundle": "bundles/google-deepmind__formal-papers-1950s.tar.gz",
-      "bundle_bytes": 43427,
+      "bundle_bytes": 43432,
       "lean_files": 3,
-      "sha256": "272ac294af62f8f4df9992e16c0190f5d3d80371c3e7ec14e6fe757038339f3d",
+      "sha256": "f34386eef32cb431dffbff9a15d48a5393a915514efbc617ef7259043c3aec5c",
       "status": "updated",
-      "updated_at_utc": "2026-12-06T22:09:43Z"
+      "updated_at_utc": "2026-12-08T00:46:22Z"
     },
     "google-deepmind/formal-papers-2003": {
       "full_name": "google-deepmind/formal-papers-2003",
-      "head_sha": "6d15decc6cf69f74a7602cd03658a45daee55fe0",
+      "head_sha": "c2841de89e11d7e37ff2eec14ad2e8397e5d7e70",
       "bundle": "bundles/google-deepmind__formal-papers-2003.tar.gz",
-      "bundle_bytes": 46972,
+      "bundle_bytes": 46975,
       "lean_files": 5,
-      "sha256": "e9e2ddd6012abf6a697e2172cf8b35dbd8e6ba65505808a4ed7300c61334c3ae",
+      "sha256": "5d9140501bb393a94b8cf6d0229b4a5140d1e3022b763540a60a51acdce1a6f3",
       "status": "updated",
-      "updated_at_utc": "2026-12-06T22:09:43Z"
+      "updated_at_utc": "2026-12-08T00:46:22Z"
     },
     "google-deepmind/formal-papers-1930s": {
       "full_name": "google-deepmind/formal-papers-1930s",
-      "head_sha": "2c6f4c640b8b4476e33b6a16f192b2d7f719846b",
+      "head_sha": "bc0b757bee5ace740f521641b3825d559efeaefd",
       "bundle": "bundles/google-deepmind__formal-papers-1930s.tar.gz",
-      "bundle_bytes": 44053,
+      "bundle_bytes": 44051,
       "lean_files": 4,
-      "sha256": "59b937cafadcd47c3c430973c02a12562171f4426282d9bee630353ccd0080a4",
+      "sha256": "46671e1e0412947009fcfb81248999d040ea5100a1369545c981ef3d0bc8ec6f",
       "status": "updated",
-      "updated_at_utc": "2026-12-06T22:09:43Z"
+      "updated_at_utc": "2026-12-08T00:46:22Z"
     },
     "google-deepmind/formal-papers-1980s": {
       "full_name": "google-deepmind/formal-papers-1980s",
-      "head_sha": "b1afa63019f3e5dfa6d504b8027203fa4c617967",
+      "head_sha": "d38d522945de2d62d53585dc44b4f6f2976b9c95",
       "bundle": "bundles/google-deepmind__formal-papers-1980s.tar.gz",
-      "bundle_bytes": 56694,
+      "bundle_bytes": 56686,
       "lean_files": 8,
-      "sha256": "68877ad9a581868ca12649a4b23be10887e720a44bbbf802b077855e3bde7e6c",
+      "sha256": "378be2c45fd17422a9957a3defba407a9d816a8e0a5dca1846d3dc938557667e",
       "status": "updated",
-      "updated_at_utc": "2026-12-06T22:09:43Z"
+      "updated_at_utc": "2026-12-08T00:46:22Z"
     },
     "google-deepmind/formal-papers-1940s": {
       "full_name": "google-deepmind/formal-papers-1940s",
@@ -764,6 +764,96 @@
       "sha256": "1462bd044745007449c73a8c33dc86beb29cf3ea82db4699a22d3630e73e9f2c",
       "status": "updated",
       "updated_at_utc": "2026-12-08T00:46:21Z"
+    },
+    "AxiomMath/quadratic-dinv": {
+      "full_name": "AxiomMath/quadratic-dinv",
+      "head_sha": "0cf4aefe1accd06a1a862fad2b7bcd7af914728d",
+      "bundle": "bundles/AxiomMath__quadratic-dinv.tar.gz",
+      "bundle_bytes": 26862,
+      "lean_files": 2,
+      "sha256": "4220c3623c1069617c5f101f5fd8330d9b2e95acdd3f3a5eae9895e0c3d97084",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:21Z"
+    },
+    "andrejbauer/formalized-mathematics-in-lean": {
+      "full_name": "andrejbauer/formalized-mathematics-in-lean",
+      "head_sha": "eeb5dbcd4f7e843e9a2e910c74922a21b63b6a0b",
+      "bundle": "bundles/andrejbauer__formalized-mathematics-in-lean.tar.gz",
+      "bundle_bytes": 3169,
+      "lean_files": 1,
+      "sha256": "508f1cd643b3bb39eb8408966af452233bdb4b2d26099235c10f08360fa7d666",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:22Z"
+    },
+    "openai/LongGapsBetweenPrimes": {
+      "full_name": "openai/LongGapsBetweenPrimes",
+      "head_sha": "03a1190d0bc5502d9f54eeb60ad3e45e22b0df0b",
+      "bundle": "bundles/openai__LongGapsBetweenPrimes.tar.gz",
+      "bundle_bytes": 59812,
+      "lean_files": 2,
+      "sha256": "a03fdcd842b3abe75375a1376e690f3974fa2ca689d47b4ecde66b2287a5f4b7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:22Z"
+    },
+    "matthunz/circuitlib": {
+      "full_name": "matthunz/circuitlib",
+      "head_sha": "29a1d820c2ba8b5689210a843534d84649ecb5b3",
+      "bundle": "bundles/matthunz__circuitlib.tar.gz",
+      "bundle_bytes": 17115,
+      "lean_files": 11,
+      "sha256": "fff253ea335e2987b0d91f48aec7c4a31d43c49c378188edc58b98fa6a728edf",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:22Z"
+    },
+    "AxiomMath/fel-polynomial": {
+      "full_name": "AxiomMath/fel-polynomial",
+      "head_sha": "0d2b549fc6c999c22628b37d4c5fca05ab5baa8d",
+      "bundle": "bundles/AxiomMath__fel-polynomial.tar.gz",
+      "bundle_bytes": 24675,
+      "lean_files": 2,
+      "sha256": "a170429be6136889e6027c0c1094acda4a57e3df965df801dba376849912bfe3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:22Z"
+    },
+    "openai/cdc-lean": {
+      "full_name": "openai/cdc-lean",
+      "head_sha": "577e9d9ea326d520f80672ee69b830bf1d513df5",
+      "bundle": "bundles/openai__cdc-lean.tar.gz",
+      "bundle_bytes": 64036,
+      "lean_files": 16,
+      "sha256": "829be6bb9b4bdd122dacedd545dd4903cabee252047798c6b9647b6b3361ed5e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:22Z"
+    },
+    "AxiomMath/RogersRamanujan": {
+      "full_name": "AxiomMath/RogersRamanujan",
+      "head_sha": "dd2ad2fe532b84a189812a30e3d3aec15a87eb60",
+      "bundle": "bundles/AxiomMath__RogersRamanujan.tar.gz",
+      "bundle_bytes": 109962,
+      "lean_files": 92,
+      "sha256": "7b1d2e6f18728d3caf9e1596a641de1e23a4c0a52ba5523eb705cb33a4898afe",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:22Z"
+    },
+    "google-deepmind/debate": {
+      "full_name": "google-deepmind/debate",
+      "head_sha": "de3a6e500ae1a65dfeea2f91ef519ebad9704be0",
+      "bundle": "bundles/google-deepmind__debate.tar.gz",
+      "bundle_bytes": 43856,
+      "lean_files": 19,
+      "sha256": "858e007c82925fe0959a689ed2954f077f71d6a90e5e8130535fc614d9b9c5e2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:22Z"
+    },
+    "Verilean/retype": {
+      "full_name": "Verilean/retype",
+      "head_sha": "a14434aa3a290ba2f846d78e23b732d4c21768a7",
+      "bundle": "bundles/Verilean__retype.tar.gz",
+      "bundle_bytes": 17541,
+      "lean_files": 11,
+      "sha256": "c6dac6888381c1c2b0c2cba16f841db3cc0fa2a657d72d387e258122b5ada843",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:23Z"
     }
   }
 }
