@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-08T06:42:00Z",
+  "updated_at_utc": "2026-12-08T06:42:07Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -2974,6 +2974,156 @@
       "sha256": "0abf7aa1cc8af86481a6cf9e16b1a1fe0485d476a977a9f03ff44cacf1e2e67b",
       "status": "updated",
       "updated_at_utc": "2026-12-08T06:41:57Z"
+    },
+    "tuxxy/sqdh-list-research": {
+      "full_name": "tuxxy/sqdh-list-research",
+      "head_sha": "4e0e67edfa5bbde02595de08f22147974a392b50",
+      "bundle": "bundles/tuxxy__sqdh-list-research.tar.gz",
+      "bundle_bytes": 119114,
+      "lean_files": 76,
+      "sha256": "2cb2d9baa4337d5046a912c178a898006400349753517904f84eb2a9784a4b8d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:41:57Z"
+    },
+    "leanprover-community/tutorials4": {
+      "full_name": "leanprover-community/tutorials4",
+      "head_sha": "201d65c5588d6bbd1e93d02d6bd0c90efa814dfe",
+      "bundle": "bundles/leanprover-community__tutorials4.tar.gz",
+      "bundle_bytes": 56920,
+      "lean_files": 25,
+      "sha256": "8bd9c6c3f3b53faae216bb39a469cbddd971c05fad8f60fff53e043478c4f4ac",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:41:57Z"
+    },
+    "argumentcomputer/Megaparsec.lean": {
+      "full_name": "argumentcomputer/Megaparsec.lean",
+      "head_sha": "8fe9efef4d0ab1f18838aa71f1d2df9906f5212a",
+      "bundle": "bundles/argumentcomputer__Megaparsec.lean.tar.gz",
+      "bundle_bytes": 26604,
+      "lean_files": 25,
+      "sha256": "ac1ac7a7f5030c55c04b4faea646f21136d2de3cdf448b7077640276826212b6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:41:57Z"
+    },
+    "yangky11/miniF2F-lean4": {
+      "full_name": "yangky11/miniF2F-lean4",
+      "head_sha": "5746b7d6c47855ce1294bed87329618ff7f1bc31",
+      "bundle": "bundles/yangky11__miniF2F-lean4.tar.gz",
+      "bundle_bytes": 35638,
+      "lean_files": 492,
+      "sha256": "e037fd7bc1e3cde46fc6dfb8e1201cde7725dcbc6f88563785753515758d358d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:41:57Z"
+    },
+    "astrainfinita/Algorithm": {
+      "full_name": "astrainfinita/Algorithm",
+      "head_sha": "69286ae288088cbabf10d867a10fea6d698dbbe8",
+      "bundle": "bundles/astrainfinita__Algorithm.tar.gz",
+      "bundle_bytes": 52083,
+      "lean_files": 30,
+      "sha256": "b0b58fff58e7a49919c16a3eb3ca29624c2e7c654c1952c6b6be6e47928a8c69",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:41:57Z"
+    },
+    "fpvandoorn/LeanCourse24": {
+      "full_name": "fpvandoorn/LeanCourse24",
+      "head_sha": "db3b3f07a416cdea6730578dacda24921739d215",
+      "bundle": "bundles/fpvandoorn__LeanCourse24.tar.gz",
+      "bundle_bytes": 131713,
+      "lean_files": 116,
+      "sha256": "2af4f49c05d02032be0bfe3f9e590bbe7d5e5c44523dfac813e56208f0cd13b0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:41:58Z"
+    },
+    "argumentcomputer/Wasm.lean": {
+      "full_name": "argumentcomputer/Wasm.lean",
+      "head_sha": "454172e1219ce648732211a7804829809dffd64d",
+      "bundle": "bundles/argumentcomputer__Wasm.lean.tar.gz",
+      "bundle_bytes": 37602,
+      "lean_files": 22,
+      "sha256": "8278500e87e56b422139d8e1da42d0f48e8a92a0a794f838803fd089968003af",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:41:58Z"
+    },
+    "leanprover/human-eval-lean": {
+      "full_name": "leanprover/human-eval-lean",
+      "head_sha": "ebb161b8692fdf5059424f73d9d7389f389dd1a6",
+      "bundle": "bundles/leanprover__human-eval-lean.tar.gz",
+      "bundle_bytes": 145620,
+      "lean_files": 169,
+      "sha256": "89ce8cce18315122fb0a0bd4df2ca835371f5fd5fe887f46cdba2da5f0617180",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:41:58Z"
+    },
+    "mistralai/LeanstralSafeVerify": {
+      "full_name": "mistralai/LeanstralSafeVerify",
+      "head_sha": "fb9c583eb0ea96426d94625f89b7842c9dc1c313",
+      "bundle": "bundles/mistralai__LeanstralSafeVerify.tar.gz",
+      "bundle_bytes": 9547,
+      "lean_files": 27,
+      "sha256": "b7e457bb6e89726cf490be438a51d2847bf2c129d54bd723139e0663cdf6880c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:41:58Z"
+    },
+    "GasStationManager/LeanTool": {
+      "full_name": "GasStationManager/LeanTool",
+      "head_sha": "1a4b5ef12ac593202df195d9924981d62608423e",
+      "bundle": "bundles/GasStationManager__LeanTool.tar.gz",
+      "bundle_bytes": 27585,
+      "lean_files": 5,
+      "sha256": "2337efa81cefc40aa3dee1a5a617242e2ea31b7a4d9e95435d7fd876c05c27c0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:41:58Z"
+    },
+    "siddhartha-gadgil/Saturn": {
+      "full_name": "siddhartha-gadgil/Saturn",
+      "head_sha": "3811a9dd46cdfd5fa0c0c1896720c28d2ec4a42a",
+      "bundle": "bundles/siddhartha-gadgil__Saturn.tar.gz",
+      "bundle_bytes": 32337,
+      "lean_files": 19,
+      "sha256": "7cb66d8e7a4af1b0b519dc14596a6263e0852145bd46582b86cbb3162dc2eda3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:41:58Z"
+    },
+    "scottnarmstrong/DeGiorgi": {
+      "full_name": "scottnarmstrong/DeGiorgi",
+      "head_sha": "4c1b3077d3782b24065184df4ba59501b2e56fc7",
+      "bundle": "bundles/scottnarmstrong__DeGiorgi.tar.gz",
+      "bundle_bytes": 475742,
+      "lean_files": 94,
+      "sha256": "638c0ca0f255b69c25caa921aa96d8e4c133aec9f4a7273ce8bcd177811c8a13",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:41:58Z"
+    },
+    "leanprover/nerodia": {
+      "full_name": "leanprover/nerodia",
+      "head_sha": "2d8ed9f141a424055603b81673affef32a142eed",
+      "bundle": "bundles/leanprover__nerodia.tar.gz",
+      "bundle_bytes": 86985,
+      "lean_files": 134,
+      "sha256": "aa372fa313f5bb2dbd345f803c63d32b987d8fc5b0567656b33413fcc2efc875",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:41:58Z"
+    },
+    "sneeker/heresy": {
+      "full_name": "sneeker/heresy",
+      "head_sha": "a700cf81bc53431977499d90d98d68e9b0f9bbb8",
+      "bundle": "bundles/sneeker__heresy.tar.gz",
+      "bundle_bytes": 223739,
+      "lean_files": 15,
+      "sha256": "f8b9abb35950824bbbdae25757139d97242400659926a01be94cadcf60e53b80",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:41:58Z"
+    },
+    "alexkeizer/QPFTypes": {
+      "full_name": "alexkeizer/QPFTypes",
+      "head_sha": "5b5dd4f83121662838b99d129b92f632f263c508",
+      "bundle": "bundles/alexkeizer__QPFTypes.tar.gz",
+      "bundle_bytes": 52380,
+      "lean_files": 52,
+      "sha256": "ed244f4e5a8b59304d270e61f71f6464938feee4a832e589babca5f5859f1814",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:41:59Z"
     }
   }
 }
