@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-08T00:47:03Z",
+  "updated_at_utc": "2026-12-08T00:47:08Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -499,13 +499,13 @@
     },
     "google-deepmind/formal-papers-2017": {
       "full_name": "google-deepmind/formal-papers-2017",
-      "head_sha": "694903d867ac6dd71a1f6e1deead8a460dfb68af",
+      "head_sha": "0683f27b32b0f5cb57c2f57d8566653cda687a91",
       "bundle": "bundles/google-deepmind__formal-papers-2017.tar.gz",
-      "bundle_bytes": 11983819,
-      "lean_files": 1194,
-      "sha256": "ee9ab7e05195b7e42c70d4ef64aa0b1895f045b15c14a49b8a4b6c04b71f2d17",
+      "bundle_bytes": 12041685,
+      "lean_files": 1196,
+      "sha256": "a7c6f4119d6e19576457faf530fdbf5759c907626952c514ac2704762769de3f",
       "status": "updated",
-      "updated_at_utc": "2026-12-06T22:10:00Z"
+      "updated_at_utc": "2026-12-08T00:46:51Z"
     },
     "leanprover/cslib": {
       "full_name": "leanprover/cslib",
@@ -1914,6 +1914,146 @@
       "sha256": "adc4a7ef140535b29a840da13810d6cf35f0d09e72a1c1c1bf1f97aeecc088e7",
       "status": "updated",
       "updated_at_utc": "2026-12-08T00:46:49Z"
+    },
+    "leanprover-community/sphere-eversion": {
+      "full_name": "leanprover-community/sphere-eversion",
+      "head_sha": "33ab3d626854a0f0f04ed5772e3102d652e96475",
+      "bundle": "bundles/leanprover-community__sphere-eversion.tar.gz",
+      "bundle_bytes": 182026,
+      "lean_files": 65,
+      "sha256": "019d27d5b56a6bc1df32696c70ce74520ca6d87f7532e0147db0883175f63a66",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:50Z"
+    },
+    "Verified-zkEVM/PolyFun": {
+      "full_name": "Verified-zkEVM/PolyFun",
+      "head_sha": "e75f9106efaa35fd1389c802ac6042664781e71b",
+      "bundle": "bundles/Verified-zkEVM__PolyFun.tar.gz",
+      "bundle_bytes": 2325017,
+      "lean_files": 1082,
+      "sha256": "c0fae9c75ec18f86634930ca4abaaceba6cc8120efa7647b6c9575a779c3cf3a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:50Z"
+    },
+    "lecopivo/SciLean": {
+      "full_name": "lecopivo/SciLean",
+      "head_sha": "95f8119a2884e9c41f82136523bd5568ea7075c5",
+      "bundle": "bundles/lecopivo__SciLean.tar.gz",
+      "bundle_bytes": 614469,
+      "lean_files": 568,
+      "sha256": "375c75abe1e9bc5f7f9772b15462fc90ba30e554e044d7e3b7d7f1213b38c720",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:50Z"
+    },
+    "FormalizedFormalLogic/Foundation": {
+      "full_name": "FormalizedFormalLogic/Foundation",
+      "head_sha": "1a233b4f9b1ca44146563c55fa36c5567dd9fab9",
+      "bundle": "bundles/FormalizedFormalLogic__Foundation.tar.gz",
+      "bundle_bytes": 694938,
+      "lean_files": 327,
+      "sha256": "10f5ebe6446858de4a2ea7f3e6cb4f3ec914099ea56db4343f70113e2e6e59cc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:51Z"
+    },
+    "leanprover-community/lean-perfectoid-spaces": {
+      "full_name": "leanprover-community/lean-perfectoid-spaces",
+      "head_sha": "95a6520ce578b30a80b4c36e36ab2d559a842690",
+      "bundle": "bundles/leanprover-community__lean-perfectoid-spaces.tar.gz",
+      "bundle_bytes": 122872,
+      "lean_files": 66,
+      "sha256": "1e9f21cd5a9d3161d8e23cb777d6981cf198a862ff54498bc859aebfdfb4a987",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:51Z"
+    },
+    "Hayata-Yamasaki-Group/lean-quantum": {
+      "full_name": "Hayata-Yamasaki-Group/lean-quantum",
+      "head_sha": "a1256b75b8df99c8b2112a771f5a470d5e06648e",
+      "bundle": "bundles/Hayata-Yamasaki-Group__lean-quantum.tar.gz",
+      "bundle_bytes": 268909,
+      "lean_files": 109,
+      "sha256": "33e1b65a21bbb00d70070e6ecf4ae02009d8b8f4d525115bd324dde15d81d806",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:52Z"
+    },
+    "blueshift-gg/xark": {
+      "full_name": "blueshift-gg/xark",
+      "head_sha": "666558a9c2f862892f20ca39b4d8a30cd0c5a365",
+      "bundle": "bundles/blueshift-gg__xark.tar.gz",
+      "bundle_bytes": 3086743,
+      "lean_files": 268,
+      "sha256": "529847e3b73184afb10b2b1b0511cdd6c7670663d003051f22e264faefea9c8d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:52Z"
+    },
+    "lsernau/grh-lean": {
+      "full_name": "lsernau/grh-lean",
+      "head_sha": "72fead102f663d5c7a407964a13dc0cf9d977207",
+      "bundle": "bundles/lsernau__grh-lean.tar.gz",
+      "bundle_bytes": 10834758,
+      "lean_files": 1601,
+      "sha256": "dbe2a88560b46cfc2714fa8c2102c51371172dfa838ffd1489df6af0de363c4c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:55Z"
+    },
+    "leanprover-community/doc-gen": {
+      "full_name": "leanprover-community/doc-gen",
+      "head_sha": "cf3d101ad6a2dc7bc970d1f24d0227399e0d92c7",
+      "bundle": "bundles/leanprover-community__doc-gen.tar.gz",
+      "bundle_bytes": 10802,
+      "lean_files": 4,
+      "sha256": "d688b6ffe61ea63b61013fae69a2ae37650caaa888dc801f4b1e7c009cf45b2a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:55Z"
+    },
+    "AxiomMath/DedekindZetaZeroFree": {
+      "full_name": "AxiomMath/DedekindZetaZeroFree",
+      "head_sha": "15f9d0d31f2336fbc38f8c111e8d3b46e337bfe4",
+      "bundle": "bundles/AxiomMath__DedekindZetaZeroFree.tar.gz",
+      "bundle_bytes": 10667549,
+      "lean_files": 5528,
+      "sha256": "a2a07f8e52e583e55ac0d627570a7ba4dc22d8a4f22c7120ddd4cfb3ddaea64a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:55Z"
+    },
+    "google-deepmind/superhuman": {
+      "full_name": "google-deepmind/superhuman",
+      "head_sha": "cec5818b73529a492d37c2cdc09e45d21dd368a0",
+      "bundle": "bundles/google-deepmind__superhuman.tar.gz",
+      "bundle_bytes": 1056238,
+      "lean_files": 82,
+      "sha256": "637794c4dc39ff661bf9c9ab9854ecdf7253640ead953db52e9c7beace0c80cc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:56Z"
+    },
+    "thefundamentaltheor3m/Sphere-Packing-Lean": {
+      "full_name": "thefundamentaltheor3m/Sphere-Packing-Lean",
+      "head_sha": "7a41cfe89a71b30479e21c1a75d67027e82f18a4",
+      "bundle": "bundles/thefundamentaltheor3m__Sphere-Packing-Lean.tar.gz",
+      "bundle_bytes": 149765,
+      "lean_files": 75,
+      "sha256": "1bf1f086224834948f492df63ed006cb63fcd6730601951d59e12988a12ef01b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:57Z"
+    },
+    "leanprover-community/con-nf": {
+      "full_name": "leanprover-community/con-nf",
+      "head_sha": "73f4033c7db83bce99c327606ad1ed9e947cd7f9",
+      "bundle": "bundles/leanprover-community__con-nf.tar.gz",
+      "bundle_bytes": 339717,
+      "lean_files": 171,
+      "sha256": "6f0459d5f31c5133fa01b8c8c448ecc1ab99fd7cc9381e572e8736840d129ba7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:58Z"
+    },
+    "Verified-zkEVM/riscv-zkvm": {
+      "full_name": "Verified-zkEVM/riscv-zkvm",
+      "head_sha": "b878729f3e58629819283635240d021b5f6c21ac",
+      "bundle": "bundles/Verified-zkEVM__riscv-zkvm.tar.gz",
+      "bundle_bytes": 547711,
+      "lean_files": 226,
+      "sha256": "7147e109dcd43276f4e91a00c8821da455e664e1498f319f768373bb324b6717",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:59Z"
     }
   }
 }
