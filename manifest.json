@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-08T00:46:55Z",
+  "updated_at_utc": "2026-12-08T00:46:59Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -419,13 +419,13 @@
     },
     "google-deepmind/formal-papers-2014": {
       "full_name": "google-deepmind/formal-papers-2014",
-      "head_sha": "ebc9ccaf8547b33b47219f47a4171d6a061847c5",
+      "head_sha": "4a734ab6b32d9fc5351b262f9f455f990c89465a",
       "bundle": "bundles/google-deepmind__formal-papers-2014.tar.gz",
-      "bundle_bytes": 10296282,
+      "bundle_bytes": 10311717,
       "lean_files": 1012,
-      "sha256": "84d31e2b28d55caf897e7a67ea96207ad5eaa0cf36fd909b3d81b36a6c47b3a7",
+      "sha256": "8c3ffd9286f9969a67552bd48c4490f5f8a16cf19907b5c786902609d69063de",
       "status": "updated",
-      "updated_at_utc": "2026-12-06T22:09:54Z"
+      "updated_at_utc": "2026-12-08T00:46:42Z"
     },
     "fpvandoorn/carleson": {
       "full_name": "fpvandoorn/carleson",
@@ -1644,6 +1644,146 @@
       "sha256": "32b62c0ef67b1007b5948b8747bd5d7af00072cecd803dfa6b925e2c4d3fc11d",
       "status": "updated",
       "updated_at_utc": "2026-12-08T00:46:39Z"
+    },
+    "verse-lab/velvet": {
+      "full_name": "verse-lab/velvet",
+      "head_sha": "ce0dc5c4082dfbeecdeb035b1884866627a9b1f8",
+      "bundle": "bundles/verse-lab__velvet.tar.gz",
+      "bundle_bytes": 298610,
+      "lean_files": 143,
+      "sha256": "e81e6f0772074493f5a5da3ea7faaa502262bb35e2b36a0e8c8380a602251f82",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:39Z"
+    },
+    "reilabs/lampe": {
+      "full_name": "reilabs/lampe",
+      "head_sha": "3d7668f749711083425e1905d4dd1850c0b39f52",
+      "bundle": "bundles/reilabs__lampe.tar.gz",
+      "bundle_bytes": 375488,
+      "lean_files": 366,
+      "sha256": "3e4ddc9d204be38d6088a241a10ca9d8d9a4c96d3d50cd4f6335abb69ade3e91",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:39Z"
+    },
+    "wellecks/ntptutorial": {
+      "full_name": "wellecks/ntptutorial",
+      "head_sha": "80f56388c1e22004c8e63f6faa5c8d3b23b2e650",
+      "bundle": "bundles/wellecks__ntptutorial.tar.gz",
+      "bundle_bytes": 5826,
+      "lean_files": 5,
+      "sha256": "4d186e11652ec15c74134659c053def73d337a194f018a61719d7e58d082c3a7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:40Z"
+    },
+    "leanprover-community/lean-auto": {
+      "full_name": "leanprover-community/lean-auto",
+      "head_sha": "1b07c5c089785e5811165f2c67d11ec3ffb3e58c",
+      "bundle": "bundles/leanprover-community__lean-auto.tar.gz",
+      "bundle_bytes": 428086,
+      "lean_files": 123,
+      "sha256": "a0d37a9fc418a2ae558b27946cb4b34ccb4892aba3430e06442593411da1ee95",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:40Z"
+    },
+    "lean-ja/lean-by-example": {
+      "full_name": "lean-ja/lean-by-example",
+      "head_sha": "186f21b86832f1c6be50e75a7f20bd78b213777d",
+      "bundle": "bundles/lean-ja__lean-by-example.tar.gz",
+      "bundle_bytes": 352746,
+      "lean_files": 411,
+      "sha256": "ba3cc787ef9dbc0e81e85c3908eedbaea679092860d7ec12da79943b4c41c9b2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:40Z"
+    },
+    "leanprover-community/aesop": {
+      "full_name": "leanprover-community/aesop",
+      "head_sha": "b6c08e4ab3d2e53692e6ff1d59c05756b30633a7",
+      "bundle": "bundles/leanprover-community__aesop.tar.gz",
+      "bundle_bytes": 206967,
+      "lean_files": 250,
+      "sha256": "330b5260a49805e4d2ef9ee873834f47bef45174630d1b8d13cc178550f2eea5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:40Z"
+    },
+    "leanprover-community/lean4web": {
+      "full_name": "leanprover-community/lean4web",
+      "head_sha": "65748d8228a752e9773e5724c298d0efd81ee39d",
+      "bundle": "bundles/leanprover-community__lean4web.tar.gz",
+      "bundle_bytes": 6751,
+      "lean_files": 6,
+      "sha256": "855cddeb9d228a4624276ea7cac59c19f50397eb3f0fe17a88d9ae1c11a978ac",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:40Z"
+    },
+    "Verified-zkEVM/CompPoly": {
+      "full_name": "Verified-zkEVM/CompPoly",
+      "head_sha": "5f57cef68c7b46332f66be491109c697ab51aa0d",
+      "bundle": "bundles/Verified-zkEVM__CompPoly.tar.gz",
+      "bundle_bytes": 1519800,
+      "lean_files": 676,
+      "sha256": "c694d0bde9948316676e89ded379ed6c1981b45531c6e469a9a3a7a8f63a02d3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:41Z"
+    },
+    "vihdzp/combinatorial-games": {
+      "full_name": "vihdzp/combinatorial-games",
+      "head_sha": "2e1ece35cbdbbfc1ccda372d164c9ab634754876",
+      "bundle": "bundles/vihdzp__combinatorial-games.tar.gz",
+      "bundle_bytes": 242884,
+      "lean_files": 69,
+      "sha256": "c7aac942a66b0508044a583aba92717a17feaeebdc691235e1d6dd18989b3554",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:41Z"
+    },
+    "AxiomMath/Weil": {
+      "full_name": "AxiomMath/Weil",
+      "head_sha": "27cdb2049be62ee2911429b47f54774078450e32",
+      "bundle": "bundles/AxiomMath__Weil.tar.gz",
+      "bundle_bytes": 2427423,
+      "lean_files": 980,
+      "sha256": "77480cce48f23753a36ba23e8f9e1f432f382c6d0a0a10353aff674cc98a86b2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:41Z"
+    },
+    "teorth/pfr": {
+      "full_name": "teorth/pfr",
+      "head_sha": "33488bffbe72da5f8939701e89d1ccc0d6954ce6",
+      "bundle": "bundles/teorth__pfr.tar.gz",
+      "bundle_bytes": 259474,
+      "lean_files": 74,
+      "sha256": "85e5e927af8b15fded12e3c46fadd4c1da218a659fd121c80c56ff29ec21ddd3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:41Z"
+    },
+    "uwdb/Cosette": {
+      "full_name": "uwdb/Cosette",
+      "head_sha": "7a951aa3b1a70a8b310c676e524740b7114975c3",
+      "bundle": "bundles/uwdb__Cosette.tar.gz",
+      "bundle_bytes": 77670,
+      "lean_files": 81,
+      "sha256": "e7aa3eb8b1e39211808411cb9397ed9f336208bf7bd9af75eaeccfc3a2011b7c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:41Z"
+    },
+    "b-mehta/formalising-mathematics-notes": {
+      "full_name": "b-mehta/formalising-mathematics-notes",
+      "head_sha": "ebc946c9a9665598f142d4cd48183ced512f2cd2",
+      "bundle": "bundles/b-mehta__formalising-mathematics-notes.tar.gz",
+      "bundle_bytes": 196185,
+      "lean_files": 163,
+      "sha256": "263d0e6c38f50ee17838610fd48a96e237c4453bb35c41030b843e5c3999d2af",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:42Z"
+    },
+    "dalek-cryptography/curve25519-dalek": {
+      "full_name": "dalek-cryptography/curve25519-dalek",
+      "head_sha": "015e476fa92ae2b12e4f4e9879ad9942ad95f2b1",
+      "bundle": "bundles/dalek-cryptography__curve25519-dalek.tar.gz",
+      "bundle_bytes": 877136,
+      "lean_files": 560,
+      "sha256": "48e9dc4599ec8c44c4dc02c2440e4b2c38e271ca8c08d87566204b664dc54fe3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:42Z"
     }
   }
 }
