@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-08T00:46:38Z",
+  "updated_at_utc": "2026-12-08T00:46:42Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -1104,6 +1104,156 @@
       "sha256": "12a77cd2b533a5580a93e14ba143a87b3965bdea3dd36e7beed72081428f36ea",
       "status": "updated",
       "updated_at_utc": "2026-12-08T00:46:25Z"
+    },
+    "leanprover-community/mathlib-phrasebook": {
+      "full_name": "leanprover-community/mathlib-phrasebook",
+      "head_sha": "888c7719df9f92d264124b25a23fc13c458041f0",
+      "bundle": "bundles/leanprover-community__mathlib-phrasebook.tar.gz",
+      "bundle_bytes": 56254,
+      "lean_files": 34,
+      "sha256": "c97cd579d2fbecdb8d46f4a5042b7e6621f2dfbc7708230ca5362d015bef7f0a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:25Z"
+    },
+    "yuma-mizuno/lean-math-workshop": {
+      "full_name": "yuma-mizuno/lean-math-workshop",
+      "head_sha": "b442ce1699ca9d996f4a6a19aecd3a56707cb51c",
+      "bundle": "bundles/yuma-mizuno__lean-math-workshop.tar.gz",
+      "bundle_bytes": 90443,
+      "lean_files": 38,
+      "sha256": "5c7e583a57f4ab1414cf014daf9fe7ee58285be7cc3f763e644c83ac8bc3c78b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:26Z"
+    },
+    "Verified-zkEVM/rust-lean": {
+      "full_name": "Verified-zkEVM/rust-lean",
+      "head_sha": "49a83d2a231c24f8a26a694ca2badaa36fb3914d",
+      "bundle": "bundles/Verified-zkEVM__rust-lean.tar.gz",
+      "bundle_bytes": 73539,
+      "lean_files": 86,
+      "sha256": "9970fe255c3bb70f623bbfd8a11178b894229b432ce41dd815e578cdad677cc2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:26Z"
+    },
+    "leanprover/TensorLib": {
+      "full_name": "leanprover/TensorLib",
+      "head_sha": "37a8d1e31186b6bac621a3ccea91b733a3d82e8d",
+      "bundle": "bundles/leanprover__TensorLib.tar.gz",
+      "bundle_bytes": 93191,
+      "lean_files": 21,
+      "sha256": "76c90d227c34768ff40a8a017fb1f23c6a3507ad1e646d3a7874aa065dee4d0f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:26Z"
+    },
+    "PatrickMassot/GlimpseOfLean": {
+      "full_name": "PatrickMassot/GlimpseOfLean",
+      "head_sha": "7dc816910638406f4232d23977bbcc59a335393c",
+      "bundle": "bundles/PatrickMassot__GlimpseOfLean.tar.gz",
+      "bundle_bytes": 84124,
+      "lean_files": 28,
+      "sha256": "a9013a6bc91d0e0bebffd558b452b19900bdb218dfd4c70391d4c8708f90ad74",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:26Z"
+    },
+    "leanprover-community/quote4": {
+      "full_name": "leanprover-community/quote4",
+      "head_sha": "7a1919c71246628c549c802b971212a21af77eb3",
+      "bundle": "bundles/leanprover-community__quote4.tar.gz",
+      "bundle_bytes": 32597,
+      "lean_files": 28,
+      "sha256": "18cb9fa7a11ce14d9b63b605a8e38322070bb1a49a5b4117921a3ca1d30312b4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:26Z"
+    },
+    "GaloisInc/zkLean": {
+      "full_name": "GaloisInc/zkLean",
+      "head_sha": "014fa397fa30e60964310dc2ff5d70aeed3c8022",
+      "bundle": "bundles/GaloisInc__zkLean.tar.gz",
+      "bundle_bytes": 41330,
+      "lean_files": 42,
+      "sha256": "e0f960fa4f4580082aa0c83d95a14baf95daa4fa9ef28c26b21e05df24fc4ffd",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:26Z"
+    },
+    "ImperialCollegeLondon/formalising-mathematics-2024": {
+      "full_name": "ImperialCollegeLondon/formalising-mathematics-2024",
+      "head_sha": "c4cfdc64d59c12e07e0c88d702bfe654d518c0bd",
+      "bundle": "bundles/ImperialCollegeLondon__formalising-mathematics-2024.tar.gz",
+      "bundle_bytes": 188163,
+      "lean_files": 176,
+      "sha256": "93c2d627067f20763796ce1560935bd18132938a6fd0e5a141c6e74831bbf4f0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:26Z"
+    },
+    "satnam6502/bird-meertens": {
+      "full_name": "satnam6502/bird-meertens",
+      "head_sha": "64d238c04649f48529871664bcf633eb7a868b73",
+      "bundle": "bundles/satnam6502__bird-meertens.tar.gz",
+      "bundle_bytes": 69148,
+      "lean_files": 10,
+      "sha256": "f368d0f1e1513f3926c3add938166019002d0ea80d7db588823764286beb7af3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:26Z"
+    },
+    "leanprover-community/repl": {
+      "full_name": "leanprover-community/repl",
+      "head_sha": "7cd717a51e67c03a812db605c9a3478b3c1d6bce",
+      "bundle": "bundles/leanprover-community__repl.tar.gz",
+      "bundle_bytes": 25028,
+      "lean_files": 25,
+      "sha256": "cab6b52616844f825c84aa80797369e7a926c4e472985076d75557814f7f7ffe",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:26Z"
+    },
+    "duckki/quantum-computing-lean": {
+      "full_name": "duckki/quantum-computing-lean",
+      "head_sha": "127ace2fa4a00bfb1f2e40fa7ede1a1de7d86ca2",
+      "bundle": "bundles/duckki__quantum-computing-lean.tar.gz",
+      "bundle_bytes": 20512,
+      "lean_files": 21,
+      "sha256": "927c06b0fd27afda32c8b1b21a5eeb437c2c765a9936f7f9ac4cf693ada3f4ae",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:26Z"
+    },
+    "eric-wieser/lean-matrix-cookbook": {
+      "full_name": "eric-wieser/lean-matrix-cookbook",
+      "head_sha": "99ecc4bdd02f6529468043af870b03121060eee0",
+      "bundle": "bundles/eric-wieser__lean-matrix-cookbook.tar.gz",
+      "bundle_bytes": 24179,
+      "lean_files": 19,
+      "sha256": "e181709bd938d1f03e99b45aa6a51eb50428c97ce3d2d0552fbe5dba5ef52bda",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:26Z"
+    },
+    "nomeata/loogle": {
+      "full_name": "nomeata/loogle",
+      "head_sha": "9f11169aaebf1ed1e7dcc4077f2aafe0fcf66fd0",
+      "bundle": "bundles/nomeata__loogle.tar.gz",
+      "bundle_bytes": 30684,
+      "lean_files": 17,
+      "sha256": "caa10082c93b80ed2c02e765496bac1ef2742efbbe80b124b7304321d7d2f4b5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:26Z"
+    },
+    "lambdaclass/supertensor_lean": {
+      "full_name": "lambdaclass/supertensor_lean",
+      "head_sha": "0c90e588354bde7e6dd95ba236082a1e9b383289",
+      "bundle": "bundles/lambdaclass__supertensor_lean.tar.gz",
+      "bundle_bytes": 268107,
+      "lean_files": 57,
+      "sha256": "259ce1a59c8a2494df10b616cf97bc0c1cd04861cdc1c417bf91620d410428a5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:27Z"
+    },
+    "leanprover-community/lean4-metaprogramming-book": {
+      "full_name": "leanprover-community/lean4-metaprogramming-book",
+      "head_sha": "efd4d4eb572b1892b4e924a581a38daf60151a27",
+      "bundle": "bundles/leanprover-community__lean4-metaprogramming-book.tar.gz",
+      "bundle_bytes": 87518,
+      "lean_files": 23,
+      "sha256": "babf9b01aa7ef55c165d92a4a7a9ac03ba6e366f8ec5896f307ac4cba532ffc6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:27Z"
     }
   }
 }
