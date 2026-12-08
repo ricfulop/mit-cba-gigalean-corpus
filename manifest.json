@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-08T06:42:13Z",
+  "updated_at_utc": "2026-12-08T06:42:19Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -3274,6 +3274,156 @@
       "sha256": "53161002e5f6bef20295c52fe0d2fc0a48cc5d5236563c934c5269ce2cd4f221",
       "status": "updated",
       "updated_at_utc": "2026-12-08T06:42:00Z"
+    },
+    "atharhive/Mina": {
+      "full_name": "atharhive/Mina",
+      "head_sha": "d78bc2b6a06d64b4bcd2fa8a4f24a4b1199e5ca8",
+      "bundle": "bundles/atharhive__Mina.tar.gz",
+      "bundle_bytes": 34595,
+      "lean_files": 22,
+      "sha256": "7b34fbde4645768bd18c8a94f139c0f251cc79be776a422e8531bf3ab200ceb3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:42:00Z"
+    },
+    "leanprover/Pantograph": {
+      "full_name": "leanprover/Pantograph",
+      "head_sha": "6479c9bb8ce67e94b24ffba57f59633b3da9b344",
+      "bundle": "bundles/leanprover__Pantograph.tar.gz",
+      "bundle_bytes": 85770,
+      "lean_files": 41,
+      "sha256": "f07baa3d3455c264d8996837d8d056a367daadb8d0333f315f50446d209b0299",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:42:01Z"
+    },
+    "gaearon/conway-refinement": {
+      "full_name": "gaearon/conway-refinement",
+      "head_sha": "860ddaf65f944ef5ec1ee8d4fb20a3d05457b217",
+      "bundle": "bundles/gaearon__conway-refinement.tar.gz",
+      "bundle_bytes": 326967,
+      "lean_files": 146,
+      "sha256": "10f8788637bb1410d2aa6b1081dcdd1afdbd01517cd873c825ae0df87625e7d1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:42:01Z"
+    },
+    "okcontract/zean": {
+      "full_name": "okcontract/zean",
+      "head_sha": "68f76f88e57704c54c64f8885fbe44f27fe4019f",
+      "bundle": "bundles/okcontract__zean.tar.gz",
+      "bundle_bytes": 412618,
+      "lean_files": 382,
+      "sha256": "08beb91e322773b8e5ebc0cfc02b55dc04f572c710d5463476a1be939d992d78",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:42:01Z"
+    },
+    "Halley-Lab/hee": {
+      "full_name": "Halley-Lab/hee",
+      "head_sha": "87871a50fd57a2841cb774aa91bfb022a2fee025",
+      "bundle": "bundles/Halley-Lab__hee.tar.gz",
+      "bundle_bytes": 14778,
+      "lean_files": 18,
+      "sha256": "9d3f1e49659315ababe2ccf828578da72bf787f750230fbb0c4dbdf45f1a87d2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:42:01Z"
+    },
+    "leanprover/lean-eval-leaderboard": {
+      "full_name": "leanprover/lean-eval-leaderboard",
+      "head_sha": "49faf27c9b1c906f198b0e590d0a3b3e4051d4e4",
+      "bundle": "bundles/leanprover__lean-eval-leaderboard.tar.gz",
+      "bundle_bytes": 320817,
+      "lean_files": 372,
+      "sha256": "0afc57f5d09581c2a091cd883b4b32220ff2af649a74ddc06bc6205199eef7c7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:42:01Z"
+    },
+    "fraware/leanverifier": {
+      "full_name": "fraware/leanverifier",
+      "head_sha": "b04208beae426c83e5cbe62df282a0b716814641",
+      "bundle": "bundles/fraware__leanverifier.tar.gz",
+      "bundle_bytes": 41582,
+      "lean_files": 39,
+      "sha256": "0d142c78120633dda3e6f381b8af791e35400d60bcd432a7975cbb23409d5bf4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:42:02Z"
+    },
+    "kongtou20070406/proofline": {
+      "full_name": "kongtou20070406/proofline",
+      "head_sha": "bab4f214ab165c8ceac6186d5cbcaf5e5949470f",
+      "bundle": "bundles/kongtou20070406__proofline.tar.gz",
+      "bundle_bytes": 37679,
+      "lean_files": 8,
+      "sha256": "a2c2d0a5fbfa54c056a095316a46d204416d46da017f75c261a9edda5c227737",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:42:02Z"
+    },
+    "leanprover/KLR": {
+      "full_name": "leanprover/KLR",
+      "head_sha": "7ccd18c174b2f4bd896bb6025eae7ded1386fa7d",
+      "bundle": "bundles/leanprover__KLR.tar.gz",
+      "bundle_bytes": 283007,
+      "lean_files": 123,
+      "sha256": "f6045682e34634c3706c4a219fca1a24f92d202a225f95833b7ac4988eded345",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:42:02Z"
+    },
+    "Roasbeef/finneycurves": {
+      "full_name": "Roasbeef/finneycurves",
+      "head_sha": "41a059df945280752bc9578a394bfcdfa5e3d534",
+      "bundle": "bundles/Roasbeef__finneycurves.tar.gz",
+      "bundle_bytes": 1268075,
+      "lean_files": 39,
+      "sha256": "d9ed599d875da9dceac3cf3401d42d69018fc59d9b80d2263574ebc49ee786ab",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:42:02Z"
+    },
+    "math-inc/strongpnt": {
+      "full_name": "math-inc/strongpnt",
+      "head_sha": "2f5835c322314f55f1026ec2f139d704b7c45c69",
+      "bundle": "bundles/math-inc__strongpnt.tar.gz",
+      "bundle_bytes": 271297,
+      "lean_files": 8,
+      "sha256": "77f83ca4976ace67cf9283a635f82189281f5d50588e98b3fa667a045db1674a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:42:02Z"
+    },
+    "mo271/Zeta5": {
+      "full_name": "mo271/Zeta5",
+      "head_sha": "7fe736760f4b96bfdb4334b68e3b3124ecbe10b0",
+      "bundle": "bundles/mo271__Zeta5.tar.gz",
+      "bundle_bytes": 2107113,
+      "lean_files": 253,
+      "sha256": "ccbaf7a6f16551e9f532408e707a98413e1a4eee4148bf3d7d5a5ccdb0d4ba63",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:42:02Z"
+    },
+    "leanprover/verso-slides": {
+      "full_name": "leanprover/verso-slides",
+      "head_sha": "538005139dab642df15956b9352e6b83d56fee15",
+      "bundle": "bundles/leanprover__verso-slides.tar.gz",
+      "bundle_bytes": 99327,
+      "lean_files": 47,
+      "sha256": "f3127859468813c97f7e23e440183c6bbc2f3df637c9e82dd6d14da548e8fc59",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:42:02Z"
+    },
+    "NyxFoundation/nyxis": {
+      "full_name": "NyxFoundation/nyxis",
+      "head_sha": "df5c9ac7ecc1c5fbc73ed40f5d23c3323e8717ad",
+      "bundle": "bundles/NyxFoundation__nyxis.tar.gz",
+      "bundle_bytes": 329182,
+      "lean_files": 103,
+      "sha256": "262a33832b89bfa3e3f0c8a662ff36247add4f6206b3c7ebb611845d5bd15c50",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:42:02Z"
+    },
+    "nateberkopec/rack-proof": {
+      "full_name": "nateberkopec/rack-proof",
+      "head_sha": "f92ead458fa97cce3b167b6fd15e117e25b26a21",
+      "bundle": "bundles/nateberkopec__rack-proof.tar.gz",
+      "bundle_bytes": 170712,
+      "lean_files": 21,
+      "sha256": "268cefc2be27e6f4d7a46140b3e0a8a81ed621d1e1c46ec71a08bcbfd8105e97",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:42:02Z"
     }
   }
 }
