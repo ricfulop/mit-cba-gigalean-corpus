@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-08T06:42:45Z",
+  "updated_at_utc": "2026-12-08T06:42:56Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -628,13 +628,13 @@
     },
     "teorth/equational_theories": {
       "full_name": "teorth/equational_theories",
-      "head_sha": "3cd33898195c4ac283b3e6fa98619110da1d7f72",
+      "head_sha": "1660a75d032ff763bb551e66faa5511ebef35420",
       "bundle": "bundles/teorth__equational_theories.tar.gz",
-      "bundle_bytes": 1246544,
+      "bundle_bytes": 1246512,
       "lean_files": 1347,
-      "sha256": "d56a3722492d29d19c7ef6477c89fc11fd0fa51990a3d3ae13caf1446b9ab728",
+      "sha256": "8afd23f41e9474dcd47da99aa02488fbf5fa4f25556b05c0da48300047b9f1b8",
       "status": "updated",
-      "updated_at_utc": "2026-12-08T00:49:56Z"
+      "updated_at_utc": "2026-12-08T06:42:54Z"
     },
     "TauCetiProject/TauCetiRoadmap": {
       "full_name": "TauCetiProject/TauCetiRoadmap",
@@ -2367,13 +2367,13 @@
     },
     "lambdaclass/concrete": {
       "full_name": "lambdaclass/concrete",
-      "head_sha": "9c6d25c7d0ce15b6e77efbc12238f821f3a83a9e",
+      "head_sha": "a5b1e99fe49054cf92c5b6764d02b738fcd441ad",
       "bundle": "bundles/lambdaclass__concrete.tar.gz",
-      "bundle_bytes": 3923771,
-      "lean_files": 528,
-      "sha256": "ef49d830f29a33a84ee60ac116922cdf2a300f5313b56d3787356772ea473066",
+      "bundle_bytes": 3929271,
+      "lean_files": 530,
+      "sha256": "43ee675d7edf664ae104b37cf5e903f6a9954075ab848fd30ca5f6824b6c791c",
       "status": "updated",
-      "updated_at_utc": "2026-12-08T00:47:27Z"
+      "updated_at_utc": "2026-12-08T06:42:34Z"
     },
     "Verified-zkEVM/evm-asm": {
       "full_name": "Verified-zkEVM/evm-asm",
@@ -2407,13 +2407,13 @@
     },
     "strata-org/Strata": {
       "full_name": "strata-org/Strata",
-      "head_sha": "0a2e0806cf6dd313b2a2ef3bcbd0fe5a4ec001e9",
+      "head_sha": "27710126556da8c8ce64a3d58784ba0f3e40707f",
       "bundle": "bundles/strata-org__Strata.tar.gz",
-      "bundle_bytes": 9254762,
-      "lean_files": 2181,
-      "sha256": "47ec289cd015defde4d76859f9c238cab521fd1562c4a681e4bf7e57b7cb41c6",
+      "bundle_bytes": 9721203,
+      "lean_files": 2241,
+      "sha256": "a1d664e534cffb18f626191235167f1286bcd3631b75d546848aeea4111d0ef3",
       "status": "updated",
-      "updated_at_utc": "2026-12-08T00:47:32Z"
+      "updated_at_utc": "2026-12-08T06:42:39Z"
     },
     "Verified-zkEVM/leanerVM": {
       "full_name": "Verified-zkEVM/leanerVM",
@@ -4214,6 +4214,126 @@
       "sha256": "80e5b0928a15ee9a12a5e87857cb92e9245d07d41d9aaf6c84f64d97cec5a968",
       "status": "updated",
       "updated_at_utc": "2026-12-08T06:42:31Z"
+    },
+    "kumagi/tinylamb": {
+      "full_name": "kumagi/tinylamb",
+      "head_sha": "117916c3b2d2c35b8d7d6c1e101a929c2a1bed7c",
+      "bundle": "bundles/kumagi__tinylamb.tar.gz",
+      "bundle_bytes": 8227518,
+      "lean_files": 8078,
+      "sha256": "dbe1e671edcd0031a2a7cbca156395ebe0d441d647276ddce1f065a0c1a1cea4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:42:33Z"
+    },
+    "AeneasVerif/kraken": {
+      "full_name": "AeneasVerif/kraken",
+      "head_sha": "120924f904a2c541a446c2cd898a24b44c0181a7",
+      "bundle": "bundles/AeneasVerif__kraken.tar.gz",
+      "bundle_bytes": 195005,
+      "lean_files": 80,
+      "sha256": "858396ea9ff55e83e4aae1294d06d2ee23c1c79c7b3b23bc99754f09994b77be",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:42:34Z"
+    },
+    "h5i-dev/NoCompiler": {
+      "full_name": "h5i-dev/NoCompiler",
+      "head_sha": "a8fe9508a50699d7b9ffbb647097c4a126405e6e",
+      "bundle": "bundles/h5i-dev__NoCompiler.tar.gz",
+      "bundle_bytes": 1953873,
+      "lean_files": 751,
+      "sha256": "f88338af6169a089430c8a9e770b2d8fcac8b9c0f713b3bfb9767d46790d3b3b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:42:35Z"
+    },
+    "leanprover/con-leche": {
+      "full_name": "leanprover/con-leche",
+      "head_sha": "e43b32ccf03c6528d4cb4802bbd9f340377692e4",
+      "bundle": "bundles/leanprover__con-leche.tar.gz",
+      "bundle_bytes": 3595542,
+      "lean_files": 1376,
+      "sha256": "e11301e582801b9028ed51f0b024f12370c0db2641469f47ba10e4e83f4e4edd",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:42:38Z"
+    },
+    "ethereum/EthLib": {
+      "full_name": "ethereum/EthLib",
+      "head_sha": "b199ea5c6c58e9221e8cec04a88ac1f14824645a",
+      "bundle": "bundles/ethereum__EthLib.tar.gz",
+      "bundle_bytes": 9187212,
+      "lean_files": 2372,
+      "sha256": "e35d0765c3eef946ce4eb217461f08d83fbda11d69c6b6df47e34a5275cc8859",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:42:40Z"
+    },
+    "LuminaBench/solved-conjectures": {
+      "full_name": "LuminaBench/solved-conjectures",
+      "head_sha": "aef8a4a7fbb399358cd3453c510f00357a8c17c7",
+      "bundle": "bundles/LuminaBench__solved-conjectures.tar.gz",
+      "bundle_bytes": 1335282,
+      "lean_files": 314,
+      "sha256": "3bb16936977e5e19de6a132a4ad9c84e6ac6b75d83e67e09941c594313adba93",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:42:43Z"
+    },
+    "nikhgarg/AppliedModelingLib": {
+      "full_name": "nikhgarg/AppliedModelingLib",
+      "head_sha": "194edcc95df74806a39b961d10dedddc6e730cce",
+      "bundle": "bundles/nikhgarg__AppliedModelingLib.tar.gz",
+      "bundle_bytes": 14140508,
+      "lean_files": 2232,
+      "sha256": "ee41b46c53b96ccc8723197260aa270b597532ecea5867fb9b7be527ac6e0bd2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:42:47Z"
+    },
+    "leochlon/tiny-bayes": {
+      "full_name": "leochlon/tiny-bayes",
+      "head_sha": "c7f2ae616ff42665bd1276db36ebde765a94a302",
+      "bundle": "bundles/leochlon__tiny-bayes.tar.gz",
+      "bundle_bytes": 96423687,
+      "lean_files": 4514,
+      "sha256": "932da9c9dbf6c9e040c40a66d095c502743e43dae8c99e7a8ffaa9ac4f308747",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:42:49Z"
+    },
+    "exaspec/leanexe": {
+      "full_name": "exaspec/leanexe",
+      "head_sha": "2df348589d89c42a78ff29b5bce88ccfa622218e",
+      "bundle": "bundles/exaspec__leanexe.tar.gz",
+      "bundle_bytes": 9711588,
+      "lean_files": 4249,
+      "sha256": "1425564fef221f375fe9b57ba14e7d18253c4f2be33be26719462b989f36f38b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:42:52Z"
+    },
+    "1337isnot1337/solved-conjectures": {
+      "full_name": "1337isnot1337/solved-conjectures",
+      "head_sha": "4a062c00d820c927983f49600afecd29c6b0c405",
+      "bundle": "bundles/1337isnot1337__solved-conjectures.tar.gz",
+      "bundle_bytes": 41688648,
+      "lean_files": 8375,
+      "sha256": "63ef7392c5eb1bf8b09058473edfac5d79f19bd418bea81e59ae1e9f7b8661c5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:42:53Z"
+    },
+    "opencompl/veir": {
+      "full_name": "opencompl/veir",
+      "head_sha": "bcf4de6aec05532f833366bab26219d4e177d577",
+      "bundle": "bundles/opencompl__veir.tar.gz",
+      "bundle_bytes": 909500,
+      "lean_files": 458,
+      "sha256": "0f4eae685430cb421217124c963be36c006fc7fe8a9df21ff31f34004fd41002",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:42:55Z"
+    },
+    "linglib-community/linglib": {
+      "full_name": "linglib-community/linglib",
+      "head_sha": "2102620e3557557ca33ab2fe354585f531df7f87",
+      "bundle": "bundles/linglib-community__linglib.tar.gz",
+      "bundle_bytes": 5941318,
+      "lean_files": 2086,
+      "sha256": "7edf14c814b5bb301b0781539ee8b622a59bd070e69a631fcd4121436c547904",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T06:42:56Z"
     }
   }
 }
