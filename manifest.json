@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-08T00:46:32Z",
+  "updated_at_utc": "2026-12-08T00:46:38Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -261,13 +261,13 @@
     },
     "google-deepmind/formal-papers-1990s": {
       "full_name": "google-deepmind/formal-papers-1990s",
-      "head_sha": "b7d574de39a34abc00f1770daaf1a3cda42aa588",
+      "head_sha": "cc99db48c8402cd3d2e4f8e8b7efba837d5dab81",
       "bundle": "bundles/google-deepmind__formal-papers-1990s.tar.gz",
-      "bundle_bytes": 123743,
+      "bundle_bytes": 123744,
       "lean_files": 9,
-      "sha256": "6a8773a96280c1b6b96e13eecf3319b44fdbee156ab3524db381bc905bf43143",
+      "sha256": "7d3603cf7afae8d93670df65aecf6dec9cb364025927a3d13962611ff19358f5",
       "status": "updated",
-      "updated_at_utc": "2026-12-06T22:09:44Z"
+      "updated_at_utc": "2026-12-08T00:46:24Z"
     },
     "google-deepmind/formal-papers-2000": {
       "full_name": "google-deepmind/formal-papers-2000",
@@ -281,13 +281,13 @@
     },
     "google-deepmind/formal-papers-2001": {
       "full_name": "google-deepmind/formal-papers-2001",
-      "head_sha": "3ee79061ba12c2bb12830076bc77b23c5e0c3fdb",
+      "head_sha": "6370156a739ed09736beb17c36e7404d7cdad39f",
       "bundle": "bundles/google-deepmind__formal-papers-2001.tar.gz",
-      "bundle_bytes": 219237,
+      "bundle_bytes": 219221,
       "lean_files": 17,
-      "sha256": "ef07904c64a095c0d6ec45af8b7100060d915ff25201a58c46d07a5feddc6f25",
+      "sha256": "550f616b2904b3649e8f43b0fe173cb903036092d4145cddca10d16ba4381e7e",
       "status": "updated",
-      "updated_at_utc": "2026-12-06T22:09:44Z"
+      "updated_at_utc": "2026-12-08T00:46:25Z"
     },
     "google-deepmind/formal-papers-2008": {
       "full_name": "google-deepmind/formal-papers-2008",
@@ -974,6 +974,136 @@
       "sha256": "4ad2d6024d7f05b79c87eaa225decbe10515793baa96e329f091c97fab6e4d11",
       "status": "updated",
       "updated_at_utc": "2026-12-08T00:46:24Z"
+    },
+    "Verilean/eproof": {
+      "full_name": "Verilean/eproof",
+      "head_sha": "fe2d4e1f23a81b7ac2157ae72d313b10ffc6cd62",
+      "bundle": "bundles/Verilean__eproof.tar.gz",
+      "bundle_bytes": 23917,
+      "lean_files": 11,
+      "sha256": "8bb9a8b6733285c1e40d33a97b49a58a7d72b9a6dd5b9770c75ac978f9fdea2f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:24Z"
+    },
+    "James-Hanson/junk-theorems-in-lean": {
+      "full_name": "James-Hanson/junk-theorems-in-lean",
+      "head_sha": "ad06d7d3b0826eeec9ac877a38fc362d0eb905ee",
+      "bundle": "bundles/James-Hanson__junk-theorems-in-lean.tar.gz",
+      "bundle_bytes": 14098,
+      "lean_files": 1,
+      "sha256": "f9bda555f44b6d66f8afe0f151439eb1e4c4caea2abff3e6689269e652bb6426",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:24Z"
+    },
+    "leanprover/lean4-cli": {
+      "full_name": "leanprover/lean4-cli",
+      "head_sha": "ede83ee5d3be8ccd213d851768a67f53536c52b1",
+      "bundle": "bundles/leanprover__lean4-cli.tar.gz",
+      "bundle_bytes": 23330,
+      "lean_files": 5,
+      "sha256": "f6a1926f20e87531937da396f1d910a8095e2367afa11dd69370167039ef1878",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:24Z"
+    },
+    "reilabs/proven-zk": {
+      "full_name": "reilabs/proven-zk",
+      "head_sha": "fd156e1a0a0771271b7871972f428b0c93b5b56e",
+      "bundle": "bundles/reilabs__proven-zk.tar.gz",
+      "bundle_bytes": 16498,
+      "lean_files": 14,
+      "sha256": "776df377019ae9450528da92f94af2f143ba51c9d11f0a1fc7ad1919ce3ccd49",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:24Z"
+    },
+    "Verilean/mechproof": {
+      "full_name": "Verilean/mechproof",
+      "head_sha": "71ea7ce7ac3feddfa1bdffafe976064df3c91fee",
+      "bundle": "bundles/Verilean__mechproof.tar.gz",
+      "bundle_bytes": 41756,
+      "lean_files": 28,
+      "sha256": "e5811326713e57db05d646cfee7a1b76ad909d139682f5cd9735f1b775c1ecd9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:24Z"
+    },
+    "Verilean/gungnir-operator": {
+      "full_name": "Verilean/gungnir-operator",
+      "head_sha": "3cfae110f1bbb68abf0312188c53e8c21b2b46fe",
+      "bundle": "bundles/Verilean__gungnir-operator.tar.gz",
+      "bundle_bytes": 58679,
+      "lean_files": 19,
+      "sha256": "b48b1ae09b3e7f4811f612e8448783b775976bc90d70fc4df0e35576a6d304a6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:25Z"
+    },
+    "google-deepmind/formal-imo": {
+      "full_name": "google-deepmind/formal-imo",
+      "head_sha": "a85d84b97c8e88a352c136b1e29c355139609bea",
+      "bundle": "bundles/google-deepmind__formal-imo.tar.gz",
+      "bundle_bytes": 96197,
+      "lean_files": 262,
+      "sha256": "e5cf28667f9277d4a2cae773a1d10eb3737c1ce0a3185fbab39146c3eca4e3d7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:25Z"
+    },
+    "leanprover-community/plausible": {
+      "full_name": "leanprover-community/plausible",
+      "head_sha": "10a034bc597af9a00d9a375e525ec4a2cc927a07",
+      "bundle": "bundles/leanprover-community__plausible.tar.gz",
+      "bundle_bytes": 42683,
+      "lean_files": 28,
+      "sha256": "b7fd2d92ff6017150a3fd86bc0fbf5be40cf7501e8fa1104edc121e9ee7f0947",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:25Z"
+    },
+    "leanprover-community/LeanProject": {
+      "full_name": "leanprover-community/LeanProject",
+      "head_sha": "a85146987d52bc20d9e5d7f094c35717d9bbc6d4",
+      "bundle": "bundles/leanprover-community__LeanProject.tar.gz",
+      "bundle_bytes": 9014,
+      "lean_files": 2,
+      "sha256": "d0df6430ae903a9827df30a4f74e27b483827942a2e99554898edb0da431221d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:25Z"
+    },
+    "rami3l/PLFaLean": {
+      "full_name": "rami3l/PLFaLean",
+      "head_sha": "f36a8a17f6d52b831bde86b046b837d66476851d",
+      "bundle": "bundles/rami3l__PLFaLean.tar.gz",
+      "bundle_bytes": 49641,
+      "lean_files": 20,
+      "sha256": "5f1999d511f26b2052642eb80e6f41f196704532e054b429dfa9f0cfe4f9dcb6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:25Z"
+    },
+    "math-inc/ZkLinalg": {
+      "full_name": "math-inc/ZkLinalg",
+      "head_sha": "ba8d295cd7f142957768e9364a6fb3536c97c69c",
+      "bundle": "bundles/math-inc__ZkLinalg.tar.gz",
+      "bundle_bytes": 29576,
+      "lean_files": 2,
+      "sha256": "394b37afd7cfa41840312aa51811084878e93b7ae347d59972d523b9a7f6f5d3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:25Z"
+    },
+    "AxiomMath/CFSGCorollary": {
+      "full_name": "AxiomMath/CFSGCorollary",
+      "head_sha": "22c642fc61d6a010107d71559357365cfc4459cf",
+      "bundle": "bundles/AxiomMath__CFSGCorollary.tar.gz",
+      "bundle_bytes": 190061,
+      "lean_files": 91,
+      "sha256": "4e4419dd4ff7201d10fab77ac7e4b8b9cd3a5c7685e4525da105077976295ed5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:25Z"
+    },
+    "JOSHCLUNE/LeanHammer": {
+      "full_name": "JOSHCLUNE/LeanHammer",
+      "head_sha": "93ab54b694b29352ac4a5862cd218a314c4501bd",
+      "bundle": "bundles/JOSHCLUNE__LeanHammer.tar.gz",
+      "bundle_bytes": 37484,
+      "lean_files": 10,
+      "sha256": "12a77cd2b533a5580a93e14ba143a87b3965bdea3dd36e7beed72081428f36ea",
+      "status": "updated",
+      "updated_at_utc": "2026-12-08T00:46:25Z"
     }
   }
 }
