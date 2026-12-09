@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-09T18:36:56Z",
+  "updated_at_utc": "2026-12-09T18:37:04Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -5434,6 +5434,156 @@
       "sha256": "6b56894f52b847ce4846f23326c2d64ac7af2fb31cced871492dae686eb16e3a",
       "status": "updated",
       "updated_at_utc": "2026-12-09T18:36:48Z"
+    },
+    "oOo0oOo/LeanDoomed": {
+      "full_name": "oOo0oOo/LeanDoomed",
+      "head_sha": "0d4dcb505cfe68c5a650de5ee64e5ad22c098cc5",
+      "bundle": "bundles/oOo0oOo__LeanDoomed.tar.gz",
+      "bundle_bytes": 8936,
+      "lean_files": 6,
+      "sha256": "abfc96bc1b6d093b97a7fb39c00811a5cf5e790747ad971d2628a65e98c09a93",
+      "status": "updated",
+      "updated_at_utc": "2026-12-09T18:36:48Z"
+    },
+    "ATOMSLab/LeanLJ": {
+      "full_name": "ATOMSLab/LeanLJ",
+      "head_sha": "7ef4fe84a4f29a502663a55daa2358e893df83b3",
+      "bundle": "bundles/ATOMSLab__LeanLJ.tar.gz",
+      "bundle_bytes": 16149,
+      "lean_files": 11,
+      "sha256": "5d98e647e502503beebf9a229d0b36552ffa3f4837ed21061b0edeeba301a1d3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-09T18:36:48Z"
+    },
+    "paulch42/lean-spec": {
+      "full_name": "paulch42/lean-spec",
+      "head_sha": "11bea8b249a2711b84df98ea786c9a40968d3b38",
+      "bundle": "bundles/paulch42__lean-spec.tar.gz",
+      "bundle_bytes": 43980,
+      "lean_files": 16,
+      "sha256": "e6613433ac5c119b8cb0617df9a17b53c396d520be0ce300b5644f7464534c8a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-09T18:36:48Z"
+    },
+    "ionathanch/MutualInduction": {
+      "full_name": "ionathanch/MutualInduction",
+      "head_sha": "a4a2f5e938f8e22f4dde83f3bc93e7c3be2d51d0",
+      "bundle": "bundles/ionathanch__MutualInduction.tar.gz",
+      "bundle_bytes": 31046,
+      "lean_files": 17,
+      "sha256": "9513ba4d794068bbcc87a1a36573988b0b3641f4e9939a3c50d530208a3d35ab",
+      "status": "updated",
+      "updated_at_utc": "2026-12-09T18:36:48Z"
+    },
+    "Seasawher/mdgen": {
+      "full_name": "Seasawher/mdgen",
+      "head_sha": "2fe9cd5132990f96191dfa621190581e0333cbef",
+      "bundle": "bundles/Seasawher__mdgen.tar.gz",
+      "bundle_bytes": 11994,
+      "lean_files": 17,
+      "sha256": "80487c459571e7c58d1f15c94bd21551dba9540d03dcfc86a61feceb93162e47",
+      "status": "updated",
+      "updated_at_utc": "2026-12-09T18:36:48Z"
+    },
+    "nomeata/lean-wf-induct": {
+      "full_name": "nomeata/lean-wf-induct",
+      "head_sha": "3777f85c40df1dd4503e33aa2b8c4e5999c07816",
+      "bundle": "bundles/nomeata__lean-wf-induct.tar.gz",
+      "bundle_bytes": 25506,
+      "lean_files": 14,
+      "sha256": "5c6b13a6a63f27a0081ddeab93092c1559fbb087afe8c80385c70a10a1746d0d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-09T18:36:48Z"
+    },
+    "lenianiva/Prismriver": {
+      "full_name": "lenianiva/Prismriver",
+      "head_sha": "b54efbfaf259e9cf4d6186c8fb7998456821d568",
+      "bundle": "bundles/lenianiva__Prismriver.tar.gz",
+      "bundle_bytes": 39753,
+      "lean_files": 35,
+      "sha256": "90bfaf4f6a6432bb3750adc64fd3b6622fe6d8adbdcf6407418618e6c336c8dd",
+      "status": "updated",
+      "updated_at_utc": "2026-12-09T18:36:49Z"
+    },
+    "lunsong/JaxProof": {
+      "full_name": "lunsong/JaxProof",
+      "head_sha": "2f8ffc21eca44a448776018737449a0b6bacb4a3",
+      "bundle": "bundles/lunsong__JaxProof.tar.gz",
+      "bundle_bytes": 73358,
+      "lean_files": 35,
+      "sha256": "63f5f6b398791ab3a53f1a339e7210982975f9a609a7a34d407ea58e6352af0e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-09T18:36:49Z"
+    },
+    "ImperialCollegeLondon/IUM": {
+      "full_name": "ImperialCollegeLondon/IUM",
+      "head_sha": "09b6ff9c1dd270676b78f5c98721f715ee2e0f76",
+      "bundle": "bundles/ImperialCollegeLondon__IUM.tar.gz",
+      "bundle_bytes": 47303,
+      "lean_files": 25,
+      "sha256": "2b52535f3941783f007db215a9ee7882fe59f2a25277d1af4c11828561f0e870",
+      "status": "updated",
+      "updated_at_utc": "2026-12-09T18:36:49Z"
+    },
+    "b-mehta/ABC-Exceptions": {
+      "full_name": "b-mehta/ABC-Exceptions",
+      "head_sha": "d8ace7bbaa232b2b3df40f1cbd8ff4b45eed16d3",
+      "bundle": "bundles/b-mehta__ABC-Exceptions.tar.gz",
+      "bundle_bytes": 36907,
+      "lean_files": 5,
+      "sha256": "b3f5890c0427e8829585c30108e8d6dc4583fd529086f18a6718b93845a134e4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-09T18:36:49Z"
+    },
+    "leanprover/sos": {
+      "full_name": "leanprover/sos",
+      "head_sha": "fb7ae417609093f04cf0608dc92e9343550c2ae4",
+      "bundle": "bundles/leanprover__sos.tar.gz",
+      "bundle_bytes": 111449,
+      "lean_files": 54,
+      "sha256": "4e8eee3a635ce5fc63e0765c45b3ae86b173639b2400febacdd5ae245194c619",
+      "status": "updated",
+      "updated_at_utc": "2026-12-09T18:36:49Z"
+    },
+    "abdoo8080/lean-cvc5": {
+      "full_name": "abdoo8080/lean-cvc5",
+      "head_sha": "8744fd2b77e226858177cd41de600b7ff6041fa9",
+      "bundle": "bundles/abdoo8080__lean-cvc5.tar.gz",
+      "bundle_bytes": 133742,
+      "lean_files": 31,
+      "sha256": "af46996cfa2e298a238f13473f479d7158cadda522cb6b9de57915ac8ca90717",
+      "status": "updated",
+      "updated_at_utc": "2026-12-09T18:36:49Z"
+    },
+    "leanprover/hex-lll": {
+      "full_name": "leanprover/hex-lll",
+      "head_sha": "70f0eaecf3f70fc842d8ea0a82b29a10b3820aa0",
+      "bundle": "bundles/leanprover__hex-lll.tar.gz",
+      "bundle_bytes": 32482,
+      "lean_files": 11,
+      "sha256": "75a9b29c312454f75eac10567ba43df83e93f03eef5585ccd031dc080e8af63c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-09T18:36:49Z"
+    },
+    "haskell-spec/haskell-spec": {
+      "full_name": "haskell-spec/haskell-spec",
+      "head_sha": "d941b26f830712cdc027e04400ad94d3095dab6b",
+      "bundle": "bundles/haskell-spec__haskell-spec.tar.gz",
+      "bundle_bytes": 30766,
+      "lean_files": 28,
+      "sha256": "9d5fc9716d9b28e1f521ca4db5f41ddc416774cf6b81d7a022c043da610196d7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-09T18:36:49Z"
+    },
+    "lindy-labs/aegis": {
+      "full_name": "lindy-labs/aegis",
+      "head_sha": "cf8bdbd2e3224539fbf91fe6316eda13d4a44a99",
+      "bundle": "bundles/lindy-labs__aegis.tar.gz",
+      "bundle_bytes": 62534,
+      "lean_files": 152,
+      "sha256": "9cb99c8495b8688426b6446688459b402f291d911e65fdbc99bec390706363ee",
+      "status": "updated",
+      "updated_at_utc": "2026-12-09T18:36:49Z"
     }
   }
 }
