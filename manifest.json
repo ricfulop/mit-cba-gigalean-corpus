@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-09T18:36:44Z",
+  "updated_at_utc": "2026-12-09T18:36:49Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -5134,6 +5134,156 @@
       "sha256": "ffcbbd60d32c09c7958aa43305d4b222a7741cab959bcf8fe1830cb64f74b31f",
       "status": "updated",
       "updated_at_utc": "2026-12-09T18:36:44Z"
+    },
+    "logical-intelligence/proofs": {
+      "full_name": "logical-intelligence/proofs",
+      "head_sha": "0dbb9215f472c532ca8af1376ed58a7ebca6dec2",
+      "bundle": "bundles/logical-intelligence__proofs.tar.gz",
+      "bundle_bytes": 89477,
+      "lean_files": 2,
+      "sha256": "47888905a84362c63903d68d7f181cd47717704ca4ea9eaa81feaf8e5f77e797",
+      "status": "updated",
+      "updated_at_utc": "2026-12-09T18:36:44Z"
+    },
+    "sorrachai/FAA2025": {
+      "full_name": "sorrachai/FAA2025",
+      "head_sha": "4b51be32d9122003635045c599a4c49e56d44099",
+      "bundle": "bundles/sorrachai__FAA2025.tar.gz",
+      "bundle_bytes": 51866,
+      "lean_files": 68,
+      "sha256": "6e111d98b723f6007ddaaf4375126f40f70e90c1c57818b77390063965fb6e27",
+      "status": "updated",
+      "updated_at_utc": "2026-12-09T18:36:44Z"
+    },
+    "0art0/lean-slides": {
+      "full_name": "0art0/lean-slides",
+      "head_sha": "eb5f98fd9619aec9e9262382223c3d68fe208356",
+      "bundle": "bundles/0art0__lean-slides.tar.gz",
+      "bundle_bytes": 16871,
+      "lean_files": 4,
+      "sha256": "45d627c8e12e9c76e6e3e144df26030a0ff9618836087b53792b1c46ddcf1b6e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-09T18:36:44Z"
+    },
+    "arthur-adjedj/Leanduction": {
+      "full_name": "arthur-adjedj/Leanduction",
+      "head_sha": "78c591064b5e0e55277a5f67cab20acc45d9c1bb",
+      "bundle": "bundles/arthur-adjedj__Leanduction.tar.gz",
+      "bundle_bytes": 10353,
+      "lean_files": 8,
+      "sha256": "7babc7cab20b2d98b971553fb5ecb8e39c49bb928f0521c049922d78a16e1025",
+      "status": "updated",
+      "updated_at_utc": "2026-12-09T18:36:44Z"
+    },
+    "ISTA-PLV/coinductive": {
+      "full_name": "ISTA-PLV/coinductive",
+      "head_sha": "80c6b7058c399ada4b27d97a97a04e30af1f76cd",
+      "bundle": "bundles/ISTA-PLV__coinductive.tar.gz",
+      "bundle_bytes": 38541,
+      "lean_files": 28,
+      "sha256": "192728bd1bfe7a0284f398b816205f515407434cee9d1aaed2aa64c84c3c0e26",
+      "status": "updated",
+      "updated_at_utc": "2026-12-09T18:36:45Z"
+    },
+    "JoshuaPurtell/lithe": {
+      "full_name": "JoshuaPurtell/lithe",
+      "head_sha": "67fc8d0ada1fa17430005cb0eb60e86bae853594",
+      "bundle": "bundles/JoshuaPurtell__lithe.tar.gz",
+      "bundle_bytes": 48501,
+      "lean_files": 99,
+      "sha256": "1ec4d8d64c2c169c98994c03b06e02007279e53d51cdd6f757181a9278464163",
+      "status": "updated",
+      "updated_at_utc": "2026-12-09T18:36:45Z"
+    },
+    "arthurpaulino/LeanMySQL": {
+      "full_name": "arthurpaulino/LeanMySQL",
+      "head_sha": "803d171225406ca516d5d5f7709a3c9ced97f486",
+      "bundle": "bundles/arthurpaulino__LeanMySQL.tar.gz",
+      "bundle_bytes": 11820,
+      "lean_files": 8,
+      "sha256": "4f97de53fc87474cb6462e8a1b6173c9e86cf3a597b4c21f800ca5f941100ca7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-09T18:36:45Z"
+    },
+    "madvorak/read-lean": {
+      "full_name": "madvorak/read-lean",
+      "head_sha": "ad424b95eba1c815823f295df8eec963d4c57acb",
+      "bundle": "bundles/madvorak__read-lean.tar.gz",
+      "bundle_bytes": 5481,
+      "lean_files": 2,
+      "sha256": "b5ecacb893f49f5c1f967e5ee85d213b4cd35d2127932a41c79bdc82ec825846",
+      "status": "updated",
+      "updated_at_utc": "2026-12-09T18:36:45Z"
+    },
+    "jsm28/IMOLean": {
+      "full_name": "jsm28/IMOLean",
+      "head_sha": "e65931e473848e54c077b17fcd6e0a526aa5cd45",
+      "bundle": "bundles/jsm28__IMOLean.tar.gz",
+      "bundle_bytes": 32544,
+      "lean_files": 39,
+      "sha256": "9096c75767e2e05e65cd9d6ace8a1fee01b466e1ee4ce78f7f293e72169e8bd4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-09T18:36:45Z"
+    },
+    "palladin/lean-eff": {
+      "full_name": "palladin/lean-eff",
+      "head_sha": "7adc93de965c30d02b8a8035c2c7efd0dcc75337",
+      "bundle": "bundles/palladin__lean-eff.tar.gz",
+      "bundle_bytes": 33154,
+      "lean_files": 22,
+      "sha256": "6db3ee0dc70b14490c047cea7e1ab5e6792151587d110f06c3a24361c60db72a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-09T18:36:45Z"
+    },
+    "Anderssorby/SDL.lean": {
+      "full_name": "Anderssorby/SDL.lean",
+      "head_sha": "8d15cba565d8a8208b620e2ef954be25a9feedcb",
+      "bundle": "bundles/Anderssorby__SDL.lean.tar.gz",
+      "bundle_bytes": 7973,
+      "lean_files": 5,
+      "sha256": "22381880d10561a350943c97d803d31444c5782a34b5faf7c158491bbf1cbe0b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-09T18:36:45Z"
+    },
+    "PeterKementzey/graph-library-for-lean4": {
+      "full_name": "PeterKementzey/graph-library-for-lean4",
+      "head_sha": "913d75d381c9e0f27fb8f98117b52e15573fd1d6",
+      "bundle": "bundles/PeterKementzey__graph-library-for-lean4.tar.gz",
+      "bundle_bytes": 16786,
+      "lean_files": 16,
+      "sha256": "2eecbeb08513a9ae0dca437617c78f88b61ae978e2408a5bee8dc6dad359b683",
+      "status": "updated",
+      "updated_at_utc": "2026-12-09T18:36:46Z"
+    },
+    "NethermindEth/CertiPlonk": {
+      "full_name": "NethermindEth/CertiPlonk",
+      "head_sha": "3f04c97b67e2c42e6dbf0b38df8fa61977d3ae0d",
+      "bundle": "bundles/NethermindEth__CertiPlonk.tar.gz",
+      "bundle_bytes": 14121,
+      "lean_files": 9,
+      "sha256": "3f898c375af7f5158aac791955693b2dd213882cbe1bdb4947ecea12c02c9a8e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-09T18:36:46Z"
+    },
+    "hanwenzhu/premise-selection": {
+      "full_name": "hanwenzhu/premise-selection",
+      "head_sha": "8396b399e295b73231589f8fa126f898d7878b3a",
+      "bundle": "bundles/hanwenzhu__premise-selection.tar.gz",
+      "bundle_bytes": 16825,
+      "lean_files": 6,
+      "sha256": "50a4a17a6c41605517c9d30c3a39d7ca057438785fed9bd58feb40204e17e18c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-09T18:36:46Z"
+    },
+    "vltanh/lean4-analysis-tao": {
+      "full_name": "vltanh/lean4-analysis-tao",
+      "head_sha": "bac39612b3745469e620212947a573eb91154166",
+      "bundle": "bundles/vltanh__lean4-analysis-tao.tar.gz",
+      "bundle_bytes": 35435,
+      "lean_files": 14,
+      "sha256": "b7cf277ce6f89e2d0f1884a0e043684533fe0dceae08ea340ba50d478ac44a7e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-09T18:36:46Z"
     }
   }
 }
