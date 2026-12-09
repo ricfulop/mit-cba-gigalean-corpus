@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-09T12:50:09Z",
+  "updated_at_utc": "2026-12-09T18:36:44Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -4984,6 +4984,156 @@
       "sha256": "7d44cb57de77ea9f1a0fc9e8333165b4d05bb20047128d583c687347ccd3448b",
       "status": "updated",
       "updated_at_utc": "2026-12-09T12:50:09Z"
+    },
+    "T-Brick/lean2wasm": {
+      "full_name": "T-Brick/lean2wasm",
+      "head_sha": "28620e1f33e0772e90b036db12ed099a734b4b19",
+      "bundle": "bundles/T-Brick__lean2wasm.tar.gz",
+      "bundle_bytes": 3875,
+      "lean_files": 3,
+      "sha256": "a9dabe7db9d3483ec38d6d7cfefbf43282ec8abcda68113d1738dcac8529c39a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-09T18:36:43Z"
+    },
+    "argumentcomputer/RustFFI.lean": {
+      "full_name": "argumentcomputer/RustFFI.lean",
+      "head_sha": "af3a8f68d1657d4db9cac43e9bbba0bec1aaf1ad",
+      "bundle": "bundles/argumentcomputer__RustFFI.lean.tar.gz",
+      "bundle_bytes": 1764,
+      "lean_files": 2,
+      "sha256": "db1f0a183f1b95d5d5703a99a27b284efe678e13396b14d0fd00326c49c9f4f9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-09T18:36:43Z"
+    },
+    "marcusrossel/verified-compiler": {
+      "full_name": "marcusrossel/verified-compiler",
+      "head_sha": "6940e67e5ec2d846310a927c2211d2b94f69162c",
+      "bundle": "bundles/marcusrossel__verified-compiler.tar.gz",
+      "bundle_bytes": 5288,
+      "lean_files": 1,
+      "sha256": "30669ac4b7142d54fbe19cde93aa9c49c40a451374e7c1d386ae3202de94e086",
+      "status": "updated",
+      "updated_at_utc": "2026-12-09T18:36:43Z"
+    },
+    "digama0/ast_export": {
+      "full_name": "digama0/ast_export",
+      "head_sha": "48092798045976347e413cedd4e3ecb9c76f1141",
+      "bundle": "bundles/digama0__ast_export.tar.gz",
+      "bundle_bytes": 7712,
+      "lean_files": 3,
+      "sha256": "a57249b303f1247195d4074252efdc79948b618ac5a5b792158cef31265a09f1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-09T18:36:43Z"
+    },
+    "arthurpaulino/NumLean": {
+      "full_name": "arthurpaulino/NumLean",
+      "head_sha": "ed5e568cafc3eddf2aa62fc04eda0d06e6b9bb47",
+      "bundle": "bundles/arthurpaulino__NumLean.tar.gz",
+      "bundle_bytes": 4006,
+      "lean_files": 6,
+      "sha256": "0a2204a3d4abdcb4f978c20cc273f43d19a0bc57ea4ee5d811f6e92ef1378a9b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-09T18:36:43Z"
+    },
+    "hargoniX/socket.lean": {
+      "full_name": "hargoniX/socket.lean",
+      "head_sha": "b124ed93a4f5c7c439fd2cce84fa991698a298c5",
+      "bundle": "bundles/hargoniX__socket.lean.tar.gz",
+      "bundle_bytes": 6762,
+      "lean_files": 3,
+      "sha256": "1f82f014d9574b909bb7380cc142f0f99f97e82c6268c741b8e950904cd20961",
+      "status": "updated",
+      "updated_at_utc": "2026-12-09T18:36:43Z"
+    },
+    "kim-em/llm": {
+      "full_name": "kim-em/llm",
+      "head_sha": "d666d155610677658b6a5d3c81959d3ceb848b41",
+      "bundle": "bundles/kim-em__llm.tar.gz",
+      "bundle_bytes": 11876,
+      "lean_files": 12,
+      "sha256": "7e856c4c1b89a6ffddb632f0973e98d5f43995b9d30326042922c09b4d9df97a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-09T18:36:43Z"
+    },
+    "PnVDiscord/software-foundations-lean": {
+      "full_name": "PnVDiscord/software-foundations-lean",
+      "head_sha": "bc5e4983350b7d15340f357a92764f00936a7dcf",
+      "bundle": "bundles/PnVDiscord__software-foundations-lean.tar.gz",
+      "bundle_bytes": 22519,
+      "lean_files": 7,
+      "sha256": "6ae1225d73953b1499c57b315d931a6511ecc478f0552e20f50cefd8ca6f7063",
+      "status": "updated",
+      "updated_at_utc": "2026-12-09T18:36:43Z"
+    },
+    "awodey/joyal": {
+      "full_name": "awodey/joyal",
+      "head_sha": "204ed6b16da16c9d58dddb9ff187cd410df8a8c8",
+      "bundle": "bundles/awodey__joyal.tar.gz",
+      "bundle_bytes": 4040,
+      "lean_files": 2,
+      "sha256": "50169453da89b3affbcd56a2def9de8cc912efd698c421a9560c37c56e44c1e1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-09T18:36:43Z"
+    },
+    "yangky11/lean4-example": {
+      "full_name": "yangky11/lean4-example",
+      "head_sha": "7761283d0aed994cd1c7e893786212d2a01d159e",
+      "bundle": "bundles/yangky11__lean4-example.tar.gz",
+      "bundle_bytes": 1211,
+      "lean_files": 2,
+      "sha256": "96ba807b557eada921f63dbcb5abf9cedc997559dcd6e0dba2c677a69d16ef90",
+      "status": "updated",
+      "updated_at_utc": "2026-12-09T18:36:43Z"
+    },
+    "T-Brick/DateTime": {
+      "full_name": "T-Brick/DateTime",
+      "head_sha": "da61e2a33603306a2466f4fbda0d225dc95384d2",
+      "bundle": "bundles/T-Brick__DateTime.tar.gz",
+      "bundle_bytes": 21676,
+      "lean_files": 9,
+      "sha256": "936757a8181df2ed515e406f0423262686eb719943d056bfd98c7fcb42e381ad",
+      "status": "updated",
+      "updated_at_utc": "2026-12-09T18:36:44Z"
+    },
+    "predictable-machines/lean4-json-schema": {
+      "full_name": "predictable-machines/lean4-json-schema",
+      "head_sha": "731341725391922d94ffa3717415c8dd755697c7",
+      "bundle": "bundles/predictable-machines__lean4-json-schema.tar.gz",
+      "bundle_bytes": 29452,
+      "lean_files": 17,
+      "sha256": "52e7c4ff185e5acda7f8b8be97655e9f77113ef2843191e60e729e3d13803911",
+      "status": "updated",
+      "updated_at_utc": "2026-12-09T18:36:44Z"
+    },
+    "siddhartha-gadgil/MetaExamples": {
+      "full_name": "siddhartha-gadgil/MetaExamples",
+      "head_sha": "edbb75e784db19846a1c19841e182b797afc18bb",
+      "bundle": "bundles/siddhartha-gadgil__MetaExamples.tar.gz",
+      "bundle_bytes": 16473,
+      "lean_files": 18,
+      "sha256": "ba7ef0ee400f6ce2c6d65c133cf3b431d5d912e382cfc1d0c5543c7d8465e458",
+      "status": "updated",
+      "updated_at_utc": "2026-12-09T18:36:44Z"
+    },
+    "nomeata/lean-calcify": {
+      "full_name": "nomeata/lean-calcify",
+      "head_sha": "b89b823f26eb35a1d9ed57af2663128d6b3a35c2",
+      "bundle": "bundles/nomeata__lean-calcify.tar.gz",
+      "bundle_bytes": 11937,
+      "lean_files": 4,
+      "sha256": "2ab76c4d55912e19ef2ce4164273fded8277b00abce2e06b77306b97197dbf3d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-09T18:36:44Z"
+    },
+    "VCA-EPFL/leanses": {
+      "full_name": "VCA-EPFL/leanses",
+      "head_sha": "5573a1bb0353555e18c8987306e587705ed80452",
+      "bundle": "bundles/VCA-EPFL__leanses.tar.gz",
+      "bundle_bytes": 13123,
+      "lean_files": 10,
+      "sha256": "ffcbbd60d32c09c7958aa43305d4b222a7741cab959bcf8fe1830cb64f74b31f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-09T18:36:44Z"
     }
   }
 }
