@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-09T18:36:49Z",
+  "updated_at_utc": "2026-12-09T18:36:56Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -5284,6 +5284,156 @@
       "sha256": "b7cf277ce6f89e2d0f1884a0e043684533fe0dceae08ea340ba50d478ac44a7e",
       "status": "updated",
       "updated_at_utc": "2026-12-09T18:36:46Z"
+    },
+    "codyroux/traat-lean": {
+      "full_name": "codyroux/traat-lean",
+      "head_sha": "b70ae966319e025775f94b1767995b8f4b58d197",
+      "bundle": "bundles/codyroux__traat-lean.tar.gz",
+      "bundle_bytes": 33214,
+      "lean_files": 6,
+      "sha256": "4df2bea5b057c484a05ea9d5a98473fd18a8e543e3b3b940fb334295379412db",
+      "status": "updated",
+      "updated_at_utc": "2026-12-09T18:36:46Z"
+    },
+    "FWuermse/lean-postgres": {
+      "full_name": "FWuermse/lean-postgres",
+      "head_sha": "f48537f1e229f9efd969dd3ac756d1f184cb8589",
+      "bundle": "bundles/FWuermse__lean-postgres.tar.gz",
+      "bundle_bytes": 27767,
+      "lean_files": 19,
+      "sha256": "ed0d5f6300296d12aa603e8bfc698ad432b3c319b3992181f74eed9020adbae4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-09T18:36:46Z"
+    },
+    "hargoniX/Leanwuzla": {
+      "full_name": "hargoniX/Leanwuzla",
+      "head_sha": "b752f8b2f8f420aa95a106cc57dd5ea8e9794ab9",
+      "bundle": "bundles/hargoniX__Leanwuzla.tar.gz",
+      "bundle_bytes": 26672,
+      "lean_files": 15,
+      "sha256": "c6708ed5d1b0a46dafa94732f8e43bd512c3d6a737bae5d346fc799845270b71",
+      "status": "updated",
+      "updated_at_utc": "2026-12-09T18:36:46Z"
+    },
+    "ctchou/AutomataTheory": {
+      "full_name": "ctchou/AutomataTheory",
+      "head_sha": "f196548710ce1ba8e7d4aa73b1cf846248ecfcb8",
+      "bundle": "bundles/ctchou__AutomataTheory.tar.gz",
+      "bundle_bytes": 56349,
+      "lean_files": 28,
+      "sha256": "63d2519d6a3189f7c89f2b0871f24277dfcb6eb5eeb9be25cc2aed81b85d908d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-09T18:36:46Z"
+    },
+    "kim-em/KnuthClaudeLean": {
+      "full_name": "kim-em/KnuthClaudeLean",
+      "head_sha": "9bd480691b63c2856d17aa72e122bdac0d207f83",
+      "bundle": "bundles/kim-em__KnuthClaudeLean.tar.gz",
+      "bundle_bytes": 22286,
+      "lean_files": 5,
+      "sha256": "0e45037ce46de1871f8331c6302fb9fe81d14aba9e673446c95ad94cb04d73a4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-09T18:36:46Z"
+    },
+    "draperlaboratory/ELFSage": {
+      "full_name": "draperlaboratory/ELFSage",
+      "head_sha": "8f3d6e753febf602a07a4495504738b968719520",
+      "bundle": "bundles/draperlaboratory__ELFSage.tar.gz",
+      "bundle_bytes": 48354,
+      "lean_files": 33,
+      "sha256": "1938d9974c13d4982f27dd9fb6864b2241d2f07c0ee20ea586c7b92da52146e3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-09T18:36:47Z"
+    },
+    "harmonic-ai/IMO2025": {
+      "full_name": "harmonic-ai/IMO2025",
+      "head_sha": "72b62405a176a7eaeadb335a7fa6ee80b6667161",
+      "bundle": "bundles/harmonic-ai__IMO2025.tar.gz",
+      "bundle_bytes": 73770,
+      "lean_files": 13,
+      "sha256": "fbb4820a15ae0be08d2e91ee55aea28c4377195facc18c6f7676f51eb0ce4785",
+      "status": "updated",
+      "updated_at_utc": "2026-12-09T18:36:47Z"
+    },
+    "tydeu/lean4-partax": {
+      "full_name": "tydeu/lean4-partax",
+      "head_sha": "cae09f613655da2ecae3f4e079fd8f9928159157",
+      "bundle": "bundles/tydeu__lean4-partax.tar.gz",
+      "bundle_bytes": 25928,
+      "lean_files": 15,
+      "sha256": "3cac804d84f4f4d2eca822edfca51c6e154b40dffd92222ca52f4bfec0ee3eca",
+      "status": "updated",
+      "updated_at_utc": "2026-12-09T18:36:47Z"
+    },
+    "alexjbest/leaff": {
+      "full_name": "alexjbest/leaff",
+      "head_sha": "0e447361d91a116a4ef4dd63328142fbde97e039",
+      "bundle": "bundles/alexjbest__leaff.tar.gz",
+      "bundle_bytes": 27683,
+      "lean_files": 19,
+      "sha256": "71a71594cc914764d036a06949c94b5f2974a9ca3d812e3332b3d682ba2038c3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-09T18:36:47Z"
+    },
+    "adithya-urban/lean4-dns-compress": {
+      "full_name": "adithya-urban/lean4-dns-compress",
+      "head_sha": "245eb315b88c888a0be38168fa16fd280c581834",
+      "bundle": "bundles/adithya-urban__lean4-dns-compress.tar.gz",
+      "bundle_bytes": 36390,
+      "lean_files": 11,
+      "sha256": "a48d3c2125d7d6b026adbc3d764b4ee6610b531ffeb0f2fe7a8c41de8fca6f39",
+      "status": "updated",
+      "updated_at_utc": "2026-12-09T18:36:47Z"
+    },
+    "adomani/MA4N1_Theorem_proving_with_Lean": {
+      "full_name": "adomani/MA4N1_Theorem_proving_with_Lean",
+      "head_sha": "25659b2b0857226f8e97ee2c951400984e2ae99e",
+      "bundle": "bundles/adomani__MA4N1_Theorem_proving_with_Lean.tar.gz",
+      "bundle_bytes": 63056,
+      "lean_files": 42,
+      "sha256": "768bdbd76d7fdbf8e855b57e7c53f4d5685be5187b1cc4f9596b5d2f8ea182b1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-09T18:36:47Z"
+    },
+    "cslib-community/fad": {
+      "full_name": "cslib-community/fad",
+      "head_sha": "12f90c4e825e5dd2c5fd235353e9fe5803ecc209",
+      "bundle": "bundles/cslib-community__fad.tar.gz",
+      "bundle_bytes": 54267,
+      "lean_files": 29,
+      "sha256": "28d9eaab3b60812f3091dba5512761c3daeea1a1bd6ef24dd49a58d6975910bb",
+      "status": "updated",
+      "updated_at_utc": "2026-12-09T18:36:47Z"
+    },
+    "dwrensha/Rupert.lean": {
+      "full_name": "dwrensha/Rupert.lean",
+      "head_sha": "53702ca24517e415876414dca65463ae85db3d9f",
+      "bundle": "bundles/dwrensha__Rupert.lean.tar.gz",
+      "bundle_bytes": 30779,
+      "lean_files": 20,
+      "sha256": "f8642097da5e1a6ebe2ae2d94fd5df488a61d5346acff0b0fdbd5025db4c0fad",
+      "status": "updated",
+      "updated_at_utc": "2026-12-09T18:36:47Z"
+    },
+    "leanprover-cookbook/lean-metaprogramming-recipes": {
+      "full_name": "leanprover-cookbook/lean-metaprogramming-recipes",
+      "head_sha": "18c12de7a681c856a96e4a594fec6d39d952f7f3",
+      "bundle": "bundles/leanprover-cookbook__lean-metaprogramming-recipes.tar.gz",
+      "bundle_bytes": 71799,
+      "lean_files": 74,
+      "sha256": "aa7444f67a31b916d4b11ec7b118ec220a96c3fe04e1fa6f4f473b3264a8fba7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-09T18:36:48Z"
+    },
+    "digama0/ConZF": {
+      "full_name": "digama0/ConZF",
+      "head_sha": "ac9f5938defe171bcdbef7e5469bc4a489392c17",
+      "bundle": "bundles/digama0__ConZF.tar.gz",
+      "bundle_bytes": 31083,
+      "lean_files": 18,
+      "sha256": "6b56894f52b847ce4846f23326c2d64ac7af2fb31cced871492dae686eb16e3a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-09T18:36:48Z"
     }
   }
 }
