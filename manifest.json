@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-10T06:50:24Z",
+  "updated_at_utc": "2026-12-10T06:50:28Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -8293,6 +8293,156 @@
       "sha256": "6ced0902656877bb523695a67ef420720246161bd91d82732be58322fb92f933",
       "status": "updated",
       "updated_at_utc": "2026-12-10T06:49:25Z"
+    },
+    "dannypsnl/violet-legacy": {
+      "full_name": "dannypsnl/violet-legacy",
+      "head_sha": "baa86fb7b3e6de2cf9c6413b6e51974d47856eb8",
+      "bundle": "bundles/dannypsnl__violet-legacy.tar.gz",
+      "bundle_bytes": 14527,
+      "lean_files": 16,
+      "sha256": "15f3c38633f693954fdfdb41aa231aeddb7fd4250d49d8a6d1529bea3be8b9fd",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:25Z"
+    },
+    "oryxonchain/lean-pqc": {
+      "full_name": "oryxonchain/lean-pqc",
+      "head_sha": "2115ca21c3e5cb8f86f830fcf2c514fa69430213",
+      "bundle": "bundles/oryxonchain__lean-pqc.tar.gz",
+      "bundle_bytes": 131348,
+      "lean_files": 47,
+      "sha256": "edddb87d8e04fd35a5d3e26e094107665f4c558922c207869119de3faaf6e3d3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:25Z"
+    },
+    "roozbeh-mohit/IMO-Steps": {
+      "full_name": "roozbeh-mohit/IMO-Steps",
+      "head_sha": "ad033c0d090ca6ed275f9ab81c46726a9c35026c",
+      "bundle": "bundles/roozbeh-mohit__IMO-Steps.tar.gz",
+      "bundle_bytes": 231302,
+      "lean_files": 73,
+      "sha256": "4b489089a90bbd5011bd2d2dd6f38160ba3f3c141dd6895e89faff3a15b769bb",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:25Z"
+    },
+    "MichaelStollBayreuth/Weights": {
+      "full_name": "MichaelStollBayreuth/Weights",
+      "head_sha": "c6ce7ce670ee9c4ea06e27b23a21bd8037bd4703",
+      "bundle": "bundles/MichaelStollBayreuth__Weights.tar.gz",
+      "bundle_bytes": 30914,
+      "lean_files": 6,
+      "sha256": "eca7850af01d86cd675b4b3deb6d7139c873eebe6d24aeaba2ce691573883e44",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:25Z"
+    },
+    "fpvandoorn/LeanCourse23": {
+      "full_name": "fpvandoorn/LeanCourse23",
+      "head_sha": "390f7c49ce3ced7ad5ffcf74e039dcc8f912afdf",
+      "bundle": "bundles/fpvandoorn__LeanCourse23.tar.gz",
+      "bundle_bytes": 114414,
+      "lean_files": 111,
+      "sha256": "f3f4edd33bb269b3f4f3fbb11c1ca62987f7e724d5265a4b30c814716900d9f2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:25Z"
+    },
+    "linhaowei1/sum-diff-proof": {
+      "full_name": "linhaowei1/sum-diff-proof",
+      "head_sha": "f53f84223b48457ac922836b661227309d9340c3",
+      "bundle": "bundles/linhaowei1__sum-diff-proof.tar.gz",
+      "bundle_bytes": 22104,
+      "lean_files": 7,
+      "sha256": "c04f657a7fad8bcaffbef2fd8cc87b679846c026239715a54a3c345f2f5f68d2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:25Z"
+    },
+    "MichaelStollBayreuth/EulerProducts": {
+      "full_name": "MichaelStollBayreuth/EulerProducts",
+      "head_sha": "47a2bf2836d6b67c10ac3936140d4c69a6767fa8",
+      "bundle": "bundles/MichaelStollBayreuth__EulerProducts.tar.gz",
+      "bundle_bytes": 14508,
+      "lean_files": 7,
+      "sha256": "3b993919b7a4926510f90cea8a288953e4a965ce6f2bfa64fec18c334cdcd611",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:25Z"
+    },
+    "Apsiape/finite-question-recovery": {
+      "full_name": "Apsiape/finite-question-recovery",
+      "head_sha": "ae16614caed81ee27cf2af6d5263bc82833d8297",
+      "bundle": "bundles/Apsiape__finite-question-recovery.tar.gz",
+      "bundle_bytes": 4573,
+      "lean_files": 1,
+      "sha256": "10973462dabef7a71b2877f66868219e05062746a936991154318d6a2b6fb7ba",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:25Z"
+    },
+    "WuProver/MonomialOrderedPolynomial": {
+      "full_name": "WuProver/MonomialOrderedPolynomial",
+      "head_sha": "395c5f73357e6f8a377c97108ae8eb2123c4bfe1",
+      "bundle": "bundles/WuProver__MonomialOrderedPolynomial.tar.gz",
+      "bundle_bytes": 43605,
+      "lean_files": 14,
+      "sha256": "f1c725011bc58cd2a1c5d53abb2c6ff17ee5049b2a58adb4fe504f08278c88f4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:25Z"
+    },
+    "gebner/hott3": {
+      "full_name": "gebner/hott3",
+      "head_sha": "7ead7a8a2503049eacd45cbff6587802bae2add2",
+      "bundle": "bundles/gebner__hott3.tar.gz",
+      "bundle_bytes": 219438,
+      "lean_files": 73,
+      "sha256": "fb59f1a1abb68d3f6acf5faf42c470127f8d52257f181c4335a80d1b4d9eda16",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:26Z"
+    },
+    "madvorak/chomsky": {
+      "full_name": "madvorak/chomsky",
+      "head_sha": "ea57b8bc0378c886b7f42ec2e7efc7d10a7b65fc",
+      "bundle": "bundles/madvorak__chomsky.tar.gz",
+      "bundle_bytes": 41317,
+      "lean_files": 19,
+      "sha256": "c0b5e4449ec8287b47926ccd63ea7925f2c0e00bf94e26341d20ab82c584c63f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:26Z"
+    },
+    "peabrainiac/lean-catdg": {
+      "full_name": "peabrainiac/lean-catdg",
+      "head_sha": "1ee4a2614b033dd1b4aded95759eb31eb9b0fbf4",
+      "bundle": "bundles/peabrainiac__lean-catdg.tar.gz",
+      "bundle_bytes": 114593,
+      "lean_files": 41,
+      "sha256": "057151bf52c5e7d62fab454b0c7e4052d068649c2b94570c08467527af7aa6cc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:26Z"
+    },
+    "wwylele/PonceletAG": {
+      "full_name": "wwylele/PonceletAG",
+      "head_sha": "b60cb4cefbea98b07d33cf2c3e73356c8a9b33e8",
+      "bundle": "bundles/wwylele__PonceletAG.tar.gz",
+      "bundle_bytes": 136111,
+      "lean_files": 50,
+      "sha256": "58bc7421c2d57e67e8c7a6bde1c3c20ed451977609e3c6823056faa9be6b951b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:26Z"
+    },
+    "Apsiape/closed-schur-channel-compression": {
+      "full_name": "Apsiape/closed-schur-channel-compression",
+      "head_sha": "ff9c971e4af24c57b52afc4ee5cc59c1d39501d1",
+      "bundle": "bundles/Apsiape__closed-schur-channel-compression.tar.gz",
+      "bundle_bytes": 5113,
+      "lean_files": 2,
+      "sha256": "69ef7687968201fa9bd6e6cb657830f4094a965b1867b57e08aed68ef7eb19e0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:26Z"
+    },
+    "Paul-Lez/PersistentDecomp": {
+      "full_name": "Paul-Lez/PersistentDecomp",
+      "head_sha": "a93aa9354447677d6781d572bdeaec50f03cc39a",
+      "bundle": "bundles/Paul-Lez__PersistentDecomp.tar.gz",
+      "bundle_bytes": 22331,
+      "lean_files": 15,
+      "sha256": "de61dae4add8113997897686a746aaf3cf710553d45d477227602faab2d9dfd5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:26Z"
     }
   }
 }
