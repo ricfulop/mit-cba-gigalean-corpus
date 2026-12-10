@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-10T06:51:50Z",
+  "updated_at_utc": "2026-12-10T06:51:52Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -2357,13 +2357,13 @@
     },
     "Verified-zkEVM/VCVio": {
       "full_name": "Verified-zkEVM/VCVio",
-      "head_sha": "28871c55bf70bed7c03b47ee487c647ec2d0291b",
+      "head_sha": "2539fad44013e0c346e3428d459506cbcea25d3d",
       "bundle": "bundles/Verified-zkEVM__VCVio.tar.gz",
-      "bundle_bytes": 6465300,
+      "bundle_bytes": 6465250,
       "lean_files": 2482,
-      "sha256": "8e8d255b0dc5ac820b8a7e027f9985918e4229b9796a4966b74cb786bb5a453b",
+      "sha256": "dcca52b5075b4ec8446ecaa1b83881925bc8e546e28810c40e187e753571ee3a",
       "status": "updated",
-      "updated_at_utc": "2026-12-09T06:48:49Z"
+      "updated_at_utc": "2026-12-10T06:51:01Z"
     },
     "lambdaclass/concrete": {
       "full_name": "lambdaclass/concrete",
@@ -4187,23 +4187,23 @@
     },
     "momonpya/eggshell": {
       "full_name": "momonpya/eggshell",
-      "head_sha": "2949224b84225fde7d232d8e81f106ce05f76a84",
+      "head_sha": "5e9ce4a2dfe2f1d900c765e2307eaae988a0ec3d",
       "bundle": "bundles/momonpya__eggshell.tar.gz",
-      "bundle_bytes": 1206731,
+      "bundle_bytes": 1207653,
       "lean_files": 270,
-      "sha256": "5fdea1f468f989c701292aef29fb8fcef7317b2f9c14ad592417b8048e52202c",
+      "sha256": "025ba66080505b4add7184419212a98683808285cc9a846563a4d1fbaf7802a3",
       "status": "updated",
-      "updated_at_utc": "2026-12-10T00:57:27Z"
+      "updated_at_utc": "2026-12-10T06:50:56Z"
     },
     "jimjamzola/RH-Alpoge-Reconstruction": {
       "full_name": "jimjamzola/RH-Alpoge-Reconstruction",
-      "head_sha": "ee6640fe88f0a3c96be61258917453324f9fc0fe",
+      "head_sha": "e6117e63b2b08c14dfad9c31aa9a39a539aeaa68",
       "bundle": "bundles/jimjamzola__RH-Alpoge-Reconstruction.tar.gz",
       "bundle_bytes": 53827,
       "lean_files": 25,
-      "sha256": "40633bb2ba80188ff093402f13e727c5a485e6c0b24ab5eccadbbc793e3f54df",
+      "sha256": "028c8b951bff2cef1dc8b0ebd4fb08318ec02aa7891f55514455106e5eda808a",
       "status": "updated",
-      "updated_at_utc": "2026-12-09T18:37:39Z"
+      "updated_at_utc": "2026-12-10T06:50:57Z"
     },
     "aquariuslab/aquarius": {
       "full_name": "aquariuslab/aquarius",
@@ -6216,13 +6216,13 @@
     },
     "quantum-atlas-ai/qatlib": {
       "full_name": "quantum-atlas-ai/qatlib",
-      "head_sha": "55d2a079bdf4e0a483878e4af841c581c4ed6021",
+      "head_sha": "5d52b36c7d971c91b333adb9fa74cdfd7024288c",
       "bundle": "bundles/quantum-atlas-ai__qatlib.tar.gz",
-      "bundle_bytes": 34238369,
-      "lean_files": 14801,
-      "sha256": "ba8928d8e041f4fd0b88037da2d66c98c44415a7c2366f44a3602620c779109e",
+      "bundle_bytes": 34328891,
+      "lean_files": 14865,
+      "sha256": "6e59f6a2d709fc9995f45fc1338cc5570c1cb8a55e6893a790b7924decfec59a",
       "status": "updated",
-      "updated_at_utc": "2026-12-10T00:57:38Z"
+      "updated_at_utc": "2026-12-10T06:51:01Z"
     },
     "argotorg/EquiVM": {
       "full_name": "argotorg/EquiVM",
@@ -11343,6 +11343,116 @@
       "sha256": "640cb3a4f02e538289b7261bad1b3ca760ba4f3fbf91efd3d76487710bdf08a4",
       "status": "updated",
       "updated_at_utc": "2026-12-10T06:50:52Z"
+    },
+    "stanford-centaur/PyPantograph": {
+      "full_name": "stanford-centaur/PyPantograph",
+      "head_sha": "a098035e29f7910a627b8440145b51246ec38484",
+      "bundle": "bundles/stanford-centaur__PyPantograph.tar.gz",
+      "bundle_bytes": 5198,
+      "lean_files": 2,
+      "sha256": "20cdff747bbc76261ce0e4934a2f3d7b613a322b890e104689c3478dda38a865",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:50:52Z"
+    },
+    "2youg1/sprawling-agents": {
+      "full_name": "2youg1/sprawling-agents",
+      "head_sha": "3015457ff5db7b4a2e05ed8ef1d0bfdcb6d7e686",
+      "bundle": "bundles/2youg1__sprawling-agents.tar.gz",
+      "bundle_bytes": 2715643,
+      "lean_files": 435,
+      "sha256": "e1f7a5661b2645f836e45cd139c79b7475a000552523da5f946720aa4df3b12d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:50:53Z"
+    },
+    "yawara/odd-order": {
+      "full_name": "yawara/odd-order",
+      "head_sha": "ba8ec35982ceecbd31ca987cbe0cee30477f4883",
+      "bundle": "bundles/yawara__odd-order.tar.gz",
+      "bundle_bytes": 10488007,
+      "lean_files": 1723,
+      "sha256": "6ca7ea590605ea50ea759990009f7bd9d29823301f0f0d8b9eff1c43da8f4f5b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:50:53Z"
+    },
+    "fplaunchpad/sal": {
+      "full_name": "fplaunchpad/sal",
+      "head_sha": "223d4976b28d7df249c6c9d91475557ff9f1d196",
+      "bundle": "bundles/fplaunchpad__sal.tar.gz",
+      "bundle_bytes": 528488,
+      "lean_files": 125,
+      "sha256": "be32532bd1ac3073a926f1804f9243c255976a30aa775f2893cf736410f02222",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:50:54Z"
+    },
+    "athanor-ai/pythia": {
+      "full_name": "athanor-ai/pythia",
+      "head_sha": "65404339b5c6fe8004d91fdd9c0c14ceb0bf7cd3",
+      "bundle": "bundles/athanor-ai__pythia.tar.gz",
+      "bundle_bytes": 773263,
+      "lean_files": 516,
+      "sha256": "69f713abb58dd6a633b1f33b246247c89a2890b5e28ba6aac363b0747866f05b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:50:54Z"
+    },
+    "carlok/LeanFrontier": {
+      "full_name": "carlok/LeanFrontier",
+      "head_sha": "ca0592250990a7e84bbdc9204dffbd0774ba305e",
+      "bundle": "bundles/carlok__LeanFrontier.tar.gz",
+      "bundle_bytes": 178078,
+      "lean_files": 128,
+      "sha256": "e736fc3b6c7bab8f1afa25020865feba108833f66d84859db269620ae4610a0d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:50:55Z"
+    },
+    "sirdarckcat/sirdarckcat.github.io": {
+      "full_name": "sirdarckcat/sirdarckcat.github.io",
+      "head_sha": "2aed92d644d16077d11dafac73b695b226ba41eb",
+      "bundle": "bundles/sirdarckcat__sirdarckcat.github.io.tar.gz",
+      "bundle_bytes": 1892207,
+      "lean_files": 217,
+      "sha256": "961967f7f9a2a9d418f9c3e2e92e37c946a89bfdfd4edf6ec1caa7543a997c10",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:50:55Z"
+    },
+    "EricDarve/NLA": {
+      "full_name": "EricDarve/NLA",
+      "head_sha": "0b660ed66774e23c4e954aa56663b67c71db1e84",
+      "bundle": "bundles/EricDarve__NLA.tar.gz",
+      "bundle_bytes": 146028,
+      "lean_files": 57,
+      "sha256": "2519df410f0521f20759cab199f1b29d134becc8c53c75d5f03bb68ca7eb17e8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:50:55Z"
+    },
+    "debe/libpetri": {
+      "full_name": "debe/libpetri",
+      "head_sha": "b8e6787054b30de5c8b1d639f112be2caa6d7540",
+      "bundle": "bundles/debe__libpetri.tar.gz",
+      "bundle_bytes": 4028961,
+      "lean_files": 694,
+      "sha256": "5063363e798adef67297f05f5c57c5f18dd4ff84f5f7fdd466e0a14b00fea512",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:51:00Z"
+    },
+    "wcook04/proof-reader": {
+      "full_name": "wcook04/proof-reader",
+      "head_sha": "d4bdb4346ac39d580d18a7d9d49cfbb764532478",
+      "bundle": "bundles/wcook04__proof-reader.tar.gz",
+      "bundle_bytes": 11449665,
+      "lean_files": 4251,
+      "sha256": "4f5203ebc6fd9953c51bb8cfd51cb9a158d74c773787019d110d6886c2e79074",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:51:03Z"
+    },
+    "lean-dojo/FloatLib": {
+      "full_name": "lean-dojo/FloatLib",
+      "head_sha": "6fe207c9044861df3647d27fcdc5c42ef455ccd4",
+      "bundle": "bundles/lean-dojo__FloatLib.tar.gz",
+      "bundle_bytes": 5063622,
+      "lean_files": 2318,
+      "sha256": "98cef0979318af63f7ca74132884269b954bdb6e9f52deb80d6a4ecba2b90988",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:51:04Z"
     }
   }
 }
