@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-10T06:49:17Z",
+  "updated_at_utc": "2026-12-10T06:49:25Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -6793,6 +6793,156 @@
       "sha256": "4bfa90f798a185235e5e80477d43d87bbf907adde815f05b6c0c13916d54e6a0",
       "status": "updated",
       "updated_at_utc": "2026-12-10T06:49:09Z"
+    },
+    "evolving-machines-lab/echelon-lean": {
+      "full_name": "evolving-machines-lab/echelon-lean",
+      "head_sha": "d069ee1662bfcc60516abb70da674b03aea6e986",
+      "bundle": "bundles/evolving-machines-lab__echelon-lean.tar.gz",
+      "bundle_bytes": 36898,
+      "lean_files": 21,
+      "sha256": "e959bb91c23ec71f2f949b9283a3dc4642b9267ac5c947bb8d6e22aac6de588a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:09Z"
+    },
+    "JokerXin2025/Calculus_21": {
+      "full_name": "JokerXin2025/Calculus_21",
+      "head_sha": "a4ca5ad2f96329b684c7692f03af9c3117f399f6",
+      "bundle": "bundles/JokerXin2025__Calculus_21.tar.gz",
+      "bundle_bytes": 43898,
+      "lean_files": 33,
+      "sha256": "a1108b9919dc32e38b8d44d54d12e0978244075904eb3ade2474516747184292",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:09Z"
+    },
+    "LieLean/LowDimSolvClassification": {
+      "full_name": "LieLean/LowDimSolvClassification",
+      "head_sha": "3c0efe0b3f84f3960c469a84c76fb71162a5d4d5",
+      "bundle": "bundles/LieLean__LowDimSolvClassification.tar.gz",
+      "bundle_bytes": 51768,
+      "lean_files": 11,
+      "sha256": "e28a9176e643e430f179a7cdddb1804712901a51565f6df917c012fafee580d6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:09Z"
+    },
+    "MixedMatched/formalizing-game-theory": {
+      "full_name": "MixedMatched/formalizing-game-theory",
+      "head_sha": "bc91b616b185eb41afd3d23bf9ecad1e44b0ed88",
+      "bundle": "bundles/MixedMatched__formalizing-game-theory.tar.gz",
+      "bundle_bytes": 13824,
+      "lean_files": 3,
+      "sha256": "fb7ca87ba8892ede2fa8a991ddc6fba5a58d17c7c520bfca6f5dfef05a63e0db",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:09Z"
+    },
+    "JLimperg/regensburg-itp-school-2023": {
+      "full_name": "JLimperg/regensburg-itp-school-2023",
+      "head_sha": "7307618fa6d85c090896d29021541cd67920d750",
+      "bundle": "bundles/JLimperg__regensburg-itp-school-2023.tar.gz",
+      "bundle_bytes": 13961,
+      "lean_files": 13,
+      "sha256": "85f463221af50bbf08a3589ff644089a6ed7273b67d81e156b4f1f62d9e42336",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:09Z"
+    },
+    "google-deepmind/miniF2F": {
+      "full_name": "google-deepmind/miniF2F",
+      "head_sha": "f0a20e14c1eeccd859d51bb4c2b3ee487889c303",
+      "bundle": "bundles/google-deepmind__miniF2F.tar.gz",
+      "bundle_bytes": 52838,
+      "lean_files": 4,
+      "sha256": "4e3613d674f621916320934ac01dc4607fb23fdbffa628448c656fa585af2335",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:10Z"
+    },
+    "PSchwahn/IncidenceGeometry": {
+      "full_name": "PSchwahn/IncidenceGeometry",
+      "head_sha": "886de30f0da78ad8e18d5ea1cf148a429c352c51",
+      "bundle": "bundles/PSchwahn__IncidenceGeometry.tar.gz",
+      "bundle_bytes": 18032,
+      "lean_files": 10,
+      "sha256": "1ff6c10afbdde2005895e7458b78a026bc98b97b4e45b5d2d73f353fe0adb149",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:10Z"
+    },
+    "tani/literate-lean": {
+      "full_name": "tani/literate-lean",
+      "head_sha": "20d3f1a42a9ccb1720899780820afa1316c3b0af",
+      "bundle": "bundles/tani__literate-lean.tar.gz",
+      "bundle_bytes": 5921,
+      "lean_files": 10,
+      "sha256": "16cb245bc4fa56bc6a8800d89fd9ee11c8bc1f50712e6502c4a4e31c9b90441c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:10Z"
+    },
+    "znssong/Frucht": {
+      "full_name": "znssong/Frucht",
+      "head_sha": "19fbfac2128ebff7fd0adb7891cc82644f177cb5",
+      "bundle": "bundles/znssong__Frucht.tar.gz",
+      "bundle_bytes": 27979,
+      "lean_files": 5,
+      "sha256": "a836601be4df55833d14ef9f016f99955a2af5a55c5abbed5599186462ff16a0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:10Z"
+    },
+    "ObuchiYuki/fourier-bounded-depth": {
+      "full_name": "ObuchiYuki/fourier-bounded-depth",
+      "head_sha": "d84c4dd0e1bd60fca9d82d6086114fb3905b4cb0",
+      "bundle": "bundles/ObuchiYuki__fourier-bounded-depth.tar.gz",
+      "bundle_bytes": 20226,
+      "lean_files": 12,
+      "sha256": "d1ac96fb14aa496ffb3e872b088f7a309a8c47a99ffeb345a6d465d4f42c120b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:10Z"
+    },
+    "oOo0oOo/LeanSage": {
+      "full_name": "oOo0oOo/LeanSage",
+      "head_sha": "0beba0375b154a28ac53dea13f9da32e37ba29ba",
+      "bundle": "bundles/oOo0oOo__LeanSage.tar.gz",
+      "bundle_bytes": 25472,
+      "lean_files": 15,
+      "sha256": "45b092ed9055bd1b5a9f22ebd9648c279e557b15277f90578d6d625c1f91359a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:10Z"
+    },
+    "wupr/order-p-q": {
+      "full_name": "wupr/order-p-q",
+      "head_sha": "9a814a2a37e21b7ba7562dc8e10a51f1b131224d",
+      "bundle": "bundles/wupr__order-p-q.tar.gz",
+      "bundle_bytes": 12249,
+      "lean_files": 9,
+      "sha256": "404364a7d1d89889298f087904da127a2ba551ae5537a27abe6f4a8fcc57c005",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:10Z"
+    },
+    "jeswr/RDF.lean": {
+      "full_name": "jeswr/RDF.lean",
+      "head_sha": "762bdff78f0ee357fe4a5b8f9ca4145621952ee3",
+      "bundle": "bundles/jeswr__RDF.lean.tar.gz",
+      "bundle_bytes": 4876,
+      "lean_files": 9,
+      "sha256": "3bf6011dd7a8702f6b5ba212613ec040c9a6cb56b5bfafaa0d63d72e487f408c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:10Z"
+    },
+    "lanyonai/IdealMHD": {
+      "full_name": "lanyonai/IdealMHD",
+      "head_sha": "beeff1a31d5b738edb877b08d8a32ce390509cb2",
+      "bundle": "bundles/lanyonai__IdealMHD.tar.gz",
+      "bundle_bytes": 150255,
+      "lean_files": 6,
+      "sha256": "2a15c6cdf237a081d5c5a6132c27835b1f5713854af21a9b13b573940bd6b4ed",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:10Z"
+    },
+    "marcusrossel/lean-snakebird": {
+      "full_name": "marcusrossel/lean-snakebird",
+      "head_sha": "222dda8532dae269f42b9c77ac59d087da149f91",
+      "bundle": "bundles/marcusrossel__lean-snakebird.tar.gz",
+      "bundle_bytes": 14565,
+      "lean_files": 19,
+      "sha256": "9669f12ce0e059d745bba5ecbf28863c8c1d928ce2b3ebe27a6c4f38e65e6863",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:10Z"
     }
   }
 }
