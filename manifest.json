@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-10T06:50:37Z",
+  "updated_at_utc": "2026-12-10T06:50:41Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -8743,6 +8743,156 @@
       "sha256": "56ef71ab2f5d512fdebcd2805803cce353cbc7100d16315b253f5a1627afba33",
       "status": "updated",
       "updated_at_utc": "2026-12-10T06:49:30Z"
+    },
+    "or4nge19/NeuralNetworks": {
+      "full_name": "or4nge19/NeuralNetworks",
+      "head_sha": "15b2e42d4e06eb94baa989f19682b7934f017481",
+      "bundle": "bundles/or4nge19__NeuralNetworks.tar.gz",
+      "bundle_bytes": 315955,
+      "lean_files": 70,
+      "sha256": "71db60f08c1c5df33b370ba6acc39be566378019e48c2e63d5ffb8d73340f36f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:30Z"
+    },
+    "FromOceans/counting-unlabeled-graphs": {
+      "full_name": "FromOceans/counting-unlabeled-graphs",
+      "head_sha": "7d55475c64346f9ad378421740521504a7a7ed1d",
+      "bundle": "bundles/FromOceans__counting-unlabeled-graphs.tar.gz",
+      "bundle_bytes": 99337,
+      "lean_files": 81,
+      "sha256": "8ef6fdc301596ebb3887edb3c0264b56669197860341e51aefc74b989cf0e6fe",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:30Z"
+    },
+    "Bergschaf/lean-banach-tarski": {
+      "full_name": "Bergschaf/lean-banach-tarski",
+      "head_sha": "1c6bf6edb1dff258a7967a51986f7139bf89a51b",
+      "bundle": "bundles/Bergschaf__lean-banach-tarski.tar.gz",
+      "bundle_bytes": 4188,
+      "lean_files": 6,
+      "sha256": "acfeb07181ac550e11db09b381c2a85cbf5fcc237e3cea61f81b6265009fac0c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:30Z"
+    },
+    "ulamai/ulamai": {
+      "full_name": "ulamai/ulamai",
+      "head_sha": "b9ae7a30e1727650d60c6a7285176f48439cfae4",
+      "bundle": "bundles/ulamai__ulamai.tar.gz",
+      "bundle_bytes": 567,
+      "lean_files": 2,
+      "sha256": "3a6fad968221bb8779cb98591b5134fd9c59fdb1ee6593960c79dd87373a7d9c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:30Z"
+    },
+    "riccardobrasca/LFTCM2024": {
+      "full_name": "riccardobrasca/LFTCM2024",
+      "head_sha": "33e1d8ee15893db8bc48ed380ecb688109bd1d47",
+      "bundle": "bundles/riccardobrasca__LFTCM2024.tar.gz",
+      "bundle_bytes": 43244,
+      "lean_files": 18,
+      "sha256": "6bc4541ab84190690dcc48bd2ac35dc5bb8c8d16cedf1a28b0a7afc7e0b436ae",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:30Z"
+    },
+    "leanprover/subverso": {
+      "full_name": "leanprover/subverso",
+      "head_sha": "c0ab2360a335e07b4946d70f641e9c23fbbf3ab0",
+      "bundle": "bundles/leanprover__subverso.tar.gz",
+      "bundle_bytes": 140749,
+      "lean_files": 51,
+      "sha256": "f2dc3ff07eb0ca5c7f633e66850a769e31bd81f7bac6ddfd27ed03a3d0b5c347",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:30Z"
+    },
+    "weiran-sun/pde": {
+      "full_name": "weiran-sun/pde",
+      "head_sha": "0ab5d79a0d7ad10deeb48b033c0025311214dc5c",
+      "bundle": "bundles/weiran-sun__pde.tar.gz",
+      "bundle_bytes": 48428,
+      "lean_files": 11,
+      "sha256": "830b272c8de53e1fc5eec561e0cf9212b7fa87c254d59afeedfd2a247f5b9c48",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:30Z"
+    },
+    "input-output-hk/CardanoLedgerApiBlaster": {
+      "full_name": "input-output-hk/CardanoLedgerApiBlaster",
+      "head_sha": "3360ab4058d96d1b3bdb525676f10983d58a299d",
+      "bundle": "bundles/input-output-hk__CardanoLedgerApiBlaster.tar.gz",
+      "bundle_bytes": 71554,
+      "lean_files": 47,
+      "sha256": "709b33bc727949345354d78e64c83a12883fb649557dbb2491f63104b4ef89bb",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:31Z"
+    },
+    "physical-superintelligence/aaronson-ambainis": {
+      "full_name": "physical-superintelligence/aaronson-ambainis",
+      "head_sha": "2a6ceaef872ae993708950f951989134084b851a",
+      "bundle": "bundles/physical-superintelligence__aaronson-ambainis.tar.gz",
+      "bundle_bytes": 118051,
+      "lean_files": 95,
+      "sha256": "a0ccc90ed0b80d595e18fe09b6c8f2458033b13d9ec21e57f7311e87446d3204",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:31Z"
+    },
+    "teorth/symmetric_project": {
+      "full_name": "teorth/symmetric_project",
+      "head_sha": "10b21714fafe655add33efffa5e68ef8cbb068bd",
+      "bundle": "bundles/teorth__symmetric_project.tar.gz",
+      "bundle_bytes": 55739,
+      "lean_files": 31,
+      "sha256": "5676e7a67a329868573da945f1aad4794fb878ab4a06136bc9c1e18960f9ee2f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:31Z"
+    },
+    "andrejbauer/partial-combinatory-algebras": {
+      "full_name": "andrejbauer/partial-combinatory-algebras",
+      "head_sha": "8a97af138268bfe1a3bd0e2e21333bd70d14c4ee",
+      "bundle": "bundles/andrejbauer__partial-combinatory-algebras.tar.gz",
+      "bundle_bytes": 12787,
+      "lean_files": 9,
+      "sha256": "269cd7c49424ae2ca5adc02185536a1e04589041e67ac2bf25edcb2a97b5bbcc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:31Z"
+    },
+    "knowsys/Formale-Systeme-in-LEAN": {
+      "full_name": "knowsys/Formale-Systeme-in-LEAN",
+      "head_sha": "3ab8a04c7e0c0495f69d0901e960bd7768030f3f",
+      "bundle": "bundles/knowsys__Formale-Systeme-in-LEAN.tar.gz",
+      "bundle_bytes": 88511,
+      "lean_files": 31,
+      "sha256": "0800d715df094f9792d99374dfbf219c9ac7015a003840f7d394c349575468e1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:31Z"
+    },
+    "imbrem/debruijn-ssa": {
+      "full_name": "imbrem/debruijn-ssa",
+      "head_sha": "316bd9a6511d165b5d1d0042956a72e0f5547091",
+      "bundle": "bundles/imbrem__debruijn-ssa.tar.gz",
+      "bundle_bytes": 206345,
+      "lean_files": 105,
+      "sha256": "e8e77a600e9e919065f4521b071ee829fb516763047017821eb8145ddc1cdd81",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:31Z"
+    },
+    "Rickerd1234/RelationalAlgebra": {
+      "full_name": "Rickerd1234/RelationalAlgebra",
+      "head_sha": "50633954d05cc0a5b60876c168d983ad3b4e5274",
+      "bundle": "bundles/Rickerd1234__RelationalAlgebra.tar.gz",
+      "bundle_bytes": 57213,
+      "lean_files": 41,
+      "sha256": "a78909d91e4bc52148deffc7e892b753920c90aae5c390fcb0be67fcc157bc1d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:31Z"
+    },
+    "goens/lost-pop-lean": {
+      "full_name": "goens/lost-pop-lean",
+      "head_sha": "0392e4b080d61223a46d7eab174ef1ccb9be3e0a",
+      "bundle": "bundles/goens__lost-pop-lean.tar.gz",
+      "bundle_bytes": 58979,
+      "lean_files": 32,
+      "sha256": "bece0846438c01a817e69d3f514dd23320806edd0a3e5dc37e73e28347c7cdc2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:31Z"
     }
   }
 }
