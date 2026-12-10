@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-10T06:50:41Z",
+  "updated_at_utc": "2026-12-10T06:50:46Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -8893,6 +8893,156 @@
       "sha256": "bece0846438c01a817e69d3f514dd23320806edd0a3e5dc37e73e28347c7cdc2",
       "status": "updated",
       "updated_at_utc": "2026-12-10T06:49:31Z"
+    },
+    "Apsiape/answering-in-real-time": {
+      "full_name": "Apsiape/answering-in-real-time",
+      "head_sha": "e2c1b204f8b24103eceb82040c855f46c14c93f4",
+      "bundle": "bundles/Apsiape__answering-in-real-time.tar.gz",
+      "bundle_bytes": 23992,
+      "lean_files": 11,
+      "sha256": "cfd689544b37000149e24c81fe8714e9578040675199614341df2411fd57ca72",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:31Z"
+    },
+    "teorth/estimate_tools": {
+      "full_name": "teorth/estimate_tools",
+      "head_sha": "5e96894c15547821647e1fbacc5cd73c97facc1b",
+      "bundle": "bundles/teorth__estimate_tools.tar.gz",
+      "bundle_bytes": 34110,
+      "lean_files": 17,
+      "sha256": "34a6061897679b32b031c340129531fb21d77bbcfcaae4d5f11cf439a38ebb0f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:32Z"
+    },
+    "mahdi-jfri/WordRam": {
+      "full_name": "mahdi-jfri/WordRam",
+      "head_sha": "9807ba8397a431c7896e2528fe1852879f864113",
+      "bundle": "bundles/mahdi-jfri__WordRam.tar.gz",
+      "bundle_bytes": 570487,
+      "lean_files": 142,
+      "sha256": "a1a23d7eb7cd798701985e53c128a3e4e0943a8e116abb6123bc99fe3121d831",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:32Z"
+    },
+    "Apsiape/complexness-networks": {
+      "full_name": "Apsiape/complexness-networks",
+      "head_sha": "6c6a88866caec7ecf2d403a0ce3cac591d254b0f",
+      "bundle": "bundles/Apsiape__complexness-networks.tar.gz",
+      "bundle_bytes": 9221,
+      "lean_files": 4,
+      "sha256": "2ddc40429f5dda5ea5a4d6d1ea4459a997fd24b81b9a85ffb6f54012af179b86",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:32Z"
+    },
+    "mrdouglasny/lgt": {
+      "full_name": "mrdouglasny/lgt",
+      "head_sha": "b8793ccf6a51e00e9e2b1685ba191b8626e37137",
+      "bundle": "bundles/mrdouglasny__lgt.tar.gz",
+      "bundle_bytes": 112490,
+      "lean_files": 31,
+      "sha256": "8ee1629bb0e54a48f2c9c1abbcbbef0fd6ead6e89ea1c39ab045dae210e77769",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:32Z"
+    },
+    "ahhwuhu/zeta_3_irrational": {
+      "full_name": "ahhwuhu/zeta_3_irrational",
+      "head_sha": "e8785315a01c8fbcddaa0fc03b3c8b29a61bc1f1",
+      "bundle": "bundles/ahhwuhu__zeta_3_irrational.tar.gz",
+      "bundle_bytes": 36729,
+      "lean_files": 9,
+      "sha256": "1036b5a15cca498e1ce4d206da7dd424c03c12a179772a39da2dd5919cfb4e90",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:32Z"
+    },
+    "siddhartha-gadgil/Polylean": {
+      "full_name": "siddhartha-gadgil/Polylean",
+      "head_sha": "b2379c538307b2ce4a9f9969587232f9d94dd438",
+      "bundle": "bundles/siddhartha-gadgil__Polylean.tar.gz",
+      "bundle_bytes": 50144,
+      "lean_files": 33,
+      "sha256": "cf84aaa6781d4a5c2218ce48fccef5f0ce3bb9c826b16a88231d8ac6cccf0c1c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:32Z"
+    },
+    "typednotes/hale": {
+      "full_name": "typednotes/hale",
+      "head_sha": "fe802bb745c1308cdaff2539ae2e7dc0dc391049",
+      "bundle": "bundles/typednotes__hale.tar.gz",
+      "bundle_bytes": 403890,
+      "lean_files": 435,
+      "sha256": "bb0c853713fd17de6a96748eb7526882d1dff638f3fcf226d3c4b9c585b6f243",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:32Z"
+    },
+    "FormalizedFormalLogic/ProvabilityLogic": {
+      "full_name": "FormalizedFormalLogic/ProvabilityLogic",
+      "head_sha": "60c41f4e6b1914b5f24f498d47c2cb8c003160f6",
+      "bundle": "bundles/FormalizedFormalLogic__ProvabilityLogic.tar.gz",
+      "bundle_bytes": 237159,
+      "lean_files": 98,
+      "sha256": "47cc2228af391fc78e00765d326fc8b37d6e44063472536407e5e1905fbdcbce",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:32Z"
+    },
+    "Mathias-Stout/Many-sorted-model-theory": {
+      "full_name": "Mathias-Stout/Many-sorted-model-theory",
+      "head_sha": "72fe6a5f08d4e6a58b207132f82cc3de93e57131",
+      "bundle": "bundles/Mathias-Stout__Many-sorted-model-theory.tar.gz",
+      "bundle_bytes": 255744,
+      "lean_files": 73,
+      "sha256": "e1b82ba54faccb82accb36d01f0da92c93f8f60c331173cc439bf6ead9d704a3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:33Z"
+    },
+    "YaelDillies/toric": {
+      "full_name": "YaelDillies/toric",
+      "head_sha": "328ab4965e0af3caebc2eac2f89ae81149b157a3",
+      "bundle": "bundles/YaelDillies__toric.tar.gz",
+      "bundle_bytes": 25812,
+      "lean_files": 19,
+      "sha256": "2ead336a005aa2423b9279e0a157ecb46906dfe1812dbdb0120986cde1e10a13",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:33Z"
+    },
+    "GasStationManager/ArtificialAlgorithms": {
+      "full_name": "GasStationManager/ArtificialAlgorithms",
+      "head_sha": "0d78ca4b92004fd539d97661e3c2eeef5099d0a8",
+      "bundle": "bundles/GasStationManager__ArtificialAlgorithms.tar.gz",
+      "bundle_bytes": 270134,
+      "lean_files": 38,
+      "sha256": "08e1e45aadb634dfadf0caa29da458fafd7ce0812f19b0329b4d3ec8c6636ff0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:33Z"
+    },
+    "PhillipKerger/zero-order-bounds-lean-verification": {
+      "full_name": "PhillipKerger/zero-order-bounds-lean-verification",
+      "head_sha": "0b878a12346b3086058ee18bd83330e86c11821a",
+      "bundle": "bundles/PhillipKerger__zero-order-bounds-lean-verification.tar.gz",
+      "bundle_bytes": 171621,
+      "lean_files": 77,
+      "sha256": "f64405d07a590653669d9e18dd309ac9f49652a212eb85bd6a635481d89b3c7a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:33Z"
+    },
+    "DhyeyMavani2003/chip-firing-with-lean": {
+      "full_name": "DhyeyMavani2003/chip-firing-with-lean",
+      "head_sha": "b24ecdb21344befdc4f6cb3430fef659eee20066",
+      "bundle": "bundles/DhyeyMavani2003__chip-firing-with-lean.tar.gz",
+      "bundle_bytes": 69233,
+      "lean_files": 12,
+      "sha256": "7c79d94ccba238270d65b513cabcafadeb215697d8a7d55e8fb2a6c8b3d7a5ae",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:33Z"
+    },
+    "kitproj/go2lean": {
+      "full_name": "kitproj/go2lean",
+      "head_sha": "f62dfb5443f1d8e920e306dd4400c78e848bad0f",
+      "bundle": "bundles/kitproj__go2lean.tar.gz",
+      "bundle_bytes": 298144,
+      "lean_files": 170,
+      "sha256": "f6107badfac94a13abdbfc5db1c84992350fed3afdc882465a7c7b471429163d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:33Z"
     }
   }
 }
