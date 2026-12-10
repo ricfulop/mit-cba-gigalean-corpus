@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-10T06:50:19Z",
+  "updated_at_utc": "2026-12-10T06:50:24Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -8143,6 +8143,156 @@
       "sha256": "8e0aca3801f045f0eb4575777d2b482e4a13624d943a2e17502e9774a39c2c34",
       "status": "updated",
       "updated_at_utc": "2026-12-10T06:49:23Z"
+    },
+    "Koukyosyumei/Runwai": {
+      "full_name": "Koukyosyumei/Runwai",
+      "head_sha": "7bb9009d0f57ce5023d51a75dfe06ae1a38f4730",
+      "bundle": "bundles/Koukyosyumei__Runwai.tar.gz",
+      "bundle_bytes": 52160,
+      "lean_files": 33,
+      "sha256": "4aaa1d6d4689e28358f6c8a63e01034fb59a6fd5bb856b0e162993cebd125080",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:23Z"
+    },
+    "FredRaj3/SemicircleLaw": {
+      "full_name": "FredRaj3/SemicircleLaw",
+      "head_sha": "7c9eb0dac7de5ff00add687a82a250e39bc89eea",
+      "bundle": "bundles/FredRaj3__SemicircleLaw.tar.gz",
+      "bundle_bytes": 44964,
+      "lean_files": 18,
+      "sha256": "8b3d7e65c4a4640cd26246ad1690a0553601f2e0bb619fdc54f2c3edcb9af0f1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:23Z"
+    },
+    "marcellop71/redis-lean": {
+      "full_name": "marcellop71/redis-lean",
+      "head_sha": "a0b6ddca9f03605537ba2b30961a21a7d368d959",
+      "bundle": "bundles/marcellop71__redis-lean.tar.gz",
+      "bundle_bytes": 154686,
+      "lean_files": 79,
+      "sha256": "c2f71c3651ac1a66e2a0250141f47009c370e81c3d919f59f76167d8030ecf4b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:23Z"
+    },
+    "thorimur/skimmer": {
+      "full_name": "thorimur/skimmer",
+      "head_sha": "bfb3ec8cc7766c3764f7249bfcd4c35f5b76bb4a",
+      "bundle": "bundles/thorimur__skimmer.tar.gz",
+      "bundle_bytes": 70411,
+      "lean_files": 45,
+      "sha256": "4796c96b008f2c9a733407bf6adc5cf12245b68b82527e322689688c3e4351cc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:23Z"
+    },
+    "kim-em/erdos-unit-distance": {
+      "full_name": "kim-em/erdos-unit-distance",
+      "head_sha": "d748fd08b40a72f61e982325f2f0599228ca08b3",
+      "bundle": "bundles/kim-em__erdos-unit-distance.tar.gz",
+      "bundle_bytes": 59588,
+      "lean_files": 10,
+      "sha256": "940d86ca01d442b7396c030aef8a9135e52d2fba0fdfb586e99b55cfa4f88623",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:24Z"
+    },
+    "frenzymath/Anderson-Conjecture": {
+      "full_name": "frenzymath/Anderson-Conjecture",
+      "head_sha": "b8bd37b72ced46bb2d52fef583b8656a29019d3c",
+      "bundle": "bundles/frenzymath__Anderson-Conjecture.tar.gz",
+      "bundle_bytes": 202630,
+      "lean_files": 44,
+      "sha256": "797c9d642fc900571e6034821dd030d745ba8692552c8fed0c45f413abb4d342",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:24Z"
+    },
+    "T-Brick/ControlFlow": {
+      "full_name": "T-Brick/ControlFlow",
+      "head_sha": "0db68ee91f13cb062e32adafafd46ad89792b5b1",
+      "bundle": "bundles/T-Brick__ControlFlow.tar.gz",
+      "bundle_bytes": 54428,
+      "lean_files": 18,
+      "sha256": "9910f1326b4dcd308ddd746fc60aa6a09188f1ce107871f0d7488f10bb18d90f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:24Z"
+    },
+    "argumentcomputer/Poseidon.lean": {
+      "full_name": "argumentcomputer/Poseidon.lean",
+      "head_sha": "bc0152fae89babac48328efe449a9cbfc965e1a5",
+      "bundle": "bundles/argumentcomputer__Poseidon.lean.tar.gz",
+      "bundle_bytes": 137760,
+      "lean_files": 22,
+      "sha256": "acb6522053bfbb62c6f8a02800b8df63feaca7465e7d8a959c675d307b814cd8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:24Z"
+    },
+    "project-numina/LeanTriathlon": {
+      "full_name": "project-numina/LeanTriathlon",
+      "head_sha": "2aede4209c203ae9901eff870744e4b77dc6173f",
+      "bundle": "bundles/project-numina__LeanTriathlon.tar.gz",
+      "bundle_bytes": 88273,
+      "lean_files": 179,
+      "sha256": "345bfc1f102250521d7ba363c17299d87812ec890e1dc6291e3716da7eeb80d5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:24Z"
+    },
+    "lenianiva/lean4-nix": {
+      "full_name": "lenianiva/lean4-nix",
+      "head_sha": "2ad74592e34c2e6ff5e8bec9d8abab8f4e9c3a37",
+      "bundle": "bundles/lenianiva__lean4-nix.tar.gz",
+      "bundle_bytes": 7990,
+      "lean_files": 7,
+      "sha256": "ab96f99738d630e677cb5a8023c4197deeb20a6c1993b53a0e8ecbff4b39630c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:24Z"
+    },
+    "Bacon-labs/tamago": {
+      "full_name": "Bacon-labs/tamago",
+      "head_sha": "db6a2ac47938a8f8701e35bb3ff9e1b606dd924a",
+      "bundle": "bundles/Bacon-labs__tamago.tar.gz",
+      "bundle_bytes": 122045,
+      "lean_files": 44,
+      "sha256": "a1c421ccfa20ed2b2dbc04002bff74305d7a1f57efdb50f25b6f7acdf2c1059f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:24Z"
+    },
+    "eshelyaron/lean4-bdd": {
+      "full_name": "eshelyaron/lean4-bdd",
+      "head_sha": "89a95e2b6ff2873d8f4bfd704909fe58f5b0472b",
+      "bundle": "bundles/eshelyaron__lean4-bdd.tar.gz",
+      "bundle_bytes": 81277,
+      "lean_files": 23,
+      "sha256": "52aeedd8b90c9efbcabf8c52dfb8c3b07f48df031b02a1273403583aa5b4b05a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:24Z"
+    },
+    "leanprover-community/lean-update": {
+      "full_name": "leanprover-community/lean-update",
+      "head_sha": "49ff8bba1bdb2295a5ab841541e379268dbd6dec",
+      "bundle": "bundles/leanprover-community__lean-update.tar.gz",
+      "bundle_bytes": 20697,
+      "lean_files": 48,
+      "sha256": "faf96db07d82cac6cfaf6b1b8099a7af9d12f4dba7a23b93832f3b1ce72c5f69",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:24Z"
+    },
+    "asouther4/lean-social-choice": {
+      "full_name": "asouther4/lean-social-choice",
+      "head_sha": "9906ade382ace77af4fef1edb70364b84f7afd9c",
+      "bundle": "bundles/asouther4__lean-social-choice.tar.gz",
+      "bundle_bytes": 28190,
+      "lean_files": 7,
+      "sha256": "297332ea4c381978ec1b80968bdfefee3426eae85f6e582e5d34ab4fe285258f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:24Z"
+    },
+    "cryspen/hax-lean": {
+      "full_name": "cryspen/hax-lean",
+      "head_sha": "8f2728292310da4d111339e9b0859eaea6aa4848",
+      "bundle": "bundles/cryspen__hax-lean.tar.gz",
+      "bundle_bytes": 120354,
+      "lean_files": 41,
+      "sha256": "6ced0902656877bb523695a67ef420720246161bd91d82732be58322fb92f933",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:25Z"
     }
   }
 }
