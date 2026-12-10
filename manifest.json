@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-10T06:49:52Z",
+  "updated_at_utc": "2026-12-10T06:49:59Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -7393,6 +7393,156 @@
       "sha256": "f5c6be1c0a1f2fab8bc540603f0e47963be48dfde5ad24284b6957bf93ba42c3",
       "status": "updated",
       "updated_at_utc": "2026-12-10T06:49:15Z"
+    },
+    "lean-dojo/LeanDojo-v2": {
+      "full_name": "lean-dojo/LeanDojo-v2",
+      "head_sha": "f3b01b180e7429ed5389c2409ed14ce9ede93987",
+      "bundle": "bundles/lean-dojo__LeanDojo-v2.tar.gz",
+      "bundle_bytes": 15404,
+      "lean_files": 9,
+      "sha256": "c38a7420b67190fad986c986032a1678dc504e9ff3912e3d1fa79dd73a187ca4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:15Z"
+    },
+    "Hagb/lean-groebner": {
+      "full_name": "Hagb/lean-groebner",
+      "head_sha": "3b9a7bfe8c009cbc5f9fcbfd55942be67e798a03",
+      "bundle": "bundles/Hagb__lean-groebner.tar.gz",
+      "bundle_bytes": 24886,
+      "lean_files": 8,
+      "sha256": "5a3080bea19a51aec2a206d9d6d64e94743742cb7db285f54d572db604539055",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:15Z"
+    },
+    "dignissimus/Untangle": {
+      "full_name": "dignissimus/Untangle",
+      "head_sha": "3a4e77685a345df9beffa7d749ecfd4fbbda224d",
+      "bundle": "bundles/dignissimus__Untangle.tar.gz",
+      "bundle_bytes": 13050,
+      "lean_files": 12,
+      "sha256": "6c39d9738227c943b4df9b9d07e6aded5ec83cb3fdb8532e614a101af046997a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:15Z"
+    },
+    "YnirPaz/PCF-Theory": {
+      "full_name": "YnirPaz/PCF-Theory",
+      "head_sha": "a9e00b838852da97ae5d1c6f94af14ea78a14317",
+      "bundle": "bundles/YnirPaz__PCF-Theory.tar.gz",
+      "bundle_bytes": 17434,
+      "lean_files": 8,
+      "sha256": "648318dca02cc714a2315d3361b744e2e00c2c6f01349b5eb7b36b3a1735e5c5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:15Z"
+    },
+    "arthurpaulino/FxyLang": {
+      "full_name": "arthurpaulino/FxyLang",
+      "head_sha": "fe1c1df2af522bb3f5c7f4e5b895715e27671df0",
+      "bundle": "bundles/arthurpaulino__FxyLang.tar.gz",
+      "bundle_bytes": 22851,
+      "lean_files": 15,
+      "sha256": "caf6d41b4785ffa374dd69ce9e12474e09461a46ead5d6f44cb0ef73070ffff9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:15Z"
+    },
+    "leanprover/LeroyCompilerVerificationCourse": {
+      "full_name": "leanprover/LeroyCompilerVerificationCourse",
+      "head_sha": "a2730e7f9228b9d7ecf4510f1f8652f2cae7ba01",
+      "bundle": "bundles/leanprover__LeroyCompilerVerificationCourse.tar.gz",
+      "bundle_bytes": 29233,
+      "lean_files": 7,
+      "sha256": "555b252bed02d36be0ab773d4b31843eb81de9c93c0d53f8cbbfd500f7bd0e75",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:16Z"
+    },
+    "schergen-org/Leansi": {
+      "full_name": "schergen-org/Leansi",
+      "head_sha": "a4524cea6cf5a56d6433cdbfaa04bca98fa8b1d0",
+      "bundle": "bundles/schergen-org__Leansi.tar.gz",
+      "bundle_bytes": 22439,
+      "lean_files": 21,
+      "sha256": "fcafeb4201fa0fb76160a9130c24750a6e88a7adb1b5e490fc3f6bb97a081d4c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:16Z"
+    },
+    "zilberstein/convex-powerset": {
+      "full_name": "zilberstein/convex-powerset",
+      "head_sha": "df9110cb76cc19a0034c8aba500e1723cfd3faca",
+      "bundle": "bundles/zilberstein__convex-powerset.tar.gz",
+      "bundle_bytes": 35174,
+      "lean_files": 14,
+      "sha256": "5e01c4ee79a51c63d7ea1df4114441ea4fd9e5dc721e68a32575bede7b2ba39d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:16Z"
+    },
+    "NyxFoundation/tsl-formal-verification": {
+      "full_name": "NyxFoundation/tsl-formal-verification",
+      "head_sha": "424267464048d73f8492e7dcf7ceb4fd9806f985",
+      "bundle": "bundles/NyxFoundation__tsl-formal-verification.tar.gz",
+      "bundle_bytes": 11805,
+      "lean_files": 17,
+      "sha256": "44aeb686bab458721914e6b7493ca10a113925b2c2ce4cee6fb3b1489a300db3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:16Z"
+    },
+    "ImperialCollegeLondon/M1F-explained": {
+      "full_name": "ImperialCollegeLondon/M1F-explained",
+      "head_sha": "10bdd7ff1d59bdfb67828495abb6cca81135cca8",
+      "bundle": "bundles/ImperialCollegeLondon__M1F-explained.tar.gz",
+      "bundle_bytes": 43782,
+      "lean_files": 60,
+      "sha256": "75cfb7eb9c2ce8df63f919eb02a84e181e4761d4124e8dd9d6f572c0217382e4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:16Z"
+    },
+    "ejgallego/imp-lab": {
+      "full_name": "ejgallego/imp-lab",
+      "head_sha": "a56ea1cd6429dba7e093f1483cf59867c5a94ab9",
+      "bundle": "bundles/ejgallego__imp-lab.tar.gz",
+      "bundle_bytes": 41825,
+      "lean_files": 24,
+      "sha256": "95dd025ac26210a75ae6f4a225f414dd4ed0c34f93bf462c0f13c4bb950957fb",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:16Z"
+    },
+    "orlp/polyxor": {
+      "full_name": "orlp/polyxor",
+      "head_sha": "3123eb6c0ac95b879a46b490ecda1de0184b14bd",
+      "bundle": "bundles/orlp__polyxor.tar.gz",
+      "bundle_bytes": 28949,
+      "lean_files": 12,
+      "sha256": "cc0282cec6e23bb49d6931564e2a0b1596094c1d51031f3ddf7039856ecc7c20",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:16Z"
+    },
+    "hanwenzhu/miller-rabin": {
+      "full_name": "hanwenzhu/miller-rabin",
+      "head_sha": "9042c23578732ec7a8609ea8a569f58d81614c8c",
+      "bundle": "bundles/hanwenzhu__miller-rabin.tar.gz",
+      "bundle_bytes": 20452,
+      "lean_files": 13,
+      "sha256": "0b457c08295a942dc35660823581a03c68f99bff504678870823257c9912a8bd",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:16Z"
+    },
+    "argumentcomputer/Blake3.lean": {
+      "full_name": "argumentcomputer/Blake3.lean",
+      "head_sha": "c102876b21779801aa20e2a616cb03de8dfe4533",
+      "bundle": "bundles/argumentcomputer__Blake3.lean.tar.gz",
+      "bundle_bytes": 30873,
+      "lean_files": 12,
+      "sha256": "a76ec3e7874de4895fe65f350f2fe5b50cd7c49090854a3850855b09f36a63a6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:16Z"
+    },
+    "oOo0oOo/LeanSerde": {
+      "full_name": "oOo0oOo/LeanSerde",
+      "head_sha": "45811b4b086b063fb3821383ce8ab4e484a53e83",
+      "bundle": "bundles/oOo0oOo__LeanSerde.tar.gz",
+      "bundle_bytes": 36363,
+      "lean_files": 25,
+      "sha256": "0e53173c96ffcea40e6ba7d69fd9d2bee2396788eec638ad96ee9376635cee93",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:16Z"
     }
   }
 }
