@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-10T06:51:23Z",
+  "updated_at_utc": "2026-12-10T06:51:27Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -3787,13 +3787,13 @@
     },
     "leanprover/verso-blueprint": {
       "full_name": "leanprover/verso-blueprint",
-      "head_sha": "b3ebf5ed042e578722997a3dd9251b34414a9352",
+      "head_sha": "75102c8dc6f9df751089ced3e7ecd78e71b50a63",
       "bundle": "bundles/leanprover__verso-blueprint.tar.gz",
-      "bundle_bytes": 978984,
-      "lean_files": 451,
-      "sha256": "407a2f296a8632f9905113570b4ef03de2c1e7ea18cb20ef6658706c2d748a12",
+      "bundle_bytes": 1003952,
+      "lean_files": 467,
+      "sha256": "ff737b4157ba3c5c3882c91b544551b58efd852d0089dd3c7acbd669e31e899a",
       "status": "updated",
-      "updated_at_utc": "2026-12-10T00:57:13Z"
+      "updated_at_utc": "2026-12-10T06:50:00Z"
     },
     "input-output-hk/Lean-blaster": {
       "full_name": "input-output-hk/Lean-blaster",
@@ -10313,6 +10313,146 @@
       "sha256": "a277940abdd0c003a8b7aec2299a31c2fd4404fd8995dccc584b44a4570f9f1b",
       "status": "updated",
       "updated_at_utc": "2026-12-10T06:49:56Z"
+    },
+    "Apsiape/houghton-sofic-profile": {
+      "full_name": "Apsiape/houghton-sofic-profile",
+      "head_sha": "eff086fc19b973017ab146f26dc6eab8e68a07df",
+      "bundle": "bundles/Apsiape__houghton-sofic-profile.tar.gz",
+      "bundle_bytes": 203469,
+      "lean_files": 87,
+      "sha256": "c58e3ec25a72c2f5f3b764b6813b6a5ba4d6a0c088aa9e5140ce11e38cfb1be6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:56Z"
+    },
+    "aurora-silicon/vane": {
+      "full_name": "aurora-silicon/vane",
+      "head_sha": "e80cb1e865afae58f29d85c38c4080e2e4cd1100",
+      "bundle": "bundles/aurora-silicon__vane.tar.gz",
+      "bundle_bytes": 2141799,
+      "lean_files": 226,
+      "sha256": "22f239b89b4fe728d9ed9626b5f798d7a8361ae41db3bbacfeed2fe32faf887d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:57Z"
+    },
+    "Pengbinghui/pipeline-math": {
+      "full_name": "Pengbinghui/pipeline-math",
+      "head_sha": "0804de278fdf1d355aea7b584ac5b67e0955f27b",
+      "bundle": "bundles/Pengbinghui__pipeline-math.tar.gz",
+      "bundle_bytes": 131704,
+      "lean_files": 66,
+      "sha256": "cbf1987021d827386a2729427ffcff310fe0df038e3cf3504ac2dbca6b472726",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:57Z"
+    },
+    "ilyasergey/vermilion": {
+      "full_name": "ilyasergey/vermilion",
+      "head_sha": "7c83bbca96940538eb282a67ca923893e5aa0e06",
+      "bundle": "bundles/ilyasergey__vermilion.tar.gz",
+      "bundle_bytes": 2510968,
+      "lean_files": 672,
+      "sha256": "32184b2377fdea126126632d03600fe38fc6c010cd2a81fe64dcc9a6701cf1bc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:57Z"
+    },
+    "blanchette/logical_verification_2023": {
+      "full_name": "blanchette/logical_verification_2023",
+      "head_sha": "0b9ca22d512230ca1932f08ebb459f676438c64d",
+      "bundle": "bundles/blanchette__logical_verification_2023.tar.gz",
+      "bundle_bytes": 70775,
+      "lean_files": 30,
+      "sha256": "072ef3bb15acd6a1916e453074cace005dd29bbe65e6daebe7575445391b6b66",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:57Z"
+    },
+    "provencraft/callcium": {
+      "full_name": "provencraft/callcium",
+      "head_sha": "5dfc2d92b0dc925a88ecb54e504775cd0a1cf8d0",
+      "bundle": "bundles/provencraft__callcium.tar.gz",
+      "bundle_bytes": 150394,
+      "lean_files": 39,
+      "sha256": "95cde13afe310f07ee3d311c6d30b0c513e5ef3de8ff52aca5b6fe989778a00c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:57Z"
+    },
+    "Bergschaf/banach-tarski": {
+      "full_name": "Bergschaf/banach-tarski",
+      "head_sha": "e5ffc276f95437b8998f212185b5b9961e4c0fb6",
+      "bundle": "bundles/Bergschaf__banach-tarski.tar.gz",
+      "bundle_bytes": 17863,
+      "lean_files": 20,
+      "sha256": "5dd8f28d0a11b13f6961b20a8c1df99077267e81d792e2a95832a37affec657b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:58Z"
+    },
+    "mccorvie/classification-of-surfaces": {
+      "full_name": "mccorvie/classification-of-surfaces",
+      "head_sha": "e3c7230fe78d7b056a415d9ecae6f77887046b32",
+      "bundle": "bundles/mccorvie__classification-of-surfaces.tar.gz",
+      "bundle_bytes": 3606980,
+      "lean_files": 681,
+      "sha256": "5bcbab9af43da201aa47da0fd4004331945462c619c0a76c8742927bc970feb8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:58Z"
+    },
+    "typednotes/linen": {
+      "full_name": "typednotes/linen",
+      "head_sha": "34737379a458cdafe0e88c38be240d522a00d9b9",
+      "bundle": "bundles/typednotes__linen.tar.gz",
+      "bundle_bytes": 2606091,
+      "lean_files": 1662,
+      "sha256": "6ec7cf569cbba5a0046e58985770640097c1e763e12c4e8825f79aa4b89b7be9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:58Z"
+    },
+    "Apsiape/i3322-exact-wall": {
+      "full_name": "Apsiape/i3322-exact-wall",
+      "head_sha": "d383a33771e6dfc5511714ab3235ef5d83c5df0f",
+      "bundle": "bundles/Apsiape__i3322-exact-wall.tar.gz",
+      "bundle_bytes": 9633,
+      "lean_files": 7,
+      "sha256": "b3d2005658d9d7de040130a1b9950812d3f3e81df9e31e36184a02214f3c38e3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:59Z"
+    },
+    "chasenorman/Canonical": {
+      "full_name": "chasenorman/Canonical",
+      "head_sha": "620f35c3be341c28dca2a50287f95ae024c04c56",
+      "bundle": "bundles/chasenorman__Canonical.tar.gz",
+      "bundle_bytes": 62502,
+      "lean_files": 12,
+      "sha256": "d446a254180fbaadbb4d66b53d85caa27d87fac24f3f9144150194e0f0e44a67",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:59Z"
+    },
+    "mbrcic/ai-safety-formalization-atlas": {
+      "full_name": "mbrcic/ai-safety-formalization-atlas",
+      "head_sha": "ca10214457867551a151f0f3808b830a74b06ddd",
+      "bundle": "bundles/mbrcic__ai-safety-formalization-atlas.tar.gz",
+      "bundle_bytes": 2703882,
+      "lean_files": 732,
+      "sha256": "f7dc24b9a9b4ea827807482cefb1e8613dcc4bc29fa07531b1811e3e2f2e9164",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:59Z"
+    },
+    "Mnehmos/llm-driven-proof-search": {
+      "full_name": "Mnehmos/llm-driven-proof-search",
+      "head_sha": "d0026c0766c19086668523402ce7378cb76e755f",
+      "bundle": "bundles/Mnehmos__llm-driven-proof-search.tar.gz",
+      "bundle_bytes": 884982,
+      "lean_files": 549,
+      "sha256": "27dd40418e4d162bfa467ff0831462f86a31aadf9a53ceea96a665db5605768d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:50:00Z"
+    },
+    "Beneficial-AI-Foundation/NumpySpec": {
+      "full_name": "Beneficial-AI-Foundation/NumpySpec",
+      "head_sha": "02bea3956f9a042ba9550a2a5b5341954102e679",
+      "bundle": "bundles/Beneficial-AI-Foundation__NumpySpec.tar.gz",
+      "bundle_bytes": 73236,
+      "lean_files": 68,
+      "sha256": "1f5335e933a2bdc5e7a9e8893e5111a894f556ed7fbb8ea360438254603df19b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:50:00Z"
     }
   }
 }
