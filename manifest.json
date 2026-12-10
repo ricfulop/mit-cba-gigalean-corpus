@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-10T06:51:46Z",
+  "updated_at_utc": "2026-12-10T06:51:50Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -4137,13 +4137,13 @@
     },
     "formal-applied-math/formal-mathfin": {
       "full_name": "formal-applied-math/formal-mathfin",
-      "head_sha": "1b921c267242b5185ae9d443c7d0c7e8a2521c67",
+      "head_sha": "1d4ea522ec6cd4d32e7d4b2cc52737dc77ef9bc6",
       "bundle": "bundles/formal-applied-math__formal-mathfin.tar.gz",
-      "bundle_bytes": 3181201,
-      "lean_files": 1017,
-      "sha256": "9c0d8d1daad508ffec467e90481cae09c0a8702f6c1e2c54d156fc151b5d633a",
+      "bundle_bytes": 3208146,
+      "lean_files": 1031,
+      "sha256": "6f9e9109bd28ff224a14a7ee6e4eab5aad3f6b1d349c2ac05c30a98af5ab5327",
       "status": "updated",
-      "updated_at_utc": "2026-12-10T00:57:21Z"
+      "updated_at_utc": "2026-12-10T06:50:42Z"
     },
     "agenticsnz/unsorry": {
       "full_name": "agenticsnz/unsorry",
@@ -4167,13 +4167,13 @@
     },
     "Broyojo/python-formalization": {
       "full_name": "Broyojo/python-formalization",
-      "head_sha": "69eba8501b6d69ea2bb4bd01c48fd9ea7ed10983",
+      "head_sha": "93bdb1338d4e9f1b13ebaead21aff47117fa547d",
       "bundle": "bundles/Broyojo__python-formalization.tar.gz",
-      "bundle_bytes": 7831932,
-      "lean_files": 1701,
-      "sha256": "858d38f5290b47f60558a6bd408a77760142ad01b11e22959c38bf44dbdda2a1",
+      "bundle_bytes": 7883235,
+      "lean_files": 1705,
+      "sha256": "0d57bb6c0ebd10367e7a6a8fbac856aac2b806a7baa0d35a15d1b76371b04799",
       "status": "updated",
-      "updated_at_utc": "2026-12-09T06:48:48Z"
+      "updated_at_utc": "2026-12-10T06:50:48Z"
     },
     "leanprover/con-ron": {
       "full_name": "leanprover/con-ron",
@@ -11213,6 +11213,136 @@
       "sha256": "7b0ffa3b87dd824831af58534cda9cb6a8421fd2f17dce1633bb9a422621c0d5",
       "status": "updated",
       "updated_at_utc": "2026-12-10T06:50:40Z"
+    },
+    "lexifina/lean-tax-models": {
+      "full_name": "lexifina/lean-tax-models",
+      "head_sha": "29d07f179e5acff7b4886e99310751d5471aa00a",
+      "bundle": "bundles/lexifina__lean-tax-models.tar.gz",
+      "bundle_bytes": 13165795,
+      "lean_files": 5873,
+      "sha256": "4e2a67362af8105bd04b7a986740601d5e26ce47eadb8843e4a97112ce442d7d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:50:42Z"
+    },
+    "thomasnormal/proglib": {
+      "full_name": "thomasnormal/proglib",
+      "head_sha": "632aa0af94b7fdfe5261b748756df636b2449e5a",
+      "bundle": "bundles/thomasnormal__proglib.tar.gz",
+      "bundle_bytes": 4763026,
+      "lean_files": 2112,
+      "sha256": "546ef3e206948a6ae83138ea88ff7be6ad81209a644f38523cd344831096d3a7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:50:43Z"
+    },
+    "CloK-Lab/OpenGA": {
+      "full_name": "CloK-Lab/OpenGA",
+      "head_sha": "91145620382c5e7d138ebaa77f921b316161b95d",
+      "bundle": "bundles/CloK-Lab__OpenGA.tar.gz",
+      "bundle_bytes": 778059,
+      "lean_files": 894,
+      "sha256": "b339aa31bb6b66049d6a1781ac264aad9bc431dcd554c10fe276409584313704",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:50:43Z"
+    },
+    "HarperZ9/buildlang": {
+      "full_name": "HarperZ9/buildlang",
+      "head_sha": "ae63e1a4c2c0bba744d0c69f91014ec2b43cfce7",
+      "bundle": "bundles/HarperZ9__buildlang.tar.gz",
+      "bundle_bytes": 55530,
+      "lean_files": 11,
+      "sha256": "e0d139b80023f3c561d8973e84d3d2dedefe09b6c2b4729d1a1cb33bde42f495",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:50:44Z"
+    },
+    "kim-em/lean-zip": {
+      "full_name": "kim-em/lean-zip",
+      "head_sha": "2f7a63f38195bc667a926881b55d10c9f8a88eeb",
+      "bundle": "bundles/kim-em__lean-zip.tar.gz",
+      "bundle_bytes": 766191,
+      "lean_files": 114,
+      "sha256": "518a78b5164b7b816177c2c4d56baf30be4a4f284eb0812da11cbcf87c406695",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:50:44Z"
+    },
+    "replikativ/ansatz": {
+      "full_name": "replikativ/ansatz",
+      "head_sha": "1611f9a4c1705ad8c74dc96625c74a683ed25a72",
+      "bundle": "bundles/replikativ__ansatz.tar.gz",
+      "bundle_bytes": 183510,
+      "lean_files": 216,
+      "sha256": "5027c91cb4f29f677862af620b35ee3b0e43582f58e3986ca0dc11164db034d4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:50:45Z"
+    },
+    "BasisResearch/ship-your-interpreter": {
+      "full_name": "BasisResearch/ship-your-interpreter",
+      "head_sha": "fb07094cff916318c34b07494a7d739f1e53989b",
+      "bundle": "bundles/BasisResearch__ship-your-interpreter.tar.gz",
+      "bundle_bytes": 3121882,
+      "lean_files": 1113,
+      "sha256": "483e004f7ebd96a62c20077bc235e8ed72f52a4a28110e82dd69bb5642693efd",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:50:47Z"
+    },
+    "zhangir-azerbayev/ProofNet": {
+      "full_name": "zhangir-azerbayev/ProofNet",
+      "head_sha": "509ad79710ed4f46ff5c282ed5640c1aa9ac3f30",
+      "bundle": "bundles/zhangir-azerbayev__ProofNet.tar.gz",
+      "bundle_bytes": 131772,
+      "lean_files": 131,
+      "sha256": "172d0ea1b1d8b6114e94b2c5fdfe4163ab9df00fe4cedd4ae11bd8096fc851ab",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:50:49Z"
+    },
+    "zinan-huang/Ripple": {
+      "full_name": "zinan-huang/Ripple",
+      "head_sha": "f344d588c690fd68f4ca80751e4ad3265610c530",
+      "bundle": "bundles/zinan-huang__Ripple.tar.gz",
+      "bundle_bytes": 11431695,
+      "lean_files": 2417,
+      "sha256": "6c8cf377c4abc7cb6cc0d32159fe14353fabf7991332cf8207acbb1bff5966ef",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:50:49Z"
+    },
+    "chenson2018/finite-integral-ra": {
+      "full_name": "chenson2018/finite-integral-ra",
+      "head_sha": "e350b2a32888b005719a3cf49a5d8259c373f57b",
+      "bundle": "bundles/chenson2018__finite-integral-ra.tar.gz",
+      "bundle_bytes": 18740262,
+      "lean_files": 17165,
+      "sha256": "faa42e15923150404e9026b20ad515e921f07ec53e89349e49efc865db2d1849",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:50:50Z"
+    },
+    "tannerduve/zkflow": {
+      "full_name": "tannerduve/zkflow",
+      "head_sha": "74b67fc69a7947f63f5dffffe04b4d5314542d57",
+      "bundle": "bundles/tannerduve__zkflow.tar.gz",
+      "bundle_bytes": 16330,
+      "lean_files": 10,
+      "sha256": "3b1e3b7fe8da952f854135b80db76dfe7d5abd78761299d07dd1a81ca64da0a9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:50:50Z"
+    },
+    "Lean-zh/tp-lean-zh": {
+      "full_name": "Lean-zh/tp-lean-zh",
+      "head_sha": "2e4ec82aa5fc9dee88db493d50af9aa748e4c0c5",
+      "bundle": "bundles/Lean-zh__tp-lean-zh.tar.gz",
+      "bundle_bytes": 252455,
+      "lean_files": 17,
+      "sha256": "f37a583c18844511b7279f0f50c03100f3a1a96147df3b7d3108e43853e13e07",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:50:50Z"
+    },
+    "vaibhavkarve/leanteach2020": {
+      "full_name": "vaibhavkarve/leanteach2020",
+      "head_sha": "c77ca235e3ecdf31aa551c1dfe6c1d40036bbc56",
+      "bundle": "bundles/vaibhavkarve__leanteach2020.tar.gz",
+      "bundle_bytes": 20652,
+      "lean_files": 8,
+      "sha256": "640cb3a4f02e538289b7261bad1b3ca760ba4f3fbf91efd3d76487710bdf08a4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:50:52Z"
     }
   }
 }
