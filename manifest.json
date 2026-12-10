@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-10T06:50:33Z",
+  "updated_at_utc": "2026-12-10T06:50:37Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -8593,6 +8593,156 @@
       "sha256": "38fccba7f7666a31d58780b867e0c0ba5fcb3ed3ef1a05ecde9d541e2376b575",
       "status": "updated",
       "updated_at_utc": "2026-12-10T06:49:28Z"
+    },
+    "avigad/LeanSudoku": {
+      "full_name": "avigad/LeanSudoku",
+      "head_sha": "c5d60b817e68dd0efebe93abb9271af752bbcd36",
+      "bundle": "bundles/avigad__LeanSudoku.tar.gz",
+      "bundle_bytes": 14878,
+      "lean_files": 5,
+      "sha256": "50a2bbaa107abc97a78304cbd8e1b848df1a8b310150202dc57d0c1ba0479afd",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:28Z"
+    },
+    "Timeroot/CircuitComp": {
+      "full_name": "Timeroot/CircuitComp",
+      "head_sha": "4a3c44d86a6515e685ba1d787ddcefb49b3aac4d",
+      "bundle": "bundles/Timeroot__CircuitComp.tar.gz",
+      "bundle_bytes": 117129,
+      "lean_files": 14,
+      "sha256": "30c14786df1f976ea946aff315dfac4542112dc4bc135d254eed698899d7f68d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:28Z"
+    },
+    "liuchengwucn/FIMO": {
+      "full_name": "liuchengwucn/FIMO",
+      "head_sha": "4530457435d35e8104d2a2148598a0965a8f3c60",
+      "bundle": "bundles/liuchengwucn__FIMO.tar.gz",
+      "bundle_bytes": 16429,
+      "lean_files": 2,
+      "sha256": "9bd4691f194c192c191c38cf547726109448ce4a8a8006487da9a1b01cfc873b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:28Z"
+    },
+    "fpvandoorn/BonnAnalysis": {
+      "full_name": "fpvandoorn/BonnAnalysis",
+      "head_sha": "af8a23e0fae8fb206a7f3e48dc6728397106e246",
+      "bundle": "bundles/fpvandoorn__BonnAnalysis.tar.gz",
+      "bundle_bytes": 64613,
+      "lean_files": 17,
+      "sha256": "105614aa0e4d4cd234c18996ca2b6423e84a62eb2d4608c94a3d663da3ece30c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:28Z"
+    },
+    "madoka-wizard/fifth-dimension-subgroup": {
+      "full_name": "madoka-wizard/fifth-dimension-subgroup",
+      "head_sha": "a41099a06e2b1784ea276223709814da94b0fb93",
+      "bundle": "bundles/madoka-wizard__fifth-dimension-subgroup.tar.gz",
+      "bundle_bytes": 217832,
+      "lean_files": 72,
+      "sha256": "177d4363088e8ac6c81342d18b096762276563d0cd9d1f8c876efbacdef97a19",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:28Z"
+    },
+    "pevogam/theorem-subsumption": {
+      "full_name": "pevogam/theorem-subsumption",
+      "head_sha": "112d2d977cb3c1daa452a9ed6db6561fd025f128",
+      "bundle": "bundles/pevogam__theorem-subsumption.tar.gz",
+      "bundle_bytes": 18559,
+      "lean_files": 4,
+      "sha256": "f666b447b766546fecc0a3157bf16b579294b4e12cd310c1aee3893af8095489",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:29Z"
+    },
+    "dharmatech/equarium.lean": {
+      "full_name": "dharmatech/equarium.lean",
+      "head_sha": "97d300c34f15a0fc2a6f4620fb4ae61b5ca6329e",
+      "bundle": "bundles/dharmatech__equarium.lean.tar.gz",
+      "bundle_bytes": 110373,
+      "lean_files": 52,
+      "sha256": "35622165b3c898c0aa0942fe1cb0ac52ee3a0c0007313dc225d91ec4757a89e3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:29Z"
+    },
+    "Lean-zh/protobuf": {
+      "full_name": "Lean-zh/protobuf",
+      "head_sha": "406da521c0ebb47207be28e3d9ef738de95a4dd3",
+      "bundle": "bundles/Lean-zh__protobuf.tar.gz",
+      "bundle_bytes": 221742,
+      "lean_files": 100,
+      "sha256": "dc0d9ada2b8cdd22ddbf4786f20f697ffa89cef81fcdc888fa375f69b1691c9c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:29Z"
+    },
+    "ImperialCollegeLondon/M40001_lean": {
+      "full_name": "ImperialCollegeLondon/M40001_lean",
+      "head_sha": "8cc4a60897dabdd5bc0d116144776f3286fde70c",
+      "bundle": "bundles/ImperialCollegeLondon__M40001_lean.tar.gz",
+      "bundle_bytes": 66736,
+      "lean_files": 82,
+      "sha256": "adf7df7db7ad88688eedece3318266756a1d21141da39f02de67c4c682ced5a6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:29Z"
+    },
+    "ah1112/synthetic_euclid_4": {
+      "full_name": "ah1112/synthetic_euclid_4",
+      "head_sha": "4e20409da008849747314d734855ba4f745cd30a",
+      "bundle": "bundles/ah1112__synthetic_euclid_4.tar.gz",
+      "bundle_bytes": 43882,
+      "lean_files": 6,
+      "sha256": "a93ccd8e0379cbdc7f5ab37987f3fd85fa8c133998ed025d63e94bd1220f5be8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:29Z"
+    },
+    "ImperialCollegeLondon/natural_number_game": {
+      "full_name": "ImperialCollegeLondon/natural_number_game",
+      "head_sha": "6b30156c5025760d1ed8753de3b44a075e2f8a51",
+      "bundle": "bundles/ImperialCollegeLondon__natural_number_game.tar.gz",
+      "bundle_bytes": 60561,
+      "lean_files": 105,
+      "sha256": "4b07004c77caa9cdc601629ac76b19fead5561b3fb54236c554304595f485aa6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:29Z"
+    },
+    "anoma/goose-lean": {
+      "full_name": "anoma/goose-lean",
+      "head_sha": "e66a7cbc27e334d98275b1b5e30a9858d2affac2",
+      "bundle": "bundles/anoma__goose-lean.tar.gz",
+      "bundle_bytes": 53048,
+      "lean_files": 86,
+      "sha256": "032a7a58db210d0c93f667e39bab50a1db5b0a3fa3ca9312c1b94671e8e0561f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:29Z"
+    },
+    "ImperialCollegeLondon/group-theory-game": {
+      "full_name": "ImperialCollegeLondon/group-theory-game",
+      "head_sha": "152ec4a92ad67b6174a3d240c63fa56a6df6017e",
+      "bundle": "bundles/ImperialCollegeLondon__group-theory-game.tar.gz",
+      "bundle_bytes": 86442,
+      "lean_files": 37,
+      "sha256": "1272470348fcbb2624516218153363b81d75b6a247075cd05b96088021284549",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:29Z"
+    },
+    "verse-lab/splean": {
+      "full_name": "verse-lab/splean",
+      "head_sha": "e24286f51bd9ee207197d47ec587d592cdfb0ddc",
+      "bundle": "bundles/verse-lab__splean.tar.gz",
+      "bundle_bytes": 67922,
+      "lean_files": 16,
+      "sha256": "27ee7d3ecd243edfa54a759ee268b57efa416c8aa24d0191a6bc4ceb240ff0c0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:30Z"
+    },
+    "djvelleman/STG4": {
+      "full_name": "djvelleman/STG4",
+      "head_sha": "a477a6323661622d9dafcd4408573d179c12691e",
+      "bundle": "bundles/djvelleman__STG4.tar.gz",
+      "bundle_bytes": 47846,
+      "lean_files": 64,
+      "sha256": "56ef71ab2f5d512fdebcd2805803cce353cbc7100d16315b253f5a1627afba33",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:30Z"
     }
   }
 }
