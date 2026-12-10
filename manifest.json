@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-10T06:50:46Z",
+  "updated_at_utc": "2026-12-10T06:50:50Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -4647,13 +4647,13 @@
     },
     "stefanpenner/git-mq": {
       "full_name": "stefanpenner/git-mq",
-      "head_sha": "751e1840aa75683c46ae9d152db77dccbf36a67a",
+      "head_sha": "6491d20afd6d0ab288d408b5a0d335f0cf9f27f6",
       "bundle": "bundles/stefanpenner__git-mq.tar.gz",
-      "bundle_bytes": 9285,
+      "bundle_bytes": 5964,
       "lean_files": 1,
-      "sha256": "7919665c4e84936c195cffa32a603ebfdf41a04da57127709dffc6a78234f61d",
+      "sha256": "80280ea42b8704e747190f909aa5b22802d8619c2196da710b7a8a099caa9085",
       "status": "updated",
-      "updated_at_utc": "2026-12-10T00:57:08Z"
+      "updated_at_utc": "2026-12-10T06:49:34Z"
     },
     "SamuelSchlesinger/shannon-1948-formalization": {
       "full_name": "SamuelSchlesinger/shannon-1948-formalization",
@@ -9043,6 +9043,146 @@
       "sha256": "f6107badfac94a13abdbfc5db1c84992350fed3afdc882465a7c7b471429163d",
       "status": "updated",
       "updated_at_utc": "2026-12-10T06:49:33Z"
+    },
+    "z-tech/z-lean": {
+      "full_name": "z-tech/z-lean",
+      "head_sha": "5cd3c03c46fae92bd1a7e71ef3177f6c9f25bdfd",
+      "bundle": "bundles/z-tech__z-lean.tar.gz",
+      "bundle_bytes": 492459,
+      "lean_files": 287,
+      "sha256": "89c79381c65b06119ae0ac3ba6e1c6f0e886b871c574a2c378f3f4d37dbbef38",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:33Z"
+    },
+    "YijunYuan/SphericalCompleteness": {
+      "full_name": "YijunYuan/SphericalCompleteness",
+      "head_sha": "365a829e59d3a1bf6a0d838d14399b3c59f5d0a8",
+      "bundle": "bundles/YijunYuan__SphericalCompleteness.tar.gz",
+      "bundle_bytes": 73285,
+      "lean_files": 25,
+      "sha256": "911fc82f5f8df8afd740da6b38d637729e10ec37c7dfd7b78a37e93516d883c6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:33Z"
+    },
+    "alok/lean-inf": {
+      "full_name": "alok/lean-inf",
+      "head_sha": "03c56957c3515c25f6e28266951394441c7ee4ec",
+      "bundle": "bundles/alok__lean-inf.tar.gz",
+      "bundle_bytes": 157773,
+      "lean_files": 33,
+      "sha256": "17c79ef652d809cd3366b4afb6c4f5a90922f8efee3c300d9bb5bf8aaded33a3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:34Z"
+    },
+    "madvorak/vcsp": {
+      "full_name": "madvorak/vcsp",
+      "head_sha": "a07c4357fd820fc4a7eab1525b73f0a6029237cb",
+      "bundle": "bundles/madvorak__vcsp.tar.gz",
+      "bundle_bytes": 15248,
+      "lean_files": 9,
+      "sha256": "b0c1f16a216b40e45e1e3fb075fb550a131565388a326790a1d7a9b0ddf8cbd7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:34Z"
+    },
+    "Volland/hareL4": {
+      "full_name": "Volland/hareL4",
+      "head_sha": "a548c9f5701c7406789fca9d3affeeed077fb7b2",
+      "bundle": "bundles/Volland__hareL4.tar.gz",
+      "bundle_bytes": 242053,
+      "lean_files": 88,
+      "sha256": "9ed14591739c77bc80bd3325ca8e5bb62a881f619165eb12048c5e4991d7ca81",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:34Z"
+    },
+    "Apsiape/two-query-unitary-synthesis": {
+      "full_name": "Apsiape/two-query-unitary-synthesis",
+      "head_sha": "d9cf2f445d97d870ede7ffc07666608be837295a",
+      "bundle": "bundles/Apsiape__two-query-unitary-synthesis.tar.gz",
+      "bundle_bytes": 7736,
+      "lean_files": 3,
+      "sha256": "6dce17371ab3c432d92fb4308bd7f629923b14a0d7fba8a581fa49b2394ad461",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:34Z"
+    },
+    "collinzrj/sts_lean": {
+      "full_name": "collinzrj/sts_lean",
+      "head_sha": "7abc75b9d2fd82b82b6061972fa774047a04c336",
+      "bundle": "bundles/collinzrj__sts_lean.tar.gz",
+      "bundle_bytes": 64425,
+      "lean_files": 174,
+      "sha256": "de064d4d39da08f6138c2fa78e077dbbbde178b19ea6deb1a7d494fd6258103f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:34Z"
+    },
+    "paulcadman/lean-effects": {
+      "full_name": "paulcadman/lean-effects",
+      "head_sha": "1b9b70091d685e90be5033fa07b3892e3e4159e4",
+      "bundle": "bundles/paulcadman__lean-effects.tar.gz",
+      "bundle_bytes": 14173,
+      "lean_files": 14,
+      "sha256": "ae6e4c8c597bfa02ad628f89805bbeb4ebb1e54344bf5c5e55115022a05e0cc8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:34Z"
+    },
+    "Apsiape/price-of-time-order": {
+      "full_name": "Apsiape/price-of-time-order",
+      "head_sha": "c53919a0cd0b9e39446cdedefe4fac889dd276bf",
+      "bundle": "bundles/Apsiape__price-of-time-order.tar.gz",
+      "bundle_bytes": 14100,
+      "lean_files": 4,
+      "sha256": "97729e44de5dcf8aaa64b3b92e3c7efa1d44ec23f18e6fa9909f9eee76c1126b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:34Z"
+    },
+    "nathanael-fijalkow/ParityGamesInPtime": {
+      "full_name": "nathanael-fijalkow/ParityGamesInPtime",
+      "head_sha": "cc8efa81359cef052d1f71aa88c0ff240440cf2e",
+      "bundle": "bundles/nathanael-fijalkow__ParityGamesInPtime.tar.gz",
+      "bundle_bytes": 566493,
+      "lean_files": 431,
+      "sha256": "5beff320b8a1919fc1c9ded504e600628c83478c51e8f06a2879edf215162e2a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:35Z"
+    },
+    "JadAbouHawili/KnightsAndKnaves-Lean4Game": {
+      "full_name": "JadAbouHawili/KnightsAndKnaves-Lean4Game",
+      "head_sha": "bd4ab6e6d00fbbfb95b17e66589c07e75bb9d56c",
+      "bundle": "bundles/JadAbouHawili__KnightsAndKnaves-Lean4Game.tar.gz",
+      "bundle_bytes": 45718,
+      "lean_files": 86,
+      "sha256": "4899d21ea476f2eb176b4f1e01d8115d1022e95851fc512f47c9b0253e446024",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:35Z"
+    },
+    "Apsiape/closed-quantum-process-memory-paper": {
+      "full_name": "Apsiape/closed-quantum-process-memory-paper",
+      "head_sha": "1942462f082a6ca42484eed3e353cd0462f5bd99",
+      "bundle": "bundles/Apsiape__closed-quantum-process-memory-paper.tar.gz",
+      "bundle_bytes": 5890,
+      "lean_files": 2,
+      "sha256": "325acb728af5401703f17aa687990822564e051d522124fbad5ccf4aa1958068",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:35Z"
+    },
+    "project-numina/kimina-lean-server": {
+      "full_name": "project-numina/kimina-lean-server",
+      "head_sha": "fb2393de3461db35eda4c714e3fd21187e92ec90",
+      "bundle": "bundles/project-numina__kimina-lean-server.tar.gz",
+      "bundle_bytes": 38936,
+      "lean_files": 106,
+      "sha256": "c4936b06c1fcd3233bccbe8333152ee75e2a5158bf941d98417dba2347878be7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:35Z"
+    },
+    "siddhartha-gadgil/proofs-and-programs-2023": {
+      "full_name": "siddhartha-gadgil/proofs-and-programs-2023",
+      "head_sha": "92fd2d8464d8687b5b0bcd7b17612440c304d19c",
+      "bundle": "bundles/siddhartha-gadgil__proofs-and-programs-2023.tar.gz",
+      "bundle_bytes": 28942,
+      "lean_files": 29,
+      "sha256": "30657d6de82f5ee27e57a9278a37ba994ab0e5e366c6bf72d56a51de9cb88f3e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:35Z"
     }
   }
 }
