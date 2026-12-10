@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-10T06:49:35Z",
+  "updated_at_utc": "2026-12-10T06:49:44Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -7093,6 +7093,156 @@
       "sha256": "519f113825803bf59bed2efcc263ce14684a26488e69de49c1711e971f2e6fb0",
       "status": "updated",
       "updated_at_utc": "2026-12-10T06:49:12Z"
+    },
+    "kiranandcode/LeanTeX": {
+      "full_name": "kiranandcode/LeanTeX",
+      "head_sha": "d267083acdc7799c301f31b11bad7ec2f035f88a",
+      "bundle": "bundles/kiranandcode__LeanTeX.tar.gz",
+      "bundle_bytes": 11055,
+      "lean_files": 20,
+      "sha256": "574a07dfc7ada7175cfedd4e3fb2ca5a4ff6b7a6c86ca9836e3fb5388c7e9b43",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:12Z"
+    },
+    "informatica-unica/pl-lean": {
+      "full_name": "informatica-unica/pl-lean",
+      "head_sha": "35065e7707a93e38d638580f8cba6e5a3a7f63bc",
+      "bundle": "bundles/informatica-unica__pl-lean.tar.gz",
+      "bundle_bytes": 97728,
+      "lean_files": 14,
+      "sha256": "5fe1e0ca6285007ddc27b0469cd8273d38011143e98934a1b6334b3311615578",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:12Z"
+    },
+    "FormalizedFormalLogic/Incompleteness": {
+      "full_name": "FormalizedFormalLogic/Incompleteness",
+      "head_sha": "52232b787a6e3a048ccb447383a842a84b711bb8",
+      "bundle": "bundles/FormalizedFormalLogic__Incompleteness.tar.gz",
+      "bundle_bytes": 26893,
+      "lean_files": 12,
+      "sha256": "97a5d7388c97c65d955aea15615bc1b49e37867077f0c848ec3b0e99e56ef215",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:12Z"
+    },
+    "chrisflav/bruhat-tits": {
+      "full_name": "chrisflav/bruhat-tits",
+      "head_sha": "1d61dd553feb2d1ed35c249298304b818765779c",
+      "bundle": "bundles/chrisflav__bruhat-tits.tar.gz",
+      "bundle_bytes": 79541,
+      "lean_files": 28,
+      "sha256": "327470009def7ab75f16d7ddc6a9c7bc9d2569636468c4393f9d38b445421bc1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:12Z"
+    },
+    "EratDemo/Grounding": {
+      "full_name": "EratDemo/Grounding",
+      "head_sha": "70c25f53add0d5603121f82d42044c7928b96c42",
+      "bundle": "bundles/EratDemo__Grounding.tar.gz",
+      "bundle_bytes": 78552,
+      "lean_files": 35,
+      "sha256": "6b793cfef6cd71579bd8779e1d4f3f8f7eeff8cae7bed27193a24093cdff639f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:12Z"
+    },
+    "JamesGallicchio/http": {
+      "full_name": "JamesGallicchio/http",
+      "head_sha": "6f0ad6723d3b1cc1ee9903d4a877f9be480dfab3",
+      "bundle": "bundles/JamesGallicchio__http.tar.gz",
+      "bundle_bytes": 25254,
+      "lean_files": 12,
+      "sha256": "cb1d31d0ed80163705ac0a840e2e72c1eb3bc2df2825e4cd85b905629ac5817d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:12Z"
+    },
+    "Seasawher/mk-exercise": {
+      "full_name": "Seasawher/mk-exercise",
+      "head_sha": "c9ed5ccd800f20015a3b691bce8c17d9c34c6979",
+      "bundle": "bundles/Seasawher__mk-exercise.tar.gz",
+      "bundle_bytes": 16080,
+      "lean_files": 14,
+      "sha256": "cc42fd5d6015ce7d742dce3a23f834ae16f06621b9d031cf00169decc8658906",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:13Z"
+    },
+    "predictable-machines/lean4-flow": {
+      "full_name": "predictable-machines/lean4-flow",
+      "head_sha": "2f4357427dfdf934b02779cf1f0bd8ded1595ef7",
+      "bundle": "bundles/predictable-machines__lean4-flow.tar.gz",
+      "bundle_bytes": 24366,
+      "lean_files": 32,
+      "sha256": "2d255f550a50b00b61fcbec1f3819e842b342c09143c06d1a533f920f26bbde4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:13Z"
+    },
+    "marozols/clifford-project": {
+      "full_name": "marozols/clifford-project",
+      "head_sha": "b2d42aefdeef5bcc5f120598fea548fc9cf63e3c",
+      "bundle": "bundles/marozols__clifford-project.tar.gz",
+      "bundle_bytes": 25549,
+      "lean_files": 16,
+      "sha256": "a2bcf81307a881f140f2d2b8070efc04862ef0a3dec8cd4790a2720afe8b2e5d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:13Z"
+    },
+    "a2435191/lean-logic-formalization": {
+      "full_name": "a2435191/lean-logic-formalization",
+      "head_sha": "52447ae389f594afa3ba82b9250c68ce300996bd",
+      "bundle": "bundles/a2435191__lean-logic-formalization.tar.gz",
+      "bundle_bytes": 33031,
+      "lean_files": 25,
+      "sha256": "b511d7c84be0b5d47fd4d08e8541b86d8a12fff6f30eb9e3d04faf29ea8f53cc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:13Z"
+    },
+    "pnwamk/lean4-assert-command": {
+      "full_name": "pnwamk/lean4-assert-command",
+      "head_sha": "6ad74ff0eb6933249135c81a83f59b507ba49eb0",
+      "bundle": "bundles/pnwamk__lean4-assert-command.tar.gz",
+      "bundle_bytes": 6020,
+      "lean_files": 2,
+      "sha256": "e877095f626b83b604068e65759acb551ff899d23ad782a0962d4d888e908140",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:13Z"
+    },
+    "kummahiih/python-category-equations": {
+      "full_name": "kummahiih/python-category-equations",
+      "head_sha": "89b692af5b861c19be0add210ed5a9253811ea1e",
+      "bundle": "bundles/kummahiih__python-category-equations.tar.gz",
+      "bundle_bytes": 4574,
+      "lean_files": 1,
+      "sha256": "c81b0fd5f3c96206c4fdcd6a164f22f23e1f7dc71c1ed96500ea4421e68f28f0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:13Z"
+    },
+    "AdrienChampion/collChoSoWel": {
+      "full_name": "AdrienChampion/collChoSoWel",
+      "head_sha": "344a4f69f6db83fc64b53928f51117c9c8d767e1",
+      "bundle": "bundles/AdrienChampion__collChoSoWel.tar.gz",
+      "bundle_bytes": 42344,
+      "lean_files": 17,
+      "sha256": "9332339b334d1f8482a490263b1828d8cd8d30b9de528a3fc22fa132b1e59654",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:13Z"
+    },
+    "zblore/fc-read-l1": {
+      "full_name": "zblore/fc-read-l1",
+      "head_sha": "e8f632e26409119168b0b57c3e20ab0510c1a914",
+      "bundle": "bundles/zblore__fc-read-l1.tar.gz",
+      "bundle_bytes": 84899,
+      "lean_files": 36,
+      "sha256": "6d377df1f6e7c4e473ceae6def98907fa94a076b3eccea9bf8fb1b82bfc6bc2b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:13Z"
+    },
+    "pimpale/llm.lean": {
+      "full_name": "pimpale/llm.lean",
+      "head_sha": "8f93ee4331bebdccfaaad3bcb729ed79a489c351",
+      "bundle": "bundles/pimpale__llm.lean.tar.gz",
+      "bundle_bytes": 29489,
+      "lean_files": 15,
+      "sha256": "382034be359cc70213c1f5654ef194a83639e58b5e35deaabb478a78e507a118",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:13Z"
     }
   }
 }
