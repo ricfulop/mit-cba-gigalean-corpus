@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-10T01:04:04Z",
+  "updated_at_utc": "2026-12-10T06:49:06Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -6343,6 +6343,156 @@
       "sha256": "2a9322069166fcdd3b49ff65ae0be024818e5528db1cc7086e7883ea3fdfcb17",
       "status": "updated",
       "updated_at_utc": "2026-12-10T00:57:13Z"
+    },
+    "kpayson/TowerLog": {
+      "full_name": "kpayson/TowerLog",
+      "head_sha": "240144b2f79b2e081afd1e78955db4fd0d02c58c",
+      "bundle": "bundles/kpayson__TowerLog.tar.gz",
+      "bundle_bytes": 8001,
+      "lean_files": 6,
+      "sha256": "d1f0e4e9789b53b255c67fb18d6b3d0d153d3339516be60ebd64921fd721d743",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:05Z"
+    },
+    "nileshtrivedi/lean-detective": {
+      "full_name": "nileshtrivedi/lean-detective",
+      "head_sha": "2353ea935838336615cfda11ed2c5cff8428d564",
+      "bundle": "bundles/nileshtrivedi__lean-detective.tar.gz",
+      "bundle_bytes": 5850,
+      "lean_files": 6,
+      "sha256": "894fade2a4bac62370a2c06309900f3ec098dcae9ee896ed10c1458b67343d5f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:05Z"
+    },
+    "deancureton/jacobian": {
+      "full_name": "deancureton/jacobian",
+      "head_sha": "0d4a9212d874226ad81ce5a926becddfa94e6a88",
+      "bundle": "bundles/deancureton__jacobian.tar.gz",
+      "bundle_bytes": 2594,
+      "lean_files": 2,
+      "sha256": "4e45585e2864a319f5dbc551b2cabd1667c83923018ab87ff88db842d062abe4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:05Z"
+    },
+    "jdan/compiler.lean": {
+      "full_name": "jdan/compiler.lean",
+      "head_sha": "bdb80356d668d7a8a31e477ab7fd2d6d648af4f4",
+      "bundle": "bundles/jdan__compiler.lean.tar.gz",
+      "bundle_bytes": 1421,
+      "lean_files": 1,
+      "sha256": "3b346f2703d2ee07672045a1e32fbf8cae7ec6911c93179d4168d4f6e361fc27",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:05Z"
+    },
+    "leanprover/TenCert": {
+      "full_name": "leanprover/TenCert",
+      "head_sha": "caa51a0a8fb4425f13e9b4baf018d561e24fa349",
+      "bundle": "bundles/leanprover__TenCert.tar.gz",
+      "bundle_bytes": 5040,
+      "lean_files": 4,
+      "sha256": "6f8aae8ee2bd250f55d581f7ef610470da3e6dc60391e9a1250dfdf9d14a5ee3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:05Z"
+    },
+    "arthurpaulino/LeanREPL": {
+      "full_name": "arthurpaulino/LeanREPL",
+      "head_sha": "fd6d7282843b55b18e967a947459fd2a660e5683",
+      "bundle": "bundles/arthurpaulino__LeanREPL.tar.gz",
+      "bundle_bytes": 6071,
+      "lean_files": 2,
+      "sha256": "d19e0492481e5ac1e232bd8796326a358ebf914819b84994b1f7b0d4cbc67afe",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:05Z"
+    },
+    "tydeu/lean4-itertools": {
+      "full_name": "tydeu/lean4-itertools",
+      "head_sha": "d4275eb4ddc5d9756b8dd0172e5d20d121e46113",
+      "bundle": "bundles/tydeu__lean4-itertools.tar.gz",
+      "bundle_bytes": 4538,
+      "lean_files": 8,
+      "sha256": "5ad2c2f9c33bb9c2b07003325bd7efc44218d11b78511f896d96682d8d3831e8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:05Z"
+    },
+    "jtristan/UnicodeSkipListTableExample": {
+      "full_name": "jtristan/UnicodeSkipListTableExample",
+      "head_sha": "868cf62c4f5988bdc6ba66584f31e0767cd940ca",
+      "bundle": "bundles/jtristan__UnicodeSkipListTableExample.tar.gz",
+      "bundle_bytes": 7331,
+      "lean_files": 7,
+      "sha256": "f401327e206bbe5acf29fdc691f6d4fa01fc411f164bfdb255b0b61e81143489",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:05Z"
+    },
+    "xrchz/CollatzLean": {
+      "full_name": "xrchz/CollatzLean",
+      "head_sha": "a79357462a33d2a6babd4cf6c8d8bcd25425d653",
+      "bundle": "bundles/xrchz__CollatzLean.tar.gz",
+      "bundle_bytes": 6280,
+      "lean_files": 9,
+      "sha256": "6afbfea2fcc1626b10f1281f9f52adac66a9c3beac664ab9261bd70f6132202c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:06Z"
+    },
+    "tribrach-dev/specpack-http": {
+      "full_name": "tribrach-dev/specpack-http",
+      "head_sha": "c522227a1a3e1ae88ac8d957e9e37dfb882ad25b",
+      "bundle": "bundles/tribrach-dev__specpack-http.tar.gz",
+      "bundle_bytes": 9855,
+      "lean_files": 4,
+      "sha256": "e9d1dcfd26ab297504ed6788fbe9b2a13b33dfc4bf6f9a4b17c852e6b41c8c48",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:06Z"
+    },
+    "sehun1024/embedded-notation": {
+      "full_name": "sehun1024/embedded-notation",
+      "head_sha": "56742a66feb44f2a6f1580e4f2b74c908ae98a6d",
+      "bundle": "bundles/sehun1024__embedded-notation.tar.gz",
+      "bundle_bytes": 9004,
+      "lean_files": 5,
+      "sha256": "c9c0241ee70b5c15d4ffc92788a5a9b0425a8a8a4f6d40e133deddb1c6367688",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:06Z"
+    },
+    "math-inc/FormalQualBench": {
+      "full_name": "math-inc/FormalQualBench",
+      "head_sha": "efaa113c6a00a79e92842ce541b407d7695d7699",
+      "bundle": "bundles/math-inc__FormalQualBench.tar.gz",
+      "bundle_bytes": 12489,
+      "lean_files": 25,
+      "sha256": "6433ced84a57fc47d4fa699a1af63b651fc0839fb9618c65ecc9237f35eaa5b7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:06Z"
+    },
+    "jldodds/coq-lean-cheatsheet": {
+      "full_name": "jldodds/coq-lean-cheatsheet",
+      "head_sha": "69ad5987ec59ee7c9806855b2bb9de73c096c617",
+      "bundle": "bundles/jldodds__coq-lean-cheatsheet.tar.gz",
+      "bundle_bytes": 2699,
+      "lean_files": 2,
+      "sha256": "0392d0a79e3f5c93f21d228def3ae46412d9a6498e6da18289eaed4a25673d3c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:06Z"
+    },
+    "Izzimach/EffSpec-lean": {
+      "full_name": "Izzimach/EffSpec-lean",
+      "head_sha": "1d1f527e957d4930f3c62415975117ab6ba973e4",
+      "bundle": "bundles/Izzimach__EffSpec-lean.tar.gz",
+      "bundle_bytes": 13962,
+      "lean_files": 9,
+      "sha256": "d687c5e35739f8987aa95330a87be50da9e804ed981c14d83e3172492ba7aa6c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:06Z"
+    },
+    "aochagavia/tic-tac-toe-lean": {
+      "full_name": "aochagavia/tic-tac-toe-lean",
+      "head_sha": "28c407ebf50260e291ef3bb7910a390f819e6e75",
+      "bundle": "bundles/aochagavia__tic-tac-toe-lean.tar.gz",
+      "bundle_bytes": 10214,
+      "lean_files": 5,
+      "sha256": "774d0d99125986d97548d961580b960bef55266ac97496f05fae46ee389773b1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:06Z"
     }
   }
 }
