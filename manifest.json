@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-10T06:49:25Z",
+  "updated_at_utc": "2026-12-10T06:49:35Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -6943,6 +6943,156 @@
       "sha256": "9669f12ce0e059d745bba5ecbf28863c8c1d928ce2b3ebe27a6c4f38e65e6863",
       "status": "updated",
       "updated_at_utc": "2026-12-10T06:49:10Z"
+    },
+    "robertylewis/mathematica": {
+      "full_name": "robertylewis/mathematica",
+      "head_sha": "5fa094b9a390a71821ba3f11aa2fd40377d6b017",
+      "bundle": "bundles/robertylewis__mathematica.tar.gz",
+      "bundle_bytes": 8287,
+      "lean_files": 2,
+      "sha256": "e39deae2025574019e1e2310bd5eb42aca2d4ab9f63ed03390d4e5a9f8eb8b83",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:10Z"
+    },
+    "ObuchiYuki/quadratic-mc-gap": {
+      "full_name": "ObuchiYuki/quadratic-mc-gap",
+      "head_sha": "ec22ac162020a7700d32292a7115a87e0177fcd1",
+      "bundle": "bundles/ObuchiYuki__quadratic-mc-gap.tar.gz",
+      "bundle_bytes": 18051,
+      "lean_files": 13,
+      "sha256": "e672fbed9d8b35eb2588c0dea602f4621939a66eabed4335aff0ef91e61ec2d1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:11Z"
+    },
+    "DavePearce/LeanEVM": {
+      "full_name": "DavePearce/LeanEVM",
+      "head_sha": "528e59ee754f05195e174599a3ceecdbe7be562a",
+      "bundle": "bundles/DavePearce__LeanEVM.tar.gz",
+      "bundle_bytes": 10074,
+      "lean_files": 11,
+      "sha256": "40486ed0a317d9accc5210e92219a58fe064241359a97b95649c2002f7d67be8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:11Z"
+    },
+    "nil-commits/erdos711-four-thirds-lean4": {
+      "full_name": "nil-commits/erdos711-four-thirds-lean4",
+      "head_sha": "810ed5cb455b4841fccfcb19e5ac5f414915f40a",
+      "bundle": "bundles/nil-commits__erdos711-four-thirds-lean4.tar.gz",
+      "bundle_bytes": 77015,
+      "lean_files": 1,
+      "sha256": "cbe7b75394dc22ae8e7a3ef4a451254f7fa635c6caabf9fd73cb5a10e785e314",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:11Z"
+    },
+    "vasnesterov/HadwigerNelson": {
+      "full_name": "vasnesterov/HadwigerNelson",
+      "head_sha": "ad7843546da5f4db4fcf9827e0951f34295ad7cc",
+      "bundle": "bundles/vasnesterov__HadwigerNelson.tar.gz",
+      "bundle_bytes": 14724,
+      "lean_files": 9,
+      "sha256": "b5610c434a21ff6e43cee62802079672a3c575b339a877b7047eadf3b231e3c3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:11Z"
+    },
+    "ImperialCollegeLondon/AnnalsChallenge": {
+      "full_name": "ImperialCollegeLondon/AnnalsChallenge",
+      "head_sha": "e32eb1411db0d700ca874dd695aea92f78699db8",
+      "bundle": "bundles/ImperialCollegeLondon__AnnalsChallenge.tar.gz",
+      "bundle_bytes": 61111,
+      "lean_files": 53,
+      "sha256": "4c9d5f4123060f5270ffe0dab0ce6a1b9f934ea0180cdee6f43c66f4f0429186",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:11Z"
+    },
+    "madvorak/fecssk": {
+      "full_name": "madvorak/fecssk",
+      "head_sha": "d7fe3aaa462c7a5cb30a0e35ec6f2973dff0d57b",
+      "bundle": "bundles/madvorak__fecssk.tar.gz",
+      "bundle_bytes": 17410,
+      "lean_files": 15,
+      "sha256": "347002a18ca90e327fed68ecd62550b5d2caa0b885ebbc12165e56442fa4b09c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:11Z"
+    },
+    "irreg/lehmer-bound": {
+      "full_name": "irreg/lehmer-bound",
+      "head_sha": "80314d4e446ca923fef1228b75a450e58e8692dc",
+      "bundle": "bundles/irreg__lehmer-bound.tar.gz",
+      "bundle_bytes": 83528,
+      "lean_files": 3,
+      "sha256": "f89ed76c24fe1b69904418e5b7aa7314a3d64f28779288e7bf0bd70ce01cfd7c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:11Z"
+    },
+    "jesse-michael-han/lean-gptf": {
+      "full_name": "jesse-michael-han/lean-gptf",
+      "head_sha": "e2adeef81f6cf089cde493fa1b7f4af5d53c747a",
+      "bundle": "bundles/jesse-michael-han__lean-gptf.tar.gz",
+      "bundle_bytes": 20096,
+      "lean_files": 11,
+      "sha256": "1bb6bfabebbc0cf3ce7320f0ad79ee693a9dcde599124cb424138113bd7e865b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:11Z"
+    },
+    "anurudhp/aoc2022": {
+      "full_name": "anurudhp/aoc2022",
+      "head_sha": "355b0d8890a045851975c1240d25a7d986826648",
+      "bundle": "bundles/anurudhp__aoc2022.tar.gz",
+      "bundle_bytes": 20296,
+      "lean_files": 36,
+      "sha256": "40bcae72f68c36b06b1d27598752d8ae42dc8632e79c9ff6c33ce7d35ff8889d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:11Z"
+    },
+    "celioboulay/expander-graphs": {
+      "full_name": "celioboulay/expander-graphs",
+      "head_sha": "f977fcdab5ff18e20f796577c61a53add70f68f8",
+      "bundle": "bundles/celioboulay__expander-graphs.tar.gz",
+      "bundle_bytes": 20040,
+      "lean_files": 7,
+      "sha256": "838fa0a8f023209d24273fe109143ec3b794a5cc8fb97108ac849755e8b5f66d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:12Z"
+    },
+    "bridgekat/filter-game": {
+      "full_name": "bridgekat/filter-game",
+      "head_sha": "5f0bb13f34b575c41bc1d73746335d7f3e41a003",
+      "bundle": "bundles/bridgekat__filter-game.tar.gz",
+      "bundle_bytes": 16709,
+      "lean_files": 15,
+      "sha256": "a14949e2d3769ba428b98fda12822f04f2ca4f04eccd2423d9e66af82b9d89fe",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:12Z"
+    },
+    "proofs-and-programs/proofs-and-programs-25": {
+      "full_name": "proofs-and-programs/proofs-and-programs-25",
+      "head_sha": "81d349ce35a4e521cced5855e9ba0e710dff6895",
+      "bundle": "bundles/proofs-and-programs__proofs-and-programs-25.tar.gz",
+      "bundle_bytes": 40151,
+      "lean_files": 40,
+      "sha256": "014004e6e22d675aa82b0ae5c3825e38d35c345bfd500df52eef3ea153da85a1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:12Z"
+    },
+    "GasStationManager/CodeProofTheArena": {
+      "full_name": "GasStationManager/CodeProofTheArena",
+      "head_sha": "501192a7b7e14933f223495f84f4d9a8d6a8e5dc",
+      "bundle": "bundles/GasStationManager__CodeProofTheArena.tar.gz",
+      "bundle_bytes": 14466,
+      "lean_files": 2,
+      "sha256": "12bc5aafcbbb2af8737a524e24f56f1da2c808dca835182ce0355b559661e158",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:12Z"
+    },
+    "argumentcomputer/straume": {
+      "full_name": "argumentcomputer/straume",
+      "head_sha": "ad2aa666b7e4148df450ecf74aedb477f1535534",
+      "bundle": "bundles/argumentcomputer__straume.tar.gz",
+      "bundle_bytes": 13114,
+      "lean_files": 19,
+      "sha256": "519f113825803bf59bed2efcc263ce14684a26488e69de49c1711e971f2e6fb0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:12Z"
     }
   }
 }
