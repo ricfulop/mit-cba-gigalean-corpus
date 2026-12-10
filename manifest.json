@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-10T06:49:06Z",
+  "updated_at_utc": "2026-12-10T06:49:11Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -6493,6 +6493,156 @@
       "sha256": "774d0d99125986d97548d961580b960bef55266ac97496f05fae46ee389773b1",
       "status": "updated",
       "updated_at_utc": "2026-12-10T06:49:06Z"
+    },
+    "hargoniX/cpdt-lean": {
+      "full_name": "hargoniX/cpdt-lean",
+      "head_sha": "65896137166a8ef74e816efc187346bc8f8bbd22",
+      "bundle": "bundles/hargoniX__cpdt-lean.tar.gz",
+      "bundle_bytes": 12114,
+      "lean_files": 22,
+      "sha256": "e29b991bf0376439d2252278e65ff3ff7104429c044a5a0719fa2020170c2970",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:06Z"
+    },
+    "PatrickMassot/lean-verbose": {
+      "full_name": "PatrickMassot/lean-verbose",
+      "head_sha": "eefa06d2a5ed81eb73eceaa0f8029c1d6f2d0023",
+      "bundle": "bundles/PatrickMassot__lean-verbose.tar.gz",
+      "bundle_bytes": 17169,
+      "lean_files": 12,
+      "sha256": "3a1cdfa9254057a0f6cfc03f5f9199a7b940b01211c981a6daca3a71b9fdd948",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:06Z"
+    },
+    "kmill/LeanTeX-mathlib": {
+      "full_name": "kmill/LeanTeX-mathlib",
+      "head_sha": "02f8d141abf202f91ca634c0cac82c1a819a3095",
+      "bundle": "bundles/kmill__LeanTeX-mathlib.tar.gz",
+      "bundle_bytes": 7559,
+      "lean_files": 4,
+      "sha256": "c2a8c60d323d3277062d74302d529b2251d53eb839757cdf87a007a93a5a2e2c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:06Z"
+    },
+    "jtristan/UnicodeSkipListTable": {
+      "full_name": "jtristan/UnicodeSkipListTable",
+      "head_sha": "7b73ca0807f55d538629098310b812e24bf4a528",
+      "bundle": "bundles/jtristan__UnicodeSkipListTable.tar.gz",
+      "bundle_bytes": 9221,
+      "lean_files": 11,
+      "sha256": "97001376a5281f0c7030785278127993790f00b9ddf1b9b34f41ed026eef184c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:06Z"
+    },
+    "Philogy/remco-mul-verification": {
+      "full_name": "Philogy/remco-mul-verification",
+      "head_sha": "6db3890ab174088ae13efd93046496481598fe40",
+      "bundle": "bundles/Philogy__remco-mul-verification.tar.gz",
+      "bundle_bytes": 2591,
+      "lean_files": 3,
+      "sha256": "f4b58840c18a51dea8a192b04f4ec78443796b57a305d796f7a67abdb431ecfc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:06Z"
+    },
+    "startigerjln/GRH-Alpoge-Shortest": {
+      "full_name": "startigerjln/GRH-Alpoge-Shortest",
+      "head_sha": "cc47dbbee7e9662a6ebe6da98ffce2292dd403a4",
+      "bundle": "bundles/startigerjln__GRH-Alpoge-Shortest.tar.gz",
+      "bundle_bytes": 2089,
+      "lean_files": 1,
+      "sha256": "3d3043b06fd271f0faed3b61f50afbef726d32c67824d8bbc0fbb107f0007588",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:07Z"
+    },
+    "SamuelSchlesinger/sensitivity-conjecture": {
+      "full_name": "SamuelSchlesinger/sensitivity-conjecture",
+      "head_sha": "9d2cff46ed11b43973a38d6150cf74dc8ab9a751",
+      "bundle": "bundles/SamuelSchlesinger__sensitivity-conjecture.tar.gz",
+      "bundle_bytes": 16215,
+      "lean_files": 9,
+      "sha256": "032e5df17642cdefcfc2ac8926f489ba2ec514c61b3cabac5445b4a2a21c8215",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:07Z"
+    },
+    "y-taka-23/lean-verified-compiler": {
+      "full_name": "y-taka-23/lean-verified-compiler",
+      "head_sha": "311141dcaf3affe7282beab909de95e63267dbe4",
+      "bundle": "bundles/y-taka-23__lean-verified-compiler.tar.gz",
+      "bundle_bytes": 15493,
+      "lean_files": 16,
+      "sha256": "f75e9378b1865f17e8fa465867182db3b155ab06f1cb8723039346dabd75d262",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:07Z"
+    },
+    "CAIMEOX/json-schema-lean": {
+      "full_name": "CAIMEOX/json-schema-lean",
+      "head_sha": "5396be8548725cf52eee71bd4643e818a793e07a",
+      "bundle": "bundles/CAIMEOX__json-schema-lean.tar.gz",
+      "bundle_bytes": 20561,
+      "lean_files": 20,
+      "sha256": "e6365886259e33bb7e8caf8bb59be9e4c79222d5ea7a516cec71af056a85905e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:07Z"
+    },
+    "Maokami/vqc_in_lean": {
+      "full_name": "Maokami/vqc_in_lean",
+      "head_sha": "00b7e012c2c867535f2f4561e5d931a336b5fc5d",
+      "bundle": "bundles/Maokami__vqc_in_lean.tar.gz",
+      "bundle_bytes": 8667,
+      "lean_files": 8,
+      "sha256": "d86fcd4f5f88c77bbb666d0d4e2ff04fb96fe1069b2d8a2cf4ac609e8555eb35",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:07Z"
+    },
+    "zilberstein/domain-theory": {
+      "full_name": "zilberstein/domain-theory",
+      "head_sha": "aa19c4458402ece39ff9b2d100ce392498a34baf",
+      "bundle": "bundles/zilberstein__domain-theory.tar.gz",
+      "bundle_bytes": 12660,
+      "lean_files": 6,
+      "sha256": "72d082134de80c5809a8d9420d13c2a4dccdc34c0820ee904f75924eb945fcb0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:07Z"
+    },
+    "argumentcomputer/Http.lean": {
+      "full_name": "argumentcomputer/Http.lean",
+      "head_sha": "59c270c597162d0bf67d2e4ce98c15627a8c07e3",
+      "bundle": "bundles/argumentcomputer__Http.lean.tar.gz",
+      "bundle_bytes": 7164,
+      "lean_files": 9,
+      "sha256": "9f11da61d65cdfe1d0197998fc17a326dcc021e439c375ee5521490d9bfe715e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:07Z"
+    },
+    "arthurpaulino/LeanMusic": {
+      "full_name": "arthurpaulino/LeanMusic",
+      "head_sha": "aac6cdc34fd7cc950898a150816ef2a505dc7fda",
+      "bundle": "bundles/arthurpaulino__LeanMusic.tar.gz",
+      "bundle_bytes": 1839,
+      "lean_files": 5,
+      "sha256": "1c4e8d3932ce0940ea8455a8578c94844bcbe96d3276bb48ffa84a7e23fc834d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:07Z"
+    },
+    "finndoolan-m/rh-lindelof": {
+      "full_name": "finndoolan-m/rh-lindelof",
+      "head_sha": "0d9a889d268627f2a6dd3c57868320712ca1f1bb",
+      "bundle": "bundles/finndoolan-m__rh-lindelof.tar.gz",
+      "bundle_bytes": 20699,
+      "lean_files": 8,
+      "sha256": "d64a8f9e6cc5eade620ebb4f24133ab5610feb3b285bbed0bb378946185e5073",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:07Z"
+    },
+    "damek/gd-lean": {
+      "full_name": "damek/gd-lean",
+      "head_sha": "5254e8747bd109b3a153899689efe5e50573d3c2",
+      "bundle": "bundles/damek__gd-lean.tar.gz",
+      "bundle_bytes": 18264,
+      "lean_files": 10,
+      "sha256": "be59a4bf6e97983d602a1b5dcd32519f18ad77efad546938d4bd4c0a1eca6166",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:07Z"
     }
   }
 }
