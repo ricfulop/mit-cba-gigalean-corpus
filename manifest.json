@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-10T06:49:44Z",
+  "updated_at_utc": "2026-12-10T06:49:52Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -7243,6 +7243,156 @@
       "sha256": "382034be359cc70213c1f5654ef194a83639e58b5e35deaabb478a78e507a118",
       "status": "updated",
       "updated_at_utc": "2026-12-10T06:49:13Z"
+    },
+    "algebraic-dev/parse": {
+      "full_name": "algebraic-dev/parse",
+      "head_sha": "0af4ac3bd84affdf04fac16d7452ad89fb8c8902",
+      "bundle": "bundles/algebraic-dev__parse.tar.gz",
+      "bundle_bytes": 21541,
+      "lean_files": 14,
+      "sha256": "384b48a91caebe1239c5756a48ee76bc5959b271594402c1225ade0831d26d7d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:14Z"
+    },
+    "tomdif/eml-lean": {
+      "full_name": "tomdif/eml-lean",
+      "head_sha": "72bfdee3487e9705c58afef21bdfd384c22354e3",
+      "bundle": "bundles/tomdif__eml-lean.tar.gz",
+      "bundle_bytes": 63539,
+      "lean_files": 33,
+      "sha256": "0f23d6db84870f98f3b4ba2b0a62c10f842f2d8400aa9b7b6b09be3eb24c9170",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:14Z"
+    },
+    "lecopivo/LeanBLAS": {
+      "full_name": "lecopivo/LeanBLAS",
+      "head_sha": "926cd897a7d2f403d6a0e2c5600adcf573e22b42",
+      "bundle": "bundles/lecopivo__LeanBLAS.tar.gz",
+      "bundle_bytes": 19547,
+      "lean_files": 19,
+      "sha256": "eadfd551c1d8f9b6ffe22011ed51d48583f731e02167801973c5cffb45783c35",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:14Z"
+    },
+    "ImperialCollegeLondon/formalising-mathematics-2022": {
+      "full_name": "ImperialCollegeLondon/formalising-mathematics-2022",
+      "head_sha": "a1686aaa72a3c387d3a9bb68e5d15764246cb58b",
+      "bundle": "bundles/ImperialCollegeLondon__formalising-mathematics-2022.tar.gz",
+      "bundle_bytes": 95987,
+      "lean_files": 94,
+      "sha256": "945a702d2b887eea62d7b703ed8726b88d92df9ea371d95834cbcdadd87d6d9d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:14Z"
+    },
+    "bergmannjg/leanCurl": {
+      "full_name": "bergmannjg/leanCurl",
+      "head_sha": "92fe5dbf245d0235ffa1c71c0be7fdc68fdd49a3",
+      "bundle": "bundles/bergmannjg__leanCurl.tar.gz",
+      "bundle_bytes": 16957,
+      "lean_files": 24,
+      "sha256": "52729fa82d1df58f89e13520d98157b453e222bb35181e24463a2a6ed1742aa3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:14Z"
+    },
+    "SchrodingerZhu/lean-gccjit": {
+      "full_name": "SchrodingerZhu/lean-gccjit",
+      "head_sha": "138a7b6fbd24343d2444069feb026d4c3c5f7322",
+      "bundle": "bundles/SchrodingerZhu__lean-gccjit.tar.gz",
+      "bundle_bytes": 25518,
+      "lean_files": 20,
+      "sha256": "da41b1cfc48316efd78019cdfac8933a6c5205996c6a0ffc90c9e92866c426f3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:14Z"
+    },
+    "nil-commits/erdos711-half-cauchy": {
+      "full_name": "nil-commits/erdos711-half-cauchy",
+      "head_sha": "f5e897b2ce86f4fa69bb44e3135b84ef34a38d28",
+      "bundle": "bundles/nil-commits__erdos711-half-cauchy.tar.gz",
+      "bundle_bytes": 117496,
+      "lean_files": 2,
+      "sha256": "2814997609215b016322e4cf01b20acb785e7e90fbe4798ab3d2210075bff3e3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:14Z"
+    },
+    "SamuelSchlesinger/circuit-complexity": {
+      "full_name": "SamuelSchlesinger/circuit-complexity",
+      "head_sha": "def6aca37be6b0bef80ae08ea9bce9031f46998e",
+      "bundle": "bundles/SamuelSchlesinger__circuit-complexity.tar.gz",
+      "bundle_bytes": 86570,
+      "lean_files": 27,
+      "sha256": "00ee9d302869410085fccb441afb0d3a23b52725bb5b1144aa469eac80426b78",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:14Z"
+    },
+    "acmepjz/md4lean": {
+      "full_name": "acmepjz/md4lean",
+      "head_sha": "1651a1ae9f51979811c934203503a2c383c79d3e",
+      "bundle": "bundles/acmepjz__md4lean.tar.gz",
+      "bundle_bytes": 9962,
+      "lean_files": 8,
+      "sha256": "3ec5402ebf4f7673fa6000537a9575fc41ee120e0946c2e7764dceed28d98a2f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:14Z"
+    },
+    "palladin/lean-reducers": {
+      "full_name": "palladin/lean-reducers",
+      "head_sha": "8683e1d22fe80fc57de1586fc2fae4dc409e39c6",
+      "bundle": "bundles/palladin__lean-reducers.tar.gz",
+      "bundle_bytes": 30499,
+      "lean_files": 20,
+      "sha256": "4d76298545f799ea2a446df379f2d747c8b01426290e80d3dc6b2cbf34e21f4a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:15Z"
+    },
+    "annenkov/two-level": {
+      "full_name": "annenkov/two-level",
+      "head_sha": "370f5a91311db3b463b10a31891370721e2476e2",
+      "bundle": "bundles/annenkov__two-level.tar.gz",
+      "bundle_bytes": 23414,
+      "lean_files": 13,
+      "sha256": "5f459c44063ab4bec042ad349288df10797c7d3e023800042c78b520812605c3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:15Z"
+    },
+    "dupuisf/BibtexQuery": {
+      "full_name": "dupuisf/BibtexQuery",
+      "head_sha": "59c0792900369e83f2388212e8fdc000290fa642",
+      "bundle": "bundles/dupuisf__BibtexQuery.tar.gz",
+      "bundle_bytes": 22531,
+      "lean_files": 11,
+      "sha256": "cf9d6d3cc307a0b559e211d4e04740e172b6002b7412facb6ad964b73eed64a2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:15Z"
+    },
+    "ammkrn/timelib": {
+      "full_name": "ammkrn/timelib",
+      "head_sha": "2c69e4a597a99d1ce748dea67af430db20ca0ea8",
+      "bundle": "bundles/ammkrn__timelib.tar.gz",
+      "bundle_bytes": 50703,
+      "lean_files": 33,
+      "sha256": "790eb2c44b39a5658ed4a8e0a50de43fe1b5f7a1a8aed87d7d1268c7fd6568b9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:15Z"
+    },
+    "hhu-adam/lean-i18n": {
+      "full_name": "hhu-adam/lean-i18n",
+      "head_sha": "b932dae1f0872da19f53594ddb922fead0d7b793",
+      "bundle": "bundles/hhu-adam__lean-i18n.tar.gz",
+      "bundle_bytes": 26120,
+      "lean_files": 26,
+      "sha256": "9054127726497b1086042b7999b2ace901d80e6d480009d42a70de0cd8517620",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:15Z"
+    },
+    "sanghack81/SCMMAB-NIPS2018": {
+      "full_name": "sanghack81/SCMMAB-NIPS2018",
+      "head_sha": "49b6c9f285135afafe533913c07c25f8e4db54bc",
+      "bundle": "bundles/sanghack81__SCMMAB-NIPS2018.tar.gz",
+      "bundle_bytes": 64162,
+      "lean_files": 21,
+      "sha256": "f5c6be1c0a1f2fab8bc540603f0e47963be48dfde5ad24284b6957bf93ba42c3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:15Z"
     }
   }
 }
