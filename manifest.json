@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-10T06:49:59Z",
+  "updated_at_utc": "2026-12-10T06:50:05Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -7543,6 +7543,156 @@
       "sha256": "0e53173c96ffcea40e6ba7d69fd9d2bee2396788eec638ad96ee9376635cee93",
       "status": "updated",
       "updated_at_utc": "2026-12-10T06:49:16Z"
+    },
+    "Dominique-Lawson/Directed-Topology-Lean-4": {
+      "full_name": "Dominique-Lawson/Directed-Topology-Lean-4",
+      "head_sha": "009529606c66d37ef93b4b81b8587f71ce4d2c56",
+      "bundle": "bundles/Dominique-Lawson__Directed-Topology-Lean-4.tar.gz",
+      "bundle_bytes": 58357,
+      "lean_files": 32,
+      "sha256": "34cfb15b7fee01ae9c595b8e1dd9198b047f028bc0788eb6d6b8f037cb0e180d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:17Z"
+    },
+    "hargoniX/Flame": {
+      "full_name": "hargoniX/Flame",
+      "head_sha": "402f040bbba46cec20d0f25261e3e38cd5ec44ea",
+      "bundle": "bundles/hargoniX__Flame.tar.gz",
+      "bundle_bytes": 3706,
+      "lean_files": 6,
+      "sha256": "27d422027b681e9bb33d07dd513aba7ce12d7508415b73807a3f676b19958dc0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:17Z"
+    },
+    "argumentcomputer/Ipld.lean": {
+      "full_name": "argumentcomputer/Ipld.lean",
+      "head_sha": "d8bd0cdb96cdbef512d417dcf662d06ac1c53e42",
+      "bundle": "bundles/argumentcomputer__Ipld.lean.tar.gz",
+      "bundle_bytes": 17233,
+      "lean_files": 14,
+      "sha256": "ce388c3d8e674a900d5826c7e5aa959f8e74579efc310fb8c0e7b79f3247afe7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:17Z"
+    },
+    "SrGaabriel/lapis": {
+      "full_name": "SrGaabriel/lapis",
+      "head_sha": "2de2282ec7f5ecae75a3c338c02a930771e691df",
+      "bundle": "bundles/SrGaabriel__lapis.tar.gz",
+      "bundle_bytes": 92532,
+      "lean_files": 28,
+      "sha256": "fdf8eb15ff8ff25c9aa9e19ad08653ba74b95c9e568777eb8f7b0825dc1379d5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:17Z"
+    },
+    "zkcrypto/cryptolib": {
+      "full_name": "zkcrypto/cryptolib",
+      "head_sha": "64de71c9f7027333ab7aa2d09add60f53f73a8de",
+      "bundle": "bundles/zkcrypto__cryptolib.tar.gz",
+      "bundle_bytes": 38659,
+      "lean_files": 40,
+      "sha256": "845657a90b5185feaff5152210de08bd0c49ad7321070e49f2a09c9c63a95dcf",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:17Z"
+    },
+    "lanyonai/GeneralRelativisticMaxwell": {
+      "full_name": "lanyonai/GeneralRelativisticMaxwell",
+      "head_sha": "b13da44d9e93e9f3c8dbdab48590fc2e08a8bff3",
+      "bundle": "bundles/lanyonai__GeneralRelativisticMaxwell.tar.gz",
+      "bundle_bytes": 67586,
+      "lean_files": 6,
+      "sha256": "67dc186070528a8e79ce49ed1f0d01de632ea9f02e34f6fe32735da954291a42",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:17Z"
+    },
+    "imbue-bit/phiLean": {
+      "full_name": "imbue-bit/phiLean",
+      "head_sha": "03c003486066948bb610f04df89aed607f97b5e0",
+      "bundle": "bundles/imbue-bit__phiLean.tar.gz",
+      "bundle_bytes": 14905,
+      "lean_files": 11,
+      "sha256": "336849dad319e440d1f1c93b5bfaeceb13f0eb552946ac24f6783111a818ec92",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:17Z"
+    },
+    "Deducteam/lean2dk": {
+      "full_name": "Deducteam/lean2dk",
+      "head_sha": "471208f18c29420e25750503648469fc95d2ac8f",
+      "bundle": "bundles/Deducteam__lean2dk.tar.gz",
+      "bundle_bytes": 31165,
+      "lean_files": 13,
+      "sha256": "891cbc1e1bc6cb1f200889ff488024193f3ec74f2ed5d0b554e79936d605c5c4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:17Z"
+    },
+    "rahul3613/miniF2F-lean4": {
+      "full_name": "rahul3613/miniF2F-lean4",
+      "head_sha": "d2e847c98dee1acf5355f5de2ab71f3fcd24849a",
+      "bundle": "bundles/rahul3613__miniF2F-lean4.tar.gz",
+      "bundle_bytes": 20597,
+      "lean_files": 4,
+      "sha256": "489b655684aec2318f66fb9aaef17cff113b482404ef673e69b1c026679217d5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:17Z"
+    },
+    "roos-j/lean-booleanfun": {
+      "full_name": "roos-j/lean-booleanfun",
+      "head_sha": "3a75a656104e18dec6169c3f06f340ed9da43370",
+      "bundle": "bundles/roos-j__lean-booleanfun.tar.gz",
+      "bundle_bytes": 21783,
+      "lean_files": 5,
+      "sha256": "43c0a02826fae59db7358cb65d7366057e5ccd95a9e765c649f35723dccea6a0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:18Z"
+    },
+    "lftcm2023/lftcm2023": {
+      "full_name": "lftcm2023/lftcm2023",
+      "head_sha": "287b489a6613ff252792289626d975cfd1044aef",
+      "bundle": "bundles/lftcm2023__lftcm2023.tar.gz",
+      "bundle_bytes": 209709,
+      "lean_files": 95,
+      "sha256": "49870c9d4f8200e42c2b76e6c9f56958d4492f911c46dfaef90a6cfbb8523260",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:18Z"
+    },
+    "lanyonai/MaxwellEquations": {
+      "full_name": "lanyonai/MaxwellEquations",
+      "head_sha": "801558f7f5e5f47398f9be0b6365c0193dcb2691",
+      "bundle": "bundles/lanyonai__MaxwellEquations.tar.gz",
+      "bundle_bytes": 37740,
+      "lean_files": 6,
+      "sha256": "95064708554de3794017cb5bc789bcd046fda6dc82544fe4ecf91e3bab73c31c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:18Z"
+    },
+    "ecyrbe/lean-redis": {
+      "full_name": "ecyrbe/lean-redis",
+      "head_sha": "91685c1e77c84228ba54c1ab39f15288a8179b28",
+      "bundle": "bundles/ecyrbe__lean-redis.tar.gz",
+      "bundle_bytes": 51482,
+      "lean_files": 72,
+      "sha256": "709c83a7e9f2bc32723eb9a14aa7095d9ae4fd0e091e1b1ac2ca4ccae1b7b90c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:18Z"
+    },
+    "bkase/verified-gpu": {
+      "full_name": "bkase/verified-gpu",
+      "head_sha": "226aa7df1d323a31c773e613dd50522bfefa13c2",
+      "bundle": "bundles/bkase__verified-gpu.tar.gz",
+      "bundle_bytes": 37591,
+      "lean_files": 14,
+      "sha256": "5e81e2784e9e292a20a0d1b4c08265456424e071bbca69a819e4b0111f1c2dc9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:18Z"
+    },
+    "ImperialCollegeLondon/formalising-mathematics": {
+      "full_name": "ImperialCollegeLondon/formalising-mathematics",
+      "head_sha": "d81ad67e36774eb68f242bcc1b88d33dacfd87bf",
+      "bundle": "bundles/ImperialCollegeLondon__formalising-mathematics.tar.gz",
+      "bundle_bytes": 111043,
+      "lean_files": 45,
+      "sha256": "ee569d520d7a2426a2926263077ea09fa3e54ed9c595a332c2d4340f47c44d70",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:18Z"
     }
   }
 }
