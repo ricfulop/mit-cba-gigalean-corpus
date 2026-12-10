@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-10T06:51:02Z",
+  "updated_at_utc": "2026-12-10T06:51:06Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -9623,6 +9623,156 @@
       "sha256": "10fffab29f4bbd43e92624f5467620838f8dcf2f548248340fb262ffa7b14945",
       "status": "updated",
       "updated_at_utc": "2026-12-10T06:49:42Z"
+    },
+    "Apsiape/thermal-undecidability": {
+      "full_name": "Apsiape/thermal-undecidability",
+      "head_sha": "eeba997850809822cc339af2c0ee02dd6efb838f",
+      "bundle": "bundles/Apsiape__thermal-undecidability.tar.gz",
+      "bundle_bytes": 70734,
+      "lean_files": 32,
+      "sha256": "f2378e6873a8ede0ef194fd0d0e7be7e4579b531aeef3c3bcae46fbb448ce4a1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:42Z"
+    },
+    "Apsiape/undecidable-phase-diagram": {
+      "full_name": "Apsiape/undecidable-phase-diagram",
+      "head_sha": "3f112474185fb14e02628e04ff7090e931d8661a",
+      "bundle": "bundles/Apsiape__undecidable-phase-diagram.tar.gz",
+      "bundle_bytes": 412050,
+      "lean_files": 80,
+      "sha256": "4a1d88167199b0a4a370041f7c3d6b51b7a145e38b2edf04667c371d90a5f857",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:43Z"
+    },
+    "input-output-hk/PlutusCoreBlaster": {
+      "full_name": "input-output-hk/PlutusCoreBlaster",
+      "head_sha": "6f02ac5b143ebc17bb5e0fffb10bd9951c129d63",
+      "bundle": "bundles/input-output-hk__PlutusCoreBlaster.tar.gz",
+      "bundle_bytes": 422531,
+      "lean_files": 1341,
+      "sha256": "0c4661422674129abd2ec5720b1022ca07d31e0442369173630c1739a7544a1a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:43Z"
+    },
+    "RemyDegenne/testing-lower-bounds": {
+      "full_name": "RemyDegenne/testing-lower-bounds",
+      "head_sha": "6c303c98977be5a81e5a659823d83038d48a9a04",
+      "bundle": "bundles/RemyDegenne__testing-lower-bounds.tar.gz",
+      "bundle_bytes": 137041,
+      "lean_files": 51,
+      "sha256": "889dd4fbb00a4c3778fe14c15f8622371fd0febd4612412b6b6afd4428c86510",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:43Z"
+    },
+    "bochum-crypto/subexponential-ecdl": {
+      "full_name": "bochum-crypto/subexponential-ecdl",
+      "head_sha": "de03d4b7e49c94086d2132d87af71a3fbb7b528d",
+      "bundle": "bundles/bochum-crypto__subexponential-ecdl.tar.gz",
+      "bundle_bytes": 108816,
+      "lean_files": 35,
+      "sha256": "b3d231792dea893031b23bf14821542a6adb246ed8d84a7722412773ff29a045",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:43Z"
+    },
+    "Beneficial-AI-Foundation/PostQuantumeXtendedDiffieHellman-model": {
+      "full_name": "Beneficial-AI-Foundation/PostQuantumeXtendedDiffieHellman-model",
+      "head_sha": "7e02d5c76faeb93a0aaee27bf52d7fefd162d30f",
+      "bundle": "bundles/Beneficial-AI-Foundation__PostQuantumeXtendedDiffieHellman-model.tar.gz",
+      "bundle_bytes": 53726,
+      "lean_files": 25,
+      "sha256": "584434bf5fc6ca0cd3856ae3d7b4be58eb243e61e1562454409778224784299f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:43Z"
+    },
+    "segyges/cryptoslop": {
+      "full_name": "segyges/cryptoslop",
+      "head_sha": "a6ea76e6dbfccfb93d7ef9d39d5a37eff2237393",
+      "bundle": "bundles/segyges__cryptoslop.tar.gz",
+      "bundle_bytes": 368082,
+      "lean_files": 92,
+      "sha256": "148bad331dab69593c77b5043921d2e0fbd371878c789d20bbacf1720f82bd30",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:43Z"
+    },
+    "hgoldstein95/basalt": {
+      "full_name": "hgoldstein95/basalt",
+      "head_sha": "ffca97ec79534b2f75b50058cfb8655a24416920",
+      "bundle": "bundles/hgoldstein95__basalt.tar.gz",
+      "bundle_bytes": 228425,
+      "lean_files": 121,
+      "sha256": "df75ebd2127bf8ee6dadcbcc698a5059a1f34c28f03bd32b554accc4faf0d454",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:43Z"
+    },
+    "RemyDegenne/kolmogorov_extension4": {
+      "full_name": "RemyDegenne/kolmogorov_extension4",
+      "head_sha": "159dbd754decb32fd4b0f87420b03d5d965bc647",
+      "bundle": "bundles/RemyDegenne__kolmogorov_extension4.tar.gz",
+      "bundle_bytes": 9700,
+      "lean_files": 4,
+      "sha256": "74eea79751bb0d7d6f2b0f0ea6ba083025b22db85dbc26c7035c1d28c418d5be",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:43Z"
+    },
+    "MoonshotAI/CombiBench": {
+      "full_name": "MoonshotAI/CombiBench",
+      "head_sha": "c67e4213597b1477351d9ef5ca37fb622084cc78",
+      "bundle": "bundles/MoonshotAI__CombiBench.tar.gz",
+      "bundle_bytes": 75736,
+      "lean_files": 201,
+      "sha256": "c04d2131016ada54e25a858a8964c73423382f64ba7497f21b4168b7ea19360b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:44Z"
+    },
+    "VTrelat/BEer": {
+      "full_name": "VTrelat/BEer",
+      "head_sha": "d846712bf296520d4f4b39d0e0ae48211a7e4e15",
+      "bundle": "bundles/VTrelat__BEer.tar.gz",
+      "bundle_bytes": 1215501,
+      "lean_files": 134,
+      "sha256": "2dcf94f2b15c2c16e0bd84d1a845888b8974c7069f5468d1ccfd32f44b931377",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:44Z"
+    },
+    "theoriclabs/LeanDB": {
+      "full_name": "theoriclabs/LeanDB",
+      "head_sha": "9438d4a97c2e0bf34ea0bbaa6ed7b98a5ab83e78",
+      "bundle": "bundles/theoriclabs__LeanDB.tar.gz",
+      "bundle_bytes": 733912,
+      "lean_files": 293,
+      "sha256": "a4d9258583f3922959bcc7e7a759822db4b38e862856a1ab1f3793f3d5ac7809",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:44Z"
+    },
+    "BRonen/sqlite-lean": {
+      "full_name": "BRonen/sqlite-lean",
+      "head_sha": "5b9091e8a3b6043f0f5b5d15f63c3ba6ed5dd547",
+      "bundle": "bundles/BRonen__sqlite-lean.tar.gz",
+      "bundle_bytes": 5647,
+      "lean_files": 5,
+      "sha256": "0a0f644345604d10b60b9da8e1dde840ecc4a6ed411cfd74933f27beff4994ba",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:44Z"
+    },
+    "kebekus/ProjectVD": {
+      "full_name": "kebekus/ProjectVD",
+      "head_sha": "e117b0bddb1ba01c321cf9afc5344892a588f7e6",
+      "bundle": "bundles/kebekus__ProjectVD.tar.gz",
+      "bundle_bytes": 140943,
+      "lean_files": 46,
+      "sha256": "eac6c5100ed082611eeaf208601b22e19cc5f21b4602a34e26acbaf4366fcd70",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:44Z"
+    },
+    "adamgall/lean-sudo": {
+      "full_name": "adamgall/lean-sudo",
+      "head_sha": "304f92d9c4f83d2ef3f3aeb5fe5347c52fcc70bd",
+      "bundle": "bundles/adamgall__lean-sudo.tar.gz",
+      "bundle_bytes": 303701,
+      "lean_files": 93,
+      "sha256": "9455e25bff6418e04d9cab3ec71bbfe600e344827e2225331160cf5f1a9e4645",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:45Z"
     }
   }
 }
