@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-10T06:50:05Z",
+  "updated_at_utc": "2026-12-10T06:50:11Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -7693,6 +7693,156 @@
       "sha256": "ee569d520d7a2426a2926263077ea09fa3e54ed9c595a332c2d4340f47c44d70",
       "status": "updated",
       "updated_at_utc": "2026-12-10T06:49:18Z"
+    },
+    "NethermindEth/FVIntmax": {
+      "full_name": "NethermindEth/FVIntmax",
+      "head_sha": "d7c4cbc5ec449471952ac5468f3b55bf61f5868e",
+      "bundle": "bundles/NethermindEth__FVIntmax.tar.gz",
+      "bundle_bytes": 52570,
+      "lean_files": 21,
+      "sha256": "686697cf7916feb56b838168c553d1e7eca25dc3d98c7d7082d7e3c6dca0647a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:18Z"
+    },
+    "keilambda/ttfpi": {
+      "full_name": "keilambda/ttfpi",
+      "head_sha": "ff7de8287d80c9e2f439e546d1edbe9c72315bf4",
+      "bundle": "bundles/keilambda__ttfpi.tar.gz",
+      "bundle_bytes": 11526,
+      "lean_files": 7,
+      "sha256": "2a2e5ad917935bcf50178a7728793d43b15339f905a561c94cff323b78bfc77c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:18Z"
+    },
+    "ecyrbe/lean-units": {
+      "full_name": "ecyrbe/lean-units",
+      "head_sha": "5322fc77dd4e3ec8d31af2c757a47abbeb94d500",
+      "bundle": "bundles/ecyrbe__lean-units.tar.gz",
+      "bundle_bytes": 40653,
+      "lean_files": 40,
+      "sha256": "da0a96a5581039649f7620d1caeee22ebf2c84f85f27d96eafa7a36d288320d3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:18Z"
+    },
+    "KislyjKisel/lean-pod": {
+      "full_name": "KislyjKisel/lean-pod",
+      "head_sha": "05840562e9099ef9f6a0603cefac539170ae822e",
+      "bundle": "bundles/KislyjKisel__lean-pod.tar.gz",
+      "bundle_bytes": 13044,
+      "lean_files": 14,
+      "sha256": "aa9582ca49fc554cc480bc7b928cdbe7fb9d2e49a578fce251b28e136d630474",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:18Z"
+    },
+    "bergmannjg/time": {
+      "full_name": "bergmannjg/time",
+      "head_sha": "398905ecd3d0480782702a5e247badd8b29c295b",
+      "bundle": "bundles/bergmannjg__time.tar.gz",
+      "bundle_bytes": 43165,
+      "lean_files": 39,
+      "sha256": "d476679a2f35c56ee02890aa0cb3d137f9533db213b4db933580f92af5b58f1d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:19Z"
+    },
+    "ImperialCollegeLondon/M4P33": {
+      "full_name": "ImperialCollegeLondon/M4P33",
+      "head_sha": "1a179372db71ad6802d11eacbc1f02f327d55f8f",
+      "bundle": "bundles/ImperialCollegeLondon__M4P33.tar.gz",
+      "bundle_bytes": 41353,
+      "lean_files": 21,
+      "sha256": "9464e428f770c47c969289ea4066db01c832a14b8a0afb68caf9baf01e2aa82c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:19Z"
+    },
+    "lean-ja/lean99": {
+      "full_name": "lean-ja/lean99",
+      "head_sha": "ad4bb7ec32390e515e65397e624ce022863d9055",
+      "bundle": "bundles/lean-ja__lean99.tar.gz",
+      "bundle_bytes": 19843,
+      "lean_files": 51,
+      "sha256": "78480aa51411f2efc498da9cf32e4a1c29712a4f404aad6379b7a922f3c7ceb6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:19Z"
+    },
+    "robertylewis/lean4-autograder-main": {
+      "full_name": "robertylewis/lean4-autograder-main",
+      "head_sha": "21a53ca7ce04c7df3656516ae7b5fc8d7214f1a2",
+      "bundle": "bundles/robertylewis__lean4-autograder-main.tar.gz",
+      "bundle_bytes": 20313,
+      "lean_files": 3,
+      "sha256": "64eaefb6677eb66e62b19d4cf92cf3899da99f5c25e2a3cc296ce1ee4f338119",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:19Z"
+    },
+    "VTrelat/ZFLean": {
+      "full_name": "VTrelat/ZFLean",
+      "head_sha": "6a59d39721c79a99417404cea6a4be26bc021968",
+      "bundle": "bundles/VTrelat__ZFLean.tar.gz",
+      "bundle_bytes": 122078,
+      "lean_files": 21,
+      "sha256": "1ec64e3d13b3ad8034daa117b7fd10fed56a2901079858c16159988a5c29ae49",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:19Z"
+    },
+    "Alektronnik/Quantum4Lean": {
+      "full_name": "Alektronnik/Quantum4Lean",
+      "head_sha": "0a4ec3a76464fd36dea0150e571daa356350d0bf",
+      "bundle": "bundles/Alektronnik__Quantum4Lean.tar.gz",
+      "bundle_bytes": 71836,
+      "lean_files": 37,
+      "sha256": "7a6b6abe0fef7e0b6614185130255e708cd976af01bc6f42f4132f5aafe1e18e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:19Z"
+    },
+    "unbalancedparentheses/lean4-baremetal": {
+      "full_name": "unbalancedparentheses/lean4-baremetal",
+      "head_sha": "61082fb575ed7f81441479ee8ad2d74e3ff50d2c",
+      "bundle": "bundles/unbalancedparentheses__lean4-baremetal.tar.gz",
+      "bundle_bytes": 31667,
+      "lean_files": 13,
+      "sha256": "4bfb6dcc4a19c079d91c6139c83f98caa0a1bcf36475b0a900ff59f3452ddf1a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:19Z"
+    },
+    "Seasawher/lean-book": {
+      "full_name": "Seasawher/lean-book",
+      "head_sha": "bbbe2520fd0749d9544868a5f1d2c9c468b139a9",
+      "bundle": "bundles/Seasawher__lean-book.tar.gz",
+      "bundle_bytes": 7363,
+      "lean_files": 4,
+      "sha256": "e865490c1d37eedf6295da7c42b0236464d2c35f26be4f0076ceb9f7834b0327",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:19Z"
+    },
+    "formalabstracts/formalabstracts": {
+      "full_name": "formalabstracts/formalabstracts",
+      "head_sha": "b0173da1af45421239d44492eeecd54bf65ee0f6",
+      "bundle": "bundles/formalabstracts__formalabstracts.tar.gz",
+      "bundle_bytes": 51846,
+      "lean_files": 34,
+      "sha256": "50b3e7f87a6319255997ebeeb091cd5caee577d588470d7f3e35cc3ec0a36ab7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:19Z"
+    },
+    "sven-manthe/A-formalization-of-Borel-determinacy-in-Lean": {
+      "full_name": "sven-manthe/A-formalization-of-Borel-determinacy-in-Lean",
+      "head_sha": "42bc874b2357ca7e7573b31854a0d09761e11e41",
+      "bundle": "bundles/sven-manthe__A-formalization-of-Borel-determinacy-in-Lean.tar.gz",
+      "bundle_bytes": 105551,
+      "lean_files": 40,
+      "sha256": "f34a4dd4cbf43800364f94141296512130d26215e382905ffd841e050e4f3490",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:20Z"
+    },
+    "amarmaduke/lean-subst": {
+      "full_name": "amarmaduke/lean-subst",
+      "head_sha": "6c58747db14e9e33ebc4ff6fb46a31d7612e5b7c",
+      "bundle": "bundles/amarmaduke__lean-subst.tar.gz",
+      "bundle_bytes": 53033,
+      "lean_files": 47,
+      "sha256": "3d8273b98310472e280eb77d03f1b5c0ca1199185a76d7cb6f3635ed1300316f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:20Z"
     }
   }
 }
