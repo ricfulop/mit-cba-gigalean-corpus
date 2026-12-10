@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-10T06:49:11Z",
+  "updated_at_utc": "2026-12-10T06:49:17Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -6643,6 +6643,156 @@
       "sha256": "be59a4bf6e97983d602a1b5dcd32519f18ad77efad546938d4bd4c0a1eca6166",
       "status": "updated",
       "updated_at_utc": "2026-12-10T06:49:07Z"
+    },
+    "ammkrn/printiest": {
+      "full_name": "ammkrn/printiest",
+      "head_sha": "8598cb44caeb0e560cd41636e554ca93c9324edd",
+      "bundle": "bundles/ammkrn__printiest.tar.gz",
+      "bundle_bytes": 11045,
+      "lean_files": 6,
+      "sha256": "25e708463527a6c5cac46f4f5c7e52c4d40248927255ecf5ea96e6c2a701b6df",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:07Z"
+    },
+    "argumentcomputer/FFaCiL.lean": {
+      "full_name": "argumentcomputer/FFaCiL.lean",
+      "head_sha": "b3254118a665ca18625c7ca848cc02625d2e5d73",
+      "bundle": "bundles/argumentcomputer__FFaCiL.lean.tar.gz",
+      "bundle_bytes": 16805,
+      "lean_files": 15,
+      "sha256": "06be808186d823654b5c20c78ca0889629073fb63379fd050a619c21d8d9aa89",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:08Z"
+    },
+    "anoma/juvix-lean": {
+      "full_name": "anoma/juvix-lean",
+      "head_sha": "f202e04219a84ce8f56b2c3fffa3409237c5daea",
+      "bundle": "bundles/anoma__juvix-lean.tar.gz",
+      "bundle_bytes": 24043,
+      "lean_files": 36,
+      "sha256": "70ca0565f93828e930bae0fa6d8ed4d95aecb49d3cbb63be6fc77042a7df9613",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:08Z"
+    },
+    "0art0/kimina": {
+      "full_name": "0art0/kimina",
+      "head_sha": "25e29d1ee46387afc6a8aa2daa2d6617f4692cb4",
+      "bundle": "bundles/0art0__kimina.tar.gz",
+      "bundle_bytes": 16890,
+      "lean_files": 6,
+      "sha256": "104107f2c0801f34cf4640eb63a98a91472971a309b85f5adc0fe4ce50e28541",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:08Z"
+    },
+    "remimimimimi/leansec": {
+      "full_name": "remimimimimi/leansec",
+      "head_sha": "1ddebd0e07a6558cb4b4755610914e69eb1f8787",
+      "bundle": "bundles/remimimimimi__leansec.tar.gz",
+      "bundle_bytes": 21981,
+      "lean_files": 12,
+      "sha256": "b6b4358b7ca2c125241aff9d4e0c5f3c644d98197ce55ee3052500f3cc8504e3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:08Z"
+    },
+    "arthurpaulino/viper": {
+      "full_name": "arthurpaulino/viper",
+      "head_sha": "22852a278e62eda2a9231a009a407cb8fea065de",
+      "bundle": "bundles/arthurpaulino__viper.tar.gz",
+      "bundle_bytes": 10573,
+      "lean_files": 7,
+      "sha256": "cb75b77355ce6270d92f038e506f5e1eecb427f8eb3274082d9cad7de6645985",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:08Z"
+    },
+    "anthem87/arcs-bridge": {
+      "full_name": "anthem87/arcs-bridge",
+      "head_sha": "7e31b488fd1fb3e8d74608a5269d9ee6b7ba8ff4",
+      "bundle": "bundles/anthem87__arcs-bridge.tar.gz",
+      "bundle_bytes": 28776,
+      "lean_files": 11,
+      "sha256": "f6255a0efb80b5b885d3d99809445f36189479d9b59dd57f1287c134666e90d2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:08Z"
+    },
+    "andrejbauer/lean2sexp": {
+      "full_name": "andrejbauer/lean2sexp",
+      "head_sha": "7da759ce26c8aba7b2b459bebad9b248e4c197b8",
+      "bundle": "bundles/andrejbauer__lean2sexp.tar.gz",
+      "bundle_bytes": 5406,
+      "lean_files": 3,
+      "sha256": "286b1cb6c7f01ddfa565286fa7e57a392147dbb8487c3dac044056c4a79fbbaa",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:08Z"
+    },
+    "rah4927/lean-dojo-mew": {
+      "full_name": "rah4927/lean-dojo-mew",
+      "head_sha": "d00c776260c77de7e70125ef0cd119de6c0ff1de",
+      "bundle": "bundles/rah4927__lean-dojo-mew.tar.gz",
+      "bundle_bytes": 30296,
+      "lean_files": 6,
+      "sha256": "397d0b783273682b037b92ab5b2907953d8e49b773b9b893286174f921dfe68b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:08Z"
+    },
+    "lhcnetop/lean_petri_nets": {
+      "full_name": "lhcnetop/lean_petri_nets",
+      "head_sha": "c1850c6c6ef8c360e2b62b5403c3eb3c3e69f94b",
+      "bundle": "bundles/lhcnetop__lean_petri_nets.tar.gz",
+      "bundle_bytes": 12602,
+      "lean_files": 8,
+      "sha256": "b3cfebbcdcec6c006453a558ab6d9860c8088edede098cac166d5f16b3a71556",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:08Z"
+    },
+    "AeneasVerif/icfp-tutorial": {
+      "full_name": "AeneasVerif/icfp-tutorial",
+      "head_sha": "806615d0fb470c96ed723ee17aaaac866bdecb51",
+      "bundle": "bundles/AeneasVerif__icfp-tutorial.tar.gz",
+      "bundle_bytes": 17125,
+      "lean_files": 5,
+      "sha256": "a1a8edfdd1e21beb6728a5c1f777305e22b8cb74b8f6df84aaa0a4a6a6b0f927",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:08Z"
+    },
+    "b-mehta/AharoniKorman": {
+      "full_name": "b-mehta/AharoniKorman",
+      "head_sha": "ea16ed47faa49d6d815c8fb397b02e71b231781b",
+      "bundle": "bundles/b-mehta__AharoniKorman.tar.gz",
+      "bundle_bytes": 21904,
+      "lean_files": 4,
+      "sha256": "1294ca3f8355047d4eb81e37cbf3b3831e8274bd65e0973e89f1184d767e77aa",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:09Z"
+    },
+    "NethermindEth/CompPoly": {
+      "full_name": "NethermindEth/CompPoly",
+      "head_sha": "a0cca5c82ee35e43fcf49cf2be3266ea7f3321b9",
+      "bundle": "bundles/NethermindEth__CompPoly.tar.gz",
+      "bundle_bytes": 15901,
+      "lean_files": 8,
+      "sha256": "e900e2f0edebcacd86d9def6d7010defa332d39874fea3e3d4079f1769a660f5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:09Z"
+    },
+    "thomaskwaring/proof-net": {
+      "full_name": "thomaskwaring/proof-net",
+      "head_sha": "98c5f52376e1810c4803d7a5ff51b64fcb78cb7e",
+      "bundle": "bundles/thomaskwaring__proof-net.tar.gz",
+      "bundle_bytes": 38650,
+      "lean_files": 26,
+      "sha256": "d12df9ffac97b185fe5d74f13f6293932a04428e8d2bc8b74a6537f33b549e22",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:09Z"
+    },
+    "GasStationManager/FormalizeWithTest": {
+      "full_name": "GasStationManager/FormalizeWithTest",
+      "head_sha": "f7b6bade5bf8e725934fde7d98742cd66cf88f1e",
+      "bundle": "bundles/GasStationManager__FormalizeWithTest.tar.gz",
+      "bundle_bytes": 14991,
+      "lean_files": 4,
+      "sha256": "4bfa90f798a185235e5e80477d43d87bbf907adde815f05b6c0c13916d54e6a0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:09Z"
     }
   }
 }
