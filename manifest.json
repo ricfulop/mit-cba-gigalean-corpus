@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-10T06:50:15Z",
+  "updated_at_utc": "2026-12-10T06:50:19Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -7993,6 +7993,156 @@
       "sha256": "9d9c8cfffac25cba58652daa83aa099b728a49dd90f43d79fc11b583ae2781c2",
       "status": "updated",
       "updated_at_utc": "2026-12-10T06:49:21Z"
+    },
+    "d-kfmnn/amulet2": {
+      "full_name": "d-kfmnn/amulet2",
+      "head_sha": "92538bab297233de560687eac2b0a43a52151c20",
+      "bundle": "bundles/d-kfmnn__amulet2.tar.gz",
+      "bundle_bytes": 109036,
+      "lean_files": 15,
+      "sha256": "0e715faee2782d7e7a6d11b678c3efe0a427d112e1c69a30210867b2c784b02d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:21Z"
+    },
+    "lanyonai/CompressibleEuler": {
+      "full_name": "lanyonai/CompressibleEuler",
+      "head_sha": "a736aa5f8b17efd225c4692404e2442361d06729",
+      "bundle": "bundles/lanyonai__CompressibleEuler.tar.gz",
+      "bundle_bytes": 33389,
+      "lean_files": 6,
+      "sha256": "3ea495ec4f0b6a9718b05ede7e169bbcdbd56015a137c9c4301f3744bfd3b6be",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:22Z"
+    },
+    "ImperialCollegeLondon/real-number-game": {
+      "full_name": "ImperialCollegeLondon/real-number-game",
+      "head_sha": "f9dcb7d9255a79b57e62038228a23346c2dc301b",
+      "bundle": "bundles/ImperialCollegeLondon__real-number-game.tar.gz",
+      "bundle_bytes": 68314,
+      "lean_files": 115,
+      "sha256": "98ac083e21baed26594faf77e35bb23ab72d9400095c2cb3ba0b398cef1c75e7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:22Z"
+    },
+    "lanyonai/AdvectionDiffusion": {
+      "full_name": "lanyonai/AdvectionDiffusion",
+      "head_sha": "71d2724e9d5bee03913a5a0fd151255f0478feed",
+      "bundle": "bundles/lanyonai__AdvectionDiffusion.tar.gz",
+      "bundle_bytes": 49921,
+      "lean_files": 21,
+      "sha256": "b182d693ed718d41245396367f7c6ff8e643fcabc1f1ced337d65ecae611a3af",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:22Z"
+    },
+    "YaelDillies/gibbs-measure": {
+      "full_name": "YaelDillies/gibbs-measure",
+      "head_sha": "8543dfaa222304a9e7f33601a587ccb46da225bc",
+      "bundle": "bundles/YaelDillies__gibbs-measure.tar.gz",
+      "bundle_bytes": 25181,
+      "lean_files": 25,
+      "sha256": "3c8e751137593a2ace275619f91e1b4606ae57c135b27f46c95c6b5e74fc83a7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:22Z"
+    },
+    "RemyDegenne/CLT": {
+      "full_name": "RemyDegenne/CLT",
+      "head_sha": "760df08d054dc406fb2d88d4c8d186034f9ba852",
+      "bundle": "bundles/RemyDegenne__CLT.tar.gz",
+      "bundle_bytes": 11821,
+      "lean_files": 6,
+      "sha256": "40e84c01674478c72207345484a1d35dd0d6c8779b5fbaab54ce8fb3c7fff6be",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:22Z"
+    },
+    "CaptainSude/Liouville-Goldbach": {
+      "full_name": "CaptainSude/Liouville-Goldbach",
+      "head_sha": "da3c528c16975781e21f3b7270c61331e70da8d2",
+      "bundle": "bundles/CaptainSude__Liouville-Goldbach.tar.gz",
+      "bundle_bytes": 16698,
+      "lean_files": 12,
+      "sha256": "ed7d356a9242b8c7ce451f10b0b0707637cca1e74d0b4e5b452971d42ca5160a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:22Z"
+    },
+    "lanyonai/ElectrostaticVlasov": {
+      "full_name": "lanyonai/ElectrostaticVlasov",
+      "head_sha": "f43676e2eb1c39917747ef373b8402aa60867016",
+      "bundle": "bundles/lanyonai__ElectrostaticVlasov.tar.gz",
+      "bundle_bytes": 40237,
+      "lean_files": 6,
+      "sha256": "d5346e9d2751ff420b50255bc8b844c90c0cde9cb54a9749d190fe0b0ba0f6e1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:22Z"
+    },
+    "YellPika/quasi-borel-spaces": {
+      "full_name": "YellPika/quasi-borel-spaces",
+      "head_sha": "f8c77bcb9db5975c1aa74d49c364ec289c91d79b",
+      "bundle": "bundles/YellPika__quasi-borel-spaces.tar.gz",
+      "bundle_bytes": 64895,
+      "lean_files": 55,
+      "sha256": "a7b030498eb6309473fbbd0b91f810daa68f034b472ae5386682dd980a10ce34",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:22Z"
+    },
+    "RobertoZunino/ITPCourse": {
+      "full_name": "RobertoZunino/ITPCourse",
+      "head_sha": "40c1fea9047d2d6442e82f31c54b61c57f2e02aa",
+      "bundle": "bundles/RobertoZunino__ITPCourse.tar.gz",
+      "bundle_bytes": 109666,
+      "lean_files": 20,
+      "sha256": "e21c5bcc9ba3bf228cea5afbe12d2d54249dd95d2d827d4e418495764cff36d9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:22Z"
+    },
+    "riccardobrasca/SDG": {
+      "full_name": "riccardobrasca/SDG",
+      "head_sha": "e4cd622492aba9be421ec0abcf152f58a0ee98df",
+      "bundle": "bundles/riccardobrasca__SDG.tar.gz",
+      "bundle_bytes": 23838,
+      "lean_files": 17,
+      "sha256": "5f57a5929873808f44bcc42c9aa3cdc77b4c1daaec2fc6af4149e5661534264d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:22Z"
+    },
+    "ecyrbe/leanio": {
+      "full_name": "ecyrbe/leanio",
+      "head_sha": "0bb212d57f3dba2d76cf601f76a7c431a51c902e",
+      "bundle": "bundles/ecyrbe__leanio.tar.gz",
+      "bundle_bytes": 50870,
+      "lean_files": 53,
+      "sha256": "719bff655a7271d0f6651ceed427c3d3e8fdc99b99b02ea24b0a570980a1d8f1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:23Z"
+    },
+    "Easyoakland/HDLean": {
+      "full_name": "Easyoakland/HDLean",
+      "head_sha": "0c4637326055c9ee38e9d9ecff9cf167d664f7ec",
+      "bundle": "bundles/Easyoakland__HDLean.tar.gz",
+      "bundle_bytes": 52004,
+      "lean_files": 29,
+      "sha256": "dba67ba84df95fdfb2d6ebb4d139f0dc7a9d736138173b0c9f8f43c8bac1e718",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:23Z"
+    },
+    "aeeravsar/curve448": {
+      "full_name": "aeeravsar/curve448",
+      "head_sha": "0572fbcf863ede7dca7c2f328c6d4311d8701b48",
+      "bundle": "bundles/aeeravsar__curve448.tar.gz",
+      "bundle_bytes": 262591,
+      "lean_files": 27,
+      "sha256": "ffbf7edf797f45eb8bde7db3970a53068814a12b899568a14103872de9971d85",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:23Z"
+    },
+    "josephmckinsey/Flean": {
+      "full_name": "josephmckinsey/Flean",
+      "head_sha": "b5e0bde66ee5b08edeb32b53d8aef80031df13ae",
+      "bundle": "bundles/josephmckinsey__Flean.tar.gz",
+      "bundle_bytes": 25254,
+      "lean_files": 9,
+      "sha256": "8e0aca3801f045f0eb4575777d2b482e4a13624d943a2e17502e9774a39c2c34",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:23Z"
     }
   }
 }
