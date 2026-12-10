@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-10T06:50:50Z",
+  "updated_at_utc": "2026-12-10T06:50:54Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -9183,6 +9183,156 @@
       "sha256": "30657d6de82f5ee27e57a9278a37ba994ab0e5e366c6bf72d56a51de9cb88f3e",
       "status": "updated",
       "updated_at_utc": "2026-12-10T06:49:35Z"
+    },
+    "sinhp/Poly": {
+      "full_name": "sinhp/Poly",
+      "head_sha": "aee7df5576a9d996407731c1dffa3b9ccd5be67f",
+      "bundle": "bundles/sinhp__Poly.tar.gz",
+      "bundle_bytes": 55708,
+      "lean_files": 39,
+      "sha256": "c5ad5e2eda931b7aef65ce32135707a7b13471e365691af6a63e753aa603abd7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:35Z"
+    },
+    "gametheoryinlean/EconCSLib": {
+      "full_name": "gametheoryinlean/EconCSLib",
+      "head_sha": "7cf3a05abbad108bdda61e018444aa58995e47cc",
+      "bundle": "bundles/gametheoryinlean__EconCSLib.tar.gz",
+      "bundle_bytes": 609390,
+      "lean_files": 220,
+      "sha256": "53a3efd255b65bee8bb4237d757aa96ba72c78da87c0bbf7cfacf6d714d3b322",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:35Z"
+    },
+    "Volland/lean-elpi": {
+      "full_name": "Volland/lean-elpi",
+      "head_sha": "e7675812371280959115b059729c230a4aff8441",
+      "bundle": "bundles/Volland__lean-elpi.tar.gz",
+      "bundle_bytes": 198760,
+      "lean_files": 131,
+      "sha256": "46066cf81ff5e223a57921ced17f953c77bf1d3d09c68b4cc2dacf091dc32840",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:35Z"
+    },
+    "intgrah/qdt": {
+      "full_name": "intgrah/qdt",
+      "head_sha": "3d8546aad33b8ecba86b904610180d7d80298f89",
+      "bundle": "bundles/intgrah__qdt.tar.gz",
+      "bundle_bytes": 143558,
+      "lean_files": 132,
+      "sha256": "98bfd89c69a1feb97bc68fbc42b68a5aa41a6c9a556672f09138723ccb977c74",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:36Z"
+    },
+    "Some-random/theorem-proving-reasoning": {
+      "full_name": "Some-random/theorem-proving-reasoning",
+      "head_sha": "4b7e34397aed20362a2b1a1cfd46e26e509f7720",
+      "bundle": "bundles/Some-random__theorem-proving-reasoning.tar.gz",
+      "bundle_bytes": 262435,
+      "lean_files": 1143,
+      "sha256": "5454290d71e5b22bfe87961fabd5665e10cbc31e32e586febe584b61ec24529b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:36Z"
+    },
+    "thoriqakbar0/hukum-id-lean": {
+      "full_name": "thoriqakbar0/hukum-id-lean",
+      "head_sha": "1d82d9c42279cf3644e384afcf4bc7ca4a054c14",
+      "bundle": "bundles/thoriqakbar0__hukum-id-lean.tar.gz",
+      "bundle_bytes": 21753,
+      "lean_files": 23,
+      "sha256": "6c05aa1340cfc3bf2f8ef43d7104f87fb49be27209d98d194b344e4a4149f162",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:36Z"
+    },
+    "mtoohey31/tabular-types": {
+      "full_name": "mtoohey31/tabular-types",
+      "head_sha": "9e69b2ec0b62531eb1a11d789c0e5222228cec59",
+      "bundle": "bundles/mtoohey31__tabular-types.tar.gz",
+      "bundle_bytes": 187725,
+      "lean_files": 56,
+      "sha256": "e96bcc6246e7391e5bfcb07680ec2a4eba83df95d33ab1d562e164d51660844c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:36Z"
+    },
+    "selanavot/matrix-multiplication-all-fields": {
+      "full_name": "selanavot/matrix-multiplication-all-fields",
+      "head_sha": "08481ef22bca7dc9ffba091083b7c1e81e537220",
+      "bundle": "bundles/selanavot__matrix-multiplication-all-fields.tar.gz",
+      "bundle_bytes": 220577,
+      "lean_files": 135,
+      "sha256": "d1d74344697c62a10c5fc6b467931a5727593bd853594352b92316c362fda9f1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:36Z"
+    },
+    "DominikPeters/HardnessReductionsLean": {
+      "full_name": "DominikPeters/HardnessReductionsLean",
+      "head_sha": "786ea48cdea8513c00d935d4058bdde039af2dff",
+      "bundle": "bundles/DominikPeters__HardnessReductionsLean.tar.gz",
+      "bundle_bytes": 529926,
+      "lean_files": 190,
+      "sha256": "4b7aa9ac4e663e5e1fedb9bae3728113d4f55162821e5877d5fe836698e5c46a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:36Z"
+    },
+    "ruplet/formalization-of-bounded-arithmetic": {
+      "full_name": "ruplet/formalization-of-bounded-arithmetic",
+      "head_sha": "0477b134d8756fcf312c3b88c1f449e8eec2fea1",
+      "bundle": "bundles/ruplet__formalization-of-bounded-arithmetic.tar.gz",
+      "bundle_bytes": 49014,
+      "lean_files": 24,
+      "sha256": "88794cd57f46f50461c1b64746a5bf2720e8d7d9bc029c7bf3123c45db2ae68d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:36Z"
+    },
+    "adamtopaz/NeukirchUchida": {
+      "full_name": "adamtopaz/NeukirchUchida",
+      "head_sha": "5d6e9dff39cbebdb108a3bdaa04e7d62d5e615f2",
+      "bundle": "bundles/adamtopaz__NeukirchUchida.tar.gz",
+      "bundle_bytes": 956972,
+      "lean_files": 69,
+      "sha256": "d080aff22f16475ba3d6b26b3364f427b6a635b83019c60d5666adea46897ba8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:37Z"
+    },
+    "Apsiape/save-work-by-waiting": {
+      "full_name": "Apsiape/save-work-by-waiting",
+      "head_sha": "27bc9cc9ade693bd1389572223200a192ecba356",
+      "bundle": "bundles/Apsiape__save-work-by-waiting.tar.gz",
+      "bundle_bytes": 19589,
+      "lean_files": 7,
+      "sha256": "b9035d5351797c8a8b81a77dd2a98cd590630f70f61ae1cab8779852f923e0c5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:37Z"
+    },
+    "siddhartha-gadgil/LeanLangur": {
+      "full_name": "siddhartha-gadgil/LeanLangur",
+      "head_sha": "3b9b8d7e6d078faaf4f921adad35305e4bd023a2",
+      "bundle": "bundles/siddhartha-gadgil__LeanLangur.tar.gz",
+      "bundle_bytes": 58943,
+      "lean_files": 44,
+      "sha256": "84c60b6ec12f100e1fc7217993877894624c4a17b814fc6e8cb135fe3be85eda",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:37Z"
+    },
+    "pitmonticone/LeanInVienna2024": {
+      "full_name": "pitmonticone/LeanInVienna2024",
+      "head_sha": "17784081908a7cf81a7e5bb41d1ad22a8637fd02",
+      "bundle": "bundles/pitmonticone__LeanInVienna2024.tar.gz",
+      "bundle_bytes": 61819,
+      "lean_files": 70,
+      "sha256": "67c4a7885dd8c3875b0ba96f5ebea0d40262c1230305fce90780115a315c97fc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:37Z"
+    },
+    "glams-lean-2024/formal-2024": {
+      "full_name": "glams-lean-2024/formal-2024",
+      "head_sha": "99725f3ebd3c60859033e61f164af74e71e10f23",
+      "bundle": "bundles/glams-lean-2024__formal-2024.tar.gz",
+      "bundle_bytes": 177696,
+      "lean_files": 128,
+      "sha256": "0b27e309ef85d263cb5f88d5375a284b118697ca6447d5fc8d098930011fbf61",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:37Z"
     }
   }
 }
