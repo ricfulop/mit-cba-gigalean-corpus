@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-10T06:50:28Z",
+  "updated_at_utc": "2026-12-10T06:50:33Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -8443,6 +8443,156 @@
       "sha256": "de61dae4add8113997897686a746aaf3cf710553d45d477227602faab2d9dfd5",
       "status": "updated",
       "updated_at_utc": "2026-12-10T06:49:26Z"
+    },
+    "bence-muk/emc-three-disjoint": {
+      "full_name": "bence-muk/emc-three-disjoint",
+      "head_sha": "bb5bce14e0ce6e09da767f16950c9037cb50c616",
+      "bundle": "bundles/bence-muk__emc-three-disjoint.tar.gz",
+      "bundle_bytes": 338019,
+      "lean_files": 35,
+      "sha256": "03d469ae9bc8dd68b624c73dff9e0529709b33c5bfc476aaf606aaa765302b72",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:26Z"
+    },
+    "TaifengYi/Bol-loops-are-not-quadratic": {
+      "full_name": "TaifengYi/Bol-loops-are-not-quadratic",
+      "head_sha": "12fb717a2e8781e420aae4b922775b3fb3872cc8",
+      "bundle": "bundles/TaifengYi__Bol-loops-are-not-quadratic.tar.gz",
+      "bundle_bytes": 24183,
+      "lean_files": 10,
+      "sha256": "407bc5d2f80da12291566ee1e8ce698ba5295b9eb66cf9c0cf527e88030e2fd2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:26Z"
+    },
+    "franck44/petri-nets-lean4": {
+      "full_name": "franck44/petri-nets-lean4",
+      "head_sha": "1ace5ab62ec549b38c3956beb34036268b22cbba",
+      "bundle": "bundles/franck44__petri-nets-lean4.tar.gz",
+      "bundle_bytes": 71819,
+      "lean_files": 47,
+      "sha256": "7fe1bde2ed90f92f15fb83b9d012f8895a59a041dcf05810e6b2fe4e2d6380e3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:27Z"
+    },
+    "girafe-ai/lean-course": {
+      "full_name": "girafe-ai/lean-course",
+      "head_sha": "f3f210818903600ae8a2424f5cc7f28cdae3798b",
+      "bundle": "bundles/girafe-ai__lean-course.tar.gz",
+      "bundle_bytes": 209400,
+      "lean_files": 196,
+      "sha256": "17de6c388cefc954fd538702c013ff88a59cbd74e6f4aab33ee133a57e493f8d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:27Z"
+    },
+    "RileyBetts/lean-grpc": {
+      "full_name": "RileyBetts/lean-grpc",
+      "head_sha": "2e7712ae2f43a26a03790b573e2d788616cef655",
+      "bundle": "bundles/RileyBetts__lean-grpc.tar.gz",
+      "bundle_bytes": 138508,
+      "lean_files": 105,
+      "sha256": "604e85e40b6d58979a25aaac336f99c0f97f6c3e701e6794fa423b6f90c245a2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:27Z"
+    },
+    "Apsiape/frame-bus": {
+      "full_name": "Apsiape/frame-bus",
+      "head_sha": "889fb365c906a0ef4f20577eb8e422cda728643c",
+      "bundle": "bundles/Apsiape__frame-bus.tar.gz",
+      "bundle_bytes": 7211,
+      "lean_files": 3,
+      "sha256": "1e759296157bf5abc19422cdd5fa816495990eecc4bbba203285e138d4a01a1a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:27Z"
+    },
+    "math-inc/RiemannHypothesisCurves": {
+      "full_name": "math-inc/RiemannHypothesisCurves",
+      "head_sha": "c99880dff2a087d59147ab832074379ac28f7e68",
+      "bundle": "bundles/math-inc__RiemannHypothesisCurves.tar.gz",
+      "bundle_bytes": 36667,
+      "lean_files": 10,
+      "sha256": "d2450e03791f3c8a31a2809c6949984cd6efea371c21dba4aeebb04bffd8d892",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:27Z"
+    },
+    "katydid/regex-deriv-lean": {
+      "full_name": "katydid/regex-deriv-lean",
+      "head_sha": "c739afff711f6e591d5c204d6f91868dc83467b5",
+      "bundle": "bundles/katydid__regex-deriv-lean.tar.gz",
+      "bundle_bytes": 46090,
+      "lean_files": 29,
+      "sha256": "3694d1762e53cd488016bd372fbd304554f8c77d0d211543a9f89a9c34192605",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:27Z"
+    },
+    "oliver-butterley/SpectralThm": {
+      "full_name": "oliver-butterley/SpectralThm",
+      "head_sha": "648dbb54a43bc14774d7e51b496ef38df00b7b5c",
+      "bundle": "bundles/oliver-butterley__SpectralThm.tar.gz",
+      "bundle_bytes": 60408,
+      "lean_files": 29,
+      "sha256": "279b03b2cc5a27ae4ab7f0099e27dbee55a5ebdc1778faca929ce343124a4cee",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:27Z"
+    },
+    "uzum4ke/ConcurrentGames": {
+      "full_name": "uzum4ke/ConcurrentGames",
+      "head_sha": "b986bea6d9f7307bcb43112c5e06e25cda1e4162",
+      "bundle": "bundles/uzum4ke__ConcurrentGames.tar.gz",
+      "bundle_bytes": 258786,
+      "lean_files": 259,
+      "sha256": "6e08a7246dd05c91bd3e176c883216d6f3c90b70a522fa0b86b42ee92ae2fa56",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:27Z"
+    },
+    "edu-ap/legal-lean": {
+      "full_name": "edu-ap/legal-lean",
+      "head_sha": "629d404fbfb352c27af2e1e106d7f309e7a87b7c",
+      "bundle": "bundles/edu-ap__legal-lean.tar.gz",
+      "bundle_bytes": 75401,
+      "lean_files": 18,
+      "sha256": "a10c8fe218eb5f5670cfca3214262eba25f4825a72a037019ff3b9dab3245333",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:27Z"
+    },
+    "fpvandoorn/HausdorffSchoolLean": {
+      "full_name": "fpvandoorn/HausdorffSchoolLean",
+      "head_sha": "df1f295ee528dee88a26d22a6446c7cade7232f5",
+      "bundle": "bundles/fpvandoorn__HausdorffSchoolLean.tar.gz",
+      "bundle_bytes": 37211,
+      "lean_files": 29,
+      "sha256": "d5ba0bbd3dc33651079116b4d91e57fb9692005c5dc94763f99b7f0402cf21d9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:27Z"
+    },
+    "kkytola/VirasoroProject": {
+      "full_name": "kkytola/VirasoroProject",
+      "head_sha": "5ff4245383b2cdd4eea7a0524bc1274c32041eb4",
+      "bundle": "bundles/kkytola__VirasoroProject.tar.gz",
+      "bundle_bytes": 74967,
+      "lean_files": 45,
+      "sha256": "128708837f818cf67df12e091c56726ac75a3c72863fadef0b6d18d17ae69689",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:28Z"
+    },
+    "cslib-community/bignum": {
+      "full_name": "cslib-community/bignum",
+      "head_sha": "488ec1ea1beb3a9a40bd7156f6058e09888fc39c",
+      "bundle": "bundles/cslib-community__bignum.tar.gz",
+      "bundle_bytes": 38582,
+      "lean_files": 41,
+      "sha256": "fc046c8236d8848b2b45d0cedccd61eceb870821ddb59936927eba269bb57db2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:28Z"
+    },
+    "symbolicsoft/soundcalc-lean": {
+      "full_name": "symbolicsoft/soundcalc-lean",
+      "head_sha": "3417cc1a3125bf858a904a006c03e6bd81c0fa5e",
+      "bundle": "bundles/symbolicsoft__soundcalc-lean.tar.gz",
+      "bundle_bytes": 110099,
+      "lean_files": 59,
+      "sha256": "38fccba7f7666a31d58780b867e0c0ba5fcb3ed3ef1a05ecde9d541e2376b575",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:28Z"
     }
   }
 }
