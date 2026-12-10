@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-10T06:51:42Z",
+  "updated_at_utc": "2026-12-10T06:51:46Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -4847,13 +4847,13 @@
     },
     "todd866/nine-fourths": {
       "full_name": "todd866/nine-fourths",
-      "head_sha": "449261f1379f9f8f0bef062bc6a60e0881e17bfe",
+      "head_sha": "1d7718cdeb22471d33c4c038dde796ec353ee6c6",
       "bundle": "bundles/todd866__nine-fourths.tar.gz",
-      "bundle_bytes": 3994866,
-      "lean_files": 585,
-      "sha256": "3cb08d716dbcfbdf05db703b29d6c178d3eb06f1c6e66b26d44740e1b771a486",
+      "bundle_bytes": 4127309,
+      "lean_files": 590,
+      "sha256": "8ac28ff16c07b33413f49b94089e14cfcd402983638ec3219a96a982cb74e452",
       "status": "updated",
-      "updated_at_utc": "2026-12-10T00:57:22Z"
+      "updated_at_utc": "2026-12-10T06:50:41Z"
     },
     "succinctlabs/sp1-lean": {
       "full_name": "succinctlabs/sp1-lean",
@@ -11073,6 +11073,146 @@
       "sha256": "4bced3a6aad45b93d219a6bdef7dbc57ecbd9fdfae4244f6eddfa233756cdd07",
       "status": "updated",
       "updated_at_utc": "2026-12-10T06:50:32Z"
+    },
+    "ndrwnaguib/principia": {
+      "full_name": "ndrwnaguib/principia",
+      "head_sha": "3e3da30b2a9c31bf1f5f0d9602d9c6182e7f2042",
+      "bundle": "bundles/ndrwnaguib__principia.tar.gz",
+      "bundle_bytes": 7084,
+      "lean_files": 4,
+      "sha256": "f25a6bea9cdb57e634c1897d91facf2bf98f8858fff8bcbf42e39f3338c1707b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:50:34Z"
+    },
+    "zblore/csd-lean4": {
+      "full_name": "zblore/csd-lean4",
+      "head_sha": "c016ac4b1d6e014577940536f64d75a0428c76b5",
+      "bundle": "bundles/zblore__csd-lean4.tar.gz",
+      "bundle_bytes": 6126020,
+      "lean_files": 1303,
+      "sha256": "ee4aafa59eb0ad74d81ed488af7f8cf43f63d00f41a9b5457bebf62e51a00fc3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:50:34Z"
+    },
+    "n-yamaguchi-0729/ClassFieldTheory": {
+      "full_name": "n-yamaguchi-0729/ClassFieldTheory",
+      "head_sha": "dd6dad148c10d51f94b4d1972d89a4fcaff89314",
+      "bundle": "bundles/n-yamaguchi-0729__ClassFieldTheory.tar.gz",
+      "bundle_bytes": 8058831,
+      "lean_files": 4331,
+      "sha256": "60feef6b0ce1b25b95fea9485536fdfb4fe9455a35de4f7faafe6119b18cd4e4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:50:34Z"
+    },
+    "mattrobball/BridgelandStability": {
+      "full_name": "mattrobball/BridgelandStability",
+      "head_sha": "3f786f36233681885c92b941770b665ef3a25078",
+      "bundle": "bundles/mattrobball__BridgelandStability.tar.gz",
+      "bundle_bytes": 359699,
+      "lean_files": 75,
+      "sha256": "a0e18db3a181c633d2a92411af9dd7aaed4361a0cce5883747e3ce060f6dbcd6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:50:34Z"
+    },
+    "M32026/3d-sticky-kakeya": {
+      "full_name": "M32026/3d-sticky-kakeya",
+      "head_sha": "f9d15cd69ba86ac70a3299413a2a78d763733b74",
+      "bundle": "bundles/M32026__3d-sticky-kakeya.tar.gz",
+      "bundle_bytes": 23456734,
+      "lean_files": 6122,
+      "sha256": "e157062463075783a5b24de343db84c8bca404d2b0426e436a7f0eb2206b10ec",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:50:35Z"
+    },
+    "xingsixue123/Group-Evolution": {
+      "full_name": "xingsixue123/Group-Evolution",
+      "head_sha": "f4fbb3db5cc115a3a60021d183420e2cd3bedd97",
+      "bundle": "bundles/xingsixue123__Group-Evolution.tar.gz",
+      "bundle_bytes": 5381358,
+      "lean_files": 2308,
+      "sha256": "6fd6cdb540b09e156ced12d26cd8d2b329d07e79fcbbe1c07d57ea4b18d7b609",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:50:36Z"
+    },
+    "LizzoLizard/nl242": {
+      "full_name": "LizzoLizard/nl242",
+      "head_sha": "396840f7446403304d4aba9b9ed26e0605ba4b1d",
+      "bundle": "bundles/LizzoLizard__nl242.tar.gz",
+      "bundle_bytes": 400418,
+      "lean_files": 82,
+      "sha256": "b8120531f4d2b560cc0865ccb049cc2d0f349539e7a74e099ce0456b2fa4120d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:50:36Z"
+    },
+    "qedavid/solverz": {
+      "full_name": "qedavid/solverz",
+      "head_sha": "ef1a05f54d85e01d19472c0a532c73e101d1c7d7",
+      "bundle": "bundles/qedavid__solverz.tar.gz",
+      "bundle_bytes": 12349455,
+      "lean_files": 3705,
+      "sha256": "947b42cf3fe9c0b032eeaf8faecc078d8eeef59286ce05fd1bc31b822316547a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:50:38Z"
+    },
+    "opencompl/sail-riscv-lean": {
+      "full_name": "opencompl/sail-riscv-lean",
+      "head_sha": "51c635c460125ac87955d061fcd902ce03b8011f",
+      "bundle": "bundles/opencompl__sail-riscv-lean.tar.gz",
+      "bundle_bytes": 761658,
+      "lean_files": 161,
+      "sha256": "c2cf399c9dbc836a94b1201fa30d35003aec8680f5639f039e214ffe5460e157",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:50:38Z"
+    },
+    "michalasobczak/nomystria-polskie-prawo-lean": {
+      "full_name": "michalasobczak/nomystria-polskie-prawo-lean",
+      "head_sha": "5e456a33a78e0507b842e40c87e795db7bc2e0d0",
+      "bundle": "bundles/michalasobczak__nomystria-polskie-prawo-lean.tar.gz",
+      "bundle_bytes": 6886555,
+      "lean_files": 2283,
+      "sha256": "fb9dcdd28d2970e533ff8c337efe24dcc7bc00adde3b1a429e866ea7828ccd40",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:50:38Z"
+    },
+    "Apsiape/explicit-game-exponential-entanglement": {
+      "full_name": "Apsiape/explicit-game-exponential-entanglement",
+      "head_sha": "238e4c2a7b1e263bda2e2619cb0fa57cdc6be1fa",
+      "bundle": "bundles/Apsiape__explicit-game-exponential-entanglement.tar.gz",
+      "bundle_bytes": 2678039,
+      "lean_files": 727,
+      "sha256": "39345de7c3bf64e6fd7fac767404b32ee512c846a4160b8871f697c969df6c9f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:50:38Z"
+    },
+    "albenweeks/explicit-number-theory": {
+      "full_name": "albenweeks/explicit-number-theory",
+      "head_sha": "13101494f3929ee6f3877d31087e9a63b12e85a6",
+      "bundle": "bundles/albenweeks__explicit-number-theory.tar.gz",
+      "bundle_bytes": 47072,
+      "lean_files": 17,
+      "sha256": "e98036eb495ca4740500f4e876e5562405a443ebb0e06b7a8763d8b56ece96bc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:50:39Z"
+    },
+    "powdr-labs/apc-optimizer": {
+      "full_name": "powdr-labs/apc-optimizer",
+      "head_sha": "1b3eb07d7aeda433c18fc1fec40f8d21e01fff5d",
+      "bundle": "bundles/powdr-labs__apc-optimizer.tar.gz",
+      "bundle_bytes": 778822,
+      "lean_files": 189,
+      "sha256": "9e35c5804b50d90227abc9d1d041bd4c68cfe082d8eae39539a0069475d694bf",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:50:39Z"
+    },
+    "aeyakovenko/3sat": {
+      "full_name": "aeyakovenko/3sat",
+      "head_sha": "33e94a056031fc22967346cd5bc6ea477d7ba07d",
+      "bundle": "bundles/aeyakovenko__3sat.tar.gz",
+      "bundle_bytes": 3239865,
+      "lean_files": 1069,
+      "sha256": "7b0ffa3b87dd824831af58534cda9cb6a8421fd2f17dce1633bb9a422621c0d5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:50:40Z"
     }
   }
 }
