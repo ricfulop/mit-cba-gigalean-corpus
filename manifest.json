@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-10T06:50:58Z",
+  "updated_at_utc": "2026-12-10T06:51:02Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -3257,13 +3257,13 @@
     },
     "aeyakovenko/lean-svm": {
       "full_name": "aeyakovenko/lean-svm",
-      "head_sha": "d332e45acc89f0ee23f9b3f6c1feb9d61bdaa33f",
+      "head_sha": "2c04afb5056b4c9ff56b19584a1087b3ee8db185",
       "bundle": "bundles/aeyakovenko__lean-svm.tar.gz",
-      "bundle_bytes": 1537277,
-      "lean_files": 137,
-      "sha256": "46a520c73ff846d579fb09250565afa1583474acf65d092fa30bcfd72e5fd380",
+      "bundle_bytes": 1738556,
+      "lean_files": 147,
+      "sha256": "dfd95ead790195d207c0bc96f424f0ed8a61607a18ad99ea1f74e54a0ee0d041",
       "status": "updated",
-      "updated_at_utc": "2026-12-10T00:57:09Z"
+      "updated_at_utc": "2026-12-10T06:49:42Z"
     },
     "mo271/FormalBook": {
       "full_name": "mo271/FormalBook",
@@ -9483,6 +9483,146 @@
       "sha256": "225376513ac413349c7fb11e257e69b4a860961dd83415b12a576567bec4c7e4",
       "status": "updated",
       "updated_at_utc": "2026-12-10T06:49:40Z"
+    },
+    "Apsiape/domain-nonembedding": {
+      "full_name": "Apsiape/domain-nonembedding",
+      "head_sha": "ce1b3932d5bd7de0d0708cbb66a30e2a9c1faf28",
+      "bundle": "bundles/Apsiape__domain-nonembedding.tar.gz",
+      "bundle_bytes": 249517,
+      "lean_files": 92,
+      "sha256": "88d36e68d4fb5586ee4ff869cae819555388d26efcb2fd1fe9b787783b5492cb",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:40Z"
+    },
+    "sunblaze-ucb/vero": {
+      "full_name": "sunblaze-ucb/vero",
+      "head_sha": "0a7325df9e9e6dbc275c0ad483b3d1cbe38d9b09",
+      "bundle": "bundles/sunblaze-ucb__vero.tar.gz",
+      "bundle_bytes": 819107,
+      "lean_files": 975,
+      "sha256": "f933c80580b852eadd240d4a2cd0472386d64fa50904594a08ab0889e8e59217",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:40Z"
+    },
+    "jagg-ix/zil-lean": {
+      "full_name": "jagg-ix/zil-lean",
+      "head_sha": "7de6db8b6ce5f5c83667a3a93e05bc80649e4a06",
+      "bundle": "bundles/jagg-ix__zil-lean.tar.gz",
+      "bundle_bytes": 292971,
+      "lean_files": 238,
+      "sha256": "117d5c45542bec1d6f3a39c61c3b03cd4ae41a05fa9559f110ce4476a49e409f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:40Z"
+    },
+    "or4nge19/MCMC": {
+      "full_name": "or4nge19/MCMC",
+      "head_sha": "581afc0b974c78d53eb2ac671cf6d28be2c35c69",
+      "bundle": "bundles/or4nge19__MCMC.tar.gz",
+      "bundle_bytes": 309038,
+      "lean_files": 97,
+      "sha256": "b3d398bc4aab86628643245c67837d384ecdca14169ac4cacc800dc81064b7de",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:40Z"
+    },
+    "oOo0oOo/lean-lsp-mcp": {
+      "full_name": "oOo0oOo/lean-lsp-mcp",
+      "head_sha": "7932203d79db213852db215835bd79c943bb99b0",
+      "bundle": "bundles/oOo0oOo__lean-lsp-mcp.tar.gz",
+      "bundle_bytes": 11340,
+      "lean_files": 20,
+      "sha256": "8f0abe3e51333a087dd1e57f6f91acb5e4f7d81c77313dd08c257961ae6e5902",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:41Z"
+    },
+    "mseri/BET": {
+      "full_name": "mseri/BET",
+      "head_sha": "028b1f07d804ef3f59ff145eea6ff61b30857259",
+      "bundle": "bundles/mseri__BET.tar.gz",
+      "bundle_bytes": 55314,
+      "lean_files": 17,
+      "sha256": "a68811738428a1df612e0ab6ceb0653aa813ceacf19015eacd40bbbf15a04a99",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:41Z"
+    },
+    "girving/ray-render": {
+      "full_name": "girving/ray-render",
+      "head_sha": "9979eff532eed6eec997445810894c6d6338fbb5",
+      "bundle": "bundles/girving__ray-render.tar.gz",
+      "bundle_bytes": 47498,
+      "lean_files": 33,
+      "sha256": "97b85b23d23467716b45d57994dda9a0a651a0678edac961133d263b389febf0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:41Z"
+    },
+    "Apsiape/hyperbolic-group-not-sofic": {
+      "full_name": "Apsiape/hyperbolic-group-not-sofic",
+      "head_sha": "5424507e4b9a3a1dcef948fac84f5c643d06a6f7",
+      "bundle": "bundles/Apsiape__hyperbolic-group-not-sofic.tar.gz",
+      "bundle_bytes": 201678,
+      "lean_files": 62,
+      "sha256": "31c43e65d16ad4faecb980905dd15b27378b60a851f522388e875ea35ea2573d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:41Z"
+    },
+    "Apsiape/kaplansky-conjectures-hyperbolic-groups": {
+      "full_name": "Apsiape/kaplansky-conjectures-hyperbolic-groups",
+      "head_sha": "a3b05d9107e6755e6c6e9d75fb078c810da6d45a",
+      "bundle": "bundles/Apsiape__kaplansky-conjectures-hyperbolic-groups.tar.gz",
+      "bundle_bytes": 699187,
+      "lean_files": 199,
+      "sha256": "e02365e8bae08c2289de6261dfae368d191145f37ae2698c243f2a6367387941",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:41Z"
+    },
+    "SAIRcompetition/mathathon-judge": {
+      "full_name": "SAIRcompetition/mathathon-judge",
+      "head_sha": "4d6098d263275ff1cb0308908a693e776c116f53",
+      "bundle": "bundles/SAIRcompetition__mathathon-judge.tar.gz",
+      "bundle_bytes": 103754,
+      "lean_files": 86,
+      "sha256": "0db4e1769c17817cecdb1d214c53aab0edb149563d84b3236e9cec19a2b5508b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:41Z"
+    },
+    "YuanheZ/lean-stat-learning-theory": {
+      "full_name": "YuanheZ/lean-stat-learning-theory",
+      "head_sha": "d0f506f0a695018265dccb33bcb05e2f5ca1c876",
+      "bundle": "bundles/YuanheZ__lean-stat-learning-theory.tar.gz",
+      "bundle_bytes": 535941,
+      "lean_files": 68,
+      "sha256": "be72ac4b5a9b45d65ee3d0e135aa8d6359af3764d2483610ac570518c5557441",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:41Z"
+    },
+    "goedelcodeprover/Goedel-Code-Prover": {
+      "full_name": "goedelcodeprover/Goedel-Code-Prover",
+      "head_sha": "e9b744b32ad57b7775902597181ae6d42d471bc0",
+      "bundle": "bundles/goedelcodeprover__Goedel-Code-Prover.tar.gz",
+      "bundle_bytes": 158628,
+      "lean_files": 283,
+      "sha256": "6935b6a51595c1e408d5636ecbfa044913aad3fe251ecde44b4392fe7631190d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:42Z"
+    },
+    "NethermindEth/risczero-fv": {
+      "full_name": "NethermindEth/risczero-fv",
+      "head_sha": "ae23352ee66c9f4bbc6507e5ad8de1c2b63ccbd5",
+      "bundle": "bundles/NethermindEth__risczero-fv.tar.gz",
+      "bundle_bytes": 286588,
+      "lean_files": 264,
+      "sha256": "ce7e055f74e0069bd1ae613ad12db1c5f4662801d52a7bf2ebdcaf83ab8dc38a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:42Z"
+    },
+    "paulcadman/flappy": {
+      "full_name": "paulcadman/flappy",
+      "head_sha": "be4a204c4caf693e76202ecbc65f595046b9cd59",
+      "bundle": "bundles/paulcadman__flappy.tar.gz",
+      "bundle_bytes": 10088,
+      "lean_files": 11,
+      "sha256": "10fffab29f4bbd43e92624f5467620838f8dcf2f548248340fb262ffa7b14945",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:42Z"
     }
   }
 }
