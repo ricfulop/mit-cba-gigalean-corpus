@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-10T06:53:59Z",
+  "updated_at_utc": "2026-12-10T07:00:36Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -688,13 +688,13 @@
     },
     "TauCetiProject/TauCeti": {
       "full_name": "TauCetiProject/TauCeti",
-      "head_sha": "578ec6f4ee089b3f3a840a0f1940626568d49f9c",
+      "head_sha": "7b3756870dafe2595ad49afcfcfc998c7cd47c2f",
       "bundle": "bundles/TauCetiProject__TauCeti.tar.gz",
-      "bundle_bytes": 183784597,
-      "lean_files": 64631,
-      "sha256": "5db2c35500a050a958171a8e130270a4b0d85d0b8606a8de2f308d3222166b23",
+      "bundle_bytes": 188303057,
+      "lean_files": 66032,
+      "sha256": "477b0509ecd8b310bf5eba382d97219d7756e5d67a8f55a7706a1f923f0953dc",
       "status": "updated",
-      "updated_at_utc": "2026-12-09T12:48:13Z"
+      "updated_at_utc": "2026-12-10T06:56:44Z"
     },
     "google-deepmind/formal-papers-2025": {
       "full_name": "google-deepmind/formal-papers-2025",
@@ -708,13 +708,13 @@
     },
     "google-deepmind/formal-papers": {
       "full_name": "google-deepmind/formal-papers",
-      "head_sha": "367d5ee4350dc65ae75749fa136e9b87b0edb438",
+      "head_sha": "4573418837ba257bb7b870b5536c64527b803642",
       "bundle": "bundles/google-deepmind__formal-papers.tar.gz",
-      "bundle_bytes": 453156189,
+      "bundle_bytes": 453160567,
       "lean_files": 43527,
-      "sha256": "fc47df5c23e95c3da1019d6b077289158378009a07421c85351f12f96a28820e",
+      "sha256": "31b179c70293d0901a8a7641f2baf45ba6e7eb0bba9e551785c48a1e2c2a01eb",
       "status": "updated",
-      "updated_at_utc": "2026-12-09T18:44:43Z"
+      "updated_at_utc": "2026-12-10T06:55:32Z"
     },
     "google-deepmind/formal-papers-2026": {
       "full_name": "google-deepmind/formal-papers-2026",
@@ -2617,13 +2617,13 @@
     },
     "leanprover-community/riemann-hypothesis": {
       "full_name": "leanprover-community/riemann-hypothesis",
-      "head_sha": "06a2eccf521e11d360a57e5dbecdb66171260a90",
+      "head_sha": "b658792497a90b549d198a41154a073a0ebd3b08",
       "bundle": "bundles/leanprover-community__riemann-hypothesis.tar.gz",
-      "bundle_bytes": 8205172,
-      "lean_files": 820,
-      "sha256": "8211e3237c38f6e68949f6686640a40757a2dedaa98d3046806b36e4c84b6fe3",
+      "bundle_bytes": 8185970,
+      "lean_files": 815,
+      "sha256": "0c8af8a58bf2217b314c175ea1565fa142ff54237bf64d2bcce202fd88790ac0",
       "status": "updated",
-      "updated_at_utc": "2026-12-09T18:44:19Z"
+      "updated_at_utc": "2026-12-10T06:55:36Z"
     },
     "LeanPool/lean-pool": {
       "full_name": "LeanPool/lean-pool",
@@ -2647,23 +2647,23 @@
     },
     "leanprover/lean4": {
       "full_name": "leanprover/lean4",
-      "head_sha": "e4116b61c4754f4c03fffd43e93c964e3423cab2",
+      "head_sha": "97fe6dd85ffeed2451c4a5cd759c0520f4b5cfe5",
       "bundle": "bundles/leanprover__lean4.tar.gz",
-      "bundle_bytes": 10544666,
-      "lean_files": 8576,
-      "sha256": "e6eed264f6ff03da82db7c01aa62b4185caed8bd2e2c8ea2a541df8e09a46714",
+      "bundle_bytes": 10554890,
+      "lean_files": 8582,
+      "sha256": "438c0f2350c15c52a0d2f2fef66b628da5e344acdc71bfcada06f57970727f07",
       "status": "updated",
-      "updated_at_utc": "2026-12-09T12:50:07Z"
+      "updated_at_utc": "2026-12-10T06:59:51Z"
     },
     "lefttosolve2/open-math-agents": {
       "full_name": "lefttosolve2/open-math-agents",
-      "head_sha": "fb04bac8e4e4ff99363db310b5ad021134be244a",
+      "head_sha": "f94ee1f5e106b2da0be8d4970fad38ebe20bc72c",
       "bundle": "bundles/lefttosolve2__open-math-agents.tar.gz",
-      "bundle_bytes": 716491805,
-      "lean_files": 119884,
-      "sha256": "d863a7bff8a72a98654fbbdae0fc24053907ba5bec1ba929ce0425286ed11cf7",
+      "bundle_bytes": 823044791,
+      "lean_files": 129701,
+      "sha256": "d9604318bdf82d233c3f60168237a01c6df779a4fbf2443c0254b7196f34d7de",
       "status": "updated",
-      "updated_at_utc": "2026-12-08T00:59:08Z"
+      "updated_at_utc": "2026-12-10T06:59:12Z"
     },
     "AxiomMath/CFSG": {
       "full_name": "AxiomMath/CFSG",
@@ -4947,43 +4947,43 @@
     },
     "Sounio-lang/sounio": {
       "full_name": "Sounio-lang/sounio",
-      "head_sha": "628ea8fe8b6bc17c8dffed4d5da57635b1282894",
+      "head_sha": "2281fe543e092575893e94e19017cd16b2bbc8c0",
       "bundle": "bundles/Sounio-lang__sounio.tar.gz",
-      "bundle_bytes": 13120993,
+      "bundle_bytes": 13120947,
       "lean_files": 508,
-      "sha256": "9ba6b4a8cd8ed07f0d6cff45763cbc34a2987652aa66087bd80a257ebf697256",
+      "sha256": "0157fe68f0c6d54ffdc969a87e3baf98396f0edbf5544b285cb6138251d63760",
       "status": "updated",
-      "updated_at_utc": "2026-12-09T18:44:53Z"
+      "updated_at_utc": "2026-12-10T06:56:06Z"
     },
     "the-omega-institute/trureturing": {
       "full_name": "the-omega-institute/trureturing",
-      "head_sha": "a1d32b5d070bb55525b43c169cf95a3546cf72f4",
+      "head_sha": "c3ae0a23f40c23701aa24715c370ab49419de14b",
       "bundle": "bundles/the-omega-institute__trureturing.tar.gz",
-      "bundle_bytes": 116733224,
-      "lean_files": 32399,
-      "sha256": "87b70270712fa98185925a7328345991a95c663ed07310f902538f19f7731954",
+      "bundle_bytes": 118240002,
+      "lean_files": 33104,
+      "sha256": "1450617d741b8fe9f507208c5201cdf224a1fe0bdab7b29b8c8c83070464d0b0",
       "status": "updated",
-      "updated_at_utc": "2026-12-09T12:49:10Z"
+      "updated_at_utc": "2026-12-10T06:57:58Z"
     },
     "lexifina/lean-us-law": {
       "full_name": "lexifina/lean-us-law",
-      "head_sha": "715f0c4dc28b577fc60adf6a6a27e456bdeb356d",
+      "head_sha": "07d1dc154aefdea4e156a0fdb794ed8ac71d43cc",
       "bundle": "bundles/lexifina__lean-us-law.tar.gz",
-      "bundle_bytes": 540537034,
-      "lean_files": 84067,
-      "sha256": "8c09518c362382017a738ac571cf6ed029229712c512039c1cf98c8e88dc2f30",
+      "bundle_bytes": 540978037,
+      "lean_files": 84152,
+      "sha256": "9b630dffb500eb37ed37cb33f0878ec69299b7ad682efc3b90a2faa3b7d29a25",
       "status": "updated",
-      "updated_at_utc": "2026-12-09T12:49:37Z"
+      "updated_at_utc": "2026-12-10T06:57:14Z"
     },
     "facebookresearch/atlas-lean": {
       "full_name": "facebookresearch/atlas-lean",
-      "head_sha": "61d6c8919b2ccb3a1c62ac410a48204d4b209b40",
+      "head_sha": "0ae86e0415cf914657dc0448e14ed359d323e3aa",
       "bundle": "bundles/facebookresearch__atlas-lean.tar.gz",
-      "bundle_bytes": 123661157,
-      "lean_files": 56310,
-      "sha256": "7d44cb57de77ea9f1a0fc9e8333165b4d05bb20047128d583c687347ccd3448b",
+      "bundle_bytes": 125270309,
+      "lean_files": 56942,
+      "sha256": "674ecbf33a9fa3e9401cb4ff52efccb9737741f9b5d38bfb43589f535d04e5ff",
       "status": "updated",
-      "updated_at_utc": "2026-12-09T12:50:09Z"
+      "updated_at_utc": "2026-12-10T07:00:36Z"
     },
     "T-Brick/lean2wasm": {
       "full_name": "T-Brick/lean2wasm",
@@ -11693,6 +11693,66 @@
       "sha256": "33619425417b45580fa41f38bcdb40220df98a01d59477c7af834c85ba8c9530",
       "status": "updated",
       "updated_at_utc": "2026-12-10T06:53:59Z"
+    },
+    "Queuingtheorydotcom/11SquaresFormalized": {
+      "full_name": "Queuingtheorydotcom/11SquaresFormalized",
+      "head_sha": "cdc746ed907d258057c283aeb6d077cb2c27e349",
+      "bundle": "bundles/Queuingtheorydotcom__11SquaresFormalized.tar.gz",
+      "bundle_bytes": 345756863,
+      "lean_files": 7928,
+      "sha256": "2bf76c3cb6d5b0dc7313687cd8d812353b7ed7e68bdc1271bffb0be16f4c630a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:54:36Z"
+    },
+    "CBirkbeck/LeanBridge": {
+      "full_name": "CBirkbeck/LeanBridge",
+      "head_sha": "b923caea3e400f80007b4e19c1975f5c75c63db2",
+      "bundle": "bundles/CBirkbeck__LeanBridge.tar.gz",
+      "bundle_bytes": 728973656,
+      "lean_files": 3917,
+      "sha256": "5d292f499d32fbdb663f1cc3cd932d7e0c2724105fcc1c17cdc6aee1331a13e7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:55:21Z"
+    },
+    "anaxia-research/4Y-M": {
+      "full_name": "anaxia-research/4Y-M",
+      "head_sha": "591a918dd2b4f0cf5fa01ea4e3626164260faa17",
+      "bundle": "bundles/anaxia-research__4Y-M.tar.gz",
+      "bundle_bytes": 306587,
+      "lean_files": 93,
+      "sha256": "06588733983526d7060030431654b7b4dea4c445f6d795c7ae71ec00d4159c15",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:56:07Z"
+    },
+    "Qiuzhen-CFSG/CFSG": {
+      "full_name": "Qiuzhen-CFSG/CFSG",
+      "head_sha": "0c6635528a02dd46f2e93e2ade0c4ac647ad1eb7",
+      "bundle": "bundles/Qiuzhen-CFSG__CFSG.tar.gz",
+      "bundle_bytes": 1121123534,
+      "lean_files": 93940,
+      "sha256": "131e808d6bf735e5c62dbb76e4e28b5560ba27cc9ce315a650187eaef439dd67",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:57:51Z"
+    },
+    "FloatingPragma/observer-patch-holography": {
+      "full_name": "FloatingPragma/observer-patch-holography",
+      "head_sha": "cd2584ea1bff4477f8d4e7161f05d11a1a9598e8",
+      "bundle": "bundles/FloatingPragma__observer-patch-holography.tar.gz",
+      "bundle_bytes": 3841916,
+      "lean_files": 1576,
+      "sha256": "8d1a93798d87203338f315fac98af1d893bfff6cfe47575e0c9afc1756a910cd",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:58:48Z"
+    },
+    "kim-em/hex-dev": {
+      "full_name": "kim-em/hex-dev",
+      "head_sha": "ef203c60248b506cbb1e31c2754ab6ee6fda64c7",
+      "bundle": "bundles/kim-em__hex-dev.tar.gz",
+      "bundle_bytes": 13054271,
+      "lean_files": 6096,
+      "sha256": "ac735e3b708fa22613e252661d01987c1014a5d1998b072e8860bc1423ec8020",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:59:41Z"
     }
   }
 }
