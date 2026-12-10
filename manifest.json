@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-10T06:51:14Z",
+  "updated_at_utc": "2026-12-10T06:51:18Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -3577,13 +3577,13 @@
     },
     "goldbach-proofs-resources/goldbach-grh-circle-toolkit": {
       "full_name": "goldbach-proofs-resources/goldbach-grh-circle-toolkit",
-      "head_sha": "f50bd40e0ac1f2c93b56e3a2f96764f6ea88f8e0",
+      "head_sha": "422e385dc258ee526c00ce624e776bfb1ebc6310",
       "bundle": "bundles/goldbach-proofs-resources__goldbach-grh-circle-toolkit.tar.gz",
-      "bundle_bytes": 1779941,
-      "lean_files": 428,
-      "sha256": "5480f1da6a32ac01139b4ec3688236124b516ca3331736ac4747ff0871ba0a93",
+      "bundle_bytes": 1799533,
+      "lean_files": 442,
+      "sha256": "a9dd8847d6094569d1dceda3e26ffd1573aea7345307573b788bb916639c7e4b",
       "status": "updated",
-      "updated_at_utc": "2026-12-10T00:57:11Z"
+      "updated_at_utc": "2026-12-10T06:49:51Z"
     },
     "marcusrossel/lean-egg": {
       "full_name": "marcusrossel/lean-egg",
@@ -4897,13 +4897,13 @@
     },
     "manman4/OEIS_04": {
       "full_name": "manman4/OEIS_04",
-      "head_sha": "8b9e7e0a0fc7f4e5b79fcf83d032fb4226ca2981",
+      "head_sha": "9c998e5e70b98d1f8a5ee4421f08080be08aee74",
       "bundle": "bundles/manman4__OEIS_04.tar.gz",
-      "bundle_bytes": 2102098,
+      "bundle_bytes": 2102113,
       "lean_files": 121,
-      "sha256": "c7f63255e774c09d25378401928b54f2ef5a212caca7ecda88e8395dc2487a10",
+      "sha256": "e003ad2faa4affe5b0573993c7b482e5aff585b16b4991024b7744d207ce994a",
       "status": "updated",
-      "updated_at_utc": "2026-12-09T18:36:58Z"
+      "updated_at_utc": "2026-12-10T06:49:52Z"
     },
     "renoirvieir4/lean-brazilian-civil-code": {
       "full_name": "renoirvieir4/lean-brazilian-civil-code",
@@ -10043,6 +10043,136 @@
       "sha256": "de421844e30cdadb3263f3c25737081122d7ebf0644bf5365125a4c1a80dc946",
       "status": "updated",
       "updated_at_utc": "2026-12-10T06:49:49Z"
+    },
+    "consensusframework/yang-mills-mass-gap": {
+      "full_name": "consensusframework/yang-mills-mass-gap",
+      "head_sha": "ecc2e892f86ee37575785ac92c654ff510534381",
+      "bundle": "bundles/consensusframework__yang-mills-mass-gap.tar.gz",
+      "bundle_bytes": 436748,
+      "lean_files": 122,
+      "sha256": "adc8a3c3c84b48780d9b9bcf36677a957b45ffd6d4bcd201fe9eb443c6bba6bd",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:50Z"
+    },
+    "gdncc/Cryptography": {
+      "full_name": "gdncc/Cryptography",
+      "head_sha": "883139dc0cd152a0f6f219b23aae35cbf6d67223",
+      "bundle": "bundles/gdncc__Cryptography.tar.gz",
+      "bundle_bytes": 12994,
+      "lean_files": 9,
+      "sha256": "494198208f9ec5d52eaa00bd1801b7cd2891638580711d88e7e1e16d63738922",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:50Z"
+    },
+    "Our-Proof/The-global-1-plus-2-Goldbach-conjecture": {
+      "full_name": "Our-Proof/The-global-1-plus-2-Goldbach-conjecture",
+      "head_sha": "e4aa0464dba2d3c313ac80a23d45e551191ef868",
+      "bundle": "bundles/Our-Proof__The-global-1-plus-2-Goldbach-conjecture.tar.gz",
+      "bundle_bytes": 1115331,
+      "lean_files": 396,
+      "sha256": "bbafa01a4d67b9e8bfaa336422305e6c75ea47090d2fe178e483b175a49fce65",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:50Z"
+    },
+    "kimihiro64/Robin1984": {
+      "full_name": "kimihiro64/Robin1984",
+      "head_sha": "5d462e9160c92b76c0bcf28f85fe7715b7024acc",
+      "bundle": "bundles/kimihiro64__Robin1984.tar.gz",
+      "bundle_bytes": 3005826,
+      "lean_files": 846,
+      "sha256": "39e2b18ebb0e162d43d006eae090d19fc7d66f841a36f7e64a82fbc785eec887",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:50Z"
+    },
+    "mizchi/sprawlens": {
+      "full_name": "mizchi/sprawlens",
+      "head_sha": "ff7489adf835379fed3fd4ed15cd374c6d407999",
+      "bundle": "bundles/mizchi__sprawlens.tar.gz",
+      "bundle_bytes": 498573,
+      "lean_files": 237,
+      "sha256": "70f4eabf1ebbcec99ca565affee9721edba2c70dd42416076d4a3c724cc6e195",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:50Z"
+    },
+    "fractastical/delphi": {
+      "full_name": "fractastical/delphi",
+      "head_sha": "4fbf89149c3b28b653477de2e44f41b87d211ee7",
+      "bundle": "bundles/fractastical__delphi.tar.gz",
+      "bundle_bytes": 171547,
+      "lean_files": 50,
+      "sha256": "5e2c3321631256ce597659391c2f6f440318eb466f455987edd9ac056964084b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:51Z"
+    },
+    "raresbuhai/sos-lean": {
+      "full_name": "raresbuhai/sos-lean",
+      "head_sha": "55c6ed75d2f2503685acfc33d697a55d45b01e5b",
+      "bundle": "bundles/raresbuhai__sos-lean.tar.gz",
+      "bundle_bytes": 1407998,
+      "lean_files": 312,
+      "sha256": "00894295ebedc9445080d0c6b12d16fafa0ee4e6c235beeb26bd9544491d514d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:51Z"
+    },
+    "lean-forward/logical_verification_2026": {
+      "full_name": "lean-forward/logical_verification_2026",
+      "head_sha": "460f6be0846eefc3d9441e4e48d75753fcfe1709",
+      "bundle": "bundles/lean-forward__logical_verification_2026.tar.gz",
+      "bundle_bytes": 94374,
+      "lean_files": 56,
+      "sha256": "3cb3b67b709084a5fef7894536713ba1bcad414931b290958006391fb996e682",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:51Z"
+    },
+    "Apsiape/work-price-of-letting-go": {
+      "full_name": "Apsiape/work-price-of-letting-go",
+      "head_sha": "c8dc5d267e14108df195ade0f03bb028fd5af11a",
+      "bundle": "bundles/Apsiape__work-price-of-letting-go.tar.gz",
+      "bundle_bytes": 832847,
+      "lean_files": 452,
+      "sha256": "a340002505675973846a5147dbbc79864a6675fc218509bf4561e24526205e95",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:52Z"
+    },
+    "hristovassilev/lean-montreal-law": {
+      "full_name": "hristovassilev/lean-montreal-law",
+      "head_sha": "286f1991605b0e12c88ec3b1fe18c8ef0dbaf7cb",
+      "bundle": "bundles/hristovassilev__lean-montreal-law.tar.gz",
+      "bundle_bytes": 644500,
+      "lean_files": 26,
+      "sha256": "aa051d3fdcd745791da611225f54f494b9ac444b28680cce816ecc9c23411dab",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:52Z"
+    },
+    "hrmacbeth/math2001": {
+      "full_name": "hrmacbeth/math2001",
+      "head_sha": "e660f42b13ddcb6d12b52ba036d6bd071a0cfb9b",
+      "bundle": "bundles/hrmacbeth__math2001.tar.gz",
+      "bundle_bytes": 50216,
+      "lean_files": 87,
+      "sha256": "a22de254715751daa2544995f074b42c29b22b5bdd24e2eac3a9e1cf5246225d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:53Z"
+    },
+    "blanchette/interactive_theorem_proving_2024": {
+      "full_name": "blanchette/interactive_theorem_proving_2024",
+      "head_sha": "0f8dda14487c7b6de420c89ff75f0a69aea45738",
+      "bundle": "bundles/blanchette__interactive_theorem_proving_2024.tar.gz",
+      "bundle_bytes": 91794,
+      "lean_files": 67,
+      "sha256": "6066603fe7c7acfcefd9d8905908563a7cb9ae59f7f44103a3c60adbd66553ea",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:53Z"
+    },
+    "blanchette/logical_verification_2020": {
+      "full_name": "blanchette/logical_verification_2020",
+      "head_sha": "7a9f4bd73498189d9beb5d4591e0f2b3ca316111",
+      "bundle": "bundles/blanchette__logical_verification_2020.tar.gz",
+      "bundle_bytes": 89129,
+      "lean_files": 51,
+      "sha256": "9e5219c4f101809bbcd7816de401cd24d599b971c3d037d465d6ae69def29740",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:53Z"
     }
   }
 }
