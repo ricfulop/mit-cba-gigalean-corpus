@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-10T06:50:54Z",
+  "updated_at_utc": "2026-12-10T06:50:58Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -9333,6 +9333,156 @@
       "sha256": "0b27e309ef85d263cb5f88d5375a284b118697ca6447d5fc8d098930011fbf61",
       "status": "updated",
       "updated_at_utc": "2026-12-10T06:49:37Z"
+    },
+    "safken-lab/optlean4": {
+      "full_name": "safken-lab/optlean4",
+      "head_sha": "65735be085013a63f169c7f2d0708aabe291d41b",
+      "bundle": "bundles/safken-lab__optlean4.tar.gz",
+      "bundle_bytes": 135778,
+      "lean_files": 41,
+      "sha256": "f3fa635a63e59933c5158a44b9fb94e85ea2d9e4fbe7eed8147489784bc2d535",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:37Z"
+    },
+    "leloykun/steepest-descent-lean": {
+      "full_name": "leloykun/steepest-descent-lean",
+      "head_sha": "e079d7000cef46ccbbc1a71415ce1d0e5f744310",
+      "bundle": "bundles/leloykun__steepest-descent-lean.tar.gz",
+      "bundle_bytes": 114092,
+      "lean_files": 26,
+      "sha256": "e9bed58b4cc4f927458197281d4679c0878d644f0da0924af60a296aeb5a6117",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:37Z"
+    },
+    "atuzlak/kicad-splitplane": {
+      "full_name": "atuzlak/kicad-splitplane",
+      "head_sha": "608f090df14f33eb13fc1c81c2c1713e05ee5334",
+      "bundle": "bundles/atuzlak__kicad-splitplane.tar.gz",
+      "bundle_bytes": 106884,
+      "lean_files": 19,
+      "sha256": "45b20fb7e4334e29e9d1d0fe7d43a5c57c344c6e42b25ee0d05f2255ef733e39",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:38Z"
+    },
+    "Arthur742Ramos/Metatheory": {
+      "full_name": "Arthur742Ramos/Metatheory",
+      "head_sha": "527ff88ec66d06cb6920e327bcd91a8a18165326",
+      "bundle": "bundles/Arthur742Ramos__Metatheory.tar.gz",
+      "bundle_bytes": 488802,
+      "lean_files": 164,
+      "sha256": "cc116e38011efa851c3d7b1037f4510193d64e98bf55f841148b2f3a140e3641",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:38Z"
+    },
+    "flypitch/flypitch": {
+      "full_name": "flypitch/flypitch",
+      "head_sha": "d72904c17fbb874f01ffe168667ba12663a7b853",
+      "bundle": "bundles/flypitch__flypitch.tar.gz",
+      "bundle_bytes": 295458,
+      "lean_files": 49,
+      "sha256": "7b59a8ff68cc5559e55ace53b80dca110b9d78c5a259603b8eab268c54741450",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:38Z"
+    },
+    "cmu-l3/ntp-toolkit": {
+      "full_name": "cmu-l3/ntp-toolkit",
+      "head_sha": "64c9047dc53bf9ef29a3323fe31f1e1f79389db2",
+      "bundle": "bundles/cmu-l3__ntp-toolkit.tar.gz",
+      "bundle_bytes": 32588,
+      "lean_files": 23,
+      "sha256": "4156c3b0e108a2da2054b6c47d8fd08780dbbf0a61542854cdcd6119afaf3fcf",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:38Z"
+    },
+    "zksecurity/zk-golf-challenges": {
+      "full_name": "zksecurity/zk-golf-challenges",
+      "head_sha": "f9e605aaf401926df13c9a396339394587e5e46f",
+      "bundle": "bundles/zksecurity__zk-golf-challenges.tar.gz",
+      "bundle_bytes": 1849910,
+      "lean_files": 399,
+      "sha256": "d08aa0c559a913d2962c9fe7d8791a9882e9dcd7f7c294f190a59e7d25d16e95",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:38Z"
+    },
+    "Apsiape/price-of-keeping-time": {
+      "full_name": "Apsiape/price-of-keeping-time",
+      "head_sha": "101acf87cd8c608d1ab5ee876df090c1bb348d2a",
+      "bundle": "bundles/Apsiape__price-of-keeping-time.tar.gz",
+      "bundle_bytes": 25950,
+      "lean_files": 7,
+      "sha256": "0ce8262576cf72c920ab58e09d8635084d2de94917dc42056cb2912c3043f9a9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:39Z"
+    },
+    "FormalizedFormalLogic/Arithmetization": {
+      "full_name": "FormalizedFormalLogic/Arithmetization",
+      "head_sha": "749110b480d3f6fd554636ea111edaabbe6ce0d8",
+      "bundle": "bundles/FormalizedFormalLogic__Arithmetization.tar.gz",
+      "bundle_bytes": 162300,
+      "lean_files": 47,
+      "sha256": "d9b03751b235d3d478a18496beb22978ce0f9704c2b318233a3024b8e72b2c08",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:39Z"
+    },
+    "fractastical/leanbio": {
+      "full_name": "fractastical/leanbio",
+      "head_sha": "23c38ad2d4b9c46a6f1b0158faae973751545635",
+      "bundle": "bundles/fractastical__leanbio.tar.gz",
+      "bundle_bytes": 277940,
+      "lean_files": 115,
+      "sha256": "6b8f95637608683678e32e520646825aeaa0c2b9323dd1c95d4eca22331682d3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:39Z"
+    },
+    "riccardobrasca/Numbers": {
+      "full_name": "riccardobrasca/Numbers",
+      "head_sha": "b325224c280d9479a1d695427e7af664234f2104",
+      "bundle": "bundles/riccardobrasca__Numbers.tar.gz",
+      "bundle_bytes": 15259,
+      "lean_files": 7,
+      "sha256": "a66507cddd2d305d0c5d11e8f2224d49f23d819cd3efdb2fc3afc5afffd9cbe1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:39Z"
+    },
+    "strata-org/specimen": {
+      "full_name": "strata-org/specimen",
+      "head_sha": "aa16e820649ecb8b7eb7931dbfde8276d33d1d2a",
+      "bundle": "bundles/strata-org__specimen.tar.gz",
+      "bundle_bytes": 688852,
+      "lean_files": 229,
+      "sha256": "0c13ea3b04cf32579dec7d506ecc8d7ef986d59136a4278e260f72064789936c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:39Z"
+    },
+    "sysghent/learn-lean-riddles": {
+      "full_name": "sysghent/learn-lean-riddles",
+      "head_sha": "1dc4cb184c221e53079a3973f72fb8ef30921c16",
+      "bundle": "bundles/sysghent__learn-lean-riddles.tar.gz",
+      "bundle_bytes": 24264,
+      "lean_files": 25,
+      "sha256": "34b1c24d37869643411fdb5883dc52c752bbd82fec4bb88a3422869af033ea76",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:39Z"
+    },
+    "spicylemonade/c-hd-proof": {
+      "full_name": "spicylemonade/c-hd-proof",
+      "head_sha": "98c53accb47a505482a1781597ae14bf67e81cec",
+      "bundle": "bundles/spicylemonade__c-hd-proof.tar.gz",
+      "bundle_bytes": 2728632,
+      "lean_files": 587,
+      "sha256": "ccf1776cb7ee0f5b2db73a7e233c5754eaeb3855ea7133108ed83e86619c8f09",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:40Z"
+    },
+    "Whysoserioushah/BrauerGroup": {
+      "full_name": "Whysoserioushah/BrauerGroup",
+      "head_sha": "3e643ad7ff61ce41d76d277f09af16ec7a75c7d6",
+      "bundle": "bundles/Whysoserioushah__BrauerGroup.tar.gz",
+      "bundle_bytes": 150804,
+      "lean_files": 84,
+      "sha256": "225376513ac413349c7fb11e257e69b4a860961dd83415b12a576567bec4c7e4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-10T06:49:40Z"
     }
   }
 }
