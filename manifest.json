@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-11T00:56:02Z",
+  "updated_at_utc": "2026-12-11T00:56:06Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -12793,6 +12793,156 @@
       "sha256": "6881e7ba4d4c75d5d1d03733dcd3fb711a8c0971a2b8217040f66d5798cc59cb",
       "status": "updated",
       "updated_at_utc": "2026-12-11T00:55:39Z"
+    },
+    "silverdavi/lonely-runner-palomar": {
+      "full_name": "silverdavi/lonely-runner-palomar",
+      "head_sha": "efa2e77f94b139eda22e17ac286b895b5b498349",
+      "bundle": "bundles/silverdavi__lonely-runner-palomar.tar.gz",
+      "bundle_bytes": 277246,
+      "lean_files": 38,
+      "sha256": "9211f4788fd1f84ff5f188f0e312644492d0fd5cf5cc1ee037ddb3ffd1eb1923",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:39Z"
+    },
+    "linh-math-proofs/puleo-multithreshold-graphs": {
+      "full_name": "linh-math-proofs/puleo-multithreshold-graphs",
+      "head_sha": "3d6c3b13dc42fb06f7ee1ef6b435745c97c2e52e",
+      "bundle": "bundles/linh-math-proofs__puleo-multithreshold-graphs.tar.gz",
+      "bundle_bytes": 36021,
+      "lean_files": 6,
+      "sha256": "c6d57c153f1aecf6341152c08fd8db0f33801a897b403c2b413e40f83de26c81",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:39Z"
+    },
+    "mathdiscoveries/gcd-omega-graph-chromatic-number": {
+      "full_name": "mathdiscoveries/gcd-omega-graph-chromatic-number",
+      "head_sha": "29588ddd887b340ca5e6e6a21f0b3bd5ae39761e",
+      "bundle": "bundles/mathdiscoveries__gcd-omega-graph-chromatic-number.tar.gz",
+      "bundle_bytes": 214402,
+      "lean_files": 21,
+      "sha256": "897206247a11266a31ec6498302ccd3429d6ccd73d344617389b452824deff30",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:39Z"
+    },
+    "ankpradh/maxlat-inexpressibility": {
+      "full_name": "ankpradh/maxlat-inexpressibility",
+      "head_sha": "28679ebab821b078e5dd545b8a5f0c1ade84462b",
+      "bundle": "bundles/ankpradh__maxlat-inexpressibility.tar.gz",
+      "bundle_bytes": 176464,
+      "lean_files": 120,
+      "sha256": "5dcd89b6647ad4ede95a07023d15152bdb17c5fd3a2768a6bca43f04226b6353",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:39Z"
+    },
+    "saasom/Erdos995": {
+      "full_name": "saasom/Erdos995",
+      "head_sha": "7754f40734a437cc0e9e5967461ae979c48ad9ef",
+      "bundle": "bundles/saasom__Erdos995.tar.gz",
+      "bundle_bytes": 22932,
+      "lean_files": 9,
+      "sha256": "2761b0670a783632aa870e3de36db79875b65ba78022daaebe9b8e4d2fb74547",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:39Z"
+    },
+    "nasqret/bruck-palomar": {
+      "full_name": "nasqret/bruck-palomar",
+      "head_sha": "fef346644c28bf752937f199c051123a901fcd80",
+      "bundle": "bundles/nasqret__bruck-palomar.tar.gz",
+      "bundle_bytes": 24792,
+      "lean_files": 17,
+      "sha256": "725e4348655ccc06a9edf4277bb7a43bcdad6b7f5b55f4406a67c9548ff921f5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:39Z"
+    },
+    "thriller1982/cube-rainbow-trees": {
+      "full_name": "thriller1982/cube-rainbow-trees",
+      "head_sha": "19f660a8398eb30ef84f1ca879059b573994f62f",
+      "bundle": "bundles/thriller1982__cube-rainbow-trees.tar.gz",
+      "bundle_bytes": 35897,
+      "lean_files": 22,
+      "sha256": "7b40535266840844ffea8bcca4919530c64e91dc25d5cb73c965d6e5bc8a4627",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:39Z"
+    },
+    "abc1203/lean-math-results": {
+      "full_name": "abc1203/lean-math-results",
+      "head_sha": "ccfda6cee5f6492e185595fd50689faa19301c09",
+      "bundle": "bundles/abc1203__lean-math-results.tar.gz",
+      "bundle_bytes": 184891,
+      "lean_files": 157,
+      "sha256": "2477d62b5b804dbae876d814cc9d6b6905617ac819eef625810da12cd84b4151",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:39Z"
+    },
+    "jquesnelle/deterministic-factoring-l12-almost-all-lean": {
+      "full_name": "jquesnelle/deterministic-factoring-l12-almost-all-lean",
+      "head_sha": "176f22c6642b662c2dcb361f58b94e8b96c57aca",
+      "bundle": "bundles/jquesnelle__deterministic-factoring-l12-almost-all-lean.tar.gz",
+      "bundle_bytes": 248135,
+      "lean_files": 291,
+      "sha256": "b8d97130e4717b9e2692534bb988cd66818c3d58488b5423c52479baf73fa80c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:39Z"
+    },
+    "MColbrook/viana-counterexample-lean": {
+      "full_name": "MColbrook/viana-counterexample-lean",
+      "head_sha": "17907c5ae8a4c7ab09db25ff6a046525621ba63c",
+      "bundle": "bundles/MColbrook__viana-counterexample-lean.tar.gz",
+      "bundle_bytes": 167029,
+      "lean_files": 79,
+      "sha256": "cc139ef370b52600d29f7656c306f4216637d0a5b796e30b011054590f5ad314",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:39Z"
+    },
+    "thriller1982/holroyd-talbot-mixed-3-4": {
+      "full_name": "thriller1982/holroyd-talbot-mixed-3-4",
+      "head_sha": "eae41670e2aca1dedeeac6a3454fb99fb4ac726c",
+      "bundle": "bundles/thriller1982__holroyd-talbot-mixed-3-4.tar.gz",
+      "bundle_bytes": 54906,
+      "lean_files": 23,
+      "sha256": "c4b1c622566e8711dc9fd039c40ad9a1b9dca3fc645dc4ab42aa2b91d5cb310a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:39Z"
+    },
+    "Govindest/gowers-long-fixed-width": {
+      "full_name": "Govindest/gowers-long-fixed-width",
+      "head_sha": "94ca0bebe2c7e09ec76bb504218283cfc4a7edc1",
+      "bundle": "bundles/Govindest__gowers-long-fixed-width.tar.gz",
+      "bundle_bytes": 60876,
+      "lean_files": 27,
+      "sha256": "75c6edc68a7c262bfffd31dde97a4f3e17d3a38eb26d4eb534f23913dd21d564",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:40Z"
+    },
+    "thriller1982/bipartite-cycle-saturation-disproof": {
+      "full_name": "thriller1982/bipartite-cycle-saturation-disproof",
+      "head_sha": "613249701832704ef0397a79bb2969efbd7af554",
+      "bundle": "bundles/thriller1982__bipartite-cycle-saturation-disproof.tar.gz",
+      "bundle_bytes": 14851,
+      "lean_files": 11,
+      "sha256": "fc4d9e3df5b653d7ed6e83b10bfffce85d151208817617584c023a91d1ef7b96",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:40Z"
+    },
+    "thriller1982/holroyd-talbot-depth4": {
+      "full_name": "thriller1982/holroyd-talbot-depth4",
+      "head_sha": "9b513a8d23046da41b277056e17c861414348c9e",
+      "bundle": "bundles/thriller1982__holroyd-talbot-depth4.tar.gz",
+      "bundle_bytes": 38848,
+      "lean_files": 19,
+      "sha256": "19fdd41701cc0b4cf4dff02d08beec2814f81fe90045525d66e6f0de83ae9417",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:40Z"
+    },
+    "lowrank/shallow-sobolev-lean": {
+      "full_name": "lowrank/shallow-sobolev-lean",
+      "head_sha": "a3726bda40f7b0407114376400976d8dc7743bf5",
+      "bundle": "bundles/lowrank__shallow-sobolev-lean.tar.gz",
+      "bundle_bytes": 323017,
+      "lean_files": 143,
+      "sha256": "6237d86a6e86f8ae3c6c7afa844e1df01a1aa7a22804b43d314a97d826ae978d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:40Z"
     }
   }
 }
