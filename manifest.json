@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-11T00:56:16Z",
+  "updated_at_utc": "2026-12-11T00:56:20Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -4647,13 +4647,13 @@
     },
     "stefanpenner/git-mq": {
       "full_name": "stefanpenner/git-mq",
-      "head_sha": "6491d20afd6d0ab288d408b5a0d335f0cf9f27f6",
+      "head_sha": "2bc59a28c3c3580c056f1441a2772fa89057faad",
       "bundle": "bundles/stefanpenner__git-mq.tar.gz",
-      "bundle_bytes": 5964,
+      "bundle_bytes": 6285,
       "lean_files": 1,
-      "sha256": "80280ea42b8704e747190f909aa5b22802d8619c2196da710b7a8a099caa9085",
+      "sha256": "44ba0550cf83eb5262018b289b72c3c4a955aa9ac6bb3f03c802f182baa06f40",
       "status": "updated",
-      "updated_at_utc": "2026-12-10T06:49:34Z"
+      "updated_at_utc": "2026-12-11T00:55:43Z"
     },
     "SamuelSchlesinger/shannon-1948-formalization": {
       "full_name": "SamuelSchlesinger/shannon-1948-formalization",
@@ -13353,6 +13353,146 @@
       "sha256": "9bdd0e6a6db511a793d639cce303c9e1321c73e998b41d67016a90130c2b3eb7",
       "status": "updated",
       "updated_at_utc": "2026-12-11T00:55:43Z"
+    },
+    "david44hello/paper_premet-strade-2006-grading-problem": {
+      "full_name": "david44hello/paper_premet-strade-2006-grading-problem",
+      "head_sha": "8e2a96a60eceb67097b38704edeebd9702b33181",
+      "bundle": "bundles/david44hello__paper_premet-strade-2006-grading-problem.tar.gz",
+      "bundle_bytes": 266018,
+      "lean_files": 29,
+      "sha256": "6d13cf31bc390ba3ec81c0019cf6fcc67d729fdb546cfb5a6c4f2f339cba128d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:43Z"
+    },
+    "william851119/affine-statistics-sharp-even-counts": {
+      "full_name": "william851119/affine-statistics-sharp-even-counts",
+      "head_sha": "8a16c70629b9fb161b1e96b628635778e0fe91d3",
+      "bundle": "bundles/william851119__affine-statistics-sharp-even-counts.tar.gz",
+      "bundle_bytes": 225559,
+      "lean_files": 113,
+      "sha256": "98c7644ada5d3e4047da02498f61784dfe44ed52039a580aa90c95aed9c0f5c9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:43Z"
+    },
+    "lykahb/math": {
+      "full_name": "lykahb/math",
+      "head_sha": "3d79a3b8cd05a3268bd1cf45f731d5ddfd3c9cdf",
+      "bundle": "bundles/lykahb__math.tar.gz",
+      "bundle_bytes": 225365,
+      "lean_files": 39,
+      "sha256": "c7186570ff4a948ecd12ef6ee885c494ce777a18f4a9f13a4cd2bc0dfc7c83b7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:44Z"
+    },
+    "richardsondx/lean-alberta-law": {
+      "full_name": "richardsondx/lean-alberta-law",
+      "head_sha": "ee4c35b2bcf7e6cf9535cdfd05c3e559ae0252af",
+      "bundle": "bundles/richardsondx__lean-alberta-law.tar.gz",
+      "bundle_bytes": 839818,
+      "lean_files": 30,
+      "sha256": "7f971d144f7261de6609e3baf00c9ec0b4924d06a0fe651a073ad91e271d44bb",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:44Z"
+    },
+    "mathdiscoveries/hadwiger-nelson-fractional": {
+      "full_name": "mathdiscoveries/hadwiger-nelson-fractional",
+      "head_sha": "ae1b3d7640d8fe25c4def13515579d9953340e00",
+      "bundle": "bundles/mathdiscoveries__hadwiger-nelson-fractional.tar.gz",
+      "bundle_bytes": 367669,
+      "lean_files": 31,
+      "sha256": "d3552e92e2f013f8e2a5c9246208c5e2409203fb84ca84eb4ecdc51eb2937a77",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:44Z"
+    },
+    "deancureton/TuringJump": {
+      "full_name": "deancureton/TuringJump",
+      "head_sha": "a36f5b3e04f88cc7febc1432ed698d73374dd4c8",
+      "bundle": "bundles/deancureton__TuringJump.tar.gz",
+      "bundle_bytes": 1322175,
+      "lean_files": 960,
+      "sha256": "04cb71854d9b47b46183b8e69c03c1b8b46c4e7a26044402b029e3ad2db7a838",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:44Z"
+    },
+    "david44hello/paper_projective-lichnerowicz-obata": {
+      "full_name": "david44hello/paper_projective-lichnerowicz-obata",
+      "head_sha": "62e6f467fd902ef96cdac1e03ac265b14a8aefce",
+      "bundle": "bundles/david44hello__paper_projective-lichnerowicz-obata.tar.gz",
+      "bundle_bytes": 93990,
+      "lean_files": 20,
+      "sha256": "861c1ab3df252d7372b1cb710344d22378f0488971c288169d1b9019aada1649",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:44Z"
+    },
+    "david44hello/paper_moreto-character-zeros": {
+      "full_name": "david44hello/paper_moreto-character-zeros",
+      "head_sha": "d27c0f1f372822b251fa19a06ce806b0be9fd3cf",
+      "bundle": "bundles/david44hello__paper_moreto-character-zeros.tar.gz",
+      "bundle_bytes": 308165,
+      "lean_files": 25,
+      "sha256": "74bad9c311fafea862c27580da93bf43bbd8ee4348e81ba395d0ad18bdb53875",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:44Z"
+    },
+    "david44hello/paper_boyle-handelman-spectral-conjecture": {
+      "full_name": "david44hello/paper_boyle-handelman-spectral-conjecture",
+      "head_sha": "97036fb14b6563c28705103128e98322acbae8d7",
+      "bundle": "bundles/david44hello__paper_boyle-handelman-spectral-conjecture.tar.gz",
+      "bundle_bytes": 327016,
+      "lean_files": 28,
+      "sha256": "3bf2d4dea977fbeec58f13f508831def56b265f543cd97f52530ff60d7a1fda7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:44Z"
+    },
+    "VanGogh7777/c153-lean": {
+      "full_name": "VanGogh7777/c153-lean",
+      "head_sha": "7526e538bd74c11aa4c991ec3e4daf1c625628f8",
+      "bundle": "bundles/VanGogh7777__c153-lean.tar.gz",
+      "bundle_bytes": 233662,
+      "lean_files": 154,
+      "sha256": "8956d781bec7ac40bd12979de7048d07055e7acf09fcc716bc2a92431c73f31c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:44Z"
+    },
+    "lukasliehr/Muskat-Corners": {
+      "full_name": "lukasliehr/Muskat-Corners",
+      "head_sha": "ab316d5b30c9e74686b7b79f643519455b3c13b1",
+      "bundle": "bundles/lukasliehr__Muskat-Corners.tar.gz",
+      "bundle_bytes": 670497,
+      "lean_files": 351,
+      "sha256": "36f67a2e011d7480724f15372fb2598968b8413da86801007d9117db24016a2c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:44Z"
+    },
+    "saasom/Erdos524": {
+      "full_name": "saasom/Erdos524",
+      "head_sha": "e8cc36f25e1e074690e341a2b01b7348cf9f2dcf",
+      "bundle": "bundles/saasom__Erdos524.tar.gz",
+      "bundle_bytes": 303316,
+      "lean_files": 120,
+      "sha256": "7aba6f3685bc88e3bf58c1ee2b78a6a10154e29558194ba6e7744f33975a744f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:44Z"
+    },
+    "mahdi-jfri/MetricTSPBelow3Over2": {
+      "full_name": "mahdi-jfri/MetricTSPBelow3Over2",
+      "head_sha": "46e728bc332b8c1226ac46e453ef138f6aeef9f8",
+      "bundle": "bundles/mahdi-jfri__MetricTSPBelow3Over2.tar.gz",
+      "bundle_bytes": 1001886,
+      "lean_files": 190,
+      "sha256": "e2cb2b63082266dbda58eba2db54ca1d2100ec5ad96d11c49abe65e2a758da87",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:44Z"
+    },
+    "CoolRmal/transitive-operators": {
+      "full_name": "CoolRmal/transitive-operators",
+      "head_sha": "26febf46b3c959a88b9100c82527cfddc3f694ee",
+      "bundle": "bundles/CoolRmal__transitive-operators.tar.gz",
+      "bundle_bytes": 879850,
+      "lean_files": 255,
+      "sha256": "a95ee9aa6d048f5697f39c30f4fa1fa3936dc7166048ff2dda9c92c8de40d3d4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:45Z"
     }
   }
 }
