@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-11T00:56:13Z",
+  "updated_at_utc": "2026-12-11T00:56:16Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -5667,13 +5667,13 @@
     },
     "mathlib-initiative/literature-links": {
       "full_name": "mathlib-initiative/literature-links",
-      "head_sha": "330833d6e53fcc9a67e69549fce9b9db908deaf6",
+      "head_sha": "2f14c30a59c48541df61eb878385b3942133a366",
       "bundle": "bundles/mathlib-initiative__literature-links.tar.gz",
-      "bundle_bytes": 26005,
+      "bundle_bytes": 26129,
       "lean_files": 6,
-      "sha256": "d1989cfe36577c278e39d618f26d63f203336861a42bb8bf968b5281e32ee079",
+      "sha256": "dedc5711202d5280028d2bd74549a7dce63d9bb53b0d1dd2e560f1340f083880",
       "status": "updated",
-      "updated_at_utc": "2026-12-09T18:36:51Z"
+      "updated_at_utc": "2026-12-11T00:55:43Z"
     },
     "bergmannjg/regex": {
       "full_name": "bergmannjg/regex",
@@ -6296,13 +6296,13 @@
     },
     "dg996/dvns-law": {
       "full_name": "dg996/dvns-law",
-      "head_sha": "14ce7ca3ed15100558aa08bd305fc2b5774129d6",
+      "head_sha": "5fec1e8de2da9004b7c9f15354a440f1f7b1cca6",
       "bundle": "bundles/dg996__dvns-law.tar.gz",
       "bundle_bytes": 58981,
       "lean_files": 13,
-      "sha256": "6ca53e78656403bd645930fb8f96330647c633b88200b92f7c9739366b56545c",
+      "sha256": "2ac9ac2f1527d70e89fd791417cfe4aeb8dedeecd2acfba62ab9d705c243085c",
       "status": "updated",
-      "updated_at_utc": "2026-12-10T12:43:59Z"
+      "updated_at_utc": "2026-12-11T00:55:43Z"
     },
     "SamuelSchlesinger/leanlings": {
       "full_name": "SamuelSchlesinger/leanlings",
@@ -11846,13 +11846,13 @@
     },
     "hexpm/hex_solver": {
       "full_name": "hexpm/hex_solver",
-      "head_sha": "9f38d4f5be2da0c7bccdd6413d22362fa884627c",
+      "head_sha": "ae3c0b1f6e669eb1eb9da4da1025051fdac04d8c",
       "bundle": "bundles/hexpm__hex_solver.tar.gz",
-      "bundle_bytes": 134074,
+      "bundle_bytes": 134085,
       "lean_files": 24,
-      "sha256": "3fefdaf47a78d1606bb36d04673b0d2da45f28d08d9010142d650c8a15c936b7",
+      "sha256": "c67c6c9c005da64d86596b3a61a3a5b05e1312962d1ace9f094b68b0c972af24",
       "status": "updated",
-      "updated_at_utc": "2026-12-10T18:42:05Z"
+      "updated_at_utc": "2026-12-11T00:55:43Z"
     },
     "facebookresearch/autoformbench": {
       "full_name": "facebookresearch/autoformbench",
@@ -13233,6 +13233,126 @@
       "sha256": "c9e422eab5322b6d58c9c8853f57054ef7c3359a958d883694c5a5915120403f",
       "status": "updated",
       "updated_at_utc": "2026-12-11T00:55:42Z"
+    },
+    "CoolRmal/mazya-refined-cauchy": {
+      "full_name": "CoolRmal/mazya-refined-cauchy",
+      "head_sha": "b40f1e88f33fcca0146248d7cd04623ce1abe9aa",
+      "bundle": "bundles/CoolRmal__mazya-refined-cauchy.tar.gz",
+      "bundle_bytes": 296219,
+      "lean_files": 21,
+      "sha256": "bb0a10ab3f3ffda7b10673eec3067dce39dc5f308c4353b3773d153b3d377f6d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:42Z"
+    },
+    "sneeker/continuance": {
+      "full_name": "sneeker/continuance",
+      "head_sha": "1f50120fb49fa95bb9177073ff19a96bc7d5a5c5",
+      "bundle": "bundles/sneeker__continuance.tar.gz",
+      "bundle_bytes": 62642,
+      "lean_files": 32,
+      "sha256": "4dc807d8ca46794769b01b27ad3d77d2a73f7e07d25cadd9e252c9b1486f23ba",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:42Z"
+    },
+    "jtraverso/cklot-two-cliques-hamilton-decompositions": {
+      "full_name": "jtraverso/cklot-two-cliques-hamilton-decompositions",
+      "head_sha": "9abc84c7fce098c398060c31f78fbce84df19392",
+      "bundle": "bundles/jtraverso__cklot-two-cliques-hamilton-decompositions.tar.gz",
+      "bundle_bytes": 677406,
+      "lean_files": 195,
+      "sha256": "aa8e451bea06fc46429637523073e93414995fc34e2f81434609a8beb16fb236",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:42Z"
+    },
+    "JosiahPark/balian-low-palomar": {
+      "full_name": "JosiahPark/balian-low-palomar",
+      "head_sha": "c89bc3c62cc67e590500236703ad9074b38275ea",
+      "bundle": "bundles/JosiahPark__balian-low-palomar.tar.gz",
+      "bundle_bytes": 395507,
+      "lean_files": 172,
+      "sha256": "ba5bb818a30caee0be59aeeceab226e9ab8cfbf26a54c47527858eb1c0be6166",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:42Z"
+    },
+    "IsaacRudich/SimpleStochasticGamesInP": {
+      "full_name": "IsaacRudich/SimpleStochasticGamesInP",
+      "head_sha": "6bfd816a9c2240a99eb47410552b26b89501ab2c",
+      "bundle": "bundles/IsaacRudich__SimpleStochasticGamesInP.tar.gz",
+      "bundle_bytes": 676109,
+      "lean_files": 444,
+      "sha256": "8e62e319bc00e36e4f4ff4be77cc5bd93e6bcd3ac39495b91bd7dd9dd863311f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:42Z"
+    },
+    "georgeturcasubb/twist-nonvanishing-q": {
+      "full_name": "georgeturcasubb/twist-nonvanishing-q",
+      "head_sha": "ea22edd9cf7b5d324345354362ceda15a6b09397",
+      "bundle": "bundles/georgeturcasubb__twist-nonvanishing-q.tar.gz",
+      "bundle_bytes": 136017,
+      "lean_files": 69,
+      "sha256": "829c8cfa0d5adb536addced0c94cc15295f0b3887ec84e5af2d7820d1971f342",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:42Z"
+    },
+    "VanGogh7777/c182-lean": {
+      "full_name": "VanGogh7777/c182-lean",
+      "head_sha": "3cde6176af05edb10a068bdacbc27bcc9955c6a5",
+      "bundle": "bundles/VanGogh7777__c182-lean.tar.gz",
+      "bundle_bytes": 329375,
+      "lean_files": 222,
+      "sha256": "ba6e7c95fabec54561d8438718a77e955c735830f3aae8371c215f7dfd691ca0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:42Z"
+    },
+    "QuanyuTang/he-tang-hyperbolic-density-Palomar": {
+      "full_name": "QuanyuTang/he-tang-hyperbolic-density-Palomar",
+      "head_sha": "cf7ed2e1f7cf3dbc65d0ebdcc3fdeb070e8b5404",
+      "bundle": "bundles/QuanyuTang__he-tang-hyperbolic-density-Palomar.tar.gz",
+      "bundle_bytes": 950370,
+      "lean_files": 127,
+      "sha256": "346965874a50317f2263995d83cc34d3e541f8ec053385eb848fbb255782a65f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:42Z"
+    },
+    "xliu2022/zero-s-uniform-density-lean": {
+      "full_name": "xliu2022/zero-s-uniform-density-lean",
+      "head_sha": "504a2a56a4e36ca4e6566b0703fb543660a32d93",
+      "bundle": "bundles/xliu2022__zero-s-uniform-density-lean.tar.gz",
+      "bundle_bytes": 695033,
+      "lean_files": 390,
+      "sha256": "fe26f2e8cb0718834bf574b7e36aaf95b3b85ab391995888c0608fc578b1d4b0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:43Z"
+    },
+    "Daste/hn-stable-rigidity-palomar": {
+      "full_name": "Daste/hn-stable-rigidity-palomar",
+      "head_sha": "05e3a7a904aef2b78033ebc0d60b29cd753f1cb4",
+      "bundle": "bundles/Daste__hn-stable-rigidity-palomar.tar.gz",
+      "bundle_bytes": 670564,
+      "lean_files": 176,
+      "sha256": "7a6453e5e0a46f36bf3b03ca12a9a4bbf8d04f0bbba928d818252c1f649b68ca",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:43Z"
+    },
+    "max-otc/crx-erdos-655": {
+      "full_name": "max-otc/crx-erdos-655",
+      "head_sha": "4f52d83dc1c01e1b979daee6dd5531972bfaea51",
+      "bundle": "bundles/max-otc__crx-erdos-655.tar.gz",
+      "bundle_bytes": 331408,
+      "lean_files": 55,
+      "sha256": "f29b7db153e757be8362d77a352c60d3e23f732c4122f5143cf08136c5210f76",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:43Z"
+    },
+    "ChironTheCentaur/rh-lab-robin-lagarias": {
+      "full_name": "ChironTheCentaur/rh-lab-robin-lagarias",
+      "head_sha": "1881f459eb0c113a45835a34c837b74361fd0b35",
+      "bundle": "bundles/ChironTheCentaur__rh-lab-robin-lagarias.tar.gz",
+      "bundle_bytes": 839795,
+      "lean_files": 264,
+      "sha256": "9bdd0e6a6db511a793d639cce303c9e1321c73e998b41d67016a90130c2b3eb7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:43Z"
     }
   }
 }
