@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-11T00:55:53Z",
+  "updated_at_utc": "2026-12-11T00:55:58Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -12493,6 +12493,156 @@
       "sha256": "b195898558dd0c96e06457c82bc2ca324eea8158dbfea8c3a41c5154bb13263a",
       "status": "updated",
       "updated_at_utc": "2026-12-11T00:55:37Z"
+    },
+    "axiom-archivist/sidon-a394031": {
+      "full_name": "axiom-archivist/sidon-a394031",
+      "head_sha": "97a2ce34611f7177ca19861ee8d165759ea84054",
+      "bundle": "bundles/axiom-archivist__sidon-a394031.tar.gz",
+      "bundle_bytes": 60495,
+      "lean_files": 5,
+      "sha256": "6cdc93beaccf1d535a2a914fa8737525b19415e06c56d7b9f687ae5e69a1e6ba",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:37Z"
+    },
+    "DICTOR-Master/goldberg-revisited-lean": {
+      "full_name": "DICTOR-Master/goldberg-revisited-lean",
+      "head_sha": "75780376b39a6bce343736c784139cad75a3cfc6",
+      "bundle": "bundles/DICTOR-Master__goldberg-revisited-lean.tar.gz",
+      "bundle_bytes": 74429,
+      "lean_files": 24,
+      "sha256": "4cc54d930ac90606fd1f4ad467da143b4148ffaf6700ed85081722bf85c0c955",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:37Z"
+    },
+    "imperialsailren-netizen/erdos-161-lean": {
+      "full_name": "imperialsailren-netizen/erdos-161-lean",
+      "head_sha": "d6e445e1d8854e0f032d0a4bf400e85c72184d49",
+      "bundle": "bundles/imperialsailren-netizen__erdos-161-lean.tar.gz",
+      "bundle_bytes": 115064,
+      "lean_files": 10,
+      "sha256": "b0e6caa40a168bca490052386759d02fc2bb71826619e754118d3a7780c44385",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:37Z"
+    },
+    "Govindest/lti-spectral-gap": {
+      "full_name": "Govindest/lti-spectral-gap",
+      "head_sha": "01ca7ea1c86b164fff50853059b97c45e5d39f28",
+      "bundle": "bundles/Govindest__lti-spectral-gap.tar.gz",
+      "bundle_bytes": 8433,
+      "lean_files": 7,
+      "sha256": "cb44d2327facd73c0afdaf34c19b33429ffead00b6d5e3bd74a2be9b5e76cdad",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:37Z"
+    },
+    "CoolRmal/two-contracting-maps": {
+      "full_name": "CoolRmal/two-contracting-maps",
+      "head_sha": "54474816e191140902806af6638b5791d088d5c4",
+      "bundle": "bundles/CoolRmal__two-contracting-maps.tar.gz",
+      "bundle_bytes": 15423,
+      "lean_files": 11,
+      "sha256": "cd9efd45f503fa9f0361e44e00a9b90936ab4d33849fa0a7f139623fcbd0b169",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:37Z"
+    },
+    "truth-mines/krzyz-uniform-bound": {
+      "full_name": "truth-mines/krzyz-uniform-bound",
+      "head_sha": "dc36436d553c78cc494a7c00eac7384a62fc6f41",
+      "bundle": "bundles/truth-mines__krzyz-uniform-bound.tar.gz",
+      "bundle_bytes": 102153,
+      "lean_files": 14,
+      "sha256": "2c427019a99a16f3d98d4be40e0423db3120434ca9184fe357aba3b2ba5deccd",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:37Z"
+    },
+    "syz51/split-dual-sonin-polya-heun-palomar": {
+      "full_name": "syz51/split-dual-sonin-polya-heun-palomar",
+      "head_sha": "e6cb959795c7ecd35a40f45c5a7cda91eff2f585",
+      "bundle": "bundles/syz51__split-dual-sonin-polya-heun-palomar.tar.gz",
+      "bundle_bytes": 105526,
+      "lean_files": 13,
+      "sha256": "a21f236020142b4a7cd06f4ba9c79f12fffa773c7cfff67474aeeb0f642c660e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:37Z"
+    },
+    "Govindest/erdos-340-cubic-bound": {
+      "full_name": "Govindest/erdos-340-cubic-bound",
+      "head_sha": "d90a27f1bc89eb4b8e4ccda5d15f13d8fd25b5c9",
+      "bundle": "bundles/Govindest__erdos-340-cubic-bound.tar.gz",
+      "bundle_bytes": 17487,
+      "lean_files": 6,
+      "sha256": "bf8a5d5652d34d5461dcfca7289f1854fc4388f33e4f79377a341315d5ac8c55",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:37Z"
+    },
+    "0thernes/erdos-142-ten-frontiers": {
+      "full_name": "0thernes/erdos-142-ten-frontiers",
+      "head_sha": "fd362e1918914be1970697d14cc3e1e63a9bd7ea",
+      "bundle": "bundles/0thernes__erdos-142-ten-frontiers.tar.gz",
+      "bundle_bytes": 100770,
+      "lean_files": 24,
+      "sha256": "502ac453b0d04d66007af9cddff60233a296a5947cfdc9879911ec373fe7f256",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:38Z"
+    },
+    "gdahia/HypergraphRemovalLemma": {
+      "full_name": "gdahia/HypergraphRemovalLemma",
+      "head_sha": "5c86d4a2784fb7905f72b1116f134a85814fd945",
+      "bundle": "bundles/gdahia__HypergraphRemovalLemma.tar.gz",
+      "bundle_bytes": 66102,
+      "lean_files": 25,
+      "sha256": "badc74419c1710fc1908c1c218bc19a8c0a1e99bbc82559d0c5aad54f7b8684f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:38Z"
+    },
+    "Sun16z/erdos789": {
+      "full_name": "Sun16z/erdos789",
+      "head_sha": "2d09c6587878a4595618c8ceb3a4b12f55c0850c",
+      "bundle": "bundles/Sun16z__erdos789.tar.gz",
+      "bundle_bytes": 62804,
+      "lean_files": 9,
+      "sha256": "d10b38f564632f83aec0f9967963beafbfeef5476c4629401ebed84c3abc3ec8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:38Z"
+    },
+    "max-otc/crx-erdos-935": {
+      "full_name": "max-otc/crx-erdos-935",
+      "head_sha": "021f2798f1d2c726b834cb7512859da845a538d8",
+      "bundle": "bundles/max-otc__crx-erdos-935.tar.gz",
+      "bundle_bytes": 23655,
+      "lean_files": 10,
+      "sha256": "764a9e14d041063cd249714fb03d28784a2251ea51fe17c5e7c91773ff81d7be",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:38Z"
+    },
+    "max-otc/crx-erdos-367": {
+      "full_name": "max-otc/crx-erdos-367",
+      "head_sha": "1aeb0139c72b8abd1a6afd688c16d81bae8033fa",
+      "bundle": "bundles/max-otc__crx-erdos-367.tar.gz",
+      "bundle_bytes": 26575,
+      "lean_files": 11,
+      "sha256": "c7f77793108c8681fdf21a9f6c427391919216402b8a9f9442aa2c90c0358c85",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:38Z"
+    },
+    "kylevpratt/perfect-powers-with-small-exponents-from-products-of-terms-in-progression": {
+      "full_name": "kylevpratt/perfect-powers-with-small-exponents-from-products-of-terms-in-progression",
+      "head_sha": "cd8b6c49a2d9966b8ed9aaa732160a53385a0f46",
+      "bundle": "bundles/kylevpratt__perfect-powers-with-small-exponents-from-products-of-terms-in-progression.tar.gz",
+      "bundle_bytes": 108930,
+      "lean_files": 111,
+      "sha256": "79b7350b63b9d765589046cb727425ec32037f66e189ff5e95d2870629e891c2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:38Z"
+    },
+    "igor-kortchemski/random-stable-looptrees": {
+      "full_name": "igor-kortchemski/random-stable-looptrees",
+      "head_sha": "2a463e3e244c8fd31676d6b6dbb7047bdf497ab2",
+      "bundle": "bundles/igor-kortchemski__random-stable-looptrees.tar.gz",
+      "bundle_bytes": 114239,
+      "lean_files": 38,
+      "sha256": "54dce63a314e1c24e06217ec83f98de040e12125a506c82ce6d6af8c784681e7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:38Z"
     }
   }
 }
