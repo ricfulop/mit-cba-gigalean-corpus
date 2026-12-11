@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-10T18:45:07Z",
+  "updated_at_utc": "2026-12-11T00:55:34Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -11893,6 +11893,156 @@
       "sha256": "1bea75f79307defa276dc7f52204e6921b2140e1e54afd688744cfa2e34256f3",
       "status": "updated",
       "updated_at_utc": "2026-12-10T18:42:59Z"
+    },
+    "shaivsaga/erdos-886-rosenfeld-lean": {
+      "full_name": "shaivsaga/erdos-886-rosenfeld-lean",
+      "head_sha": "0d6be704ab8493f9ff089f296eec553660822d3b",
+      "bundle": "bundles/shaivsaga__erdos-886-rosenfeld-lean.tar.gz",
+      "bundle_bytes": 11712,
+      "lean_files": 2,
+      "sha256": "7150190060cec900f4b9d07141efedf2e4772e9343ea2992add3111e177db8dc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:34Z"
+    },
+    "markprizmic1-source/erdos977-abc-lean": {
+      "full_name": "markprizmic1-source/erdos977-abc-lean",
+      "head_sha": "9b3cec0a4aa6a2de9c5f3eede06dbf68764b9697",
+      "bundle": "bundles/markprizmic1-source__erdos977-abc-lean.tar.gz",
+      "bundle_bytes": 7201,
+      "lean_files": 4,
+      "sha256": "55e175312baaba5164333debe2ac7029a1e3051d5e652c2d641b6712f1795a53",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:34Z"
+    },
+    "znhjsnb/palomar-erdos-806": {
+      "full_name": "znhjsnb/palomar-erdos-806",
+      "head_sha": "7972a6ac5b227d364818ef46cf52bbebcbd9d67d",
+      "bundle": "bundles/znhjsnb__palomar-erdos-806.tar.gz",
+      "bundle_bytes": 8718,
+      "lean_files": 2,
+      "sha256": "5bbc5eaee1186917f30b091128b664ae46e9e55ef13c9a0e6cc48477620704c2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:34Z"
+    },
+    "13point5/slean-law": {
+      "full_name": "13point5/slean-law",
+      "head_sha": "8fdd539fddc2218446e9efabc696b5c459a521d7",
+      "bundle": "bundles/13point5__slean-law.tar.gz",
+      "bundle_bytes": 2798,
+      "lean_files": 1,
+      "sha256": "777f3d80b8aa603ac148b1e432cf6b80e3d77c47d5b00621690243cc6d32b558",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:34Z"
+    },
+    "raidwaleed/wowii-310": {
+      "full_name": "raidwaleed/wowii-310",
+      "head_sha": "c7139e77116f884c34c1fa80366c558680caf962",
+      "bundle": "bundles/raidwaleed__wowii-310.tar.gz",
+      "bundle_bytes": 12163,
+      "lean_files": 2,
+      "sha256": "36361d2366b31e395b56eed2ebe9e6cd4a89576c1de50799fc7ff103e72c7695",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:34Z"
+    },
+    "axiom-archivist/msy-integrality-lean4": {
+      "full_name": "axiom-archivist/msy-integrality-lean4",
+      "head_sha": "be39e6fde5ce8034ac97feb22908eba7cff79baf",
+      "bundle": "bundles/axiom-archivist__msy-integrality-lean4.tar.gz",
+      "bundle_bytes": 7792,
+      "lean_files": 3,
+      "sha256": "a76abcbb82da61695eaa1737bd41e309238673b890213d8b441e15934496befe",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:34Z"
+    },
+    "znhjsnb/equational-677-not-255": {
+      "full_name": "znhjsnb/equational-677-not-255",
+      "head_sha": "14cdd9f621bfb2189cc536073bc8ca735379c34d",
+      "bundle": "bundles/znhjsnb__equational-677-not-255.tar.gz",
+      "bundle_bytes": 10137,
+      "lean_files": 2,
+      "sha256": "23e966819e7461022497ec227029910926b898cda247d291d308b43df9755b1a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:34Z"
+    },
+    "shaivsaga/oeis-a363102-lean": {
+      "full_name": "shaivsaga/oeis-a363102-lean",
+      "head_sha": "8efaf933c844768d805580f4d8fe6c92b151701a",
+      "bundle": "bundles/shaivsaga__oeis-a363102-lean.tar.gz",
+      "bundle_bytes": 12515,
+      "lean_files": 2,
+      "sha256": "c5c5ea7ff0f8927e503cd6279244eb6798b103a446d06f733252119c28c47077",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:34Z"
+    },
+    "yingchen066/erdos-740-lean": {
+      "full_name": "yingchen066/erdos-740-lean",
+      "head_sha": "843503a0d9eb86bb1b83af284923c784a47f56bf",
+      "bundle": "bundles/yingchen066__erdos-740-lean.tar.gz",
+      "bundle_bytes": 13455,
+      "lean_files": 5,
+      "sha256": "943e1e43ad3056545e23d8e4186ae842175b18bed4f263402c0ab6abebe9d38e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:34Z"
+    },
+    "acikgozibrahim032-hub/erdos264-lean4-proof": {
+      "full_name": "acikgozibrahim032-hub/erdos264-lean4-proof",
+      "head_sha": "7aee2002590779db2b858ee7efba0874c261f0c3",
+      "bundle": "bundles/acikgozibrahim032-hub__erdos264-lean4-proof.tar.gz",
+      "bundle_bytes": 11592,
+      "lean_files": 4,
+      "sha256": "4de01e1064e458d37b8a48a32869f5227a15467121a65baef95458063064eda4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:34Z"
+    },
+    "egeoztass/erdos-461-lean": {
+      "full_name": "egeoztass/erdos-461-lean",
+      "head_sha": "6e7a8503070237de34ff61a402fa00a23db9f837",
+      "bundle": "bundles/egeoztass__erdos-461-lean.tar.gz",
+      "bundle_bytes": 16417,
+      "lean_files": 2,
+      "sha256": "fb15f6c0e6db2c6840a44cb222f6726c6dcc93d5dcf8702e148317f8c1d45ef5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:34Z"
+    },
+    "0xAttrition/banks-group-manipulation": {
+      "full_name": "0xAttrition/banks-group-manipulation",
+      "head_sha": "5bc0ffb8f56e4802ea7e6bd783ed20e37e8ab04b",
+      "bundle": "bundles/0xAttrition__banks-group-manipulation.tar.gz",
+      "bundle_bytes": 18169,
+      "lean_files": 2,
+      "sha256": "65c599d7d4259f1c3bf91abeaed2a41bfb71cdf7589e283c1d4564f22c6976b7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:34Z"
+    },
+    "joelcanary/b37s2378-c5-spaceship-lean": {
+      "full_name": "joelcanary/b37s2378-c5-spaceship-lean",
+      "head_sha": "91aa5cf4380cc0ec06a1420d31005a7a4feb4b1e",
+      "bundle": "bundles/joelcanary__b37s2378-c5-spaceship-lean.tar.gz",
+      "bundle_bytes": 15988,
+      "lean_files": 7,
+      "sha256": "b2a18ff745d0b9e0458f28cdf9488aab9896e47baa3ecabda6fe47757c12c0e4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:34Z"
+    },
+    "markprizmic1-source/erdos373-abc-lean": {
+      "full_name": "markprizmic1-source/erdos373-abc-lean",
+      "head_sha": "7645045cff72e79a51639cb6081b43ac8bf2e939",
+      "bundle": "bundles/markprizmic1-source__erdos373-abc-lean.tar.gz",
+      "bundle_bytes": 17749,
+      "lean_files": 7,
+      "sha256": "0f45481f410b0e69f0fa4d1cff484f90c513ee1005de06c8ce2aacfc430a75da",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:34Z"
+    },
+    "Inaccessible-Aleph/erdos-21-proofs": {
+      "full_name": "Inaccessible-Aleph/erdos-21-proofs",
+      "head_sha": "95ad0dcf8177734c316d95d84737d7d24464678e",
+      "bundle": "bundles/Inaccessible-Aleph__erdos-21-proofs.tar.gz",
+      "bundle_bytes": 13158,
+      "lean_files": 4,
+      "sha256": "c8e1563c60f06f8e020cc5129fb6171517b6eb269e673d8293bd29e71adf2d92",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:34Z"
     }
   }
 }
