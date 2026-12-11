@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-11T00:56:23Z",
+  "updated_at_utc": "2026-12-11T00:56:27Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -3257,13 +3257,13 @@
     },
     "aeyakovenko/lean-svm": {
       "full_name": "aeyakovenko/lean-svm",
-      "head_sha": "0a4ed4d6cadd6152663a6fed441214e83908bf89",
+      "head_sha": "2d2d36277b67a4034da9e7b2458cb406206fc1a9",
       "bundle": "bundles/aeyakovenko__lean-svm.tar.gz",
-      "bundle_bytes": 1794523,
-      "lean_files": 147,
-      "sha256": "cc3f52fef235596cd9ffc6b45412ce0b16551c485b1be64ebb517588ca333f77",
+      "bundle_bytes": 1855723,
+      "lean_files": 149,
+      "sha256": "efa7fe1cc15e43c3a52f195d66d1a971f29daaf77039d2aa753a144e9cded0bb",
       "status": "updated",
-      "updated_at_utc": "2026-12-10T18:42:06Z"
+      "updated_at_utc": "2026-12-11T00:55:48Z"
     },
     "mo271/FormalBook": {
       "full_name": "mo271/FormalBook",
@@ -9036,13 +9036,13 @@
     },
     "kitproj/go2lean": {
       "full_name": "kitproj/go2lean",
-      "head_sha": "1bb8670745fd1d2d4ba521b7de18f37013d2d6aa",
+      "head_sha": "afa5e7f3970f5cd34d626a657a3e9ff543b8ab5f",
       "bundle": "bundles/kitproj__go2lean.tar.gz",
-      "bundle_bytes": 361685,
-      "lean_files": 202,
-      "sha256": "0a6c883b92326cc39294c5457430da20b42273bfbe39de8b26e3858642cca983",
+      "bundle_bytes": 376397,
+      "lean_files": 206,
+      "sha256": "b4ec7585a81d239550b6f626d474a74ce5b9859bf1863d28b4399e27b938afe1",
       "status": "updated",
-      "updated_at_utc": "2026-12-10T18:42:05Z"
+      "updated_at_utc": "2026-12-11T00:55:48Z"
     },
     "z-tech/z-lean": {
       "full_name": "z-tech/z-lean",
@@ -9356,13 +9356,13 @@
     },
     "atuzlak/kicad-splitplane": {
       "full_name": "atuzlak/kicad-splitplane",
-      "head_sha": "608f090df14f33eb13fc1c81c2c1713e05ee5334",
+      "head_sha": "5631b887f7bd93dc853367c26722b9aaea9ff0d3",
       "bundle": "bundles/atuzlak__kicad-splitplane.tar.gz",
-      "bundle_bytes": 106884,
+      "bundle_bytes": 107441,
       "lean_files": 19,
-      "sha256": "45b20fb7e4334e29e9d1d0fe7d43a5c57c344c6e42b25ee0d05f2255ef733e39",
+      "sha256": "4542edc2789e1e76507b805e88f079da1c8ddf9feae5f8a589da371512cbcc56",
       "status": "updated",
-      "updated_at_utc": "2026-12-10T06:49:38Z"
+      "updated_at_utc": "2026-12-11T00:55:46Z"
     },
     "Arthur742Ramos/Metatheory": {
       "full_name": "Arthur742Ramos/Metatheory",
@@ -13623,6 +13623,126 @@
       "sha256": "aa8fa6276c17a7fc6b338f1a1ec31ab2befd23c4862a410db3bdfdb617efafba",
       "status": "updated",
       "updated_at_utc": "2026-12-11T00:55:46Z"
+    },
+    "VanGogh7777/c126-lean": {
+      "full_name": "VanGogh7777/c126-lean",
+      "head_sha": "ad0df6244da85a3f3d16f2bf880756cddea0b66d",
+      "bundle": "bundles/VanGogh7777__c126-lean.tar.gz",
+      "bundle_bytes": 683558,
+      "lean_files": 330,
+      "sha256": "f0f47e585a97d0acce9aab09ece7264f7a813c486423a5308075d2bbaccba23c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:47Z"
+    },
+    "ChironTheCentaur/rh-lab-rh-criteria": {
+      "full_name": "ChironTheCentaur/rh-lab-rh-criteria",
+      "head_sha": "37fb82b9d0efddf855fe444f36efd77cfca9e76f",
+      "bundle": "bundles/ChironTheCentaur__rh-lab-rh-criteria.tar.gz",
+      "bundle_bytes": 1517575,
+      "lean_files": 355,
+      "sha256": "ae961701da72f98a5712599ef93c2abb84d1e4c3e0c2a2a0ea1ce3b91ceef3f5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:47Z"
+    },
+    "david44hello/paper_kolountzakis-lev-level-zero-tilings": {
+      "full_name": "david44hello/paper_kolountzakis-lev-level-zero-tilings",
+      "head_sha": "fbd0605d1c805bb18a0a3555262ac294545a8e8e",
+      "bundle": "bundles/david44hello__paper_kolountzakis-lev-level-zero-tilings.tar.gz",
+      "bundle_bytes": 363048,
+      "lean_files": 30,
+      "sha256": "d16dfede3b32d2d060b9dbf8d2527b872b72e8bbdc44ef285ce2442de241951f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:47Z"
+    },
+    "david44hello/paper_lopez-2002-2025-cmc-graph-thresholds": {
+      "full_name": "david44hello/paper_lopez-2002-2025-cmc-graph-thresholds",
+      "head_sha": "9fa7ddc4f7d663fbe0a66639506a90cca8c4643c",
+      "bundle": "bundles/david44hello__paper_lopez-2002-2025-cmc-graph-thresholds.tar.gz",
+      "bundle_bytes": 98464,
+      "lean_files": 19,
+      "sha256": "45839bdb8c1eaea0e8eda0c57630eaf73ae3334939752eaa0e9afe76880c14b8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:47Z"
+    },
+    "0xAttrition/five-way-disjoint-tournament": {
+      "full_name": "0xAttrition/five-way-disjoint-tournament",
+      "head_sha": "596efae2b6717a0e659e9499fba1e25171923e21",
+      "bundle": "bundles/0xAttrition__five-way-disjoint-tournament.tar.gz",
+      "bundle_bytes": 60602,
+      "lean_files": 10,
+      "sha256": "ba2cc0da543e907b6eff0b807556b32ac6f489554f8b9a7a089ea923c376820b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:47Z"
+    },
+    "VanGogh7777/c186-lean": {
+      "full_name": "VanGogh7777/c186-lean",
+      "head_sha": "d564db14532b13aababfca0d117764e4595ede06",
+      "bundle": "bundles/VanGogh7777__c186-lean.tar.gz",
+      "bundle_bytes": 694434,
+      "lean_files": 401,
+      "sha256": "5cabc2ea75ab123e48554d399be13ecfe468a25ed2a442b1d4be2a7154e2f6e2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:47Z"
+    },
+    "benblackthorn/formalizations": {
+      "full_name": "benblackthorn/formalizations",
+      "head_sha": "2b65ec37034d704c99a80e1992bdfea35cb6968d",
+      "bundle": "bundles/benblackthorn__formalizations.tar.gz",
+      "bundle_bytes": 1736613,
+      "lean_files": 650,
+      "sha256": "681bdd358a6d635b7f01098ebbf6bc1ee5629d44d2bd132e1fe3b82f64ac17bf",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:47Z"
+    },
+    "david44hello/paper_mps-horseshoe-conjecture": {
+      "full_name": "david44hello/paper_mps-horseshoe-conjecture",
+      "head_sha": "908b0aad3e8ca13d48719d884ec3e64d01e2ddc3",
+      "bundle": "bundles/david44hello__paper_mps-horseshoe-conjecture.tar.gz",
+      "bundle_bytes": 447908,
+      "lean_files": 32,
+      "sha256": "7ffecd629cc1f017f61875c9208d7afa45a7e5144b9ad24ceeb0f8907966586c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:47Z"
+    },
+    "david44hello/paper_ding-clutter-common-apex-lehman": {
+      "full_name": "david44hello/paper_ding-clutter-common-apex-lehman",
+      "head_sha": "4070d0836732b1004a57c082e599518db1788187",
+      "bundle": "bundles/david44hello__paper_ding-clutter-common-apex-lehman.tar.gz",
+      "bundle_bytes": 350812,
+      "lean_files": 21,
+      "sha256": "d173aa29562534075cfb67ec4a3121b6d2da2906391b787d7007a0523623a67f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:47Z"
+    },
+    "0xAttrition/four-way-disjoint-tournament": {
+      "full_name": "0xAttrition/four-way-disjoint-tournament",
+      "head_sha": "bc75244e82d75d442d82221a9be86812c0b823b7",
+      "bundle": "bundles/0xAttrition__four-way-disjoint-tournament.tar.gz",
+      "bundle_bytes": 46584,
+      "lean_files": 9,
+      "sha256": "09e7b49c1413ecb2c83f42b99c45fbe8af4a8aa946f8befb066017faeaa98332",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:47Z"
+    },
+    "xunmenghuanyujian/mo407222-palomar": {
+      "full_name": "xunmenghuanyujian/mo407222-palomar",
+      "head_sha": "9c1dbe9600f1d0c2573d13cbfa26a9d121751e16",
+      "bundle": "bundles/xunmenghuanyujian__mo407222-palomar.tar.gz",
+      "bundle_bytes": 244193,
+      "lean_files": 5,
+      "sha256": "a2e4dfec61f7eb0b93fbfe8d6b7b0cb4d13d2c4d5c1081f83afcdce8c269c654",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:48Z"
+    },
+    "MrMineev/erdos725": {
+      "full_name": "MrMineev/erdos725",
+      "head_sha": "0f1d00c1d0d34ea2a5dfd5a6c66296522272620c",
+      "bundle": "bundles/MrMineev__erdos725.tar.gz",
+      "bundle_bytes": 653870,
+      "lean_files": 300,
+      "sha256": "c1de3b27908200a0a89e69f8ef93acc8dc1b9586f30c60890a0dbfff8fb992ed",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:48Z"
     }
   }
 }
