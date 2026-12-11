@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-11T00:56:06Z",
+  "updated_at_utc": "2026-12-11T00:56:09Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -11836,13 +11836,13 @@
     },
     "posix4e/growing-verified-systems": {
       "full_name": "posix4e/growing-verified-systems",
-      "head_sha": "3d6c8ff09c308f8df6e57c25a28cac843994ddc3",
+      "head_sha": "6a1c8008cdfb9fc2dd309dd45da206656ec86fc2",
       "bundle": "bundles/posix4e__growing-verified-systems.tar.gz",
-      "bundle_bytes": 37112,
+      "bundle_bytes": 37533,
       "lean_files": 27,
-      "sha256": "a9d9f63e8a2b9b00364ec065ebf8a7fd4ef758ef29f42d387fe7b6dde1d0b8a5",
+      "sha256": "57debfb1f01bad6842f0cb77f9e53e8de3715da649860ec377fa40541ef1d3f4",
       "status": "updated",
-      "updated_at_utc": "2026-12-10T18:42:04Z"
+      "updated_at_utc": "2026-12-11T00:55:41Z"
     },
     "hexpm/hex_solver": {
       "full_name": "hexpm/hex_solver",
@@ -12943,6 +12943,146 @@
       "sha256": "6237d86a6e86f8ae3c6c7afa844e1df01a1aa7a22804b43d314a97d826ae978d",
       "status": "updated",
       "updated_at_utc": "2026-12-11T00:55:40Z"
+    },
+    "thriller1982/holroyd-talbot-depth5": {
+      "full_name": "thriller1982/holroyd-talbot-depth5",
+      "head_sha": "192977ce406864b5ab06cf4e98f93f2616d94b22",
+      "bundle": "bundles/thriller1982__holroyd-talbot-depth5.tar.gz",
+      "bundle_bytes": 66669,
+      "lean_files": 35,
+      "sha256": "a5f35d4af65d86d4870bc5f5da0e1ca335d9352715837ef1b3c02d0349e14cc9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:40Z"
+    },
+    "pietrobogani/solved-conjectures": {
+      "full_name": "pietrobogani/solved-conjectures",
+      "head_sha": "f7626d6cd4d7c1552c12bfcd50405a6ca398127f",
+      "bundle": "bundles/pietrobogani__solved-conjectures.tar.gz",
+      "bundle_bytes": 27145,
+      "lean_files": 9,
+      "sha256": "08704d29bb4cc5d8a0920df8dd4427a578903f538887cebd20de98c9d6191427",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:40Z"
+    },
+    "sascha2718/nonAnalyticDrop-lean": {
+      "full_name": "sascha2718/nonAnalyticDrop-lean",
+      "head_sha": "3738e7eee10b6d9053c0cf6f3c0223b7767854af",
+      "bundle": "bundles/sascha2718__nonAnalyticDrop-lean.tar.gz",
+      "bundle_bytes": 152617,
+      "lean_files": 80,
+      "sha256": "333b69973510e860f7b8e6ccd71127d25193aa678197916fac9d12d19a3293ca",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:40Z"
+    },
+    "thriller1982/holroyd-talbot-general-spiders": {
+      "full_name": "thriller1982/holroyd-talbot-general-spiders",
+      "head_sha": "12322c2744a25d6d605851f31ab85a57cd274352",
+      "bundle": "bundles/thriller1982__holroyd-talbot-general-spiders.tar.gz",
+      "bundle_bytes": 103685,
+      "lean_files": 35,
+      "sha256": "4d103f572f1de38414d30c7e3c1e71354fbfd28c18c028b75927bd8bc9eaabd1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:40Z"
+    },
+    "sneeker/checkmate": {
+      "full_name": "sneeker/checkmate",
+      "head_sha": "6ac04ca88035f28d42f8fb5da3b84ddda369531b",
+      "bundle": "bundles/sneeker__checkmate.tar.gz",
+      "bundle_bytes": 22562,
+      "lean_files": 14,
+      "sha256": "d7e58bc253ff49c2a8d55bc64c432c8ccd58ad5a3eff1e603e57a143e6bc00eb",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:40Z"
+    },
+    "mathdiscoveries/lovasz-vt-hamiltonian": {
+      "full_name": "mathdiscoveries/lovasz-vt-hamiltonian",
+      "head_sha": "3ca51236f7ebe8ace52abc295b3e5e8a6ec233d3",
+      "bundle": "bundles/mathdiscoveries__lovasz-vt-hamiltonian.tar.gz",
+      "bundle_bytes": 214919,
+      "lean_files": 13,
+      "sha256": "429a71a52a0fcdb7a755a421b8d6cedf3d3ed14e940f94d1a251d60799bf19ff",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:40Z"
+    },
+    "jtraverso/mattheus-verstraete-r4t": {
+      "full_name": "jtraverso/mattheus-verstraete-r4t",
+      "head_sha": "c3fb365fc37dd24b844dc483d4993eae2df3c18b",
+      "bundle": "bundles/jtraverso__mattheus-verstraete-r4t.tar.gz",
+      "bundle_bytes": 41266,
+      "lean_files": 17,
+      "sha256": "636c385eff8ff30097ffc14e9a7a201b4816199da9f7594a1caae3d1c6cd6e27",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:40Z"
+    },
+    "yuhaolei-ctrl/sharp-singularity-lean": {
+      "full_name": "yuhaolei-ctrl/sharp-singularity-lean",
+      "head_sha": "ce34517371cbde3c8ed9909e9590f1961c5f67eb",
+      "bundle": "bundles/yuhaolei-ctrl__sharp-singularity-lean.tar.gz",
+      "bundle_bytes": 260577,
+      "lean_files": 76,
+      "sha256": "e219495c966fb790291e406a716c79ab06d1f1c1356f91a66e2a4b9200b1f983",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:40Z"
+    },
+    "0xAttrition/triple-disjoint-tournament": {
+      "full_name": "0xAttrition/triple-disjoint-tournament",
+      "head_sha": "198ecba44b9f80cacdaa14948b093655656148a3",
+      "bundle": "bundles/0xAttrition__triple-disjoint-tournament.tar.gz",
+      "bundle_bytes": 29714,
+      "lean_files": 8,
+      "sha256": "588a0141f1b95607ab6fe7c8177018a348d8ceb75f102e17ff39eb13fd8dc00c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:40Z"
+    },
+    "ryzfsu/binary-prime-sums-modulo-variable-powers": {
+      "full_name": "ryzfsu/binary-prime-sums-modulo-variable-powers",
+      "head_sha": "64c25c8d1a39f64801b322c717c4076eb1a683a5",
+      "bundle": "bundles/ryzfsu__binary-prime-sums-modulo-variable-powers.tar.gz",
+      "bundle_bytes": 123850,
+      "lean_files": 97,
+      "sha256": "012cfc631742e3a69f53a90c30dfdfadb6c076935c281fe34adffb60c56605c8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:40Z"
+    },
+    "thriller1982/holroyd-talbot-uniform-spiders": {
+      "full_name": "thriller1982/holroyd-talbot-uniform-spiders",
+      "head_sha": "9ad018bb67395cde0574006b5a4af37aba506cca",
+      "bundle": "bundles/thriller1982__holroyd-talbot-uniform-spiders.tar.gz",
+      "bundle_bytes": 140615,
+      "lean_files": 42,
+      "sha256": "c1fe93a6d7f4894e01ce68a343664d8714f3f25dfa3338e7056f27d59c8bed3c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:40Z"
+    },
+    "sneeker/liveness": {
+      "full_name": "sneeker/liveness",
+      "head_sha": "9c472d38d3967f36961f9ffb17463eed8b892fd6",
+      "bundle": "bundles/sneeker__liveness.tar.gz",
+      "bundle_bytes": 22007,
+      "lean_files": 25,
+      "sha256": "45f3c5c8c91a99715d7e1e720b3cc6d7bbc34eca91a1ec96abe23f2ba9e76732",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:40Z"
+    },
+    "mathdiscoveries/lychrel-base10-4run": {
+      "full_name": "mathdiscoveries/lychrel-base10-4run",
+      "head_sha": "35287270071e9171a190c053c4e6d3d4ea795059",
+      "bundle": "bundles/mathdiscoveries__lychrel-base10-4run.tar.gz",
+      "bundle_bytes": 154906,
+      "lean_files": 11,
+      "sha256": "4257366b9fbe60f7c836f19cf65b7ac491e313a2e2daa56214c3f2e07ad9dc4d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:41Z"
+    },
+    "gaearon/gonshor-birthday": {
+      "full_name": "gaearon/gonshor-birthday",
+      "head_sha": "0545dd2795ebf339635de119f618869d1ecd3560",
+      "bundle": "bundles/gaearon__gonshor-birthday.tar.gz",
+      "bundle_bytes": 305356,
+      "lean_files": 227,
+      "sha256": "5ec8278b66e5c3638fbf1c40323f22227d4cd96751a62d6e7933131f170de181",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:41Z"
     }
   }
 }
