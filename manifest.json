@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-11T00:55:46Z",
+  "updated_at_utc": "2026-12-11T00:55:53Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -12343,6 +12343,156 @@
       "sha256": "fac61f57d0a2a34f713e7910e4241c5df41026264cfd1754e9e41e072211209e",
       "status": "updated",
       "updated_at_utc": "2026-12-11T00:55:36Z"
+    },
+    "jquesnelle/spectral-wegner-3-over-sqrt2-lean": {
+      "full_name": "jquesnelle/spectral-wegner-3-over-sqrt2-lean",
+      "head_sha": "87249926228abb81fe5ee7413fc0427b1eea67bf",
+      "bundle": "bundles/jquesnelle__spectral-wegner-3-over-sqrt2-lean.tar.gz",
+      "bundle_bytes": 55335,
+      "lean_files": 62,
+      "sha256": "748e5de00946e0dc3af0698d02d2cba2417b3adb76309925a0287a6021be0d27",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:36Z"
+    },
+    "liuhua3251/oeis-a000224-ordowski": {
+      "full_name": "liuhua3251/oeis-a000224-ordowski",
+      "head_sha": "508fe05edab80e3fea73a28feb777e0a03e4eed9",
+      "bundle": "bundles/liuhua3251__oeis-a000224-ordowski.tar.gz",
+      "bundle_bytes": 22721,
+      "lean_files": 6,
+      "sha256": "ca15dfae75c5ec2438a233c3e14b4ddd826fa6827a351f4115afa817fa4cb771",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:36Z"
+    },
+    "jquesnelle/msrd-full-blocks-dim4-m2-lean": {
+      "full_name": "jquesnelle/msrd-full-blocks-dim4-m2-lean",
+      "head_sha": "523784383bdc51b6681a4c786163a123df9c85e3",
+      "bundle": "bundles/jquesnelle__msrd-full-blocks-dim4-m2-lean.tar.gz",
+      "bundle_bytes": 54184,
+      "lean_files": 79,
+      "sha256": "96b362582d0102a9eaa5a7a702cbc5fd16e5f2fdbaf5b06a83f4c606e69fe8ed",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:36Z"
+    },
+    "ChironTheCentaur/rh-lab-ca-maximizers": {
+      "full_name": "ChironTheCentaur/rh-lab-ca-maximizers",
+      "head_sha": "c6a54b714ff3f12a34f9a34289f0bbeda3b7588d",
+      "bundle": "bundles/ChironTheCentaur__rh-lab-ca-maximizers.tar.gz",
+      "bundle_bytes": 44926,
+      "lean_files": 25,
+      "sha256": "29565846687c7f1b21548110481a01c6626a9e0a1b55ae36969f31acc395e543",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:36Z"
+    },
+    "jkfarland-bot/SignCollapse": {
+      "full_name": "jkfarland-bot/SignCollapse",
+      "head_sha": "4a2fc7c3392770d66470f3dda00f42c597e5f686",
+      "bundle": "bundles/jkfarland-bot__SignCollapse.tar.gz",
+      "bundle_bytes": 18340,
+      "lean_files": 8,
+      "sha256": "ed859f00b3e4fcbcef2e0f9a97cc6b422fbe4806dbe586b4bec019e3754da1b5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:36Z"
+    },
+    "CoolRmal/common-dilations": {
+      "full_name": "CoolRmal/common-dilations",
+      "head_sha": "23c5be6421840091fa13ec3da2f0bbe6359f7733",
+      "bundle": "bundles/CoolRmal__common-dilations.tar.gz",
+      "bundle_bytes": 50121,
+      "lean_files": 25,
+      "sha256": "99cefc05e9603ac2d8055eea757aa9ad40022b06dadc3182c7787595d1ad6555",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:36Z"
+    },
+    "viftode4/erdos1069-palomar": {
+      "full_name": "viftode4/erdos1069-palomar",
+      "head_sha": "887c21a69b2ba35d0a2bc1ff8a2e439dcc401beb",
+      "bundle": "bundles/viftode4__erdos1069-palomar.tar.gz",
+      "bundle_bytes": 41220,
+      "lean_files": 11,
+      "sha256": "a6a2ec41b803015ec1e748eb21ac747ee0ac96093db888ef4c685ec049d8a3f9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:37Z"
+    },
+    "lixiviant-ai/palomar-stochastic-corrector-collapse": {
+      "full_name": "lixiviant-ai/palomar-stochastic-corrector-collapse",
+      "head_sha": "afd87ea5edbb4a06f429567c15fb8ab856b369ba",
+      "bundle": "bundles/lixiviant-ai__palomar-stochastic-corrector-collapse.tar.gz",
+      "bundle_bytes": 69646,
+      "lean_files": 18,
+      "sha256": "89e75a556699b645f8e596998545c00be644571dc17bffa119961bc48991c479",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:37Z"
+    },
+    "macgregor-sudo/quaternionic-mub-bound": {
+      "full_name": "macgregor-sudo/quaternionic-mub-bound",
+      "head_sha": "12f6e508223a02fe465e4fb7f0c8e454daf720f3",
+      "bundle": "bundles/macgregor-sudo__quaternionic-mub-bound.tar.gz",
+      "bundle_bytes": 64045,
+      "lean_files": 44,
+      "sha256": "289ec3a96336763a1eb0e6f44761e675da0f83c6c18e3ee7563e920d2b083c67",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:37Z"
+    },
+    "jtraverso/dvorak-skrekovski-light-contractible-edge": {
+      "full_name": "jtraverso/dvorak-skrekovski-light-contractible-edge",
+      "head_sha": "5d86b06fb8d590faae05043674a0ee2c5fa6fd31",
+      "bundle": "bundles/jtraverso__dvorak-skrekovski-light-contractible-edge.tar.gz",
+      "bundle_bytes": 63921,
+      "lean_files": 22,
+      "sha256": "0e54132e7a094aa9879c54948ceb10bcc6886d6c68bccda4f9fbf57fe28a64a0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:37Z"
+    },
+    "johnny-emp/WOWII": {
+      "full_name": "johnny-emp/WOWII",
+      "head_sha": "3d9068511642428fe6ef7fc53407541026859e3f",
+      "bundle": "bundles/johnny-emp__WOWII.tar.gz",
+      "bundle_bytes": 38398,
+      "lean_files": 15,
+      "sha256": "5066b86093f4fd3b255cc81558af862391fb9d0ebfccb9ff5f5e9f4646d97a14",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:37Z"
+    },
+    "egor1729/hadwiger-lean": {
+      "full_name": "egor1729/hadwiger-lean",
+      "head_sha": "1b78a511dd26b64f30b197d5ade45ea3634709c7",
+      "bundle": "bundles/egor1729__hadwiger-lean.tar.gz",
+      "bundle_bytes": 54090,
+      "lean_files": 18,
+      "sha256": "6959e7e6737ca00ae57fcd9c9fd22cf80580cae099c9b53ae90c31c77b969ff2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:37Z"
+    },
+    "Arthur742Ramos/investment-guarantees-lean": {
+      "full_name": "Arthur742Ramos/investment-guarantees-lean",
+      "head_sha": "1327e83c0658d6a6f48bd1a190f61854248c5cad",
+      "bundle": "bundles/Arthur742Ramos__investment-guarantees-lean.tar.gz",
+      "bundle_bytes": 53595,
+      "lean_files": 16,
+      "sha256": "279bdb58df126ff01b5019864fb2ec5e3b86bf6d31f3990c40fa487ccafd4ff3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:37Z"
+    },
+    "truth-mines/spherical-soft-packing": {
+      "full_name": "truth-mines/spherical-soft-packing",
+      "head_sha": "12dfb738bbd6aa3a95fab06c041dd0161ee4e87e",
+      "bundle": "bundles/truth-mines__spherical-soft-packing.tar.gz",
+      "bundle_bytes": 75089,
+      "lean_files": 12,
+      "sha256": "ed74bdfa0f5191a6c7e2702065006ef4d324adef5fad97b2fa23cc08943aeada",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:37Z"
+    },
+    "Arthur742Ramos/surplus-triangle-lean": {
+      "full_name": "Arthur742Ramos/surplus-triangle-lean",
+      "head_sha": "5545b1438bfe20d84f652ab234fd94eaafe4b1c0",
+      "bundle": "bundles/Arthur742Ramos__surplus-triangle-lean.tar.gz",
+      "bundle_bytes": 51445,
+      "lean_files": 19,
+      "sha256": "b195898558dd0c96e06457c82bc2ca324eea8158dbfea8c3a41c5154bb13263a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:37Z"
     }
   }
 }
