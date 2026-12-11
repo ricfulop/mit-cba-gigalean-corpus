@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-11T06:48:53Z",
+  "updated_at_utc": "2026-12-11T06:48:57Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -1927,13 +1927,13 @@
     },
     "Verified-zkEVM/PolyFun": {
       "full_name": "Verified-zkEVM/PolyFun",
-      "head_sha": "65606163d1a40f66f518eb01d4a87556bbf5a598",
+      "head_sha": "f9ceb2983a944d201558cd4fe59a49d705a7f6f1",
       "bundle": "bundles/Verified-zkEVM__PolyFun.tar.gz",
-      "bundle_bytes": 2349565,
-      "lean_files": 1090,
-      "sha256": "98d1626551227c5a562b889df10714b6f68a134ca9120f139114c2a52139107a",
+      "bundle_bytes": 2405198,
+      "lean_files": 1109,
+      "sha256": "0bbc283e606e13f6a68141c524d1b3cfc2220c4330565d01e28d9542822bcc77",
       "status": "updated",
-      "updated_at_utc": "2026-12-10T06:50:00Z"
+      "updated_at_utc": "2026-12-11T06:48:51Z"
     },
     "lecopivo/SciLean": {
       "full_name": "lecopivo/SciLean",
@@ -3787,13 +3787,13 @@
     },
     "leanprover/verso-blueprint": {
       "full_name": "leanprover/verso-blueprint",
-      "head_sha": "adb82aaed2152c7390c71217a1a9f1bf1eed7143",
+      "head_sha": "c6e54faa0fa5d6767c0a8d75b1852dda09f2ca2b",
       "bundle": "bundles/leanprover__verso-blueprint.tar.gz",
-      "bundle_bytes": 1024929,
-      "lean_files": 467,
-      "sha256": "f3bcb17ad9c87d1c3b81fdf7c83fa075e34d47352bd31964c5607e769f53631f",
+      "bundle_bytes": 1029262,
+      "lean_files": 464,
+      "sha256": "bf44420fe0a4f6339ca425b0eb1384e778bac92d6fb7903b0bdfa74d6c4cb131",
       "status": "updated",
-      "updated_at_utc": "2026-12-11T00:55:52Z"
+      "updated_at_utc": "2026-12-11T06:48:50Z"
     },
     "input-output-hk/Lean-blaster": {
       "full_name": "input-output-hk/Lean-blaster",
@@ -4457,13 +4457,13 @@
     },
     "scidonia/leanin": {
       "full_name": "scidonia/leanin",
-      "head_sha": "fd0446f183c1b131c9f034a4af34c09de9fe8a5d",
+      "head_sha": "7bce970ee96c195123d94e6ff2313e237b2f2d40",
       "bundle": "bundles/scidonia__leanin.tar.gz",
-      "bundle_bytes": 579995,
-      "lean_files": 94,
-      "sha256": "a4b682b2cf840b425ad9039a386c4ce5eb6609c2819c6bcfc4fa5a64428c6d50",
+      "bundle_bytes": 585991,
+      "lean_files": 95,
+      "sha256": "f66ef7cbb23ff01af285f65821274c5d9ed86d2505ce291cd829519635f57779",
       "status": "updated",
-      "updated_at_utc": "2026-12-11T00:55:50Z"
+      "updated_at_utc": "2026-12-11T06:48:49Z"
     },
     "NethermindEth/LeanCIL": {
       "full_name": "NethermindEth/LeanCIL",
@@ -4567,13 +4567,13 @@
     },
     "matheconlib/matheconlib": {
       "full_name": "matheconlib/matheconlib",
-      "head_sha": "d47f8f32bfc5e80769a8d651b881aa18de13c0c7",
+      "head_sha": "c38cf7b41f22dac9a71272b2671ffc1fe923d284",
       "bundle": "bundles/matheconlib__matheconlib.tar.gz",
       "bundle_bytes": 759541,
       "lean_files": 420,
-      "sha256": "c1039b00c22590075269e08899bede0130a400433007e0777b33865438044e51",
+      "sha256": "1b7251c2d0424fef22b1563042006d145b4681a68dec3270f3cf6c93d041c255",
       "status": "updated",
-      "updated_at_utc": "2026-12-10T18:42:06Z"
+      "updated_at_utc": "2026-12-11T06:48:49Z"
     },
     "icellan/runar": {
       "full_name": "icellan/runar",
@@ -4897,13 +4897,13 @@
     },
     "manman4/OEIS_04": {
       "full_name": "manman4/OEIS_04",
-      "head_sha": "4cf0c5388baba21c2272157eea098644e88e2e25",
+      "head_sha": "0c7d59ea9176c72f347e153f27881d6df5860cc4",
       "bundle": "bundles/manman4__OEIS_04.tar.gz",
-      "bundle_bytes": 2102126,
+      "bundle_bytes": 2102128,
       "lean_files": 121,
-      "sha256": "79281482c5d7bfb4711eb3c4f247abe560e268d0c1c16faccd17f1220ae944e1",
+      "sha256": "49d80ff77ab6b137fa4bf24d46455495c45c28e0bc881500afa22130e706edaf",
       "status": "updated",
-      "updated_at_utc": "2026-12-10T12:44:02Z"
+      "updated_at_utc": "2026-12-11T06:48:49Z"
     },
     "renoirvieir4/lean-brazilian-civil-code": {
       "full_name": "renoirvieir4/lean-brazilian-civil-code",
@@ -5956,13 +5956,13 @@
     },
     "Seasawher/mathlib4-help": {
       "full_name": "Seasawher/mathlib4-help",
-      "head_sha": "6529f30f9c0973043b78e54fb0be078acff57818",
+      "head_sha": "ae71ea51e89982498ad82479964f2d8ebc8fc91d",
       "bundle": "bundles/Seasawher__mathlib4-help.tar.gz",
-      "bundle_bytes": 5088,
+      "bundle_bytes": 5084,
       "lean_files": 5,
-      "sha256": "2bb25eb87f9c00bfb4be0dc9f9920befa70308fcaee1e537d5541242ce17f656",
+      "sha256": "0a8e5d51900cf923e21926dc8d2db9d31738af394dbfb95190955ce2ef05fd4a",
       "status": "updated",
-      "updated_at_utc": "2026-12-10T00:57:12Z"
+      "updated_at_utc": "2026-12-11T06:48:49Z"
     },
     "rupakm/leslie": {
       "full_name": "rupakm/leslie",
@@ -6036,13 +6036,13 @@
     },
     "AnandGokhale/ControlLib": {
       "full_name": "AnandGokhale/ControlLib",
-      "head_sha": "cd3132c8a89ac9db9864c68e9e797c3ee54dbda0",
+      "head_sha": "3deac24f541fd7c70762be8253044ec32db1a844",
       "bundle": "bundles/AnandGokhale__ControlLib.tar.gz",
-      "bundle_bytes": 1717532,
+      "bundle_bytes": 1719109,
       "lean_files": 171,
-      "sha256": "ff11cb6f1eb5ccb6a769a9f7c5144a2fe7ee929d93c6d1c47acc7648c477fc93",
+      "sha256": "e78e9b0e8402e24a64668f3432842438955fe3110b5fc695dc0e5d605265125c",
       "status": "updated",
-      "updated_at_utc": "2026-12-11T00:55:54Z"
+      "updated_at_utc": "2026-12-11T06:48:52Z"
     },
     "iasakura/lean-yjs": {
       "full_name": "iasakura/lean-yjs",
@@ -10176,13 +10176,13 @@
     },
     "Apsiape/robust-spectral-gap-undecidability": {
       "full_name": "Apsiape/robust-spectral-gap-undecidability",
-      "head_sha": "b9a57c4d71725553d1ab98679fb6c58a90b952e0",
+      "head_sha": "055427f5d41ab27da965fe5349ae9626817b34ff",
       "bundle": "bundles/Apsiape__robust-spectral-gap-undecidability.tar.gz",
-      "bundle_bytes": 90098,
-      "lean_files": 26,
-      "sha256": "08bd15c18d1b69102d7a7e8479f21d6345a3328d3738f0ac6962ab37dfeb067a",
+      "bundle_bytes": 166023,
+      "lean_files": 56,
+      "sha256": "40941338be850a1eb4fbb0e7c96fb270fa40ba956011e20199d5162258270ca8",
       "status": "updated",
-      "updated_at_utc": "2026-12-10T06:49:53Z"
+      "updated_at_utc": "2026-12-11T06:48:49Z"
     },
     "dududuguo/HighDimProb": {
       "full_name": "dududuguo/HighDimProb",
@@ -10236,13 +10236,13 @@
     },
     "YinkaiYu/lean-cn-law": {
       "full_name": "YinkaiYu/lean-cn-law",
-      "head_sha": "47cc314626fe9d24dd2ec952511b91184c4b3a2b",
+      "head_sha": "3a5bce057d5707f6779ba87749ee6064407e66ad",
       "bundle": "bundles/YinkaiYu__lean-cn-law.tar.gz",
-      "bundle_bytes": 323016,
+      "bundle_bytes": 323299,
       "lean_files": 117,
-      "sha256": "f54a2d784d6faafe70709e34f0d43ae6773f94fcb49180c3f0e960d55cc9f04c",
+      "sha256": "d57e6597e024ed8db77f4463ef01889417fe189b6d803377bc49c1fa89887f9f",
       "status": "updated",
-      "updated_at_utc": "2026-12-11T00:55:53Z"
+      "updated_at_utc": "2026-12-11T06:48:51Z"
     },
     "google-research/symmetric-q-stability-lean": {
       "full_name": "google-research/symmetric-q-stability-lean",
@@ -10486,13 +10486,13 @@
     },
     "aeyakovenko/percolator-lean": {
       "full_name": "aeyakovenko/percolator-lean",
-      "head_sha": "428db901d431ad2a4083824aa9334f4a9f06356f",
+      "head_sha": "e0162294248222c2c13c98b10cefebec8850b65b",
       "bundle": "bundles/aeyakovenko__percolator-lean.tar.gz",
-      "bundle_bytes": 654315,
-      "lean_files": 69,
-      "sha256": "4b39914e9bf65eb678edb159193f6693432505a6e820cce71a0322f12624d4e2",
+      "bundle_bytes": 721672,
+      "lean_files": 73,
+      "sha256": "1f98b0c52cfcdf0808c908257731697546d4b31620130e30ed7798b639f31493",
       "status": "updated",
-      "updated_at_utc": "2026-12-11T00:55:53Z"
+      "updated_at_utc": "2026-12-11T06:48:51Z"
     },
     "nomeata/lean-inductive-models": {
       "full_name": "nomeata/lean-inductive-models",
@@ -14493,6 +14493,56 @@
       "sha256": "d565eb79d7014fce50e32340385054c1fe1a6dc2b5421965c14cca32504e27ed",
       "status": "updated",
       "updated_at_utc": "2026-12-11T06:48:48Z"
+    },
+    "Catenaris-Labs/deepseek-harness-proof": {
+      "full_name": "Catenaris-Labs/deepseek-harness-proof",
+      "head_sha": "621399ef0b5345a4d9bfe2eed049dadc9b2140be",
+      "bundle": "bundles/Catenaris-Labs__deepseek-harness-proof.tar.gz",
+      "bundle_bytes": 399856,
+      "lean_files": 435,
+      "sha256": "10b0acbbd6d63ae8bda8b918b909793d55f7bf8bab16887e78414e2f2da09873",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T06:48:49Z"
+    },
+    "dsyme/raft-lean-squad": {
+      "full_name": "dsyme/raft-lean-squad",
+      "head_sha": "ab7a184fbdfe22ac3b894e92791fb9f324e2ccbc",
+      "bundle": "bundles/dsyme__raft-lean-squad.tar.gz",
+      "bundle_bytes": 233481,
+      "lean_files": 80,
+      "sha256": "5ece021657124045a9a76ad781181754fe12f741830be209ee4aa0c5b0b80a6f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T06:48:50Z"
+    },
+    "rmorleysmith/morley-smith-formal": {
+      "full_name": "rmorleysmith/morley-smith-formal",
+      "head_sha": "5460f5b9a8c9bf7d26aa9376868b0f4d688ce2ca",
+      "bundle": "bundles/rmorleysmith__morley-smith-formal.tar.gz",
+      "bundle_bytes": 2499340,
+      "lean_files": 800,
+      "sha256": "0b795543ed44ea7ebd4307e83b3efd47b4ea48b79471b28a4316ad3deea8c6bc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T06:48:50Z"
+    },
+    "UOR-Foundation/f1": {
+      "full_name": "UOR-Foundation/f1",
+      "head_sha": "b3ab1d5c13a7e1b74d1f379d2f26a03eab27cc6c",
+      "bundle": "bundles/UOR-Foundation__f1.tar.gz",
+      "bundle_bytes": 2430210,
+      "lean_files": 773,
+      "sha256": "9afb3dea3c226edcbc4736d0d4b989bab98ac0e228f11ae9485c349e73115bbb",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T06:48:50Z"
+    },
+    "lean-cn-law/lean-cn-law": {
+      "full_name": "lean-cn-law/lean-cn-law",
+      "head_sha": "3a5bce057d5707f6779ba87749ee6064407e66ad",
+      "bundle": "bundles/lean-cn-law__lean-cn-law.tar.gz",
+      "bundle_bytes": 323299,
+      "lean_files": 117,
+      "sha256": "d57e6597e024ed8db77f4463ef01889417fe189b6d803377bc49c1fa89887f9f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T06:48:51Z"
     }
   }
 }
