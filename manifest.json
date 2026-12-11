@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-11T01:01:04Z",
+  "updated_at_utc": "2026-12-11T06:48:44Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -14143,6 +14143,156 @@
       "sha256": "44720571aa96290ff9ffa3c431179e0efa196e26770a65fdca0f8d454041f399",
       "status": "updated",
       "updated_at_utc": "2026-12-11T00:59:49Z"
+    },
+    "8xp4jtb47i5h/hj33-lean": {
+      "full_name": "8xp4jtb47i5h/hj33-lean",
+      "head_sha": "1deaf2275c1e77c5e7430c05ece73eb2bfba0daf",
+      "bundle": "bundles/8xp4jtb47i5h__hj33-lean.tar.gz",
+      "bundle_bytes": 9156,
+      "lean_files": 5,
+      "sha256": "7c645adaaabc88047e0327078ab5d12d9ff24cb5fff1839a61544d2a1d0c44b4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T06:48:43Z"
+    },
+    "abreheret/lzstring-lean": {
+      "full_name": "abreheret/lzstring-lean",
+      "head_sha": "3448b8468b437e7774783ca6fc2bb8baf790287b",
+      "bundle": "bundles/abreheret__lzstring-lean.tar.gz",
+      "bundle_bytes": 30641,
+      "lean_files": 8,
+      "sha256": "aeca557cee12fd5740a9fb2045c6a2359bb9aa48de3c839ff663050ad071a573",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T06:48:43Z"
+    },
+    "arielbenavi/kourovka-20-66": {
+      "full_name": "arielbenavi/kourovka-20-66",
+      "head_sha": "ed6b163b2759131cf8dc492a293d3159c6da0b56",
+      "bundle": "bundles/arielbenavi__kourovka-20-66.tar.gz",
+      "bundle_bytes": 16202,
+      "lean_files": 2,
+      "sha256": "63b5211d57b9185b0f377743e390be851dc8fc91738ed0160063a6a5966985a3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T06:48:43Z"
+    },
+    "markprizmic1-source/lindelof-rh-lean": {
+      "full_name": "markprizmic1-source/lindelof-rh-lean",
+      "head_sha": "3c597f5e78ea099d6c3e5ab3c1d7fde87ad4b03d",
+      "bundle": "bundles/markprizmic1-source__lindelof-rh-lean.tar.gz",
+      "bundle_bytes": 21736,
+      "lean_files": 8,
+      "sha256": "b64afb6a2a16906ee9aac97de56df0ee041a4d5d3b381fbef95a361fea6d6b9a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T06:48:43Z"
+    },
+    "amanmprojects/go-mcts": {
+      "full_name": "amanmprojects/go-mcts",
+      "head_sha": "b9acef73bb48216b46bd9defa704196a6cfd8871",
+      "bundle": "bundles/amanmprojects__go-mcts.tar.gz",
+      "bundle_bytes": 18387,
+      "lean_files": 6,
+      "sha256": "caa05dcb1238b77085d820a6cbe2b18e354b0bd75d8e2fe9c9951c67bcd6eaf9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T06:48:43Z"
+    },
+    "markprizmic1-source/lindelof-grh-lean": {
+      "full_name": "markprizmic1-source/lindelof-grh-lean",
+      "head_sha": "d8f3b6f06e7462ff68f4ef4a4bb251174a681e3c",
+      "bundle": "bundles/markprizmic1-source__lindelof-grh-lean.tar.gz",
+      "bundle_bytes": 27919,
+      "lean_files": 9,
+      "sha256": "f9db883894c80a0c29084f95f0cf58ec893a8bfd04cd1b677400cd81a4730129",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T06:48:43Z"
+    },
+    "alpalbayrak91-boop/erdos21-573-palomar": {
+      "full_name": "alpalbayrak91-boop/erdos21-573-palomar",
+      "head_sha": "779a63688c93c06315bf706672ed09619cf7773b",
+      "bundle": "bundles/alpalbayrak91-boop__erdos21-573-palomar.tar.gz",
+      "bundle_bytes": 26040,
+      "lean_files": 5,
+      "sha256": "73e36ada2180c1ad1f41e41a8740a8c2a4dba9c407a3eff4bcacd2a0ff5ae403",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T06:48:43Z"
+    },
+    "BeaconLight-Research/palomar-erdos-1085": {
+      "full_name": "BeaconLight-Research/palomar-erdos-1085",
+      "head_sha": "8482a3e2da5a0a25f77283475a01d1fdf9fc0bf5",
+      "bundle": "bundles/BeaconLight-Research__palomar-erdos-1085.tar.gz",
+      "bundle_bytes": 36871,
+      "lean_files": 6,
+      "sha256": "c7c389e1d6c71856d243e6133bbb6314df1662fec8c91b66fc89ea7474166f3d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T06:48:43Z"
+    },
+    "ObuchiYuki/bilinear-mc-gap": {
+      "full_name": "ObuchiYuki/bilinear-mc-gap",
+      "head_sha": "e0ae1a34377191159352300e4eb3e7846427e036",
+      "bundle": "bundles/ObuchiYuki__bilinear-mc-gap.tar.gz",
+      "bundle_bytes": 14129,
+      "lean_files": 9,
+      "sha256": "d223214ad98dc3b0df2f34c1db355f0d242c0d88e5b8762283ba220ef2e984d6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T06:48:43Z"
+    },
+    "NotBad4U/term-rewriting-lean": {
+      "full_name": "NotBad4U/term-rewriting-lean",
+      "head_sha": "c7946a665c7b012566bbba3cb1fbc6f1c736749e",
+      "bundle": "bundles/NotBad4U__term-rewriting-lean.tar.gz",
+      "bundle_bytes": 40593,
+      "lean_files": 47,
+      "sha256": "cdb03baf15005d59ae60724e92596b8d5a4c9dd07d8a4f8ce9f49b74d65716f3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T06:48:43Z"
+    },
+    "jtraverso/delcourt-postle-small-graphs": {
+      "full_name": "jtraverso/delcourt-postle-small-graphs",
+      "head_sha": "e99a456c4dac27c7d34dbfb56347a5a0f2814550",
+      "bundle": "bundles/jtraverso__delcourt-postle-small-graphs.tar.gz",
+      "bundle_bytes": 60877,
+      "lean_files": 19,
+      "sha256": "7783b4f5c6e4deb6d70b3ea13bbfeff3029a7bc36acbfe0736e45637a2d7244a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T06:48:43Z"
+    },
+    "skyho0526/sweeping-polynomial": {
+      "full_name": "skyho0526/sweeping-polynomial",
+      "head_sha": "c1de7e2c585c36d4bd8cd3418b0c94b645945a43",
+      "bundle": "bundles/skyho0526__sweeping-polynomial.tar.gz",
+      "bundle_bytes": 34650,
+      "lean_files": 30,
+      "sha256": "6cf54d8bff356957e087c03d4c1d374ff72abfd3e8a552ea5858b0e7e97a1ad9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T06:48:43Z"
+    },
+    "ObuchiYuki/f2-matmul-and-complexity": {
+      "full_name": "ObuchiYuki/f2-matmul-and-complexity",
+      "head_sha": "120d920b31fb88699a1e449c46ef729f1a22eec2",
+      "bundle": "bundles/ObuchiYuki__f2-matmul-and-complexity.tar.gz",
+      "bundle_bytes": 45427,
+      "lean_files": 12,
+      "sha256": "89d617b607f95750345ff2a70c44ebe426d2342d9cb00deee58e397f1b5b2801",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T06:48:44Z"
+    },
+    "designbynumbers/samc-lean": {
+      "full_name": "designbynumbers/samc-lean",
+      "head_sha": "9d483f18ec6df1595962c852909d56b33903a0d9",
+      "bundle": "bundles/designbynumbers__samc-lean.tar.gz",
+      "bundle_bytes": 67953,
+      "lean_files": 46,
+      "sha256": "65d483f721a34377a6c4c3abda30f452218d97566263171f7c1b3d194db21e00",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T06:48:44Z"
+    },
+    "rleshner/graph-state-false-approvals": {
+      "full_name": "rleshner/graph-state-false-approvals",
+      "head_sha": "58139539e03348d47f140cc85efce5fb1bb73a30",
+      "bundle": "bundles/rleshner__graph-state-false-approvals.tar.gz",
+      "bundle_bytes": 45422,
+      "lean_files": 24,
+      "sha256": "f41ae05a2649f2253823a07665c21a45c10b970b07f5768ded20636ecbd66054",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T06:48:44Z"
     }
   }
 }
