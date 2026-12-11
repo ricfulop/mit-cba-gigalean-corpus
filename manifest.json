@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-11T00:56:09Z",
+  "updated_at_utc": "2026-12-11T00:56:13Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -13083,6 +13083,156 @@
       "sha256": "5ec8278b66e5c3638fbf1c40323f22227d4cd96751a62d6e7933131f170de181",
       "status": "updated",
       "updated_at_utc": "2026-12-11T00:55:41Z"
+    },
+    "mathdiscoveries/carmichael-totient": {
+      "full_name": "mathdiscoveries/carmichael-totient",
+      "head_sha": "bf5ba9c3375f8ecadcae55be7d9304745683bb88",
+      "bundle": "bundles/mathdiscoveries__carmichael-totient.tar.gz",
+      "bundle_bytes": 368559,
+      "lean_files": 83,
+      "sha256": "c16e237fa5e7df35f8930f782b7b1daa3519804f61923bd25426a168ccc608bd",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:41Z"
+    },
+    "kbtit25/fuglede-zp2q2r-lean": {
+      "full_name": "kbtit25/fuglede-zp2q2r-lean",
+      "head_sha": "ac2728e937b2426884bcf66a2755b5e5774c695f",
+      "bundle": "bundles/kbtit25__fuglede-zp2q2r-lean.tar.gz",
+      "bundle_bytes": 458972,
+      "lean_files": 217,
+      "sha256": "df058ec114c5bac955e4ee2c5625ceea68e845f51835fc89114580ec30e509b0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:41Z"
+    },
+    "twinheterodox/game-theory": {
+      "full_name": "twinheterodox/game-theory",
+      "head_sha": "3838cefcf2fdbf98293a381d9fdeb0c679083992",
+      "bundle": "bundles/twinheterodox__game-theory.tar.gz",
+      "bundle_bytes": 170767,
+      "lean_files": 72,
+      "sha256": "7f99973a9c808dca8e78e44ad0ee778fe15310c84ef6a32e98b17c9d8450179c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:41Z"
+    },
+    "ryzfsu/polynomial-prime-sums-prescribed-degrees": {
+      "full_name": "ryzfsu/polynomial-prime-sums-prescribed-degrees",
+      "head_sha": "fcfe19a3132a9f01e82f4d06c2ae527a3b41e12c",
+      "bundle": "bundles/ryzfsu__polynomial-prime-sums-prescribed-degrees.tar.gz",
+      "bundle_bytes": 251003,
+      "lean_files": 72,
+      "sha256": "4a5b3f413a335a8bc8fa5555706937de2f49bffab4a2d222391819ddda1d664b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:41Z"
+    },
+    "ryzfsu/hayes-box-prime-sums-adjacent-degrees": {
+      "full_name": "ryzfsu/hayes-box-prime-sums-adjacent-degrees",
+      "head_sha": "b2926a408edaa978ff864695b8cff4f5a9282841",
+      "bundle": "bundles/ryzfsu__hayes-box-prime-sums-adjacent-degrees.tar.gz",
+      "bundle_bytes": 251999,
+      "lean_files": 71,
+      "sha256": "5f52094b94854187d87c91fd5dd81c3b6dae17f2e31e179a828300267724f48d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:41Z"
+    },
+    "gdahia/HypergraphContainers": {
+      "full_name": "gdahia/HypergraphContainers",
+      "head_sha": "979825f7a32bbda1f93d486a787abcfc6ccbe0f7",
+      "bundle": "bundles/gdahia__HypergraphContainers.tar.gz",
+      "bundle_bytes": 66370,
+      "lean_files": 24,
+      "sha256": "d32fc64b12d260b15967cc433c08506ca079f19cd98791789923fa70673d2fe2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:41Z"
+    },
+    "ryzfsu/hayes-characters-square-root-bound": {
+      "full_name": "ryzfsu/hayes-characters-square-root-bound",
+      "head_sha": "1a5932bca18364b1fe46d8bccc8a828595531bb8",
+      "bundle": "bundles/ryzfsu__hayes-characters-square-root-bound.tar.gz",
+      "bundle_bytes": 236730,
+      "lean_files": 59,
+      "sha256": "e37bfd95d39416f1dd3c2212ce2759558c7295836315dda598f7f1e62231d74a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:41Z"
+    },
+    "mathdiscoveries/tuza-triangle-cover": {
+      "full_name": "mathdiscoveries/tuza-triangle-cover",
+      "head_sha": "2db81b9380354cf512ae8169be02f2b452eb0cd5",
+      "bundle": "bundles/mathdiscoveries__tuza-triangle-cover.tar.gz",
+      "bundle_bytes": 179280,
+      "lean_files": 39,
+      "sha256": "5ad78649a1f8a0232a2c0d988a6013a4336a50d8136bd9391ba298547bc77332",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:41Z"
+    },
+    "vltanh/lean4-cube-regions": {
+      "full_name": "vltanh/lean4-cube-regions",
+      "head_sha": "ee9fd67d00ca9b9722ce746cbf657d9e3abc1a34",
+      "bundle": "bundles/vltanh__lean4-cube-regions.tar.gz",
+      "bundle_bytes": 49702,
+      "lean_files": 28,
+      "sha256": "3688349696e5c0826768c1994bfb50d7870e1d8319085c0ca6b444da285cd35a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:41Z"
+    },
+    "VanGogh7777/c113-lean": {
+      "full_name": "VanGogh7777/c113-lean",
+      "head_sha": "f8071471be6acba698b3958c6b16814463866e8b",
+      "bundle": "bundles/VanGogh7777__c113-lean.tar.gz",
+      "bundle_bytes": 270404,
+      "lean_files": 161,
+      "sha256": "013b854831a96642da59c2a37fc1c9f3a839cf7655f980fe965dcca39eea4492",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:41Z"
+    },
+    "ryzfsu/polynomial-goldbach-exceptional-set": {
+      "full_name": "ryzfsu/polynomial-goldbach-exceptional-set",
+      "head_sha": "5d3763fc2eacc591552c2853d4ce2444853ff075",
+      "bundle": "bundles/ryzfsu__polynomial-goldbach-exceptional-set.tar.gz",
+      "bundle_bytes": 315037,
+      "lean_files": 122,
+      "sha256": "2bacc05c7c233d7415c405be1246eefcf982fc977d4b32a9108f492063daf611",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:42Z"
+    },
+    "0xAttrition/banks-kelly-strategyproof": {
+      "full_name": "0xAttrition/banks-kelly-strategyproof",
+      "head_sha": "43c7280431ddd5cd26c080ad95dda714d53f979c",
+      "bundle": "bundles/0xAttrition__banks-kelly-strategyproof.tar.gz",
+      "bundle_bytes": 17115,
+      "lean_files": 2,
+      "sha256": "d56aa93c85d77a1ff6ad904559df640f69f95233082769ddd89235b2ad5b8f03",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:42Z"
+    },
+    "0x-Apollyon/bklm-conjecture-6-1": {
+      "full_name": "0x-Apollyon/bklm-conjecture-6-1",
+      "head_sha": "2094713befc84a7ce0c9f898777510abb30209b0",
+      "bundle": "bundles/0x-Apollyon__bklm-conjecture-6-1.tar.gz",
+      "bundle_bytes": 398460,
+      "lean_files": 316,
+      "sha256": "15344f2373031f104b19d2e4df55202a7de7d1035eb803ff72e3ed871ac7354e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:42Z"
+    },
+    "ckuemmerle/ExplicitRIPTwoThirds": {
+      "full_name": "ckuemmerle/ExplicitRIPTwoThirds",
+      "head_sha": "a49a82c65eabc82e81408a9a9bb3174fd97bc426",
+      "bundle": "bundles/ckuemmerle__ExplicitRIPTwoThirds.tar.gz",
+      "bundle_bytes": 359151,
+      "lean_files": 379,
+      "sha256": "e7f81797cf80a6df1cf60cd25750f7eb1b1f0d01ce57a7b7a86e3dacaed53ee6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:42Z"
+    },
+    "VictorLiwentao/ballier-stein-domino": {
+      "full_name": "VictorLiwentao/ballier-stein-domino",
+      "head_sha": "272a2f9acaa641b9e822541d70d20014c942b7ee",
+      "bundle": "bundles/VictorLiwentao__ballier-stein-domino.tar.gz",
+      "bundle_bytes": 49183,
+      "lean_files": 28,
+      "sha256": "c9e422eab5322b6d58c9c8853f57054ef7c3359a958d883694c5a5915120403f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:42Z"
     }
   }
 }
