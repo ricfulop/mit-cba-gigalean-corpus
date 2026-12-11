@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-11T00:55:58Z",
+  "updated_at_utc": "2026-12-11T00:56:02Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -12643,6 +12643,156 @@
       "sha256": "54dce63a314e1c24e06217ec83f98de040e12125a506c82ce6d6af8c784681e7",
       "status": "updated",
       "updated_at_utc": "2026-12-11T00:55:38Z"
+    },
+    "dkrenn/characterization-distance2-2regular": {
+      "full_name": "dkrenn/characterization-distance2-2regular",
+      "head_sha": "e34d15c5468a0264e77229d91a309f92223bc090",
+      "bundle": "bundles/dkrenn__characterization-distance2-2regular.tar.gz",
+      "bundle_bytes": 145300,
+      "lean_files": 36,
+      "sha256": "d5d29bba8a4ccf79fd908e1343f3a17d6485496c5c0cfd3715abd3f0aae39100",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:38Z"
+    },
+    "lixiviant-ai/palomar-the-thermodynamic-cost-of-heredity": {
+      "full_name": "lixiviant-ai/palomar-the-thermodynamic-cost-of-heredity",
+      "head_sha": "253e2d454ac1af69933a22ade678e68b150c2447",
+      "bundle": "bundles/lixiviant-ai__palomar-the-thermodynamic-cost-of-heredity.tar.gz",
+      "bundle_bytes": 88799,
+      "lean_files": 15,
+      "sha256": "c9fdc20c3fdbeef941aa7ade01b8556750543abc650fe367934699c91240072e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:38Z"
+    },
+    "arielbenavi/kourovka-20-52": {
+      "full_name": "arielbenavi/kourovka-20-52",
+      "head_sha": "29d3cf3cce924cdb346df8b1b1e88a5eb23417f3",
+      "bundle": "bundles/arielbenavi__kourovka-20-52.tar.gz",
+      "bundle_bytes": 11408,
+      "lean_files": 4,
+      "sha256": "db49745c4e1831a2e66fd642228888142b1dfc636443f27a4f970070a5a836e7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:38Z"
+    },
+    "skyho0526/pittel-hyperbola": {
+      "full_name": "skyho0526/pittel-hyperbola",
+      "head_sha": "b8f48b0fa8b348e33c8e296089ebd948825e3d6a",
+      "bundle": "bundles/skyho0526__pittel-hyperbola.tar.gz",
+      "bundle_bytes": 224375,
+      "lean_files": 8,
+      "sha256": "6dfb02e90822476a7b6781a0093e161906619abaed77aeba1a03d4b272aea9b5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:38Z"
+    },
+    "igor-kortchemski/random-stable-laminations": {
+      "full_name": "igor-kortchemski/random-stable-laminations",
+      "head_sha": "0e4d6abd3f45d48f6595d35bb52fbbda06b90afe",
+      "bundle": "bundles/igor-kortchemski__random-stable-laminations.tar.gz",
+      "bundle_bytes": 158403,
+      "lean_files": 65,
+      "sha256": "732439f3d9e0afd95d2b2f3b3cabfe559cff05be2fe6cffcbac0ae3126bf4df0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:38Z"
+    },
+    "Justus42/combinatorics-lean": {
+      "full_name": "Justus42/combinatorics-lean",
+      "head_sha": "bedb9bfd1ed59adb9abe2379fba91c35ef8df021",
+      "bundle": "bundles/Justus42__combinatorics-lean.tar.gz",
+      "bundle_bytes": 86545,
+      "lean_files": 30,
+      "sha256": "8b4b366f5ecca5e7ba022689d38de3733d384fd17cca034ad1170d3283280f60",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:38Z"
+    },
+    "kbuehler17/vdw-3-9-lean": {
+      "full_name": "kbuehler17/vdw-3-9-lean",
+      "head_sha": "9682bba8a6462606b1977fe342b2ed55d76374ed",
+      "bundle": "bundles/kbuehler17__vdw-3-9-lean.tar.gz",
+      "bundle_bytes": 220786,
+      "lean_files": 88,
+      "sha256": "863f6bac8b9f52e1ce711e99ec93d8124f4f363da446003bfdd926dd20b8078e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:38Z"
+    },
+    "igor-kortchemski/random-noncrossing-configurations": {
+      "full_name": "igor-kortchemski/random-noncrossing-configurations",
+      "head_sha": "6903e6b14ed1957fcd89b85e7596255cc43f7bcc",
+      "bundle": "bundles/igor-kortchemski__random-noncrossing-configurations.tar.gz",
+      "bundle_bytes": 210723,
+      "lean_files": 35,
+      "sha256": "97b6683928450cfe32adfabf0675fd9c3447aad115cc76e5a6b721be2cc37d05",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:38Z"
+    },
+    "silverdavi/lonely-runner-k18-palomar": {
+      "full_name": "silverdavi/lonely-runner-k18-palomar",
+      "head_sha": "3db00ae5c67f7bd916e1409416ccb6b964126526",
+      "bundle": "bundles/silverdavi__lonely-runner-k18-palomar.tar.gz",
+      "bundle_bytes": 240682,
+      "lean_files": 28,
+      "sha256": "43b6426c1a5b55c73463313fb4ee71710696b5e132485f5cbf359deca0d1e921",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:38Z"
+    },
+    "innov8ion/tokareva-derivative-n8": {
+      "full_name": "innov8ion/tokareva-derivative-n8",
+      "head_sha": "bbf368eb674190639d1cbceabed311da5cbfa1a6",
+      "bundle": "bundles/innov8ion__tokareva-derivative-n8.tar.gz",
+      "bundle_bytes": 88290,
+      "lean_files": 16,
+      "sha256": "4f7346e28e9cebe4d18bdb8195ede4066a90734b5ad03dbdc66c76b6055e890d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:38Z"
+    },
+    "mathdiscoveries/cayley-graphs-second-eigenvalue": {
+      "full_name": "mathdiscoveries/cayley-graphs-second-eigenvalue",
+      "head_sha": "345a30b37fadf6561baa7f258342ec81ca3b46a0",
+      "bundle": "bundles/mathdiscoveries__cayley-graphs-second-eigenvalue.tar.gz",
+      "bundle_bytes": 114859,
+      "lean_files": 14,
+      "sha256": "e8ec20a5f492e412f11d95bc7eca3cbbeaebd96425f60a99c96bac4d4ee9b9be",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:38Z"
+    },
+    "Dominik-O22/open-problems": {
+      "full_name": "Dominik-O22/open-problems",
+      "head_sha": "cede0fc31ac61b10a01f2098c5cb60e1d4ffdecf",
+      "bundle": "bundles/Dominik-O22__open-problems.tar.gz",
+      "bundle_bytes": 161455,
+      "lean_files": 40,
+      "sha256": "0ae3a828c60a394dc0f3f4f4c6cdbf3a8bb9889a11d4063db1334d569a95e667",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:39Z"
+    },
+    "mathdiscoveries/subword-order-homology-sundaram": {
+      "full_name": "mathdiscoveries/subword-order-homology-sundaram",
+      "head_sha": "14f31a437a27d0a2ae88fa5db9673cddc01fd0dd",
+      "bundle": "bundles/mathdiscoveries__subword-order-homology-sundaram.tar.gz",
+      "bundle_bytes": 128729,
+      "lean_files": 12,
+      "sha256": "8eafd3b516449e98b21238ed86dc500223a20e408e1972c905e05fdd56b38624",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:39Z"
+    },
+    "Dominik-O22/oeis-a091984": {
+      "full_name": "Dominik-O22/oeis-a091984",
+      "head_sha": "d03e47e8e16fc2462ad4a370b1d682be09921ffa",
+      "bundle": "bundles/Dominik-O22__oeis-a091984.tar.gz",
+      "bundle_bytes": 225938,
+      "lean_files": 103,
+      "sha256": "b8611e5e5d64b074c5bd5f8bc1106a66755aa5f46d55d889f5d4c40a53c4d5e4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:39Z"
+    },
+    "hodori0719/linear-independence-log2-pi2": {
+      "full_name": "hodori0719/linear-independence-log2-pi2",
+      "head_sha": "5a658ba2aaf55bc5e02043959c5cbf259e3c4714",
+      "bundle": "bundles/hodori0719__linear-independence-log2-pi2.tar.gz",
+      "bundle_bytes": 239164,
+      "lean_files": 48,
+      "sha256": "6881e7ba4d4c75d5d1d03733dcd3fb711a8c0971a2b8217040f66d5798cc59cb",
+      "status": "updated",
+      "updated_at_utc": "2026-12-11T00:55:39Z"
     }
   }
 }
