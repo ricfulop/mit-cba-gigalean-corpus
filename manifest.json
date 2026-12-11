@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-11T12:50:27Z",
+  "updated_at_utc": "2026-12-11T18:40:26Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -648,13 +648,13 @@
     },
     "TauCetiProject/TauCetiRoadmapJobs": {
       "full_name": "TauCetiProject/TauCetiRoadmapJobs",
-      "head_sha": "c9ccf6f18a03ebec1d39ae2d30ffbfb39e0d38c0",
+      "head_sha": "e8ab6d69a6c9906bf76ba4776d8a96cf1d67ead8",
       "bundle": "bundles/TauCetiProject__TauCetiRoadmapJobs.tar.gz",
-      "bundle_bytes": 833897,
+      "bundle_bytes": 833894,
       "lean_files": 247,
-      "sha256": "7bff8b49f5b8d699a378b892fb75f9bf6ca03029bd288aa0b80c3d79cde78017",
+      "sha256": "90171965c69f3d62be10fcaa6d729392378ffbcb473ac304af8e25f271e33cb5",
       "status": "updated",
-      "updated_at_utc": "2026-12-11T12:43:54Z"
+      "updated_at_utc": "2026-12-11T18:40:10Z"
     },
     "google-deepmind/formal-papers-2024": {
       "full_name": "google-deepmind/formal-papers-2024",
@@ -2497,13 +2497,13 @@
     },
     "Th0rgal/orb": {
       "full_name": "Th0rgal/orb",
-      "head_sha": "bf9734c28ea39878546dc9866bc066147bfb84e9",
+      "head_sha": "8f8fb19f5ca0c42822ab8e50c9941414fc965a9d",
       "bundle": "bundles/Th0rgal__orb.tar.gz",
-      "bundle_bytes": 3199722,
+      "bundle_bytes": 3212531,
       "lean_files": 317,
-      "sha256": "a1a8f7c6d3406f301902a97008ee3a9d8694b54135b0cf3a3fd215c224e1f6ab",
+      "sha256": "a9c1eab748a62fc85892960bd99bbcbdf782d9b598d599cc2517bd2c08e08c79",
       "status": "updated",
-      "updated_at_utc": "2026-12-11T12:43:52Z"
+      "updated_at_utc": "2026-12-11T18:40:07Z"
     },
     "MachinaIO/mxx": {
       "full_name": "MachinaIO/mxx",
@@ -4167,13 +4167,13 @@
     },
     "Broyojo/python-formalization": {
       "full_name": "Broyojo/python-formalization",
-      "head_sha": "0763a590a6196a302755b022cf951391e80a9e05",
+      "head_sha": "390dfb89b57272d194330e24430117256f5cc0e4",
       "bundle": "bundles/Broyojo__python-formalization.tar.gz",
-      "bundle_bytes": 8906828,
+      "bundle_bytes": 9114856,
       "lean_files": 1903,
-      "sha256": "5ec2a6e0b4d1fa5bd9c16c00c15554caf378e4adf401692fda2b32c966608de0",
+      "sha256": "e30801f24aec770ed415a52eedd77f99345e76f69be69f8a551169b981165a7e",
       "status": "updated",
-      "updated_at_utc": "2026-12-11T12:43:24Z"
+      "updated_at_utc": "2026-12-11T18:39:57Z"
     },
     "leanprover/con-ron": {
       "full_name": "leanprover/con-ron",
@@ -4257,13 +4257,13 @@
     },
     "ethereum/EthLib": {
       "full_name": "ethereum/EthLib",
-      "head_sha": "e9e7d0ea20c855624a0d94bdeecfc3ee8b71959a",
+      "head_sha": "946a1d2a683b687f892940df72fbf0f3bddfa360",
       "bundle": "bundles/ethereum__EthLib.tar.gz",
-      "bundle_bytes": 9457150,
+      "bundle_bytes": 9522348,
       "lean_files": 2426,
-      "sha256": "ff72ff1781bc350fcb664b68778c329a436798b836868d071799d6e8bcb88198",
+      "sha256": "8febeeacae61398bd7a835a31458d8f0d943ef2205609c3a7a98e3f2ac44d9e8",
       "status": "updated",
-      "updated_at_utc": "2026-12-11T12:43:39Z"
+      "updated_at_utc": "2026-12-11T18:40:02Z"
     },
     "LuminaBench/solved-conjectures": {
       "full_name": "LuminaBench/solved-conjectures",
@@ -4487,13 +4487,13 @@
     },
     "lfglabs-dev/verity": {
       "full_name": "lfglabs-dev/verity",
-      "head_sha": "0311ea2486eb8b6c6fb1767a854fdce8d8d14bac",
+      "head_sha": "b7af4a0ae84f43f4392d9fc6e294ae64cf2c9d05",
       "bundle": "bundles/lfglabs-dev__verity.tar.gz",
-      "bundle_bytes": 4653146,
+      "bundle_bytes": 4653153,
       "lean_files": 1398,
-      "sha256": "22d5e26e56596d6c1db64367e343a0716da5e4e3a91c7be0fa5869d7b879298d",
+      "sha256": "8002ac594b915406c956894f1b2c63cafb6cdc9ec7030674934044030d8b3a36",
       "status": "updated",
-      "updated_at_utc": "2026-12-11T12:43:21Z"
+      "updated_at_utc": "2026-12-11T18:39:54Z"
     },
     "cristianoc/TScert": {
       "full_name": "cristianoc/TScert",
@@ -4847,13 +4847,13 @@
     },
     "todd866/nine-fourths": {
       "full_name": "todd866/nine-fourths",
-      "head_sha": "306c1237e33f00f87e182d47d3feefec28354d0c",
+      "head_sha": "a58e56e0c2f667c52f39e58e2731f3092e9179d8",
       "bundle": "bundles/todd866__nine-fourths.tar.gz",
-      "bundle_bytes": 4345011,
+      "bundle_bytes": 4405871,
       "lean_files": 626,
-      "sha256": "157db951d443e80f8c5be85380156c515b0d5cb7a06d88840b80c86732a74316",
+      "sha256": "0c730095ab5db53f9808dd1c703966bfd985937fa31c614656bfb323a53ab6c2",
       "status": "updated",
-      "updated_at_utc": "2026-12-11T12:43:19Z"
+      "updated_at_utc": "2026-12-11T18:39:53Z"
     },
     "succinctlabs/sp1-lean": {
       "full_name": "succinctlabs/sp1-lean",
@@ -10236,13 +10236,13 @@
     },
     "YinkaiYu/lean-cn-law": {
       "full_name": "YinkaiYu/lean-cn-law",
-      "head_sha": "a4cc6e46ce224f212f2b46f0b652058348ce2aa3",
+      "head_sha": "1f44b747ab63c21f9eb14b1037c606c284ec845d",
       "bundle": "bundles/YinkaiYu__lean-cn-law.tar.gz",
-      "bundle_bytes": 430635,
+      "bundle_bytes": 626526,
       "lean_files": 147,
-      "sha256": "75d7979541e4897366b670de18312dbf7debae501fb447eeadfa9a36b16d5043",
+      "sha256": "f83c764d57687e38f4cb642d62c23555c19a2068f4802cbfef4ddce36aa3bf71",
       "status": "updated",
-      "updated_at_utc": "2026-12-11T12:43:02Z"
+      "updated_at_utc": "2026-12-11T18:39:51Z"
     },
     "google-research/symmetric-q-stability-lean": {
       "full_name": "google-research/symmetric-q-stability-lean",
@@ -10686,13 +10686,13 @@
     },
     "LeanMachineLearning/LMLExplore": {
       "full_name": "LeanMachineLearning/LMLExplore",
-      "head_sha": "462410f80936277b31def6d257dea438fb9a86c6",
+      "head_sha": "5329c4cfd6dd1fefd89378cb5f971da922498e4d",
       "bundle": "bundles/LeanMachineLearning__LMLExplore.tar.gz",
-      "bundle_bytes": 3884351,
+      "bundle_bytes": 3897901,
       "lean_files": 983,
-      "sha256": "96472ea88cdc00ce18f3815d5f389e93de7d5bbb4426bce1d59dcab3a6c06abe",
+      "sha256": "8f87de3294c56443afff084dd4a569a48f6acdf0559c01b9583d71c138562dcf",
       "status": "updated",
-      "updated_at_utc": "2026-12-11T12:43:04Z"
+      "updated_at_utc": "2026-12-11T18:39:52Z"
     },
     "Robertboy18/TorchLean-Verified-Examples": {
       "full_name": "Robertboy18/TorchLean-Verified-Examples",
@@ -11036,13 +11036,13 @@
     },
     "awjreynolds/noctium": {
       "full_name": "awjreynolds/noctium",
-      "head_sha": "bacb0897882961183adaa83b1df2509c66121cfe",
+      "head_sha": "e5a9bb1ac13f157f641303293766de3a48f02d87",
       "bundle": "bundles/awjreynolds__noctium.tar.gz",
-      "bundle_bytes": 1820175,
+      "bundle_bytes": 1823044,
       "lean_files": 1050,
-      "sha256": "44a1d0e41256469a9811d748ee8e1eb1a6de9baaebf6fa4e83b4d02db2e22ecc",
+      "sha256": "8c4f3b6f7dcd576285d2407c86ae2d941f58b75e9c107f19df67c91e85e8b6f6",
       "status": "updated",
-      "updated_at_utc": "2026-12-11T12:43:15Z"
+      "updated_at_utc": "2026-12-11T18:39:52Z"
     },
     "elazarg/GameTheory": {
       "full_name": "elazarg/GameTheory",
@@ -11166,13 +11166,13 @@
     },
     "michalasobczak/nomystria-polskie-prawo-lean": {
       "full_name": "michalasobczak/nomystria-polskie-prawo-lean",
-      "head_sha": "3f0dcb1ce17b9409aa6318f1e49ef65d1491eaca",
+      "head_sha": "9754600a1a4698f063f2c86612c60a09e2017a3a",
       "bundle": "bundles/michalasobczak__nomystria-polskie-prawo-lean.tar.gz",
-      "bundle_bytes": 6894970,
+      "bundle_bytes": 6892995,
       "lean_files": 2283,
-      "sha256": "d347df6fce4b0f61ac245e4aabd55db182693cdd433efd2da43364f259a85ade",
+      "sha256": "ad4f46c2bd15d015d427e300a738e40d3bc47ccbd9de8b6841932fd1b24c156c",
       "status": "updated",
-      "updated_at_utc": "2026-12-11T12:43:18Z"
+      "updated_at_utc": "2026-12-11T18:39:55Z"
     },
     "Apsiape/explicit-game-exponential-entanglement": {
       "full_name": "Apsiape/explicit-game-exponential-entanglement",
@@ -11436,13 +11436,13 @@
     },
     "wcook04/proof-reader": {
       "full_name": "wcook04/proof-reader",
-      "head_sha": "6404b3c175011493487abd2059e875cbd9679f42",
+      "head_sha": "ebcd7b2ff27e07c4bee4ca6d40feb1a0f97a8b7d",
       "bundle": "bundles/wcook04__proof-reader.tar.gz",
-      "bundle_bytes": 11598810,
+      "bundle_bytes": 11598429,
       "lean_files": 4294,
-      "sha256": "c9095e8a6c3c3f3bafe7c106d9d8174f44cc6a39f5c0d96874d4c6167782f8b2",
+      "sha256": "2dad8745774d86019766dc4f1be09d8d4ee1c3dc151e154ce8d8a234ee76ed8f",
       "status": "updated",
-      "updated_at_utc": "2026-12-11T12:43:32Z"
+      "updated_at_utc": "2026-12-11T18:40:04Z"
     },
     "lean-dojo/FloatLib": {
       "full_name": "lean-dojo/FloatLib",
@@ -11586,13 +11586,13 @@
     },
     "iroha1203/AlgebraicArchitectureTheoryV2": {
       "full_name": "iroha1203/AlgebraicArchitectureTheoryV2",
-      "head_sha": "ac6ce37dd722ff9fd2da3ba7f8cd6ecc08b84f14",
+      "head_sha": "cdd60d6e4ea338f4f752fc9295c9bf0b7f64e8ee",
       "bundle": "bundles/iroha1203__AlgebraicArchitectureTheoryV2.tar.gz",
-      "bundle_bytes": 11251636,
+      "bundle_bytes": 11252032,
       "lean_files": 5577,
-      "sha256": "cfdd88ba75e34f550e478a797fe39a1e88e688d3a587be75c97a6f4c0667398c",
+      "sha256": "fb445e50a36fe35818d1efa717637a2668507af18685db29b600f3183fc054cb",
       "status": "updated",
-      "updated_at_utc": "2026-12-11T12:43:47Z"
+      "updated_at_utc": "2026-12-11T18:40:04Z"
     },
     "qinz1yang/differential-geometry": {
       "full_name": "qinz1yang/differential-geometry",
@@ -14116,13 +14116,13 @@
     },
     "Toolbloxindex/solved-problems": {
       "full_name": "Toolbloxindex/solved-problems",
-      "head_sha": "572fadf715a452ddcfc1b3245d3ab36f1425a4e6",
+      "head_sha": "41789f69bb7a487b1d3985818c1dde96140e6039",
       "bundle": "bundles/Toolbloxindex__solved-problems.tar.gz",
-      "bundle_bytes": 5676517,
+      "bundle_bytes": 6010892,
       "lean_files": 1006,
-      "sha256": "8b235e1d8ec8e0c98e0a8bd592dd9b54d4d7d47f7a8ad9f5eb2f602604d8c013",
+      "sha256": "05cecaae850e5998f6fed53d6e5a689c86901d97d28db831f102404db84424cf",
       "status": "updated",
-      "updated_at_utc": "2026-12-11T12:44:10Z"
+      "updated_at_utc": "2026-12-11T18:40:26Z"
     },
     "jsamar/erdos36-upper-bound-lean4": {
       "full_name": "jsamar/erdos36-upper-bound-lean4",
@@ -14536,13 +14536,13 @@
     },
     "lean-cn-law/lean-cn-law": {
       "full_name": "lean-cn-law/lean-cn-law",
-      "head_sha": "a4cc6e46ce224f212f2b46f0b652058348ce2aa3",
+      "head_sha": "1f44b747ab63c21f9eb14b1037c606c284ec845d",
       "bundle": "bundles/lean-cn-law__lean-cn-law.tar.gz",
-      "bundle_bytes": 430635,
+      "bundle_bytes": 626526,
       "lean_files": 147,
-      "sha256": "75d7979541e4897366b670de18312dbf7debae501fb447eeadfa9a36b16d5043",
+      "sha256": "f83c764d57687e38f4cb642d62c23555c19a2068f4802cbfef4ddce36aa3bf71",
       "status": "updated",
-      "updated_at_utc": "2026-12-11T12:43:03Z"
+      "updated_at_utc": "2026-12-11T18:39:51Z"
     },
     "jtraverso/dense-triangle-decompositions": {
       "full_name": "jtraverso/dense-triangle-decompositions",
@@ -14616,13 +14616,13 @@
     },
     "vjeux/slean": {
       "full_name": "vjeux/slean",
-      "head_sha": "3405a59ccd40982b95331e3ccc3f33b529efd2c8",
+      "head_sha": "a64e6e395a5c718944e111ec5231d085e14e6176",
       "bundle": "bundles/vjeux__slean.tar.gz",
-      "bundle_bytes": 186548,
+      "bundle_bytes": 190357,
       "lean_files": 337,
-      "sha256": "a185c3156116d78e48e73be90010db53448cb392be0b764778c511c7f4c00729",
+      "sha256": "4386049ac09d5e4404cc729a76b9606a64a430168eff549bd9126f84fb9d3eaa",
       "status": "updated",
-      "updated_at_utc": "2026-12-11T12:43:22Z"
+      "updated_at_utc": "2026-12-11T18:39:55Z"
     },
     "nocompiler-dev/h5i": {
       "full_name": "nocompiler-dev/h5i",
