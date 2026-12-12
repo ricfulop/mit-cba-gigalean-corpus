@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-12T06:46:46Z",
+  "updated_at_utc": "2026-12-12T06:47:07Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -588,13 +588,13 @@
     },
     "google-deepmind/formal-papers-2020": {
       "full_name": "google-deepmind/formal-papers-2020",
-      "head_sha": "8a6ed7899a687e472cc8043fa3d0335e0d0c6752",
+      "head_sha": "fd59c33d2d81bbcb52241791c1cda550048191c8",
       "bundle": "bundles/google-deepmind__formal-papers-2020.tar.gz",
-      "bundle_bytes": 57954691,
+      "bundle_bytes": 57963805,
       "lean_files": 5671,
-      "sha256": "7206959ff63271e094cf955d7b9a929e730abc3aa2a86dfcffdaa34797abdce9",
+      "sha256": "eab2ace30924c9980d34246ebc54e110c669222f9b8950af135233446c3b5035",
       "status": "updated",
-      "updated_at_utc": "2026-12-10T00:57:48Z"
+      "updated_at_utc": "2026-12-12T06:47:06Z"
     },
     "google-deepmind/formal-papers-2021": {
       "full_name": "google-deepmind/formal-papers-2021",
@@ -2017,13 +2017,13 @@
     },
     "google-deepmind/superhuman": {
       "full_name": "google-deepmind/superhuman",
-      "head_sha": "cec5818b73529a492d37c2cdc09e45d21dd368a0",
+      "head_sha": "40c1a885f5c9a8fee7fd857fce1d661ceb8210d9",
       "bundle": "bundles/google-deepmind__superhuman.tar.gz",
-      "bundle_bytes": 1056238,
+      "bundle_bytes": 1056280,
       "lean_files": 82,
-      "sha256": "637794c4dc39ff661bf9c9ab9854ecdf7253640ead953db52e9c7beace0c80cc",
+      "sha256": "b2f7ea4c3f105f705fdfa68c9f307de3d2f6884efebffe1a7cb1f4c1c381fed3",
       "status": "updated",
-      "updated_at_utc": "2026-12-08T00:46:56Z"
+      "updated_at_utc": "2026-12-12T06:46:55Z"
     },
     "thefundamentaltheor3m/Sphere-Packing-Lean": {
       "full_name": "thefundamentaltheor3m/Sphere-Packing-Lean",
@@ -2247,13 +2247,13 @@
     },
     "leanprover-community/lean4game": {
       "full_name": "leanprover-community/lean4game",
-      "head_sha": "8bbd34e708c66138642a7f1b9a9817d12ea8b893",
+      "head_sha": "8788b06b6623eb8db5563594fb17859f137dffcc",
       "bundle": "bundles/leanprover-community__lean4game.tar.gz",
-      "bundle_bytes": 68150,
+      "bundle_bytes": 68206,
       "lean_files": 64,
-      "sha256": "819d3ec8f5757ebd1c6f58ae19780570280f81ae94fb5202ac0c0c177a1347cb",
+      "sha256": "fb41db69991e022ea1fda6bc81eb15e7529754f3334499615268925087ffccbf",
       "status": "updated",
-      "updated_at_utc": "2026-12-08T00:47:18Z"
+      "updated_at_utc": "2026-12-12T06:46:47Z"
     },
     "verse-lab/veil": {
       "full_name": "verse-lab/veil",
@@ -2277,13 +2277,13 @@
     },
     "Verified-zkEVM/clean": {
       "full_name": "Verified-zkEVM/clean",
-      "head_sha": "59cb7fb22d8edefbb987c231517de490cb7b6e7e",
+      "head_sha": "5555f218821b9c0555d63a8710a03141282a87de",
       "bundle": "bundles/Verified-zkEVM__clean.tar.gz",
-      "bundle_bytes": 1270400,
-      "lean_files": 363,
-      "sha256": "089c12a34a7384f5e760b115afa35bfeb2463180a9c5dd7cf6f7c3163d6489a9",
+      "bundle_bytes": 1328281,
+      "lean_files": 373,
+      "sha256": "a903618521b212efa5b9d94503cddabf5c51c20d93b5ccbb57244015e083a340",
       "status": "updated",
-      "updated_at_utc": "2026-12-11T00:56:16Z"
+      "updated_at_utc": "2026-12-12T06:46:49Z"
     },
     "Paper-Proof/paperproof": {
       "full_name": "Paper-Proof/paperproof",
@@ -2357,13 +2357,13 @@
     },
     "Verified-zkEVM/VCVio": {
       "full_name": "Verified-zkEVM/VCVio",
-      "head_sha": "38a4f70a0d2f0f92a83ef0856d75130474ca5f18",
+      "head_sha": "a67dc14a18c8fb0327b8d23d7207652d5f318c29",
       "bundle": "bundles/Verified-zkEVM__VCVio.tar.gz",
-      "bundle_bytes": 6485333,
-      "lean_files": 2486,
-      "sha256": "dc68e87af7939a6ce814b2e7de0a47cbe5524109276ec0dec309d2f345ce14bd",
+      "bundle_bytes": 6540715,
+      "lean_files": 2494,
+      "sha256": "765a38ef10e7df7d0c5a7f83c1ef4821a556345ca4e4f25e5e6b9a60092e52a4",
       "status": "updated",
-      "updated_at_utc": "2026-12-11T06:49:15Z"
+      "updated_at_utc": "2026-12-12T06:47:07Z"
     },
     "lambdaclass/concrete": {
       "full_name": "lambdaclass/concrete",
@@ -4157,33 +4157,33 @@
     },
     "mit-pdos/perennial": {
       "full_name": "mit-pdos/perennial",
-      "head_sha": "75d7b1939db32c4bd559f4780f1f98f266098a42",
+      "head_sha": "f90eafd53ba12618c189fb98e4fffed6d66cc2d9",
       "bundle": "bundles/mit-pdos__perennial.tar.gz",
-      "bundle_bytes": 3089889,
-      "lean_files": 3019,
-      "sha256": "aad32636a822316d554eacb4fceeaa909690162bdd8fbeeb56422b8528e74023",
+      "bundle_bytes": 3113675,
+      "lean_files": 3039,
+      "sha256": "8802b9cf42d1850044f62828bd964c2e97a0287379129da15204b0e2c609b5ba",
       "status": "updated",
-      "updated_at_utc": "2026-12-11T12:43:24Z"
+      "updated_at_utc": "2026-12-12T06:46:57Z"
     },
     "Broyojo/python-formalization": {
       "full_name": "Broyojo/python-formalization",
-      "head_sha": "ec5b7a248a36e3583fa5fa008a48d35b319b0ab6",
+      "head_sha": "a6bfeb156988ee401a6e4aa89c8dbe8935222983",
       "bundle": "bundles/Broyojo__python-formalization.tar.gz",
-      "bundle_bytes": 9182588,
-      "lean_files": 1903,
-      "sha256": "2a0d772d55d192b7b1a5741c3e855982eae3f652320ddb8cf56f961303602d4a",
+      "bundle_bytes": 9326213,
+      "lean_files": 1969,
+      "sha256": "2a8601b374ae6ba9e3ef1bed4af2c85466d2fd6e05457632f0c71e4549c37f53",
       "status": "updated",
-      "updated_at_utc": "2026-12-12T00:56:08Z"
+      "updated_at_utc": "2026-12-12T06:46:53Z"
     },
     "leanprover/con-ron": {
       "full_name": "leanprover/con-ron",
-      "head_sha": "f8771bc976cf9c9e0ff91bf7ab21872e4fcfe0a1",
+      "head_sha": "cc268a983e189e86385df0c671c4c494a9bf8eb8",
       "bundle": "bundles/leanprover__con-ron.tar.gz",
-      "bundle_bytes": 4053586,
+      "bundle_bytes": 4056085,
       "lean_files": 521,
-      "sha256": "9b84ff90eb6aa218a8de98bdfccb20c3a48f08dbc5b0134bffeb5f70ca4b15fd",
+      "sha256": "2f38c5611f3eeec6f11d6bcf3f3e92a911c649724888fcf118e33c916ba0678b",
       "status": "updated",
-      "updated_at_utc": "2026-12-11T06:49:10Z"
+      "updated_at_utc": "2026-12-12T06:46:55Z"
     },
     "momonpya/eggshell": {
       "full_name": "momonpya/eggshell",
@@ -4207,23 +4207,23 @@
     },
     "aquariuslab/aquarius": {
       "full_name": "aquariuslab/aquarius",
-      "head_sha": "5995e47105ecd8140a1287d19af64476e2eee164",
+      "head_sha": "3546882feab1a4f4ce8c1893638e48dc189da061",
       "bundle": "bundles/aquariuslab__aquarius.tar.gz",
-      "bundle_bytes": 126478,
+      "bundle_bytes": 126476,
       "lean_files": 23,
-      "sha256": "dfacf3463671a9c9157b4029efabf33f573626363f7fe1cc0ae1f5511227708d",
+      "sha256": "cb9797f688db3bd2d472610fc7ded87d7cc25ed7f9d2c9b3a6bab1912324d9ab",
       "status": "updated",
-      "updated_at_utc": "2026-12-11T06:49:12Z"
+      "updated_at_utc": "2026-12-12T06:46:58Z"
     },
     "kumagi/tinylamb": {
       "full_name": "kumagi/tinylamb",
-      "head_sha": "f60cadd1d3c551bd0104e106e71198fe65fe1007",
+      "head_sha": "e42f49f78e65fb4e7f8fb4d90ad15f6d8f79c467",
       "bundle": "bundles/kumagi__tinylamb.tar.gz",
-      "bundle_bytes": 8228232,
+      "bundle_bytes": 8228516,
       "lean_files": 8078,
-      "sha256": "4bcc4097a8bffdc6d221e7cc058b32ddf5e21dbc63d592cceeda5416075ac670",
+      "sha256": "b708458fe774ef3f8d978b4cdfbd4e7646b4aac74b66d3507efd27a45c0962e0",
       "status": "updated",
-      "updated_at_utc": "2026-12-11T06:49:12Z"
+      "updated_at_utc": "2026-12-12T06:46:52Z"
     },
     "AeneasVerif/kraken": {
       "full_name": "AeneasVerif/kraken",
@@ -4637,13 +4637,13 @@
     },
     "aquariuslab/computer": {
       "full_name": "aquariuslab/computer",
-      "head_sha": "5995e47105ecd8140a1287d19af64476e2eee164",
+      "head_sha": "3546882feab1a4f4ce8c1893638e48dc189da061",
       "bundle": "bundles/aquariuslab__computer.tar.gz",
-      "bundle_bytes": 126478,
+      "bundle_bytes": 126476,
       "lean_files": 23,
-      "sha256": "dfacf3463671a9c9157b4029efabf33f573626363f7fe1cc0ae1f5511227708d",
+      "sha256": "cb9797f688db3bd2d472610fc7ded87d7cc25ed7f9d2c9b3a6bab1912324d9ab",
       "status": "updated",
-      "updated_at_utc": "2026-12-11T06:49:12Z"
+      "updated_at_utc": "2026-12-12T06:47:00Z"
     },
     "stefanpenner/git-mq": {
       "full_name": "stefanpenner/git-mq",
@@ -6166,13 +6166,13 @@
     },
     "lean-dojo/PDEAtlas": {
       "full_name": "lean-dojo/PDEAtlas",
-      "head_sha": "69b65dd04186182aa355898ce14a82f2ba3a8834",
+      "head_sha": "5667695a5658fd715b2b0066e961f33fe056b258",
       "bundle": "bundles/lean-dojo__PDEAtlas.tar.gz",
-      "bundle_bytes": 13863118,
+      "bundle_bytes": 13863126,
       "lean_files": 6939,
-      "sha256": "e96060489add60cd79ad2564430282d538be8a063f6a9346a186cc2094281f14",
+      "sha256": "04a8d389d3bb9ac7cbac99755bec7e317295c7f01dcf165a28edf95a77fb8a94",
       "status": "updated",
-      "updated_at_utc": "2026-12-09T18:37:29Z"
+      "updated_at_utc": "2026-12-12T06:46:48Z"
     },
     "WuProver/GroebnerTactic": {
       "full_name": "WuProver/GroebnerTactic",
@@ -11216,13 +11216,13 @@
     },
     "lexifina/lean-tax-models": {
       "full_name": "lexifina/lean-tax-models",
-      "head_sha": "29d07f179e5acff7b4886e99310751d5471aa00a",
+      "head_sha": "f74a18be9db5b81abcbe1519f0cce904063b4043",
       "bundle": "bundles/lexifina__lean-tax-models.tar.gz",
-      "bundle_bytes": 13165795,
-      "lean_files": 5873,
-      "sha256": "4e2a67362af8105bd04b7a986740601d5e26ce47eadb8843e4a97112ce442d7d",
+      "bundle_bytes": 14457121,
+      "lean_files": 5999,
+      "sha256": "ee1727a9534709e8ec2ed2593668c1b685a64e6993603b0fb74f203e9833dafc",
       "status": "updated",
-      "updated_at_utc": "2026-12-10T06:50:42Z"
+      "updated_at_utc": "2026-12-12T06:46:49Z"
     },
     "thomasnormal/proglib": {
       "full_name": "thomasnormal/proglib",
@@ -14616,13 +14616,13 @@
     },
     "vjeux/slean": {
       "full_name": "vjeux/slean",
-      "head_sha": "2f9e15928ad8b0b3b6b2051526ec948ad3799546",
+      "head_sha": "903957c5835f28762812395a15385a41c61e9bda",
       "bundle": "bundles/vjeux__slean.tar.gz",
-      "bundle_bytes": 199812,
-      "lean_files": 337,
-      "sha256": "ca9e4d5df52b4f0378c89633cbe04911998b7dcfd599bd8bd46dd75ef77b9f85",
+      "bundle_bytes": 222245,
+      "lean_files": 415,
+      "sha256": "049164d2d136d6964675a2360a2ff68b1a03c3ec977e31f68c66be013ad336e5",
       "status": "updated",
-      "updated_at_utc": "2026-12-12T00:56:05Z"
+      "updated_at_utc": "2026-12-12T06:47:04Z"
     },
     "nocompiler-dev/h5i": {
       "full_name": "nocompiler-dev/h5i",
@@ -15323,6 +15323,16 @@
       "sha256": "5ec2d08a0469975a5c0fd0070efd181c8498dff3404bd7a338adf6badd9ef564",
       "status": "updated",
       "updated_at_utc": "2026-12-12T06:46:46Z"
+    },
+    "platypii/integer-mult-bounds-lean": {
+      "full_name": "platypii/integer-mult-bounds-lean",
+      "head_sha": "47580a68e414bcbf06f2dbcd87d5ef4a99ee0618",
+      "bundle": "bundles/platypii__integer-mult-bounds-lean.tar.gz",
+      "bundle_bytes": 27086341,
+      "lean_files": 13585,
+      "sha256": "17bed39b835e420e7d30be79ab356a959aa4f932d8e99acde606b850f089886a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-12T06:47:01Z"
     }
   }
 }
