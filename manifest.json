@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-12T00:56:34Z",
+  "updated_at_utc": "2026-12-12T06:45:54Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -13,13 +13,13 @@
     },
     "google-deepmind/formal-papers-pre1500": {
       "full_name": "google-deepmind/formal-papers-pre1500",
-      "head_sha": "70c4fe221e5936c65c13b730ff1c67ae245c5d7b",
+      "head_sha": "ca3dc62855a472ca636118e632858006e44aab64",
       "bundle": "bundles/google-deepmind__formal-papers-pre1500.tar.gz",
-      "bundle_bytes": 8868,
+      "bundle_bytes": 8867,
       "lean_files": 1,
-      "sha256": "64aa87bc086ae801208153a77c6289b1e503225119c2a75127c09296594503a9",
+      "sha256": "ca72807aecd8e26947ec06644fd41ed184226387de4d62910434f0e20bb4a416",
       "status": "updated",
-      "updated_at_utc": "2026-12-08T00:46:20Z"
+      "updated_at_utc": "2026-12-12T06:45:54Z"
     },
     "Sanexxxx777/ProofForge": {
       "full_name": "Sanexxxx777/ProofForge",
@@ -33,63 +33,63 @@
     },
     "google-deepmind/formal-papers-2007": {
       "full_name": "google-deepmind/formal-papers-2007",
-      "head_sha": "c3fc6cb0918874592acc1493b93809952aea36b4",
+      "head_sha": "d18368a88b308bb854b004364d28440d7a7f20a6",
       "bundle": "bundles/google-deepmind__formal-papers-2007.tar.gz",
-      "bundle_bytes": 117256,
+      "bundle_bytes": 117243,
       "lean_files": 20,
-      "sha256": "4dcaff79fdc960e2c62144b58752afcab6dda75c3fc8761383cd7d2c470e4dd2",
+      "sha256": "1b7c23ae1ca7c83cd92cb062901e543e50279cc3e141dbb2544f9132b697857d",
       "status": "updated",
-      "updated_at_utc": "2026-12-08T00:46:21Z"
+      "updated_at_utc": "2026-12-12T06:45:54Z"
     },
     "google-deepmind/formal-papers-2006": {
       "full_name": "google-deepmind/formal-papers-2006",
-      "head_sha": "156c85db4f7051091ee78f02ad23bcf4b8cdd504",
+      "head_sha": "8fada2670eefc8c4c1d860f21dad3df4795251e7",
       "bundle": "bundles/google-deepmind__formal-papers-2006.tar.gz",
-      "bundle_bytes": 176242,
+      "bundle_bytes": 176226,
       "lean_files": 15,
-      "sha256": "aa88262b364f84f1b274ef3adf044f546364baaf36ad0f69030c4339bbedcf67",
+      "sha256": "2907fe4dff299b14c2f6df8ba94f24c1ae8ea2cef9f165c27b359c764066caa0",
       "status": "updated",
-      "updated_at_utc": "2026-12-08T00:46:20Z"
+      "updated_at_utc": "2026-12-12T06:45:54Z"
     },
     "google-deepmind/formal-papers-1960s": {
       "full_name": "google-deepmind/formal-papers-1960s",
-      "head_sha": "71ff313c3904c8fd4bb1ab74263c9f8735af4a0a",
+      "head_sha": "5b77d0782cf2d821187a18df12406c0d87c86119",
       "bundle": "bundles/google-deepmind__formal-papers-1960s.tar.gz",
-      "bundle_bytes": 11533,
+      "bundle_bytes": 11534,
       "lean_files": 1,
-      "sha256": "d175b5340a5b8b221149f06fa7767c73799569fd4e04464d5d741b07d81b37b3",
+      "sha256": "74b0a1d3aad9d7f6632cfb305e561fbb88b990af1b78f142b16f8dba76bcc138",
       "status": "updated",
-      "updated_at_utc": "2026-12-08T00:46:20Z"
+      "updated_at_utc": "2026-12-12T06:45:54Z"
     },
     "google-deepmind/formal-papers-1700s": {
       "full_name": "google-deepmind/formal-papers-1700s",
-      "head_sha": "8633ae193d8596839c546db2c7aeda24b34d6c1e",
+      "head_sha": "27666b75f0873804d57a5730c147713b0c863e64",
       "bundle": "bundles/google-deepmind__formal-papers-1700s.tar.gz",
-      "bundle_bytes": 16158,
+      "bundle_bytes": 16156,
       "lean_files": 1,
-      "sha256": "090b305800ce9281c5801deb9940dbd853fe4349aa79e83ec3a105351f868d4d",
+      "sha256": "4dccce31b6403bab232e7bcb6daa0d4bedf7bbbc418096ef5af1c97875845a30",
       "status": "updated",
-      "updated_at_utc": "2026-12-08T00:46:21Z"
+      "updated_at_utc": "2026-12-12T06:45:54Z"
     },
     "google-deepmind/formal-papers-2004": {
       "full_name": "google-deepmind/formal-papers-2004",
-      "head_sha": "c79c569bbc96c1c8c865d10448153b2eb6c2d4bb",
+      "head_sha": "af8e4afe19ab9c63211c52f52732252d1bc11313",
       "bundle": "bundles/google-deepmind__formal-papers-2004.tar.gz",
-      "bundle_bytes": 122841,
+      "bundle_bytes": 122840,
       "lean_files": 12,
-      "sha256": "9427630fc1ff7bc48894d98910cb4556af8be89ea6cc14caa989cbd200071e0b",
+      "sha256": "94ee7efa3b18f107dbfa25ab1e9cbd49779abc74f3dba6803299fb0a8b7609ee",
       "status": "updated",
-      "updated_at_utc": "2026-12-08T00:46:20Z"
+      "updated_at_utc": "2026-12-12T06:45:54Z"
     },
     "google-deepmind/formal-papers-1500s": {
       "full_name": "google-deepmind/formal-papers-1500s",
-      "head_sha": "b004af66fe3741a066cb68063f1f77d6283a46f1",
+      "head_sha": "07d6c5d0c8bf1853c591b5f551d88ad532985a7f",
       "bundle": "bundles/google-deepmind__formal-papers-1500s.tar.gz",
-      "bundle_bytes": 19883,
+      "bundle_bytes": 19884,
       "lean_files": 1,
-      "sha256": "d73fd479c1225f1df73c3540e5ab27cf46c840885ca045660de35dc65fd1d5eb",
+      "sha256": "3f309e7c6bfc34323a7a082b15884a52724121cf06084307f0580c4bda474fcc",
       "status": "updated",
-      "updated_at_utc": "2026-12-08T00:46:21Z"
+      "updated_at_utc": "2026-12-12T06:45:54Z"
     },
     "google-deepmind/formal-papers-2005": {
       "full_name": "google-deepmind/formal-papers-2005",
@@ -103,33 +103,33 @@
     },
     "google-deepmind/formal-papers-1970s": {
       "full_name": "google-deepmind/formal-papers-1970s",
-      "head_sha": "640173bfe124f8ce6b0a716c3c02bd80e28f110c",
+      "head_sha": "b08b202955b37b9bc69d9d378e16092588f5ee13",
       "bundle": "bundles/google-deepmind__formal-papers-1970s.tar.gz",
-      "bundle_bytes": 20033,
+      "bundle_bytes": 20031,
       "lean_files": 1,
-      "sha256": "b2407feea8253119b031907a33cbe562501056f021dc487c9680ca44e7965746",
+      "sha256": "a4e37cdd4d2331e1471c8aad83b6413505a52925b2390196c9d23ccca321ae49",
       "status": "updated",
-      "updated_at_utc": "2026-12-08T00:46:21Z"
+      "updated_at_utc": "2026-12-12T06:45:54Z"
     },
     "google-deepmind/formal-papers-1800s": {
       "full_name": "google-deepmind/formal-papers-1800s",
-      "head_sha": "d139ab7dec1402f787ee756f42f5fd160bf2821f",
+      "head_sha": "ac90513ca7b645f8adf28ddb04efa8bd86c5b94d",
       "bundle": "bundles/google-deepmind__formal-papers-1800s.tar.gz",
-      "bundle_bytes": 21463,
+      "bundle_bytes": 21462,
       "lean_files": 1,
-      "sha256": "908b46c582803b5e13e1981d45ee37e95f38b7a1097f3f8b3369383c5934da44",
+      "sha256": "5748441250b062cc3c6e886903797e49aa69eda572ba7889fb5de4852274ec7e",
       "status": "updated",
-      "updated_at_utc": "2026-12-08T00:46:21Z"
+      "updated_at_utc": "2026-12-12T06:45:54Z"
     },
     "google-deepmind/formal-papers-1920s": {
       "full_name": "google-deepmind/formal-papers-1920s",
-      "head_sha": "d2be8f871f2397a21924b7843b9bcc3aa988052c",
+      "head_sha": "df2869fe54dcad3809b834e2366957f69657fcb4",
       "bundle": "bundles/google-deepmind__formal-papers-1920s.tar.gz",
-      "bundle_bytes": 21197,
+      "bundle_bytes": 21192,
       "lean_files": 1,
-      "sha256": "bbca366087e2dddcd08fcd3edaa2f91fec83c88a06c1097fce73b3b1a2daeb33",
+      "sha256": "9cdafbbcc1343d8fb6939a3e667c6ae786598fa61f1cce1dbc30c09af2fecd41",
       "status": "updated",
-      "updated_at_utc": "2026-12-08T00:46:21Z"
+      "updated_at_utc": "2026-12-12T06:45:54Z"
     },
     "AxiomMath/gdm-formal-conjectures": {
       "full_name": "AxiomMath/gdm-formal-conjectures",
@@ -143,23 +143,23 @@
     },
     "google-deepmind/formal-papers-1900s": {
       "full_name": "google-deepmind/formal-papers-1900s",
-      "head_sha": "29b8066bf369c7165d6a63e8766df1780a225ced",
+      "head_sha": "5f598859e1769dfa683673e217d44e6ec1cbb070",
       "bundle": "bundles/google-deepmind__formal-papers-1900s.tar.gz",
-      "bundle_bytes": 23114,
+      "bundle_bytes": 23111,
       "lean_files": 2,
-      "sha256": "ecc5531a784f04a89ae2a9bafdd6fb7aaf6d7f4bae6cb47889a944b4bfe78478",
+      "sha256": "90ecd41474e7995ecccef7cb27d1231e37f6bba627a4e8d605dc5d175866792b",
       "status": "updated",
-      "updated_at_utc": "2026-12-08T00:46:21Z"
+      "updated_at_utc": "2026-12-12T06:45:54Z"
     },
     "google-deepmind/formal-papers-1910s": {
       "full_name": "google-deepmind/formal-papers-1910s",
-      "head_sha": "4ece1f8d0774f89e890255c9fb35899fb0f97e08",
+      "head_sha": "ffd31916f0f9114289cdf3c207a9c66331a7dbfb",
       "bundle": "bundles/google-deepmind__formal-papers-1910s.tar.gz",
-      "bundle_bytes": 25117,
+      "bundle_bytes": 25114,
       "lean_files": 2,
-      "sha256": "8a1665fb66502e41c494d76d661a10b82cb5dd448befac5ec1ee6a159f15d16f",
+      "sha256": "a2f8676e634dc049db3260493599f31829ed629c2975c89403ace0c78d4e3dd8",
       "status": "updated",
-      "updated_at_utc": "2026-12-08T00:46:21Z"
+      "updated_at_utc": "2026-12-12T06:45:54Z"
     },
     "google-deepmind/formal-papers-1600s": {
       "full_name": "google-deepmind/formal-papers-1600s",
@@ -14833,6 +14833,36 @@
       "sha256": "172cad69cfcdff80f18d6daf586df1b0237bfc9049ce9cd10d92167288793f8d",
       "status": "updated",
       "updated_at_utc": "2026-12-11T12:43:28Z"
+    },
+    "mnn31/erdos-367-abc-palomar": {
+      "full_name": "mnn31/erdos-367-abc-palomar",
+      "head_sha": "5bedfdfb8b43f1647f3f7203bbcd271f40f1a0d5",
+      "bundle": "bundles/mnn31__erdos-367-abc-palomar.tar.gz",
+      "bundle_bytes": 14308,
+      "lean_files": 5,
+      "sha256": "ce5dfe0c99d8c74ff3337c3298aaff6afee7a85c7cb6f755f7b241aec60bcfaf",
+      "status": "updated",
+      "updated_at_utc": "2026-12-12T06:45:54Z"
+    },
+    "XLHsy/palomar-erdos-1048": {
+      "full_name": "XLHsy/palomar-erdos-1048",
+      "head_sha": "68883ddb9b4e46a589c35d5788e4b0099ae58ce3",
+      "bundle": "bundles/XLHsy__palomar-erdos-1048.tar.gz",
+      "bundle_bytes": 21705,
+      "lean_files": 2,
+      "sha256": "dd496aa8f8a5aeacbfdc8fabd8888d7a7d1b2f9233d43162a2c64df065ee716a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-12T06:45:54Z"
+    },
+    "jquesnelle/pdc-dual-parametric-gf2k-lean": {
+      "full_name": "jquesnelle/pdc-dual-parametric-gf2k-lean",
+      "head_sha": "fc28a6a705c385e1ac4bba3a5b88ec578b9672c0",
+      "bundle": "bundles/jquesnelle__pdc-dual-parametric-gf2k-lean.tar.gz",
+      "bundle_bytes": 32979,
+      "lean_files": 5,
+      "sha256": "de02a2e0790a7abedc1429ebb2dd6f00df42ca7e4668303d11bfcdbd7c992d63",
+      "status": "updated",
+      "updated_at_utc": "2026-12-12T06:45:54Z"
     }
   }
 }
