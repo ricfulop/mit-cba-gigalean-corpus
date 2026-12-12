@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-12T06:45:59Z",
+  "updated_at_utc": "2026-12-12T06:46:04Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -222,13 +222,13 @@
     },
     "google-deepmind/formal-papers-1940s": {
       "full_name": "google-deepmind/formal-papers-1940s",
-      "head_sha": "4c629031561efb545b5668ba5663f1da27b030e1",
+      "head_sha": "49ac85bc240a354cec0f83f955f72a6c9ba3cc3f",
       "bundle": "bundles/google-deepmind__formal-papers-1940s.tar.gz",
-      "bundle_bytes": 85896,
+      "bundle_bytes": 85893,
       "lean_files": 5,
-      "sha256": "0a6b02be9e8350b14850823ee748573ebc2aad8a27b54d3ad2614bd27958ce0f",
+      "sha256": "24d9c8671beae989313f790366863b8889a00864d13da5b027a33f5e23becc8d",
       "status": "updated",
-      "updated_at_utc": "2026-12-08T00:46:23Z"
+      "updated_at_utc": "2026-12-12T06:45:56Z"
     },
     "BruceLoveLee000/erdos-lean-proofs": {
       "full_name": "BruceLoveLee000/erdos-lean-proofs",
@@ -242,13 +242,13 @@
     },
     "google-deepmind/formal-papers-2002": {
       "full_name": "google-deepmind/formal-papers-2002",
-      "head_sha": "330f9da335c602aa8d405329218a32297d659bfd",
+      "head_sha": "ba054297fb6bebe8c5322423be698c2b12edc2dc",
       "bundle": "bundles/google-deepmind__formal-papers-2002.tar.gz",
-      "bundle_bytes": 96432,
+      "bundle_bytes": 96426,
       "lean_files": 9,
-      "sha256": "e8cfa267aa1c72836dfc02c96f8d7ecd0ff902488d34d02b11bf8147809a91be",
+      "sha256": "aad3f578415bbd9f36b5a4dc4035713019104966e68680f90947383bef9ab7c2",
       "status": "updated",
-      "updated_at_utc": "2026-12-08T00:46:23Z"
+      "updated_at_utc": "2026-12-12T06:45:56Z"
     },
     "Goedel-LM/Goedel-Prover": {
       "full_name": "Goedel-LM/Goedel-Prover",
@@ -261,33 +261,33 @@
     },
     "google-deepmind/formal-papers-1990s": {
       "full_name": "google-deepmind/formal-papers-1990s",
-      "head_sha": "cc99db48c8402cd3d2e4f8e8b7efba837d5dab81",
+      "head_sha": "d3dbe92ab36636a8a624802064d32786572bc00b",
       "bundle": "bundles/google-deepmind__formal-papers-1990s.tar.gz",
-      "bundle_bytes": 123744,
+      "bundle_bytes": 123738,
       "lean_files": 9,
-      "sha256": "7d3603cf7afae8d93670df65aecf6dec9cb364025927a3d13962611ff19358f5",
+      "sha256": "20a4b0e85243917dab1853ddfa3a73694d5ff1072c5341c4b3c487bb02710b4a",
       "status": "updated",
-      "updated_at_utc": "2026-12-08T00:46:24Z"
+      "updated_at_utc": "2026-12-12T06:45:57Z"
     },
     "google-deepmind/formal-papers-2000": {
       "full_name": "google-deepmind/formal-papers-2000",
-      "head_sha": "bf31da00073de38df39bb57ef7503d84e13124cd",
+      "head_sha": "c6f48b9b4655c8190836c078a44d0162e9e69ec1",
       "bundle": "bundles/google-deepmind__formal-papers-2000.tar.gz",
-      "bundle_bytes": 121388,
+      "bundle_bytes": 121377,
       "lean_files": 11,
-      "sha256": "7d89ea0f679a5a2fabb9aa12e91fc85aface44463c767ebb0df77e62d3ddce03",
+      "sha256": "84e2c67a59800af6ba1b9af2cb133b5672e4b07933f25f9ad8545179315fc953",
       "status": "updated",
-      "updated_at_utc": "2026-12-08T00:46:24Z"
+      "updated_at_utc": "2026-12-12T06:45:57Z"
     },
     "google-deepmind/formal-papers-2001": {
       "full_name": "google-deepmind/formal-papers-2001",
-      "head_sha": "6370156a739ed09736beb17c36e7404d7cdad39f",
+      "head_sha": "35b5a8a219288e2ee9d322666b20365abbdd7a33",
       "bundle": "bundles/google-deepmind__formal-papers-2001.tar.gz",
-      "bundle_bytes": 219221,
+      "bundle_bytes": 219234,
       "lean_files": 17,
-      "sha256": "550f616b2904b3649e8f43b0fe173cb903036092d4145cddca10d16ba4381e7e",
+      "sha256": "dac4626aca905bbfba326b8fff89929ea443128af7552f9788475b96c1873629",
       "status": "updated",
-      "updated_at_utc": "2026-12-08T00:46:25Z"
+      "updated_at_utc": "2026-12-12T06:45:57Z"
     },
     "google-deepmind/formal-papers-2008": {
       "full_name": "google-deepmind/formal-papers-2008",
@@ -7376,13 +7376,13 @@
     },
     "hhu-adam/lean-i18n": {
       "full_name": "hhu-adam/lean-i18n",
-      "head_sha": "b932dae1f0872da19f53594ddb922fead0d7b793",
+      "head_sha": "e8f2b862e7929ebc155f54ea0b54f370f772a6f0",
       "bundle": "bundles/hhu-adam__lean-i18n.tar.gz",
-      "bundle_bytes": 26120,
+      "bundle_bytes": 26146,
       "lean_files": 26,
-      "sha256": "9054127726497b1086042b7999b2ace901d80e6d480009d42a70de0cd8517620",
+      "sha256": "d1cf02fb252e4f2b2719be310afebaf98803087f9c04356fad9758eb43abc93f",
       "status": "updated",
-      "updated_at_utc": "2026-12-10T06:49:15Z"
+      "updated_at_utc": "2026-12-12T06:45:57Z"
     },
     "sanghack81/SCMMAB-NIPS2018": {
       "full_name": "sanghack81/SCMMAB-NIPS2018",
@@ -12576,13 +12576,13 @@
     },
     "0thernes/erdos-142-ten-frontiers": {
       "full_name": "0thernes/erdos-142-ten-frontiers",
-      "head_sha": "fd362e1918914be1970697d14cc3e1e63a9bd7ea",
+      "head_sha": "30528345af76f4597fff1fab317832fef6ad5cdd",
       "bundle": "bundles/0thernes__erdos-142-ten-frontiers.tar.gz",
-      "bundle_bytes": 100770,
-      "lean_files": 24,
-      "sha256": "502ac453b0d04d66007af9cddff60233a296a5947cfdc9879911ec373fe7f256",
+      "bundle_bytes": 104907,
+      "lean_files": 26,
+      "sha256": "94897cc46227e6d598333cc22a158da57f40debdf10f9227167543a11db25d0d",
       "status": "updated",
-      "updated_at_utc": "2026-12-11T00:55:38Z"
+      "updated_at_utc": "2026-12-12T06:45:57Z"
     },
     "gdahia/HypergraphRemovalLemma": {
       "full_name": "gdahia/HypergraphRemovalLemma",
@@ -14276,13 +14276,13 @@
     },
     "designbynumbers/samc-lean": {
       "full_name": "designbynumbers/samc-lean",
-      "head_sha": "9d483f18ec6df1595962c852909d56b33903a0d9",
+      "head_sha": "650d8676925ddfe8665b625b14abd4831163b2da",
       "bundle": "bundles/designbynumbers__samc-lean.tar.gz",
-      "bundle_bytes": 67953,
+      "bundle_bytes": 68086,
       "lean_files": 46,
-      "sha256": "65d483f721a34377a6c4c3abda30f452218d97566263171f7c1b3d194db21e00",
+      "sha256": "bb25f2d2614a9ca626aa26079f458b3c96fbf76c566d7bdde431dfc14931c424",
       "status": "updated",
-      "updated_at_utc": "2026-12-11T06:48:44Z"
+      "updated_at_utc": "2026-12-12T06:45:56Z"
     },
     "rleshner/graph-state-false-approvals": {
       "full_name": "rleshner/graph-state-false-approvals",
@@ -14943,6 +14943,76 @@
       "sha256": "b57613401aaed0ef72392beeee54c9cf8bb0e19c674d16b314564e24a3c83856",
       "status": "updated",
       "updated_at_utc": "2026-12-12T06:45:56Z"
+    },
+    "nyapicom/erdos65-cycle-lengths": {
+      "full_name": "nyapicom/erdos65-cycle-lengths",
+      "head_sha": "624a6fc109db9415a7e8976c02e1f18ee719ed7c",
+      "bundle": "bundles/nyapicom__erdos65-cycle-lengths.tar.gz",
+      "bundle_bytes": 85875,
+      "lean_files": 6,
+      "sha256": "a567c39faaa14d9fa8bc929a481f41ed6cffca7284cdbd32497e5374a641df37",
+      "status": "updated",
+      "updated_at_utc": "2026-12-12T06:45:56Z"
+    },
+    "axiom-archivist/correlated-judges-minimax-lean4": {
+      "full_name": "axiom-archivist/correlated-judges-minimax-lean4",
+      "head_sha": "9f7aa578d1e3442d7232ccc302aa5b5ff255ad79",
+      "bundle": "bundles/axiom-archivist__correlated-judges-minimax-lean4.tar.gz",
+      "bundle_bytes": 26741,
+      "lean_files": 3,
+      "sha256": "6c812e8b4533fea1ff6cf05ebb2f7f54c13e062b8596bf39e9704d9cab6dce3c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-12T06:45:56Z"
+    },
+    "jquesnelle/spectral-turan-icosahedron-lean": {
+      "full_name": "jquesnelle/spectral-turan-icosahedron-lean",
+      "head_sha": "de38d3bda5bdc332c93002084522d53a0d272559",
+      "bundle": "bundles/jquesnelle__spectral-turan-icosahedron-lean.tar.gz",
+      "bundle_bytes": 76055,
+      "lean_files": 89,
+      "sha256": "84546bd1f4e9ded8671fa4bdd724436f0cf70b0ff8e3a42ba492ada25bf88180",
+      "status": "updated",
+      "updated_at_utc": "2026-12-12T06:45:56Z"
+    },
+    "insammael/stable-marriage-f6-lean": {
+      "full_name": "insammael/stable-marriage-f6-lean",
+      "head_sha": "b0dd38b698f0af70bc9af6831f3046b152d3846d",
+      "bundle": "bundles/insammael__stable-marriage-f6-lean.tar.gz",
+      "bundle_bytes": 57208,
+      "lean_files": 23,
+      "sha256": "6c518e2c5fd2f5aebc9dc473b0b3c6e9d0d4d6c1ba271ae8eccab99faf2e05fe",
+      "status": "updated",
+      "updated_at_utc": "2026-12-12T06:45:56Z"
+    },
+    "ChironTheCentaur/rh-lab-erdos50": {
+      "full_name": "ChironTheCentaur/rh-lab-erdos50",
+      "head_sha": "fa28f3f379d58df4ced5de0b99546c9fe82a3bb1",
+      "bundle": "bundles/ChironTheCentaur__rh-lab-erdos50.tar.gz",
+      "bundle_bytes": 93005,
+      "lean_files": 25,
+      "sha256": "0959d5c014f6142af7baa47599d2b5eea6d059b569baf91b2d6900d84b8237a0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-12T06:45:56Z"
+    },
+    "DICTOR-Master/dicto-keyed-stackings-lean": {
+      "full_name": "DICTOR-Master/dicto-keyed-stackings-lean",
+      "head_sha": "42bb1b125a35feaa97d9859dd7f8f7c3bd242209",
+      "bundle": "bundles/DICTOR-Master__dicto-keyed-stackings-lean.tar.gz",
+      "bundle_bytes": 77731,
+      "lean_files": 44,
+      "sha256": "b8a1477fc2195e99b31c9e6f5e5ff50b3a96dde6f904b0da86ddee0f79d1dea0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-12T06:45:56Z"
+    },
+    "gdahia/MulticolourRamsey": {
+      "full_name": "gdahia/MulticolourRamsey",
+      "head_sha": "4b27456a58120aa45fb6597857b763de37601462",
+      "bundle": "bundles/gdahia__MulticolourRamsey.tar.gz",
+      "bundle_bytes": 45491,
+      "lean_files": 22,
+      "sha256": "6598e8aa07daac2759b81fba544fade232624df7edf8b39d27cc0b7c96e86a0f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-12T06:45:57Z"
     }
   }
 }
