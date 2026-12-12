@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-12T06:46:09Z",
+  "updated_at_utc": "2026-12-12T06:46:13Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -5667,13 +5667,13 @@
     },
     "mathlib-initiative/literature-links": {
       "full_name": "mathlib-initiative/literature-links",
-      "head_sha": "b66464952051fb11981a7dafa805a86cb2fa0e9c",
+      "head_sha": "bf5a077074f548bd1b917162371c3a7ca468c4ef",
       "bundle": "bundles/mathlib-initiative__literature-links.tar.gz",
-      "bundle_bytes": 26306,
+      "bundle_bytes": 26334,
       "lean_files": 6,
-      "sha256": "c8fec26c7f71a299b9effe333711a6f9e7a342ba1885540012e2fd831aaa1820",
+      "sha256": "b28043fcb9eae9ce87af9258c00f02dbe2a8689a8e7fd04b2a31060b3cdb52e5",
       "status": "updated",
-      "updated_at_utc": "2026-12-11T06:48:45Z"
+      "updated_at_utc": "2026-12-12T06:46:00Z"
     },
     "bergmannjg/regex": {
       "full_name": "bergmannjg/regex",
@@ -8756,13 +8756,13 @@
     },
     "FromOceans/counting-unlabeled-graphs": {
       "full_name": "FromOceans/counting-unlabeled-graphs",
-      "head_sha": "7d55475c64346f9ad378421740521504a7a7ed1d",
+      "head_sha": "d7404af786e64d427965d4233157926be7572909",
       "bundle": "bundles/FromOceans__counting-unlabeled-graphs.tar.gz",
-      "bundle_bytes": 99337,
-      "lean_files": 81,
-      "sha256": "8ef6fdc301596ebb3887edb3c0264b56669197860341e51aefc74b989cf0e6fe",
+      "bundle_bytes": 118052,
+      "lean_files": 96,
+      "sha256": "6c0ef80a6685ebdf6325a50f04b8a1a49464514f05a416ac710ddb70663f42a5",
       "status": "updated",
-      "updated_at_utc": "2026-12-10T06:49:30Z"
+      "updated_at_utc": "2026-12-12T06:45:59Z"
     },
     "Bergschaf/lean-banach-tarski": {
       "full_name": "Bergschaf/lean-banach-tarski",
@@ -13396,13 +13396,13 @@
     },
     "mathdiscoveries/hadwiger-nelson-fractional": {
       "full_name": "mathdiscoveries/hadwiger-nelson-fractional",
-      "head_sha": "ae1b3d7640d8fe25c4def13515579d9953340e00",
+      "head_sha": "1bac3612981582df7a02201d9ffe130eba617c73",
       "bundle": "bundles/mathdiscoveries__hadwiger-nelson-fractional.tar.gz",
-      "bundle_bytes": 367669,
+      "bundle_bytes": 369825,
       "lean_files": 31,
-      "sha256": "d3552e92e2f013f8e2a5c9246208c5e2409203fb84ca84eb4ecdc51eb2937a77",
+      "sha256": "fa2ae278426c1d520056a76b6ed4e3b9e4c176fe3cb7d7bb7e0bb27d419a7cca",
       "status": "updated",
-      "updated_at_utc": "2026-12-11T00:55:44Z"
+      "updated_at_utc": "2026-12-12T06:46:00Z"
     },
     "deancureton/TuringJump": {
       "full_name": "deancureton/TuringJump",
@@ -14356,13 +14356,13 @@
     },
     "ukniusanqian-alt/erdos1033-k3-lean": {
       "full_name": "ukniusanqian-alt/erdos1033-k3-lean",
-      "head_sha": "89f15b51bb839f45e5e571d3325b32c6339ef93b",
+      "head_sha": "342e35ca5ffd6d5c2a92985eca8f077caa6f3c1b",
       "bundle": "bundles/ukniusanqian-alt__erdos1033-k3-lean.tar.gz",
-      "bundle_bytes": 912130,
-      "lean_files": 42,
-      "sha256": "a6afbcb2dd0010073d81e9e58c4239f65ab7c60ad8b59386efd4808e41259e68",
+      "bundle_bytes": 918769,
+      "lean_files": 44,
+      "sha256": "59e6c962877aa982bbee9165fb7456c32d16ba058f639985aec1da4ace1db451",
       "status": "updated",
-      "updated_at_utc": "2026-12-11T06:48:45Z"
+      "updated_at_utc": "2026-12-12T06:46:00Z"
     },
     "NitheeshWorks/lean-jinja2": {
       "full_name": "NitheeshWorks/lean-jinja2",
@@ -15103,6 +15103,116 @@
       "sha256": "2a9df80494103d467da6ef33975c77b3902fd0d4bc6e191789758617d199c113",
       "status": "updated",
       "updated_at_utc": "2026-12-12T06:45:59Z"
+    },
+    "ChironTheCentaur/rh-lab-powerful-numbers": {
+      "full_name": "ChironTheCentaur/rh-lab-powerful-numbers",
+      "head_sha": "b16a9dce9de046cf2315befd0ddccb1a9b547361",
+      "bundle": "bundles/ChironTheCentaur__rh-lab-powerful-numbers.tar.gz",
+      "bundle_bytes": 554837,
+      "lean_files": 123,
+      "sha256": "a83d30bf51f0c2012d9ea457fe53cb9ba8ba7e481b85baa26eafcc8160e29b71",
+      "status": "updated",
+      "updated_at_utc": "2026-12-12T06:45:59Z"
+    },
+    "vltanh/lean4-opaque-sets": {
+      "full_name": "vltanh/lean4-opaque-sets",
+      "head_sha": "8cbd0aefbf6ed1a0d1a6f15d7679f8f3d9e0063f",
+      "bundle": "bundles/vltanh__lean4-opaque-sets.tar.gz",
+      "bundle_bytes": 279205,
+      "lean_files": 101,
+      "sha256": "57b96ffb016109f21db362ebdbf594997640f709b28c09bd4ff70e411b0ed2b2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-12T06:45:59Z"
+    },
+    "T-Brick/c0deine": {
+      "full_name": "T-Brick/c0deine",
+      "head_sha": "69be1da6f022496c6d913900f9fed5e4eef65472",
+      "bundle": "bundles/T-Brick__c0deine.tar.gz",
+      "bundle_bytes": 132210,
+      "lean_files": 78,
+      "sha256": "9aebe5438e824f178ee0f319bcdafdbce359dd521917453b2961936d186c48a7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-12T06:45:59Z"
+    },
+    "VanGogh7777/c202-lean": {
+      "full_name": "VanGogh7777/c202-lean",
+      "head_sha": "c2e815f3429d40d5737dc614f6ca45284005a123",
+      "bundle": "bundles/VanGogh7777__c202-lean.tar.gz",
+      "bundle_bytes": 332092,
+      "lean_files": 238,
+      "sha256": "079252202ed7d91bf107b05bccce0f26b59be1b29a8e5deab041f1ca8efd47e6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-12T06:45:59Z"
+    },
+    "ChironTheCentaur/rh-lab-ball-rivoal": {
+      "full_name": "ChironTheCentaur/rh-lab-ball-rivoal",
+      "head_sha": "9a8a63d84f5487206da90a4dee7188de47df0274",
+      "bundle": "bundles/ChironTheCentaur__rh-lab-ball-rivoal.tar.gz",
+      "bundle_bytes": 705436,
+      "lean_files": 159,
+      "sha256": "a91ed75b34370dddcf2cdcfb95cb54c1584396aa77a7929d11a4ec8094b7c340",
+      "status": "updated",
+      "updated_at_utc": "2026-12-12T06:45:59Z"
+    },
+    "cgarciae/lean-colombian-law": {
+      "full_name": "cgarciae/lean-colombian-law",
+      "head_sha": "3b3d5d4b54d0abe6876dd4b0c275282b27d1b581",
+      "bundle": "bundles/cgarciae__lean-colombian-law.tar.gz",
+      "bundle_bytes": 435877,
+      "lean_files": 441,
+      "sha256": "b356f03ca96b432e725c67d02084cbd0bb731d51b8dbf9100ad1c5e25dba4ef6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-12T06:45:59Z"
+    },
+    "ChironTheCentaur/rh-lab-skewes": {
+      "full_name": "ChironTheCentaur/rh-lab-skewes",
+      "head_sha": "d80661d0bf8b4f503f2dceca9ccbf6ea91bda32e",
+      "bundle": "bundles/ChironTheCentaur__rh-lab-skewes.tar.gz",
+      "bundle_bytes": 1072991,
+      "lean_files": 234,
+      "sha256": "11f565ed61de1c386705d9c59ee7ccd5992c3038050f3541e622663c73df907b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-12T06:46:00Z"
+    },
+    "VanGogh7777/c200-lean": {
+      "full_name": "VanGogh7777/c200-lean",
+      "head_sha": "d472ac323b94ff483b4236d04ccf4037bf55559d",
+      "bundle": "bundles/VanGogh7777__c200-lean.tar.gz",
+      "bundle_bytes": 658891,
+      "lean_files": 460,
+      "sha256": "ac433b86b37793249787ee6e80b3e584f4f295774e4d68c726de0ad210e18b70",
+      "status": "updated",
+      "updated_at_utc": "2026-12-12T06:46:00Z"
+    },
+    "ericmj/decimal": {
+      "full_name": "ericmj/decimal",
+      "head_sha": "86e05e26827e3c7b6f5d4a1c795df08c7f527cbd",
+      "bundle": "bundles/ericmj__decimal.tar.gz",
+      "bundle_bytes": 337574,
+      "lean_files": 155,
+      "sha256": "4fa6443df04433d55155a73e0dbedac32a8927a5d45cb6d3404e270887d31f25",
+      "status": "updated",
+      "updated_at_utc": "2026-12-12T06:46:01Z"
+    },
+    "agupta/effective-approximate-groups": {
+      "full_name": "agupta/effective-approximate-groups",
+      "head_sha": "68502f3f83b954b4c39c3103bc211b34d49359a6",
+      "bundle": "bundles/agupta__effective-approximate-groups.tar.gz",
+      "bundle_bytes": 119560,
+      "lean_files": 73,
+      "sha256": "dd18521be6622cf9f23a23fe93cba9da9d93665a75d95cf7ad1471b660466413",
+      "status": "updated",
+      "updated_at_utc": "2026-12-12T06:46:01Z"
+    },
+    "mathdiscoveries/brocard-ramanujan-factorial": {
+      "full_name": "mathdiscoveries/brocard-ramanujan-factorial",
+      "head_sha": "299288a9ddb092c354a3b3878a43c05138b4e0a6",
+      "bundle": "bundles/mathdiscoveries__brocard-ramanujan-factorial.tar.gz",
+      "bundle_bytes": 1062364,
+      "lean_files": 39,
+      "sha256": "81f32ffcdfb9cc9164c6955cf8e63397e4a144e067663b719ca24aaeb1b930a2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-12T06:46:01Z"
     }
   }
 }
