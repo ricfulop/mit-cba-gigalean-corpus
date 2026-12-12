@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-12T06:54:44Z",
+  "updated_at_utc": "2026-12-12T12:41:27Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -4647,13 +4647,13 @@
     },
     "stefanpenner/git-mq": {
       "full_name": "stefanpenner/git-mq",
-      "head_sha": "2bc59a28c3c3580c056f1441a2772fa89057faad",
+      "head_sha": "aa6d656707f5a8e4e6162641a2f3be6a3e455992",
       "bundle": "bundles/stefanpenner__git-mq.tar.gz",
-      "bundle_bytes": 6285,
+      "bundle_bytes": 6896,
       "lean_files": 1,
-      "sha256": "44ba0550cf83eb5262018b289b72c3c4a955aa9ac6bb3f03c802f182baa06f40",
+      "sha256": "a37a42e29c0d41766c657f2fab723b8959d1fb07731fa92940e37b6365687071",
       "status": "updated",
-      "updated_at_utc": "2026-12-11T00:55:43Z"
+      "updated_at_utc": "2026-12-12T12:41:27Z"
     },
     "SamuelSchlesinger/shannon-1948-formalization": {
       "full_name": "SamuelSchlesinger/shannon-1948-formalization",
@@ -8456,13 +8456,13 @@
     },
     "TaifengYi/Bol-loops-are-not-quadratic": {
       "full_name": "TaifengYi/Bol-loops-are-not-quadratic",
-      "head_sha": "12fb717a2e8781e420aae4b922775b3fb3872cc8",
+      "head_sha": "3e6866140cbd074cbb6081a96e9272343821b767",
       "bundle": "bundles/TaifengYi__Bol-loops-are-not-quadratic.tar.gz",
-      "bundle_bytes": 24183,
+      "bundle_bytes": 24338,
       "lean_files": 10,
-      "sha256": "407bc5d2f80da12291566ee1e8ce698ba5295b9eb66cf9c0cf527e88030e2fd2",
+      "sha256": "4ee91db0f2ffe86b55d3bc3c67add2972d295598af0e3a635804f3745f2bc749",
       "status": "updated",
-      "updated_at_utc": "2026-12-10T06:49:26Z"
+      "updated_at_utc": "2026-12-12T12:41:27Z"
     },
     "franck44/petri-nets-lean4": {
       "full_name": "franck44/petri-nets-lean4",
@@ -8756,13 +8756,13 @@
     },
     "FromOceans/counting-unlabeled-graphs": {
       "full_name": "FromOceans/counting-unlabeled-graphs",
-      "head_sha": "d7404af786e64d427965d4233157926be7572909",
+      "head_sha": "6a000b047d0d61f18038728bfe4c499dfbab55f6",
       "bundle": "bundles/FromOceans__counting-unlabeled-graphs.tar.gz",
-      "bundle_bytes": 118052,
-      "lean_files": 96,
-      "sha256": "6c0ef80a6685ebdf6325a50f04b8a1a49464514f05a416ac710ddb70663f42a5",
+      "bundle_bytes": 133600,
+      "lean_files": 107,
+      "sha256": "b23f3b8d80adccf38e7bf56e4cfb464a786cf68bf05a250a47ca5c254e7fc593",
       "status": "updated",
-      "updated_at_utc": "2026-12-12T06:45:59Z"
+      "updated_at_utc": "2026-12-12T12:41:27Z"
     },
     "Bergschaf/lean-banach-tarski": {
       "full_name": "Bergschaf/lean-banach-tarski",
@@ -9086,13 +9086,13 @@
     },
     "Volland/hareL4": {
       "full_name": "Volland/hareL4",
-      "head_sha": "edc5ae0500ac45513e4551a129fe30fc6b96a1fd",
+      "head_sha": "1ad8e48c7747261788db11bd725f06bdc2c59c85",
       "bundle": "bundles/Volland__hareL4.tar.gz",
-      "bundle_bytes": 249167,
+      "bundle_bytes": 249148,
       "lean_files": 88,
-      "sha256": "d7e86e623070fb494a07286a33a79acb8c41ca47006c26947e80d5cfc164d49f",
+      "sha256": "ecfec246e4d6af3fe4c06c388b6c30fba9035a96accae6cba429ce26f3ecd501",
       "status": "updated",
-      "updated_at_utc": "2026-12-11T12:43:00Z"
+      "updated_at_utc": "2026-12-12T12:41:27Z"
     },
     "Apsiape/two-query-unitary-synthesis": {
       "full_name": "Apsiape/two-query-unitary-synthesis",
@@ -13156,13 +13156,13 @@
     },
     "mathdiscoveries/tuza-triangle-cover": {
       "full_name": "mathdiscoveries/tuza-triangle-cover",
-      "head_sha": "727dfd7f5c3cf266ba14236f79471fae46d59911",
+      "head_sha": "99d6d074efc267612ba2e5c6ee0a6e06fd4aeb81",
       "bundle": "bundles/mathdiscoveries__tuza-triangle-cover.tar.gz",
-      "bundle_bytes": 179871,
+      "bundle_bytes": 181650,
       "lean_files": 39,
-      "sha256": "238f7a782236bd3c3f1a263400df1086052bcb82d93e3f78158ace12a4162b8d",
+      "sha256": "8b736105f8f6456d656be386e461f9234ee4d0bc0c0424686417cdef81e2c8af",
       "status": "updated",
-      "updated_at_utc": "2026-12-12T06:45:58Z"
+      "updated_at_utc": "2026-12-12T12:41:27Z"
     },
     "vltanh/lean4-cube-regions": {
       "full_name": "vltanh/lean4-cube-regions",
@@ -15373,6 +15373,106 @@
       "sha256": "ee3bbc499facf693809a5a7e5b5679054db63f83e80a716a5d35c783762b8912",
       "status": "updated",
       "updated_at_utc": "2026-12-12T06:49:50Z"
+    },
+    "kkkkkkdddddd/wowii394-palomar": {
+      "full_name": "kkkkkkdddddd/wowii394-palomar",
+      "head_sha": "48010dba42ef738df637e06cc8ad9af155335de2",
+      "bundle": "bundles/kkkkkkdddddd__wowii394-palomar.tar.gz",
+      "bundle_bytes": 15386,
+      "lean_files": 5,
+      "sha256": "5a1f864a5e092bc92d038d79cb1650be5f4d74b68d886558939330bbd0092f45",
+      "status": "updated",
+      "updated_at_utc": "2026-12-12T12:41:26Z"
+    },
+    "sonnybenshimon/tutte-flow-theorem": {
+      "full_name": "sonnybenshimon/tutte-flow-theorem",
+      "head_sha": "a0a622d9101f3f1b5073cccbab4125c73b1966db",
+      "bundle": "bundles/sonnybenshimon__tutte-flow-theorem.tar.gz",
+      "bundle_bytes": 20925,
+      "lean_files": 5,
+      "sha256": "6fb01e04e708cafa1536f07ec8aa84e2ef4f382e010f7cb10dffbf95c061e38d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-12T12:41:26Z"
+    },
+    "SimonNThomasMaths/two-primes-square": {
+      "full_name": "SimonNThomasMaths/two-primes-square",
+      "head_sha": "97815c6bce215c7cf37ed218ea443cee294c1e86",
+      "bundle": "bundles/SimonNThomasMaths__two-primes-square.tar.gz",
+      "bundle_bytes": 91266,
+      "lean_files": 32,
+      "sha256": "ea6bfe3ed4a4c4cbc5b978f772a2e4b5331782937c828839a0829db26b82f49f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-12T12:41:26Z"
+    },
+    "math-optimization-problems/c10c-spencer-discrepancy-constant": {
+      "full_name": "math-optimization-problems/c10c-spencer-discrepancy-constant",
+      "head_sha": "af8d1c489abcba19db9866d7e9a878679e2b49cd",
+      "bundle": "bundles/math-optimization-problems__c10c-spencer-discrepancy-constant.tar.gz",
+      "bundle_bytes": 85268,
+      "lean_files": 24,
+      "sha256": "dcf150b1f728ec0678011511c9cc0d9bd14f0052abb7df0b96542f5e687c5a25",
+      "status": "updated",
+      "updated_at_utc": "2026-12-12T12:41:26Z"
+    },
+    "igor-kortchemski/nongeneric-bgw-trees": {
+      "full_name": "igor-kortchemski/nongeneric-bgw-trees",
+      "head_sha": "f702e7245b6613ab4012fd14f1d15df00c46bb26",
+      "bundle": "bundles/igor-kortchemski__nongeneric-bgw-trees.tar.gz",
+      "bundle_bytes": 93966,
+      "lean_files": 30,
+      "sha256": "6aaf47d2dab1b0daf8a33a36d89dfd47bc4abfe8697369fadb88e8156827e175",
+      "status": "updated",
+      "updated_at_utc": "2026-12-12T12:41:27Z"
+    },
+    "tristan-mrtn/weak-bsd-32a-palomar": {
+      "full_name": "tristan-mrtn/weak-bsd-32a-palomar",
+      "head_sha": "3c38c4aa0cf07945d3f626855131d13729b443e7",
+      "bundle": "bundles/tristan-mrtn__weak-bsd-32a-palomar.tar.gz",
+      "bundle_bytes": 115580,
+      "lean_files": 22,
+      "sha256": "74e7ee1ae5995c3a1510de5a63c6cd03fecd9a68c0b0e39c567af3ecfbdee514",
+      "status": "updated",
+      "updated_at_utc": "2026-12-12T12:41:27Z"
+    },
+    "mathdiscoveries/integral-box-uniqueness-refutation": {
+      "full_name": "mathdiscoveries/integral-box-uniqueness-refutation",
+      "head_sha": "280e4c1c70b839c50a2318fd1f6942ad717fae7d",
+      "bundle": "bundles/mathdiscoveries__integral-box-uniqueness-refutation.tar.gz",
+      "bundle_bytes": 46575,
+      "lean_files": 9,
+      "sha256": "3f6727fd6d31b62b3bdfdb2670a822b87d986d86ee3f678d09c12fdb7b315168",
+      "status": "updated",
+      "updated_at_utc": "2026-12-12T12:41:27Z"
+    },
+    "truth-mines/number-field-subexponential-abc": {
+      "full_name": "truth-mines/number-field-subexponential-abc",
+      "head_sha": "e92dc93a86e2d164fd0f4148809d153c9ed3fb7a",
+      "bundle": "bundles/truth-mines__number-field-subexponential-abc.tar.gz",
+      "bundle_bytes": 128597,
+      "lean_files": 9,
+      "sha256": "c648a79c2d0df84c8ac4a19111666ca6297df1305e7fa82b7ddce4168ee90e13",
+      "status": "updated",
+      "updated_at_utc": "2026-12-12T12:41:27Z"
+    },
+    "RoaminS/sga3-group-scheme-exponent-lean4": {
+      "full_name": "RoaminS/sga3-group-scheme-exponent-lean4",
+      "head_sha": "7b1c3d434ddeff660aeda5e86699abeb4cda510c",
+      "bundle": "bundles/RoaminS__sga3-group-scheme-exponent-lean4.tar.gz",
+      "bundle_bytes": 53668,
+      "lean_files": 10,
+      "sha256": "c248a16239deed81e710a09351c707de4fbfb8501d4cec379aea6990eabf6590",
+      "status": "updated",
+      "updated_at_utc": "2026-12-12T12:41:27Z"
+    },
+    "yingchen066/stable-roommates-threshold-lean": {
+      "full_name": "yingchen066/stable-roommates-threshold-lean",
+      "head_sha": "b6a387f2b3ec92f59749d5d56d4b2d2263b49e16",
+      "bundle": "bundles/yingchen066__stable-roommates-threshold-lean.tar.gz",
+      "bundle_bytes": 159945,
+      "lean_files": 17,
+      "sha256": "0f17cab771b2058c0187c5784f86b86d031edfdbfb38a6de35e0a044d5ec1aff",
+      "status": "updated",
+      "updated_at_utc": "2026-12-12T12:41:27Z"
     }
   }
 }
