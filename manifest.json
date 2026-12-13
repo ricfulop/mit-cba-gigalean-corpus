@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-13T06:49:23Z",
+  "updated_at_utc": "2026-12-13T12:41:48Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -5667,13 +5667,13 @@
     },
     "mathlib-initiative/literature-links": {
       "full_name": "mathlib-initiative/literature-links",
-      "head_sha": "bf5a077074f548bd1b917162371c3a7ca468c4ef",
+      "head_sha": "e749ebaeb6ae73605f846eb7594b85bbdfd979e6",
       "bundle": "bundles/mathlib-initiative__literature-links.tar.gz",
-      "bundle_bytes": 26334,
+      "bundle_bytes": 26335,
       "lean_files": 6,
-      "sha256": "b28043fcb9eae9ce87af9258c00f02dbe2a8689a8e7fd04b2a31060b3cdb52e5",
+      "sha256": "a97b8b82a0b306f91440f7bda9e834f525db012076f1e4d013960e13a34eb378",
       "status": "updated",
-      "updated_at_utc": "2026-12-12T06:46:00Z"
+      "updated_at_utc": "2026-12-13T12:41:48Z"
     },
     "bergmannjg/regex": {
       "full_name": "bergmannjg/regex",
@@ -16232,6 +16232,146 @@
       "sha256": "2405ef5603a16d4885ceed9cdcfa9cae68ec56c76f4771acda943805b53dc378",
       "status": "updated",
       "updated_at_utc": "2026-12-13T06:48:55Z"
+    },
+    "viftode4/graffiti66-lean": {
+      "full_name": "viftode4/graffiti66-lean",
+      "head_sha": "b62386ea88f87fed0141387fb2da5084474f208b",
+      "bundle": "bundles/viftode4__graffiti66-lean.tar.gz",
+      "bundle_bytes": 9715,
+      "lean_files": 2,
+      "sha256": "379b20cf58c6748bd223301575485c0ac03d3c1e52057673b6b6593b89faf4f5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-13T12:41:47Z"
+    },
+    "aliuyar1234/fuglede-cyclic-pnm-lean4": {
+      "full_name": "aliuyar1234/fuglede-cyclic-pnm-lean4",
+      "head_sha": "f37d1a414b28823c9a151c5403edd9ced82377ba",
+      "bundle": "bundles/aliuyar1234__fuglede-cyclic-pnm-lean4.tar.gz",
+      "bundle_bytes": 71958,
+      "lean_files": 64,
+      "sha256": "b5d093dbc4a6473a8d67c4007b4b913290b6047b46257334f9a2c612b3172bab",
+      "status": "updated",
+      "updated_at_utc": "2026-12-13T12:41:47Z"
+    },
+    "ahmedmalaa/conformal-metalearners-lean": {
+      "full_name": "ahmedmalaa/conformal-metalearners-lean",
+      "head_sha": "a5eadc023ec98f6ad5f260770c308de60db1bfac",
+      "bundle": "bundles/ahmedmalaa__conformal-metalearners-lean.tar.gz",
+      "bundle_bytes": 69885,
+      "lean_files": 4,
+      "sha256": "a8f764a0fc85ddc334c25ee1590a4490435d3d6203eea535aa6477e4daffda00",
+      "status": "updated",
+      "updated_at_utc": "2026-12-13T12:41:47Z"
+    },
+    "cybergenesis621/erdos-c89b-k5-ramsey-lean4": {
+      "full_name": "cybergenesis621/erdos-c89b-k5-ramsey-lean4",
+      "head_sha": "9b2c6257a68686e9c51cd38203d5d0e697dcd723",
+      "bundle": "bundles/cybergenesis621__erdos-c89b-k5-ramsey-lean4.tar.gz",
+      "bundle_bytes": 103234,
+      "lean_files": 3,
+      "sha256": "dc92b91b5905eb8271e5ae426520624dbf9695ab5c835a6cea3295f412e5cdd9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-13T12:41:47Z"
+    },
+    "truth-mines/cerny-cubic-reset-bound": {
+      "full_name": "truth-mines/cerny-cubic-reset-bound",
+      "head_sha": "d6f8ccb5ec559e903e4aecc6fd2989e11c6ebfa3",
+      "bundle": "bundles/truth-mines__cerny-cubic-reset-bound.tar.gz",
+      "bundle_bytes": 122272,
+      "lean_files": 10,
+      "sha256": "f120126a6806fb5691727a99ec4b5ddb02a86614d68303ac2c2de676ca7bd386",
+      "status": "updated",
+      "updated_at_utc": "2026-12-13T12:41:47Z"
+    },
+    "DenysPiven/Path-Ratio-Conjecture": {
+      "full_name": "DenysPiven/Path-Ratio-Conjecture",
+      "head_sha": "f85f77653c01625bef36f323b317c217a489205d",
+      "bundle": "bundles/DenysPiven__Path-Ratio-Conjecture.tar.gz",
+      "bundle_bytes": 8024,
+      "lean_files": 1,
+      "sha256": "e256787c4420c435db839652946ffcff6253f83bde028297db5c337723e4a77a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-13T12:41:47Z"
+    },
+    "math-optimization-problems/c16a-brezis-gallouet-wainger-constant": {
+      "full_name": "math-optimization-problems/c16a-brezis-gallouet-wainger-constant",
+      "head_sha": "cde21f63aeb2e968a5485776b7534fbef2de0d7b",
+      "bundle": "bundles/math-optimization-problems__c16a-brezis-gallouet-wainger-constant.tar.gz",
+      "bundle_bytes": 123955,
+      "lean_files": 23,
+      "sha256": "85b35012889347c6513c7f936635d64a727b953e87087de574b5d47279a04976",
+      "status": "updated",
+      "updated_at_utc": "2026-12-13T12:41:47Z"
+    },
+    "truth-mines/bloch-constant-lower-bound": {
+      "full_name": "truth-mines/bloch-constant-lower-bound",
+      "head_sha": "73806a7d9065eaa7267c56624451b9357f6f5876",
+      "bundle": "bundles/truth-mines__bloch-constant-lower-bound.tar.gz",
+      "bundle_bytes": 402113,
+      "lean_files": 41,
+      "sha256": "ce5ae82a94ef9bb59a4023598bbf9c5a83cc253f76e5f18d48e84b463bd3b63f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-13T12:41:48Z"
+    },
+    "linh-math-proofs/doucha-melleray-tsankov-2507-05474-q718i": {
+      "full_name": "linh-math-proofs/doucha-melleray-tsankov-2507-05474-q718i",
+      "head_sha": "e4ffeebbecd610d84f3148c77d0d26d6992c2384",
+      "bundle": "bundles/linh-math-proofs__doucha-melleray-tsankov-2507-05474-q718i.tar.gz",
+      "bundle_bytes": 54693,
+      "lean_files": 8,
+      "sha256": "76541129e768b59fdc17c460a83c2615b314fffa065b71dab9472bc3bddd2451",
+      "status": "updated",
+      "updated_at_utc": "2026-12-13T12:41:48Z"
+    },
+    "lflowers01/wowii-399c": {
+      "full_name": "lflowers01/wowii-399c",
+      "head_sha": "365ec4c1cfe6dc9c24628ee91d1a6e4a2dd01a65",
+      "bundle": "bundles/lflowers01__wowii-399c.tar.gz",
+      "bundle_bytes": 23665,
+      "lean_files": 2,
+      "sha256": "fa81e58961ed83951cd72f16b2d57ff4483f69d609d4a80552614190604a540a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-13T12:41:48Z"
+    },
+    "mathdiscoveries/ouroboros-natural-density": {
+      "full_name": "mathdiscoveries/ouroboros-natural-density",
+      "head_sha": "9cef7524c009b0e6616a17e63283f5bac7f7f3ff",
+      "bundle": "bundles/mathdiscoveries__ouroboros-natural-density.tar.gz",
+      "bundle_bytes": 445456,
+      "lean_files": 42,
+      "sha256": "d851764d7eeffc0bf6cc1cb025a640e56997394909e699eb8e1ae7f8cc0f5f79",
+      "status": "updated",
+      "updated_at_utc": "2026-12-13T12:41:48Z"
+    },
+    "odewit8/disorderLP": {
+      "full_name": "odewit8/disorderLP",
+      "head_sha": "3b72dca2cd7d5c6858fde7f3db8765cefcc659a4",
+      "bundle": "bundles/odewit8__disorderLP.tar.gz",
+      "bundle_bytes": 556605,
+      "lean_files": 142,
+      "sha256": "79a7a5aab83fe47b68003c2f565c5a76740d07574b1076b020f7a347e280d6a8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-13T12:41:48Z"
+    },
+    "itpplasma/generalized-stafford-formal": {
+      "full_name": "itpplasma/generalized-stafford-formal",
+      "head_sha": "78944ad0531b9559e816d93e3ad171477ae16c5c",
+      "bundle": "bundles/itpplasma__generalized-stafford-formal.tar.gz",
+      "bundle_bytes": 67971,
+      "lean_files": 22,
+      "sha256": "87eeda0ff51afdc8d5c7c2ba282170e27629c98ca2f8dc079b48046fa6583f40",
+      "status": "updated",
+      "updated_at_utc": "2026-12-13T12:41:48Z"
+    },
+    "stalex444/coincidence-table-eleven-rows": {
+      "full_name": "stalex444/coincidence-table-eleven-rows",
+      "head_sha": "ad3e680d5abf211499f66691ed14383f4ca9219b",
+      "bundle": "bundles/stalex444__coincidence-table-eleven-rows.tar.gz",
+      "bundle_bytes": 971261,
+      "lean_files": 56,
+      "sha256": "5c5499b0c092ca3bbd1d269b3630947259f6ac478091a6fc55476f3513400782",
+      "status": "updated",
+      "updated_at_utc": "2026-12-13T12:41:48Z"
     }
   }
 }
