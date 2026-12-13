@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-13T06:45:58Z",
+  "updated_at_utc": "2026-12-13T06:46:19Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -2227,13 +2227,13 @@
     },
     "jongwony/epistemic-protocols": {
       "full_name": "jongwony/epistemic-protocols",
-      "head_sha": "e4eb509c42084d256214940e8798c65f9af2d8c5",
+      "head_sha": "3c04fc887c064386ae1e76b50e286bb57c93368e",
       "bundle": "bundles/jongwony__epistemic-protocols.tar.gz",
-      "bundle_bytes": 66546,
+      "bundle_bytes": 66750,
       "lean_files": 38,
-      "sha256": "887428637e3a4e6a3f9e1bca0dea91987f445627536c199549d46b3acaf8c057",
+      "sha256": "804a2e17c7e5aa80c3170c941fe5f7ecfc8854e5c8b721548a782a66b24e50fb",
       "status": "updated",
-      "updated_at_utc": "2026-12-11T06:49:06Z"
+      "updated_at_utc": "2026-12-13T06:45:59Z"
     },
     "cmu-l3/llmlean": {
       "full_name": "cmu-l3/llmlean",
@@ -2357,23 +2357,23 @@
     },
     "Verified-zkEVM/VCVio": {
       "full_name": "Verified-zkEVM/VCVio",
-      "head_sha": "a67dc14a18c8fb0327b8d23d7207652d5f318c29",
+      "head_sha": "88ef8bcc5f61921506cb00e68d0e309ce8435874",
       "bundle": "bundles/Verified-zkEVM__VCVio.tar.gz",
-      "bundle_bytes": 6540715,
-      "lean_files": 2494,
-      "sha256": "765a38ef10e7df7d0c5a7f83c1ef4821a556345ca4e4f25e5e6b9a60092e52a4",
+      "bundle_bytes": 6543227,
+      "lean_files": 2496,
+      "sha256": "f370300d4a5fe388e9bed358c9158f4d97b0a2c76501569ca52275762f45bbaf",
       "status": "updated",
-      "updated_at_utc": "2026-12-12T06:47:07Z"
+      "updated_at_utc": "2026-12-13T06:46:04Z"
     },
     "lambdaclass/concrete": {
       "full_name": "lambdaclass/concrete",
-      "head_sha": "3842900e917d324e268612ab1fcf57addeaeada6",
+      "head_sha": "78b2e034aeec46eba9491c1574f3cbdbc1c0aace",
       "bundle": "bundles/lambdaclass__concrete.tar.gz",
-      "bundle_bytes": 5188726,
-      "lean_files": 709,
-      "sha256": "10ec6856b2dc0c5302655a308c080f4af774bb41740e33cf6f8a65c1f7bde3c4",
+      "bundle_bytes": 5231771,
+      "lean_files": 720,
+      "sha256": "24fc381028d2730c68f69e808ce8ab5a5a29c179c34203f0abcb0de7c88d6116",
       "status": "updated",
-      "updated_at_utc": "2026-12-13T01:00:39Z"
+      "updated_at_utc": "2026-12-13T06:46:08Z"
     },
     "Verified-zkEVM/evm-asm": {
       "full_name": "Verified-zkEVM/evm-asm",
@@ -2387,13 +2387,13 @@
     },
     "Verified-zkEVM/ArkLib": {
       "full_name": "Verified-zkEVM/ArkLib",
-      "head_sha": "d7664fd40a3766200fcba0c508aa10362a3a5e2f",
+      "head_sha": "bef7e584d598e1af4cd51a025afba76253807c18",
       "bundle": "bundles/Verified-zkEVM__ArkLib.tar.gz",
-      "bundle_bytes": 5720434,
-      "lean_files": 1925,
-      "sha256": "5a15582f800c627568f4597b07de0c883d2c16f1097999f27349943313437d93",
+      "bundle_bytes": 5827778,
+      "lean_files": 1965,
+      "sha256": "e9ac1ce9e59fb0d51c8cfd115adcde27cce183ce9bfc15696685d5731909708d",
       "status": "updated",
-      "updated_at_utc": "2026-12-13T01:00:38Z"
+      "updated_at_utc": "2026-12-13T06:46:17Z"
     },
     "opencompl/lean-mlir": {
       "full_name": "opencompl/lean-mlir",
@@ -4167,13 +4167,13 @@
     },
     "Broyojo/python-formalization": {
       "full_name": "Broyojo/python-formalization",
-      "head_sha": "cd44c99a3b94f2c5d1a9b1627dfdc4ceadb97aca",
+      "head_sha": "9b6b3c0d10cc2d65b8dfb5fd3dbff576f1911d1f",
       "bundle": "bundles/Broyojo__python-formalization.tar.gz",
-      "bundle_bytes": 9518732,
-      "lean_files": 2005,
-      "sha256": "12d6293abc5e25d12798a606c7386c425eb7c5c957512c492612a2252b1fa030",
+      "bundle_bytes": 9579440,
+      "lean_files": 2011,
+      "sha256": "42a4057c3256e967006e7d2f058153c5b8d820213ccf9df17f175ac6691c41bd",
       "status": "updated",
-      "updated_at_utc": "2026-12-12T18:39:30Z"
+      "updated_at_utc": "2026-12-13T06:46:03Z"
     },
     "leanprover/con-ron": {
       "full_name": "leanprover/con-ron",
@@ -4847,13 +4847,13 @@
     },
     "todd866/nine-fourths": {
       "full_name": "todd866/nine-fourths",
-      "head_sha": "e900b03d802b9d8708bcdd4de8a1de95df2d13a7",
+      "head_sha": "bbbdb2b60d4ed5ca84e4eb4296782c2f08af2c6a",
       "bundle": "bundles/todd866__nine-fourths.tar.gz",
-      "bundle_bytes": 4479152,
-      "lean_files": 656,
-      "sha256": "635379be13c214f0922b7851cf4cfe995479a9580c35e5640077e852f47de1ad",
+      "bundle_bytes": 4474962,
+      "lean_files": 657,
+      "sha256": "a1757c9b3be18168f2faa97693aeb68b181569b186002246d4a34a4859abad70",
       "status": "updated",
-      "updated_at_utc": "2026-12-13T01:00:27Z"
+      "updated_at_utc": "2026-12-13T06:45:59Z"
     },
     "succinctlabs/sp1-lean": {
       "full_name": "succinctlabs/sp1-lean",
@@ -4917,13 +4917,13 @@
     },
     "HuggingMath/TheoremOS": {
       "full_name": "HuggingMath/TheoremOS",
-      "head_sha": "2e42b6db7d5295846b1ab1d95ebe52053a019730",
+      "head_sha": "16226b0d4582e65363e5d773e5e7233c1c1fbb98",
       "bundle": "bundles/HuggingMath__TheoremOS.tar.gz",
-      "bundle_bytes": 2355739,
+      "bundle_bytes": 2355605,
       "lean_files": 406,
-      "sha256": "6a8d7be93e6cafecc3c65a19062773590a1720e1d5e185a36c69519a5f91b53c",
+      "sha256": "b9373c103e274479969a273fc08c507e31b4e86fc5d97a0a4f69fd0846021c0a",
       "status": "updated",
-      "updated_at_utc": "2026-12-10T18:42:23Z"
+      "updated_at_utc": "2026-12-13T06:46:02Z"
     },
     "pyca/verified-garbage": {
       "full_name": "pyca/verified-garbage",
@@ -11165,13 +11165,13 @@
     },
     "michalasobczak/nomystria-polskie-prawo-lean": {
       "full_name": "michalasobczak/nomystria-polskie-prawo-lean",
-      "head_sha": "ccbe9e2e705541733c41cf47d3ec07161cf03ebb",
+      "head_sha": "9456d020192d4ddb0c35cb3b7db911a12a202656",
       "bundle": "bundles/michalasobczak__nomystria-polskie-prawo-lean.tar.gz",
-      "bundle_bytes": 6899709,
+      "bundle_bytes": 6900431,
       "lean_files": 2283,
-      "sha256": "31bf2e104ca9a9ee534fe430f026a30a4e52ea406b5de2bdd733afbec8bdc1b5",
+      "sha256": "5c000515d566a3b4dee3e9159918a46207dfafadcd92d355c90f94b6c1dd2ac6",
       "status": "updated",
-      "updated_at_utc": "2026-12-13T01:00:26Z"
+      "updated_at_utc": "2026-12-13T06:46:02Z"
     },
     "Apsiape/explicit-game-exponential-entanglement": {
       "full_name": "Apsiape/explicit-game-exponential-entanglement",
@@ -11225,13 +11225,13 @@
     },
     "thomasnormal/proglib": {
       "full_name": "thomasnormal/proglib",
-      "head_sha": "4f11d75fdfe54e2d7ddb4c2f6d1d2acbadccb73f",
+      "head_sha": "cb4ae0c4d7dceea823c4b9949ea45c8774fd6dbe",
       "bundle": "bundles/thomasnormal__proglib.tar.gz",
-      "bundle_bytes": 4786580,
+      "bundle_bytes": 4786889,
       "lean_files": 2132,
-      "sha256": "af13d019397a513a4f42badb68dea0f6864b8b1c911252566ea5f54b829eed8a",
+      "sha256": "d4e1fe6b835bc184b0fd1be6109ec1a5dea9fa8ab51285b79c976a94f88d2771",
       "status": "updated",
-      "updated_at_utc": "2026-12-12T18:39:26Z"
+      "updated_at_utc": "2026-12-13T06:46:03Z"
     },
     "CloK-Lab/OpenGA": {
       "full_name": "CloK-Lab/OpenGA",
@@ -13955,13 +13955,13 @@
     },
     "jamesyc/BusyBeaver": {
       "full_name": "jamesyc/BusyBeaver",
-      "head_sha": "57740c6fa33891c5c700d80f463efbb50d905903",
+      "head_sha": "4fb3963a577bbcfb86761177d75728016447d0d0",
       "bundle": "bundles/jamesyc__BusyBeaver.tar.gz",
-      "bundle_bytes": 14640090,
-      "lean_files": 11027,
-      "sha256": "a4df6a321f6cfeb7229e599429e7d34fec28f731156e0f093f2f30a333bea90b",
+      "bundle_bytes": 14706656,
+      "lean_files": 11073,
+      "sha256": "336ce1d0f9212eba5fd76f47aaa485dd73370a07fa9ece2f989283288452a465",
       "status": "updated",
-      "updated_at_utc": "2026-12-13T01:00:21Z"
+      "updated_at_utc": "2026-12-13T06:45:58Z"
     },
     "NousResearch/math-and-science": {
       "full_name": "NousResearch/math-and-science",
@@ -14825,13 +14825,13 @@
     },
     "Mira-Cult/math": {
       "full_name": "Mira-Cult/math",
-      "head_sha": "e2fba9cc7027dd626d7afa2b5501736a5fbe2197",
+      "head_sha": "47c8e84c1be11b64c9c00a3dc0bed558c6bc9970",
       "bundle": "bundles/Mira-Cult__math.tar.gz",
-      "bundle_bytes": 18554516,
-      "lean_files": 15202,
-      "sha256": "cec644e347658fc87f2d340e22a66213ca030838415feabc0937e6d4ca6fce46",
+      "bundle_bytes": 18845867,
+      "lean_files": 15366,
+      "sha256": "5588108107296125aff29bec54875d054bcf05b88bbcb2d1f6b0e4ff24f8e13c",
       "status": "updated",
-      "updated_at_utc": "2026-12-13T01:00:37Z"
+      "updated_at_utc": "2026-12-13T06:46:10Z"
     },
     "mnn31/erdos-367-abc-palomar": {
       "full_name": "mnn31/erdos-367-abc-palomar",
@@ -16112,6 +16112,46 @@
       "sha256": "5158f0d3d145ec5ca742e931034f7c3fe1364cf10ef1b20fcda989f20f71d916",
       "status": "updated",
       "updated_at_utc": "2026-12-13T06:45:51Z"
+    },
+    "methuku-git-hub/erdos-nesetril-lean-blocks-000-325": {
+      "full_name": "methuku-git-hub/erdos-nesetril-lean-blocks-000-325",
+      "head_sha": "7bc2daf017dfdaec8dc987e275cca7db622677e2",
+      "bundle": "bundles/methuku-git-hub__erdos-nesetril-lean-blocks-000-325.tar.gz",
+      "bundle_bytes": 48404541,
+      "lean_files": 16979,
+      "sha256": "3f5ee61ccfc0a7b7cda88579b19716fa068e3aeb26448bb75097f1d7fbe75354",
+      "status": "updated",
+      "updated_at_utc": "2026-12-13T06:46:12Z"
+    },
+    "methuku-git-hub/erdos-nesetril-lean-blocks-346-350": {
+      "full_name": "methuku-git-hub/erdos-nesetril-lean-blocks-346-350",
+      "head_sha": "10d8963891f8cfda9dcfd20544d1d0de8f234c35",
+      "bundle": "bundles/methuku-git-hub__erdos-nesetril-lean-blocks-346-350.tar.gz",
+      "bundle_bytes": 49072833,
+      "lean_files": 10095,
+      "sha256": "3c15703feb9330b659fb05d2914b8c2b319b164d73a0bb7d6a2b0441bf49933a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-13T06:46:14Z"
+    },
+    "methuku-git-hub/erdos-nesetril-lean": {
+      "full_name": "methuku-git-hub/erdos-nesetril-lean",
+      "head_sha": "1f68c72a5822d28d025aaedbd535a3eb2752f6d3",
+      "bundle": "bundles/methuku-git-hub__erdos-nesetril-lean.tar.gz",
+      "bundle_bytes": 52871232,
+      "lean_files": 9958,
+      "sha256": "ea25276fbbe485f801081944bc42e930251c5f7905b4c1f6d76695dc95076af0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-13T06:46:17Z"
+    },
+    "methuku-git-hub/erdos-nesetril-lean-blocks-338-345": {
+      "full_name": "methuku-git-hub/erdos-nesetril-lean-blocks-338-345",
+      "head_sha": "bd6ceecb9effbbd1ee45f6ccfc2b640c35068f86",
+      "bundle": "bundles/methuku-git-hub__erdos-nesetril-lean-blocks-338-345.tar.gz",
+      "bundle_bytes": 52533923,
+      "lean_files": 12480,
+      "sha256": "c5b4ffefb3af2f7124658bc0e4205c48336149f7b6c687a04b65853664c13634",
+      "status": "updated",
+      "updated_at_utc": "2026-12-13T06:46:19Z"
     }
   }
 }
