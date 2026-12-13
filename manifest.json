@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-12T18:40:52Z",
+  "updated_at_utc": "2026-12-13T01:00:03Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -4677,13 +4677,13 @@
     },
     "jsm28/AperiodicMonotilesLean": {
       "full_name": "jsm28/AperiodicMonotilesLean",
-      "head_sha": "917186bace3ce60a60e3e8ef82c1cd7b5c0c0501",
+      "head_sha": "19f004bf8fbcbfc2df810875010038f86594104e",
       "bundle": "bundles/jsm28__AperiodicMonotilesLean.tar.gz",
-      "bundle_bytes": 27027,
+      "bundle_bytes": 27707,
       "lean_files": 12,
-      "sha256": "339c3e94399e763b9f11c44f3443bd1fad0fea709391cffe53bd223337162401",
+      "sha256": "1a16a22658226f1d8b364392ef36901bc283dd7ba1e3a005ddf8e1097c2b7ee3",
       "status": "updated",
-      "updated_at_utc": "2026-12-09T06:48:34Z"
+      "updated_at_utc": "2026-12-13T01:00:02Z"
     },
     "apgoucher/z2_eq_bm4": {
       "full_name": "apgoucher/z2_eq_bm4",
@@ -9206,13 +9206,13 @@
     },
     "Volland/lean-elpi": {
       "full_name": "Volland/lean-elpi",
-      "head_sha": "b254f08635f8fa485c3391b5c73cb4bdb3b1bf09",
+      "head_sha": "512a2ce4f447c4d37f75a39d8913047a35a027de",
       "bundle": "bundles/Volland__lean-elpi.tar.gz",
-      "bundle_bytes": 210578,
-      "lean_files": 134,
-      "sha256": "fae998c53d7c6a60244ed945d347a94ba545fb920e3e67cdb3e99be044e82ac9",
+      "bundle_bytes": 216521,
+      "lean_files": 137,
+      "sha256": "064d2ba237364131c02d3ab4be1d552b86c8cafba4b123efc1fd541ffeede726",
       "status": "updated",
-      "updated_at_utc": "2026-12-12T12:41:27Z"
+      "updated_at_utc": "2026-12-13T01:00:03Z"
     },
     "intgrah/qdt": {
       "full_name": "intgrah/qdt",
@@ -12606,23 +12606,23 @@
     },
     "max-otc/crx-erdos-935": {
       "full_name": "max-otc/crx-erdos-935",
-      "head_sha": "021f2798f1d2c726b834cb7512859da845a538d8",
+      "head_sha": "83dcb92c31bbea9fb687ad40dc44de2e3f33c65d",
       "bundle": "bundles/max-otc__crx-erdos-935.tar.gz",
-      "bundle_bytes": 23655,
+      "bundle_bytes": 23904,
       "lean_files": 10,
-      "sha256": "764a9e14d041063cd249714fb03d28784a2251ea51fe17c5e7c91773ff81d7be",
+      "sha256": "20f5bbbe5bbed53610654040ba6cc78d0ac4c41269bf7995c8384d2d2c00e208",
       "status": "updated",
-      "updated_at_utc": "2026-12-11T00:55:38Z"
+      "updated_at_utc": "2026-12-13T01:00:03Z"
     },
     "max-otc/crx-erdos-367": {
       "full_name": "max-otc/crx-erdos-367",
-      "head_sha": "1aeb0139c72b8abd1a6afd688c16d81bae8033fa",
+      "head_sha": "15c1f1f75b49fb8140a0f5a16c7c7dfbf96ff800",
       "bundle": "bundles/max-otc__crx-erdos-367.tar.gz",
-      "bundle_bytes": 26575,
+      "bundle_bytes": 26794,
       "lean_files": 11,
-      "sha256": "c7f77793108c8681fdf21a9f6c427391919216402b8a9f9442aa2c90c0358c85",
+      "sha256": "a56ae645cad85d3ced7758e00962d1c963bd0a2d001ff290962506265a1f15ce",
       "status": "updated",
-      "updated_at_utc": "2026-12-11T00:55:38Z"
+      "updated_at_utc": "2026-12-13T01:00:03Z"
     },
     "kylevpratt/perfect-powers-with-small-exponents-from-products-of-terms-in-progression": {
       "full_name": "kylevpratt/perfect-powers-with-small-exponents-from-products-of-terms-in-progression",
@@ -12956,13 +12956,13 @@
     },
     "pietrobogani/solved-conjectures": {
       "full_name": "pietrobogani/solved-conjectures",
-      "head_sha": "f7626d6cd4d7c1552c12bfcd50405a6ca398127f",
+      "head_sha": "2e629b31ba04941f86997dd103437dca2f16fc4a",
       "bundle": "bundles/pietrobogani__solved-conjectures.tar.gz",
-      "bundle_bytes": 27145,
-      "lean_files": 9,
-      "sha256": "08704d29bb4cc5d8a0920df8dd4427a578903f538887cebd20de98c9d6191427",
+      "bundle_bytes": 73192,
+      "lean_files": 16,
+      "sha256": "0f73a55f83336c012e2ee675501a23dcf18715f197ea61ea1fa2c2d7c3ba9902",
       "status": "updated",
-      "updated_at_utc": "2026-12-11T00:55:40Z"
+      "updated_at_utc": "2026-12-13T01:00:03Z"
     },
     "sascha2718/nonAnalyticDrop-lean": {
       "full_name": "sascha2718/nonAnalyticDrop-lean",
@@ -15586,13 +15586,13 @@
     },
     "ricfulop/gigalean-vscode": {
       "full_name": "ricfulop/gigalean-vscode",
-      "head_sha": "d527b5a89a5618b69248a573c770f0faf5bd8608",
+      "head_sha": "1fc4d423212262b6db7b490a54d94850696fc0a2",
       "bundle": "bundles/ricfulop__gigalean-vscode.tar.gz",
-      "bundle_bytes": 6273,
+      "bundle_bytes": 6336,
       "lean_files": 1,
-      "sha256": "e18d65f360ac81db4e3ba91a81c5b1d92de7a5b31fcfff72f0ed195cba788ded",
+      "sha256": "0850923a706802f5d153cfede56a2d4815c1441540a55c045d2813a8cfdf117e",
       "status": "updated",
-      "updated_at_utc": "2026-12-12T18:38:59Z"
+      "updated_at_utc": "2026-12-13T01:00:02Z"
     },
     "Ranbaixin/mo-516332": {
       "full_name": "Ranbaixin/mo-516332",
@@ -15733,6 +15733,96 @@
       "sha256": "61b8dadda7e91a3048b7d00159865a5a4a2e16c6b69a557e2521a13aedd87cd0",
       "status": "updated",
       "updated_at_utc": "2026-12-12T18:39:26Z"
+    },
+    "QuanyuTang-alt/exponential-graph-metric-palomar": {
+      "full_name": "QuanyuTang-alt/exponential-graph-metric-palomar",
+      "head_sha": "ebb1bc0636896cd229b29ed05ac3364851c4dd21",
+      "bundle": "bundles/QuanyuTang-alt__exponential-graph-metric-palomar.tar.gz",
+      "bundle_bytes": 61022,
+      "lean_files": 50,
+      "sha256": "b4392d2cd0524301b5d6a5e98531acb5cb9ae7db39eb74a0e04b76a9b84739d3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-13T01:00:02Z"
+    },
+    "math-optimization-problems/c89c-ramsey-multiplicity-k6": {
+      "full_name": "math-optimization-problems/c89c-ramsey-multiplicity-k6",
+      "head_sha": "834b98b2b97ec83816a40ba15d0d753ff7e23a72",
+      "bundle": "bundles/math-optimization-problems__c89c-ramsey-multiplicity-k6.tar.gz",
+      "bundle_bytes": 99554,
+      "lean_files": 16,
+      "sha256": "b2e0a6cc86ee9b3cb2f21e8b22c93326658a1539e3c2ceba1dbd6f28d9e59f78",
+      "status": "updated",
+      "updated_at_utc": "2026-12-13T01:00:02Z"
+    },
+    "znhjsnb/palomar-proofs-3": {
+      "full_name": "znhjsnb/palomar-proofs-3",
+      "head_sha": "a7e44d7899639bffc8be52bdee3671021335bb27",
+      "bundle": "bundles/znhjsnb__palomar-proofs-3.tar.gz",
+      "bundle_bytes": 83100,
+      "lean_files": 28,
+      "sha256": "a602f9103178d0601a7cf29ffb7fb9b6e8266b8f64d4a53fbe6886ea46d4a745",
+      "status": "updated",
+      "updated_at_utc": "2026-12-13T01:00:02Z"
+    },
+    "mathdiscoveries/disjoint-golomb-rulers-refutation": {
+      "full_name": "mathdiscoveries/disjoint-golomb-rulers-refutation",
+      "head_sha": "0b4090ff66885e33e76f484ac3424f65ea0cfc16",
+      "bundle": "bundles/mathdiscoveries__disjoint-golomb-rulers-refutation.tar.gz",
+      "bundle_bytes": 52534,
+      "lean_files": 95,
+      "sha256": "cea8ecd8847416e6c8d39d53f7c92de926bab79736578241dffbc2a59d68a666",
+      "status": "updated",
+      "updated_at_utc": "2026-12-13T01:00:02Z"
+    },
+    "truth-mines/unit-distance-density-7d-11d": {
+      "full_name": "truth-mines/unit-distance-density-7d-11d",
+      "head_sha": "b39fdf6adcd03b2c96525b4c21dcafe558f2bea7",
+      "bundle": "bundles/truth-mines__unit-distance-density-7d-11d.tar.gz",
+      "bundle_bytes": 191199,
+      "lean_files": 43,
+      "sha256": "4de9416454b4460202cee4123043b439a90e1a7d5512b9e74bfb8090ac53817f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-13T01:00:02Z"
+    },
+    "truth-mines/sidon-distinct-distance-constant": {
+      "full_name": "truth-mines/sidon-distinct-distance-constant",
+      "head_sha": "82d9a76f8cefa2e94e2c3f244c70db753b1bc5f3",
+      "bundle": "bundles/truth-mines__sidon-distinct-distance-constant.tar.gz",
+      "bundle_bytes": 154000,
+      "lean_files": 13,
+      "sha256": "6b314d12efcacbfec4979ee0e088a43ea387b4928cd1fef7a5da23fddc0bc5c0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-13T01:00:02Z"
+    },
+    "vltanh/lean4-knuth-gould-signs": {
+      "full_name": "vltanh/lean4-knuth-gould-signs",
+      "head_sha": "035bbafc719c72d5ac1872f142ecb26e6c241eb2",
+      "bundle": "bundles/vltanh__lean4-knuth-gould-signs.tar.gz",
+      "bundle_bytes": 112396,
+      "lean_files": 59,
+      "sha256": "636acea36f70f5255d8d096842da318c8324a787f034b4593f506ffd6bc58d4f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-13T01:00:03Z"
+    },
+    "dionyziuz/erdos263-palomar": {
+      "full_name": "dionyziuz/erdos263-palomar",
+      "head_sha": "c38dcc780883bec7339498d788368ea8d074eaf1",
+      "bundle": "bundles/dionyziuz__erdos263-palomar.tar.gz",
+      "bundle_bytes": 161944,
+      "lean_files": 3,
+      "sha256": "e019ddb4f3253bc0461d1c916917dca8b9dca3d4f2004d25bb875986fdedd3a1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-13T01:00:03Z"
+    },
+    "truth-mines/dirichlet-eigenvalue-ratio-bounds": {
+      "full_name": "truth-mines/dirichlet-eigenvalue-ratio-bounds",
+      "head_sha": "d36b68c9cd458787a57cc3f803de7d9c19d349fc",
+      "bundle": "bundles/truth-mines__dirichlet-eigenvalue-ratio-bounds.tar.gz",
+      "bundle_bytes": 661480,
+      "lean_files": 31,
+      "sha256": "401d5a2fd494381030265038b668f33664acf705545b1ad0fd3e5ffda05affba",
+      "status": "updated",
+      "updated_at_utc": "2026-12-13T01:00:03Z"
     }
   }
 }
