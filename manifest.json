@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-14T01:09:33Z",
+  "updated_at_utc": "2026-12-14T07:01:23Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -12205,13 +12205,13 @@
     },
     "Tyorden/dts-k4-lean": {
       "full_name": "Tyorden/dts-k4-lean",
-      "head_sha": "f32e6372c816db078fa116baddff43918f08270f",
+      "head_sha": "da37502d3b7deff6410d16b5ed457da43a067fc0",
       "bundle": "bundles/Tyorden__dts-k4-lean.tar.gz",
-      "bundle_bytes": 21953,
+      "bundle_bytes": 22328,
       "lean_files": 9,
-      "sha256": "0d8dc0a7f72d5cf374207a5966e988da03055ecce9516d1330973d3cada51ebe",
+      "sha256": "8474ba81b5bbc82f1f107a47ab273d396494332527d474bba866867da94573d5",
       "status": "updated",
-      "updated_at_utc": "2026-12-11T00:55:35Z"
+      "updated_at_utc": "2026-12-14T07:01:22Z"
     },
     "yingchen066/erdos-624-lean": {
       "full_name": "yingchen066/erdos-624-lean",
@@ -15065,13 +15065,13 @@
     },
     "bjoernkjoshanssen/martin": {
       "full_name": "bjoernkjoshanssen/martin",
-      "head_sha": "6b18da3aae63b5fdd7225ee3c87524f234d6082f",
+      "head_sha": "ad44abb53ccf46aa106630d0a92a5e33e2d3a956",
       "bundle": "bundles/bjoernkjoshanssen__martin.tar.gz",
-      "bundle_bytes": 185860,
-      "lean_files": 98,
-      "sha256": "be7bcea631213c294a9cd8ae73b695dceff8c4aea5b5b21f0e6b4767f792a4f3",
+      "bundle_bytes": 270914,
+      "lean_files": 120,
+      "sha256": "e74585dc0482016a609a68759b46110908eca297a2f18706c941a6988c428221",
       "status": "updated",
-      "updated_at_utc": "2026-12-13T06:45:40Z"
+      "updated_at_utc": "2026-12-14T07:01:23Z"
     },
     "MColbrook/kiselev-last-simon-conjecture-lean": {
       "full_name": "MColbrook/kiselev-last-simon-conjecture-lean",
@@ -16445,13 +16445,13 @@
     },
     "physlib-community/PhyslibFrontier_mirror": {
       "full_name": "physlib-community/PhyslibFrontier_mirror",
-      "head_sha": "915413292cf8afbb894fe728ecbae1eae3dc61f7",
+      "head_sha": "121747cbe7a65021843867551e714d776695c089",
       "bundle": "bundles/physlib-community__PhyslibFrontier_mirror.tar.gz",
-      "bundle_bytes": 4569,
+      "bundle_bytes": 4572,
       "lean_files": 2,
-      "sha256": "52672ce180ad947b79ae828beff5da27f255a1ddcf88f0dc6dd9b47d6760cffc",
+      "sha256": "e859220dbdb7f5b0c0788e3561df502e83c1b6b5e9e33ab731cd09fc04beef1f",
       "status": "updated",
-      "updated_at_utc": "2026-12-13T18:38:55Z"
+      "updated_at_utc": "2026-12-14T07:01:22Z"
     },
     "8xp4jtb47i5h/cube-dismantling-lean": {
       "full_name": "8xp4jtb47i5h/cube-dismantling-lean",
@@ -16722,6 +16722,126 @@
       "sha256": "079bdce36e15bfcb4acfc7c30f4c823e98072063e9ed5ed0c81e38b46807a2cb",
       "status": "updated",
       "updated_at_utc": "2026-12-14T01:09:33Z"
+    },
+    "ukniusanqian-alt/erdos169-tail-lean": {
+      "full_name": "ukniusanqian-alt/erdos169-tail-lean",
+      "head_sha": "fb76218ffa9c5bc1e31c249185d9685e56612e37",
+      "bundle": "bundles/ukniusanqian-alt__erdos169-tail-lean.tar.gz",
+      "bundle_bytes": 16649,
+      "lean_files": 5,
+      "sha256": "054fef3c5894d9f4b87b4fee72ef8b01daffa922f5a46c38c5d91c8086df4578",
+      "status": "updated",
+      "updated_at_utc": "2026-12-14T07:01:22Z"
+    },
+    "znhjsnb/palomar-proofs-6": {
+      "full_name": "znhjsnb/palomar-proofs-6",
+      "head_sha": "f3ca6fed4d7348cc50e0e806ac6f4937bf717d84",
+      "bundle": "bundles/znhjsnb__palomar-proofs-6.tar.gz",
+      "bundle_bytes": 26054,
+      "lean_files": 10,
+      "sha256": "d27d05626330ae64ca7714c63bf44794d652c50632860fbfedf9a629a1aa65e9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-14T07:01:22Z"
+    },
+    "XLHsy/palomar-lane-4": {
+      "full_name": "XLHsy/palomar-lane-4",
+      "head_sha": "efd79d02f7347128c238423d2222ed6533cd3b11",
+      "bundle": "bundles/XLHsy__palomar-lane-4.tar.gz",
+      "bundle_bytes": 8857,
+      "lean_files": 2,
+      "sha256": "aab5b86def841256fd63115e431da416707dba852bce652b577d6c1b1f638c3c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-14T07:01:22Z"
+    },
+    "znhjsnb/palomar-proofs-5": {
+      "full_name": "znhjsnb/palomar-proofs-5",
+      "head_sha": "8f07f6bd25b4825915a59e0006e58caa7c18d157",
+      "bundle": "bundles/znhjsnb__palomar-proofs-5.tar.gz",
+      "bundle_bytes": 43968,
+      "lean_files": 14,
+      "sha256": "5dfb57d9c2b96a641c82a91b3b9c34d08980f1dcb15ad6a0692b1e99d104face",
+      "status": "updated",
+      "updated_at_utc": "2026-12-14T07:01:22Z"
+    },
+    "cgallic/bishop-rate": {
+      "full_name": "cgallic/bishop-rate",
+      "head_sha": "43d76f1173329f12868d601ab86e7ce8f2d127ac",
+      "bundle": "bundles/cgallic__bishop-rate.tar.gz",
+      "bundle_bytes": 24034,
+      "lean_files": 2,
+      "sha256": "cfe1e7cbd72b3f056d80c41cd8daefd8ea0604949f405e6b3855a0547386a052",
+      "status": "updated",
+      "updated_at_utc": "2026-12-14T07:01:22Z"
+    },
+    "aliuyar1234/total-coloring-delta-plus-four-lean4": {
+      "full_name": "aliuyar1234/total-coloring-delta-plus-four-lean4",
+      "head_sha": "edf248e7d7faeafecdcad5614fdf3916b8a91589",
+      "bundle": "bundles/aliuyar1234__total-coloring-delta-plus-four-lean4.tar.gz",
+      "bundle_bytes": 35387,
+      "lean_files": 15,
+      "sha256": "698b7e6d0dc0c47a07697d1750f8294e90ffe7345f204b6ca85a5fdc85c3b7b9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-14T07:01:22Z"
+    },
+    "anotb/bernoulli-two-thirds": {
+      "full_name": "anotb/bernoulli-two-thirds",
+      "head_sha": "e47a22c37f1e2bf0f0196f72a1a4d58c32d546bd",
+      "bundle": "bundles/anotb__bernoulli-two-thirds.tar.gz",
+      "bundle_bytes": 39495,
+      "lean_files": 25,
+      "sha256": "6e99075bfebf7b606e7b406f1023e0d553246dc8dbc6823451c6f7040c4fc5f3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-14T07:01:22Z"
+    },
+    "dumbjack/geometric-quasiplanar-lean": {
+      "full_name": "dumbjack/geometric-quasiplanar-lean",
+      "head_sha": "ac44f81df9b5d0f51737a6243113f67f81693560",
+      "bundle": "bundles/dumbjack__geometric-quasiplanar-lean.tar.gz",
+      "bundle_bytes": 113940,
+      "lean_files": 68,
+      "sha256": "7ec30fc487beb1d2dc203a324982a373a0219cb740e827aa7c412dc0b17179c1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-14T07:01:22Z"
+    },
+    "znhjsnb/palomar-proofs-2": {
+      "full_name": "znhjsnb/palomar-proofs-2",
+      "head_sha": "456e6f7231be465bc575513f0762a2284c2f2e65",
+      "bundle": "bundles/znhjsnb__palomar-proofs-2.tar.gz",
+      "bundle_bytes": 150445,
+      "lean_files": 52,
+      "sha256": "34a099b84d0b2771b3ef2abdb980f0509a28577cc8ae2532430a3c6a65f80955",
+      "status": "updated",
+      "updated_at_utc": "2026-12-14T07:01:22Z"
+    },
+    "pusulurikrishna/AIAssistedLeanGourevitch": {
+      "full_name": "pusulurikrishna/AIAssistedLeanGourevitch",
+      "head_sha": "2247c571c16752e7ca7efe437cf0f141cef85e4d",
+      "bundle": "bundles/pusulurikrishna__AIAssistedLeanGourevitch.tar.gz",
+      "bundle_bytes": 38564,
+      "lean_files": 6,
+      "sha256": "0ef5bce65e2a72120f923342db93dca382258980a1438a81dfe131e32e6f6e1b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-14T07:01:22Z"
+    },
+    "Wangzhonghan311/sniep5": {
+      "full_name": "Wangzhonghan311/sniep5",
+      "head_sha": "b3c5dfcf4d151d61428ed6c775044fe869d03679",
+      "bundle": "bundles/Wangzhonghan311__sniep5.tar.gz",
+      "bundle_bytes": 154194,
+      "lean_files": 28,
+      "sha256": "4ebc1d83819a60a85b416fcd5dd96587d8ff794af1ea9ca8d471d42122a48324",
+      "status": "updated",
+      "updated_at_utc": "2026-12-14T07:01:23Z"
+    },
+    "mathdiscoveries/lehmer-mahler-measure": {
+      "full_name": "mathdiscoveries/lehmer-mahler-measure",
+      "head_sha": "32079a83a2dd4334386e26250c0bac9cdd740622",
+      "bundle": "bundles/mathdiscoveries__lehmer-mahler-measure.tar.gz",
+      "bundle_bytes": 119452,
+      "lean_files": 10,
+      "sha256": "2db50c78cb2cf57953c7de1e9b9de5b8b7bdf1989255fbccecc3dac81dca6f88",
+      "status": "updated",
+      "updated_at_utc": "2026-12-14T07:01:23Z"
     }
   }
 }
