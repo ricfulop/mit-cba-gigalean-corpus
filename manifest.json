@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-14T18:46:15Z",
+  "updated_at_utc": "2026-12-15T00:55:26Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -12595,13 +12595,13 @@
     },
     "Sun16z/erdos789": {
       "full_name": "Sun16z/erdos789",
-      "head_sha": "2d09c6587878a4595618c8ceb3a4b12f55c0850c",
+      "head_sha": "4acdb16d93fe4e053c6cc625204208a5bf529c23",
       "bundle": "bundles/Sun16z__erdos789.tar.gz",
-      "bundle_bytes": 62804,
+      "bundle_bytes": 62924,
       "lean_files": 9,
-      "sha256": "d10b38f564632f83aec0f9967963beafbfeef5476c4629401ebed84c3abc3ec8",
+      "sha256": "d10194f17f5607432ebc1aab642987c029c6e81392a762ad850c99561ea00631",
       "status": "updated",
-      "updated_at_utc": "2026-12-11T00:55:38Z"
+      "updated_at_utc": "2026-12-15T00:55:26Z"
     },
     "max-otc/crx-erdos-935": {
       "full_name": "max-otc/crx-erdos-935",
@@ -14895,13 +14895,13 @@
     },
     "ahaytoumi97/erdos-943-seven-eighteenths": {
       "full_name": "ahaytoumi97/erdos-943-seven-eighteenths",
-      "head_sha": "29f6743914fb2b75231495231e402984d274adab",
+      "head_sha": "ef0922f62731898f095aab9e55adb291551d6fe3",
       "bundle": "bundles/ahaytoumi97__erdos-943-seven-eighteenths.tar.gz",
-      "bundle_bytes": 51398,
-      "lean_files": 5,
-      "sha256": "58ea445d85c8ed69de7d4dc8b28cbdbfd405527758c0bebad189dfc8608013a1",
+      "bundle_bytes": 77977,
+      "lean_files": 8,
+      "sha256": "3438e5c2c028de6eb42e76c4c08f60964e7180c93a98ee6bb4f49077c313b1b7",
       "status": "updated",
-      "updated_at_utc": "2026-12-12T06:45:55Z"
+      "updated_at_utc": "2026-12-15T00:55:25Z"
     },
     "skyho0526/cyclic-colors-hanoi": {
       "full_name": "skyho0526/cyclic-colors-hanoi",
@@ -16445,13 +16445,13 @@
     },
     "physlib-community/PhyslibFrontier_mirror": {
       "full_name": "physlib-community/PhyslibFrontier_mirror",
-      "head_sha": "7262ab1ad95c2bec74c1177070fc30b1d4b55ace",
+      "head_sha": "65bb0fc8c33590c924f87e7e2c56fb152904909a",
       "bundle": "bundles/physlib-community__PhyslibFrontier_mirror.tar.gz",
-      "bundle_bytes": 22487,
+      "bundle_bytes": 24387,
       "lean_files": 16,
-      "sha256": "775099c607f6e8edc841f67f8ce26f92cded90f209ec77a4f0e494ec429cd49c",
+      "sha256": "673c6b99ae5f8775c17bd1032313b8046c97cce36f1a6a561f7c732d8d7a13a5",
       "status": "updated",
-      "updated_at_utc": "2026-12-14T18:40:48Z"
+      "updated_at_utc": "2026-12-15T00:55:26Z"
     },
     "8xp4jtb47i5h/cube-dismantling-lean": {
       "full_name": "8xp4jtb47i5h/cube-dismantling-lean",
@@ -16575,13 +16575,13 @@
     },
     "Guilhermefds/gieseking-transcendence": {
       "full_name": "Guilhermefds/gieseking-transcendence",
-      "head_sha": "984cdeb61e51a445316c4e21cc9e395923e0bc38",
+      "head_sha": "4993e4ce120c52c5717ef476dcca82c18fac25be",
       "bundle": "bundles/Guilhermefds__gieseking-transcendence.tar.gz",
-      "bundle_bytes": 13210,
-      "lean_files": 4,
-      "sha256": "d2f1fcc9b19d90724556059bfff2ad86468af5852ad8d119c5141ff5357f45a8",
+      "bundle_bytes": 15251,
+      "lean_files": 6,
+      "sha256": "65f241ca22c4becd3047a10c67ec2d91a28bf54429263f50e6f7a61adf54e850",
       "status": "updated",
-      "updated_at_utc": "2026-12-14T01:00:41Z"
+      "updated_at_utc": "2026-12-15T00:55:26Z"
     },
     "chris-dem/AmortisedAnalysisLean": {
       "full_name": "chris-dem/AmortisedAnalysisLean",
@@ -17392,6 +17392,116 @@
       "sha256": "84e4c0b60718f42e44fd66ce59045eb244340d1d08b20e98b3abbdf5513b9339",
       "status": "updated",
       "updated_at_utc": "2026-12-14T18:44:00Z"
+    },
+    "PianothShaveck/GrahamStableDigits": {
+      "full_name": "PianothShaveck/GrahamStableDigits",
+      "head_sha": "3c8ba2da1a1099e266d31269d3b2464621076ebc",
+      "bundle": "bundles/PianothShaveck__GrahamStableDigits.tar.gz",
+      "bundle_bytes": 32480,
+      "lean_files": 15,
+      "sha256": "adc4aa46758f13843aa51ece5522486addc6dd9d73323d7cfb81cb72a0d527c5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-15T00:55:25Z"
+    },
+    "Ranbaixin/palomar-a377157": {
+      "full_name": "Ranbaixin/palomar-a377157",
+      "head_sha": "32f0993a6f09fa083d3feef768b36ce02262ea8b",
+      "bundle": "bundles/Ranbaixin__palomar-a377157.tar.gz",
+      "bundle_bytes": 23688,
+      "lean_files": 2,
+      "sha256": "20598832ce717271b3458265009af11850c4087cbed10feb15d0c162a9d7276a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-15T00:55:25Z"
+    },
+    "rbethencourt/wowii-434d-proof": {
+      "full_name": "rbethencourt/wowii-434d-proof",
+      "head_sha": "7331f349f784468c793ece40770215d3821a7b3f",
+      "bundle": "bundles/rbethencourt__wowii-434d-proof.tar.gz",
+      "bundle_bytes": 14055,
+      "lean_files": 5,
+      "sha256": "b134ad6535c749b0747fe6803f9aa938ab0d7d755826d839df8d47fc4a293dbb",
+      "status": "updated",
+      "updated_at_utc": "2026-12-15T00:55:25Z"
+    },
+    "mimaowang/knuth-minimum-proposals": {
+      "full_name": "mimaowang/knuth-minimum-proposals",
+      "head_sha": "152e3292a00980fe7c90fa54b537bf0e972355ca",
+      "bundle": "bundles/mimaowang__knuth-minimum-proposals.tar.gz",
+      "bundle_bytes": 64607,
+      "lean_files": 4,
+      "sha256": "51463c77afa05ded01278d6cb9a1ece4528a86900ad6d3e00a26ae067c458db6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-15T00:55:25Z"
+    },
+    "0x8A63F77D/erdos-468-palomar": {
+      "full_name": "0x8A63F77D/erdos-468-palomar",
+      "head_sha": "85647057889e5688f0f5d59f6ad3e76b77b21e7e",
+      "bundle": "bundles/0x8A63F77D__erdos-468-palomar.tar.gz",
+      "bundle_bytes": 55525,
+      "lean_files": 7,
+      "sha256": "dc46d96577211caabb2fbfe038b1617f4f94f7851531e73c767e3857c0a5f52f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-15T00:55:25Z"
+    },
+    "ChanYuxu/Amadio-Curien-Lean": {
+      "full_name": "ChanYuxu/Amadio-Curien-Lean",
+      "head_sha": "381365d4d1b02f2795fbb99d4104578eaa5e6004",
+      "bundle": "bundles/ChanYuxu__Amadio-Curien-Lean.tar.gz",
+      "bundle_bytes": 128530,
+      "lean_files": 3,
+      "sha256": "8067b893a4f572ab70bd9b66c24d31c8361d92873119fac903a779751f729308",
+      "status": "updated",
+      "updated_at_utc": "2026-12-15T00:55:26Z"
+    },
+    "kbuehler17/erdos934-h33-lean": {
+      "full_name": "kbuehler17/erdos934-h33-lean",
+      "head_sha": "9380b66258e2d20a991e3c4fa8f19c6510f5c9b8",
+      "bundle": "bundles/kbuehler17__erdos934-h33-lean.tar.gz",
+      "bundle_bytes": 98867,
+      "lean_files": 73,
+      "sha256": "30d0f51e4f402586ae2010c127d3bf810227edd4d3da70286e821431f1af9141",
+      "status": "updated",
+      "updated_at_utc": "2026-12-15T00:55:26Z"
+    },
+    "aliuyar1234/fourier-entropy-influence-lean4": {
+      "full_name": "aliuyar1234/fourier-entropy-influence-lean4",
+      "head_sha": "3ccf33d0f062cb3d783db30a315ff49e86b0a4bf",
+      "bundle": "bundles/aliuyar1234__fourier-entropy-influence-lean4.tar.gz",
+      "bundle_bytes": 130524,
+      "lean_files": 84,
+      "sha256": "6009560ae6f986f7c6ce1516e5fb27d0279d2e14383354ba6083fa29a29c4699",
+      "status": "updated",
+      "updated_at_utc": "2026-12-15T00:55:26Z"
+    },
+    "ChanYuxu/Fubini-Valuations-Lean": {
+      "full_name": "ChanYuxu/Fubini-Valuations-Lean",
+      "head_sha": "66f549ef7d0cc0debf20ad8a9ae9a735f50e2bd1",
+      "bundle": "bundles/ChanYuxu__Fubini-Valuations-Lean.tar.gz",
+      "bundle_bytes": 110043,
+      "lean_files": 47,
+      "sha256": "777aa6c2cd4df7593a3c7257c35152d261a549ade0338c72f34eb46beb659225",
+      "status": "updated",
+      "updated_at_utc": "2026-12-15T00:55:26Z"
+    },
+    "wrjeremy38-collab/TREE-3-is-odd": {
+      "full_name": "wrjeremy38-collab/TREE-3-is-odd",
+      "head_sha": "abde9c7401dfce074226b76e0332c97c2a0d234e",
+      "bundle": "bundles/wrjeremy38-collab__TREE-3-is-odd.tar.gz",
+      "bundle_bytes": 102218,
+      "lean_files": 3,
+      "sha256": "b622d84fa0d0d4c4b4b4ee3a359815f4ae1e1dda8c4b307398e19f0f92b2901c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-15T00:55:26Z"
+    },
+    "innov8ion/upper-bounds-chromatic-numbers": {
+      "full_name": "innov8ion/upper-bounds-chromatic-numbers",
+      "head_sha": "24ec6839f9856d78cb7f519c9749423ed2efab2f",
+      "bundle": "bundles/innov8ion__upper-bounds-chromatic-numbers.tar.gz",
+      "bundle_bytes": 161382,
+      "lean_files": 12,
+      "sha256": "e0e59f5c020b66eeaba36d1c8dc766dc85c35af15557ae0831a169db1fa7d694",
+      "status": "updated",
+      "updated_at_utc": "2026-12-15T00:55:26Z"
     }
   }
 }
