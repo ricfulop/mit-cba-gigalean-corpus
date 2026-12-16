@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-16T00:46:44Z",
+  "updated_at_utc": "2026-12-16T00:46:49Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -1197,13 +1197,13 @@
     },
     "leanprover-community/repl": {
       "full_name": "leanprover-community/repl",
-      "head_sha": "7cd717a51e67c03a812db605c9a3478b3c1d6bce",
+      "head_sha": "a82fa1a9e4bbfb669e9d2c36dab876dd0aa68b68",
       "bundle": "bundles/leanprover-community__repl.tar.gz",
-      "bundle_bytes": 25028,
+      "bundle_bytes": 25025,
       "lean_files": 25,
-      "sha256": "cab6b52616844f825c84aa80797369e7a926c4e472985076d75557814f7f7ffe",
+      "sha256": "edb029662d4dc0be38b2e6554019c5cdb287c93e5f25365585c42edd9f6af415",
       "status": "updated",
-      "updated_at_utc": "2026-12-08T00:46:26Z"
+      "updated_at_utc": "2026-12-16T00:46:44Z"
     },
     "duckki/quantum-computing-lean": {
       "full_name": "duckki/quantum-computing-lean",
@@ -3197,13 +3197,13 @@
     },
     "YaelDillies/cam-combi": {
       "full_name": "YaelDillies/cam-combi",
-      "head_sha": "844be46b115ffc0b8a72bec5e0423cf5397ee67a",
+      "head_sha": "ef93e6093b4cb04c2d96e578e893ed44c8fce943",
       "bundle": "bundles/YaelDillies__cam-combi.tar.gz",
-      "bundle_bytes": 24932,
+      "bundle_bytes": 24939,
       "lean_files": 22,
-      "sha256": "240adf675a74487789c9c376ca3d68519c89b736969b9a02c4208dc65390b731",
+      "sha256": "c410ae9505ba889311306834d33c79b74f42b18e5b820d690291d34bdd6b241f",
       "status": "updated",
-      "updated_at_utc": "2026-12-08T06:42:00Z"
+      "updated_at_utc": "2026-12-16T00:46:45Z"
     },
     "starkware-libs/formal-proofs": {
       "full_name": "starkware-libs/formal-proofs",
@@ -9356,13 +9356,13 @@
     },
     "atuzlak/kicad-splitplane": {
       "full_name": "atuzlak/kicad-splitplane",
-      "head_sha": "9922eddc86ed30132df42ed175e5d9c4555b5a55",
+      "head_sha": "f1d0c1bb78b3b2fd87213b6ee804cf369d5be98f",
       "bundle": "bundles/atuzlak__kicad-splitplane.tar.gz",
-      "bundle_bytes": 108614,
+      "bundle_bytes": 109099,
       "lean_files": 19,
-      "sha256": "f0d777ab87cd717e5104fa15c22cda2ee7af1c4b6e122f25078a0e8f420a8d67",
+      "sha256": "c1caf90da9515718605a17dbbe8bcd79733460315b7f13a356edab8d3bd5f9a2",
       "status": "updated",
-      "updated_at_utc": "2026-12-12T06:46:03Z"
+      "updated_at_utc": "2026-12-16T00:46:46Z"
     },
     "Arthur742Ramos/Metatheory": {
       "full_name": "Arthur742Ramos/Metatheory",
@@ -14305,13 +14305,13 @@
     },
     "pae-labs/Diffo": {
       "full_name": "pae-labs/Diffo",
-      "head_sha": "3a743f9b80467c326d12a77e0617946d53c2c1dd",
+      "head_sha": "5bf092f60ff2f743961cd10a68c9005ecaef6041",
       "bundle": "bundles/pae-labs__Diffo.tar.gz",
-      "bundle_bytes": 30216,
+      "bundle_bytes": 30208,
       "lean_files": 25,
-      "sha256": "46fa206ed35ff5782edbd9810ce4353d41a81459c4fc585ed5cc914d52ac47c5",
+      "sha256": "cd700dd50f7c3d6b3418692df2cbbeac4692f155bf05c99a0d75710c532f5187",
       "status": "updated",
-      "updated_at_utc": "2026-12-15T00:55:27Z"
+      "updated_at_utc": "2026-12-16T00:46:44Z"
     },
     "NitheeshWorks/lean-multipart": {
       "full_name": "NitheeshWorks/lean-multipart",
@@ -15985,13 +15985,13 @@
     },
     "corsur/kuznetsov-topological-completeness-lean": {
       "full_name": "corsur/kuznetsov-topological-completeness-lean",
-      "head_sha": "beed2f376c0c454fc2cae97afab8cf13c10ca937",
+      "head_sha": "2c467a157f5931dc2ab17c4b205adb45ad578c9a",
       "bundle": "bundles/corsur__kuznetsov-topological-completeness-lean.tar.gz",
-      "bundle_bytes": 37462,
+      "bundle_bytes": 37673,
       "lean_files": 7,
-      "sha256": "4378c0ff82ac7cb5607792d8983f60ba92461b77da4f26c99c5dd0814a0bb143",
+      "sha256": "f579e4f6576707378fac4ea3aa21ae6b6a2b2188a36526538f3ee660903083b9",
       "status": "updated",
-      "updated_at_utc": "2026-12-13T06:45:40Z"
+      "updated_at_utc": "2026-12-16T00:46:44Z"
     },
     "welltyped-pl/liveness": {
       "full_name": "welltyped-pl/liveness",
@@ -17285,13 +17285,13 @@
     },
     "UPerna/hilbert-smith-lean": {
       "full_name": "UPerna/hilbert-smith-lean",
-      "head_sha": "b871d5ab06c00218b7a7c256c3a7d18fdd6dd446",
+      "head_sha": "81f0546cefcb156ad101612289e5f1ddcbd67bcc",
       "bundle": "bundles/UPerna__hilbert-smith-lean.tar.gz",
-      "bundle_bytes": 206405,
+      "bundle_bytes": 206491,
       "lean_files": 15,
-      "sha256": "f4d005e9941db758ba470eb8b100e32f45aa817ebfeab1592397fd5499e15967",
+      "sha256": "47e783d05839f459dcee647d7e2436840e715998c756d31dfb3f7cb2ab74c1d3",
       "status": "updated",
-      "updated_at_utc": "2026-12-15T00:55:26Z"
+      "updated_at_utc": "2026-12-16T00:46:45Z"
     },
     "dionyziuz/erdos291-palomar": {
       "full_name": "dionyziuz/erdos291-palomar",
@@ -17725,13 +17725,13 @@
     },
     "djsaunde/tilecert": {
       "full_name": "djsaunde/tilecert",
-      "head_sha": "273ccfd9b066447556d809248b701b02eecb9788",
+      "head_sha": "84e25221cfef6b68b0ef52f1160f7f754883323f",
       "bundle": "bundles/djsaunde__tilecert.tar.gz",
-      "bundle_bytes": 414178,
+      "bundle_bytes": 426787,
       "lean_files": 33,
-      "sha256": "d69219f538627c5e85d2a3e3b8bbca800f65e51cc1d1f73c60e2738da7105652",
+      "sha256": "55a662f494945035d2f1719627ffbbc3aabc03aff4e62af3930fa988a3df4e19",
       "status": "updated",
-      "updated_at_utc": "2026-12-15T18:42:24Z"
+      "updated_at_utc": "2026-12-16T00:46:45Z"
     },
     "OurGoldbachProofs/char2-twin-primes-goldbach": {
       "full_name": "OurGoldbachProofs/char2-twin-primes-goldbach",
@@ -17945,13 +17945,13 @@
     },
     "GitDrippin/Erdos773": {
       "full_name": "GitDrippin/Erdos773",
-      "head_sha": "5fa967a763a2bf1553dd7473602f720f1dd3c612",
+      "head_sha": "6afce3055ad9ec1f5b91ff836856e1c1d1e6a4e0",
       "bundle": "bundles/GitDrippin__Erdos773.tar.gz",
-      "bundle_bytes": 279882,
+      "bundle_bytes": 280039,
       "lean_files": 17,
-      "sha256": "9f01ee1b0df86777506059aa3c7d97cdfc1c120230b419fcbba55d45a5d1197d",
+      "sha256": "866271b51ca8b928a6ed1f4d10282cdc4a99907c0a4dbc2057fb2b8421ec7211",
       "status": "updated",
-      "updated_at_utc": "2026-12-15T12:43:39Z"
+      "updated_at_utc": "2026-12-16T00:46:44Z"
     },
     "lixiviant-ai/palomar-spatial-global-attractor": {
       "full_name": "lixiviant-ai/palomar-spatial-global-attractor",
@@ -18372,6 +18372,76 @@
       "sha256": "2f07dd7d3ef4f2b66b3e984f75581b63ead71e95acd4d6991b5d6350f23d493d",
       "status": "updated",
       "updated_at_utc": "2026-12-16T00:46:44Z"
+    },
+    "Civitasmass/ring-loading-19999-16000": {
+      "full_name": "Civitasmass/ring-loading-19999-16000",
+      "head_sha": "0e56915bec39fc3b897e75741e1ed1579b70dfee",
+      "bundle": "bundles/Civitasmass__ring-loading-19999-16000.tar.gz",
+      "bundle_bytes": 98788,
+      "lean_files": 13,
+      "sha256": "16eb848bfb9b44d88d50bc727da74b082d753427c0739d3a2930a9341a3e4143",
+      "status": "updated",
+      "updated_at_utc": "2026-12-16T00:46:44Z"
+    },
+    "kpcpark/big-descents-real-rooted": {
+      "full_name": "kpcpark/big-descents-real-rooted",
+      "head_sha": "bfe4cde4e7b32bea00632372f8ba068dd31efd44",
+      "bundle": "bundles/kpcpark__big-descents-real-rooted.tar.gz",
+      "bundle_bytes": 260398,
+      "lean_files": 17,
+      "sha256": "6525f6921cf09a7fe675ca8b239192dffaa144e67636e7004ca06f8a9c4e72ab",
+      "status": "updated",
+      "updated_at_utc": "2026-12-16T00:46:45Z"
+    },
+    "CoolRmal/norm-attainment": {
+      "full_name": "CoolRmal/norm-attainment",
+      "head_sha": "bc0761d947b774a3c84ed5bfb6d42e4dd9e2410f",
+      "bundle": "bundles/CoolRmal__norm-attainment.tar.gz",
+      "bundle_bytes": 589326,
+      "lean_files": 173,
+      "sha256": "702518bd9857c07b83b8b79acbab34279ec11d43ed2739b360e220d5ec441cf5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-16T00:46:45Z"
+    },
+    "dumbjack/erdos-145-lean": {
+      "full_name": "dumbjack/erdos-145-lean",
+      "head_sha": "067d2754dafe99932da1f3bacdce407a81ef9896",
+      "bundle": "bundles/dumbjack__erdos-145-lean.tar.gz",
+      "bundle_bytes": 99644,
+      "lean_files": 76,
+      "sha256": "65e1a4ba7637497ac92d365623635a159fad317f27839dc84d7ec3129e9fe6e1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-16T00:46:45Z"
+    },
+    "MColbrook/cantor-spectrum-lean": {
+      "full_name": "MColbrook/cantor-spectrum-lean",
+      "head_sha": "8f59c011a41faea66930d344d16a2cfbef50da58",
+      "bundle": "bundles/MColbrook__cantor-spectrum-lean.tar.gz",
+      "bundle_bytes": 1260020,
+      "lean_files": 1247,
+      "sha256": "f551dcb1d87d55af572153ef69fc8b3132a8f9351c0dd6f7ac942f27863dea40",
+      "status": "updated",
+      "updated_at_utc": "2026-12-16T00:46:45Z"
+    },
+    "davidtorcivia/polylog-toughness": {
+      "full_name": "davidtorcivia/polylog-toughness",
+      "head_sha": "2b2a2473dc264c5c94321f8c43f4ae204789ffb5",
+      "bundle": "bundles/davidtorcivia__polylog-toughness.tar.gz",
+      "bundle_bytes": 344209,
+      "lean_files": 21,
+      "sha256": "41e4d8420218a0bfd0c393082cb172f7dc64f91efd174f076474bb8a1217e7d2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-16T00:46:46Z"
+    },
+    "agerko1729/dulac-finiteness": {
+      "full_name": "agerko1729/dulac-finiteness",
+      "head_sha": "ee7e4436647001309c77e6c2b99fa5a13893dc97",
+      "bundle": "bundles/agerko1729__dulac-finiteness.tar.gz",
+      "bundle_bytes": 504348,
+      "lean_files": 380,
+      "sha256": "5f17b22367950b758b04a1506ffa03f7382a84043b18d03db461e6a1fa54de07",
+      "status": "updated",
+      "updated_at_utc": "2026-12-16T00:46:46Z"
     }
   }
 }
