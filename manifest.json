@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-16T12:42:41Z",
+  "updated_at_utc": "2026-12-16T18:34:49Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -7806,13 +7806,13 @@
     },
     "Seasawher/lean-book": {
       "full_name": "Seasawher/lean-book",
-      "head_sha": "bbbe2520fd0749d9544868a5f1d2c9c468b139a9",
+      "head_sha": "103f10db191398fb8666471a217eb658701d7f44",
       "bundle": "bundles/Seasawher__lean-book.tar.gz",
-      "bundle_bytes": 7363,
+      "bundle_bytes": 7353,
       "lean_files": 4,
-      "sha256": "e865490c1d37eedf6295da7c42b0236464d2c35f26be4f0076ceb9f7834b0327",
+      "sha256": "1a3c5404db7abd99007a404636d9033a4500fd4c6f8850ad881bfc9217acd5c4",
       "status": "updated",
-      "updated_at_utc": "2026-12-10T06:49:19Z"
+      "updated_at_utc": "2026-12-16T18:34:48Z"
     },
     "formalabstracts/formalabstracts": {
       "full_name": "formalabstracts/formalabstracts",
@@ -12575,13 +12575,13 @@
     },
     "0thernes/erdos-142-ten-frontiers": {
       "full_name": "0thernes/erdos-142-ten-frontiers",
-      "head_sha": "300a54485fa5fc3d50f66b6de0cf69644c9742f3",
+      "head_sha": "2e1c2c3350331caa8923576c8d8289872064b825",
       "bundle": "bundles/0thernes__erdos-142-ten-frontiers.tar.gz",
-      "bundle_bytes": 122312,
+      "bundle_bytes": 122611,
       "lean_files": 31,
-      "sha256": "503208372baf241904cb0e1bcdf175108596a83b76ca9154557ff715aa7e3bf9",
+      "sha256": "f6bd07c47b7229d9d0739ad2c98c440adeb5163112dce092bc2ac917d1434297",
       "status": "updated",
-      "updated_at_utc": "2026-12-16T12:35:26Z"
+      "updated_at_utc": "2026-12-16T18:34:49Z"
     },
     "gdahia/HypergraphRemovalLemma": {
       "full_name": "gdahia/HypergraphRemovalLemma",
@@ -15765,13 +15765,13 @@
     },
     "mathdiscoveries/disjoint-golomb-rulers-refutation": {
       "full_name": "mathdiscoveries/disjoint-golomb-rulers-refutation",
-      "head_sha": "6f2a43f6bec10f1ec8eae9db8f04473b83dadd92",
+      "head_sha": "d70241fc81ce41eb133c37c11f46f97be75097ec",
       "bundle": "bundles/mathdiscoveries__disjoint-golomb-rulers-refutation.tar.gz",
-      "bundle_bytes": 52963,
+      "bundle_bytes": 53356,
       "lean_files": 95,
-      "sha256": "4eba4dfd71eecb1c59e168b2ea7367c18d9be33073b0e9f4bb84b20689b2eb45",
+      "sha256": "9ef95afe73adc756bd4f3766b3215c155c729f43a0898761c2a50b9a5ef0631f",
       "status": "updated",
-      "updated_at_utc": "2026-12-16T00:46:44Z"
+      "updated_at_utc": "2026-12-16T18:34:48Z"
     },
     "truth-mines/unit-distance-density-7d-11d": {
       "full_name": "truth-mines/unit-distance-density-7d-11d",
@@ -16445,13 +16445,13 @@
     },
     "physlib-community/PhyslibFrontier_mirror": {
       "full_name": "physlib-community/PhyslibFrontier_mirror",
-      "head_sha": "aeb7cc2c92e57609627214d9e0f12eaf4c921fd7",
+      "head_sha": "15f4bbf7fe38f86d2f344fc8606c0c5edd3a0e1a",
       "bundle": "bundles/physlib-community__PhyslibFrontier_mirror.tar.gz",
-      "bundle_bytes": 39864,
-      "lean_files": 24,
-      "sha256": "26fe531bbd76288dd16bca114c40254a6cdcc257d344383dc5687f8fd2eb9c55",
+      "bundle_bytes": 46042,
+      "lean_files": 27,
+      "sha256": "46fc334741fe3e3d5ae98df0e44a7df82b9f87943df8c6f5e188d73310452037",
       "status": "updated",
-      "updated_at_utc": "2026-12-16T12:35:26Z"
+      "updated_at_utc": "2026-12-16T18:34:48Z"
     },
     "8xp4jtb47i5h/cube-dismantling-lean": {
       "full_name": "8xp4jtb47i5h/cube-dismantling-lean",
@@ -18805,13 +18805,13 @@
     },
     "math-optimization-problems/c49a-sunflower-capacity": {
       "full_name": "math-optimization-problems/c49a-sunflower-capacity",
-      "head_sha": "b5b9c627d75096ccbfd5288ec94977cd78437add",
+      "head_sha": "a7563fdafec40418d496b1ec5aed1db43f855763",
       "bundle": "bundles/math-optimization-problems__c49a-sunflower-capacity.tar.gz",
-      "bundle_bytes": 31946,
-      "lean_files": 8,
-      "sha256": "6dd1d4b5ef4675fdde60a77de8846fad752c527b810bcedc70071bc7fb6d7960",
+      "bundle_bytes": 31582,
+      "lean_files": 16,
+      "sha256": "3e04da16d78d202f734a820a62a185719140a7bc29fceba4e0dc1d43c044046b",
       "status": "updated",
-      "updated_at_utc": "2026-12-16T12:35:25Z"
+      "updated_at_utc": "2026-12-16T18:34:48Z"
     },
     "max-otc/crx-erdos-802": {
       "full_name": "max-otc/crx-erdos-802",
@@ -18922,6 +18922,106 @@
       "sha256": "786b3f7eebbb85f125ed71644b572a312c08e1a9cbb85a7c2a10eeeb3580a2f1",
       "status": "updated",
       "updated_at_utc": "2026-12-16T12:35:43Z"
+    },
+    "chasenorman/PremiseSelection": {
+      "full_name": "chasenorman/PremiseSelection",
+      "head_sha": "30746ea4fda4bbf372a3aef2f1b65c39d620a81c",
+      "bundle": "bundles/chasenorman__PremiseSelection.tar.gz",
+      "bundle_bytes": 8784,
+      "lean_files": 5,
+      "sha256": "b8b839d0af5d02a55348b43800e61da15f857dcd7f80185ded64352dc58feaf0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-16T18:34:48Z"
+    },
+    "Tyorden/fries-clar-lean": {
+      "full_name": "Tyorden/fries-clar-lean",
+      "head_sha": "8faeb2cc1a31740970b45d375db956b07365e44d",
+      "bundle": "bundles/Tyorden__fries-clar-lean.tar.gz",
+      "bundle_bytes": 12154,
+      "lean_files": 7,
+      "sha256": "d348642945690b15dbcef67e7b8bfc91872b58d337d3f7317ed6c90299c4174e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-16T18:34:48Z"
+    },
+    "YahyaBJ/wowii-434d-lean4": {
+      "full_name": "YahyaBJ/wowii-434d-lean4",
+      "head_sha": "0a97c1811fbbdf1bad021646d6566646de7eb4a4",
+      "bundle": "bundles/YahyaBJ__wowii-434d-lean4.tar.gz",
+      "bundle_bytes": 14914,
+      "lean_files": 2,
+      "sha256": "17babf89bebb96adb93aae1ade59c1edd3ba30fcd63038bbcbb5ea0e8a7de466",
+      "status": "updated",
+      "updated_at_utc": "2026-12-16T18:34:48Z"
+    },
+    "YahyaBJ/wowii-418b-lean4": {
+      "full_name": "YahyaBJ/wowii-418b-lean4",
+      "head_sha": "bf97ea653820061e38d6a1ae7fb5f8b07a90762b",
+      "bundle": "bundles/YahyaBJ__wowii-418b-lean4.tar.gz",
+      "bundle_bytes": 22133,
+      "lean_files": 2,
+      "sha256": "f3168c17b11aa3446fad03c2639acc034b128a9ff7b9bd8612d2d829db7c7027",
+      "status": "updated",
+      "updated_at_utc": "2026-12-16T18:34:48Z"
+    },
+    "jtraverso/girao-narayanan-connectivity": {
+      "full_name": "jtraverso/girao-narayanan-connectivity",
+      "head_sha": "3588cf8971fe243db7d1ba80a0926834f9701b0c",
+      "bundle": "bundles/jtraverso__girao-narayanan-connectivity.tar.gz",
+      "bundle_bytes": 23166,
+      "lean_files": 7,
+      "sha256": "061a4a4fbc9b0784e42b39b7f43f664865627dcf9f0b6fe75f98c383bf700b27",
+      "status": "updated",
+      "updated_at_utc": "2026-12-16T18:34:48Z"
+    },
+    "xishan2024/lean-formalizations-2": {
+      "full_name": "xishan2024/lean-formalizations-2",
+      "head_sha": "180ba9488e50e975335c5ad821bebd79e3ad8779",
+      "bundle": "bundles/xishan2024__lean-formalizations-2.tar.gz",
+      "bundle_bytes": 61070,
+      "lean_files": 42,
+      "sha256": "dff2013e24b4aab205394f8327d662f986d4859fd30d21b4fbe83e2fb8658904",
+      "status": "updated",
+      "updated_at_utc": "2026-12-16T18:34:48Z"
+    },
+    "lixiviant-ai/palomar-tree-child-count": {
+      "full_name": "lixiviant-ai/palomar-tree-child-count",
+      "head_sha": "a045f6ede65401e4c549f7a84cde52171cb28ddf",
+      "bundle": "bundles/lixiviant-ai__palomar-tree-child-count.tar.gz",
+      "bundle_bytes": 145753,
+      "lean_files": 81,
+      "sha256": "319e5542eea14e467419bc25be914d6d6023340d1359ac1e43a0dae20635bd8b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-16T18:34:48Z"
+    },
+    "RaphaelSteiner21/gyarfas-sumner": {
+      "full_name": "RaphaelSteiner21/gyarfas-sumner",
+      "head_sha": "a6ddb25a09861a21d057407c49386b3de282a165",
+      "bundle": "bundles/RaphaelSteiner21__gyarfas-sumner.tar.gz",
+      "bundle_bytes": 286184,
+      "lean_files": 68,
+      "sha256": "cb88c9b5fce4e5719080542e18fc134ddf1d5772613f04ab5b001ca25a2db308",
+      "status": "updated",
+      "updated_at_utc": "2026-12-16T18:34:48Z"
+    },
+    "pusulurikrishna/AIAssistedLeanGuilleraPi2": {
+      "full_name": "pusulurikrishna/AIAssistedLeanGuilleraPi2",
+      "head_sha": "ede70c21d2235f3a945a60bc493ebbed7ca8f09f",
+      "bundle": "bundles/pusulurikrishna__AIAssistedLeanGuilleraPi2.tar.gz",
+      "bundle_bytes": 34831,
+      "lean_files": 6,
+      "sha256": "62c9615257768df71d7301a4e1d6b3bc2f977be99e1f296a0239c0746d57b358",
+      "status": "updated",
+      "updated_at_utc": "2026-12-16T18:34:49Z"
+    },
+    "carlok/moebius-symmetry-curves-lean": {
+      "full_name": "carlok/moebius-symmetry-curves-lean",
+      "head_sha": "94c90e7c2f41bcd662f0941bde7081ae32e28612",
+      "bundle": "bundles/carlok__moebius-symmetry-curves-lean.tar.gz",
+      "bundle_bytes": 58174,
+      "lean_files": 19,
+      "sha256": "232469d1c81ef201a72d4977a3a139c3489820c8d1da1950ebbad380cb464b69",
+      "status": "updated",
+      "updated_at_utc": "2026-12-16T18:34:49Z"
     }
   }
 }
