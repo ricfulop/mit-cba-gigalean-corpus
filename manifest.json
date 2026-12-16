@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-15T18:46:23Z",
+  "updated_at_utc": "2026-12-16T00:46:44Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -2767,13 +2767,13 @@
     },
     "dwrensha/tryAtEachStep": {
       "full_name": "dwrensha/tryAtEachStep",
-      "head_sha": "8f80e6101b208f66806c7e5bfbfd9996eb23ae63",
+      "head_sha": "67801b862eea3d14ff0a744ad238f29b4265ade1",
       "bundle": "bundles/dwrensha__tryAtEachStep.tar.gz",
-      "bundle_bytes": 14931,
+      "bundle_bytes": 14929,
       "lean_files": 5,
-      "sha256": "5df15060a56787090be818a341d16153f8423789a8623d593467df980c71a21d",
+      "sha256": "6f9e5383c58e35b74ea14d67893cd33ad526afd88922afcc71f3476257443a96",
       "status": "updated",
-      "updated_at_utc": "2026-12-08T06:41:55Z"
+      "updated_at_utc": "2026-12-16T00:46:43Z"
     },
     "math-inc/FrontierMathOpen-Hypergraphs": {
       "full_name": "math-inc/FrontierMathOpen-Hypergraphs",
@@ -7106,13 +7106,13 @@
     },
     "informatica-unica/pl-lean": {
       "full_name": "informatica-unica/pl-lean",
-      "head_sha": "5cd3d70a0aae82bc7628c2c0ba77467067c278bd",
+      "head_sha": "7c1ab943cdab13397739743f415f3ced8865be86",
       "bundle": "bundles/informatica-unica__pl-lean.tar.gz",
-      "bundle_bytes": 100878,
-      "lean_files": 15,
-      "sha256": "2c43ffbad42a39d87dca4ea9071b6c151b9db60dec71aa24b1873526aeccc34a",
+      "bundle_bytes": 106914,
+      "lean_files": 16,
+      "sha256": "53d5980f2e402e556edf88e47cb1d65e855f50ac96c0ab7faa178282434727f0",
       "status": "updated",
-      "updated_at_utc": "2026-12-13T18:38:56Z"
+      "updated_at_utc": "2026-12-16T00:46:43Z"
     },
     "FormalizedFormalLogic/Incompleteness": {
       "full_name": "FormalizedFormalLogic/Incompleteness",
@@ -7376,13 +7376,13 @@
     },
     "hhu-adam/lean-i18n": {
       "full_name": "hhu-adam/lean-i18n",
-      "head_sha": "e8f2b862e7929ebc155f54ea0b54f370f772a6f0",
+      "head_sha": "c8a871a6a67ab2bd27a69d664c40f6c5d7a98f99",
       "bundle": "bundles/hhu-adam__lean-i18n.tar.gz",
-      "bundle_bytes": 26146,
+      "bundle_bytes": 26152,
       "lean_files": 26,
-      "sha256": "d1cf02fb252e4f2b2719be310afebaf98803087f9c04356fad9758eb43abc93f",
+      "sha256": "455604e5f87d22ae0fbc42b63698d1f8b03ccba0a3aa6fd9f3e1a4d396a7602d",
       "status": "updated",
-      "updated_at_utc": "2026-12-12T06:45:57Z"
+      "updated_at_utc": "2026-12-16T00:46:43Z"
     },
     "sanghack81/SCMMAB-NIPS2018": {
       "full_name": "sanghack81/SCMMAB-NIPS2018",
@@ -15765,13 +15765,13 @@
     },
     "mathdiscoveries/disjoint-golomb-rulers-refutation": {
       "full_name": "mathdiscoveries/disjoint-golomb-rulers-refutation",
-      "head_sha": "0b4090ff66885e33e76f484ac3424f65ea0cfc16",
+      "head_sha": "6f2a43f6bec10f1ec8eae9db8f04473b83dadd92",
       "bundle": "bundles/mathdiscoveries__disjoint-golomb-rulers-refutation.tar.gz",
-      "bundle_bytes": 52534,
+      "bundle_bytes": 52963,
       "lean_files": 95,
-      "sha256": "cea8ecd8847416e6c8d39d53f7c92de926bab79736578241dffbc2a59d68a666",
+      "sha256": "4eba4dfd71eecb1c59e168b2ea7367c18d9be33073b0e9f4bb84b20689b2eb45",
       "status": "updated",
-      "updated_at_utc": "2026-12-13T01:00:02Z"
+      "updated_at_utc": "2026-12-16T00:46:44Z"
     },
     "truth-mines/unit-distance-density-7d-11d": {
       "full_name": "truth-mines/unit-distance-density-7d-11d",
@@ -16445,13 +16445,13 @@
     },
     "physlib-community/PhyslibFrontier_mirror": {
       "full_name": "physlib-community/PhyslibFrontier_mirror",
-      "head_sha": "4e21b11914ca8ac92c04ed81c53764f938de26dc",
+      "head_sha": "368585793f4ec3cb6febf58f555967daeb9a929c",
       "bundle": "bundles/physlib-community__PhyslibFrontier_mirror.tar.gz",
-      "bundle_bytes": 30742,
-      "lean_files": 18,
-      "sha256": "1fc8e6561cee3117996833f6db0e485a950b09fd6b81c1afcff591de556a42d7",
+      "bundle_bytes": 38468,
+      "lean_files": 21,
+      "sha256": "b9f144a97c3a6b73a53de65b2d225eacea27e8e174cd37169d1d25a1f1391f60",
       "status": "updated",
-      "updated_at_utc": "2026-12-15T18:42:23Z"
+      "updated_at_utc": "2026-12-16T00:46:44Z"
     },
     "8xp4jtb47i5h/cube-dismantling-lean": {
       "full_name": "8xp4jtb47i5h/cube-dismantling-lean",
@@ -18272,6 +18272,106 @@
       "sha256": "004d3b8d6c01f8dfd44b0e7fcff420cc179c0e5d65ac5115216810a4742714d8",
       "status": "updated",
       "updated_at_utc": "2026-12-15T18:45:23Z"
+    },
+    "Inaccessible-Aleph/erdos-1111-proofs": {
+      "full_name": "Inaccessible-Aleph/erdos-1111-proofs",
+      "head_sha": "f5f20210b2ce9e4068574fce04d94c157514d692",
+      "bundle": "bundles/Inaccessible-Aleph__erdos-1111-proofs.tar.gz",
+      "bundle_bytes": 11946,
+      "lean_files": 2,
+      "sha256": "2dbae8dbfa641a1f0b4746e2c472ca11d54db2c0359575cb4b2023c797071557",
+      "status": "updated",
+      "updated_at_utc": "2026-12-16T00:46:43Z"
+    },
+    "rbethencourt/erdos-64-proof": {
+      "full_name": "rbethencourt/erdos-64-proof",
+      "head_sha": "14039366b41cd0bf4e2955d953e550e2911fdc7a",
+      "bundle": "bundles/rbethencourt__erdos-64-proof.tar.gz",
+      "bundle_bytes": 29994,
+      "lean_files": 6,
+      "sha256": "a0b6f7dda29e46caae43c8ebd35cb0a8362ddbf7791d7e4dfab19b3ab3006d06",
+      "status": "updated",
+      "updated_at_utc": "2026-12-16T00:46:43Z"
+    },
+    "skyho0526/perfect-mondrian-partition": {
+      "full_name": "skyho0526/perfect-mondrian-partition",
+      "head_sha": "17e4caa35884f07043b6e4f767c47334f754e091",
+      "bundle": "bundles/skyho0526__perfect-mondrian-partition.tar.gz",
+      "bundle_bytes": 12841,
+      "lean_files": 5,
+      "sha256": "6dc7cd8365dd5c7138a63179960a4c046e068d2e5a2afb080e1ea101dfc0d493",
+      "status": "updated",
+      "updated_at_utc": "2026-12-16T00:46:43Z"
+    },
+    "MColbrook/nonplastic-banach-ball-lean": {
+      "full_name": "MColbrook/nonplastic-banach-ball-lean",
+      "head_sha": "b1b1b7d3631af94e6a996955fd17646d382cb2ae",
+      "bundle": "bundles/MColbrook__nonplastic-banach-ball-lean.tar.gz",
+      "bundle_bytes": 62821,
+      "lean_files": 28,
+      "sha256": "9fe6b49650e00fa59f57c54ec396852cff011c82e8de157a30ee7eaab56285f0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-16T00:46:43Z"
+    },
+    "typednotes/lean-pq": {
+      "full_name": "typednotes/lean-pq",
+      "head_sha": "1ca58682e61c4b0b2e323b0eb370ef5a25d1ee77",
+      "bundle": "bundles/typednotes__lean-pq.tar.gz",
+      "bundle_bytes": 37352,
+      "lean_files": 17,
+      "sha256": "4e78db18ecacce8f2f4c5f9c1120c9d50954ec55d39ff3ce29325a5fbdf1ab68",
+      "status": "updated",
+      "updated_at_utc": "2026-12-16T00:46:43Z"
+    },
+    "jjtripodo-lgtm/symmetric-platypus-capacity": {
+      "full_name": "jjtripodo-lgtm/symmetric-platypus-capacity",
+      "head_sha": "1bf87638dfe91f812660cce6cc382ed79fd09188",
+      "bundle": "bundles/jjtripodo-lgtm__symmetric-platypus-capacity.tar.gz",
+      "bundle_bytes": 64072,
+      "lean_files": 67,
+      "sha256": "f10b75796b1a088d5fe42270125b7a7b95fa4676e548228ec75096f564fb0215",
+      "status": "updated",
+      "updated_at_utc": "2026-12-16T00:46:43Z"
+    },
+    "bogdan27182/lr-2n": {
+      "full_name": "bogdan27182/lr-2n",
+      "head_sha": "11ae7582c2b92d9173e69156af31a5104f19c16a",
+      "bundle": "bundles/bogdan27182__lr-2n.tar.gz",
+      "bundle_bytes": 151691,
+      "lean_files": 41,
+      "sha256": "f3e63cb9a4dc4eb02d9a89d4025c0ea656e06b023bb897942f37d194e7fb6515",
+      "status": "updated",
+      "updated_at_utc": "2026-12-16T00:46:43Z"
+    },
+    "jonathanagustin/formalization": {
+      "full_name": "jonathanagustin/formalization",
+      "head_sha": "8eede83d6f6d2846b637ca74a55d053e50d311e3",
+      "bundle": "bundles/jonathanagustin__formalization.tar.gz",
+      "bundle_bytes": 206004,
+      "lean_files": 12,
+      "sha256": "1edeb52bd71c423c08928c8d228f15db1ec11d21f1073cad2075ac9682a351d7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-16T00:46:44Z"
+    },
+    "cozuya/erdos-963-dissociated": {
+      "full_name": "cozuya/erdos-963-dissociated",
+      "head_sha": "008501885acae25b3cad14a35a13ad80fba2820b",
+      "bundle": "bundles/cozuya__erdos-963-dissociated.tar.gz",
+      "bundle_bytes": 110446,
+      "lean_files": 66,
+      "sha256": "bf4db716df5a93cde738a094faff9e47a40bcad6f8842ade4de84e18cd5eb70c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-16T00:46:44Z"
+    },
+    "seanm27lol/erdos-1131-lean": {
+      "full_name": "seanm27lol/erdos-1131-lean",
+      "head_sha": "31574acf09ae50430c08da92288800fe7d26c7fd",
+      "bundle": "bundles/seanm27lol__erdos-1131-lean.tar.gz",
+      "bundle_bytes": 36388,
+      "lean_files": 14,
+      "sha256": "2f07dd7d3ef4f2b66b3e984f75581b63ead71e95acd4d6991b5d6350f23d493d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-16T00:46:44Z"
     }
   }
 }
