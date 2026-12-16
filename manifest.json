@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-16T18:34:49Z",
+  "updated_at_utc": "2026-12-16T18:34:54Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -1487,13 +1487,13 @@
     },
     "pandaman64/lean-regex": {
       "full_name": "pandaman64/lean-regex",
-      "head_sha": "b268c97d00d171eef2989c27af9687f93af24f80",
+      "head_sha": "94d147ce899f598322aa339d1bf4099487801901",
       "bundle": "bundles/pandaman64__lean-regex.tar.gz",
-      "bundle_bytes": 171561,
+      "bundle_bytes": 172289,
       "lean_files": 138,
-      "sha256": "d926770601bc9003713a10b7bbad242e33c69333daaf242bf662b2dd975b5ab7",
+      "sha256": "8811d7fce835c583f5c36d280d9b8b2ffb1355824972baa4a3137fa999a57e97",
       "status": "updated",
-      "updated_at_utc": "2026-12-08T00:46:32Z"
+      "updated_at_utc": "2026-12-16T18:34:51Z"
     },
     "Verilean/ember": {
       "full_name": "Verilean/ember",
@@ -3397,13 +3397,13 @@
     },
     "leanprover/verso-slides": {
       "full_name": "leanprover/verso-slides",
-      "head_sha": "803b9b2999de78811c6d8ee39ea749b4029f75f1",
+      "head_sha": "5f66819b52a4f74b5a390d6be80954336597cd81",
       "bundle": "bundles/leanprover__verso-slides.tar.gz",
-      "bundle_bytes": 99330,
+      "bundle_bytes": 99161,
       "lean_files": 47,
-      "sha256": "00355c92e349d78210c36757135e46e5cd0d9b4fbe75a04c594582784df23c23",
+      "sha256": "0d958b837ee03bc1dadb1d3c414fea30020d7661368f97e8b6046dddfc196369",
       "status": "updated",
-      "updated_at_utc": "2026-12-15T18:42:25Z"
+      "updated_at_utc": "2026-12-16T18:34:51Z"
     },
     "NyxFoundation/nyxis": {
       "full_name": "NyxFoundation/nyxis",
@@ -9196,23 +9196,23 @@
     },
     "gametheoryinlean/EconCSLib": {
       "full_name": "gametheoryinlean/EconCSLib",
-      "head_sha": "9c9c3d24733e9518e16b61e27f08df53c0b8d0e0",
+      "head_sha": "987a701113aa499298528b4248c5ba03cb7dec4c",
       "bundle": "bundles/gametheoryinlean__EconCSLib.tar.gz",
-      "bundle_bytes": 648660,
-      "lean_files": 234,
-      "sha256": "99ad9e38e3959fd7aba20954e79d98b78229d54a84d677aa0ab20e104cc5870a",
+      "bundle_bytes": 718586,
+      "lean_files": 270,
+      "sha256": "12135941d99de77b69d1bb4d1e55bcd7f49dc453bbb277874f2633d670b529d9",
       "status": "updated",
-      "updated_at_utc": "2026-12-15T12:43:40Z"
+      "updated_at_utc": "2026-12-16T18:34:50Z"
     },
     "Volland/lean-elpi": {
       "full_name": "Volland/lean-elpi",
-      "head_sha": "707b20012b03c309941873e00ccb87d131f572de",
+      "head_sha": "a74db9a8797182584b13130fd33257e5a0cbb631",
       "bundle": "bundles/Volland__lean-elpi.tar.gz",
-      "bundle_bytes": 219717,
+      "bundle_bytes": 219721,
       "lean_files": 138,
-      "sha256": "820ca4e0984fdcba0aec85f9788bd6e7067975aa5d45fe0989223d2386cdb30c",
+      "sha256": "fdd6c2251d6e26eff49ecdebf054447d81138f7528639ffb32359ee24a72a7a4",
       "status": "updated",
-      "updated_at_utc": "2026-12-15T00:55:27Z"
+      "updated_at_utc": "2026-12-16T18:34:50Z"
     },
     "intgrah/qdt": {
       "full_name": "intgrah/qdt",
@@ -9446,13 +9446,13 @@
     },
     "strata-org/specimen": {
       "full_name": "strata-org/specimen",
-      "head_sha": "aa16e820649ecb8b7eb7931dbfde8276d33d1d2a",
+      "head_sha": "cb901b783e5db15b6712bdfa2e645561969408d0",
       "bundle": "bundles/strata-org__specimen.tar.gz",
-      "bundle_bytes": 688852,
-      "lean_files": 229,
-      "sha256": "0c13ea3b04cf32579dec7d506ecc8d7ef986d59136a4278e260f72064789936c",
+      "bundle_bytes": 700995,
+      "lean_files": 234,
+      "sha256": "1c46d09483b0da9aeff55fe170a20ef92ec8846e45cab83bba334175b1a2dd7c",
       "status": "updated",
-      "updated_at_utc": "2026-12-10T06:49:39Z"
+      "updated_at_utc": "2026-12-16T18:34:50Z"
     },
     "sysghent/learn-lean-riddles": {
       "full_name": "sysghent/learn-lean-riddles",
@@ -13105,13 +13105,13 @@
     },
     "twinheterodox/game-theory": {
       "full_name": "twinheterodox/game-theory",
-      "head_sha": "3223717b207d6780efd280e019dc3f7525e43abc",
+      "head_sha": "3dcf75e3b4956def57a6dfda421813d2280329d0",
       "bundle": "bundles/twinheterodox__game-theory.tar.gz",
-      "bundle_bytes": 173824,
-      "lean_files": 75,
-      "sha256": "d54352fbc14fbce0cbbfa52cbf35acd69895d363a29dc6f9254c89e8b2337ecd",
+      "bundle_bytes": 347279,
+      "lean_files": 185,
+      "sha256": "9a8a98d5bc58595ec9a29def06d842ae8fdbfd0933170bcb68f0790f5090fba1",
       "status": "updated",
-      "updated_at_utc": "2026-12-15T00:55:27Z"
+      "updated_at_utc": "2026-12-16T18:34:49Z"
     },
     "ryzfsu/polynomial-prime-sums-prescribed-degrees": {
       "full_name": "ryzfsu/polynomial-prime-sums-prescribed-degrees",
@@ -15185,13 +15185,13 @@
     },
     "ericmj/decimal": {
       "full_name": "ericmj/decimal",
-      "head_sha": "e4c6204a588974fe339eae6f07423fb297bad5d3",
+      "head_sha": "ae9c16427f7cd42556606f2be4f0f8515d794619",
       "bundle": "bundles/ericmj__decimal.tar.gz",
-      "bundle_bytes": 337557,
+      "bundle_bytes": 337570,
       "lean_files": 155,
-      "sha256": "e9224a11f37c0ae0b6cdc2b8314707eebd1025d5febe78685d8b862f1736719b",
+      "sha256": "8e4eb6a3f7c97e97825ed0ffe1106a9071ad19e7c7baff0a97bbaa092e3712d3",
       "status": "updated",
-      "updated_at_utc": "2026-12-15T00:55:27Z"
+      "updated_at_utc": "2026-12-16T18:34:50Z"
     },
     "agupta/effective-approximate-groups": {
       "full_name": "agupta/effective-approximate-groups",
@@ -17085,13 +17085,13 @@
     },
     "netrondev/leancad": {
       "full_name": "netrondev/leancad",
-      "head_sha": "42f8d11248113cd6bf44bd78b4eddcdd65b828ee",
+      "head_sha": "f752cbd878cb3e189a80154c470c17bad7214015",
       "bundle": "bundles/netrondev__leancad.tar.gz",
-      "bundle_bytes": 332184,
-      "lean_files": 399,
-      "sha256": "9c778663a2edbc3770bf4e53fa81a82b76baa6e78da70c055c0a9cdf9b755616",
+      "bundle_bytes": 568208,
+      "lean_files": 568,
+      "sha256": "2aff566901d1914f6c7e1deb4564f6a5f5e4a3a6b08544df91bf56caad91869f",
       "status": "updated",
-      "updated_at_utc": "2026-12-15T18:42:24Z"
+      "updated_at_utc": "2026-12-16T18:34:51Z"
     },
     "twinheterodox/diophantine-approximation": {
       "full_name": "twinheterodox/diophantine-approximation",
@@ -17525,13 +17525,13 @@
     },
     "jey4/wowii-402-minimality": {
       "full_name": "jey4/wowii-402-minimality",
-      "head_sha": "58b6f64f8eea78b5452dda90b5e2987419a97c95",
+      "head_sha": "a3bd24d2123eb654ee08e529fd84898096006241",
       "bundle": "bundles/jey4__wowii-402-minimality.tar.gz",
-      "bundle_bytes": 30409,
+      "bundle_bytes": 31427,
       "lean_files": 11,
-      "sha256": "15d39df9abed90290806fd4fa07b74a3ed3f7aed4b7b8baa45a6815b33d87093",
+      "sha256": "a306a1a58fee801ca0c651cdff0c203a17e5193e46d1e9c2a80579d873061d2d",
       "status": "updated",
-      "updated_at_utc": "2026-12-15T00:55:27Z"
+      "updated_at_utc": "2026-12-16T18:34:50Z"
     },
     "bruc314/SFC-Lean": {
       "full_name": "bruc314/SFC-Lean",
@@ -17725,13 +17725,13 @@
     },
     "djsaunde/tilecert": {
       "full_name": "djsaunde/tilecert",
-      "head_sha": "ccf492127a2e42654086242173ab9253334397c3",
+      "head_sha": "fb286a6a7e0d2e16e90726dac1f890c2afb790e0",
       "bundle": "bundles/djsaunde__tilecert.tar.gz",
-      "bundle_bytes": 441477,
+      "bundle_bytes": 447841,
       "lean_files": 33,
-      "sha256": "d5bc028755d4c8caf8e6556ca7a816b148c50ec7c09d97fb89c8453a98dcb986",
+      "sha256": "838afdd5a975ec0317c3ec9c9500dfc24b58f3a99e9c986420d515c6c0dc4222",
       "status": "updated",
-      "updated_at_utc": "2026-12-16T12:35:27Z"
+      "updated_at_utc": "2026-12-16T18:34:51Z"
     },
     "OurGoldbachProofs/char2-twin-primes-goldbach": {
       "full_name": "OurGoldbachProofs/char2-twin-primes-goldbach",
@@ -18655,13 +18655,13 @@
     },
     "PianothShaveck/MetabelianBurnsideOrders": {
       "full_name": "PianothShaveck/MetabelianBurnsideOrders",
-      "head_sha": "5b796565d6fd57460197cf26dd07de9510eb94dc",
+      "head_sha": "4ff4097cde33c705886cfa3d0ef257dbb6bdb8c6",
       "bundle": "bundles/PianothShaveck__MetabelianBurnsideOrders.tar.gz",
-      "bundle_bytes": 2233961,
+      "bundle_bytes": 2234321,
       "lean_files": 216,
-      "sha256": "41c60c880e455118e735a59e3c31c3ed66a57869a86b8b1dc655236e89e75fd6",
+      "sha256": "0cf9a28af9131b72e44b37f7efd61456c352af1019e0841fc8bc0d9daeb01dd1",
       "status": "updated",
-      "updated_at_utc": "2026-12-16T06:39:17Z"
+      "updated_at_utc": "2026-12-16T18:34:51Z"
     },
     "jcreinhold/lean-fmt": {
       "full_name": "jcreinhold/lean-fmt",
@@ -19022,6 +19022,46 @@
       "sha256": "232469d1c81ef201a72d4977a3a139c3489820c8d1da1950ebbad380cb464b69",
       "status": "updated",
       "updated_at_utc": "2026-12-16T18:34:49Z"
+    },
+    "AxiomMath/lean-openssl": {
+      "full_name": "AxiomMath/lean-openssl",
+      "head_sha": "a539d749c64cc7b23d894fa443c4c766e073c321",
+      "bundle": "bundles/AxiomMath__lean-openssl.tar.gz",
+      "bundle_bytes": 709296,
+      "lean_files": 313,
+      "sha256": "d1096dc593eea9dae30915f2c0eb0661aae7e736bc1d0e4594e0c9ea8048a1e1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-16T18:34:49Z"
+    },
+    "pusulurikrishna/AIAssistedLeanGuilleraSupercong": {
+      "full_name": "pusulurikrishna/AIAssistedLeanGuilleraSupercong",
+      "head_sha": "6bc13dcc9c467e4036a05a120f878c810c401f97",
+      "bundle": "bundles/pusulurikrishna__AIAssistedLeanGuilleraSupercong.tar.gz",
+      "bundle_bytes": 37282,
+      "lean_files": 6,
+      "sha256": "1660695ae79c6f7897706fae69d345a2eb2b86ce8753628dbf85eb360d11f960",
+      "status": "updated",
+      "updated_at_utc": "2026-12-16T18:34:49Z"
+    },
+    "dionyziuz/pseudoprimes-order2-palomar": {
+      "full_name": "dionyziuz/pseudoprimes-order2-palomar",
+      "head_sha": "9d1c2a0c59480aabae30e3e1205a7885e0f0982f",
+      "bundle": "bundles/dionyziuz__pseudoprimes-order2-palomar.tar.gz",
+      "bundle_bytes": 201271,
+      "lean_files": 3,
+      "sha256": "54c78951f7ab189ba42674d01489af108903ad3c13e03d87f92df8a899675666",
+      "status": "updated",
+      "updated_at_utc": "2026-12-16T18:34:49Z"
+    },
+    "oluceps/restricted-sumset-spectrum": {
+      "full_name": "oluceps/restricted-sumset-spectrum",
+      "head_sha": "e80880d13891ab6eb46916634598c731e95d796f",
+      "bundle": "bundles/oluceps__restricted-sumset-spectrum.tar.gz",
+      "bundle_bytes": 173596,
+      "lean_files": 100,
+      "sha256": "37b70136781d914285e9fb0ad92506a832b0c9ae1c96972fbee10fb318a50597",
+      "status": "updated",
+      "updated_at_utc": "2026-12-16T18:34:50Z"
     }
   }
 }
