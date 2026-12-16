@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-16T06:48:46Z",
+  "updated_at_utc": "2026-12-16T12:35:26Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -5177,13 +5177,13 @@
     },
     "ISTA-PLV/coinductive": {
       "full_name": "ISTA-PLV/coinductive",
-      "head_sha": "80c6b7058c399ada4b27d97a97a04e30af1f76cd",
+      "head_sha": "bd2ff070f894d88e6287203dfb96bcb267c67ab9",
       "bundle": "bundles/ISTA-PLV__coinductive.tar.gz",
-      "bundle_bytes": 38541,
+      "bundle_bytes": 38546,
       "lean_files": 28,
-      "sha256": "192728bd1bfe7a0284f398b816205f515407434cee9d1aaed2aa64c84c3c0e26",
+      "sha256": "e60dbaa634fb74cef8f41e976d2a70b69674783be5b73bfc879fdb4d987e5388",
       "status": "updated",
-      "updated_at_utc": "2026-12-09T18:36:45Z"
+      "updated_at_utc": "2026-12-16T12:35:25Z"
     },
     "JoshuaPurtell/lithe": {
       "full_name": "JoshuaPurtell/lithe",
@@ -12575,13 +12575,13 @@
     },
     "0thernes/erdos-142-ten-frontiers": {
       "full_name": "0thernes/erdos-142-ten-frontiers",
-      "head_sha": "d556327998c7f82f1630d8dd5a26f177445abb79",
+      "head_sha": "300a54485fa5fc3d50f66b6de0cf69644c9742f3",
       "bundle": "bundles/0thernes__erdos-142-ten-frontiers.tar.gz",
-      "bundle_bytes": 121350,
+      "bundle_bytes": 122312,
       "lean_files": 31,
-      "sha256": "a14f794586d954f26d7b6168256202b34382a9a42912adb23f01690632f021e3",
+      "sha256": "503208372baf241904cb0e1bcdf175108596a83b76ca9154557ff715aa7e3bf9",
       "status": "updated",
-      "updated_at_utc": "2026-12-16T06:39:16Z"
+      "updated_at_utc": "2026-12-16T12:35:26Z"
     },
     "gdahia/HypergraphRemovalLemma": {
       "full_name": "gdahia/HypergraphRemovalLemma",
@@ -12595,13 +12595,13 @@
     },
     "Sun16z/erdos789": {
       "full_name": "Sun16z/erdos789",
-      "head_sha": "4acdb16d93fe4e053c6cc625204208a5bf529c23",
+      "head_sha": "64ff0b12497f45493ef2011be4def2aa461243a2",
       "bundle": "bundles/Sun16z__erdos789.tar.gz",
-      "bundle_bytes": 62924,
+      "bundle_bytes": 62921,
       "lean_files": 9,
-      "sha256": "d10194f17f5607432ebc1aab642987c029c6e81392a762ad850c99561ea00631",
+      "sha256": "f60d23acc67de87f0936546a11454331ba56c82bb189a08103bad5ebf13f1149",
       "status": "updated",
-      "updated_at_utc": "2026-12-15T00:55:26Z"
+      "updated_at_utc": "2026-12-16T12:35:25Z"
     },
     "max-otc/crx-erdos-935": {
       "full_name": "max-otc/crx-erdos-935",
@@ -16445,13 +16445,13 @@
     },
     "physlib-community/PhyslibFrontier_mirror": {
       "full_name": "physlib-community/PhyslibFrontier_mirror",
-      "head_sha": "368585793f4ec3cb6febf58f555967daeb9a929c",
+      "head_sha": "aeb7cc2c92e57609627214d9e0f12eaf4c921fd7",
       "bundle": "bundles/physlib-community__PhyslibFrontier_mirror.tar.gz",
-      "bundle_bytes": 38468,
-      "lean_files": 21,
-      "sha256": "b9f144a97c3a6b73a53de65b2d225eacea27e8e174cd37169d1d25a1f1391f60",
+      "bundle_bytes": 39864,
+      "lean_files": 24,
+      "sha256": "26fe531bbd76288dd16bca114c40254a6cdcc257d344383dc5687f8fd2eb9c55",
       "status": "updated",
-      "updated_at_utc": "2026-12-16T00:46:44Z"
+      "updated_at_utc": "2026-12-16T12:35:26Z"
     },
     "8xp4jtb47i5h/cube-dismantling-lean": {
       "full_name": "8xp4jtb47i5h/cube-dismantling-lean",
@@ -18732,6 +18732,116 @@
       "sha256": "651d6c265ffcfd64ed06ea6786a7038e60fabc1d91308f37719d9f5c0ccb15f8",
       "status": "updated",
       "updated_at_utc": "2026-12-16T06:48:46Z"
+    },
+    "saasom/effective-granville-non-squarefree": {
+      "full_name": "saasom/effective-granville-non-squarefree",
+      "head_sha": "54972ae3a570ca70937d0aee7ae1eba09ae0e588",
+      "bundle": "bundles/saasom__effective-granville-non-squarefree.tar.gz",
+      "bundle_bytes": 24880,
+      "lean_files": 11,
+      "sha256": "622d613a9b39dcab80848850634f75b4f6bae966b2f3360b1a37ab931e5cb96e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-16T12:35:25Z"
+    },
+    "alpalbayrak91-boop/erdos1198-smith-palomar": {
+      "full_name": "alpalbayrak91-boop/erdos1198-smith-palomar",
+      "head_sha": "21c391146ebb56124fb382b087eb78cc46fdc4ab",
+      "bundle": "bundles/alpalbayrak91-boop__erdos1198-smith-palomar.tar.gz",
+      "bundle_bytes": 26577,
+      "lean_files": 2,
+      "sha256": "c6d62ffdf1b4fc93c13c71c0741a26b706546ba217e6e135456c0c0c3ac5087e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-16T12:35:25Z"
+    },
+    "alpalbayrak91-boop/erdos934-h-two-cgtt-palomar": {
+      "full_name": "alpalbayrak91-boop/erdos934-h-two-cgtt-palomar",
+      "head_sha": "6ba72b9ed286e5989a18f3413753218b12079806",
+      "bundle": "bundles/alpalbayrak91-boop__erdos934-h-two-cgtt-palomar.tar.gz",
+      "bundle_bytes": 32258,
+      "lean_files": 2,
+      "sha256": "b6d758140f080367c57927d4e4b874374237a0e8de84431b48b28101a7dc3351",
+      "status": "updated",
+      "updated_at_utc": "2026-12-16T12:35:25Z"
+    },
+    "Tyorden/five-core-hooks-lean": {
+      "full_name": "Tyorden/five-core-hooks-lean",
+      "head_sha": "2b932426a1a9f8f2ca5493a522ff5688ee45ef2a",
+      "bundle": "bundles/Tyorden__five-core-hooks-lean.tar.gz",
+      "bundle_bytes": 12490,
+      "lean_files": 7,
+      "sha256": "382afd8e22642611aaff841c7135c198d42700806f152f2762863450355876a0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-16T12:35:25Z"
+    },
+    "alpalbayrak91-boop/gaschutz-non-inner-automorphism-palomar": {
+      "full_name": "alpalbayrak91-boop/gaschutz-non-inner-automorphism-palomar",
+      "head_sha": "cd2e1b10951332cc0f533d8eee903f7e3f3f5f07",
+      "bundle": "bundles/alpalbayrak91-boop__gaschutz-non-inner-automorphism-palomar.tar.gz",
+      "bundle_bytes": 41823,
+      "lean_files": 2,
+      "sha256": "ddab72e63c5a9dd256506c5023f5bd4d35a6549a922e7d01b3d30ecce806f16d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-16T12:35:25Z"
+    },
+    "lixiviant-ai/palomar-lyapunov-sos": {
+      "full_name": "lixiviant-ai/palomar-lyapunov-sos",
+      "head_sha": "b187df408327009a5db6eaa27a35f07b4acda681",
+      "bundle": "bundles/lixiviant-ai__palomar-lyapunov-sos.tar.gz",
+      "bundle_bytes": 42746,
+      "lean_files": 10,
+      "sha256": "e8f48ddfe7688d45727bc8e31f7585f49cd252c1f675e2866448fa1b6d5d1b5a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-16T12:35:25Z"
+    },
+    "mathdiscoveries/three-vector-rademacher-complexity-bound": {
+      "full_name": "mathdiscoveries/three-vector-rademacher-complexity-bound",
+      "head_sha": "3a44816cf6a5bdfdd0c81e51e7203cc4f2749e82",
+      "bundle": "bundles/mathdiscoveries__three-vector-rademacher-complexity-bound.tar.gz",
+      "bundle_bytes": 24217,
+      "lean_files": 7,
+      "sha256": "516bbb99fc4824d822423a687aef89829900ad3cebb22e1f507b79cdeb4d419c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-16T12:35:25Z"
+    },
+    "math-optimization-problems/c49a-sunflower-capacity": {
+      "full_name": "math-optimization-problems/c49a-sunflower-capacity",
+      "head_sha": "b5b9c627d75096ccbfd5288ec94977cd78437add",
+      "bundle": "bundles/math-optimization-problems__c49a-sunflower-capacity.tar.gz",
+      "bundle_bytes": 31946,
+      "lean_files": 8,
+      "sha256": "6dd1d4b5ef4675fdde60a77de8846fad752c527b810bcedc70071bc7fb6d7960",
+      "status": "updated",
+      "updated_at_utc": "2026-12-16T12:35:25Z"
+    },
+    "max-otc/crx-erdos-802": {
+      "full_name": "max-otc/crx-erdos-802",
+      "head_sha": "60107217876268833a6e78c59f4183b69da6ec8a",
+      "bundle": "bundles/max-otc__crx-erdos-802.tar.gz",
+      "bundle_bytes": 61815,
+      "lean_files": 34,
+      "sha256": "18ad0f49c0538a11d44b5fce711a62ae74e90d376de796110879ec5c874ed996",
+      "status": "updated",
+      "updated_at_utc": "2026-12-16T12:35:25Z"
+    },
+    "lixiviant-ai/palomar-complete-two-star": {
+      "full_name": "lixiviant-ai/palomar-complete-two-star",
+      "head_sha": "a73af0eff2417b52a2cea375e0af256bc1469f64",
+      "bundle": "bundles/lixiviant-ai__palomar-complete-two-star.tar.gz",
+      "bundle_bytes": 100502,
+      "lean_files": 63,
+      "sha256": "77af094c350517b160e71331277320eacfaeb138403639d635e165d0ff2cec71",
+      "status": "updated",
+      "updated_at_utc": "2026-12-16T12:35:25Z"
+    },
+    "lixiviant-ai/palomar-star-homoplasy": {
+      "full_name": "lixiviant-ai/palomar-star-homoplasy",
+      "head_sha": "ffc9141e39ed8c2d46fa5a5bf3c7d37b4dee593e",
+      "bundle": "bundles/lixiviant-ai__palomar-star-homoplasy.tar.gz",
+      "bundle_bytes": 151911,
+      "lean_files": 69,
+      "sha256": "705bdc8e0b451b64b779e34f356fc3505ba00a3fbf689250b5bbc121bca188e1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-16T12:35:26Z"
     }
   }
 }
