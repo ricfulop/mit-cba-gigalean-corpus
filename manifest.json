@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-16T00:51:25Z",
+  "updated_at_utc": "2026-12-16T06:39:16Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -2847,13 +2847,13 @@
     },
     "kim-em/lean-training-data": {
       "full_name": "kim-em/lean-training-data",
-      "head_sha": "d5d682a6c5b47c544815c37be9aa4017c88a056f",
+      "head_sha": "518d14b76221a3ff7a14e2aee88b43bb630664ec",
       "bundle": "bundles/kim-em__lean-training-data.tar.gz",
-      "bundle_bytes": 22340,
+      "bundle_bytes": 22470,
       "lean_files": 14,
-      "sha256": "1126dee7cd6ed22c8ae0d591a780ec5d931efd844c4958327538a2e9f51875d0",
+      "sha256": "268d8c99bc482c9115c801a73901afbb5bf6714dd5c80c1e4ee06eea69c820df",
       "status": "updated",
-      "updated_at_utc": "2026-12-08T06:41:56Z"
+      "updated_at_utc": "2026-12-16T06:39:15Z"
     },
     "GasStationManager/SafeVerify": {
       "full_name": "GasStationManager/SafeVerify",
@@ -5327,13 +5327,13 @@
     },
     "kim-em/KnuthClaudeLean": {
       "full_name": "kim-em/KnuthClaudeLean",
-      "head_sha": "9bd480691b63c2856d17aa72e122bdac0d207f83",
+      "head_sha": "8e4ba6b54466940488495ef7ffa6323e5771b91a",
       "bundle": "bundles/kim-em__KnuthClaudeLean.tar.gz",
-      "bundle_bytes": 22286,
+      "bundle_bytes": 22469,
       "lean_files": 5,
-      "sha256": "0e45037ce46de1871f8331c6302fb9fe81d14aba9e673446c95ad94cb04d73a4",
+      "sha256": "e917660e333776210f3487b0c0043fa56065fa3f7b181145743c868662d44341",
       "status": "updated",
-      "updated_at_utc": "2026-12-09T18:36:46Z"
+      "updated_at_utc": "2026-12-16T06:39:15Z"
     },
     "draperlaboratory/ELFSage": {
       "full_name": "draperlaboratory/ELFSage",
@@ -5407,13 +5407,13 @@
     },
     "dwrensha/Rupert.lean": {
       "full_name": "dwrensha/Rupert.lean",
-      "head_sha": "53702ca24517e415876414dca65463ae85db3d9f",
+      "head_sha": "a6946146b1136de4497c16d30bd9f2c28cf82883",
       "bundle": "bundles/dwrensha__Rupert.lean.tar.gz",
-      "bundle_bytes": 30779,
+      "bundle_bytes": 30792,
       "lean_files": 20,
-      "sha256": "f8642097da5e1a6ebe2ae2d94fd5df488a61d5346acff0b0fdbd5025db4c0fad",
+      "sha256": "76dcf87452b0052a8d1cfb40f552ef317e9c2629d478c4619bb9d52b0e434b47",
       "status": "updated",
-      "updated_at_utc": "2026-12-09T18:36:47Z"
+      "updated_at_utc": "2026-12-16T06:39:16Z"
     },
     "leanprover-cookbook/lean-metaprogramming-recipes": {
       "full_name": "leanprover-cookbook/lean-metaprogramming-recipes",
@@ -5477,13 +5477,13 @@
     },
     "Seasawher/mdgen": {
       "full_name": "Seasawher/mdgen",
-      "head_sha": "2fe9cd5132990f96191dfa621190581e0333cbef",
+      "head_sha": "604fd3c6c6ae5768836ee8748cfe9010f966040f",
       "bundle": "bundles/Seasawher__mdgen.tar.gz",
-      "bundle_bytes": 11994,
+      "bundle_bytes": 11985,
       "lean_files": 17,
-      "sha256": "80487c459571e7c58d1f15c94bd21551dba9540d03dcfc86a61feceb93162e47",
+      "sha256": "a8ab873283c33d49872ce8e86f48388f6914604c19c601bfe58cb1fdb20a21d8",
       "status": "updated",
-      "updated_at_utc": "2026-12-09T18:36:48Z"
+      "updated_at_utc": "2026-12-16T06:39:16Z"
     },
     "nomeata/lean-wf-induct": {
       "full_name": "nomeata/lean-wf-induct",
@@ -6436,13 +6436,13 @@
     },
     "tribrach-dev/specpack-http": {
       "full_name": "tribrach-dev/specpack-http",
-      "head_sha": "c522227a1a3e1ae88ac8d957e9e37dfb882ad25b",
+      "head_sha": "5923b141ab86659ee9645af9500ba6aa8dc23f28",
       "bundle": "bundles/tribrach-dev__specpack-http.tar.gz",
-      "bundle_bytes": 9855,
+      "bundle_bytes": 9921,
       "lean_files": 4,
-      "sha256": "e9d1dcfd26ab297504ed6788fbe9b2a13b33dfc4bf6f9a4b17c852e6b41c8c48",
+      "sha256": "3203cda5e57b1d5434f3933dc7260dae76b5c4fecd1dd10b4af19e33a4a30b19",
       "status": "updated",
-      "updated_at_utc": "2026-12-10T06:49:06Z"
+      "updated_at_utc": "2026-12-16T06:39:15Z"
     },
     "sehun1024/embedded-notation": {
       "full_name": "sehun1024/embedded-notation",
@@ -8186,13 +8186,13 @@
     },
     "kim-em/erdos-unit-distance": {
       "full_name": "kim-em/erdos-unit-distance",
-      "head_sha": "d748fd08b40a72f61e982325f2f0599228ca08b3",
+      "head_sha": "8e3ec46afba9804d2704106a7d571905dd0f2ef8",
       "bundle": "bundles/kim-em__erdos-unit-distance.tar.gz",
-      "bundle_bytes": 59588,
+      "bundle_bytes": 59686,
       "lean_files": 10,
-      "sha256": "940d86ca01d442b7396c030aef8a9135e52d2fba0fdfb586e99b55cfa4f88623",
+      "sha256": "f50096c4fc443fd35f38b64110c23f84ec1bbbeff7c989839c3a15155f004927",
       "status": "updated",
-      "updated_at_utc": "2026-12-10T06:49:24Z"
+      "updated_at_utc": "2026-12-16T06:39:16Z"
     },
     "frenzymath/Anderson-Conjecture": {
       "full_name": "frenzymath/Anderson-Conjecture",
@@ -18512,6 +18512,96 @@
       "sha256": "04d56b2d125c8a84a5f28b50ad73c54cd40da7cd47f0c4e333962d8376120ed1",
       "status": "updated",
       "updated_at_utc": "2026-12-16T00:48:41Z"
+    },
+    "saasom/effective-thue-mahler": {
+      "full_name": "saasom/effective-thue-mahler",
+      "head_sha": "9f07d16228298c3567e4c901d15151d2aeaf6894",
+      "bundle": "bundles/saasom__effective-thue-mahler.tar.gz",
+      "bundle_bytes": 13782,
+      "lean_files": 4,
+      "sha256": "9006a65fdd52c1a2c8cd0b2fd9b8ca74cefa0128fbaa87fbd9eb70dfa06fcab9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-16T06:39:15Z"
+    },
+    "saasom/effective-rational-superelliptic": {
+      "full_name": "saasom/effective-rational-superelliptic",
+      "head_sha": "555b63ba9100b310f1805887da2185149d662bd5",
+      "bundle": "bundles/saasom__effective-rational-superelliptic.tar.gz",
+      "bundle_bytes": 16111,
+      "lean_files": 4,
+      "sha256": "5293ed0771dd7b0e1ea25f08552eeffa85eefb93a51544dedfa4c47eb4ddec1b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-16T06:39:15Z"
+    },
+    "math-optimization-problems/c7b-gamma-quarter-irrationality-measure": {
+      "full_name": "math-optimization-problems/c7b-gamma-quarter-irrationality-measure",
+      "head_sha": "34cb81676538fe518f483c079f0e011644b3fa2c",
+      "bundle": "bundles/math-optimization-problems__c7b-gamma-quarter-irrationality-measure.tar.gz",
+      "bundle_bytes": 15154,
+      "lean_files": 4,
+      "sha256": "7cd41cf6285a242ef7af2de839ec83df2a2b4313fe7a1b6ceacde9236a434ee3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-16T06:39:15Z"
+    },
+    "boeingchoco/wowii-298": {
+      "full_name": "boeingchoco/wowii-298",
+      "head_sha": "cfee575cb25f46c1ba19e422920c6fdd214fd092",
+      "bundle": "bundles/boeingchoco__wowii-298.tar.gz",
+      "bundle_bytes": 58558,
+      "lean_files": 2,
+      "sha256": "c54f47b603f9b7942ceb76339d7ca1c3d12da963e93c3d46d1c034525873c041",
+      "status": "updated",
+      "updated_at_utc": "2026-12-16T06:39:15Z"
+    },
+    "shaivsaga/oeis-a224-partial-lean": {
+      "full_name": "shaivsaga/oeis-a224-partial-lean",
+      "head_sha": "484b17d3f03eda6ae3de139405c69441e69268ae",
+      "bundle": "bundles/shaivsaga__oeis-a224-partial-lean.tar.gz",
+      "bundle_bytes": 29019,
+      "lean_files": 8,
+      "sha256": "4c53135a8e17a6e9de17140a6b72a940421a1ff775573dcc0763733689117ace",
+      "status": "updated",
+      "updated_at_utc": "2026-12-16T06:39:15Z"
+    },
+    "rbethencourt/erdos-1085-unit-distances-proof": {
+      "full_name": "rbethencourt/erdos-1085-unit-distances-proof",
+      "head_sha": "4b7cb0ba0856dcfec5817d2fc30ac48b666b3968",
+      "bundle": "bundles/rbethencourt__erdos-1085-unit-distances-proof.tar.gz",
+      "bundle_bytes": 44383,
+      "lean_files": 8,
+      "sha256": "14bad5a505a46b26e5601532e0c79dbfcd75dbf24cf24cb7487c97b3aa87ccca",
+      "status": "updated",
+      "updated_at_utc": "2026-12-16T06:39:15Z"
+    },
+    "nyapicom/erdos80-books": {
+      "full_name": "nyapicom/erdos80-books",
+      "head_sha": "183e09574ef78698bcb6ebf122024bab07c2e0cb",
+      "bundle": "bundles/nyapicom__erdos80-books.tar.gz",
+      "bundle_bytes": 20014,
+      "lean_files": 6,
+      "sha256": "3e50dc62f5aff0713f68972f51ed608c14978d01d63436864b843b007f564356",
+      "status": "updated",
+      "updated_at_utc": "2026-12-16T06:39:15Z"
+    },
+    "abdulrahimiqbal/erdos338-bounded-by-order": {
+      "full_name": "abdulrahimiqbal/erdos338-bounded-by-order",
+      "head_sha": "352b50d93607c6b39961820718e6f588265e7bec",
+      "bundle": "bundles/abdulrahimiqbal__erdos338-bounded-by-order.tar.gz",
+      "bundle_bytes": 89683,
+      "lean_files": 11,
+      "sha256": "60d6ddc3168ad6bf60597b0e7a21344b742cae8dadb9be242157d9b01f2aa8cc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-16T06:39:15Z"
+    },
+    "math-optimization-problems/c3a-ghr-constant": {
+      "full_name": "math-optimization-problems/c3a-ghr-constant",
+      "head_sha": "968e7b3dc0107f28901fd45865b4f23006a2e84e",
+      "bundle": "bundles/math-optimization-problems__c3a-ghr-constant.tar.gz",
+      "bundle_bytes": 84974,
+      "lean_files": 24,
+      "sha256": "28c77dcbec404a362facf720aad0bc9b609a5c7e9f697b27b15da11438a8169b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-16T06:39:16Z"
     }
   }
 }
