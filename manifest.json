@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-18T18:34:42Z",
+  "updated_at_utc": "2026-12-18T18:34:46Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -9356,13 +9356,13 @@
     },
     "atuzlak/kicad-splitplane": {
       "full_name": "atuzlak/kicad-splitplane",
-      "head_sha": "6f84255273479d3af89f9e65a64538b908c0dec9",
+      "head_sha": "b0dd8ad91d3e0660b64608740614c9559dc8f8e4",
       "bundle": "bundles/atuzlak__kicad-splitplane.tar.gz",
-      "bundle_bytes": 109396,
+      "bundle_bytes": 109403,
       "lean_files": 19,
-      "sha256": "7130b1c2fadcce78599225c876d2babc14fc69d20cc226d75ed1e6f36ba6ff0f",
+      "sha256": "7d906a852578ffea0f731d88db85887ec164db11535d257e2db25fa69d079588",
       "status": "updated",
-      "updated_at_utc": "2026-12-17T06:39:23Z"
+      "updated_at_utc": "2026-12-18T18:34:28Z"
     },
     "Arthur742Ramos/Metatheory": {
       "full_name": "Arthur742Ramos/Metatheory",
@@ -17085,13 +17085,13 @@
     },
     "netrondev/leancad": {
       "full_name": "netrondev/leancad",
-      "head_sha": "62165dce2255ea933fffb1c7efc787b6986f349b",
+      "head_sha": "2659bc858af275bc850bcdc1387623e6e4d84a20",
       "bundle": "bundles/netrondev__leancad.tar.gz",
-      "bundle_bytes": 883616,
+      "bundle_bytes": 885606,
       "lean_files": 640,
-      "sha256": "3196f67927ce764f3be5bb2d8597a12a4f84dfb451e02f51307119e408011a44",
+      "sha256": "e70a36bdfdb5d6b67dc9d13b325d7a717fe23255a65a7f1ce828342a1bdc9f78",
       "status": "updated",
-      "updated_at_utc": "2026-12-18T12:36:38Z"
+      "updated_at_utc": "2026-12-18T18:34:28Z"
     },
     "twinheterodox/diophantine-approximation": {
       "full_name": "twinheterodox/diophantine-approximation",
@@ -17725,13 +17725,13 @@
     },
     "djsaunde/tilecert": {
       "full_name": "djsaunde/tilecert",
-      "head_sha": "1bc1918b5bac999343fc17f1bdb19cc6c5b57e2e",
+      "head_sha": "1c4e7f0f1810887d2db90165b19ad776448fefec",
       "bundle": "bundles/djsaunde__tilecert.tar.gz",
-      "bundle_bytes": 441832,
+      "bundle_bytes": 441901,
       "lean_files": 33,
-      "sha256": "4e0c6f8388628421f9ba22ae5fda0310d0f7e7145cb29698b28dcd62643b928f",
+      "sha256": "bc49a8b9b0630c27b79295d1350f302beb45be72f8a22ff8cd3d96629ef4a316",
       "status": "updated",
-      "updated_at_utc": "2026-12-18T12:36:38Z"
+      "updated_at_utc": "2026-12-18T18:34:28Z"
     },
     "OurGoldbachProofs/char2-twin-primes-goldbach": {
       "full_name": "OurGoldbachProofs/char2-twin-primes-goldbach",
@@ -19475,13 +19475,13 @@
     },
     "kim-em/asm_extern": {
       "full_name": "kim-em/asm_extern",
-      "head_sha": "ffa98ce9df46ae6daebd89c58f45e2b9de80282b",
+      "head_sha": "6cf73ad242a76a47dc0155e81e3d0a64cc2f5075",
       "bundle": "bundles/kim-em__asm_extern.tar.gz",
-      "bundle_bytes": 685614,
-      "lean_files": 291,
-      "sha256": "3f1dad4b0b94a233d75dee80ca146b6ad2da4cd6dd5a585f28a0fe6b2786bec8",
+      "bundle_bytes": 687661,
+      "lean_files": 293,
+      "sha256": "01d64d89ef85c1a6b6eba1195131a44c697e6342039b6fa745bfcda97edfff5b",
       "status": "updated",
-      "updated_at_utc": "2026-12-18T06:40:47Z"
+      "updated_at_utc": "2026-12-18T18:34:27Z"
     },
     "epfl-thl2/graph-tsp-lean": {
       "full_name": "epfl-thl2/graph-tsp-lean",
@@ -20352,6 +20352,116 @@
       "sha256": "90df4317a05b136b11735aa4ac8ba0af933cdc83e710c3d468b4ab4be9211814",
       "status": "updated",
       "updated_at_utc": "2026-12-18T18:34:26Z"
+    },
+    "lflowers01/cycles-weight-divisible-by-k": {
+      "full_name": "lflowers01/cycles-weight-divisible-by-k",
+      "head_sha": "773e6c906b131b36ee17c635c7cdf516c23e1d8c",
+      "bundle": "bundles/lflowers01__cycles-weight-divisible-by-k.tar.gz",
+      "bundle_bytes": 181645,
+      "lean_files": 13,
+      "sha256": "1aaa4e68614878cedb6ca2aabd22a245f29aa9f402d21c6a40ecebc74a5e3008",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T18:34:26Z"
+    },
+    "Saigyukari/ordinary-lieb-dominance": {
+      "full_name": "Saigyukari/ordinary-lieb-dominance",
+      "head_sha": "4bd93c55a4197fee0bea58d9e835b0048eb87403",
+      "bundle": "bundles/Saigyukari__ordinary-lieb-dominance.tar.gz",
+      "bundle_bytes": 460559,
+      "lean_files": 410,
+      "sha256": "525137185d6f875a0e2b8810c1e23952245bf2ac2f7e6476021cb30f6a92e52b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T18:34:26Z"
+    },
+    "jxzd123452/erdos-52-lean": {
+      "full_name": "jxzd123452/erdos-52-lean",
+      "head_sha": "67a22bf6cdb6f6bd178eb767e6d0948750d474d6",
+      "bundle": "bundles/jxzd123452__erdos-52-lean.tar.gz",
+      "bundle_bytes": 1644191,
+      "lean_files": 617,
+      "sha256": "1a7832795a08b16d19ff69e07a7ea6f96605ce15ecaec80372bec522ffaab520",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T18:34:27Z"
+    },
+    "hieu-lee/erdos-364": {
+      "full_name": "hieu-lee/erdos-364",
+      "head_sha": "fee9a634439529469da018e02df8761f6bd011a9",
+      "bundle": "bundles/hieu-lee__erdos-364.tar.gz",
+      "bundle_bytes": 1891144,
+      "lean_files": 871,
+      "sha256": "edb4f367df674b98880371be8d69a289e6170e774f996ad3ec7cba1906446026",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T18:34:27Z"
+    },
+    "demmeljosef9/admissible-euler-lean": {
+      "full_name": "demmeljosef9/admissible-euler-lean",
+      "head_sha": "49e809b88c65a79f9eeba12763fbd21030780399",
+      "bundle": "bundles/demmeljosef9__admissible-euler-lean.tar.gz",
+      "bundle_bytes": 439988,
+      "lean_files": 183,
+      "sha256": "7a80f3bdd1d5f4b07b53879b8e768c3a3e4ef3268e88aa5539bd52d186810354",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T18:34:27Z"
+    },
+    "FarzanAhmedHossain/aronszajn-lines-lean": {
+      "full_name": "FarzanAhmedHossain/aronszajn-lines-lean",
+      "head_sha": "b407564543ad73b74f12920cb767fc7e6806ca30",
+      "bundle": "bundles/FarzanAhmedHossain__aronszajn-lines-lean.tar.gz",
+      "bundle_bytes": 481021,
+      "lean_files": 161,
+      "sha256": "7ee22f2f8358a9019d52ca30bb3e299afebc678be4c70e50c37c69adce1e1e50",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T18:34:27Z"
+    },
+    "LingyeNBird/torquato-stillinger": {
+      "full_name": "LingyeNBird/torquato-stillinger",
+      "head_sha": "55fd2cfddf6a9eda211fec1283f7cd1119980ab0",
+      "bundle": "bundles/LingyeNBird__torquato-stillinger.tar.gz",
+      "bundle_bytes": 504864,
+      "lean_files": 106,
+      "sha256": "0d6a74136c4d684793d8130dee93533eac91a0f9a7485e1d5f70251fab27559e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T18:34:27Z"
+    },
+    "Thormatt/generalized-fermat-twenty-one": {
+      "full_name": "Thormatt/generalized-fermat-twenty-one",
+      "head_sha": "b3c495b83effe91039af0caa86ec8e031840651d",
+      "bundle": "bundles/Thormatt__generalized-fermat-twenty-one.tar.gz",
+      "bundle_bytes": 2573197,
+      "lean_files": 1312,
+      "sha256": "6e2207a91beb1244cf668b303f82f95cce524b036a4ee3ae236aad852692d496",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T18:34:28Z"
+    },
+    "LingyeNBird/asymptotic-multiqubit-magic": {
+      "full_name": "LingyeNBird/asymptotic-multiqubit-magic",
+      "head_sha": "67ba604a38a0d52b3bfa2cc7adcfa16279914311",
+      "bundle": "bundles/LingyeNBird__asymptotic-multiqubit-magic.tar.gz",
+      "bundle_bytes": 196922,
+      "lean_files": 14,
+      "sha256": "e5f62ea74afc39b0c9814f7d71fceae6c932a2558b071a371a954f4896dd83f6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T18:34:28Z"
+    },
+    "OurGoldbachProofs/integer-skolem-lean": {
+      "full_name": "OurGoldbachProofs/integer-skolem-lean",
+      "head_sha": "77ed6ecda6b66925d5eb9ba94105793d3b68b5f7",
+      "bundle": "bundles/OurGoldbachProofs__integer-skolem-lean.tar.gz",
+      "bundle_bytes": 2801334,
+      "lean_files": 736,
+      "sha256": "8c8bccb96898b5e99f1fb0cc264544ba691016b63c7b9921a3f78314eaccad6b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T18:34:28Z"
+    },
+    "ari-iustus/real_closed_field": {
+      "full_name": "ari-iustus/real_closed_field",
+      "head_sha": "b61979c1786f486d06f9512dbe28a2ffda2f52c1",
+      "bundle": "bundles/ari-iustus__real_closed_field.tar.gz",
+      "bundle_bytes": 70730,
+      "lean_files": 19,
+      "sha256": "a068d4d109e15ca8a389c668bcd93222aac43dbd1fecf591364235e7c0acbf5e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T18:34:29Z"
     }
   }
 }
