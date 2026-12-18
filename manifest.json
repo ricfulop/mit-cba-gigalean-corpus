@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-18T18:34:20Z",
+  "updated_at_utc": "2026-12-18T18:34:25Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -12455,13 +12455,13 @@
     },
     "egor1729/hadwiger-lean": {
       "full_name": "egor1729/hadwiger-lean",
-      "head_sha": "1b78a511dd26b64f30b197d5ade45ea3634709c7",
+      "head_sha": "5ba13dd5d848a3235327aa4418ac95585fcca753",
       "bundle": "bundles/egor1729__hadwiger-lean.tar.gz",
-      "bundle_bytes": 54090,
+      "bundle_bytes": 54128,
       "lean_files": 18,
-      "sha256": "6959e7e6737ca00ae57fcd9c9fd22cf80580cae099c9b53ae90c31c77b969ff2",
+      "sha256": "8758a2cfa5281e1dcfe5cfe30c17286dbda418b1b3212a511eb1aea8dfde10a5",
       "status": "updated",
-      "updated_at_utc": "2026-12-11T00:55:37Z"
+      "updated_at_utc": "2026-12-18T18:34:21Z"
     },
     "Arthur742Ramos/investment-guarantees-lean": {
       "full_name": "Arthur742Ramos/investment-guarantees-lean",
@@ -16295,13 +16295,13 @@
     },
     "math-optimization-problems/c16a-brezis-gallouet-wainger-constant": {
       "full_name": "math-optimization-problems/c16a-brezis-gallouet-wainger-constant",
-      "head_sha": "cde21f63aeb2e968a5485776b7534fbef2de0d7b",
+      "head_sha": "232d7ee18e249e639447ba619acef27bd4560478",
       "bundle": "bundles/math-optimization-problems__c16a-brezis-gallouet-wainger-constant.tar.gz",
-      "bundle_bytes": 123955,
+      "bundle_bytes": 117352,
       "lean_files": 23,
-      "sha256": "85b35012889347c6513c7f936635d64a727b953e87087de574b5d47279a04976",
+      "sha256": "bef362d77c4e057c0f388adb0e14a407e74c0f2e9d3e71543d466dea4d70b998",
       "status": "updated",
-      "updated_at_utc": "2026-12-13T12:41:47Z"
+      "updated_at_utc": "2026-12-18T18:34:21Z"
     },
     "truth-mines/bloch-constant-lower-bound": {
       "full_name": "truth-mines/bloch-constant-lower-bound",
@@ -19892,6 +19892,136 @@
       "sha256": "20cf7a848433ee4c48cbc07da92c2d8c72c08b9486982a5dfc61561f54391428",
       "status": "updated",
       "updated_at_utc": "2026-12-18T18:34:20Z"
+    },
+    "tonerio/baranczuk_slusarski_q85": {
+      "full_name": "tonerio/baranczuk_slusarski_q85",
+      "head_sha": "7541532b335fb513c56ad3e1a3a3c2f126ada83f",
+      "bundle": "bundles/tonerio__baranczuk_slusarski_q85.tar.gz",
+      "bundle_bytes": 49222,
+      "lean_files": 27,
+      "sha256": "ef378110a927dc6c92ef6acf82e46f82412b674ee25a8f270fe5b4bb9f252f12",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T18:34:20Z"
+    },
+    "truth-mines/toeplitz-spectral-value-jumps": {
+      "full_name": "truth-mines/toeplitz-spectral-value-jumps",
+      "head_sha": "20a2a3d30ad612b89ea12a5dad3f09bdd5e9fef6",
+      "bundle": "bundles/truth-mines__toeplitz-spectral-value-jumps.tar.gz",
+      "bundle_bytes": 89990,
+      "lean_files": 11,
+      "sha256": "f27bc1230970698eb368e9eab2276066bb29e3cdf0f4c9e11241d119b1d7b024",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T18:34:20Z"
+    },
+    "truth-mines/abc-spectrum-lower-bounds": {
+      "full_name": "truth-mines/abc-spectrum-lower-bounds",
+      "head_sha": "6f5c2422931ee039bbe5741be9bfbf166d4a6e01",
+      "bundle": "bundles/truth-mines__abc-spectrum-lower-bounds.tar.gz",
+      "bundle_bytes": 64886,
+      "lean_files": 36,
+      "sha256": "228071cd238a169a8cb4b17875a5e1a69c2b74670f462626e6b665f830a2fdaf",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T18:34:20Z"
+    },
+    "truth-mines/erdos-matching-near-perfect": {
+      "full_name": "truth-mines/erdos-matching-near-perfect",
+      "head_sha": "26948acd08eea8c25a06010362c70c2faa4b2a6c",
+      "bundle": "bundles/truth-mines__erdos-matching-near-perfect.tar.gz",
+      "bundle_bytes": 79081,
+      "lean_files": 11,
+      "sha256": "dc7015e30ab68732b2a9e8ea7bd5c5c30e8be2c2bf95fb32405471bb9a0bfb21",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T18:34:20Z"
+    },
+    "atp89/three-body-partial-rigidity": {
+      "full_name": "atp89/three-body-partial-rigidity",
+      "head_sha": "4147d6822996cca0c3c8e45da97f56a6fc0761a5",
+      "bundle": "bundles/atp89__three-body-partial-rigidity.tar.gz",
+      "bundle_bytes": 73257,
+      "lean_files": 14,
+      "sha256": "f5880a004233ee503c14df811709390e0ae57fcce8b04ad7b1094dae4ba5fab8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T18:34:20Z"
+    },
+    "VjekoKovac/lean-commutators": {
+      "full_name": "VjekoKovac/lean-commutators",
+      "head_sha": "72e81e028ee767f48bbe5bdb92a28232184f5b18",
+      "bundle": "bundles/VjekoKovac__lean-commutators.tar.gz",
+      "bundle_bytes": 36953,
+      "lean_files": 26,
+      "sha256": "bf876f11bca9d65bea639dd1a993e2fbb1dc044b817dd5f58c0eba54d4087746",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T18:34:21Z"
+    },
+    "truth-mines/affine-cap-set-bounds": {
+      "full_name": "truth-mines/affine-cap-set-bounds",
+      "head_sha": "a56e09e2fda1f7790a91655cb57f6a1c600955db",
+      "bundle": "bundles/truth-mines__affine-cap-set-bounds.tar.gz",
+      "bundle_bytes": 87095,
+      "lean_files": 19,
+      "sha256": "bf7737d6544cfde225c2ab2ccbb1b94b8df83abaf8736b99adb7b64f985e7abe",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T18:34:21Z"
+    },
+    "math-optimization-problems/c24a-komlos-discrepancy-constant": {
+      "full_name": "math-optimization-problems/c24a-komlos-discrepancy-constant",
+      "head_sha": "eb25daf6eff405f25b025ecd616225263f406881",
+      "bundle": "bundles/math-optimization-problems__c24a-komlos-discrepancy-constant.tar.gz",
+      "bundle_bytes": 106562,
+      "lean_files": 9,
+      "sha256": "1ebea2c915fbad61fdb018403b6ff69a6bce8ccc2cf837c0718e39abf3ea2175",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T18:34:21Z"
+    },
+    "mathdiscoveries/degree2-rademacher-chaos-kurtosis-bound": {
+      "full_name": "mathdiscoveries/degree2-rademacher-chaos-kurtosis-bound",
+      "head_sha": "6025932dc9f4073d62b20aabac77e00357e667e0",
+      "bundle": "bundles/mathdiscoveries__degree2-rademacher-chaos-kurtosis-bound.tar.gz",
+      "bundle_bytes": 28568,
+      "lean_files": 11,
+      "sha256": "2da7887ccc9339267791601e14e4b045911734a4c492ade71034e4d89c74680f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T18:34:21Z"
+    },
+    "truth-mines/bermond-thomassen-disjoint-cycles": {
+      "full_name": "truth-mines/bermond-thomassen-disjoint-cycles",
+      "head_sha": "2f89679ccbea443164e9da6ed7b04e42fdd9dc3a",
+      "bundle": "bundles/truth-mines__bermond-thomassen-disjoint-cycles.tar.gz",
+      "bundle_bytes": 117520,
+      "lean_files": 12,
+      "sha256": "c1076f8626e6a4199ba32794fe8236fc9bbc017645d672a0bb0a664e945d8460",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T18:34:21Z"
+    },
+    "abdulrahimiqbal/jsp-000755-erdos910": {
+      "full_name": "abdulrahimiqbal/jsp-000755-erdos910",
+      "head_sha": "f060cdfa9354325c64df9092fd9e444d83607da3",
+      "bundle": "bundles/abdulrahimiqbal__jsp-000755-erdos910.tar.gz",
+      "bundle_bytes": 119096,
+      "lean_files": 9,
+      "sha256": "cac5e6b38dc38551a9675133e4355b4c46c40c0df4b0b6c97421b1aaa38cb47d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T18:34:21Z"
+    },
+    "atharva4567/erdos-601-ordinal-graphs": {
+      "full_name": "atharva4567/erdos-601-ordinal-graphs",
+      "head_sha": "74b3a2afa682f9a23c1fda89417dd4e661d6fcae",
+      "bundle": "bundles/atharva4567__erdos-601-ordinal-graphs.tar.gz",
+      "bundle_bytes": 107487,
+      "lean_files": 44,
+      "sha256": "c4dc7ce248583a3b5229ac94ddbc8d4d0d3aed8334dbc2155a4be37050d84459",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T18:34:21Z"
+    },
+    "YeiSimon/erdos-778-variants": {
+      "full_name": "YeiSimon/erdos-778-variants",
+      "head_sha": "c56d09764702bc6df502758a127a4e789a4b9083",
+      "bundle": "bundles/YeiSimon__erdos-778-variants.tar.gz",
+      "bundle_bytes": 133631,
+      "lean_files": 12,
+      "sha256": "d1d2a3857c25a9b10923a4ce68c78d30e6a2b6001ffae5b76939822a1d1f416a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T18:34:21Z"
     }
   }
 }
