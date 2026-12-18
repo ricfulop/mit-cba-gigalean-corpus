@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-18T18:34:37Z",
+  "updated_at_utc": "2026-12-18T18:34:42Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -3197,13 +3197,13 @@
     },
     "YaelDillies/cam-combi": {
       "full_name": "YaelDillies/cam-combi",
-      "head_sha": "b9c053973d696684c62f1f84cc2c58a0c337452b",
+      "head_sha": "a6c2931d6d510ad5754618aefe7c13950694fa0a",
       "bundle": "bundles/YaelDillies__cam-combi.tar.gz",
-      "bundle_bytes": 24859,
+      "bundle_bytes": 24860,
       "lean_files": 21,
-      "sha256": "0f62764169ee9f39ee581a4b02d11aa8206d4f6723e1e7a0bfacca93a23291bc",
+      "sha256": "5fb5b4c80596b15760c82fd2b48054b2ab17d5fcc07aecb958c2c96c005b6679",
       "status": "updated",
-      "updated_at_utc": "2026-12-18T12:36:36Z"
+      "updated_at_utc": "2026-12-18T18:34:25Z"
     },
     "starkware-libs/formal-proofs": {
       "full_name": "starkware-libs/formal-proofs",
@@ -5757,13 +5757,13 @@
     },
     "YaelDillies/apap": {
       "full_name": "YaelDillies/apap",
-      "head_sha": "7ef26d9ffddbd9a8ee7a297e23712a7792e6ce93",
+      "head_sha": "ca703d2781333f2896032807a09c42fd6d792430",
       "bundle": "bundles/YaelDillies__apap.tar.gz",
-      "bundle_bytes": 77109,
+      "bundle_bytes": 77105,
       "lean_files": 52,
-      "sha256": "4ba282729e28881c1313ca979bde184717a9f76318fe8982ed1dd2c2756074ba",
+      "sha256": "aca3c4db8f417ec27ba4abe494d2838c44bfbe5da4d8a068fdabae17e50feee7",
       "status": "updated",
-      "updated_at_utc": "2026-12-09T18:36:53Z"
+      "updated_at_utc": "2026-12-18T18:34:26Z"
     },
     "palladin/lean-linq": {
       "full_name": "palladin/lean-linq",
@@ -8996,13 +8996,13 @@
     },
     "YaelDillies/toric": {
       "full_name": "YaelDillies/toric",
-      "head_sha": "328ab4965e0af3caebc2eac2f89ae81149b157a3",
+      "head_sha": "816ef1d782e112c571fedc96812435a92f2bf77d",
       "bundle": "bundles/YaelDillies__toric.tar.gz",
-      "bundle_bytes": 25812,
+      "bundle_bytes": 27086,
       "lean_files": 19,
-      "sha256": "2ead336a005aa2423b9279e0a157ecb46906dfe1812dbdb0120986cde1e10a13",
+      "sha256": "b024ac5010c4d7ba772b42d46dbb9aa458525f2f6dfe7181a403b0d47839b968",
       "status": "updated",
-      "updated_at_utc": "2026-12-10T06:49:33Z"
+      "updated_at_utc": "2026-12-18T18:34:25Z"
     },
     "GasStationManager/ArtificialAlgorithms": {
       "full_name": "GasStationManager/ArtificialAlgorithms",
@@ -16825,13 +16825,13 @@
     },
     "Wangzhonghan311/sniep5": {
       "full_name": "Wangzhonghan311/sniep5",
-      "head_sha": "b3c5dfcf4d151d61428ed6c775044fe869d03679",
+      "head_sha": "8d45e364050eaddc1a91dc6539d3b44d9efd6c7f",
       "bundle": "bundles/Wangzhonghan311__sniep5.tar.gz",
-      "bundle_bytes": 154194,
-      "lean_files": 28,
-      "sha256": "4ebc1d83819a60a85b416fcd5dd96587d8ff794af1ea9ca8d471d42122a48324",
+      "bundle_bytes": 432917,
+      "lean_files": 130,
+      "sha256": "f66b253c588be621c32a660408f32388c0df964363a52a49f40da7a15b1b5095",
       "status": "updated",
-      "updated_at_utc": "2026-12-14T07:01:23Z"
+      "updated_at_utc": "2026-12-18T18:34:25Z"
     },
     "mathdiscoveries/lehmer-mahler-measure": {
       "full_name": "mathdiscoveries/lehmer-mahler-measure",
@@ -18225,13 +18225,13 @@
     },
     "facebookresearch/proofcert": {
       "full_name": "facebookresearch/proofcert",
-      "head_sha": "f1eefd7661ea377a7e7467a07a749886bf274939",
+      "head_sha": "554a8664e47b9158d5d90c620e6452575683d1b0",
       "bundle": "bundles/facebookresearch__proofcert.tar.gz",
-      "bundle_bytes": 790252,
+      "bundle_bytes": 790292,
       "lean_files": 239,
-      "sha256": "58e1c02ce18b99d6b9b9e1689d5f6383fd1679cddbcbe24d7fc6d00670767b1b",
+      "sha256": "fb88c873cc6761fdb98d110fd9d617ec351e182ba36b4faabfddb2a9cbdeb8cf",
       "status": "updated",
-      "updated_at_utc": "2026-12-15T18:42:25Z"
+      "updated_at_utc": "2026-12-18T18:34:26Z"
     },
     "leanprover/illuminate": {
       "full_name": "leanprover/illuminate",
@@ -20252,6 +20252,106 @@
       "sha256": "ff2295176bbbe2fa1c626a27f84a50cc27ef9a1525361fdc11c5813304159b81",
       "status": "updated",
       "updated_at_utc": "2026-12-18T18:34:24Z"
+    },
+    "igor-kortchemski/burning-number-conjecture": {
+      "full_name": "igor-kortchemski/burning-number-conjecture",
+      "head_sha": "9594e9475d663a25a4837e12d6be952e9317a94c",
+      "bundle": "bundles/igor-kortchemski__burning-number-conjecture.tar.gz",
+      "bundle_bytes": 637788,
+      "lean_files": 206,
+      "sha256": "53abf4b0a72bf38f8f340218a3617c90fb905d9ed248c5494bfc79de00f9a993",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T18:34:25Z"
+    },
+    "mandolin/mandolin-maths-four-cubes-minimum-lean": {
+      "full_name": "mandolin/mandolin-maths-four-cubes-minimum-lean",
+      "head_sha": "e3798b47801326642cb07a4144659451c6d20438",
+      "bundle": "bundles/mandolin__mandolin-maths-four-cubes-minimum-lean.tar.gz",
+      "bundle_bytes": 240609,
+      "lean_files": 81,
+      "sha256": "704a49f7f4b137c44713cfc8b4a05890deb27e332a60131e967db81a38eff9a5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T18:34:25Z"
+    },
+    "WillyNilsson/isometric-unit-lattices-lean": {
+      "full_name": "WillyNilsson/isometric-unit-lattices-lean",
+      "head_sha": "ad39df948305206ca9cd7bf2187e1293854faf50",
+      "bundle": "bundles/WillyNilsson__isometric-unit-lattices-lean.tar.gz",
+      "bundle_bytes": 31327,
+      "lean_files": 24,
+      "sha256": "456080c8158282f15ba26374712ab04daa3cc3cccf3cb6d9148af306021f04e0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T18:34:25Z"
+    },
+    "jsmy-CTH/why-jepa-can-fail": {
+      "full_name": "jsmy-CTH/why-jepa-can-fail",
+      "head_sha": "cb374ec23ceb2db6fd827fa88c400dd51a0a979c",
+      "bundle": "bundles/jsmy-CTH__why-jepa-can-fail.tar.gz",
+      "bundle_bytes": 199658,
+      "lean_files": 153,
+      "sha256": "7981fd986bffa1c020eadbcfeef0d5f8d152d1045c93c058587342c3a3dcd548",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T18:34:25Z"
+    },
+    "lflowers01/turning-codes-spanning-paths": {
+      "full_name": "lflowers01/turning-codes-spanning-paths",
+      "head_sha": "c6ec4a90187c7e601e9029e07dd04dd605cdada5",
+      "bundle": "bundles/lflowers01__turning-codes-spanning-paths.tar.gz",
+      "bundle_bytes": 142580,
+      "lean_files": 8,
+      "sha256": "5fe611da4b49bc2eeda710ba46c0b2cb12cc63d3ef8eb84c5c66bad8f5589636",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T18:34:25Z"
+    },
+    "Gusanidas/lonely-runner-height": {
+      "full_name": "Gusanidas/lonely-runner-height",
+      "head_sha": "4bf7543f8bb6fbc1e3ba71df6512392e4fd93e93",
+      "bundle": "bundles/Gusanidas__lonely-runner-height.tar.gz",
+      "bundle_bytes": 1177542,
+      "lean_files": 354,
+      "sha256": "4c1b5f555ec36044689907b0b11c1d96934d9cfccbdb2ab5455c982f1c6d2018",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T18:34:25Z"
+    },
+    "linh-math-proofs/linton-nybergbrodda-2501-18306-c273": {
+      "full_name": "linh-math-proofs/linton-nybergbrodda-2501-18306-c273",
+      "head_sha": "c49b3f8302364bdc280308a8b440d2520db2ab57",
+      "bundle": "bundles/linh-math-proofs__linton-nybergbrodda-2501-18306-c273.tar.gz",
+      "bundle_bytes": 48346,
+      "lean_files": 6,
+      "sha256": "9923557a4d9d9f384407dada8c17104ff3a5a048b1373d6d3348668c9b0c25c6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T18:34:26Z"
+    },
+    "LingyeNBird/four-qubit-contextuality-magic": {
+      "full_name": "LingyeNBird/four-qubit-contextuality-magic",
+      "head_sha": "22fd6b2e082f7ecae27741afb08da5d39360cc77",
+      "bundle": "bundles/LingyeNBird__four-qubit-contextuality-magic.tar.gz",
+      "bundle_bytes": 684703,
+      "lean_files": 43,
+      "sha256": "c2e4f355719964fffe88a8052df81f7c61cc0b63c8dc8b6bf585eab8135820a0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T18:34:26Z"
+    },
+    "esonde/unfair-polynomials-conjecture": {
+      "full_name": "esonde/unfair-polynomials-conjecture",
+      "head_sha": "eb51634eb8a76db0957e257427493915fb85d206",
+      "bundle": "bundles/esonde__unfair-polynomials-conjecture.tar.gz",
+      "bundle_bytes": 123909,
+      "lean_files": 85,
+      "sha256": "f62ccaeaeaaebbd3d2362baa782a5d3b82cba1017b8d06c0a5f15ea133b714cc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T18:34:26Z"
+    },
+    "tokengr1nder/Erdos588": {
+      "full_name": "tokengr1nder/Erdos588",
+      "head_sha": "b89ccc79836e967d0941ebc96a7d52ea11cf3a4d",
+      "bundle": "bundles/tokengr1nder__Erdos588.tar.gz",
+      "bundle_bytes": 651786,
+      "lean_files": 91,
+      "sha256": "90df4317a05b136b11735aa4ac8ba0af933cdc83e710c3d468b4ab4be9211814",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T18:34:26Z"
     }
   }
 }
