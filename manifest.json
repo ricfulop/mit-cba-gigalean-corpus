@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-18T18:34:25Z",
+  "updated_at_utc": "2026-12-18T18:34:31Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -2897,13 +2897,13 @@
     },
     "leanprover-community/add-combi": {
       "full_name": "leanprover-community/add-combi",
-      "head_sha": "45451662b1cd9025568346f73728a1faf4953ec7",
+      "head_sha": "1bd1c793ba9db9c557d86912daceda9c02b97215",
       "bundle": "bundles/leanprover-community__add-combi.tar.gz",
-      "bundle_bytes": 46284,
+      "bundle_bytes": 46298,
       "lean_files": 25,
-      "sha256": "ff49fe595a4b8c2286c1ad4eb2e93f4ea7817ef25ab7a6a1cf8d58931971c006",
+      "sha256": "b8e2e3d9fb96e0a2393560364e9d45f75e6cecc150ce15ce0991569eee41307c",
       "status": "updated",
-      "updated_at_utc": "2026-12-18T12:36:36Z"
+      "updated_at_utc": "2026-12-18T18:34:22Z"
     },
     "mirefek/lean-tactic-programming-guide": {
       "full_name": "mirefek/lean-tactic-programming-guide",
@@ -5327,13 +5327,13 @@
     },
     "kim-em/KnuthClaudeLean": {
       "full_name": "kim-em/KnuthClaudeLean",
-      "head_sha": "8e4ba6b54466940488495ef7ffa6323e5771b91a",
+      "head_sha": "c0fc21ad3aaf3d2c61b175babeb86288741bad91",
       "bundle": "bundles/kim-em__KnuthClaudeLean.tar.gz",
-      "bundle_bytes": 22469,
+      "bundle_bytes": 22462,
       "lean_files": 5,
-      "sha256": "e917660e333776210f3487b0c0043fa56065fa3f7b181145743c868662d44341",
+      "sha256": "db895e9fb9f34e51ae7c323c7d15b650fc367a3e853c96f9095720fc75d3e44f",
       "status": "updated",
-      "updated_at_utc": "2026-12-16T06:39:15Z"
+      "updated_at_utc": "2026-12-18T18:34:22Z"
     },
     "draperlaboratory/ELFSage": {
       "full_name": "draperlaboratory/ELFSage",
@@ -14715,13 +14715,13 @@
     },
     "Svyable/erdos-514-ii-palomar": {
       "full_name": "Svyable/erdos-514-ii-palomar",
-      "head_sha": "19c8c2a07e29d81fa009b8a74fd55dd5adb22591",
+      "head_sha": "71cad9c1f1b781fec7fdfc5fd0b9ed6e507afb46",
       "bundle": "bundles/Svyable__erdos-514-ii-palomar.tar.gz",
-      "bundle_bytes": 173539,
+      "bundle_bytes": 175580,
       "lean_files": 73,
-      "sha256": "dc8f0c97af4c54afe711d9314b54028f83830422065ab1fbfbd1d66ecde417da",
+      "sha256": "8cae04b3c268e8f737ea1141f6f36f328101fb19f10261ba6b1d68bc34d241cd",
       "status": "updated",
-      "updated_at_utc": "2026-12-17T06:39:21Z"
+      "updated_at_utc": "2026-12-18T18:34:23Z"
     },
     "jtraverso/cklot-bipartite-hamilton-decompositions": {
       "full_name": "jtraverso/cklot-bipartite-hamilton-decompositions",
@@ -18325,13 +18325,13 @@
     },
     "jjtripodo-lgtm/symmetric-platypus-capacity": {
       "full_name": "jjtripodo-lgtm/symmetric-platypus-capacity",
-      "head_sha": "1bf87638dfe91f812660cce6cc382ed79fd09188",
+      "head_sha": "a09bd5796ce59e889f79d4306a8bf98c6f6fa3e0",
       "bundle": "bundles/jjtripodo-lgtm__symmetric-platypus-capacity.tar.gz",
-      "bundle_bytes": 64072,
+      "bundle_bytes": 64201,
       "lean_files": 67,
-      "sha256": "f10b75796b1a088d5fe42270125b7a7b95fa4676e548228ec75096f564fb0215",
+      "sha256": "6c6272b00434f5eebf31eb1b04449903b7ec4556681adc23aeebd47573bd977e",
       "status": "updated",
-      "updated_at_utc": "2026-12-16T00:46:43Z"
+      "updated_at_utc": "2026-12-18T18:34:22Z"
     },
     "bogdan27182/lr-2n": {
       "full_name": "bogdan27182/lr-2n",
@@ -20022,6 +20022,116 @@
       "sha256": "d1d2a3857c25a9b10923a4ce68c78d30e6a2b6001ffae5b76939822a1d1f416a",
       "status": "updated",
       "updated_at_utc": "2026-12-18T18:34:21Z"
+    },
+    "fortunto2/romanoff-profile-lean": {
+      "full_name": "fortunto2/romanoff-profile-lean",
+      "head_sha": "6347d8e824876a8d552e56dbb60c79a748d71360",
+      "bundle": "bundles/fortunto2__romanoff-profile-lean.tar.gz",
+      "bundle_bytes": 61909,
+      "lean_files": 37,
+      "sha256": "77d55508d3e1aa533a6922ccf9a1186bd455528de1cb5422456603147aa50afb",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T18:34:21Z"
+    },
+    "truth-mines/diagonal-ramsey-bound": {
+      "full_name": "truth-mines/diagonal-ramsey-bound",
+      "head_sha": "d4c86f1d9d70b650e6f0175f1dd542f06734247d",
+      "bundle": "bundles/truth-mines__diagonal-ramsey-bound.tar.gz",
+      "bundle_bytes": 139950,
+      "lean_files": 41,
+      "sha256": "42296bf919e6c0a80ac0e81811dad4fcf0223e5eefb0dd4c16b76e6f5381f731",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T18:34:22Z"
+    },
+    "math-optimization-problems/c4a-cap-set-constant": {
+      "full_name": "math-optimization-problems/c4a-cap-set-constant",
+      "head_sha": "2f35c3dbe1d26ad3ecc188142f065962f335c8d6",
+      "bundle": "bundles/math-optimization-problems__c4a-cap-set-constant.tar.gz",
+      "bundle_bytes": 169387,
+      "lean_files": 24,
+      "sha256": "f67dec8b093c8195720bda2521cc4b9ccca303fa1e88e7f9ae288b162d600f64",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T18:34:22Z"
+    },
+    "atp89/coutinho-invariant-conic": {
+      "full_name": "atp89/coutinho-invariant-conic",
+      "head_sha": "967ed8913366418228704a9ced42ed5ba5b7ee14",
+      "bundle": "bundles/atp89__coutinho-invariant-conic.tar.gz",
+      "bundle_bytes": 19058,
+      "lean_files": 2,
+      "sha256": "e3f6432075fb5d6d9cbf276e5dd59b7f50681dc058ff9c45a07e06019a5ea06f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T18:34:22Z"
+    },
+    "tonerio/kourovka_20_52_disproof": {
+      "full_name": "tonerio/kourovka_20_52_disproof",
+      "head_sha": "ec5282b0ae17bc78bffcd768210984a38823ecca",
+      "bundle": "bundles/tonerio__kourovka_20_52_disproof.tar.gz",
+      "bundle_bytes": 213857,
+      "lean_files": 53,
+      "sha256": "106fb576bf96460d4d5e9be15ee4430c3ff34986527456374f667d1719dd841c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T18:34:22Z"
+    },
+    "ahmedmalaa/cmgp-lean": {
+      "full_name": "ahmedmalaa/cmgp-lean",
+      "head_sha": "0db3a87f10c4a05e1987299f1040cb01b9bbdb22",
+      "bundle": "bundles/ahmedmalaa__cmgp-lean.tar.gz",
+      "bundle_bytes": 67100,
+      "lean_files": 18,
+      "sha256": "3dfefaec527050d9330ea42bd908903a6d45fe83e829f238ecb52a8cc73708e8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T18:34:22Z"
+    },
+    "igor-kortchemski/forest-correlations": {
+      "full_name": "igor-kortchemski/forest-correlations",
+      "head_sha": "44cb4121aca1031932982aed7d6b3426ac37c440",
+      "bundle": "bundles/igor-kortchemski__forest-correlations.tar.gz",
+      "bundle_bytes": 175777,
+      "lean_files": 86,
+      "sha256": "7a6403fbca5c484dfd9dc71eac80de99a8e169d93f257b869e3a5d0c4ab06479",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T18:34:22Z"
+    },
+    "pusulurikrishna/AIAssistedLeanTxGraffiti1": {
+      "full_name": "pusulurikrishna/AIAssistedLeanTxGraffiti1",
+      "head_sha": "b9bb8e8c7bc5557018457114838eab3034e8bb7f",
+      "bundle": "bundles/pusulurikrishna__AIAssistedLeanTxGraffiti1.tar.gz",
+      "bundle_bytes": 56931,
+      "lean_files": 10,
+      "sha256": "6e9618bc7955b397f7c8c38417f00b644cf4a66869dcbc59cc5adc344ab4a3ee",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T18:34:22Z"
+    },
+    "xishan2024/lean-formalizations-3": {
+      "full_name": "xishan2024/lean-formalizations-3",
+      "head_sha": "a4848ac31080e1216c9cbd38b2246bb45f38d587",
+      "bundle": "bundles/xishan2024__lean-formalizations-3.tar.gz",
+      "bundle_bytes": 160379,
+      "lean_files": 32,
+      "sha256": "5a71a32b56620f6c07d479109fe8f73dcb1e4333d3baf52f0ea082230f274689",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T18:34:22Z"
+    },
+    "FarzanAhmedHossain/laver-fraisse-lean": {
+      "full_name": "FarzanAhmedHossain/laver-fraisse-lean",
+      "head_sha": "da90740558330e54c2347cbcc7371dc8a5ec99db",
+      "bundle": "bundles/FarzanAhmedHossain__laver-fraisse-lean.tar.gz",
+      "bundle_bytes": 89031,
+      "lean_files": 30,
+      "sha256": "4577c02cd72120d5bd6eadc8a95ce2cc03f894e2a23159ab4f7f9249cc13b6e7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T18:34:23Z"
+    },
+    "DICTOR-Master/dicto-heptahedra-networks-lean": {
+      "full_name": "DICTOR-Master/dicto-heptahedra-networks-lean",
+      "head_sha": "15338820e49a66724e15ace9ef73195df6107a69",
+      "bundle": "bundles/DICTOR-Master__dicto-heptahedra-networks-lean.tar.gz",
+      "bundle_bytes": 86754,
+      "lean_files": 21,
+      "sha256": "1568e20c13c60ee6c6240456ce57606aaf796dd77183820d3e2c842ff23e3bd4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T18:34:23Z"
     }
   }
 }
