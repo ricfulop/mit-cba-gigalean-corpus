@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-18T18:34:31Z",
+  "updated_at_utc": "2026-12-18T18:34:37Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -8266,13 +8266,13 @@
     },
     "leanprover-community/lean-update": {
       "full_name": "leanprover-community/lean-update",
-      "head_sha": "6df73d7ea5be5a91c902f934827962c6919ccf86",
+      "head_sha": "2c4840777098e7049e59805437c5a64fb93d1eb9",
       "bundle": "bundles/leanprover-community__lean-update.tar.gz",
-      "bundle_bytes": 20695,
+      "bundle_bytes": 20705,
       "lean_files": 48,
-      "sha256": "1bdc44f1ea18853cb0b0da918339f9e6dd3a4adc6f629a9496b7edb3e43e75a1",
+      "sha256": "9979e2d7274541cff5a77a7291961d73151725352379869e2e65a5163eb24b9d",
       "status": "updated",
-      "updated_at_utc": "2026-12-15T06:49:38Z"
+      "updated_at_utc": "2026-12-18T18:34:23Z"
     },
     "asouther4/lean-social-choice": {
       "full_name": "asouther4/lean-social-choice",
@@ -16445,13 +16445,13 @@
     },
     "physlib-community/PhyslibFrontier_mirror": {
       "full_name": "physlib-community/PhyslibFrontier_mirror",
-      "head_sha": "7b4e5fef7aaeec02ac91d535f179b77868094749",
+      "head_sha": "2c26de7a2599dc6996a071c9235aa8363b0120a9",
       "bundle": "bundles/physlib-community__PhyslibFrontier_mirror.tar.gz",
-      "bundle_bytes": 117207,
-      "lean_files": 72,
-      "sha256": "c5adbded3276c86f2bf89a3412f56096f794f996904ed5f775fbda0ff53fc45c",
+      "bundle_bytes": 124456,
+      "lean_files": 77,
+      "sha256": "c5c5d52c94bad26d6f27dbf041467b0bac269409efc0c15351bf44128ea17aa5",
       "status": "updated",
-      "updated_at_utc": "2026-12-18T12:36:36Z"
+      "updated_at_utc": "2026-12-18T18:34:24Z"
     },
     "8xp4jtb47i5h/cube-dismantling-lean": {
       "full_name": "8xp4jtb47i5h/cube-dismantling-lean",
@@ -19305,13 +19305,13 @@
     },
     "predictable-machines/lean4-tree-sitter": {
       "full_name": "predictable-machines/lean4-tree-sitter",
-      "head_sha": "6b8119edf74dbe3608a4efb7be4a06eb054c0b57",
+      "head_sha": "afb9db9d69bea0cf348573d7fe5a9c91bb4dfb7d",
       "bundle": "bundles/predictable-machines__lean4-tree-sitter.tar.gz",
-      "bundle_bytes": 19638,
+      "bundle_bytes": 19640,
       "lean_files": 40,
-      "sha256": "cc20609842d26b1a3b8cf0859200047242274a9dacfade8332a61f0fb20b8b2c",
+      "sha256": "12c2276aa45b7a861472e29b71601156dbfde1e542659af9c04dad822d5264aa",
       "status": "updated",
-      "updated_at_utc": "2026-12-17T18:34:43Z"
+      "updated_at_utc": "2026-12-18T18:34:23Z"
     },
     "mizchi/formal-methods-playground": {
       "full_name": "mizchi/formal-methods-playground",
@@ -20132,6 +20132,126 @@
       "sha256": "1568e20c13c60ee6c6240456ce57606aaf796dd77183820d3e2c842ff23e3bd4",
       "status": "updated",
       "updated_at_utc": "2026-12-18T18:34:23Z"
+    },
+    "atp89/williamson-bazavov-order-transfer": {
+      "full_name": "atp89/williamson-bazavov-order-transfer",
+      "head_sha": "5230b8e70037d2cf44876af0e4ca275d5802328f",
+      "bundle": "bundles/atp89__williamson-bazavov-order-transfer.tar.gz",
+      "bundle_bytes": 24595,
+      "lean_files": 2,
+      "sha256": "15ccbadd9b17fa82e827ebe458b3c48fddc934e0bee69830a3303c7486b138ef",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T18:34:23Z"
+    },
+    "igor-kortchemski/large-fugacity-spanning-forests": {
+      "full_name": "igor-kortchemski/large-fugacity-spanning-forests",
+      "head_sha": "f342c67e4742727f5d09ea941d9eff7216b51d15",
+      "bundle": "bundles/igor-kortchemski__large-fugacity-spanning-forests.tar.gz",
+      "bundle_bytes": 328044,
+      "lean_files": 93,
+      "sha256": "ab96f96e7e5ecf776ceb15e7a477fa1b0b36155221e2686c689a4e8cef527bf5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T18:34:23Z"
+    },
+    "atp89/varona-integer-weights": {
+      "full_name": "atp89/varona-integer-weights",
+      "head_sha": "4e9e4e2ed1508ced37d2865a8062f32fac199b38",
+      "bundle": "bundles/atp89__varona-integer-weights.tar.gz",
+      "bundle_bytes": 44794,
+      "lean_files": 2,
+      "sha256": "aba0d09c2317101f538053c7f5fc6dedcd754de23d319e7a8c2ae23eb49b1eaf",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T18:34:23Z"
+    },
+    "xishan2024/lean-formalizations-4": {
+      "full_name": "xishan2024/lean-formalizations-4",
+      "head_sha": "7195116973b94de9dfcbd78912014214591750fc",
+      "bundle": "bundles/xishan2024__lean-formalizations-4.tar.gz",
+      "bundle_bytes": 329752,
+      "lean_files": 245,
+      "sha256": "b33ba5ece11a27397eda490011a1aeca86c7cb2f52965cd4175b71360abf3e42",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T18:34:23Z"
+    },
+    "Civitasmass/union-closed-39-100": {
+      "full_name": "Civitasmass/union-closed-39-100",
+      "head_sha": "571966d07f0fffaa895fe223519fe4acd30bfbf2",
+      "bundle": "bundles/Civitasmass__union-closed-39-100.tar.gz",
+      "bundle_bytes": 355499,
+      "lean_files": 18,
+      "sha256": "c5037aa6e05f29a95c3d1d5a4510ea39edc13cd582407ee626fd92316553534b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T18:34:23Z"
+    },
+    "aixguru/ExtendedRiemannHypothesis": {
+      "full_name": "aixguru/ExtendedRiemannHypothesis",
+      "head_sha": "78d365f9f029694989d7d70f03a52f6172d7d00f",
+      "bundle": "bundles/aixguru__ExtendedRiemannHypothesis.tar.gz",
+      "bundle_bytes": 11486,
+      "lean_files": 4,
+      "sha256": "07041325f5b83428c6be2238b510f95e15c807fc7ea001ea271f00acf80f9223",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T18:34:24Z"
+    },
+    "gdroguski/erdos-324": {
+      "full_name": "gdroguski/erdos-324",
+      "head_sha": "ddd601bc2d6780296d600227ff11f773c7359b8f",
+      "bundle": "bundles/gdroguski__erdos-324.tar.gz",
+      "bundle_bytes": 232855,
+      "lean_files": 6,
+      "sha256": "c5bb52ee28bb84b62869b5c48464ca8c60740581ecc2bf83bb44312b166b6b31",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T18:34:24Z"
+    },
+    "linh-math-proofs/kim-liu-2401-15403-pfdba8942": {
+      "full_name": "linh-math-proofs/kim-liu-2401-15403-pfdba8942",
+      "head_sha": "b9cca5ea1419c2274c53809298b726655faafc18",
+      "bundle": "bundles/linh-math-proofs__kim-liu-2401-15403-pfdba8942.tar.gz",
+      "bundle_bytes": 20718,
+      "lean_files": 3,
+      "sha256": "6a5f20cafc463eb296ace36c12daa8ff0fbd1fd0f6677950cc23840328f53153",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T18:34:24Z"
+    },
+    "linh-math-proofs/jaikinzapirain-2403-09515-c0a1f2beb": {
+      "full_name": "linh-math-proofs/jaikinzapirain-2403-09515-c0a1f2beb",
+      "head_sha": "caf146e34d7ce74c16fba64e04cb80b632e3cda2",
+      "bundle": "bundles/linh-math-proofs__jaikinzapirain-2403-09515-c0a1f2beb.tar.gz",
+      "bundle_bytes": 117540,
+      "lean_files": 9,
+      "sha256": "87a99fbef2e892fb9433a0a353b8781c8b6d93479d489d309b19d4f7e04f1929",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T18:34:24Z"
+    },
+    "linh-math-proofs/banaji-2612-11237-o2bbe42f2": {
+      "full_name": "linh-math-proofs/banaji-2612-11237-o2bbe42f2",
+      "head_sha": "87404d18c99d4f4b9803f6e08bad6c2ed70ab29e",
+      "bundle": "bundles/linh-math-proofs__banaji-2612-11237-o2bbe42f2.tar.gz",
+      "bundle_bytes": 43519,
+      "lean_files": 6,
+      "sha256": "8b89e912b70ded24ba3d04d42b668f0302b5723426203b822ff43c16f187c1cb",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T18:34:24Z"
+    },
+    "linh-math-proofs/kaiser-stehlik-skrekovski-2301-03420-c52": {
+      "full_name": "linh-math-proofs/kaiser-stehlik-skrekovski-2301-03420-c52",
+      "head_sha": "e24990f74c6d60f72d9d0099a2044e717a612c1a",
+      "bundle": "bundles/linh-math-proofs__kaiser-stehlik-skrekovski-2301-03420-c52.tar.gz",
+      "bundle_bytes": 41576,
+      "lean_files": 9,
+      "sha256": "a61a91b48119af6a01fac0bbef2054a90d02e8db9bb2c5fee02972cce4eddbbc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T18:34:24Z"
+    },
+    "lflowers01/oeis-a377979": {
+      "full_name": "lflowers01/oeis-a377979",
+      "head_sha": "a129ace3a411f161feedbf127e9707c4c6a12f4a",
+      "bundle": "bundles/lflowers01__oeis-a377979.tar.gz",
+      "bundle_bytes": 74671,
+      "lean_files": 9,
+      "sha256": "ff2295176bbbe2fa1c626a27f84a50cc27ef9a1525361fdc11c5813304159b81",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T18:34:24Z"
     }
   }
 }
