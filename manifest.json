@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-18T12:36:36Z",
+  "updated_at_utc": "2026-12-18T12:36:42Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -3197,13 +3197,13 @@
     },
     "YaelDillies/cam-combi": {
       "full_name": "YaelDillies/cam-combi",
-      "head_sha": "ef93e6093b4cb04c2d96e578e893ed44c8fce943",
+      "head_sha": "b9c053973d696684c62f1f84cc2c58a0c337452b",
       "bundle": "bundles/YaelDillies__cam-combi.tar.gz",
-      "bundle_bytes": 24939,
-      "lean_files": 22,
-      "sha256": "c410ae9505ba889311306834d33c79b74f42b18e5b820d690291d34bdd6b241f",
+      "bundle_bytes": 24859,
+      "lean_files": 21,
+      "sha256": "0f62764169ee9f39ee581a4b02d11aa8206d4f6723e1e7a0bfacca93a23291bc",
       "status": "updated",
-      "updated_at_utc": "2026-12-16T00:46:45Z"
+      "updated_at_utc": "2026-12-18T12:36:36Z"
     },
     "starkware-libs/formal-proofs": {
       "full_name": "starkware-libs/formal-proofs",
@@ -3327,13 +3327,13 @@
     },
     "leanprover/lean-eval-leaderboard": {
       "full_name": "leanprover/lean-eval-leaderboard",
-      "head_sha": "a0c60656b1b06f279efb7031a50bcd1dd1442130",
+      "head_sha": "41b772411ffab49fd0672ac4ada8fc1557699b49",
       "bundle": "bundles/leanprover__lean-eval-leaderboard.tar.gz",
-      "bundle_bytes": 321240,
+      "bundle_bytes": 321322,
       "lean_files": 372,
-      "sha256": "d890476734e7a8aa99e85b434a28774581066f85efe0eda6f22356711247a74a",
+      "sha256": "dd40f11a84d053fdb7424e6683291e2a0a595d11894a96de8b41a7a72db1f581",
       "status": "updated",
-      "updated_at_utc": "2026-12-18T06:40:45Z"
+      "updated_at_utc": "2026-12-18T12:36:37Z"
     },
     "fraware/leanverifier": {
       "full_name": "fraware/leanverifier",
@@ -4647,13 +4647,13 @@
     },
     "stefanpenner/git-mq": {
       "full_name": "stefanpenner/git-mq",
-      "head_sha": "e397a8a825cf42564fcc7f984f180b68fb6279dd",
+      "head_sha": "122096c42f6d47bd6fe0a5d9a8fc317641d98148",
       "bundle": "bundles/stefanpenner__git-mq.tar.gz",
-      "bundle_bytes": 7142,
+      "bundle_bytes": 7144,
       "lean_files": 1,
-      "sha256": "d7b86bf5e70dcd51f73b937764d502e25737ab05fa5d4902c6a119886c2cd34f",
+      "sha256": "e65ed9904362787b4c3bb58795dd90c11784ee8e1e90b3d96e80c07855e9113c",
       "status": "updated",
-      "updated_at_utc": "2026-12-16T06:39:16Z"
+      "updated_at_utc": "2026-12-18T12:36:37Z"
     },
     "SamuelSchlesinger/shannon-1948-formalization": {
       "full_name": "SamuelSchlesinger/shannon-1948-formalization",
@@ -14295,13 +14295,13 @@
     },
     "atodorov284/carlitz-independence": {
       "full_name": "atodorov284/carlitz-independence",
-      "head_sha": "21d79be1800733782866d08157433d9e24d4b40f",
+      "head_sha": "98695f3c21f88c106dc7fc9ddb0394b47ce4c701",
       "bundle": "bundles/atodorov284__carlitz-independence.tar.gz",
-      "bundle_bytes": 392670,
+      "bundle_bytes": 392678,
       "lean_files": 182,
-      "sha256": "ff9a7d78f95bfbcf8cb7f35dac95697f80693c19980f8ab774ba5b7b70232c08",
+      "sha256": "0ed3ec2659f3aa124ae2a3f61b973a7c0edbdc7aa350dff72d2c6262c04c3116",
       "status": "updated",
-      "updated_at_utc": "2026-12-11T12:43:00Z"
+      "updated_at_utc": "2026-12-18T12:36:37Z"
     },
     "pae-labs/Diffo": {
       "full_name": "pae-labs/Diffo",
@@ -19465,13 +19465,13 @@
     },
     "pmocz/noether": {
       "full_name": "pmocz/noether",
-      "head_sha": "417eff96a7f11e8c67c382c2f081a1aa8d8ec985",
+      "head_sha": "337a2494bc808293971ac4d4e07043e8b6d27a32",
       "bundle": "bundles/pmocz__noether.tar.gz",
       "bundle_bytes": 121345,
       "lean_files": 179,
-      "sha256": "a4baedf557a83ab011fce420fc5ad7446eeec09587ebfe17f51db8dba4eb9f04",
+      "sha256": "c9055906ad756cb138ba4d20aae853ee367829fb02b182b0067816d08b582064",
       "status": "updated",
-      "updated_at_utc": "2026-12-18T06:40:46Z"
+      "updated_at_utc": "2026-12-18T12:36:37Z"
     },
     "kim-em/asm_extern": {
       "full_name": "kim-em/asm_extern",
@@ -19612,6 +19612,106 @@
       "sha256": "951146f1341fff78d448ccc5772deb211223022e944f9d236541f48db404f9c2",
       "status": "updated",
       "updated_at_utc": "2026-12-18T12:36:36Z"
+    },
+    "lflowers01/oeis-a161800": {
+      "full_name": "lflowers01/oeis-a161800",
+      "head_sha": "100d0812d10ea09116780a9301be3248eb332c6a",
+      "bundle": "bundles/lflowers01__oeis-a161800.tar.gz",
+      "bundle_bytes": 98960,
+      "lean_files": 8,
+      "sha256": "3357a94d5227b7ae5ab64019493855624a2c9b546fc07a41c3bd6673accb88d1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T12:36:36Z"
+    },
+    "deletfsi/cap-set-growth-constant": {
+      "full_name": "deletfsi/cap-set-growth-constant",
+      "head_sha": "39a732e2b70092dc748e480d9ffdb79ef74fb9a7",
+      "bundle": "bundles/deletfsi__cap-set-growth-constant.tar.gz",
+      "bundle_bytes": 575906,
+      "lean_files": 102,
+      "sha256": "7434c7a1d158f66e27a90bb5a784352bcfe60bed810b59196a012949c3944ca1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T12:36:36Z"
+    },
+    "ji-zeng/gilbert-pollak-lean": {
+      "full_name": "ji-zeng/gilbert-pollak-lean",
+      "head_sha": "9066970ee75515b3e9d2c644b4df87c812b3e2f3",
+      "bundle": "bundles/ji-zeng__gilbert-pollak-lean.tar.gz",
+      "bundle_bytes": 514441,
+      "lean_files": 136,
+      "sha256": "9238a19e8a0415275948d1a73de4b00231d79f36632885f2528d7fba7c265ff3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T12:36:36Z"
+    },
+    "david44hello/paper_kontsevich-zagier-problem-1-decidable": {
+      "full_name": "david44hello/paper_kontsevich-zagier-problem-1-decidable",
+      "head_sha": "79bbc3437e774bf7dc3afa0597bb5111a5a1f266",
+      "bundle": "bundles/david44hello__paper_kontsevich-zagier-problem-1-decidable.tar.gz",
+      "bundle_bytes": 104984,
+      "lean_files": 34,
+      "sha256": "ae13c52862360bb70a502e49e8c9e22810fc8aeb825153da8ee574c95b114442",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T12:36:36Z"
+    },
+    "lflowers01/periodic-costas": {
+      "full_name": "lflowers01/periodic-costas",
+      "head_sha": "42db4c981377091411b5957770ac367ccb6d2fa7",
+      "bundle": "bundles/lflowers01__periodic-costas.tar.gz",
+      "bundle_bytes": 80682,
+      "lean_files": 8,
+      "sha256": "4d4a1848037da600ef7bedd233085253aea95befccacf018007f938e77c2fb0a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T12:36:37Z"
+    },
+    "david44hello/paper_siegel-hilbert-periods": {
+      "full_name": "david44hello/paper_siegel-hilbert-periods",
+      "head_sha": "9027b293bb134095510be523d8e51b4e812f94e2",
+      "bundle": "bundles/david44hello__paper_siegel-hilbert-periods.tar.gz",
+      "bundle_bytes": 90716,
+      "lean_files": 20,
+      "sha256": "e2b7dcbb05b40dbdb928b1dd0ec93140beb256b40ba3e3f03a554c93cd643916",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T12:36:37Z"
+    },
+    "vltanh/lean4-shields-kazarinoff": {
+      "full_name": "vltanh/lean4-shields-kazarinoff",
+      "head_sha": "3b622f5894fc77f7ec71b218f176f2e157c87997",
+      "bundle": "bundles/vltanh__lean4-shields-kazarinoff.tar.gz",
+      "bundle_bytes": 242630,
+      "lean_files": 113,
+      "sha256": "dff95aa6a85cd2d7ea57c04d72b659d3d224922ed6fde5c38af9142cdbdfe89c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T12:36:37Z"
+    },
+    "shaikidris/prime-shift-covering-palomar": {
+      "full_name": "shaikidris/prime-shift-covering-palomar",
+      "head_sha": "25cdef31d6e39a31c82ca3fc18b50f07826dfc97",
+      "bundle": "bundles/shaikidris__prime-shift-covering-palomar.tar.gz",
+      "bundle_bytes": 100551,
+      "lean_files": 70,
+      "sha256": "b7f6563e4cbbda74e968dffc599bd4166937fc11762753f5ed317d9682a05fe1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T12:36:37Z"
+    },
+    "david44hello/paper_deligne-absolute-hodge-conjecture": {
+      "full_name": "david44hello/paper_deligne-absolute-hodge-conjecture",
+      "head_sha": "6d2ac3a014ac447c137fde849d8ad34a2911102e",
+      "bundle": "bundles/david44hello__paper_deligne-absolute-hodge-conjecture.tar.gz",
+      "bundle_bytes": 47258,
+      "lean_files": 12,
+      "sha256": "cb299840ac855296bd3b6a372be7c12a23b997c46159989b437a66f338e5e435",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T12:36:37Z"
+    },
+    "lflowers01/kalai-meagher-triangulations": {
+      "full_name": "lflowers01/kalai-meagher-triangulations",
+      "head_sha": "85b32e377bd1b48f8f9752be250b72e877e5f0af",
+      "bundle": "bundles/lflowers01__kalai-meagher-triangulations.tar.gz",
+      "bundle_bytes": 329942,
+      "lean_files": 13,
+      "sha256": "6f299f7f214fc2c1b5d6f774b6a3b82ac7833fc5db6985f1cbf72719c1fffcfa",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T12:36:38Z"
     }
   }
 }
