@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-18T00:59:44Z",
+  "updated_at_utc": "2026-12-18T06:40:46Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -1417,13 +1417,13 @@
     },
     "stepchowfun/proofs": {
       "full_name": "stepchowfun/proofs",
-      "head_sha": "d61d3506af0485a8cc48eeb357b216e426eae3b8",
+      "head_sha": "dd93853d421d92011b3d0e04721a1635c96b114b",
       "bundle": "bundles/stepchowfun__proofs.tar.gz",
-      "bundle_bytes": 19178,
+      "bundle_bytes": 19181,
       "lean_files": 6,
-      "sha256": "919b4b69f5cd069a7a2ee880a919e4ee8bf549ecb3964f28e5ad4b921a1eadc7",
+      "sha256": "79f4c80b085f14da01f590c80d070401f6e375397fb0edb581a52ea13fcf83b7",
       "status": "updated",
-      "updated_at_utc": "2026-12-08T00:46:30Z"
+      "updated_at_utc": "2026-12-18T06:40:46Z"
     },
     "lambdaclass/vr1cs_lean": {
       "full_name": "lambdaclass/vr1cs_lean",
@@ -3327,13 +3327,13 @@
     },
     "leanprover/lean-eval-leaderboard": {
       "full_name": "leanprover/lean-eval-leaderboard",
-      "head_sha": "f793c233241d37eda5160125314aa9141e4a3d4a",
+      "head_sha": "a0c60656b1b06f279efb7031a50bcd1dd1442130",
       "bundle": "bundles/leanprover__lean-eval-leaderboard.tar.gz",
-      "bundle_bytes": 321256,
+      "bundle_bytes": 321240,
       "lean_files": 372,
-      "sha256": "5882b67b2f5c3b3d1f4cbb6438ebe795bb824731ae2a0aae3cee249ae6d681ac",
+      "sha256": "d890476734e7a8aa99e85b434a28774581066f85efe0eda6f22356711247a74a",
       "status": "updated",
-      "updated_at_utc": "2026-12-17T18:34:44Z"
+      "updated_at_utc": "2026-12-18T06:40:45Z"
     },
     "fraware/leanverifier": {
       "full_name": "fraware/leanverifier",
@@ -12865,13 +12865,13 @@
     },
     "abc1203/lean-math-results": {
       "full_name": "abc1203/lean-math-results",
-      "head_sha": "ccfda6cee5f6492e185595fd50689faa19301c09",
+      "head_sha": "831fd51167cdb5667e975203f6760e6d82afb8a4",
       "bundle": "bundles/abc1203__lean-math-results.tar.gz",
-      "bundle_bytes": 184891,
-      "lean_files": 157,
-      "sha256": "2477d62b5b804dbae876d814cc9d6b6905617ac819eef625810da12cd84b4151",
+      "bundle_bytes": 213235,
+      "lean_files": 191,
+      "sha256": "4bcf55b26ab8c2dde21b9b088e38fc69707085c87f212c60866a8399337982a6",
       "status": "updated",
-      "updated_at_utc": "2026-12-11T00:55:39Z"
+      "updated_at_utc": "2026-12-18T06:40:44Z"
     },
     "jquesnelle/deterministic-factoring-l12-almost-all-lean": {
       "full_name": "jquesnelle/deterministic-factoring-l12-almost-all-lean",
@@ -13395,13 +13395,13 @@
     },
     "mathdiscoveries/hadwiger-nelson-fractional": {
       "full_name": "mathdiscoveries/hadwiger-nelson-fractional",
-      "head_sha": "1bac3612981582df7a02201d9ffe130eba617c73",
+      "head_sha": "c276eaa3073472864ae38df8b87c06af391f157a",
       "bundle": "bundles/mathdiscoveries__hadwiger-nelson-fractional.tar.gz",
-      "bundle_bytes": 369825,
+      "bundle_bytes": 370021,
       "lean_files": 31,
-      "sha256": "fa2ae278426c1d520056a76b6ed4e3b9e4c176fe3cb7d7bb7e0bb27d419a7cca",
+      "sha256": "f26f9932264351721df14467789caffb9d4a2e7425f225bece7672f1b1f7c762",
       "status": "updated",
-      "updated_at_utc": "2026-12-12T06:46:00Z"
+      "updated_at_utc": "2026-12-18T06:40:45Z"
     },
     "deancureton/TuringJump": {
       "full_name": "deancureton/TuringJump",
@@ -15765,13 +15765,13 @@
     },
     "mathdiscoveries/disjoint-golomb-rulers-refutation": {
       "full_name": "mathdiscoveries/disjoint-golomb-rulers-refutation",
-      "head_sha": "d70241fc81ce41eb133c37c11f46f97be75097ec",
+      "head_sha": "81aca251f1565b8f14d278031ca46970a0d6de3b",
       "bundle": "bundles/mathdiscoveries__disjoint-golomb-rulers-refutation.tar.gz",
-      "bundle_bytes": 53356,
+      "bundle_bytes": 54429,
       "lean_files": 95,
-      "sha256": "9ef95afe73adc756bd4f3766b3215c155c729f43a0898761c2a50b9a5ef0631f",
+      "sha256": "435474b31c50ac592f3c37da3d0cf8cbf06163c996e0cd83efe48d25bd114bf1",
       "status": "updated",
-      "updated_at_utc": "2026-12-16T18:34:48Z"
+      "updated_at_utc": "2026-12-18T06:40:44Z"
     },
     "truth-mines/unit-distance-density-7d-11d": {
       "full_name": "truth-mines/unit-distance-density-7d-11d",
@@ -16445,13 +16445,13 @@
     },
     "physlib-community/PhyslibFrontier_mirror": {
       "full_name": "physlib-community/PhyslibFrontier_mirror",
-      "head_sha": "14643f985e830b532793da7357549a38b37035fe",
+      "head_sha": "c0707c3dff8b3e88fe0b659db51b4818342d498a",
       "bundle": "bundles/physlib-community__PhyslibFrontier_mirror.tar.gz",
-      "bundle_bytes": 113944,
+      "bundle_bytes": 113641,
       "lean_files": 71,
-      "sha256": "a560cfc9499f5569627f94a35179aec0c14e6efad2d0b54f5a7a295d22619ed9",
+      "sha256": "1c27225af7c3a16d3372945aadf211521fb26f692aeef626a8fa426c81f83d0d",
       "status": "updated",
-      "updated_at_utc": "2026-12-17T18:34:43Z"
+      "updated_at_utc": "2026-12-18T06:40:44Z"
     },
     "8xp4jtb47i5h/cube-dismantling-lean": {
       "full_name": "8xp4jtb47i5h/cube-dismantling-lean",
@@ -16795,13 +16795,13 @@
     },
     "dumbjack/geometric-quasiplanar-lean": {
       "full_name": "dumbjack/geometric-quasiplanar-lean",
-      "head_sha": "ac44f81df9b5d0f51737a6243113f67f81693560",
+      "head_sha": "6c9a0bd6266eaec565f5fc46dbcde7311b816d7b",
       "bundle": "bundles/dumbjack__geometric-quasiplanar-lean.tar.gz",
-      "bundle_bytes": 113940,
+      "bundle_bytes": 114238,
       "lean_files": 68,
-      "sha256": "7ec30fc487beb1d2dc203a324982a373a0219cb740e827aa7c412dc0b17179c1",
+      "sha256": "0a8e287f4230c173f0d32de0584f81f410c467982124a2437a68d0f752aab897",
       "status": "updated",
-      "updated_at_utc": "2026-12-14T07:01:22Z"
+      "updated_at_utc": "2026-12-18T06:40:44Z"
     },
     "znhjsnb/palomar-proofs-2": {
       "full_name": "znhjsnb/palomar-proofs-2",
@@ -17695,13 +17695,13 @@
     },
     "timbrigham/lean-mind-map": {
       "full_name": "timbrigham/lean-mind-map",
-      "head_sha": "c2037df5e9320a732df3d34e7559d734ef4ab130",
+      "head_sha": "0bf90a1268320e6f92530d755e62e26bf76584d9",
       "bundle": "bundles/timbrigham__lean-mind-map.tar.gz",
-      "bundle_bytes": 72315,
-      "lean_files": 24,
-      "sha256": "a7c70341ba46fa25e2d1ba01249d86864afd030dbc1330d2ebc7a9b9f8770144",
+      "bundle_bytes": 81160,
+      "lean_files": 37,
+      "sha256": "a432f1a2d62071aa01d6d7d1a322c2eb556d647f901fc7d68119c4d7cbb5471f",
       "status": "updated",
-      "updated_at_utc": "2026-12-15T06:49:37Z"
+      "updated_at_utc": "2026-12-18T06:40:44Z"
     },
     "mathdiscoveries/curling-number-conjecture-partial": {
       "full_name": "mathdiscoveries/curling-number-conjecture-partial",
@@ -18405,13 +18405,13 @@
     },
     "dumbjack/erdos-145-lean": {
       "full_name": "dumbjack/erdos-145-lean",
-      "head_sha": "067d2754dafe99932da1f3bacdce407a81ef9896",
+      "head_sha": "9a439256dcbdf33095e7cbb6b03cb7fb77f5ce71",
       "bundle": "bundles/dumbjack__erdos-145-lean.tar.gz",
-      "bundle_bytes": 99644,
+      "bundle_bytes": 99826,
       "lean_files": 76,
-      "sha256": "65e1a4ba7637497ac92d365623635a159fad317f27839dc84d7ec3129e9fe6e1",
+      "sha256": "532e34453f9488283b6ec35f3230d909630faf05344008ce11b67047748a4b89",
       "status": "updated",
-      "updated_at_utc": "2026-12-16T00:46:45Z"
+      "updated_at_utc": "2026-12-18T06:40:46Z"
     },
     "MColbrook/cantor-spectrum-lean": {
       "full_name": "MColbrook/cantor-spectrum-lean",
@@ -18925,13 +18925,13 @@
     },
     "chasenorman/PremiseSelection": {
       "full_name": "chasenorman/PremiseSelection",
-      "head_sha": "30746ea4fda4bbf372a3aef2f1b65c39d620a81c",
+      "head_sha": "4bcdf8864c65e8cce647f6d663566365712cad42",
       "bundle": "bundles/chasenorman__PremiseSelection.tar.gz",
-      "bundle_bytes": 8784,
+      "bundle_bytes": 8787,
       "lean_files": 5,
-      "sha256": "b8b839d0af5d02a55348b43800e61da15f857dcd7f80185ded64352dc58feaf0",
+      "sha256": "fff8e0770ddf4c1bce0262bebeab64d38889c3e44207b18427c95e1cf02ae9d9",
       "status": "updated",
-      "updated_at_utc": "2026-12-16T18:34:48Z"
+      "updated_at_utc": "2026-12-18T06:40:44Z"
     },
     "Tyorden/fries-clar-lean": {
       "full_name": "Tyorden/fries-clar-lean",
@@ -19412,6 +19412,56 @@
       "sha256": "e7fd65de3635a3359b518561497fcee3a445ebe34a7dafbd5698a89888fe207a",
       "status": "updated",
       "updated_at_utc": "2026-12-18T00:50:21Z"
+    },
+    "kahlio76/a402155-lean": {
+      "full_name": "kahlio76/a402155-lean",
+      "head_sha": "f5ecfa53ac7f96f65d91fa7f649c57534c51382f",
+      "bundle": "bundles/kahlio76__a402155-lean.tar.gz",
+      "bundle_bytes": 24549,
+      "lean_files": 2,
+      "sha256": "f47f1bbd1c76884996ae96acfae6034333e74d2c29ded7bc9f0730e1190f26d6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T06:40:44Z"
+    },
+    "lflowers01/karpov-karabekyan-scoring-range": {
+      "full_name": "lflowers01/karpov-karabekyan-scoring-range",
+      "head_sha": "b2da118a11f066bcb5aa8b9713b403ce5cd3b7a1",
+      "bundle": "bundles/lflowers01__karpov-karabekyan-scoring-range.tar.gz",
+      "bundle_bytes": 63764,
+      "lean_files": 2,
+      "sha256": "a14520d1313d55f2fe58d8a2435aa001bb89b0ea1d9fab47d062f99d89a9c0c6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T06:40:44Z"
+    },
+    "lflowers01/non-nested-matching": {
+      "full_name": "lflowers01/non-nested-matching",
+      "head_sha": "b540604d624095bff79a188c2e9c2e994bda1572",
+      "bundle": "bundles/lflowers01__non-nested-matching.tar.gz",
+      "bundle_bytes": 55707,
+      "lean_files": 12,
+      "sha256": "66b70298a4d00556be584ef2eb03fd121c2c6b19ba4f08d4db213a1ee16bb35f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T06:40:45Z"
+    },
+    "kpcpark/putinar-degree-bounds": {
+      "full_name": "kpcpark/putinar-degree-bounds",
+      "head_sha": "79cf623162fdf42aae6e5261461080b8c25de82e",
+      "bundle": "bundles/kpcpark__putinar-degree-bounds.tar.gz",
+      "bundle_bytes": 144836,
+      "lean_files": 15,
+      "sha256": "e52669aa490f13014e65b9a767680790807cfe72065d68e3ffac43b42431ee0e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T06:40:45Z"
+    },
+    "Zellic/x86-formal-verification-research": {
+      "full_name": "Zellic/x86-formal-verification-research",
+      "head_sha": "5f8ed375bc60d7d140415061bad01d491e497f0e",
+      "bundle": "bundles/Zellic__x86-formal-verification-research.tar.gz",
+      "bundle_bytes": 431018,
+      "lean_files": 97,
+      "sha256": "1376bdfeda9b9124fe50816b6a46073f5c2d457ba40337a99432c18eff4a6544",
+      "status": "updated",
+      "updated_at_utc": "2026-12-18T06:40:46Z"
     }
   }
 }
