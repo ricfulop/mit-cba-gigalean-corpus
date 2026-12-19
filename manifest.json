@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-19T06:39:16Z",
+  "updated_at_utc": "2026-12-19T12:33:47Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -20625,13 +20625,13 @@
     },
     "joelcanary/hecke-mahler-lean": {
       "full_name": "joelcanary/hecke-mahler-lean",
-      "head_sha": "dc1c301393045aa0ec3be3f9876497f6d828ab09",
+      "head_sha": "53ad106bfed1d51195243dcc0b7e2f347e8b0357",
       "bundle": "bundles/joelcanary__hecke-mahler-lean.tar.gz",
-      "bundle_bytes": 23125,
+      "bundle_bytes": 23216,
       "lean_files": 12,
-      "sha256": "a85acb2aaa68448c06359b4d2fe8ee0a9ca68dff45473df2bdebc864bc1655e8",
+      "sha256": "c5a9458f6228dd6621041a83ce324ab3c285576a691968ed5dcbb55928cc8fdf",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T00:42:20Z"
+      "updated_at_utc": "2026-12-19T12:33:46Z"
     },
     "bocowgill/fictitious-play-irrationality": {
       "full_name": "bocowgill/fictitious-play-irrationality",
@@ -21762,6 +21762,146 @@
       "sha256": "66a78ef2ce399ca75dea3754f73e4678893a12d4373af3d2116c619150dca2d5",
       "status": "updated",
       "updated_at_utc": "2026-12-19T06:38:55Z"
+    },
+    "jonatanjk/wowii-392f-disproof": {
+      "full_name": "jonatanjk/wowii-392f-disproof",
+      "head_sha": "733ef3f4eded8ac4d7d8923dc373b41ff62cf518",
+      "bundle": "bundles/jonatanjk__wowii-392f-disproof.tar.gz",
+      "bundle_bytes": 12173,
+      "lean_files": 3,
+      "sha256": "fc5fd689d49d955a01fe5460085d3482341093eb17d4051994baf56fecb2e69f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T12:33:46Z"
+    },
+    "Inaccessible-Aleph/erdos-150-proofs": {
+      "full_name": "Inaccessible-Aleph/erdos-150-proofs",
+      "head_sha": "c012aa2227d15961f75b24ab377ac4c1ca88ba77",
+      "bundle": "bundles/Inaccessible-Aleph__erdos-150-proofs.tar.gz",
+      "bundle_bytes": 12019,
+      "lean_files": 2,
+      "sha256": "18d43daa497f1a57b5ba54384008b5871e01062cd23d68479de7b960c3112006",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T12:33:46Z"
+    },
+    "saasom/fermat-catalan": {
+      "full_name": "saasom/fermat-catalan",
+      "head_sha": "35d5260f86f12ddfdf084d557ee6e80b2f8f403b",
+      "bundle": "bundles/saasom__fermat-catalan.tar.gz",
+      "bundle_bytes": 18596,
+      "lean_files": 3,
+      "sha256": "c2ceee782900c3be139dc7379542b85c99e0c86e3945444caa2c82e182326b95",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T12:33:46Z"
+    },
+    "Ranbaixin/palomar-mo-507680": {
+      "full_name": "Ranbaixin/palomar-mo-507680",
+      "head_sha": "679c722b3eae930c3dde35891e82c48dddce3461",
+      "bundle": "bundles/Ranbaixin__palomar-mo-507680.tar.gz",
+      "bundle_bytes": 20205,
+      "lean_files": 2,
+      "sha256": "4f6db6c52f5ec6c99f5cb15ba0f7bf9ea31f56e4bf67bd3e151c1232c7617baf",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T12:33:46Z"
+    },
+    "saasom/weak-hall-conjecture": {
+      "full_name": "saasom/weak-hall-conjecture",
+      "head_sha": "a79b8ec24f73dcbcb67d9abf15d80d30d1514bd4",
+      "bundle": "bundles/saasom__weak-hall-conjecture.tar.gz",
+      "bundle_bytes": 21164,
+      "lean_files": 3,
+      "sha256": "27fb64b0c4ccd331f004e298fb8094655df6970dc02113ac50eb2914f5cd9523",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T12:33:46Z"
+    },
+    "GTimG/Mader": {
+      "full_name": "GTimG/Mader",
+      "head_sha": "b1564646ba46e26d59267cf4dd57a43041c562fc",
+      "bundle": "bundles/GTimG__Mader.tar.gz",
+      "bundle_bytes": 23126,
+      "lean_files": 2,
+      "sha256": "b35a83de85f9fd60e7ad57ac9d0f9f7aab43d2dfcebbce4f5b5755f5fb7b92f8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T12:33:46Z"
+    },
+    "nyapicom/erdos90-lattice-reduction": {
+      "full_name": "nyapicom/erdos90-lattice-reduction",
+      "head_sha": "0b3554856ad83414ef801be2418787519df88744",
+      "bundle": "bundles/nyapicom__erdos90-lattice-reduction.tar.gz",
+      "bundle_bytes": 18766,
+      "lean_files": 6,
+      "sha256": "af96c8fcbabfc323c0252a93ddf51410ac3a091163bfee80b1e4d15cdc2a6204",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T12:33:46Z"
+    },
+    "saasom/erdos-137-multiple-powerful": {
+      "full_name": "saasom/erdos-137-multiple-powerful",
+      "head_sha": "463cc5f8f5c81840a9ba51a5cba81ff0070f0eb1",
+      "bundle": "bundles/saasom__erdos-137-multiple-powerful.tar.gz",
+      "bundle_bytes": 20029,
+      "lean_files": 8,
+      "sha256": "25af22954677dc893971dd745645cf1faa1fed0e7c0e61c5b118f847765d6544",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T12:33:46Z"
+    },
+    "saasom/fueter-polya-odd-powers": {
+      "full_name": "saasom/fueter-polya-odd-powers",
+      "head_sha": "6a09cae9301a72527044e02bf242790a5d21502b",
+      "bundle": "bundles/saasom__fueter-polya-odd-powers.tar.gz",
+      "bundle_bytes": 26557,
+      "lean_files": 14,
+      "sha256": "94aab2dba49adb1d5aa9acbc251522cb304dd61949c8f3c321824a6bb2921262",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T12:33:46Z"
+    },
+    "mrsoarer-rgb/c49a-sunflower-lean4": {
+      "full_name": "mrsoarer-rgb/c49a-sunflower-lean4",
+      "head_sha": "d8bb6c0d7941c753ea5ce39d4d22aa7e768821f9",
+      "bundle": "bundles/mrsoarer-rgb__c49a-sunflower-lean4.tar.gz",
+      "bundle_bytes": 27758,
+      "lean_files": 2,
+      "sha256": "84f48d6df86dd7e47978f9b17fdd6c4c3c820e9ecf14abe3e065cb309f41314a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T12:33:47Z"
+    },
+    "recurshawn/hat-guessing-fan5": {
+      "full_name": "recurshawn/hat-guessing-fan5",
+      "head_sha": "63d33ed8c7754b2d253bf23709755a0330f98efe",
+      "bundle": "bundles/recurshawn__hat-guessing-fan5.tar.gz",
+      "bundle_bytes": 12676,
+      "lean_files": 4,
+      "sha256": "fea68b3638432d8a24edde2a3688f732d90fb71498f2efc43ac10a980585ab56",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T12:33:47Z"
+    },
+    "stalex444/arithmetic-of-time-critical-resolution": {
+      "full_name": "stalex444/arithmetic-of-time-critical-resolution",
+      "head_sha": "f354c17d9d9165dfdd751f72d4986ccd79609a13",
+      "bundle": "bundles/stalex444__arithmetic-of-time-critical-resolution.tar.gz",
+      "bundle_bytes": 19814,
+      "lean_files": 14,
+      "sha256": "caab21c40803a2dff4ceac1ba09755499f0ebc0fbaf406df04f6c98e90d21dac",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T12:33:47Z"
+    },
+    "alpalbayrak91-boop/rota-basis-rank3-palomar": {
+      "full_name": "alpalbayrak91-boop/rota-basis-rank3-palomar",
+      "head_sha": "0720538262c2d5944b517574af347d05fc50e977",
+      "bundle": "bundles/alpalbayrak91-boop__rota-basis-rank3-palomar.tar.gz",
+      "bundle_bytes": 19581,
+      "lean_files": 4,
+      "sha256": "f7d047061faaf2d8e209cfe100ac83447fa2cdee4d1e9eaf59b585dbd910decf",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T12:33:47Z"
+    },
+    "mathdiscoveries/diophantine-graph-hamiltonian-obstruction": {
+      "full_name": "mathdiscoveries/diophantine-graph-hamiltonian-obstruction",
+      "head_sha": "14e8719da6ead923e526081a52918f541c3c1c31",
+      "bundle": "bundles/mathdiscoveries__diophantine-graph-hamiltonian-obstruction.tar.gz",
+      "bundle_bytes": 19898,
+      "lean_files": 7,
+      "sha256": "7d630814e7ee2625452291c970635fce8b8c4a25017d1c3827b662a3886dfe33",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T12:33:47Z"
     }
   }
 }
