@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-19T06:36:32Z",
+  "updated_at_utc": "2026-12-19T06:36:37Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -21182,6 +21182,156 @@
       "sha256": "86c88b0fab4231a0d452d383c9781a7e7a4f2126514922ee3cfb2ed1549e94a0",
       "status": "updated",
       "updated_at_utc": "2026-12-19T06:36:32Z"
+    },
+    "SzyMan1337/doubling-reversal": {
+      "full_name": "SzyMan1337/doubling-reversal",
+      "head_sha": "c059b7aa3ff2f7902379f12256402b0de51020d4",
+      "bundle": "bundles/SzyMan1337__doubling-reversal.tar.gz",
+      "bundle_bytes": 64091,
+      "lean_files": 10,
+      "sha256": "c35e2d45c30182b547f0edec0f335d62b0e6c197fd94b58469f6944c38f45830",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T06:36:32Z"
+    },
+    "math-optimization-problems/c6a-union-closed-sets-constant": {
+      "full_name": "math-optimization-problems/c6a-union-closed-sets-constant",
+      "head_sha": "0b74267e9c0a203048f7640d9e3637d69f66df55",
+      "bundle": "bundles/math-optimization-problems__c6a-union-closed-sets-constant.tar.gz",
+      "bundle_bytes": 57751,
+      "lean_files": 9,
+      "sha256": "f2b0f76c9e7f3900dfbfd4b5c74a448ad5c71ccdd3d5ce2970914cb697ca6db8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T06:36:32Z"
+    },
+    "LegatronX/sturmian-energy": {
+      "full_name": "LegatronX/sturmian-energy",
+      "head_sha": "f18f2a91c61e24c1ccfcec87dd684143e2a1ab20",
+      "bundle": "bundles/LegatronX__sturmian-energy.tar.gz",
+      "bundle_bytes": 69491,
+      "lean_files": 13,
+      "sha256": "a209f4f12915eee31dd51e225897e66ad15a48d46cff9c5c18d3024222b330c1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T06:36:32Z"
+    },
+    "saasom/effective-rational-szpiro": {
+      "full_name": "saasom/effective-rational-szpiro",
+      "head_sha": "1e71d9d0f30926a18f1fe5f912f6c5966a064db8",
+      "bundle": "bundles/saasom__effective-rational-szpiro.tar.gz",
+      "bundle_bytes": 56015,
+      "lean_files": 35,
+      "sha256": "24ac9e0a23b84a31ed4e954b6bc1049d760a540712ea09c007a2a3ee6253956a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T06:36:32Z"
+    },
+    "jasonjche/covering-array-bounds": {
+      "full_name": "jasonjche/covering-array-bounds",
+      "head_sha": "7fed3712a53ef977b5bd96e8c8cd388d74a73086",
+      "bundle": "bundles/jasonjche__covering-array-bounds.tar.gz",
+      "bundle_bytes": 59212,
+      "lean_files": 21,
+      "sha256": "3748b84976d35c87e57741f103f84b62f2a4e1de770be4cce5cda5fee7086786",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T06:36:32Z"
+    },
+    "mlelarge/linial-berge-lean": {
+      "full_name": "mlelarge/linial-berge-lean",
+      "head_sha": "8ac1f5dfd538f95d3d21225ae4dc197a442183ae",
+      "bundle": "bundles/mlelarge__linial-berge-lean.tar.gz",
+      "bundle_bytes": 40804,
+      "lean_files": 37,
+      "sha256": "0aa83198ca0b5f64d7db5c62ac42ba59de147a933cc3ab9381e3ed6ac70b5000",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T06:36:33Z"
+    },
+    "tonerio/bmo5_infinite_accumulation": {
+      "full_name": "tonerio/bmo5_infinite_accumulation",
+      "head_sha": "a72fc5466872c78961d79fca917acd24bbd58613",
+      "bundle": "bundles/tonerio__bmo5_infinite_accumulation.tar.gz",
+      "bundle_bytes": 67502,
+      "lean_files": 34,
+      "sha256": "ff4f71938e85dcd77d3b01c9639d945f43776dbc5b5ae7d7bd9ed5b814261e47",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T06:36:33Z"
+    },
+    "xa8zz/erdos-872-order-lean": {
+      "full_name": "xa8zz/erdos-872-order-lean",
+      "head_sha": "c8094cab44ec236f48ec3b2fc3f4efc7da2c9307",
+      "bundle": "bundles/xa8zz__erdos-872-order-lean.tar.gz",
+      "bundle_bytes": 70351,
+      "lean_files": 19,
+      "sha256": "ab3970b9852f67d1f1341e841f171a54ccd27006e06db27a658b604393e61bb0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T06:36:33Z"
+    },
+    "insammael/local-information-hat-guessing-lean": {
+      "full_name": "insammael/local-information-hat-guessing-lean",
+      "head_sha": "121e23c13809bce09a60994f0c7586e9f4a4acdd",
+      "bundle": "bundles/insammael__local-information-hat-guessing-lean.tar.gz",
+      "bundle_bytes": 127713,
+      "lean_files": 95,
+      "sha256": "89570a7e51249604806a07174ea04189bdaddf36c59139618668baf7b8f56def",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T06:36:33Z"
+    },
+    "nananito-ux/viramelis-i-lean": {
+      "full_name": "nananito-ux/viramelis-i-lean",
+      "head_sha": "b4bf0777ff700690424719488d5bb12f29981411",
+      "bundle": "bundles/nananito-ux__viramelis-i-lean.tar.gz",
+      "bundle_bytes": 88458,
+      "lean_files": 50,
+      "sha256": "519d9dcfee57fc6f125b5725b5c973f954e62ef0dbef1cf4d5cb4b97396db277",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T06:36:33Z"
+    },
+    "insammael/ward-subtraction-lean": {
+      "full_name": "insammael/ward-subtraction-lean",
+      "head_sha": "02b33d6766765b79dd8a4f9eb4f299afc699cb5d",
+      "bundle": "bundles/insammael__ward-subtraction-lean.tar.gz",
+      "bundle_bytes": 134979,
+      "lean_files": 69,
+      "sha256": "9d6fc7c779e58d88778fcd4f7606c52d9c171813a81ec9de79bc3277d5f1b3ba",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T06:36:33Z"
+    },
+    "math-optimization-problems/c9a-shannon-capacity-c7": {
+      "full_name": "math-optimization-problems/c9a-shannon-capacity-c7",
+      "head_sha": "9094aa7458e4204f431032444358efefb14e436b",
+      "bundle": "bundles/math-optimization-problems__c9a-shannon-capacity-c7.tar.gz",
+      "bundle_bytes": 138199,
+      "lean_files": 17,
+      "sha256": "1eeb842064440f493d8df0f0c821ee12a90b9b818a85d77ef6e353ab8e32936a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T06:36:33Z"
+    },
+    "jtraverso/tutte-hamiltonian": {
+      "full_name": "jtraverso/tutte-hamiltonian",
+      "head_sha": "1204f577b8e13486b793266fe852eab1656f7c2c",
+      "bundle": "bundles/jtraverso__tutte-hamiltonian.tar.gz",
+      "bundle_bytes": 128736,
+      "lean_files": 37,
+      "sha256": "5fd65f95dcaffb4316dc7ceaef7cda8fc33f301e9036af84efe68aab307fa6df",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T06:36:33Z"
+    },
+    "S0ME2/wow298": {
+      "full_name": "S0ME2/wow298",
+      "head_sha": "61203e162b0dfcbb42f45406691e5d61ad8018af",
+      "bundle": "bundles/S0ME2__wow298.tar.gz",
+      "bundle_bytes": 39417,
+      "lean_files": 18,
+      "sha256": "3a5e896dc89c59805fbeafa82b53937e8a2e0e8c59a444a189ea88e9b441518d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T06:36:34Z"
+    },
+    "limjeck/unbalanced-lean": {
+      "full_name": "limjeck/unbalanced-lean",
+      "head_sha": "449999bd7b6ab6fc441d7f7df8f8296c4f86dd12",
+      "bundle": "bundles/limjeck__unbalanced-lean.tar.gz",
+      "bundle_bytes": 160198,
+      "lean_files": 92,
+      "sha256": "da4522d622cee3640978c1d8be5f6d38558417faaeca3202d37a7e05287c8c38",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T06:36:34Z"
     }
   }
 }
