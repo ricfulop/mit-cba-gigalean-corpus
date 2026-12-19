@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-19T18:34:17Z",
+  "updated_at_utc": "2026-12-19T18:34:22Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -2957,13 +2957,13 @@
     },
     "hanwenzhu/LeanArchitect": {
       "full_name": "hanwenzhu/LeanArchitect",
-      "head_sha": "213af0ddcd075f17085055b96fe52e7d9113e07c",
+      "head_sha": "e380dd26b4af4de3a5dfdea5a7a774d248761f9b",
       "bundle": "bundles/hanwenzhu__LeanArchitect.tar.gz",
-      "bundle_bytes": 24812,
+      "bundle_bytes": 24819,
       "lean_files": 15,
-      "sha256": "a2f711a205029a9ab455d52a1b324d0d232a6c0ec59bb7edd015f291dc13e8f9",
+      "sha256": "6fb3cbfbb7a994d05953b8087c97c9b9ceda95889140e83a715b20a49d7f35f0",
       "status": "updated",
-      "updated_at_utc": "2026-12-17T18:34:43Z"
+      "updated_at_utc": "2026-12-19T18:34:15Z"
     },
     "dselsam/certigrad": {
       "full_name": "dselsam/certigrad",
@@ -5467,23 +5467,23 @@
     },
     "ionathanch/MutualInduction": {
       "full_name": "ionathanch/MutualInduction",
-      "head_sha": "a4a2f5e938f8e22f4dde83f3bc93e7c3be2d51d0",
+      "head_sha": "7553b62a5cf56e526a4993d507dcd4991fc2b5e1",
       "bundle": "bundles/ionathanch__MutualInduction.tar.gz",
-      "bundle_bytes": 31046,
+      "bundle_bytes": 31042,
       "lean_files": 17,
-      "sha256": "9513ba4d794068bbcc87a1a36573988b0b3641f4e9939a3c50d530208a3d35ab",
+      "sha256": "ee693f1c7b60e65ae86a3a7d3cc234ffb11f27aeaea5b64d2f13af4304b9bb34",
       "status": "updated",
-      "updated_at_utc": "2026-12-09T18:36:48Z"
+      "updated_at_utc": "2026-12-19T18:34:15Z"
     },
     "Seasawher/mdgen": {
       "full_name": "Seasawher/mdgen",
-      "head_sha": "604fd3c6c6ae5768836ee8748cfe9010f966040f",
+      "head_sha": "49be26c90d8971816a7127593f801edc954bbd9b",
       "bundle": "bundles/Seasawher__mdgen.tar.gz",
-      "bundle_bytes": 11985,
+      "bundle_bytes": 12024,
       "lean_files": 17,
-      "sha256": "a8ab873283c33d49872ce8e86f48388f6914604c19c601bfe58cb1fdb20a21d8",
+      "sha256": "362f33271cf9f85f95900a13501008510e5bb1f535d046f65667180934774ddf",
       "status": "updated",
-      "updated_at_utc": "2026-12-16T06:39:16Z"
+      "updated_at_utc": "2026-12-19T18:34:16Z"
     },
     "nomeata/lean-wf-induct": {
       "full_name": "nomeata/lean-wf-induct",
@@ -12795,13 +12795,13 @@
     },
     "silverdavi/lonely-runner-palomar": {
       "full_name": "silverdavi/lonely-runner-palomar",
-      "head_sha": "efa2e77f94b139eda22e17ac286b895b5b498349",
+      "head_sha": "e0a5b479e72f1cf93c473112453ec4bb01c4383c",
       "bundle": "bundles/silverdavi__lonely-runner-palomar.tar.gz",
-      "bundle_bytes": 277246,
+      "bundle_bytes": 277927,
       "lean_files": 38,
-      "sha256": "9211f4788fd1f84ff5f188f0e312644492d0fd5cf5cc1ee037ddb3ffd1eb1923",
+      "sha256": "aa70042e3bb46b714578584edabf811cff4a12782608300d4e264e5958725c27",
       "status": "updated",
-      "updated_at_utc": "2026-12-11T00:55:39Z"
+      "updated_at_utc": "2026-12-19T18:34:16Z"
     },
     "linh-math-proofs/puleo-multithreshold-graphs": {
       "full_name": "linh-math-proofs/puleo-multithreshold-graphs",
@@ -22712,6 +22712,116 @@
       "sha256": "b0c2c94997907d7fb0432bfc2eac64535620995b92a60d39d063a0a1f734afe5",
       "status": "updated",
       "updated_at_utc": "2026-12-19T18:34:14Z"
+    },
+    "cappallo/rule30-five-thirds": {
+      "full_name": "cappallo/rule30-five-thirds",
+      "head_sha": "a14f0ebb34166cd3e5ee14f9b54acbc73385ed2a",
+      "bundle": "bundles/cappallo__rule30-five-thirds.tar.gz",
+      "bundle_bytes": 162779,
+      "lean_files": 45,
+      "sha256": "5f6db1997c787cd24ff63e57e8af31ac122e6b37f693733ee3f52c06f9c4cebd",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T18:34:14Z"
+    },
+    "dumbjack/erdos-611-lean": {
+      "full_name": "dumbjack/erdos-611-lean",
+      "head_sha": "dcdcd9f919c369fbb105a85b023fa39a9199f9d3",
+      "bundle": "bundles/dumbjack__erdos-611-lean.tar.gz",
+      "bundle_bytes": 169899,
+      "lean_files": 36,
+      "sha256": "9e8d4911c11c4be80b67b235ed7b1341f097b63d8a7c01ecb76998adcc857859",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T18:34:14Z"
+    },
+    "exusiaiwei/ring-loading-lean": {
+      "full_name": "exusiaiwei/ring-loading-lean",
+      "head_sha": "ceac24b8befd28dd2019a4fe4f9f429fb7fc150b",
+      "bundle": "bundles/exusiaiwei__ring-loading-lean.tar.gz",
+      "bundle_bytes": 197026,
+      "lean_files": 39,
+      "sha256": "3ce0864e60b5436a1a8ff0e7930db665e81115397c6deb71446f4961c0698d7c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T18:34:15Z"
+    },
+    "pragyaangaur/discrete-geometry-palomar": {
+      "full_name": "pragyaangaur/discrete-geometry-palomar",
+      "head_sha": "57654955daa00814bffe1a271673799b14d3e963",
+      "bundle": "bundles/pragyaangaur__discrete-geometry-palomar.tar.gz",
+      "bundle_bytes": 220566,
+      "lean_files": 80,
+      "sha256": "36315f1c36dd235446bcced94bf122f3d50e0cc3a47ef9f78149ae5595234d0a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T18:34:15Z"
+    },
+    "Leo66Gao/erdos509-palomar": {
+      "full_name": "Leo66Gao/erdos509-palomar",
+      "head_sha": "54ebacfd169df0bb6e1002b40183d8d706f95416",
+      "bundle": "bundles/Leo66Gao__erdos509-palomar.tar.gz",
+      "bundle_bytes": 188064,
+      "lean_files": 118,
+      "sha256": "8d6c9c412b383e287cfeaef540f05abd4c2c9f93d59b751c1b9c5e112801222e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T18:34:15Z"
+    },
+    "math-optimization-problems/c45a-romanoff-constant": {
+      "full_name": "math-optimization-problems/c45a-romanoff-constant",
+      "head_sha": "17edc1fb552d61664141b60e2064767e0a1d2c07",
+      "bundle": "bundles/math-optimization-problems__c45a-romanoff-constant.tar.gz",
+      "bundle_bytes": 283880,
+      "lean_files": 32,
+      "sha256": "ecc2d7c6fc144071a7740383a7ca02fee1a8e44cbb63e5157e999df608351be8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T18:34:16Z"
+    },
+    "evnsnclr/spencer-10c-liminf-palomar": {
+      "full_name": "evnsnclr/spencer-10c-liminf-palomar",
+      "head_sha": "6c8fc1cbee42c0d2312adc730ffb80100d4ee4b2",
+      "bundle": "bundles/evnsnclr__spencer-10c-liminf-palomar.tar.gz",
+      "bundle_bytes": 233454,
+      "lean_files": 143,
+      "sha256": "cbb5135d8b3a546260001bf0ba599888a36ab458d7e0c6fb6b9a980144daf8e2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T18:34:16Z"
+    },
+    "rodziewiczk/zolotarev-fourier": {
+      "full_name": "rodziewiczk/zolotarev-fourier",
+      "head_sha": "409a0431ca3bbe23648971640c4ec98396354113",
+      "bundle": "bundles/rodziewiczk__zolotarev-fourier.tar.gz",
+      "bundle_bytes": 182747,
+      "lean_files": 158,
+      "sha256": "3c80914790ae2cebd3fe2c2ec209f41e8474838b26010f16bbfd699a63c6381c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T18:34:16Z"
+    },
+    "math-optimization-problems/c103a-heilbronn-triangle": {
+      "full_name": "math-optimization-problems/c103a-heilbronn-triangle",
+      "head_sha": "ecaeb47954accecd92ad5bc828e1440dc5157a1e",
+      "bundle": "bundles/math-optimization-problems__c103a-heilbronn-triangle.tar.gz",
+      "bundle_bytes": 311804,
+      "lean_files": 64,
+      "sha256": "52f616a3fc382a601916eaac5003d69bcdb43eaad0b60d3c562dc86c252dcda0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T18:34:16Z"
+    },
+    "volodimier/triplet-sombor-turan": {
+      "full_name": "volodimier/triplet-sombor-turan",
+      "head_sha": "4e2a401f8184e5b5beb3772da118f5c361df3f7b",
+      "bundle": "bundles/volodimier__triplet-sombor-turan.tar.gz",
+      "bundle_bytes": 23860,
+      "lean_files": 17,
+      "sha256": "daff83c656566514b5240b6ffbac3870fc241a7ab6f597f89202c0ce421575e6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T18:34:16Z"
+    },
+    "linh-math-proofs/cambie-batenburg-davies-kang-2303-01246-p24": {
+      "full_name": "linh-math-proofs/cambie-batenburg-davies-kang-2303-01246-p24",
+      "head_sha": "08c675ac022abe0cb43112d935b4ca2ad440c736",
+      "bundle": "bundles/linh-math-proofs__cambie-batenburg-davies-kang-2303-01246-p24.tar.gz",
+      "bundle_bytes": 29753,
+      "lean_files": 5,
+      "sha256": "79343754669f93ef0e06c5480a2545fed7dbd9233914bf1b221923b8dc82088c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T18:34:17Z"
     }
   }
 }
