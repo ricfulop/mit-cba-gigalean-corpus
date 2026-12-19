@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-19T12:33:47Z",
+  "updated_at_utc": "2026-12-19T12:33:51Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -857,13 +857,13 @@
     },
     "leanprover-community/LeanSearchClient": {
       "full_name": "leanprover-community/LeanSearchClient",
-      "head_sha": "fe9ef9afdd6d2b6ac9d7923d4a9c7f3c217fb830",
+      "head_sha": "a80446b3b976e4057d01185d727bfe095cdd2ee5",
       "bundle": "bundles/leanprover-community__LeanSearchClient.tar.gz",
-      "bundle_bytes": 12856,
+      "bundle_bytes": 12853,
       "lean_files": 8,
-      "sha256": "60d157eaefcda876ad495b97a38e5addcb7084566e635f77f2a4b47bef322b1b",
+      "sha256": "83a44ad1a16cb726e6d860f8addf4a8e976598ca7abdc870d83bf438f3e8ed0b",
       "status": "updated",
-      "updated_at_utc": "2026-12-17T12:35:21Z"
+      "updated_at_utc": "2026-12-19T12:33:48Z"
     },
     "AxiomMath/dead-ends": {
       "full_name": "AxiomMath/dead-ends",
@@ -15435,13 +15435,13 @@
     },
     "mathdiscoveries/integral-box-uniqueness-refutation": {
       "full_name": "mathdiscoveries/integral-box-uniqueness-refutation",
-      "head_sha": "280e4c1c70b839c50a2318fd1f6942ad717fae7d",
+      "head_sha": "d0998c79b83b647d0b427180da76ca6489923170",
       "bundle": "bundles/mathdiscoveries__integral-box-uniqueness-refutation.tar.gz",
-      "bundle_bytes": 46575,
+      "bundle_bytes": 47760,
       "lean_files": 9,
-      "sha256": "3f6727fd6d31b62b3bdfdb2670a822b87d986d86ee3f678d09c12fdb7b315168",
+      "sha256": "57481a25c1b6b64582167773179bf9ad8549736f45ea5f2a20bc87f9e6944efb",
       "status": "updated",
-      "updated_at_utc": "2026-12-12T12:41:27Z"
+      "updated_at_utc": "2026-12-19T12:33:48Z"
     },
     "truth-mines/number-field-subexponential-abc": {
       "full_name": "truth-mines/number-field-subexponential-abc",
@@ -18795,13 +18795,13 @@
     },
     "mathdiscoveries/three-vector-rademacher-complexity-bound": {
       "full_name": "mathdiscoveries/three-vector-rademacher-complexity-bound",
-      "head_sha": "3a44816cf6a5bdfdd0c81e51e7203cc4f2749e82",
+      "head_sha": "26c5e3d0bf143fe0b679a85967fa5a26e8e4bb75",
       "bundle": "bundles/mathdiscoveries__three-vector-rademacher-complexity-bound.tar.gz",
-      "bundle_bytes": 24217,
+      "bundle_bytes": 25745,
       "lean_files": 7,
-      "sha256": "516bbb99fc4824d822423a687aef89829900ad3cebb22e1f507b79cdeb4d419c",
+      "sha256": "d0320bbab55db8a1dded791650c7820e9f731d292fcfb82cbb9054a1b6b21871",
       "status": "updated",
-      "updated_at_utc": "2026-12-16T12:35:25Z"
+      "updated_at_utc": "2026-12-19T12:33:48Z"
     },
     "math-optimization-problems/c49a-sunflower-capacity": {
       "full_name": "math-optimization-problems/c49a-sunflower-capacity",
@@ -20645,13 +20645,13 @@
     },
     "mathdiscoveries/additive-carry-kleitman-popcount-three": {
       "full_name": "mathdiscoveries/additive-carry-kleitman-popcount-three",
-      "head_sha": "e7400dc1217484db544fa10adac649ba135e560f",
+      "head_sha": "d933ac648662e284159246ec0011349a2ba9a32e",
       "bundle": "bundles/mathdiscoveries__additive-carry-kleitman-popcount-three.tar.gz",
-      "bundle_bytes": 19629,
+      "bundle_bytes": 19631,
       "lean_files": 7,
-      "sha256": "8243a7b50f4cc3cec83c8793b28d71213c7b9111f635daeb177e99d63e6f20d2",
+      "sha256": "af6168d50bce16dce247fbdaa967dc3150a80617e356865c40302f7051eb8dbe",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T00:42:20Z"
+      "updated_at_utc": "2026-12-19T12:33:48Z"
     },
     "PalomarRegistry/PalomarTemplate": {
       "full_name": "PalomarRegistry/PalomarTemplate",
@@ -21902,6 +21902,116 @@
       "sha256": "7d630814e7ee2625452291c970635fce8b8c4a25017d1c3827b662a3886dfe33",
       "status": "updated",
       "updated_at_utc": "2026-12-19T12:33:47Z"
+    },
+    "recurshawn/hat-guessing-hourglass": {
+      "full_name": "recurshawn/hat-guessing-hourglass",
+      "head_sha": "c851d44490bbcac681e102e3ca9b4018cf9856c9",
+      "bundle": "bundles/recurshawn__hat-guessing-hourglass.tar.gz",
+      "bundle_bytes": 15905,
+      "lean_files": 4,
+      "sha256": "9651dc4b2ae8d908ffe1f09358883a6e0e3fad8a16d2d56fcb16ad041e535442",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T12:33:47Z"
+    },
+    "tunaovul/erdos555-chung-graham-palomar": {
+      "full_name": "tunaovul/erdos555-chung-graham-palomar",
+      "head_sha": "4b50ae2c4baf7ae3638e0576dd339773241e7228",
+      "bundle": "bundles/tunaovul__erdos555-chung-graham-palomar.tar.gz",
+      "bundle_bytes": 20529,
+      "lean_files": 7,
+      "sha256": "ca7e4e8d6207ae51279a261cfa11fa02138d67864b46feace72d4632117c0f73",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T12:33:47Z"
+    },
+    "atp89/polynomial-ode-prediction": {
+      "full_name": "atp89/polynomial-ode-prediction",
+      "head_sha": "6aa8fcf5357c0e64ff12943957cd2744434e7cd0",
+      "bundle": "bundles/atp89__polynomial-ode-prediction.tar.gz",
+      "bundle_bytes": 41847,
+      "lean_files": 2,
+      "sha256": "30dfdf8aaec00708e2e348e0506ea1b4d00fd297c502efc8a5229325e046495f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T12:33:47Z"
+    },
+    "tokengr1nder/Erdos1111": {
+      "full_name": "tokengr1nder/Erdos1111",
+      "head_sha": "819e5ed848cedeb481e2258269cbb997a024abd6",
+      "bundle": "bundles/tokengr1nder__Erdos1111.tar.gz",
+      "bundle_bytes": 25628,
+      "lean_files": 17,
+      "sha256": "06d5fa8886987ae5dec7b40158a3d94212c479f130f0162ab3fe08f5c29f7a77",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T12:33:47Z"
+    },
+    "nyapicom/erdos82-regular-induced": {
+      "full_name": "nyapicom/erdos82-regular-induced",
+      "head_sha": "f7fbaf8ddbe3a4db0b8c6e212a43a5f63adcef87",
+      "bundle": "bundles/nyapicom__erdos82-regular-induced.tar.gz",
+      "bundle_bytes": 35138,
+      "lean_files": 6,
+      "sha256": "f90fc596e6aa3f4931a625cf32223bf87020350afa9519d7473f12b19b025686",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T12:33:47Z"
+    },
+    "mimaowang/knuth-maximum-proposals": {
+      "full_name": "mimaowang/knuth-maximum-proposals",
+      "head_sha": "3756778f27b5d6ea26c6224b1bcd31f0ccfbdd3d",
+      "bundle": "bundles/mimaowang__knuth-maximum-proposals.tar.gz",
+      "bundle_bytes": 60909,
+      "lean_files": 4,
+      "sha256": "b37050565882310da9acb161f923d4ec5da959ae51513e64967b8464276f7c43",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T12:33:48Z"
+    },
+    "Ranbaixin/palomar-a001157": {
+      "full_name": "Ranbaixin/palomar-a001157",
+      "head_sha": "1bda35f96684ec117263312cb8180d0b60cfabf3",
+      "bundle": "bundles/Ranbaixin__palomar-a001157.tar.gz",
+      "bundle_bytes": 64881,
+      "lean_files": 2,
+      "sha256": "7d172989a482eb7234713742d3baa004260539488b0ce85b1c6a6839c3cb772d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T12:33:48Z"
+    },
+    "boweiliu0428/ballistic-annihilation-lean": {
+      "full_name": "boweiliu0428/ballistic-annihilation-lean",
+      "head_sha": "c963069f2836f5cf744f86601e081d57eef922e7",
+      "bundle": "bundles/boweiliu0428__ballistic-annihilation-lean.tar.gz",
+      "bundle_bytes": 88264,
+      "lean_files": 27,
+      "sha256": "04f482d7052e2c9265985109e9611eabaca710102b5a27c7879ab64c282db9e4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T12:33:48Z"
+    },
+    "boweiliu0428/absorbing-ray-rotors-lean": {
+      "full_name": "boweiliu0428/absorbing-ray-rotors-lean",
+      "head_sha": "767673fbe7a52d50222db681804ad482273e1ffc",
+      "bundle": "bundles/boweiliu0428__absorbing-ray-rotors-lean.tar.gz",
+      "bundle_bytes": 85022,
+      "lean_files": 42,
+      "sha256": "c2622a651c515c427db7f6ade22c226e2ff040accbddf446dcf507d11a7fcb9e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T12:33:48Z"
+    },
+    "math-optimization-problems/c1c-barnard-steinerberger-constant": {
+      "full_name": "math-optimization-problems/c1c-barnard-steinerberger-constant",
+      "head_sha": "22a7a324ad9254b48b0596668410f3cfcfecf8f5",
+      "bundle": "bundles/math-optimization-problems__c1c-barnard-steinerberger-constant.tar.gz",
+      "bundle_bytes": 104476,
+      "lean_files": 29,
+      "sha256": "4efc7f7b6db7eae9e9cb8d5bd46bccfab1cdae21d04fad473225117137547d77",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T12:33:48Z"
+    },
+    "mathdiscoveries/calibrated-pvg-refinement-paradox": {
+      "full_name": "mathdiscoveries/calibrated-pvg-refinement-paradox",
+      "head_sha": "dd4eaa44376cb8572a0a2c50d8bb78d9093330f4",
+      "bundle": "bundles/mathdiscoveries__calibrated-pvg-refinement-paradox.tar.gz",
+      "bundle_bytes": 66422,
+      "lean_files": 10,
+      "sha256": "5ff5455ef0ff6162c857346040811cea159b6fc12e3e8d42c45ae0a969650588",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T12:33:48Z"
     }
   }
 }
