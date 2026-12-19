@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-19T06:36:37Z",
+  "updated_at_utc": "2026-12-19T06:36:42Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -7856,13 +7856,13 @@
     },
     "lanyonai/BurgersEquation": {
       "full_name": "lanyonai/BurgersEquation",
-      "head_sha": "dd9b081228ea598daa1a097726a84246f94c075d",
+      "head_sha": "29e92197581c02b27ba64d822cf69cf1be8d0062",
       "bundle": "bundles/lanyonai__BurgersEquation.tar.gz",
-      "bundle_bytes": 51605,
+      "bundle_bytes": 75517,
       "lean_files": 21,
-      "sha256": "742b0e2b583254328e683df7cd72d1661c0f9c115fcfa13894265c97bf114140",
+      "sha256": "ad6ad000de3f01bbfe7f891fd06286e2db3a0c58fc9e63b94b8f6a71212591ae",
       "status": "updated",
-      "updated_at_utc": "2026-12-10T06:49:20Z"
+      "updated_at_utc": "2026-12-19T06:36:35Z"
     },
     "wwylele/PentagonalNumberTheorem": {
       "full_name": "wwylele/PentagonalNumberTheorem",
@@ -8006,13 +8006,13 @@
     },
     "lanyonai/CompressibleEuler": {
       "full_name": "lanyonai/CompressibleEuler",
-      "head_sha": "a736aa5f8b17efd225c4692404e2442361d06729",
+      "head_sha": "baea23e8c0e076bf40f709b1842ee8a7b9819177",
       "bundle": "bundles/lanyonai__CompressibleEuler.tar.gz",
-      "bundle_bytes": 33389,
-      "lean_files": 6,
-      "sha256": "3ea495ec4f0b6a9718b05ede7e169bbcdbd56015a137c9c4301f3744bfd3b6be",
+      "bundle_bytes": 103548,
+      "lean_files": 14,
+      "sha256": "e5de184b6fe23878e176123d22420ea1f76fe7945c103ce69c274a991cf4ecae",
       "status": "updated",
-      "updated_at_utc": "2026-12-10T06:49:22Z"
+      "updated_at_utc": "2026-12-19T06:36:35Z"
     },
     "ImperialCollegeLondon/real-number-game": {
       "full_name": "ImperialCollegeLondon/real-number-game",
@@ -8026,13 +8026,13 @@
     },
     "lanyonai/AdvectionDiffusion": {
       "full_name": "lanyonai/AdvectionDiffusion",
-      "head_sha": "71d2724e9d5bee03913a5a0fd151255f0478feed",
+      "head_sha": "2937d566129f45999b9faeec6b37675be81cab19",
       "bundle": "bundles/lanyonai__AdvectionDiffusion.tar.gz",
-      "bundle_bytes": 49921,
+      "bundle_bytes": 76393,
       "lean_files": 21,
-      "sha256": "b182d693ed718d41245396367f7c6ff8e643fcabc1f1ced337d65ecae611a3af",
+      "sha256": "3f1e667842a42ee58de3711707b60da08a60fb37b19f6bee865fe05fd162d9ae",
       "status": "updated",
-      "updated_at_utc": "2026-12-10T06:49:22Z"
+      "updated_at_utc": "2026-12-19T06:36:35Z"
     },
     "YaelDillies/gibbs-measure": {
       "full_name": "YaelDillies/gibbs-measure",
@@ -14245,13 +14245,13 @@
     },
     "jtraverso/delcourt-postle-small-graphs": {
       "full_name": "jtraverso/delcourt-postle-small-graphs",
-      "head_sha": "e99a456c4dac27c7d34dbfb56347a5a0f2814550",
+      "head_sha": "1c41b717d646c9c00c507244feb7914147dc1e4b",
       "bundle": "bundles/jtraverso__delcourt-postle-small-graphs.tar.gz",
-      "bundle_bytes": 60877,
-      "lean_files": 19,
-      "sha256": "7783b4f5c6e4deb6d70b3ea13bbfeff3029a7bc36acbfe0736e45637a2d7244a",
+      "bundle_bytes": 186592,
+      "lean_files": 53,
+      "sha256": "6c17273b8e6475cb25010ce1a2b29f843d508ce16beabb6c9867def41f7096c1",
       "status": "updated",
-      "updated_at_utc": "2026-12-11T06:48:43Z"
+      "updated_at_utc": "2026-12-19T06:36:35Z"
     },
     "skyho0526/sweeping-polynomial": {
       "full_name": "skyho0526/sweeping-polynomial",
@@ -17695,13 +17695,13 @@
     },
     "timbrigham/lean-mind-map": {
       "full_name": "timbrigham/lean-mind-map",
-      "head_sha": "0bf90a1268320e6f92530d755e62e26bf76584d9",
+      "head_sha": "d07a05135ae55e7e58db11b5a42f4e0a262d9c0f",
       "bundle": "bundles/timbrigham__lean-mind-map.tar.gz",
-      "bundle_bytes": 81160,
-      "lean_files": 37,
-      "sha256": "a432f1a2d62071aa01d6d7d1a322c2eb556d647f901fc7d68119c4d7cbb5471f",
+      "bundle_bytes": 84134,
+      "lean_files": 38,
+      "sha256": "7abe8ac7b587884e2543a9ef530a7aad2ba83ab6fefc5535f2df680b6aa0bee3",
       "status": "updated",
-      "updated_at_utc": "2026-12-18T06:40:44Z"
+      "updated_at_utc": "2026-12-19T06:36:35Z"
     },
     "mathdiscoveries/curling-number-conjecture-partial": {
       "full_name": "mathdiscoveries/curling-number-conjecture-partial",
@@ -21332,6 +21332,106 @@
       "sha256": "da4522d622cee3640978c1d8be5f6d38558417faaeca3202d37a7e05287c8c38",
       "status": "updated",
       "updated_at_utc": "2026-12-19T06:36:34Z"
+    },
+    "tonerio/lillo_rosas_tree_schur_escape": {
+      "full_name": "tonerio/lillo_rosas_tree_schur_escape",
+      "head_sha": "173e14ac2d7179077814a9979c25dfaec264688d",
+      "bundle": "bundles/tonerio__lillo_rosas_tree_schur_escape.tar.gz",
+      "bundle_bytes": 181449,
+      "lean_files": 97,
+      "sha256": "e5cf0384322ad18422df50ab40231bdc921b141f08bc4bfb5e22226d02f9d244",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T06:36:34Z"
+    },
+    "jasonjche/sidon-292": {
+      "full_name": "jasonjche/sidon-292",
+      "head_sha": "a635e427853706fe69aaf1112dc947fa6ef750bd",
+      "bundle": "bundles/jasonjche__sidon-292.tar.gz",
+      "bundle_bytes": 13055,
+      "lean_files": 6,
+      "sha256": "0458b044665eefe766ae4f7087f671ca2065e2fd2d35675105ba142ac44a5dc5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T06:36:34Z"
+    },
+    "atp89/batched-continuous-measurements": {
+      "full_name": "atp89/batched-continuous-measurements",
+      "head_sha": "cf8b45f383e5926295b4d854294af39015582659",
+      "bundle": "bundles/atp89__batched-continuous-measurements.tar.gz",
+      "bundle_bytes": 46006,
+      "lean_files": 5,
+      "sha256": "86167f30962f08e63c6b0f2c70e2356461d118b433f1335790f1ab7eb611bc10",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T06:36:34Z"
+    },
+    "archernikov/compact-lascar": {
+      "full_name": "archernikov/compact-lascar",
+      "head_sha": "7bc83ebeee6f19d40270a6201569389cb5c5257f",
+      "bundle": "bundles/archernikov__compact-lascar.tar.gz",
+      "bundle_bytes": 213448,
+      "lean_files": 192,
+      "sha256": "a08ae85611fbccf7e0b1f083601bb873d2c23ad54a12ceb23376b80d8fc35ae6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T06:36:34Z"
+    },
+    "0thernes/erdos142-nilpotent-slice-rank-eg": {
+      "full_name": "0thernes/erdos142-nilpotent-slice-rank-eg",
+      "head_sha": "26f18aa7ae23cd5576eda9f2f85a84908d1af149",
+      "bundle": "bundles/0thernes__erdos142-nilpotent-slice-rank-eg.tar.gz",
+      "bundle_bytes": 85694,
+      "lean_files": 12,
+      "sha256": "5650b3685503e16d8e25079fcc5b90030e9a93259f039f68e7af7f9d70f0559d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T06:36:34Z"
+    },
+    "yxchen-leo/skew-hilbert-norm": {
+      "full_name": "yxchen-leo/skew-hilbert-norm",
+      "head_sha": "1e8a7a09cad5345208d53c32c1445bf343a8c9e0",
+      "bundle": "bundles/yxchen-leo__skew-hilbert-norm.tar.gz",
+      "bundle_bytes": 35660,
+      "lean_files": 12,
+      "sha256": "045e2022f66a8c2bbd8c80d2ec7c1b45aa493acf1e4b2005632a3f85367e800e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T06:36:34Z"
+    },
+    "yxchen-leo/dyadic-series": {
+      "full_name": "yxchen-leo/dyadic-series",
+      "head_sha": "66a36299f2716264b0674692c662bb1a5678a25e",
+      "bundle": "bundles/yxchen-leo__dyadic-series.tar.gz",
+      "bundle_bytes": 34623,
+      "lean_files": 8,
+      "sha256": "678db20ef4fefca9b60df3a26211a225307678187914a5ecc4e0e6e8a18a3ba0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T06:36:35Z"
+    },
+    "VjekoKovac/lean-hyperbolic-corners": {
+      "full_name": "VjekoKovac/lean-hyperbolic-corners",
+      "head_sha": "ea0a2cd13f58be9cdd6f05013bbf0b1dc35bcb50",
+      "bundle": "bundles/VjekoKovac__lean-hyperbolic-corners.tar.gz",
+      "bundle_bytes": 154390,
+      "lean_files": 67,
+      "sha256": "66346d9375737540b21ab1cbccd0e828ce7640c7d58179e9eef6b13695ab43ea",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T06:36:35Z"
+    },
+    "yxchen-leo/circulant-entropy": {
+      "full_name": "yxchen-leo/circulant-entropy",
+      "head_sha": "c762f048f479e91134253b90fc351f8006aa8cb1",
+      "bundle": "bundles/yxchen-leo__circulant-entropy.tar.gz",
+      "bundle_bytes": 78700,
+      "lean_files": 18,
+      "sha256": "296565b78570f44e03e8f70ac5e4c0319b30a8a7d46d1c89897147d100f71cdf",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T06:36:35Z"
+    },
+    "atp89/lyapunov-degree": {
+      "full_name": "atp89/lyapunov-degree",
+      "head_sha": "144481fcff4495e585942b6d48d0b2f9cadd066c",
+      "bundle": "bundles/atp89__lyapunov-degree.tar.gz",
+      "bundle_bytes": 9275,
+      "lean_files": 2,
+      "sha256": "58fcdad8b71277e04c7249096287d2976727e310c46e263d71fecaaba3ce6719",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T06:36:35Z"
     }
   }
 }
