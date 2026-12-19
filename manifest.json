@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-19T18:34:33Z",
+  "updated_at_utc": "2026-12-19T18:34:38Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -3397,13 +3397,13 @@
     },
     "leanprover/verso-slides": {
       "full_name": "leanprover/verso-slides",
-      "head_sha": "5465542fe2ad6454d98fd2598380cd9fef1a8755",
+      "head_sha": "218c01691939c35d094b48d82a6f5026a31eebe9",
       "bundle": "bundles/leanprover__verso-slides.tar.gz",
-      "bundle_bytes": 99161,
+      "bundle_bytes": 99163,
       "lean_files": 47,
-      "sha256": "ae4d3162462ebc80d5b83f7c9934d158c18fd17d9ddaf8f03d2b769461b10cd3",
+      "sha256": "eb4fe3a1c3138ec8159dafcd3f16c724bbe6c2476c11eca363ca6f0ccee131b1",
       "status": "updated",
-      "updated_at_utc": "2026-12-17T18:34:45Z"
+      "updated_at_utc": "2026-12-19T18:34:24Z"
     },
     "NyxFoundation/nyxis": {
       "full_name": "NyxFoundation/nyxis",
@@ -3437,13 +3437,13 @@
     },
     "leanprover/leansqlite": {
       "full_name": "leanprover/leansqlite",
-      "head_sha": "b1d1da55e17568aad6025dfd7dec13e30d975675",
+      "head_sha": "c492dde5ad4e572c638b8c752d7413d9c73253c1",
       "bundle": "bundles/leanprover__leansqlite.tar.gz",
-      "bundle_bytes": 51942,
+      "bundle_bytes": 51941,
       "lean_files": 20,
-      "sha256": "b0fc86a895f1e83434d0c7f5030f173190dd4bf648115b4c9a5ec35bc729322b",
+      "sha256": "be82a72cb866e69d96465e839edb74ae46fb0d25b958234decbff0fa31bdb93d",
       "status": "updated",
-      "updated_at_utc": "2026-12-17T18:34:46Z"
+      "updated_at_utc": "2026-12-19T18:34:24Z"
     },
     "leanprover-community/mathport": {
       "full_name": "leanprover-community/mathport",
@@ -5847,13 +5847,13 @@
     },
     "m4lvin/lean4-pdl": {
       "full_name": "m4lvin/lean4-pdl",
-      "head_sha": "77fa7c0f9f888decf0b9177645c167d9b87e9701",
+      "head_sha": "73127a412c7bddc85e2320af522474db9c0cfbc8",
       "bundle": "bundles/m4lvin__lean4-pdl.tar.gz",
-      "bundle_bytes": 383234,
+      "bundle_bytes": 383246,
       "lean_files": 88,
-      "sha256": "938f7c5c1981a267d03d8c656a8351f4ca5e5c63ac3e622774153b4e036ad267",
+      "sha256": "44e20179549f2703743d8c14db83c0dbe31cee31df2144788f14a9c37956bf03",
       "status": "updated",
-      "updated_at_utc": "2026-12-09T18:36:54Z"
+      "updated_at_utc": "2026-12-19T18:34:24Z"
     },
     "JamesGallicchio/LeanColls": {
       "full_name": "JamesGallicchio/LeanColls",
@@ -11865,13 +11865,13 @@
     },
     "google/lean-virtio": {
       "full_name": "google/lean-virtio",
-      "head_sha": "8fdd4f032a61c39f4c3c96bf8f6560c6160af4b8",
+      "head_sha": "b1c31c6381adeed995cfbfa0c27ab0b8f00b06fc",
       "bundle": "bundles/google__lean-virtio.tar.gz",
-      "bundle_bytes": 859568,
+      "bundle_bytes": 860195,
       "lean_files": 104,
-      "sha256": "6e1ee59e95d9665fd510851a82655e087f933c0432ac300a8d32852adf422796",
+      "sha256": "897a16c0a98d58c173689f01e68a3b2712157f8c9abe4578aba77d3fea01605d",
       "status": "updated",
-      "updated_at_utc": "2026-12-12T06:46:04Z"
+      "updated_at_utc": "2026-12-19T18:34:23Z"
     },
     "lamm-mit/Principia": {
       "full_name": "lamm-mit/Principia",
@@ -15825,13 +15825,13 @@
     },
     "dsanchezp18/leyes-ecuador-lean": {
       "full_name": "dsanchezp18/leyes-ecuador-lean",
-      "head_sha": "e8aac37c19f7a1514bf89318331b24c7669e1762",
+      "head_sha": "232f7721953b0946b372c8ce50a3da6f4dfea0da",
       "bundle": "bundles/dsanchezp18__leyes-ecuador-lean.tar.gz",
-      "bundle_bytes": 625398,
-      "lean_files": 203,
-      "sha256": "eb29ca948cf3a4883df426172635e6931726dc0baa3cb9fdb05afbc068d8975e",
+      "bundle_bytes": 665517,
+      "lean_files": 214,
+      "sha256": "fb46e7c52f05dca9708944b9e48489871595bf2af583732ffc85a5c959980e3c",
       "status": "updated",
-      "updated_at_utc": "2026-12-14T18:40:50Z"
+      "updated_at_utc": "2026-12-19T18:34:25Z"
     },
     "intgrah/metalean": {
       "full_name": "intgrah/metalean",
@@ -17085,13 +17085,13 @@
     },
     "netrondev/leancad": {
       "full_name": "netrondev/leancad",
-      "head_sha": "b4b773f920bdbb10eaf5c23a1d0b4df3f5230248",
+      "head_sha": "3c0eb98183535f92e6cff3ca70c579f930d7f39e",
       "bundle": "bundles/netrondev__leancad.tar.gz",
-      "bundle_bytes": 886444,
+      "bundle_bytes": 888814,
       "lean_files": 640,
-      "sha256": "e4301b098cd9f5599639272d0c07c585b1973467f2e8e482061377925de614ef",
+      "sha256": "44e9fca67da7d65c46fba58709bc90520da412e62ac24a698ce6d7dd81387cba",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T06:36:40Z"
+      "updated_at_utc": "2026-12-19T18:34:25Z"
     },
     "twinheterodox/diophantine-approximation": {
       "full_name": "twinheterodox/diophantine-approximation",
@@ -17725,13 +17725,13 @@
     },
     "djsaunde/tilecert": {
       "full_name": "djsaunde/tilecert",
-      "head_sha": "90ad3ea6542183ead354ebb9e22d880b2222a061",
+      "head_sha": "2a4c7129d637a542da0b69e890d1fdaeab5c30d9",
       "bundle": "bundles/djsaunde__tilecert.tar.gz",
-      "bundle_bytes": 515546,
-      "lean_files": 58,
-      "sha256": "8bbe6729435d5062ffe0a1297624e7ee16579ce89a47ff1b7b946d841d0839bf",
+      "bundle_bytes": 521753,
+      "lean_files": 68,
+      "sha256": "a7eca98ee514c1c25821d9f7fb4bca804c019a70742c65a2e0397a53bec8155e",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T12:33:54Z"
+      "updated_at_utc": "2026-12-19T18:34:25Z"
     },
     "OurGoldbachProofs/char2-twin-primes-goldbach": {
       "full_name": "OurGoldbachProofs/char2-twin-primes-goldbach",
@@ -17975,13 +17975,13 @@
     },
     "Th0rgal/lean-ui": {
       "full_name": "Th0rgal/lean-ui",
-      "head_sha": "41a11eb8546a02a1927a494a317f23b23d3c9e6a",
+      "head_sha": "bb402c2c9727a4c001d173e733ff27ba1390e166",
       "bundle": "bundles/Th0rgal__lean-ui.tar.gz",
-      "bundle_bytes": 522104,
-      "lean_files": 87,
-      "sha256": "38b74ef10e7d5471fff5c10d576bf8d7971714782a2ca3f8b56f3126f7ce240e",
+      "bundle_bytes": 528708,
+      "lean_files": 91,
+      "sha256": "d910a0c84c7b9b45788bcf865da0c0a1a6bfaf3922f01293b66745ca161ada09",
       "status": "updated",
-      "updated_at_utc": "2026-12-17T18:34:45Z"
+      "updated_at_utc": "2026-12-19T18:34:23Z"
     },
     "ianchan16384-ship-it/PalomarLeanKrzyz": {
       "full_name": "ianchan16384-ship-it/PalomarLeanKrzyz",
@@ -21575,13 +21575,13 @@
     },
     "jfairfaxball-348/snake-in-a-box": {
       "full_name": "jfairfaxball-348/snake-in-a-box",
-      "head_sha": "c82539f1b4ab08151f05191d321646c2e4a8e94e",
+      "head_sha": "9401c6066c2c377671087c42445b204e98b1bf68",
       "bundle": "bundles/jfairfaxball-348__snake-in-a-box.tar.gz",
-      "bundle_bytes": 136760,
+      "bundle_bytes": 138162,
       "lean_files": 21,
-      "sha256": "7c96b6b8433522e46dd3ff63d2c6b9aeb9050355fb8c37f94072cdeeee06416f",
+      "sha256": "1395812b8f2f1bb4671830692e35b519f5bc7fe6081de3b3661577459c9a4983",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T06:36:38Z"
+      "updated_at_utc": "2026-12-19T18:34:24Z"
     },
     "twinheterodox/factorial-series": {
       "full_name": "twinheterodox/factorial-series",
@@ -22305,13 +22305,13 @@
     },
     "s-sergenton-boop/Theorie": {
       "full_name": "s-sergenton-boop/Theorie",
-      "head_sha": "b7b3a68afd4c008b371e2a5bcaf458c1f3346b2f",
+      "head_sha": "fddf3e39d3bca0abc8fc480643f7331a182e0d0b",
       "bundle": "bundles/s-sergenton-boop__Theorie.tar.gz",
-      "bundle_bytes": 412061,
-      "lean_files": 328,
-      "sha256": "91e489efb89c996afd1b9c12cb601618e394c041d329b99be94ed51542bc3bf4",
+      "bundle_bytes": 471906,
+      "lean_files": 382,
+      "sha256": "5ba8c99d6f5de2d55ddc11370ad43179265c8db246eae95d6ee0b1d475f54490",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T12:33:53Z"
+      "updated_at_utc": "2026-12-19T18:34:23Z"
     },
     "kejace/fkn-5d-linearizability": {
       "full_name": "kejace/fkn-5d-linearizability",
@@ -23062,6 +23062,56 @@
       "sha256": "2525ebd4a43537dab64ec4a8e12d58ea453e5c2fe81636f965d110df209880f6",
       "status": "updated",
       "updated_at_utc": "2026-12-19T18:34:22Z"
+    },
+    "volodimier/triplet-sombor-proof": {
+      "full_name": "volodimier/triplet-sombor-proof",
+      "head_sha": "120c26b85d657e50123076fcd0fa8c35c1b672f6",
+      "bundle": "bundles/volodimier__triplet-sombor-proof.tar.gz",
+      "bundle_bytes": 63164,
+      "lean_files": 32,
+      "sha256": "b1444570a59f97c278b18d92e64ccb6d3a3167422311eb76834d289cddd92063",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T18:34:22Z"
+    },
+    "smoralesduarte/kalai-d5-short": {
+      "full_name": "smoralesduarte/kalai-d5-short",
+      "head_sha": "eaa11ff849089bfc8b84a96e41ccc9ba9bd69911",
+      "bundle": "bundles/smoralesduarte__kalai-d5-short.tar.gz",
+      "bundle_bytes": 1392739,
+      "lean_files": 436,
+      "sha256": "492c4871d03fdea9191fde421af56e1890d0b09772666db38ef05b702c2628e5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T18:34:22Z"
+    },
+    "TheMathTurtle/factorial-separation": {
+      "full_name": "TheMathTurtle/factorial-separation",
+      "head_sha": "3e74c47896697703b45a59450eec0c47f79096b6",
+      "bundle": "bundles/TheMathTurtle__factorial-separation.tar.gz",
+      "bundle_bytes": 1768785,
+      "lean_files": 929,
+      "sha256": "6e1f179dbae11a963f4c62c7c79d1b46217b62ea620328c36af6e0c34bd7a20f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T18:34:23Z"
+    },
+    "hoonseokyoon/prime-coverings": {
+      "full_name": "hoonseokyoon/prime-coverings",
+      "head_sha": "169633a04d66f84de6bec4fbcf1285be6b6850ad",
+      "bundle": "bundles/hoonseokyoon__prime-coverings.tar.gz",
+      "bundle_bytes": 2178981,
+      "lean_files": 903,
+      "sha256": "b857e1d6f0e58e3d99a380cfc7e2d82790a707d75cb1d277de34bee6c078571e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T18:34:24Z"
+    },
+    "MColbrook/ricci-collapse-distortion-lean": {
+      "full_name": "MColbrook/ricci-collapse-distortion-lean",
+      "head_sha": "4889887336d371502475fdad19b5b165474ecd5a",
+      "bundle": "bundles/MColbrook__ricci-collapse-distortion-lean.tar.gz",
+      "bundle_bytes": 2025505,
+      "lean_files": 1297,
+      "sha256": "3c443845f8d5b593ff24a804e907ec1452d43588a777775fbfcce6d76e39de04",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T18:34:25Z"
     }
   }
 }
