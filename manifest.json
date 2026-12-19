@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-19T12:34:01Z",
+  "updated_at_utc": "2026-12-19T12:34:05Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -1277,13 +1277,13 @@
     },
     "leanprover-community/import-graph": {
       "full_name": "leanprover-community/import-graph",
-      "head_sha": "5367cb7fd6fc27cccab7924403700b02f1b04304",
+      "head_sha": "f056aa77bfb9d33973444dc50bde42e58afbdc39",
       "bundle": "bundles/leanprover-community__import-graph.tar.gz",
       "bundle_bytes": 120879,
       "lean_files": 117,
-      "sha256": "c2ee3dcf9c5b662946274aa59afc866e538115f7982b0cd78d95d6a6a5297fa6",
+      "sha256": "18d117cc2dabda267c897e2c511ac99af0e3abad009e7fa3ad52681e2f8b5a25",
       "status": "updated",
-      "updated_at_utc": "2026-12-17T12:35:22Z"
+      "updated_at_utc": "2026-12-19T12:33:50Z"
     },
     "Verilean/xeus-lean": {
       "full_name": "Verilean/xeus-lean",
@@ -8996,13 +8996,13 @@
     },
     "YaelDillies/toric": {
       "full_name": "YaelDillies/toric",
-      "head_sha": "816ef1d782e112c571fedc96812435a92f2bf77d",
+      "head_sha": "51130c693ef6772a89e7c4311e2edaa40ef68699",
       "bundle": "bundles/YaelDillies__toric.tar.gz",
-      "bundle_bytes": 27086,
+      "bundle_bytes": 26958,
       "lean_files": 19,
-      "sha256": "b024ac5010c4d7ba772b42d46dbb9aa458525f2f6dfe7181a403b0d47839b968",
+      "sha256": "98efadcfb57200e4c4faf5dda851579994a9722960da1413de7ec81b3dd4b1dd",
       "status": "updated",
-      "updated_at_utc": "2026-12-18T18:34:25Z"
+      "updated_at_utc": "2026-12-19T12:33:51Z"
     },
     "GasStationManager/ArtificialAlgorithms": {
       "full_name": "GasStationManager/ArtificialAlgorithms",
@@ -12995,13 +12995,13 @@
     },
     "mathdiscoveries/lovasz-vt-hamiltonian": {
       "full_name": "mathdiscoveries/lovasz-vt-hamiltonian",
-      "head_sha": "e4a64d851daf62166ff8f4439b777d6936e34319",
+      "head_sha": "ba3978796e0ce9302fbeb8dcdae02b619125a84b",
       "bundle": "bundles/mathdiscoveries__lovasz-vt-hamiltonian.tar.gz",
-      "bundle_bytes": 214922,
+      "bundle_bytes": 221044,
       "lean_files": 13,
-      "sha256": "67d34995f686cf8cd15f891468f37412284dda0ee50a2e00864dff8bfb570df5",
+      "sha256": "a2c6a774b5d61a3bb98a1cb406503b27a0c09523ca44177ee6242ed9264df61a",
       "status": "updated",
-      "updated_at_utc": "2026-12-12T06:45:58Z"
+      "updated_at_utc": "2026-12-19T12:33:50Z"
     },
     "jtraverso/mattheus-verstraete-r4t": {
       "full_name": "jtraverso/mattheus-verstraete-r4t",
@@ -13065,13 +13065,13 @@
     },
     "mathdiscoveries/lychrel-base10-4run": {
       "full_name": "mathdiscoveries/lychrel-base10-4run",
-      "head_sha": "35287270071e9171a190c053c4e6d3d4ea795059",
+      "head_sha": "2c75e9cc3439e155c1f110cd4f7986d4d3295b73",
       "bundle": "bundles/mathdiscoveries__lychrel-base10-4run.tar.gz",
-      "bundle_bytes": 154906,
+      "bundle_bytes": 155248,
       "lean_files": 11,
-      "sha256": "4257366b9fbe60f7c836f19cf65b7ac491e313a2e2daa56214c3f2e07ad9dc4d",
+      "sha256": "a3b79c3adf617aa6becbaffda3b59bc4a72f7226db4a559ff900c3490984466c",
       "status": "updated",
-      "updated_at_utc": "2026-12-11T00:55:41Z"
+      "updated_at_utc": "2026-12-19T12:33:50Z"
     },
     "gaearon/gonshor-birthday": {
       "full_name": "gaearon/gonshor-birthday",
@@ -13085,13 +13085,13 @@
     },
     "mathdiscoveries/carmichael-totient": {
       "full_name": "mathdiscoveries/carmichael-totient",
-      "head_sha": "9159d56a1a6c0ef82ecb47a29864184173100ff4",
+      "head_sha": "16b7548f3983b3007205b475c5f6f6d927d0f12f",
       "bundle": "bundles/mathdiscoveries__carmichael-totient.tar.gz",
-      "bundle_bytes": 375547,
+      "bundle_bytes": 375937,
       "lean_files": 83,
-      "sha256": "be4aef710b6b744c01fca29218776965c035a104d01940387c8dd2c165af2f6c",
+      "sha256": "a7063ed87af4d02810312483cc4654c91b08dc35e8ef35c6fb5ee378e23f5faa",
       "status": "updated",
-      "updated_at_utc": "2026-12-12T18:39:00Z"
+      "updated_at_utc": "2026-12-19T12:33:51Z"
     },
     "kbtit25/fuglede-zp2q2r-lean": {
       "full_name": "kbtit25/fuglede-zp2q2r-lean",
@@ -13155,13 +13155,13 @@
     },
     "mathdiscoveries/tuza-triangle-cover": {
       "full_name": "mathdiscoveries/tuza-triangle-cover",
-      "head_sha": "99d6d074efc267612ba2e5c6ee0a6e06fd4aeb81",
+      "head_sha": "1ca143dc8a536a5cddba3368fdca3d0114490802",
       "bundle": "bundles/mathdiscoveries__tuza-triangle-cover.tar.gz",
-      "bundle_bytes": 181650,
+      "bundle_bytes": 181675,
       "lean_files": 39,
-      "sha256": "8b736105f8f6456d656be386e461f9234ee4d0bc0c0424686417cdef81e2c8af",
+      "sha256": "091c0fb7cac12a1a75326dfd1f921d25ee31524258aab76b3eb9397a13ff5959",
       "status": "updated",
-      "updated_at_utc": "2026-12-12T12:41:27Z"
+      "updated_at_utc": "2026-12-19T12:33:51Z"
     },
     "vltanh/lean4-cube-regions": {
       "full_name": "vltanh/lean4-cube-regions",
@@ -15055,13 +15055,13 @@
     },
     "mathdiscoveries/optimal-frustration-free-gap-thresholds": {
       "full_name": "mathdiscoveries/optimal-frustration-free-gap-thresholds",
-      "head_sha": "9f57b000bebbcda8adb14eb543a3a650cd6d61ae",
+      "head_sha": "25cec985a92925f89d27eee8afe28bd2b5d0f8a7",
       "bundle": "bundles/mathdiscoveries__optimal-frustration-free-gap-thresholds.tar.gz",
-      "bundle_bytes": 94515,
+      "bundle_bytes": 94616,
       "lean_files": 11,
-      "sha256": "870b7a30ee75a8b27a14111ab9aaf8c2248794fc4f06c07e09a05804ce973f5a",
+      "sha256": "89e9508bc7331e9348bbeedd8a0cfe111a9f8f1137c38b0d6290910d196430df",
       "status": "updated",
-      "updated_at_utc": "2026-12-12T06:45:58Z"
+      "updated_at_utc": "2026-12-19T12:33:50Z"
     },
     "bjoernkjoshanssen/martin": {
       "full_name": "bjoernkjoshanssen/martin",
@@ -16335,13 +16335,13 @@
     },
     "mathdiscoveries/ouroboros-natural-density": {
       "full_name": "mathdiscoveries/ouroboros-natural-density",
-      "head_sha": "9cef7524c009b0e6616a17e63283f5bac7f7f3ff",
+      "head_sha": "3515bdfd73426898f93ab67a0444f0e80517d3ca",
       "bundle": "bundles/mathdiscoveries__ouroboros-natural-density.tar.gz",
-      "bundle_bytes": 445456,
+      "bundle_bytes": 445458,
       "lean_files": 42,
-      "sha256": "d851764d7eeffc0bf6cc1cb025a640e56997394909e699eb8e1ae7f8cc0f5f79",
+      "sha256": "62fd3421f722baf1ea2757498f6d0e8ec7b0773dd91f334003f5b4c71c0057de",
       "status": "updated",
-      "updated_at_utc": "2026-12-13T12:41:48Z"
+      "updated_at_utc": "2026-12-19T12:33:50Z"
     },
     "odewit8/disorderLP": {
       "full_name": "odewit8/disorderLP",
@@ -16445,13 +16445,13 @@
     },
     "physlib-community/PhyslibFrontier_mirror": {
       "full_name": "physlib-community/PhyslibFrontier_mirror",
-      "head_sha": "2c26de7a2599dc6996a071c9235aa8363b0120a9",
+      "head_sha": "796c4375e6a6174280b0359817236a51ef8778f3",
       "bundle": "bundles/physlib-community__PhyslibFrontier_mirror.tar.gz",
-      "bundle_bytes": 124456,
-      "lean_files": 77,
-      "sha256": "c5c5d52c94bad26d6f27dbf041467b0bac269409efc0c15351bf44128ea17aa5",
+      "bundle_bytes": 126106,
+      "lean_files": 78,
+      "sha256": "03cb1a589fab8cb433143a69398bd38755f13c4583ee9637102026fe58359d23",
       "status": "updated",
-      "updated_at_utc": "2026-12-18T18:34:24Z"
+      "updated_at_utc": "2026-12-19T12:33:51Z"
     },
     "8xp4jtb47i5h/cube-dismantling-lean": {
       "full_name": "8xp4jtb47i5h/cube-dismantling-lean",
@@ -16835,13 +16835,13 @@
     },
     "mathdiscoveries/lehmer-mahler-measure": {
       "full_name": "mathdiscoveries/lehmer-mahler-measure",
-      "head_sha": "32079a83a2dd4334386e26250c0bac9cdd740622",
+      "head_sha": "5d563c0c7c0576426eb692e4be78ee66bd6cfff1",
       "bundle": "bundles/mathdiscoveries__lehmer-mahler-measure.tar.gz",
-      "bundle_bytes": 119452,
-      "lean_files": 10,
-      "sha256": "2db50c78cb2cf57953c7de1e9b9de5b8b7bdf1989255fbccecc3dac81dca6f88",
+      "bundle_bytes": 135356,
+      "lean_files": 12,
+      "sha256": "2bd291ef0dff2f538c619a17cf1b5120d9416508772628d32bee9da1895de888",
       "status": "updated",
-      "updated_at_utc": "2026-12-14T07:01:23Z"
+      "updated_at_utc": "2026-12-19T12:33:51Z"
     },
     "jjtripodo-lgtm/erdos-708-unrestricted": {
       "full_name": "jjtripodo-lgtm/erdos-708-unrestricted",
@@ -22152,6 +22152,56 @@
       "sha256": "fceb5171a5d79ce30c9eb9eac3648d712192b36603693927bb06038a12d714ea",
       "status": "updated",
       "updated_at_utc": "2026-12-19T12:33:50Z"
+    },
+    "NeillClift/knuth-stolarsky": {
+      "full_name": "NeillClift/knuth-stolarsky",
+      "head_sha": "96698ca37fde50361f8b6a0d3d070ed56fcccb8e",
+      "bundle": "bundles/NeillClift__knuth-stolarsky.tar.gz",
+      "bundle_bytes": 275000,
+      "lean_files": 116,
+      "sha256": "39602622e978e14225f94220511eddb281b4ced74fed3cb7fc79317e29075a0c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T12:33:51Z"
+    },
+    "Verified-Superintelligence/math": {
+      "full_name": "Verified-Superintelligence/math",
+      "head_sha": "06298bb1cef7bfac114b0f5375fe79f5bdc865af",
+      "bundle": "bundles/Verified-Superintelligence__math.tar.gz",
+      "bundle_bytes": 10784,
+      "lean_files": 5,
+      "sha256": "7e52d4d405a9d674dd3b4d016df34e1c70c1215eb8769b6f53cf9ee88db1358e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T12:33:51Z"
+    },
+    "methuku-git-hub/list-efl-lean": {
+      "full_name": "methuku-git-hub/list-efl-lean",
+      "head_sha": "b14be5d12ecd3ae13dfa59ad005748d08dfce0f1",
+      "bundle": "bundles/methuku-git-hub__list-efl-lean.tar.gz",
+      "bundle_bytes": 792395,
+      "lean_files": 83,
+      "sha256": "6d4686d2920c6a4f27ee79b50dab131d8f51144d698ec2c01cae029c88500940",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T12:33:51Z"
+    },
+    "leanprover/lp": {
+      "full_name": "leanprover/lp",
+      "head_sha": "85eb9df5a37ac6d8e5f9c4ff92cdf65da3fc550e",
+      "bundle": "bundles/leanprover__lp.tar.gz",
+      "bundle_bytes": 246180,
+      "lean_files": 95,
+      "sha256": "9ce5b451d3e2673d79f71c49bbd2c07290b193bab65ec6f9e6739e7399b4ab27",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T12:33:51Z"
+    },
+    "shaikidris/fermat-prime-rank-palomar": {
+      "full_name": "shaikidris/fermat-prime-rank-palomar",
+      "head_sha": "309e39b02c248629e15fc33502d3fc6621530016",
+      "bundle": "bundles/shaikidris__fermat-prime-rank-palomar.tar.gz",
+      "bundle_bytes": 61115,
+      "lean_files": 11,
+      "sha256": "9c70c5c2f3a69e3f46c1e0533933583732f363d390cbc63e04ebc115907ac6ec",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T12:33:51Z"
     }
   }
 }
