@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-19T18:34:22Z",
+  "updated_at_utc": "2026-12-19T18:34:28Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -1197,13 +1197,13 @@
     },
     "leanprover-community/repl": {
       "full_name": "leanprover-community/repl",
-      "head_sha": "da3905e879214ac4327117e92a1cd6f78839a254",
+      "head_sha": "2fcea87375902135ed734335dfbe21f2025ce548",
       "bundle": "bundles/leanprover-community__repl.tar.gz",
-      "bundle_bytes": 25027,
+      "bundle_bytes": 25019,
       "lean_files": 25,
-      "sha256": "cea968751b2fee67a775b7282ce71af56dbff3604b3b4fd8bd2f41f7453f6013",
+      "sha256": "8f698d450259aecff83498e606dd2527fc73b68bd3439af4d162238f3e24db8d",
       "status": "updated",
-      "updated_at_utc": "2026-12-18T12:36:36Z"
+      "updated_at_utc": "2026-12-19T18:34:17Z"
     },
     "duckki/quantum-computing-lean": {
       "full_name": "duckki/quantum-computing-lean",
@@ -8186,13 +8186,13 @@
     },
     "kim-em/erdos-unit-distance": {
       "full_name": "kim-em/erdos-unit-distance",
-      "head_sha": "8e3ec46afba9804d2704106a7d571905dd0f2ef8",
+      "head_sha": "e2f8c64f614f23b385cf220164a66bd854005b79",
       "bundle": "bundles/kim-em__erdos-unit-distance.tar.gz",
-      "bundle_bytes": 59686,
+      "bundle_bytes": 59435,
       "lean_files": 10,
-      "sha256": "f50096c4fc443fd35f38b64110c23f84ec1bbbeff7c989839c3a15155f004927",
+      "sha256": "a21c642ca4cc622bc86fc766598bdb42ebff9162fa254d073526edb87dfacfd3",
       "status": "updated",
-      "updated_at_utc": "2026-12-16T06:39:16Z"
+      "updated_at_utc": "2026-12-19T18:34:17Z"
     },
     "frenzymath/Anderson-Conjecture": {
       "full_name": "frenzymath/Anderson-Conjecture",
@@ -8736,13 +8736,13 @@
     },
     "djvelleman/STG4": {
       "full_name": "djvelleman/STG4",
-      "head_sha": "a477a6323661622d9dafcd4408573d179c12691e",
+      "head_sha": "8685575b6937708a90e0cffee9ee5f8df73b6fbd",
       "bundle": "bundles/djvelleman__STG4.tar.gz",
-      "bundle_bytes": 47846,
+      "bundle_bytes": 47856,
       "lean_files": 64,
-      "sha256": "56ef71ab2f5d512fdebcd2805803cce353cbc7100d16315b253f5a1627afba33",
+      "sha256": "1bbd1e48d3d65fcdc069c2911cf70635c3f4470c45ebfb5c4bf86cd0af9cd694",
       "status": "updated",
-      "updated_at_utc": "2026-12-10T06:49:30Z"
+      "updated_at_utc": "2026-12-19T18:34:18Z"
     },
     "or4nge19/NeuralNetworks": {
       "full_name": "or4nge19/NeuralNetworks",
@@ -22822,6 +22822,126 @@
       "sha256": "79343754669f93ef0e06c5480a2545fed7dbd9233914bf1b221923b8dc82088c",
       "status": "updated",
       "updated_at_utc": "2026-12-19T18:34:17Z"
+    },
+    "volodimier/sixth-sombor-proof": {
+      "full_name": "volodimier/sixth-sombor-proof",
+      "head_sha": "af9a481bfa1f569de9470ab28fc879d777452895",
+      "bundle": "bundles/volodimier__sixth-sombor-proof.tar.gz",
+      "bundle_bytes": 26616,
+      "lean_files": 17,
+      "sha256": "301307dff8849f5acf750470a2ddc2e53a51f9c9c6d232a8bf69563d144ce365",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T18:34:17Z"
+    },
+    "dumbjack/pss-quasiplanar-topological-lean": {
+      "full_name": "dumbjack/pss-quasiplanar-topological-lean",
+      "head_sha": "a7883394f768f5394a09f660d1d03c8eae359de5",
+      "bundle": "bundles/dumbjack__pss-quasiplanar-topological-lean.tar.gz",
+      "bundle_bytes": 275802,
+      "lean_files": 130,
+      "sha256": "2088324f641b6cff71af1ae4bca469fdf1c9f71dd2daa51d246d74b050b2a8bf",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T18:34:17Z"
+    },
+    "dtarkent2-sys/gaussian-mixture-modes-universal": {
+      "full_name": "dtarkent2-sys/gaussian-mixture-modes-universal",
+      "head_sha": "31d62732fb8429bc0df5b922c4df3b015c9df5f7",
+      "bundle": "bundles/dtarkent2-sys__gaussian-mixture-modes-universal.tar.gz",
+      "bundle_bytes": 187638,
+      "lean_files": 79,
+      "sha256": "67854baa22dd736b6288265be4c1fc73016795c9a01a10c4794e4e7dbb2e3aea",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T18:34:17Z"
+    },
+    "josh150/langton-separated-clocks": {
+      "full_name": "josh150/langton-separated-clocks",
+      "head_sha": "6b8fea17ca1c63b96e17a105efd4df9a1488aba4",
+      "bundle": "bundles/josh150__langton-separated-clocks.tar.gz",
+      "bundle_bytes": 63187,
+      "lean_files": 46,
+      "sha256": "d4c04a8a50f61e122c20b6e3a819f3cc5df6ab4c2a08dc119e18d7ab590a456c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T18:34:17Z"
+    },
+    "gdroguski/strong-fermat": {
+      "full_name": "gdroguski/strong-fermat",
+      "head_sha": "925ba417a51442f2910eaf753d4a6291192915d7",
+      "bundle": "bundles/gdroguski__strong-fermat.tar.gz",
+      "bundle_bytes": 90059,
+      "lean_files": 7,
+      "sha256": "95120f9e67f06d9e368c0902fa75dc055b0b7215bd06b7333cdb8b72b2dabe9b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T18:34:17Z"
+    },
+    "ahaytoumi97/erdos-15-formalization": {
+      "full_name": "ahaytoumi97/erdos-15-formalization",
+      "head_sha": "1496821d7e533dcffc12671116322cc78a6bf25d",
+      "bundle": "bundles/ahaytoumi97__erdos-15-formalization.tar.gz",
+      "bundle_bytes": 26841,
+      "lean_files": 2,
+      "sha256": "7f87fd6e40ad9d82b4204582dedcb1abdaf61d02efdd09d781818c516d4a5fa3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T18:34:18Z"
+    },
+    "AniruthAnanth/subtraction-periods": {
+      "full_name": "AniruthAnanth/subtraction-periods",
+      "head_sha": "b607dd53e3c93c8212609d0e62345cd6dd99757b",
+      "bundle": "bundles/AniruthAnanth__subtraction-periods.tar.gz",
+      "bundle_bytes": 31145,
+      "lean_files": 14,
+      "sha256": "504417ebfccc39c3476dbd7a58a9adaf4ecbb7b103521d71b6be7e4638d4657b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T18:34:18Z"
+    },
+    "math-optimization-problems/c17a-diagonal-ramsey": {
+      "full_name": "math-optimization-problems/c17a-diagonal-ramsey",
+      "head_sha": "5f66d3c0025ade6c53795210d15fe1a24ca35511",
+      "bundle": "bundles/math-optimization-problems__c17a-diagonal-ramsey.tar.gz",
+      "bundle_bytes": 686809,
+      "lean_files": 24,
+      "sha256": "962fba7587e018027d51ca2c793755b3e37c8aca4cb45eba39ae52cd40ad547e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T18:34:18Z"
+    },
+    "thriller1982/holroyd-talbot-strict-general-spiders": {
+      "full_name": "thriller1982/holroyd-talbot-strict-general-spiders",
+      "head_sha": "f68e3b163b25fbb1ad50b896eb7113090d089dbf",
+      "bundle": "bundles/thriller1982__holroyd-talbot-strict-general-spiders.tar.gz",
+      "bundle_bytes": 337190,
+      "lean_files": 142,
+      "sha256": "0f57c0748b2fb0d3cb64c21321565b17627160f6be5fa3254c4e36db923857e5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T18:34:19Z"
+    },
+    "linh-math-proofs/filmus-ihringer-2612-11396-ia8ac0632": {
+      "full_name": "linh-math-proofs/filmus-ihringer-2612-11396-ia8ac0632",
+      "head_sha": "d94731f8d1f200c303beb69bc2fdad54aa2dab8c",
+      "bundle": "bundles/linh-math-proofs__filmus-ihringer-2612-11396-ia8ac0632.tar.gz",
+      "bundle_bytes": 32162,
+      "lean_files": 6,
+      "sha256": "4cb8b2827a8c4a016ca9ff4ac6bdf9813e8c3dd58562127b95c6c7649d3ca192",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T18:34:19Z"
+    },
+    "nuodeng33/polynomial-cost-independent-verification": {
+      "full_name": "nuodeng33/polynomial-cost-independent-verification",
+      "head_sha": "ac7c54992ca7c63a8588015295ad4ed204dd8d73",
+      "bundle": "bundles/nuodeng33__polynomial-cost-independent-verification.tar.gz",
+      "bundle_bytes": 139965,
+      "lean_files": 4,
+      "sha256": "37d07b4971b81ad76e83a4d1b5d6a067fe3d06674b7013e896726e3bfbcc88ce",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T18:34:19Z"
+    },
+    "methuku-git-hub/resolvable-designs-lean": {
+      "full_name": "methuku-git-hub/resolvable-designs-lean",
+      "head_sha": "901aab272cb41ab019e9f0eea3f5fe09c5f66dca",
+      "bundle": "bundles/methuku-git-hub__resolvable-designs-lean.tar.gz",
+      "bundle_bytes": 382150,
+      "lean_files": 468,
+      "sha256": "84ceebc2299c5b5550382975c526d46c76179a1df218a284870946c521cb1f8e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T18:34:19Z"
     }
   }
 }
