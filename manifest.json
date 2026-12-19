@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-18T18:40:56Z",
+  "updated_at_utc": "2026-12-19T00:42:21Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -5217,13 +5217,13 @@
     },
     "jsm28/IMOLean": {
       "full_name": "jsm28/IMOLean",
-      "head_sha": "e65931e473848e54c077b17fcd6e0a526aa5cd45",
+      "head_sha": "67916e6145aa2c1617f6733c723a8c989fc97272",
       "bundle": "bundles/jsm28__IMOLean.tar.gz",
-      "bundle_bytes": 32544,
+      "bundle_bytes": 32555,
       "lean_files": 39,
-      "sha256": "9096c75767e2e05e65cd9d6ace8a1fee01b466e1ee4ce78f7f293e72169e8bd4",
+      "sha256": "8e4c7b06befff0f92345360dbbda1ef8deba78741a3be29a1f468f8bbcafc571",
       "status": "updated",
-      "updated_at_utc": "2026-12-09T18:36:45Z"
+      "updated_at_utc": "2026-12-19T00:42:20Z"
     },
     "palladin/lean-eff": {
       "full_name": "palladin/lean-eff",
@@ -18355,13 +18355,13 @@
     },
     "cozuya/erdos-963-dissociated": {
       "full_name": "cozuya/erdos-963-dissociated",
-      "head_sha": "008501885acae25b3cad14a35a13ad80fba2820b",
+      "head_sha": "4923e223540a4ec386074d3cae4d6358477c321e",
       "bundle": "bundles/cozuya__erdos-963-dissociated.tar.gz",
-      "bundle_bytes": 110446,
+      "bundle_bytes": 110516,
       "lean_files": 66,
-      "sha256": "bf4db716df5a93cde738a094faff9e47a40bcad6f8842ade4de84e18cd5eb70c",
+      "sha256": "ea22d9ff97aa21cb0433a4056ca55dd49fc255896a7348cbfcf23c8bb4f4c97f",
       "status": "updated",
-      "updated_at_utc": "2026-12-16T00:46:44Z"
+      "updated_at_utc": "2026-12-19T00:42:21Z"
     },
     "seanm27lol/erdos-1131-lean": {
       "full_name": "seanm27lol/erdos-1131-lean",
@@ -20612,6 +20612,136 @@
       "sha256": "357b490f0aa67720add468af736430b89946cc543b21435955bbbfc1bf2d72b9",
       "status": "updated",
       "updated_at_utc": "2026-12-18T18:35:16Z"
+    },
+    "mnn31/erdos-383-382-palomar": {
+      "full_name": "mnn31/erdos-383-382-palomar",
+      "head_sha": "c3c67ccb3ecfed4a584f6495c944923a13c3e97c",
+      "bundle": "bundles/mnn31__erdos-383-382-palomar.tar.gz",
+      "bundle_bytes": 10055,
+      "lean_files": 6,
+      "sha256": "75b19783fcf4e2c4debe7290b4f75c3e29ccff7752f0808e69cb829c557b5309",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T00:42:20Z"
+    },
+    "joelcanary/hecke-mahler-lean": {
+      "full_name": "joelcanary/hecke-mahler-lean",
+      "head_sha": "dc1c301393045aa0ec3be3f9876497f6d828ab09",
+      "bundle": "bundles/joelcanary__hecke-mahler-lean.tar.gz",
+      "bundle_bytes": 23125,
+      "lean_files": 12,
+      "sha256": "a85acb2aaa68448c06359b4d2fe8ee0a9ca68dff45473df2bdebc864bc1655e8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T00:42:20Z"
+    },
+    "bocowgill/fictitious-play-irrationality": {
+      "full_name": "bocowgill/fictitious-play-irrationality",
+      "head_sha": "4cf67ab704f3e2c033f64e8660308d52b4ccd4af",
+      "bundle": "bundles/bocowgill__fictitious-play-irrationality.tar.gz",
+      "bundle_bytes": 26524,
+      "lean_files": 2,
+      "sha256": "38c53e0ab6d0af75d007a6b55d1202f5394ec2cbe9470b481994666f9190aa72",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T00:42:20Z"
+    },
+    "mathdiscoveries/additive-carry-kleitman-popcount-three": {
+      "full_name": "mathdiscoveries/additive-carry-kleitman-popcount-three",
+      "head_sha": "e7400dc1217484db544fa10adac649ba135e560f",
+      "bundle": "bundles/mathdiscoveries__additive-carry-kleitman-popcount-three.tar.gz",
+      "bundle_bytes": 19629,
+      "lean_files": 7,
+      "sha256": "8243a7b50f4cc3cec83c8793b28d71213c7b9111f635daeb177e99d63e6f20d2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T00:42:20Z"
+    },
+    "PalomarRegistry/PalomarTemplate": {
+      "full_name": "PalomarRegistry/PalomarTemplate",
+      "head_sha": "40509cb5b9a2721d6b662ad4f44dcb59e1b7d3b6",
+      "bundle": "bundles/PalomarRegistry__PalomarTemplate.tar.gz",
+      "bundle_bytes": 11652,
+      "lean_files": 4,
+      "sha256": "012ea6bbbab26ff30dfbce524a5ae3790591bc13222c8377589c6d39f400182a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T00:42:20Z"
+    },
+    "bdilouya/residually-finite-covers": {
+      "full_name": "bdilouya/residually-finite-covers",
+      "head_sha": "b6458579f8df98855f7ad92f95de24e050733d65",
+      "bundle": "bundles/bdilouya__residually-finite-covers.tar.gz",
+      "bundle_bytes": 78328,
+      "lean_files": 11,
+      "sha256": "8485ae33bbeb5892da32bc162d1ca0b1ec0af80bb57315282baec97b62ed6279",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T00:42:20Z"
+    },
+    "Tyorden/erdos-112-lean": {
+      "full_name": "Tyorden/erdos-112-lean",
+      "head_sha": "c9f8ee4f1a484846ce073fa9081dd96393c3e2d9",
+      "bundle": "bundles/Tyorden__erdos-112-lean.tar.gz",
+      "bundle_bytes": 32178,
+      "lean_files": 28,
+      "sha256": "9a2689ea0e683662851cac293de357941b79b831cf0388ed4339589a582f4c5c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T00:42:20Z"
+    },
+    "agpalindrome/pacioli": {
+      "full_name": "agpalindrome/pacioli",
+      "head_sha": "06b1e85bd0339fe572dda5793dd7b8be53de7d54",
+      "bundle": "bundles/agpalindrome__pacioli.tar.gz",
+      "bundle_bytes": 14439,
+      "lean_files": 6,
+      "sha256": "15d8b43e23bda0aa4647f57252f63591202708827158b9d2f38e7c0db21e1e0e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T00:42:21Z"
+    },
+    "MendozaLab/erdos-purdy-simplex-counts": {
+      "full_name": "MendozaLab/erdos-purdy-simplex-counts",
+      "head_sha": "d2f5459ea32101c49261dd07381a2eb559f5ecbc",
+      "bundle": "bundles/MendozaLab__erdos-purdy-simplex-counts.tar.gz",
+      "bundle_bytes": 106569,
+      "lean_files": 57,
+      "sha256": "ddd561e3e4570950769abc9dce081e9688472d1c6318870ff28a234c2c2f7e53",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T00:42:21Z"
+    },
+    "mandolin/mandolin-maths-r36-lean": {
+      "full_name": "mandolin/mandolin-maths-r36-lean",
+      "head_sha": "2502b85ec4a60f723191f179af0ab1ed0cf5d815",
+      "bundle": "bundles/mandolin__mandolin-maths-r36-lean.tar.gz",
+      "bundle_bytes": 24616,
+      "lean_files": 5,
+      "sha256": "963549bf79a70b966fb3d13127303ca47ed85be7c9b192b4c11472c57fe5debd",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T00:42:21Z"
+    },
+    "gmntl/lapis": {
+      "full_name": "gmntl/lapis",
+      "head_sha": "2de2282ec7f5ecae75a3c338c02a930771e691df",
+      "bundle": "bundles/gmntl__lapis.tar.gz",
+      "bundle_bytes": 92532,
+      "lean_files": 28,
+      "sha256": "fdf8eb15ff8ff25c9aa9e19ad08653ba74b95c9e568777eb8f7b0825dc1379d5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T00:42:21Z"
+    },
+    "ad-he-nx/gilbert-pollak-lean": {
+      "full_name": "ad-he-nx/gilbert-pollak-lean",
+      "head_sha": "738705d43b74dd3577b23b6feb992b02df645be8",
+      "bundle": "bundles/ad-he-nx__gilbert-pollak-lean.tar.gz",
+      "bundle_bytes": 188193,
+      "lean_files": 19,
+      "sha256": "f870a0a5965ff0e2e6b1e904c2ef930aba4bf1f7fc6bb2a486aa79d6b164110e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T00:42:21Z"
+    },
+    "pusulurikrishna/AIAssistedLeanOptConstants6a_neuro": {
+      "full_name": "pusulurikrishna/AIAssistedLeanOptConstants6a_neuro",
+      "head_sha": "d44f353325895e72fe86d2250650c735d517d1df",
+      "bundle": "bundles/pusulurikrishna__AIAssistedLeanOptConstants6a_neuro.tar.gz",
+      "bundle_bytes": 27956,
+      "lean_files": 7,
+      "sha256": "77b58f95e8bb2b90dad5f7ee93c350b6a746648d38ef74067da3197ab5167a6c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T00:42:21Z"
     }
   }
 }
