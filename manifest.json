@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-19T00:43:11Z",
+  "updated_at_utc": "2026-12-19T00:43:17Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -20605,13 +20605,13 @@
     },
     "JonasMoss/univariateML": {
       "full_name": "JonasMoss/univariateML",
-      "head_sha": "def5b207fb4ed66c1751991163e189ccdb60c830",
+      "head_sha": "ce34201975a2ded20c2f318479b5b5f411d56c85",
       "bundle": "bundles/JonasMoss__univariateML.tar.gz",
-      "bundle_bytes": 12194135,
-      "lean_files": 3763,
-      "sha256": "357b490f0aa67720add468af736430b89946cc543b21435955bbbfc1bf2d72b9",
+      "bundle_bytes": 12151492,
+      "lean_files": 3759,
+      "sha256": "f4a76f7f0703d60081dbada3ef4e42a97cbe3eb555623e0e224252a4b887081c",
       "status": "updated",
-      "updated_at_utc": "2026-12-18T18:35:16Z"
+      "updated_at_utc": "2026-12-19T00:43:11Z"
     },
     "mnn31/erdos-383-382-palomar": {
       "full_name": "mnn31/erdos-383-382-palomar",

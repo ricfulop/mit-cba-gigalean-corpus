@@ -2,10 +2,10 @@
 
 Full Lean 4 source archive (`.lean` files + `lean-toolchain` / `lakefile.*` / `formalization.yaml`) for the repositories indexed by **[MIT CBA GigaLean](https://github.com/ricfulop/mit-cba-gigalean)**.
 
-- **Updated UTC:** `2026-12-19T00:43:11Z`
+- **Updated UTC:** `2026-12-19T00:43:17Z`
 - **Mirrored Lean 4 Archives:** `2095` active bundles across `2103` Lean 4 repositories
-- **Indexed `.lean` Files:** `5,816,958`
-- **Total Compressed LFS Bundle Size:** `24204.43 MiB` (`23.64 GiB`)
+- **Indexed `.lean` Files:** `5,816,954`
+- **Total Compressed LFS Bundle Size:** `24204.39 MiB` (`23.64 GiB`)
 - **CBA Forgejo Pull-Mirror:** `https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus`
 
 ## Quick Usage
@@ -198,7 +198,7 @@ git clone https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus.git
 | `CBirkbeck/LeanBridge` | 4,020 | 695.57 MiB | `22e05974` | `bundles/CBirkbeck__LeanBridge.tar.gz` |
 | `LightLikeProject/lightlike` | 3,902 | 9.88 MiB | `727158f2` | `bundles/LightLikeProject__lightlike.tar.gz` |
 | `LionSR/TNLean` | 3,861 | 12.60 MiB | `e80912df` | `bundles/LionSR__TNLean.tar.gz` |
-| `JonasMoss/univariateML` | 3,763 | 11.63 MiB | `def5b207` | `bundles/JonasMoss__univariateML.tar.gz` |
+| `JonasMoss/univariateML` | 3,759 | 11.59 MiB | `ce342019` | `bundles/JonasMoss__univariateML.tar.gz` |
 | `qedavid/solverz` | 3,756 | 11.85 MiB | `56efb814` | `bundles/qedavid__solverz.tar.gz` |
 | `tristanbuckmaster/fluid_lean` | 3,748 | 24.90 MiB | `d0124689` | `bundles/tristanbuckmaster__fluid_lean.tar.gz` |
 | `kim-em/exotic-s4` | 3,713 | 12.36 MiB | `1b03e1ee` | `bundles/kim-em__exotic-s4.tar.gz` |
