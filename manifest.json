@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-19T06:36:42Z",
+  "updated_at_utc": "2026-12-19T06:36:47Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -3097,13 +3097,13 @@
     },
     "leanprover/nerodia": {
       "full_name": "leanprover/nerodia",
-      "head_sha": "2d8ed9f141a424055603b81673affef32a142eed",
+      "head_sha": "c0af5bcd81fca00fdb7bfdd29c83f456dcdb50db",
       "bundle": "bundles/leanprover__nerodia.tar.gz",
-      "bundle_bytes": 86985,
-      "lean_files": 134,
-      "sha256": "aa372fa313f5bb2dbd345f803c63d32b987d8fc5b0567656b33413fcc2efc875",
+      "bundle_bytes": 97336,
+      "lean_files": 159,
+      "sha256": "c6afc3b62a01fbf8ee738b813d03e21f057ce7a5078c57b9750079db5dfbfcf3",
       "status": "updated",
-      "updated_at_utc": "2026-12-08T06:41:58Z"
+      "updated_at_utc": "2026-12-19T06:36:36Z"
     },
     "sneeker/heresy": {
       "full_name": "sneeker/heresy",
@@ -3327,13 +3327,13 @@
     },
     "leanprover/lean-eval-leaderboard": {
       "full_name": "leanprover/lean-eval-leaderboard",
-      "head_sha": "41b772411ffab49fd0672ac4ada8fc1557699b49",
+      "head_sha": "26b477a199ef7cd3a89e789da2e82fe232e36475",
       "bundle": "bundles/leanprover__lean-eval-leaderboard.tar.gz",
-      "bundle_bytes": 321322,
+      "bundle_bytes": 321352,
       "lean_files": 372,
-      "sha256": "dd40f11a84d053fdb7424e6683291e2a0a595d11894a96de8b41a7a72db1f581",
+      "sha256": "3c8eb17014b61b325a15e2eef6b4d393c7b7c8eb40d569049697d22a9dd4d64b",
       "status": "updated",
-      "updated_at_utc": "2026-12-18T12:36:37Z"
+      "updated_at_utc": "2026-12-19T06:36:37Z"
     },
     "fraware/leanverifier": {
       "full_name": "fraware/leanverifier",
@@ -14355,13 +14355,13 @@
     },
     "ukniusanqian-alt/erdos1033-k3-lean": {
       "full_name": "ukniusanqian-alt/erdos1033-k3-lean",
-      "head_sha": "342e35ca5ffd6d5c2a92985eca8f077caa6f3c1b",
+      "head_sha": "2a5e6a1a4bb3d09f0391d69136b8e338067bea62",
       "bundle": "bundles/ukniusanqian-alt__erdos1033-k3-lean.tar.gz",
-      "bundle_bytes": 918769,
+      "bundle_bytes": 918870,
       "lean_files": 44,
-      "sha256": "59e6c962877aa982bbee9165fb7456c32d16ba058f639985aec1da4ace1db451",
+      "sha256": "911119bac45322671055359faea9e29411a42b1f0c185aaab4c7909dc996fcc6",
       "status": "updated",
-      "updated_at_utc": "2026-12-12T06:46:00Z"
+      "updated_at_utc": "2026-12-19T06:36:37Z"
     },
     "NitheeshWorks/lean-jinja2": {
       "full_name": "NitheeshWorks/lean-jinja2",
@@ -15125,13 +15125,13 @@
     },
     "T-Brick/c0deine": {
       "full_name": "T-Brick/c0deine",
-      "head_sha": "69be1da6f022496c6d913900f9fed5e4eef65472",
+      "head_sha": "5920669bd53815aaaff88a145904b79e93dff844",
       "bundle": "bundles/T-Brick__c0deine.tar.gz",
-      "bundle_bytes": 132210,
-      "lean_files": 78,
-      "sha256": "9aebe5438e824f178ee0f319bcdafdbce359dd521917453b2961936d186c48a7",
+      "bundle_bytes": 135966,
+      "lean_files": 79,
+      "sha256": "95d9db2859402ed74d953c48edca12fb9e9b0071e84c54c5c1e3f1851aa4ccea",
       "status": "updated",
-      "updated_at_utc": "2026-12-12T06:45:59Z"
+      "updated_at_utc": "2026-12-19T06:36:37Z"
     },
     "VanGogh7777/c202-lean": {
       "full_name": "VanGogh7777/c202-lean",
@@ -18615,13 +18615,13 @@
     },
     "kim-em/lean-zstd": {
       "full_name": "kim-em/lean-zstd",
-      "head_sha": "179319a10962cdca8b30827232a88549efa208b3",
+      "head_sha": "dffb122a33f4d67dff7391f902d9839167831162",
       "bundle": "bundles/kim-em__lean-zstd.tar.gz",
-      "bundle_bytes": 171663,
+      "bundle_bytes": 171664,
       "lean_files": 63,
-      "sha256": "7e34463b8510de7044d5e18321949c1ac59dd23cb2dc86cf3e33462aaa23979f",
+      "sha256": "7249454e1bad2945d30ba28d960671fe17003405c640bb560bf9916c018b6cef",
       "status": "updated",
-      "updated_at_utc": "2026-12-17T06:39:21Z"
+      "updated_at_utc": "2026-12-19T06:36:36Z"
     },
     "gdahia/BddDegreeSizeRamseyViaContainers": {
       "full_name": "gdahia/BddDegreeSizeRamseyViaContainers",
@@ -21432,6 +21432,106 @@
       "sha256": "58fcdad8b71277e04c7249096287d2976727e310c46e263d71fecaaba3ce6719",
       "status": "updated",
       "updated_at_utc": "2026-12-19T06:36:35Z"
+    },
+    "yxchen-leo/permutation-non-d-finiteness": {
+      "full_name": "yxchen-leo/permutation-non-d-finiteness",
+      "head_sha": "f4f43560e15f37e5203e6217b80e654e1091d005",
+      "bundle": "bundles/yxchen-leo__permutation-non-d-finiteness.tar.gz",
+      "bundle_bytes": 93404,
+      "lean_files": 12,
+      "sha256": "a1b6eee2710fd618586e1468c09d0ce9246b6accf140d2fc6684aaf4b3bf1f47",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T06:36:36Z"
+    },
+    "math-optimization-problems/c57a-bloch-constant": {
+      "full_name": "math-optimization-problems/c57a-bloch-constant",
+      "head_sha": "7a8ab628ac24e9163af2b1da3bd5ecbca03a5081",
+      "bundle": "bundles/math-optimization-problems__c57a-bloch-constant.tar.gz",
+      "bundle_bytes": 566194,
+      "lean_files": 23,
+      "sha256": "504f8315de70f2cea3f673083ca00e99087c8fa6161f1a1538f9b72b60826af6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T06:36:36Z"
+    },
+    "yxchen-leo/polynomial-lobe-triangles": {
+      "full_name": "yxchen-leo/polynomial-lobe-triangles",
+      "head_sha": "b8e9ed1e69f0d2d71493a80849932a5f323ac32c",
+      "bundle": "bundles/yxchen-leo__polynomial-lobe-triangles.tar.gz",
+      "bundle_bytes": 152653,
+      "lean_files": 18,
+      "sha256": "2ffdf34c76cf44f5c271e80f9e623392fc772bba412746714055bb1508f34b9c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T06:36:36Z"
+    },
+    "yxchen-leo/planar-cosine-sums": {
+      "full_name": "yxchen-leo/planar-cosine-sums",
+      "head_sha": "4a5c1ca37f8cc30c78ec4d9b4cbe6bc480e0ec0b",
+      "bundle": "bundles/yxchen-leo__planar-cosine-sums.tar.gz",
+      "bundle_bytes": 54129,
+      "lean_files": 20,
+      "sha256": "149e0c4ae96648a6484c54933670af14b70cc4f62565b13bbc4abbe302a410b4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T06:36:36Z"
+    },
+    "bocowgill/lennon-pittel": {
+      "full_name": "bocowgill/lennon-pittel",
+      "head_sha": "cf950d0596591bba912b1568aa394f99986f8191",
+      "bundle": "bundles/bocowgill__lennon-pittel.tar.gz",
+      "bundle_bytes": 577886,
+      "lean_files": 205,
+      "sha256": "cf1f3c80be314acede5a88345f369e34e7c890ef912b140496984655b2851fca",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T06:36:36Z"
+    },
+    "tonerio/a381803_defect_envelopes": {
+      "full_name": "tonerio/a381803_defect_envelopes",
+      "head_sha": "178b4bb361aef36d8cbe69b3e904cf71ddc91a84",
+      "bundle": "bundles/tonerio__a381803_defect_envelopes.tar.gz",
+      "bundle_bytes": 786529,
+      "lean_files": 80,
+      "sha256": "f5bdc391e4159fedbb981d5913d7aa657f417660aee63c60e569c050f2a5eb96",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T06:36:37Z"
+    },
+    "xishan2024/lean-formalizations-7": {
+      "full_name": "xishan2024/lean-formalizations-7",
+      "head_sha": "434b1889886c3ba676917dbb5d290678b3897c8b",
+      "bundle": "bundles/xishan2024__lean-formalizations-7.tar.gz",
+      "bundle_bytes": 582342,
+      "lean_files": 444,
+      "sha256": "ec547660fa437581522c51429ccd3019f19500123ced5309dc91c0a0fea1f79b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T06:36:37Z"
+    },
+    "LingyeNBird/cycle-quantum-walk-uniform-mixing": {
+      "full_name": "LingyeNBird/cycle-quantum-walk-uniform-mixing",
+      "head_sha": "61eb4cad531050246f1711171bbf267c6f509d13",
+      "bundle": "bundles/LingyeNBird__cycle-quantum-walk-uniform-mixing.tar.gz",
+      "bundle_bytes": 106097,
+      "lean_files": 12,
+      "sha256": "5501584b16656fab092ac7b49bb48e3f138fe8e40cae15859d2366018e019416",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T06:36:37Z"
+    },
+    "xishan2024/lean-formalizations-6": {
+      "full_name": "xishan2024/lean-formalizations-6",
+      "head_sha": "3424d5ab6f460b24c5479d2f6cddef6147f36bdb",
+      "bundle": "bundles/xishan2024__lean-formalizations-6.tar.gz",
+      "bundle_bytes": 415413,
+      "lean_files": 302,
+      "sha256": "b65497a2d339eef16c579ecac5d7360da8bb40ce31f90e00b2af2a91938ed5fc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T06:36:37Z"
+    },
+    "linh-math-proofs/okrasa-rzazewski-product-cores": {
+      "full_name": "linh-math-proofs/okrasa-rzazewski-product-cores",
+      "head_sha": "0951bb5bdc11f06493045acf82b3a08d76e67554",
+      "bundle": "bundles/linh-math-proofs__okrasa-rzazewski-product-cores.tar.gz",
+      "bundle_bytes": 23887,
+      "lean_files": 6,
+      "sha256": "fdcf37969353ee3abd706e5e3a0bedd4db52f726c16cc5244f34b75cc7b679e4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T06:36:37Z"
     }
   }
 }
