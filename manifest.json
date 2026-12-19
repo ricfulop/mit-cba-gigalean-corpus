@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-19T12:34:05Z",
+  "updated_at_utc": "2026-12-19T12:34:10Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -9236,13 +9236,13 @@
     },
     "thoriqakbar0/hukum-id-lean": {
       "full_name": "thoriqakbar0/hukum-id-lean",
-      "head_sha": "5669c36f075db6f7f958d2b1ce6f5cc33545f1db",
+      "head_sha": "0c26e0601189889c8214d7c52ae755205d2bf8c5",
       "bundle": "bundles/thoriqakbar0__hukum-id-lean.tar.gz",
-      "bundle_bytes": 25543,
+      "bundle_bytes": 26240,
       "lean_files": 26,
-      "sha256": "d7616966b0775f6542a29eafaffac28d03bd1900b6797b0c25f7dce765e31c21",
+      "sha256": "ae8da4a3376f9e4110e44c91c97681dbfb7786bf29e520c2cde3ca82338d9e96",
       "status": "updated",
-      "updated_at_utc": "2026-12-12T12:41:28Z"
+      "updated_at_utc": "2026-12-19T12:33:52Z"
     },
     "mtoohey31/tabular-types": {
       "full_name": "mtoohey31/tabular-types",
@@ -15205,13 +15205,13 @@
     },
     "mathdiscoveries/brocard-ramanujan-factorial": {
       "full_name": "mathdiscoveries/brocard-ramanujan-factorial",
-      "head_sha": "441b52dcecf04c568104eea496e2b82fbb423c9e",
+      "head_sha": "58495b7eca6cbee6e7a3eac0d193c56cd8c6ca84",
       "bundle": "bundles/mathdiscoveries__brocard-ramanujan-factorial.tar.gz",
-      "bundle_bytes": 1063061,
+      "bundle_bytes": 1063106,
       "lean_files": 39,
-      "sha256": "8620e7068342a76f22e8cd333dd399675b52b873cb80f898d4cd8310723078ed",
+      "sha256": "d049e0e6465b406ef847a9d58950504720909902afcd2850904cb6a5827daf84",
       "status": "updated",
-      "updated_at_utc": "2026-12-14T12:44:03Z"
+      "updated_at_utc": "2026-12-19T12:33:52Z"
     },
     "madeyexz/taiwan-law-lean": {
       "full_name": "madeyexz/taiwan-law-lean",
@@ -15695,13 +15695,13 @@
     },
     "mathdiscoveries/four-moment-martingale-option-pricing": {
       "full_name": "mathdiscoveries/four-moment-martingale-option-pricing",
-      "head_sha": "6e026038e13316e5935dd7a14238c46cfd8bc360",
+      "head_sha": "1570c7a37090cc730eaeab57164aeb1ca603afc5",
       "bundle": "bundles/mathdiscoveries__four-moment-martingale-option-pricing.tar.gz",
-      "bundle_bytes": 350484,
+      "bundle_bytes": 350758,
       "lean_files": 51,
-      "sha256": "307e5ef593e330945b8f5abffad40e37e2797a989cc511548844d6401dd5d3fe",
+      "sha256": "3f377a7d9d06ce1ac14045290fca691a8512487c72a3bd81519b9058b23308a3",
       "status": "updated",
-      "updated_at_utc": "2026-12-13T18:38:56Z"
+      "updated_at_utc": "2026-12-19T12:33:52Z"
     },
     "theoriclabs/lean-react": {
       "full_name": "theoriclabs/lean-react",
@@ -18645,13 +18645,13 @@
     },
     "msakai/cpl": {
       "full_name": "msakai/cpl",
-      "head_sha": "f8c2f5ddb2d7989b2f56f816a71333c9798d58ff",
+      "head_sha": "287dd8ffb34abd99a687310798f9f6e05e6ab859",
       "bundle": "bundles/msakai__cpl.tar.gz",
-      "bundle_bytes": 215762,
-      "lean_files": 88,
-      "sha256": "570c5d71981e9b0e005535fa120700aed2a0274946cdafe1a87f23e7f2c14a2f",
+      "bundle_bytes": 218563,
+      "lean_files": 89,
+      "sha256": "7b8470aea91dab00305373225ac5879523cde64cb5c8a5d1d0b552f843dcbdbd",
       "status": "updated",
-      "updated_at_utc": "2026-12-18T00:43:28Z"
+      "updated_at_utc": "2026-12-19T12:33:52Z"
     },
     "PianothShaveck/MetabelianBurnsideOrders": {
       "full_name": "PianothShaveck/MetabelianBurnsideOrders",
@@ -19055,13 +19055,13 @@
     },
     "oluceps/restricted-sumset-spectrum": {
       "full_name": "oluceps/restricted-sumset-spectrum",
-      "head_sha": "e80880d13891ab6eb46916634598c731e95d796f",
+      "head_sha": "596e8748a6021ed6608164a616167d8da95e2ebe",
       "bundle": "bundles/oluceps__restricted-sumset-spectrum.tar.gz",
-      "bundle_bytes": 173596,
+      "bundle_bytes": 173674,
       "lean_files": 100,
-      "sha256": "37b70136781d914285e9fb0ad92506a832b0c9ae1c96972fbee10fb318a50597",
+      "sha256": "d4025a73b2d0f7837fc5e9e432c74ae07aea27e07095cc1405e9563d61f85c60",
       "status": "updated",
-      "updated_at_utc": "2026-12-16T18:34:50Z"
+      "updated_at_utc": "2026-12-19T12:33:52Z"
     },
     "formal-economics/formal-economics": {
       "full_name": "formal-economics/formal-economics",
@@ -22202,6 +22202,106 @@
       "sha256": "9c70c5c2f3a69e3f46c1e0533933583732f363d390cbc63e04ebc115907ac6ec",
       "status": "updated",
       "updated_at_utc": "2026-12-19T12:33:51Z"
+    },
+    "kolodziejek/lattice-growth-lean": {
+      "full_name": "kolodziejek/lattice-growth-lean",
+      "head_sha": "3157ae229d2fd07c4455fc97109530ba5f68aec6",
+      "bundle": "bundles/kolodziejek__lattice-growth-lean.tar.gz",
+      "bundle_bytes": 414472,
+      "lean_files": 112,
+      "sha256": "900753de81a5d5f03b9685c52f5e7eff46f574486316f9867219280903848861",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T12:33:52Z"
+    },
+    "fireflyprotector/planar-halving-lines-lean": {
+      "full_name": "fireflyprotector/planar-halving-lines-lean",
+      "head_sha": "ecbc2762ebb1132ebd267a729aa2485c7dc43c0b",
+      "bundle": "bundles/fireflyprotector__planar-halving-lines-lean.tar.gz",
+      "bundle_bytes": 748995,
+      "lean_files": 175,
+      "sha256": "2e4f991d4649ff968a88ccf8c0ae297b128e217f2875e1c568df9e54fdf540f3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T12:33:52Z"
+    },
+    "LearnChtholly/Additive_Bases": {
+      "full_name": "LearnChtholly/Additive_Bases",
+      "head_sha": "5fe4c1309a5e9db81440d56f41507586545780fe",
+      "bundle": "bundles/LearnChtholly__Additive_Bases.tar.gz",
+      "bundle_bytes": 333989,
+      "lean_files": 24,
+      "sha256": "d73b3cc1693f2994ec18dda677fdff295ebf465579941065af6584935eeedbd8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T12:33:52Z"
+    },
+    "agerko1729/hilbert-16-sextic": {
+      "full_name": "agerko1729/hilbert-16-sextic",
+      "head_sha": "18650d019705695280f5e73edd4829f3880f2acf",
+      "bundle": "bundles/agerko1729__hilbert-16-sextic.tar.gz",
+      "bundle_bytes": 512551,
+      "lean_files": 300,
+      "sha256": "622d968a5f499a12cb0bc54cf4ab699c760d7ac70264709d8e1887afde74ce9b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T12:33:52Z"
+    },
+    "AIV5/mmfield": {
+      "full_name": "AIV5/mmfield",
+      "head_sha": "ce538c8697704cb86054a7066ba667f47427b9b9",
+      "bundle": "bundles/AIV5__mmfield.tar.gz",
+      "bundle_bytes": 151818,
+      "lean_files": 111,
+      "sha256": "c541fc22f45d6093cc1c1bbd9268253a609bcfe20a7dc80717da64bcae1868e1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T12:33:52Z"
+    },
+    "mbarchiesi/Cube-Wulff-stability": {
+      "full_name": "mbarchiesi/Cube-Wulff-stability",
+      "head_sha": "379cd33cee2385e7752e8f1c8a9c8414d5f35d5e",
+      "bundle": "bundles/mbarchiesi__Cube-Wulff-stability.tar.gz",
+      "bundle_bytes": 360186,
+      "lean_files": 252,
+      "sha256": "2193e88918e5193a75f2b6d3f64f16be04c152e8839f89f48b53a2c5f404dba8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T12:33:52Z"
+    },
+    "mbarchiesi/G-closure": {
+      "full_name": "mbarchiesi/G-closure",
+      "head_sha": "75564e5d706c34ebfa0d2aedf4447074feb29b45",
+      "bundle": "bundles/mbarchiesi__G-closure.tar.gz",
+      "bundle_bytes": 592269,
+      "lean_files": 156,
+      "sha256": "9f2ae5ffef2b511e8c9692c3a367ab08135f1032a5f10f66ae85c5a637a93afd",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T12:33:52Z"
+    },
+    "tmoemke/trianglefree-lean": {
+      "full_name": "tmoemke/trianglefree-lean",
+      "head_sha": "60849eef8f9b49407b5c4b0c07acba9b738c694e",
+      "bundle": "bundles/tmoemke__trianglefree-lean.tar.gz",
+      "bundle_bytes": 1202687,
+      "lean_files": 1262,
+      "sha256": "207ddb4deb396e1a77557a482222f7c7ca9efdc8fb105e7e93d1b966fa7f3b34",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T12:33:53Z"
+    },
+    "shaikidris/goldbach-small-summand-palomar": {
+      "full_name": "shaikidris/goldbach-small-summand-palomar",
+      "head_sha": "e23e70de4b02bc0a07f99b17d5d549f49cb35b93",
+      "bundle": "bundles/shaikidris__goldbach-small-summand-palomar.tar.gz",
+      "bundle_bytes": 107746,
+      "lean_files": 31,
+      "sha256": "94255ebff5dbd21bc843a722d43c84175640757e0ddaddf0c591620584c2ed65",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T12:33:53Z"
+    },
+    "madoka-wizard/whitehead-conjecture": {
+      "full_name": "madoka-wizard/whitehead-conjecture",
+      "head_sha": "0f0d9d3b44e71c25cb39fe931a04236a1318f486",
+      "bundle": "bundles/madoka-wizard__whitehead-conjecture.tar.gz",
+      "bundle_bytes": 538182,
+      "lean_files": 361,
+      "sha256": "d2969a415d8a147ba34aeeca01b84925b400a6a996cc9afe2c2e74898b0dc9e6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T12:33:53Z"
     }
   }
 }
