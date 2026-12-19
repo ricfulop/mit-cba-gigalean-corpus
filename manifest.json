@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-19T18:34:28Z",
+  "updated_at_utc": "2026-12-19T18:34:33Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -1347,13 +1347,13 @@
     },
     "leanprover/doc-gen4": {
       "full_name": "leanprover/doc-gen4",
-      "head_sha": "09cde3f37c12f2e77bedae968c31125fc51229c7",
+      "head_sha": "d419356b254f443bf2d82e33da6b5b9f09325965",
       "bundle": "bundles/leanprover__doc-gen4.tar.gz",
-      "bundle_bytes": 81200,
+      "bundle_bytes": 81199,
       "lean_files": 50,
-      "sha256": "8a4b57ae200142aeda05c35d73a68dede339a18e9162e67ead38fc537a0e0c29",
+      "sha256": "afea5d8bca498fd2b5c3faa11ad06e8093221fd500dbde563ed6bb183b75d8db",
       "status": "updated",
-      "updated_at_utc": "2026-12-17T18:34:44Z"
+      "updated_at_utc": "2026-12-19T18:34:19Z"
     },
     "lean-dojo/LeanCopilot": {
       "full_name": "lean-dojo/LeanCopilot",
@@ -18645,13 +18645,13 @@
     },
     "msakai/cpl": {
       "full_name": "msakai/cpl",
-      "head_sha": "287dd8ffb34abd99a687310798f9f6e05e6ab859",
+      "head_sha": "0c3ab3cb75d66a427406880ceaf4953c0608b331",
       "bundle": "bundles/msakai__cpl.tar.gz",
-      "bundle_bytes": 218563,
-      "lean_files": 89,
-      "sha256": "7b8470aea91dab00305373225ac5879523cde64cb5c8a5d1d0b552f843dcbdbd",
+      "bundle_bytes": 221549,
+      "lean_files": 90,
+      "sha256": "4ff66edd1657e7ad4f6a676c9340db48716b52e13ca5e7abc168c56d15e05707",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T12:33:52Z"
+      "updated_at_utc": "2026-12-19T18:34:22Z"
     },
     "PianothShaveck/MetabelianBurnsideOrders": {
       "full_name": "PianothShaveck/MetabelianBurnsideOrders",
@@ -20835,13 +20835,13 @@
     },
     "linh-math-proofs/kawarabayashi-kreutzer-2007-12257-q15d342fb": {
       "full_name": "linh-math-proofs/kawarabayashi-kreutzer-2007-12257-q15d342fb",
-      "head_sha": "c4b69de0c532a03eef1ca6e44cb087f695b9699c",
+      "head_sha": "acc24f3cb02c61835bb4ff360f753b8d665d3e8a",
       "bundle": "bundles/linh-math-proofs__kawarabayashi-kreutzer-2007-12257-q15d342fb.tar.gz",
-      "bundle_bytes": 136057,
+      "bundle_bytes": 136054,
       "lean_files": 13,
-      "sha256": "7a74fa7bd39c9819271397f9f2df9fb17d82e97b15bf47af49a630e58544e593",
+      "sha256": "29c041456657e7f584d9a8fc8400ffe18554a5f967feb39883c5a58e80f2b21e",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T00:42:24Z"
+      "updated_at_utc": "2026-12-19T18:34:20Z"
     },
     "okcontract/solidity-spec": {
       "full_name": "okcontract/solidity-spec",
@@ -22942,6 +22942,126 @@
       "sha256": "84ceebc2299c5b5550382975c526d46c76179a1df218a284870946c521cb1f8e",
       "status": "updated",
       "updated_at_utc": "2026-12-19T18:34:19Z"
+    },
+    "dj3500/sublinear-mis-lower-bound-lean": {
+      "full_name": "dj3500/sublinear-mis-lower-bound-lean",
+      "head_sha": "45a480f304bcfb5e17dde87ec94c2da59b2e54ae",
+      "bundle": "bundles/dj3500__sublinear-mis-lower-bound-lean.tar.gz",
+      "bundle_bytes": 252483,
+      "lean_files": 97,
+      "sha256": "d0a46fa6a4571be90a1e9781f5429575daeaa17d0673cac0cb3b3d052749dc81",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T18:34:19Z"
+    },
+    "matth-rambaud/ellia-hartshorne-conjecture-c": {
+      "full_name": "matth-rambaud/ellia-hartshorne-conjecture-c",
+      "head_sha": "78409bd6748f5294c13b2ba642c93fecb261bd3c",
+      "bundle": "bundles/matth-rambaud__ellia-hartshorne-conjecture-c.tar.gz",
+      "bundle_bytes": 382723,
+      "lean_files": 283,
+      "sha256": "b8d9207351db00dfb776205c96b342996cdb4d5e433aa2fb95a11bae66b233f7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T18:34:19Z"
+    },
+    "linh-math-proofs/ye-2612-05835-q1228": {
+      "full_name": "linh-math-proofs/ye-2612-05835-q1228",
+      "head_sha": "526b35834e5b82dd44c381ef25f322377d04f225",
+      "bundle": "bundles/linh-math-proofs__ye-2612-05835-q1228.tar.gz",
+      "bundle_bytes": 79305,
+      "lean_files": 7,
+      "sha256": "fbe17e243a07ec33b46f6838cacc46418d64401cc3bcb7333514936a124d3f17",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T18:34:19Z"
+    },
+    "linh-math-proofs/das-ghosh-aziz-2501-13626-q326": {
+      "full_name": "linh-math-proofs/das-ghosh-aziz-2501-13626-q326",
+      "head_sha": "d58bf06a19b67652120f2dc8c7c74eeb977442fe",
+      "bundle": "bundles/linh-math-proofs__das-ghosh-aziz-2501-13626-q326.tar.gz",
+      "bundle_bytes": 39060,
+      "lean_files": 6,
+      "sha256": "faff116514c83e34115c10ad50f545ab2ca861b5dee91413adf47aab2447dbb3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T18:34:20Z"
+    },
+    "methuku-git-hub/ordinary-designs-lean": {
+      "full_name": "methuku-git-hub/ordinary-designs-lean",
+      "head_sha": "ffa3519c49e64ff7a2b7608201a914cffac9774d",
+      "bundle": "bundles/methuku-git-hub__ordinary-designs-lean.tar.gz",
+      "bundle_bytes": 539498,
+      "lean_files": 514,
+      "sha256": "0c0d8ed5e82d85f38d37f9709fbe64fed7d51bac1247b229b180b3d0a755cb6c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T18:34:20Z"
+    },
+    "xishan2024/lean-formalizations-8": {
+      "full_name": "xishan2024/lean-formalizations-8",
+      "head_sha": "727c2d6931225be5928780f17c84e8f7ca9b6d28",
+      "bundle": "bundles/xishan2024__lean-formalizations-8.tar.gz",
+      "bundle_bytes": 888855,
+      "lean_files": 885,
+      "sha256": "d462f6752efeb6eeca55b3597c6bafceea8d570777c095a1f494a89bd8d08a1b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T18:34:20Z"
+    },
+    "math-optimization-problems/c13b-lebesgue-universal-cover-constant": {
+      "full_name": "math-optimization-problems/c13b-lebesgue-universal-cover-constant",
+      "head_sha": "a2aa324bf986d3b2ca55a89d92ffbc58abf7dcf4",
+      "bundle": "bundles/math-optimization-problems__c13b-lebesgue-universal-cover-constant.tar.gz",
+      "bundle_bytes": 117239,
+      "lean_files": 12,
+      "sha256": "7332d677e48a347ea56134a2096a75bb54e77e74c6039ad40ba162952494dce0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T18:34:21Z"
+    },
+    "linh-math-proofs/campbell-geelen-kroeker-2310-02826-c26": {
+      "full_name": "linh-math-proofs/campbell-geelen-kroeker-2310-02826-c26",
+      "head_sha": "1153fcff75ec989e42afe1788e467e55993416cc",
+      "bundle": "bundles/linh-math-proofs__campbell-geelen-kroeker-2310-02826-c26.tar.gz",
+      "bundle_bytes": 25582,
+      "lean_files": 3,
+      "sha256": "144c98810ec1b24e6ae547362e84ced5621cc8a50a24e9649c0bf962e4c26120",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T18:34:21Z"
+    },
+    "dj3500/online-tsp-lean": {
+      "full_name": "dj3500/online-tsp-lean",
+      "head_sha": "ea382ba60057b351218bd579e39b7baad7b7367a",
+      "bundle": "bundles/dj3500__online-tsp-lean.tar.gz",
+      "bundle_bytes": 432579,
+      "lean_files": 122,
+      "sha256": "610493135c847c00eb53731019b5b71e06135092cb9ec53766d1736658babff4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T18:34:21Z"
+    },
+    "rolottr/erdos-719": {
+      "full_name": "rolottr/erdos-719",
+      "head_sha": "643ae84eb7fbac54ff760f2b1c346e7c5daaf8cf",
+      "bundle": "bundles/rolottr__erdos-719.tar.gz",
+      "bundle_bytes": 462375,
+      "lean_files": 36,
+      "sha256": "ba05511b4a1568610309a13a08b41892e38415225db2c3835f1d2f77eae4f3f0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T18:34:21Z"
+    },
+    "yuma-mizuno/elliptic-neighborhoods": {
+      "full_name": "yuma-mizuno/elliptic-neighborhoods",
+      "head_sha": "c0f2e282b07b3f4f8c9bf8e5b4d0c3026897dbdf",
+      "bundle": "bundles/yuma-mizuno__elliptic-neighborhoods.tar.gz",
+      "bundle_bytes": 886708,
+      "lean_files": 510,
+      "sha256": "bfbff574209125f662dbeb69fc779c94ea51956cdd56a6e46c2fb11698e0db72",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T18:34:21Z"
+    },
+    "smoralesduarte/kalai-d5-long": {
+      "full_name": "smoralesduarte/kalai-d5-long",
+      "head_sha": "7b4f7cc9fb100822fd756844fc40ceb785919e76",
+      "bundle": "bundles/smoralesduarte__kalai-d5-long.tar.gz",
+      "bundle_bytes": 1567849,
+      "lean_files": 483,
+      "sha256": "2525ebd4a43537dab64ec4a8e12d58ea453e5c2fe81636f965d110df209880f6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T18:34:22Z"
     }
   }
 }
