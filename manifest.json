@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-19T00:52:23Z",
+  "updated_at_utc": "2026-12-19T06:36:32Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -16725,13 +16725,13 @@
     },
     "ukniusanqian-alt/erdos169-tail-lean": {
       "full_name": "ukniusanqian-alt/erdos169-tail-lean",
-      "head_sha": "fb76218ffa9c5bc1e31c249185d9685e56612e37",
+      "head_sha": "84ea082adf3155a3063b98a6b2db4f09127e511b",
       "bundle": "bundles/ukniusanqian-alt__erdos169-tail-lean.tar.gz",
-      "bundle_bytes": 16649,
+      "bundle_bytes": 16746,
       "lean_files": 5,
-      "sha256": "054fef3c5894d9f4b87b4fee72ef8b01daffa922f5a46c38c5d91c8086df4578",
+      "sha256": "fc7540df7f13331ed922d555a6f612ba6bdfca721ecb04af4960c218fa33be6b",
       "status": "updated",
-      "updated_at_utc": "2026-12-14T07:01:22Z"
+      "updated_at_utc": "2026-12-19T06:36:31Z"
     },
     "znhjsnb/palomar-proofs-6": {
       "full_name": "znhjsnb/palomar-proofs-6",
@@ -21042,6 +21042,146 @@
       "sha256": "5bfe48a2899363df4529e559d2c38acba4b08c9a79d3cd17cffb5d0276bf1f80",
       "status": "updated",
       "updated_at_utc": "2026-12-19T00:44:27Z"
+    },
+    "saasom/pillais-conjecture": {
+      "full_name": "saasom/pillais-conjecture",
+      "head_sha": "05781d5809eb2f13b2f67b2d608cb9300439d77f",
+      "bundle": "bundles/saasom__pillais-conjecture.tar.gz",
+      "bundle_bytes": 14043,
+      "lean_files": 4,
+      "sha256": "d848a078933fab07ed799213037b7f7c156be3db45c694e5752dcf62acb4c501",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T06:36:30Z"
+    },
+    "alpalbayrak91-boop/erdos633-similicuttable-palomar": {
+      "full_name": "alpalbayrak91-boop/erdos633-similicuttable-palomar",
+      "head_sha": "a596ee303dd061dbfe3c7edf58641880880c778b",
+      "bundle": "bundles/alpalbayrak91-boop__erdos633-similicuttable-palomar.tar.gz",
+      "bundle_bytes": 13832,
+      "lean_files": 2,
+      "sha256": "e5b7be373b1c3c564594118323b4954ba46985ea851e0c9dc05434101deb96dd",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T06:36:30Z"
+    },
+    "saasom/erdos-367-part-i": {
+      "full_name": "saasom/erdos-367-part-i",
+      "head_sha": "ca2c2781a5521dee10a441b05ef5a468542f0773",
+      "bundle": "bundles/saasom__erdos-367-part-i.tar.gz",
+      "bundle_bytes": 15732,
+      "lean_files": 4,
+      "sha256": "4ea75b552e418455ce8ceb45edb137695042092d2451a5586e6efb0ab87c4639",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T06:36:30Z"
+    },
+    "mnn31/erdos-675-twelve-palomar": {
+      "full_name": "mnn31/erdos-675-twelve-palomar",
+      "head_sha": "618b79fd59dacf3167f60d8f6319fe1a5fdb3339",
+      "bundle": "bundles/mnn31__erdos-675-twelve-palomar.tar.gz",
+      "bundle_bytes": 9070,
+      "lean_files": 5,
+      "sha256": "ccb05e8a47d337d21cfa64b9125638bf19e677cbefdb22ce80905579fe38112b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T06:36:30Z"
+    },
+    "mnn31/erdos-836-palomar": {
+      "full_name": "mnn31/erdos-836-palomar",
+      "head_sha": "9636c2a045fba8de34b69d0dceb5a847e5f00047",
+      "bundle": "bundles/mnn31__erdos-836-palomar.tar.gz",
+      "bundle_bytes": 12417,
+      "lean_files": 5,
+      "sha256": "b331aed267e6a01bf1cd77f8576088046c6ff08426efeff4377ab53c5ea4d2c4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T06:36:31Z"
+    },
+    "Ranbaixin/palomar-mo-139299": {
+      "full_name": "Ranbaixin/palomar-mo-139299",
+      "head_sha": "5f5364af5be6e3830dec444d4d255afb1568bc3f",
+      "bundle": "bundles/Ranbaixin__palomar-mo-139299.tar.gz",
+      "bundle_bytes": 20916,
+      "lean_files": 6,
+      "sha256": "782e071cb3429f00fcb6092d85cd3efff79daa2213532608f28eab88d7c79439",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T06:36:31Z"
+    },
+    "jasonjche/attention-parity": {
+      "full_name": "jasonjche/attention-parity",
+      "head_sha": "f51f9c7c355ca1240897ff561a4cefc43de05d02",
+      "bundle": "bundles/jasonjche__attention-parity.tar.gz",
+      "bundle_bytes": 17701,
+      "lean_files": 10,
+      "sha256": "72f58d7b823fa150633ad650701278a54f3b15287ffc74afe8ad08309d76768d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T06:36:31Z"
+    },
+    "jasonjche/parity-accuracy": {
+      "full_name": "jasonjche/parity-accuracy",
+      "head_sha": "2d0d49ced37a480cb7495013f6fd71a982e888b8",
+      "bundle": "bundles/jasonjche__parity-accuracy.tar.gz",
+      "bundle_bytes": 21891,
+      "lean_files": 14,
+      "sha256": "56c93bb9949bfbe73d3680e01ad271e9fd840a44abda7b4d309252ab5b32f87c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T06:36:31Z"
+    },
+    "Tyorden/qudit-codes-lean": {
+      "full_name": "Tyorden/qudit-codes-lean",
+      "head_sha": "8c69c7a5847cafdcbaf2933d21de1e0b1881d7c6",
+      "bundle": "bundles/Tyorden__qudit-codes-lean.tar.gz",
+      "bundle_bytes": 21061,
+      "lean_files": 13,
+      "sha256": "9e28669a9aa17616341290285cb1220db0157af0df210468376f617f5ea985ab",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T06:36:31Z"
+    },
+    "Ranbaixin/palomar-mo-514484": {
+      "full_name": "Ranbaixin/palomar-mo-514484",
+      "head_sha": "099f2a6063e5d4bc3f6e80e7141163e1b5e84364",
+      "bundle": "bundles/Ranbaixin__palomar-mo-514484.tar.gz",
+      "bundle_bytes": 24132,
+      "lean_files": 2,
+      "sha256": "ab516bc4c640b02d7a53138d6f009be8589090e6c8878f70bd915511088e1dd7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T06:36:31Z"
+    },
+    "alpalbayrak91-boop/abdollahi-class2-palomar": {
+      "full_name": "alpalbayrak91-boop/abdollahi-class2-palomar",
+      "head_sha": "6bb75c239c1c8ff892c432008bd3404cbd27b4b7",
+      "bundle": "bundles/alpalbayrak91-boop__abdollahi-class2-palomar.tar.gz",
+      "bundle_bytes": 38073,
+      "lean_files": 2,
+      "sha256": "321db54a615080bc7bcffb9f59e58a5d82128083536917d5b99b57f814d26641",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T06:36:31Z"
+    },
+    "atp89/antipodal-threshold": {
+      "full_name": "atp89/antipodal-threshold",
+      "head_sha": "a37e5fe28392ebedf54721dfff33175801b0f89c",
+      "bundle": "bundles/atp89__antipodal-threshold.tar.gz",
+      "bundle_bytes": 56087,
+      "lean_files": 9,
+      "sha256": "fdf34729cc9fefee895c268d4f1e0ae48af0fe624c4039969d0e3f8383d2189a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T06:36:32Z"
+    },
+    "tunaovul/balandraud-addition-palomar": {
+      "full_name": "tunaovul/balandraud-addition-palomar",
+      "head_sha": "684851b893f410154f48696428acfe9ec54c9fa5",
+      "bundle": "bundles/tunaovul__balandraud-addition-palomar.tar.gz",
+      "bundle_bytes": 27221,
+      "lean_files": 5,
+      "sha256": "29aeb2053662e8cbb14511da86dbb3b1a720fc377392ab0906736f6cbf8e7e58",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T06:36:32Z"
+    },
+    "fortunto2/pbk-profile-lean": {
+      "full_name": "fortunto2/pbk-profile-lean",
+      "head_sha": "75651cd4ff3841ca37da79798673b7c3f2de300d",
+      "bundle": "bundles/fortunto2__pbk-profile-lean.tar.gz",
+      "bundle_bytes": 26361,
+      "lean_files": 15,
+      "sha256": "86c88b0fab4231a0d452d383c9781a7e7a4f2126514922ee3cfb2ed1549e94a0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T06:36:32Z"
     }
   }
 }
