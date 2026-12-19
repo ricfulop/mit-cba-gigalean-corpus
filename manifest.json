@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-19T12:33:57Z",
+  "updated_at_utc": "2026-12-19T12:34:01Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -1137,13 +1137,13 @@
     },
     "leanprover/TensorLib": {
       "full_name": "leanprover/TensorLib",
-      "head_sha": "aa21e3472474d4fce3439a4d38be728d520eaddf",
+      "head_sha": "424f8fd8f4851e0d97f05e4d45c196cc70b6d30d",
       "bundle": "bundles/leanprover__TensorLib.tar.gz",
-      "bundle_bytes": 93481,
+      "bundle_bytes": 93483,
       "lean_files": 21,
-      "sha256": "de5a74da0bf0faf5def3685ee18502dfdc9c90ead01dbefe4b0679048bbfda3b",
+      "sha256": "dacb4ff42f2b4f9ccbdf32da180d39469bfae4cb7a60f152f6a58b27ebbdef60",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T00:42:21Z"
+      "updated_at_utc": "2026-12-19T12:33:49Z"
     },
     "PatrickMassot/GlimpseOfLean": {
       "full_name": "PatrickMassot/GlimpseOfLean",
@@ -1157,13 +1157,13 @@
     },
     "leanprover-community/quote4": {
       "full_name": "leanprover-community/quote4",
-      "head_sha": "4169ba6aae5abe976d4bebcbc72b1c5172e10cec",
+      "head_sha": "8fd9207ab2d145907fc9e34d772fe56a188c195f",
       "bundle": "bundles/leanprover-community__quote4.tar.gz",
-      "bundle_bytes": 32600,
+      "bundle_bytes": 32603,
       "lean_files": 28,
-      "sha256": "7ffd24767f60995e0dc1827a49528ad284b059b3ddeda9935d0f845ebecd1d96",
+      "sha256": "9b0f52eb72bd8e9ade0e256875ca402db8ef2e9825105f853e549747dd446788",
       "status": "updated",
-      "updated_at_utc": "2026-12-17T12:35:21Z"
+      "updated_at_utc": "2026-12-19T12:33:49Z"
     },
     "GaloisInc/zkLean": {
       "full_name": "GaloisInc/zkLean",
@@ -5537,13 +5537,13 @@
     },
     "leanprover/sos": {
       "full_name": "leanprover/sos",
-      "head_sha": "fb7ae417609093f04cf0608dc92e9343550c2ae4",
+      "head_sha": "8ba6c3434b3943527947a60c2d1d15a54dc142e5",
       "bundle": "bundles/leanprover__sos.tar.gz",
-      "bundle_bytes": 111449,
-      "lean_files": 54,
-      "sha256": "4e8eee3a635ce5fc63e0765c45b3ae86b173639b2400febacdd5ae245194c619",
+      "bundle_bytes": 112154,
+      "lean_files": 55,
+      "sha256": "96cf36dd96a246b3ce0ded3795b0f3a9c9e437b9a8b94223a1213394e2f1e9f4",
       "status": "updated",
-      "updated_at_utc": "2026-12-09T18:36:49Z"
+      "updated_at_utc": "2026-12-19T12:33:50Z"
     },
     "abdoo8080/lean-cvc5": {
       "full_name": "abdoo8080/lean-cvc5",
@@ -12745,13 +12745,13 @@
     },
     "mathdiscoveries/cayley-graphs-second-eigenvalue": {
       "full_name": "mathdiscoveries/cayley-graphs-second-eigenvalue",
-      "head_sha": "345a30b37fadf6561baa7f258342ec81ca3b46a0",
+      "head_sha": "dcff25b9e0653aeed4de92966c98363c75ce5fce",
       "bundle": "bundles/mathdiscoveries__cayley-graphs-second-eigenvalue.tar.gz",
-      "bundle_bytes": 114859,
-      "lean_files": 14,
-      "sha256": "e8ec20a5f492e412f11d95bc7eca3cbbeaebd96425f60a99c96bac4d4ee9b9be",
+      "bundle_bytes": 116974,
+      "lean_files": 15,
+      "sha256": "2ed25ece1026d81cc332b8679b583af838111763f022ffceaf406aa9fdc9f3dc",
       "status": "updated",
-      "updated_at_utc": "2026-12-11T00:55:38Z"
+      "updated_at_utc": "2026-12-19T12:33:50Z"
     },
     "Dominik-O22/open-problems": {
       "full_name": "Dominik-O22/open-problems",
@@ -12765,13 +12765,13 @@
     },
     "mathdiscoveries/subword-order-homology-sundaram": {
       "full_name": "mathdiscoveries/subword-order-homology-sundaram",
-      "head_sha": "12fabdb57b082b1fdd4333988fa9cbf8131c59f9",
+      "head_sha": "61bf1c48c5a56e0e780dec2b84cf46d19efd7f1f",
       "bundle": "bundles/mathdiscoveries__subword-order-homology-sundaram.tar.gz",
-      "bundle_bytes": 132438,
+      "bundle_bytes": 132860,
       "lean_files": 12,
-      "sha256": "3792c315707663d5cbb4f1e9115cd2900432524f8cbd14269dc83ce50bc997a6",
+      "sha256": "d26646d0d9818848e53b6df352afdf308aa0925871b73b16d9e7eb9c4966a623",
       "status": "updated",
-      "updated_at_utc": "2026-12-12T06:45:57Z"
+      "updated_at_utc": "2026-12-19T12:33:50Z"
     },
     "Dominik-O22/oeis-a091984": {
       "full_name": "Dominik-O22/oeis-a091984",
@@ -12815,13 +12815,13 @@
     },
     "mathdiscoveries/gcd-omega-graph-chromatic-number": {
       "full_name": "mathdiscoveries/gcd-omega-graph-chromatic-number",
-      "head_sha": "29588ddd887b340ca5e6e6a21f0b3bd5ae39761e",
+      "head_sha": "8e3773147db4520fc6522b8cb3449aeef3e02955",
       "bundle": "bundles/mathdiscoveries__gcd-omega-graph-chromatic-number.tar.gz",
-      "bundle_bytes": 214402,
+      "bundle_bytes": 216501,
       "lean_files": 21,
-      "sha256": "897206247a11266a31ec6498302ccd3429d6ccd73d344617389b452824deff30",
+      "sha256": "73fecb30b8eaf76877916808a078a3fed75f60032e85175c61877a2c32e65c41",
       "status": "updated",
-      "updated_at_utc": "2026-12-11T00:55:39Z"
+      "updated_at_utc": "2026-12-19T12:33:50Z"
     },
     "ankpradh/maxlat-inexpressibility": {
       "full_name": "ankpradh/maxlat-inexpressibility",
@@ -12865,13 +12865,13 @@
     },
     "abc1203/lean-math-results": {
       "full_name": "abc1203/lean-math-results",
-      "head_sha": "831fd51167cdb5667e975203f6760e6d82afb8a4",
+      "head_sha": "2392d6c5615ea5b4a7af737c37a087232198455d",
       "bundle": "bundles/abc1203__lean-math-results.tar.gz",
-      "bundle_bytes": 213235,
+      "bundle_bytes": 213233,
       "lean_files": 191,
-      "sha256": "4bcf55b26ab8c2dde21b9b088e38fc69707085c87f212c60866a8399337982a6",
+      "sha256": "57d3d4c1291844c0db649c62322597043f84fb31ccc28a5df00f27aae89f8e5a",
       "status": "updated",
-      "updated_at_utc": "2026-12-18T06:40:44Z"
+      "updated_at_utc": "2026-12-19T12:33:50Z"
     },
     "jquesnelle/deterministic-factoring-l12-almost-all-lean": {
       "full_name": "jquesnelle/deterministic-factoring-l12-almost-all-lean",
@@ -22072,6 +22072,86 @@
       "sha256": "ad26a4b261e6084f9ae21a9339b2efc11e400cc3db7e905b8089798007145e58",
       "status": "updated",
       "updated_at_utc": "2026-12-19T12:33:49Z"
+    },
+    "math-optimization-problems/c57c-univalent-bloch-constant": {
+      "full_name": "math-optimization-problems/c57c-univalent-bloch-constant",
+      "head_sha": "2f1ac53dc35862f4dcc4687638262dbd8b038686",
+      "bundle": "bundles/math-optimization-problems__c57c-univalent-bloch-constant.tar.gz",
+      "bundle_bytes": 177352,
+      "lean_files": 62,
+      "sha256": "f524dec8205728a6e30f999ee01688d9757d4519053d28d5dff7b59800224bf2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T12:33:49Z"
+    },
+    "stalex444/arithmetic-of-time-finite-resolution": {
+      "full_name": "stalex444/arithmetic-of-time-finite-resolution",
+      "head_sha": "7817bff8feff100ec49b26de6dd4de928ce9d4db",
+      "bundle": "bundles/stalex444__arithmetic-of-time-finite-resolution.tar.gz",
+      "bundle_bytes": 221360,
+      "lean_files": 48,
+      "sha256": "939d8ad65d54932613abe79373f9bfa1f874224a920e1fc268574c13a969095d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T12:33:49Z"
+    },
+    "JasonPBell/JacobsonLean": {
+      "full_name": "JasonPBell/JacobsonLean",
+      "head_sha": "f9882217d2c9edb91820d2a28dad4ee0cfaa62d2",
+      "bundle": "bundles/JasonPBell__JacobsonLean.tar.gz",
+      "bundle_bytes": 146833,
+      "lean_files": 2,
+      "sha256": "7c1f85fa957fc6c4c70c5ed3118d583fa0b9d713448382d839930a3ee4e001e2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T12:33:50Z"
+    },
+    "pusulurikrishna/AIAssistedLeanTensorRank_neuro": {
+      "full_name": "pusulurikrishna/AIAssistedLeanTensorRank_neuro",
+      "head_sha": "dec780451a401f7bc7b92788fc0cccdab88d2298",
+      "bundle": "bundles/pusulurikrishna__AIAssistedLeanTensorRank_neuro.tar.gz",
+      "bundle_bytes": 41755,
+      "lean_files": 7,
+      "sha256": "07b09d63507620353d95dcd3af952afd2e578e25f90edb149fec8a21646c5ee6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T12:33:50Z"
+    },
+    "UPerna/hilbert-fifth-lean": {
+      "full_name": "UPerna/hilbert-fifth-lean",
+      "head_sha": "802e88ff5e221e247603e05a74f5c566efb71956",
+      "bundle": "bundles/UPerna__hilbert-fifth-lean.tar.gz",
+      "bundle_bytes": 286186,
+      "lean_files": 10,
+      "sha256": "cefe6b34544aeab4a6a0d5a37317f7135ec9ca4a56478ad9bdcac9d6ba15d0db",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T12:33:50Z"
+    },
+    "MColbrook/boundary-spectrum-cyclicity-lean": {
+      "full_name": "MColbrook/boundary-spectrum-cyclicity-lean",
+      "head_sha": "62d4cfcc63ce12a26a4c2b922f0215e82aecf5c1",
+      "bundle": "bundles/MColbrook__boundary-spectrum-cyclicity-lean.tar.gz",
+      "bundle_bytes": 315347,
+      "lean_files": 125,
+      "sha256": "146c0cc3a2cf2c01471fe6e0dd947a2982cb0b18a293c5a7d71531588a18ab45",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T12:33:50Z"
+    },
+    "math-optimization-problems/c10b-complex-grothendieck-constant": {
+      "full_name": "math-optimization-problems/c10b-complex-grothendieck-constant",
+      "head_sha": "c3f06f0f360627fafca8b02f15c1f1eccfd182aa",
+      "bundle": "bundles/math-optimization-problems__c10b-complex-grothendieck-constant.tar.gz",
+      "bundle_bytes": 250188,
+      "lean_files": 177,
+      "sha256": "bb8a4fca562dd2e306a26cdf2293cfb97fd1d9f924588776aa228806d1a4e91c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T12:33:50Z"
+    },
+    "shaivsaga/formal-conjectures-proofs": {
+      "full_name": "shaivsaga/formal-conjectures-proofs",
+      "head_sha": "0cb926d68d8df38bd2267e4b1558c18df6db38b6",
+      "bundle": "bundles/shaivsaga__formal-conjectures-proofs.tar.gz",
+      "bundle_bytes": 262521,
+      "lean_files": 169,
+      "sha256": "fceb5171a5d79ce30c9eb9eac3648d712192b36603693927bb06038a12d714ea",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T12:33:50Z"
     }
   }
 }
