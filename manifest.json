@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-19T12:47:12Z",
+  "updated_at_utc": "2026-12-19T18:34:12Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -2767,13 +2767,13 @@
     },
     "dwrensha/tryAtEachStep": {
       "full_name": "dwrensha/tryAtEachStep",
-      "head_sha": "67801b862eea3d14ff0a744ad238f29b4265ade1",
+      "head_sha": "0713193e8778044af0a4c1cf5a2b15588d9203cb",
       "bundle": "bundles/dwrensha__tryAtEachStep.tar.gz",
       "bundle_bytes": 14929,
       "lean_files": 5,
-      "sha256": "6f9e5383c58e35b74ea14d67893cd33ad526afd88922afcc71f3476257443a96",
+      "sha256": "58ea276e3ffd2db57b57efd0d7796ed5f11e4732cfa1a013930276e782a4c935",
       "status": "updated",
-      "updated_at_utc": "2026-12-16T00:46:43Z"
+      "updated_at_utc": "2026-12-19T18:34:12Z"
     },
     "math-inc/FrontierMathOpen-Hypergraphs": {
       "full_name": "math-inc/FrontierMathOpen-Hypergraphs",
@@ -22482,6 +22482,146 @@
       "sha256": "15df92ba9523a4d88acadd2719e7db6c374466b7a4163a4f443075a60341f88d",
       "status": "updated",
       "updated_at_utc": "2026-12-19T12:46:08Z"
+    },
+    "QuantQJ/palomar-oeis-a166944": {
+      "full_name": "QuantQJ/palomar-oeis-a166944",
+      "head_sha": "6afaba1b2b1b576218bf5cbdb2f8a5e8d659bbbf",
+      "bundle": "bundles/QuantQJ__palomar-oeis-a166944.tar.gz",
+      "bundle_bytes": 11804,
+      "lean_files": 3,
+      "sha256": "c13ceaaf79f136a8bc262ac06891273dce0e9372828353ef230bb930051d3fed",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T18:34:10Z"
+    },
+    "dumbjack/erdos-738-lean": {
+      "full_name": "dumbjack/erdos-738-lean",
+      "head_sha": "62612ce1d832962af00be505a74f09f305a8ffea",
+      "bundle": "bundles/dumbjack__erdos-738-lean.tar.gz",
+      "bundle_bytes": 10920,
+      "lean_files": 4,
+      "sha256": "784db11de3b40776c957b929869592df8bf691c7b9fcbe9c1311ea54bca0b83b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T18:34:10Z"
+    },
+    "josh150/four-move-rankings": {
+      "full_name": "josh150/four-move-rankings",
+      "head_sha": "231221baa0fd49b8f006a157492a4e1b499bf015",
+      "bundle": "bundles/josh150__four-move-rankings.tar.gz",
+      "bundle_bytes": 21293,
+      "lean_files": 3,
+      "sha256": "9df0937af0fb95cfda0bf1a6a187b18245fa8325a0ab4e934d07ba6fb30a3931",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T18:34:10Z"
+    },
+    "Miyukaze/who-is-born-first-lean": {
+      "full_name": "Miyukaze/who-is-born-first-lean",
+      "head_sha": "e9418988ff3675a982a1e1dc0b3d1fe07d026e7d",
+      "bundle": "bundles/Miyukaze__who-is-born-first-lean.tar.gz",
+      "bundle_bytes": 22308,
+      "lean_files": 11,
+      "sha256": "9764477234ce6c24495acc2ee8346d811e0e0d8747a914021bcb98462fc48d12",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T18:34:10Z"
+    },
+    "TWildberger/oeis-a251758": {
+      "full_name": "TWildberger/oeis-a251758",
+      "head_sha": "2aff3d533c6efa3d8d9170f91f9b6490f14a4454",
+      "bundle": "bundles/TWildberger__oeis-a251758.tar.gz",
+      "bundle_bytes": 30205,
+      "lean_files": 4,
+      "sha256": "e67ab208dba1bba17790b04829fca84e4d57c9066bee60d4c35a303c64e9a179",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T18:34:11Z"
+    },
+    "nyapicom/erdos98-upper-bound": {
+      "full_name": "nyapicom/erdos98-upper-bound",
+      "head_sha": "37b5e64225cc049589f2b4e37d98cde2b2afaf4a",
+      "bundle": "bundles/nyapicom__erdos98-upper-bound.tar.gz",
+      "bundle_bytes": 21487,
+      "lean_files": 7,
+      "sha256": "f2947a40a6074686d905cf15eaeef66c67cfa4248aa37ea173fd1e2c9f6a7eef",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T18:34:11Z"
+    },
+    "Douris/erdos-611-cobipartite": {
+      "full_name": "Douris/erdos-611-cobipartite",
+      "head_sha": "be662f1630ab8606ca13d705a9c2529ccff13143",
+      "bundle": "bundles/Douris__erdos-611-cobipartite.tar.gz",
+      "bundle_bytes": 19069,
+      "lean_files": 2,
+      "sha256": "ca041eb7fb3080de87e8f1093d025f98cd6899bc2747db2a99b822a391a84c79",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T18:34:11Z"
+    },
+    "mathdiscoveries/arxiv-1704-08455-digraph-pcp-kernel": {
+      "full_name": "mathdiscoveries/arxiv-1704-08455-digraph-pcp-kernel",
+      "head_sha": "835ef28f8c2ec6f97c2dbadf46332dfa2f8c025b",
+      "bundle": "bundles/mathdiscoveries__arxiv-1704-08455-digraph-pcp-kernel.tar.gz",
+      "bundle_bytes": 18032,
+      "lean_files": 7,
+      "sha256": "fa621c7fcadb1329d78ec64953c551d01bd5a205b64b8e0599302bfb87516f9b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T18:34:11Z"
+    },
+    "hutchisonkim/quartic-subtraction-periods": {
+      "full_name": "hutchisonkim/quartic-subtraction-periods",
+      "head_sha": "3dd6b7f69091b6450aa1a9d74798e16593e613d0",
+      "bundle": "bundles/hutchisonkim__quartic-subtraction-periods.tar.gz",
+      "bundle_bytes": 32877,
+      "lean_files": 8,
+      "sha256": "2ce1377ed40539bc54c95ce070de0ab2e5f64f9b4e7e80263230d6d489726171",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T18:34:11Z"
+    },
+    "ExtremeRay/kummer-2413": {
+      "full_name": "ExtremeRay/kummer-2413",
+      "head_sha": "71e708c9f10d4e5e0bc5d23d539447a1b81bad2d",
+      "bundle": "bundles/ExtremeRay__kummer-2413.tar.gz",
+      "bundle_bytes": 48467,
+      "lean_files": 34,
+      "sha256": "6c12e0a0e4066f2996c3336282ed536e7a9cd61284abb09d86b23f84a15218e2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T18:34:11Z"
+    },
+    "nyapicom/erdos91-eight": {
+      "full_name": "nyapicom/erdos91-eight",
+      "head_sha": "987193949232df1082caba4d8b772601d518c5b8",
+      "bundle": "bundles/nyapicom__erdos91-eight.tar.gz",
+      "bundle_bytes": 54464,
+      "lean_files": 7,
+      "sha256": "19aea310abc13ac6ee5792a6398469bb8f526694c954d58fe92d275be268032e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T18:34:11Z"
+    },
+    "9mdlr975/strong-coloring-cycles-four": {
+      "full_name": "9mdlr975/strong-coloring-cycles-four",
+      "head_sha": "0d33802290e1c1dd50749f307de335178afcbc39",
+      "bundle": "bundles/9mdlr975__strong-coloring-cycles-four.tar.gz",
+      "bundle_bytes": 45314,
+      "lean_files": 30,
+      "sha256": "4dd2952c4d5757737d8a0732ad68a52dfa44b7ffaee24c9b2efde866840a509a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T18:34:11Z"
+    },
+    "bogdan27182/htm2-paper": {
+      "full_name": "bogdan27182/htm2-paper",
+      "head_sha": "a9ec40d8f5ffb27a9f1e0105054d8fe92cbd68d8",
+      "bundle": "bundles/bogdan27182__htm2-paper.tar.gz",
+      "bundle_bytes": 49001,
+      "lean_files": 27,
+      "sha256": "5a9bba46f7894de020e3cea16705b07579a05a02f6a66c7f599060a2ca561316",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T18:34:12Z"
+    },
+    "sorukumar/safegcd-polyhedral-bounds-lean": {
+      "full_name": "sorukumar/safegcd-polyhedral-bounds-lean",
+      "head_sha": "39696ef8a214a1e724085953554f36d0f9fb3a8f",
+      "bundle": "bundles/sorukumar__safegcd-polyhedral-bounds-lean.tar.gz",
+      "bundle_bytes": 68767,
+      "lean_files": 10,
+      "sha256": "716ced2cd31f72c519288ba5fb51be9cfd39850115a1e36b8159bbb1a2ec3423",
+      "status": "updated",
+      "updated_at_utc": "2026-12-19T18:34:12Z"
     }
   }
 }
