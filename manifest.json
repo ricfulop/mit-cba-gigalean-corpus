@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-20T12:36:06Z",
+  "updated_at_utc": "2026-12-20T12:36:10Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -1097,13 +1097,13 @@
     },
     "JOSHCLUNE/LeanHammer": {
       "full_name": "JOSHCLUNE/LeanHammer",
-      "head_sha": "93ab54b694b29352ac4a5862cd218a314c4501bd",
+      "head_sha": "3b13fb04598de5655fbcc8b678efd43d6eff6ad1",
       "bundle": "bundles/JOSHCLUNE__LeanHammer.tar.gz",
-      "bundle_bytes": 37484,
+      "bundle_bytes": 37489,
       "lean_files": 10,
-      "sha256": "12a77cd2b533a5580a93e14ba143a87b3965bdea3dd36e7beed72081428f36ea",
+      "sha256": "a62b9a2e81b956510e69215d3c14d7e8156ec24969d5fd362d7fb455b12f3697",
       "status": "updated",
-      "updated_at_utc": "2026-12-08T00:46:25Z"
+      "updated_at_utc": "2026-12-20T12:36:06Z"
     },
     "leanprover-community/mathlib-phrasebook": {
       "full_name": "leanprover-community/mathlib-phrasebook",
@@ -14895,13 +14895,13 @@
     },
     "ahaytoumi97/erdos-943-seven-eighteenths": {
       "full_name": "ahaytoumi97/erdos-943-seven-eighteenths",
-      "head_sha": "76739482680f5b769ff4ac3695e6b44b44a2e4ef",
+      "head_sha": "9d2f1b475781e35c329af7263de99b16e992809e",
       "bundle": "bundles/ahaytoumi97__erdos-943-seven-eighteenths.tar.gz",
-      "bundle_bytes": 101621,
+      "bundle_bytes": 101842,
       "lean_files": 11,
-      "sha256": "7e9f6e9ba9b3a1f821c77baee7b55f1935a2b535d4e6ad556aeeb55ab40e1743",
+      "sha256": "7df92d4423312eeb4f1c310cd3e76dc54ba450f7ecdd757e699123c8fb336d1a",
       "status": "updated",
-      "updated_at_utc": "2026-12-20T06:38:16Z"
+      "updated_at_utc": "2026-12-20T12:36:06Z"
     },
     "skyho0526/cyclic-colors-hanoi": {
       "full_name": "skyho0526/cyclic-colors-hanoi",
@@ -15055,13 +15055,13 @@
     },
     "mathdiscoveries/optimal-frustration-free-gap-thresholds": {
       "full_name": "mathdiscoveries/optimal-frustration-free-gap-thresholds",
-      "head_sha": "25cec985a92925f89d27eee8afe28bd2b5d0f8a7",
+      "head_sha": "25a1dc30f902e18022e1f4c1acb4e5ab5d41a844",
       "bundle": "bundles/mathdiscoveries__optimal-frustration-free-gap-thresholds.tar.gz",
-      "bundle_bytes": 94616,
+      "bundle_bytes": 94768,
       "lean_files": 11,
-      "sha256": "89e9508bc7331e9348bbeedd8a0cfe111a9f8f1137c38b0d6290910d196430df",
+      "sha256": "1d0f22f58bc1db50260f4ed2f69c217311420d5a621e46f8b5e571aae1196849",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T12:33:50Z"
+      "updated_at_utc": "2026-12-20T12:36:07Z"
     },
     "bjoernkjoshanssen/martin": {
       "full_name": "bjoernkjoshanssen/martin",
@@ -22145,13 +22145,13 @@
     },
     "shaivsaga/formal-conjectures-proofs": {
       "full_name": "shaivsaga/formal-conjectures-proofs",
-      "head_sha": "2d970e7fb570ea1a9233ab9294d977a9475ed9a0",
+      "head_sha": "442ec5f27e219eab8c67ec065e629d26c4c5089b",
       "bundle": "bundles/shaivsaga__formal-conjectures-proofs.tar.gz",
-      "bundle_bytes": 521010,
-      "lean_files": 201,
-      "sha256": "8a4a2c4faadd86233b81d339ebe7674b2bf8e953afa7c0461ab3d271890abce7",
+      "bundle_bytes": 689464,
+      "lean_files": 218,
+      "sha256": "c9d16613e45159d719718bb93d32eaaa6adce036373d39deebf1b10ea3c38e7c",
       "status": "updated",
-      "updated_at_utc": "2026-12-20T06:38:18Z"
+      "updated_at_utc": "2026-12-20T12:36:07Z"
     },
     "NeillClift/knuth-stolarsky": {
       "full_name": "NeillClift/knuth-stolarsky",
@@ -22765,13 +22765,13 @@
     },
     "math-optimization-problems/c45a-romanoff-constant": {
       "full_name": "math-optimization-problems/c45a-romanoff-constant",
-      "head_sha": "17edc1fb552d61664141b60e2064767e0a1d2c07",
+      "head_sha": "f21a76a3b54c86f4b974b55879e18e5a7d554180",
       "bundle": "bundles/math-optimization-problems__c45a-romanoff-constant.tar.gz",
-      "bundle_bytes": 283880,
-      "lean_files": 32,
-      "sha256": "ecc2d7c6fc144071a7740383a7ca02fee1a8e44cbb63e5157e999df608351be8",
+      "bundle_bytes": 644194,
+      "lean_files": 53,
+      "sha256": "2331152f769818205203344ea5d39018a30b24c2c14edfb69425eb80857fd086",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T18:34:16Z"
+      "updated_at_utc": "2026-12-20T12:36:07Z"
     },
     "evnsnclr/spencer-10c-liminf-palomar": {
       "full_name": "evnsnclr/spencer-10c-liminf-palomar",
@@ -23815,13 +23815,13 @@
     },
     "egor1729/polytope-approximation-lean": {
       "full_name": "egor1729/polytope-approximation-lean",
-      "head_sha": "72b86b43e5bda9729ba04347beb50e895588f7c5",
+      "head_sha": "aa606f2ebba66e2f67a3a2b0ab9665d1a3814b54",
       "bundle": "bundles/egor1729__polytope-approximation-lean.tar.gz",
-      "bundle_bytes": 309916,
+      "bundle_bytes": 309970,
       "lean_files": 41,
-      "sha256": "dc6b328a8a203825cd488da3cadd4b2c7421d47040d3f8411ce8dd43cbbf3d31",
+      "sha256": "34904ecfaaf28a9291473e869dfa1d9257359e3420b1794d15c8ee6b74c85ae9",
       "status": "updated",
-      "updated_at_utc": "2026-12-20T06:38:17Z"
+      "updated_at_utc": "2026-12-20T12:36:07Z"
     },
     "math-optimization-problems/c94a-online-bin-packing": {
       "full_name": "math-optimization-problems/c94a-online-bin-packing",
@@ -23925,13 +23925,13 @@
     },
     "gdroguski/gundersen-8": {
       "full_name": "gdroguski/gundersen-8",
-      "head_sha": "04050d6d2bbb5652d1d73e05e3e7c231be809117",
+      "head_sha": "2f9d0abddca527e49b6d9e230d00f8f465508db4",
       "bundle": "bundles/gdroguski__gundersen-8.tar.gz",
-      "bundle_bytes": 23889,
+      "bundle_bytes": 23976,
       "lean_files": 8,
-      "sha256": "edc30103667af50d6d6e69671da33a203c99111cb15fa104465c2561e549ca1e",
+      "sha256": "3d07ab1de846ce7b4a7d4ed13670233e8f408f9f02b13ddb00ad7ceeeaa3e05f",
       "status": "updated",
-      "updated_at_utc": "2026-12-20T06:38:18Z"
+      "updated_at_utc": "2026-12-20T12:36:07Z"
     },
     "linh-math-proofs/liu-2611-33631-i889fee1d": {
       "full_name": "linh-math-proofs/liu-2611-33631-i889fee1d",
@@ -24452,6 +24452,86 @@
       "sha256": "5f88dd467e337737cb45df37cddceee91c39287a542d5173fa27945b1ef1ff90",
       "status": "updated",
       "updated_at_utc": "2026-12-20T12:36:06Z"
+    },
+    "truth-mines/common-two-queue": {
+      "full_name": "truth-mines/common-two-queue",
+      "head_sha": "318597cebd33c9c63aa5bae8fbe792085fa4d409",
+      "bundle": "bundles/truth-mines__common-two-queue.tar.gz",
+      "bundle_bytes": 131476,
+      "lean_files": 104,
+      "sha256": "26d4c0a8dd4460325049294ab57efa2d1fc06bdecd737c3be8be43027fb9f83d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T12:36:06Z"
+    },
+    "thearn/binary-autocorrelation-lean": {
+      "full_name": "thearn/binary-autocorrelation-lean",
+      "head_sha": "6e752f08d75e186ceeaefef7d48466c77474ad72",
+      "bundle": "bundles/thearn__binary-autocorrelation-lean.tar.gz",
+      "bundle_bytes": 160043,
+      "lean_files": 45,
+      "sha256": "17d451703e17ff100c8af48eb19b0a16f47936028bf6a835cbac3fd1fba73d55",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T12:36:06Z"
+    },
+    "dkrenn/singularity-analysis-lean": {
+      "full_name": "dkrenn/singularity-analysis-lean",
+      "head_sha": "98d94e1e5e8dcd612a8519e3a48c2df4cfc28088",
+      "bundle": "bundles/dkrenn__singularity-analysis-lean.tar.gz",
+      "bundle_bytes": 189213,
+      "lean_files": 43,
+      "sha256": "5bfa79bd9dbb447f35c58cddc5125671333b6d92cc0731a0671db02ed40b49dc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T12:36:06Z"
+    },
+    "joelcanary/congruent-number-curves-lean": {
+      "full_name": "joelcanary/congruent-number-curves-lean",
+      "head_sha": "b60153c0125ad2c7eeb84a373373360fcd6ccdc8",
+      "bundle": "bundles/joelcanary__congruent-number-curves-lean.tar.gz",
+      "bundle_bytes": 224303,
+      "lean_files": 60,
+      "sha256": "3e31d14fc7d405cdcf2027a58d0cb63feb548ae3dd037962344cac23d868d9b3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T12:36:06Z"
+    },
+    "igor-kortchemski/predator-prey-complete-graphs": {
+      "full_name": "igor-kortchemski/predator-prey-complete-graphs",
+      "head_sha": "57691d354b66b360d281fb2139aa568bd67efd08",
+      "bundle": "bundles/igor-kortchemski__predator-prey-complete-graphs.tar.gz",
+      "bundle_bytes": 210736,
+      "lean_files": 62,
+      "sha256": "b0957ab818eb7f38bc7d19b3d735b5bba55b79ef788508b840da31fe6d241428",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T12:36:06Z"
+    },
+    "lowrank/last-iterate-sgd-bound": {
+      "full_name": "lowrank/last-iterate-sgd-bound",
+      "head_sha": "e6fd1acb0dad9dcc8823e98d46e8eae5afed0ef2",
+      "bundle": "bundles/lowrank__last-iterate-sgd-bound.tar.gz",
+      "bundle_bytes": 225272,
+      "lean_files": 153,
+      "sha256": "3284c09a8bf878a8d0d3c9d58fb7a4fb739e692b5cfb308774a02b4d8cfac793",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T12:36:06Z"
+    },
+    "dlyakhov/polynomial-lieclosure": {
+      "full_name": "dlyakhov/polynomial-lieclosure",
+      "head_sha": "4384e80d14ae4ea46fad303e5689ff65b095e214",
+      "bundle": "bundles/dlyakhov__polynomial-lieclosure.tar.gz",
+      "bundle_bytes": 459590,
+      "lean_files": 291,
+      "sha256": "5a64b8cb7735a1f1a4a8eb678b005b20364eff65b2ee649bef50e4219420ec65",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T12:36:07Z"
+    },
+    "kpcpark/collusion-resistant-authorization": {
+      "full_name": "kpcpark/collusion-resistant-authorization",
+      "head_sha": "6041a1b01d01654fe27520078e0ccf0eaf3c3ca0",
+      "bundle": "bundles/kpcpark__collusion-resistant-authorization.tar.gz",
+      "bundle_bytes": 100102,
+      "lean_files": 12,
+      "sha256": "57471b9e275122d47530976595a61b1a5a4ddd3378400f54c66b56457f60dbbb",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T12:36:07Z"
     }
   }
 }
