@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-20T18:34:46Z",
+  "updated_at_utc": "2026-12-20T18:34:51Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -1367,13 +1367,13 @@
     },
     "leanprover/SampCert": {
       "full_name": "leanprover/SampCert",
-      "head_sha": "a2c53bb5ff790e729e252958060699b7eff898b9",
+      "head_sha": "170f03ac24af288719adb0eb2727516e53ddd61c",
       "bundle": "bundles/leanprover__SampCert.tar.gz",
-      "bundle_bytes": 138469,
+      "bundle_bytes": 138822,
       "lean_files": 108,
-      "sha256": "f3c6864afbe7ee2b1ee0f0ed16bcd2a12044d4c80f26bc2a60d785c9db9b09ea",
+      "sha256": "a608f34a2621b5997c7817e8aa1a4f47c142fd7830c08afad1981d3873daa97c",
       "status": "updated",
-      "updated_at_utc": "2026-12-08T00:46:28Z"
+      "updated_at_utc": "2026-12-20T18:34:43Z"
     },
     "digama0/lean4lean": {
       "full_name": "digama0/lean4lean",
@@ -3317,13 +3317,13 @@
     },
     "Halley-Lab/hee": {
       "full_name": "Halley-Lab/hee",
-      "head_sha": "1499997c8c61f6fa5d6052ae499729619a89a1e5",
+      "head_sha": "3b66e42d2138db0fa6a8a684e7194e4611017174",
       "bundle": "bundles/Halley-Lab__hee.tar.gz",
-      "bundle_bytes": 16285,
+      "bundle_bytes": 16565,
       "lean_files": 22,
-      "sha256": "741a42199b76ced7760c1e5889dabe916438c00cffb10e4c03789f7960ef9b0b",
+      "sha256": "b16c399470ee49e972af56b25ada96c721277308408840b1ddc900a7b8c4763a",
       "status": "updated",
-      "updated_at_utc": "2026-12-13T06:45:42Z"
+      "updated_at_utc": "2026-12-20T18:34:44Z"
     },
     "leanprover/lean-eval-leaderboard": {
       "full_name": "leanprover/lean-eval-leaderboard",
@@ -11835,13 +11835,13 @@
     },
     "posix4e/growing-verified-systems": {
       "full_name": "posix4e/growing-verified-systems",
-      "head_sha": "ca79e29f7946168a71edea4d654fb9c75c4744cc",
+      "head_sha": "b24027d92cd0016784d2e4f5bf6faf157ed91e29",
       "bundle": "bundles/posix4e__growing-verified-systems.tar.gz",
-      "bundle_bytes": 38691,
+      "bundle_bytes": 50194,
       "lean_files": 27,
-      "sha256": "56bb539f5e0714b72330c2c3ae7c4fd63fa24e6f88dee64ae978f7b62fa38110",
+      "sha256": "0bd2fcc9cad24b88d1673127f0f613001dcae6ac577688dcee6031496607cc4e",
       "status": "updated",
-      "updated_at_utc": "2026-12-13T18:38:56Z"
+      "updated_at_utc": "2026-12-20T18:34:43Z"
     },
     "hexpm/hex_solver": {
       "full_name": "hexpm/hex_solver",
@@ -13435,13 +13435,13 @@
     },
     "david44hello/paper_boyle-handelman-spectral-conjecture": {
       "full_name": "david44hello/paper_boyle-handelman-spectral-conjecture",
-      "head_sha": "97036fb14b6563c28705103128e98322acbae8d7",
+      "head_sha": "e298519b543f9bbe3c7f47cfaced8deceb078bab",
       "bundle": "bundles/david44hello__paper_boyle-handelman-spectral-conjecture.tar.gz",
-      "bundle_bytes": 327016,
+      "bundle_bytes": 327556,
       "lean_files": 28,
-      "sha256": "3bf2d4dea977fbeec58f13f508831def56b265f543cd97f52530ff60d7a1fda7",
+      "sha256": "70a985a9797870cbf82735b1f0fa458d572271b7b01f4feaaba3b81a7d5db274",
       "status": "updated",
-      "updated_at_utc": "2026-12-11T00:55:44Z"
+      "updated_at_utc": "2026-12-20T18:34:44Z"
     },
     "VanGogh7777/c153-lean": {
       "full_name": "VanGogh7777/c153-lean",
@@ -13525,13 +13525,13 @@
     },
     "david44hello/paper_lauret-linowitz-lens-spaces": {
       "full_name": "david44hello/paper_lauret-linowitz-lens-spaces",
-      "head_sha": "cf8ab3ededdcc35f941d15a614cb7da310033d05",
+      "head_sha": "2f1f7c703ddb81108f69f8f703ff9cab3b04b192",
       "bundle": "bundles/david44hello__paper_lauret-linowitz-lens-spaces.tar.gz",
-      "bundle_bytes": 237659,
+      "bundle_bytes": 238155,
       "lean_files": 21,
-      "sha256": "65f57d620683ea3b734735f25ef2d3d178bc7d40e743cef6c89fdd8f97884c1e",
+      "sha256": "f60a287d4a71fbc03adfce526d836db0394b2a09957b66bef045d0c73eee0b69",
       "status": "updated",
-      "updated_at_utc": "2026-12-11T00:55:45Z"
+      "updated_at_utc": "2026-12-20T18:34:44Z"
     },
     "ChironTheCentaur/rh-lab-littlewood-mod4": {
       "full_name": "ChironTheCentaur/rh-lab-littlewood-mod4",
@@ -14295,13 +14295,13 @@
     },
     "atodorov284/carlitz-independence": {
       "full_name": "atodorov284/carlitz-independence",
-      "head_sha": "98695f3c21f88c106dc7fc9ddb0394b47ce4c701",
+      "head_sha": "c17b07b533e1337d13f0b75d86315c196ad1f8a5",
       "bundle": "bundles/atodorov284__carlitz-independence.tar.gz",
-      "bundle_bytes": 392678,
+      "bundle_bytes": 392189,
       "lean_files": 182,
-      "sha256": "0ed3ec2659f3aa124ae2a3f61b973a7c0edbdc7aa350dff72d2c6262c04c3116",
+      "sha256": "fdf01d5da038e142d6fd18b9624a6239fbeafcb6ea54fb5f4c39236867b02f7c",
       "status": "updated",
-      "updated_at_utc": "2026-12-18T12:36:37Z"
+      "updated_at_utc": "2026-12-20T18:34:44Z"
     },
     "pae-labs/Diffo": {
       "full_name": "pae-labs/Diffo",
@@ -15135,13 +15135,13 @@
     },
     "VanGogh7777/c202-lean": {
       "full_name": "VanGogh7777/c202-lean",
-      "head_sha": "c2e815f3429d40d5737dc614f6ca45284005a123",
+      "head_sha": "fbb7344d4d5e4045def80f00892e11901c0881cf",
       "bundle": "bundles/VanGogh7777__c202-lean.tar.gz",
-      "bundle_bytes": 332092,
+      "bundle_bytes": 332082,
       "lean_files": 238,
-      "sha256": "079252202ed7d91bf107b05bccce0f26b59be1b29a8e5deab041f1ca8efd47e6",
+      "sha256": "57044c8aeffe946c1c7dd51308e422bc64e5f5bdfa17d6fc5340586de8dc92df",
       "status": "updated",
-      "updated_at_utc": "2026-12-12T06:45:59Z"
+      "updated_at_utc": "2026-12-20T18:34:44Z"
     },
     "ChironTheCentaur/rh-lab-ball-rivoal": {
       "full_name": "ChironTheCentaur/rh-lab-ball-rivoal",
@@ -19375,13 +19375,13 @@
     },
     "ityonemo/vsr": {
       "full_name": "ityonemo/vsr",
-      "head_sha": "b01a82bcb45dd95c04dd8fca171c0b09af585686",
+      "head_sha": "e293bcccd2b9c0729fd31c093e13055b5504bfaa",
       "bundle": "bundles/ityonemo__vsr.tar.gz",
-      "bundle_bytes": 175402,
-      "lean_files": 51,
-      "sha256": "23cb24c0972217d84b2914fc9b395e128cc8453cc4a2d6a26861a88b99f21f1d",
+      "bundle_bytes": 223642,
+      "lean_files": 64,
+      "sha256": "0b858183ba37ee51e7e2b3d14072cfb0538d7cdcdfbb55d105398765a7b34527",
       "status": "updated",
-      "updated_at_utc": "2026-12-20T06:38:20Z"
+      "updated_at_utc": "2026-12-20T18:34:44Z"
     },
     "izulin/thinmatmul": {
       "full_name": "izulin/thinmatmul",
@@ -20815,13 +20815,13 @@
     },
     "miolini/tlean": {
       "full_name": "miolini/tlean",
-      "head_sha": "728125ccb0e56748f4403d603aee770ee076ae41",
+      "head_sha": "4d3535a2baf1bd1ca167fdb8dc6ba9914d8dd5cb",
       "bundle": "bundles/miolini__tlean.tar.gz",
-      "bundle_bytes": 336120,
-      "lean_files": 70,
-      "sha256": "c8d1983f199e8269b1a9a50e87c436b1f8e7429748c7fafd438c93fd9c554030",
+      "bundle_bytes": 419892,
+      "lean_files": 101,
+      "sha256": "282c98306ac6a21f3b90f251a407ad42d85d2a0230e4008e97601eaa55a15d44",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T00:42:23Z"
+      "updated_at_utc": "2026-12-20T18:34:44Z"
     },
     "macgregor-sudo/projective-face-lattices": {
       "full_name": "macgregor-sudo/projective-face-lattices",
@@ -23955,13 +23955,13 @@
     },
     "gilbertalexandre/vacuum-transport-lean": {
       "full_name": "gilbertalexandre/vacuum-transport-lean",
-      "head_sha": "7f1a6d85ba6e7fdb1e2063f1825817302af29635",
+      "head_sha": "5971f0e874c723db083a595bc65a599ef4817275",
       "bundle": "bundles/gilbertalexandre__vacuum-transport-lean.tar.gz",
-      "bundle_bytes": 685423,
-      "lean_files": 74,
-      "sha256": "00294df277dadcbd3955f246e7e7f01f4be6c74889ad20c4b80378b98567fa5c",
+      "bundle_bytes": 1355728,
+      "lean_files": 471,
+      "sha256": "86d28b2c1b1b5abdb8e24b8f0ff14f0c158ad3d34b41aa5dbe6fb63e6669d734",
       "status": "updated",
-      "updated_at_utc": "2026-12-20T06:38:19Z"
+      "updated_at_utc": "2026-12-20T18:34:44Z"
     },
     "linh-math-proofs/razafimahatratra-2612-10138-c64ac47de": {
       "full_name": "linh-math-proofs/razafimahatratra-2612-10138-c64ac47de",
@@ -24005,13 +24005,13 @@
     },
     "1-13rm0d/sublemma": {
       "full_name": "1-13rm0d/sublemma",
-      "head_sha": "d05bd57e7fd7c148bed16375d77f81151e4ac61d",
+      "head_sha": "2b3552625773dac068afc367c7814a970c5e95c4",
       "bundle": "bundles/1-13rm0d__sublemma.tar.gz",
-      "bundle_bytes": 114071,
+      "bundle_bytes": 114078,
       "lean_files": 21,
-      "sha256": "04b1abdb4175edf71822b2bbaf354088e1d958f2340368fd05e87fe17c77ccb4",
+      "sha256": "8361bc0c144b2086b1c0cedb984c5e88e63b83d9b872c905031c19ffef94ddcf",
       "status": "updated",
-      "updated_at_utc": "2026-12-20T06:38:19Z"
+      "updated_at_utc": "2026-12-20T18:34:43Z"
     },
     "VanGogh7777/c201-lean": {
       "full_name": "VanGogh7777/c201-lean",
@@ -24772,6 +24772,46 @@
       "sha256": "386b1cc8690d61838ef31058cb2616c3c050f312472dafb2996f49e2839ace75",
       "status": "updated",
       "updated_at_utc": "2026-12-20T18:34:43Z"
+    },
+    "obinnaokechukwu/math-results": {
+      "full_name": "obinnaokechukwu/math-results",
+      "head_sha": "320e99bf3ce08ed237b8e59ad11bff89e92e92ea",
+      "bundle": "bundles/obinnaokechukwu__math-results.tar.gz",
+      "bundle_bytes": 641973,
+      "lean_files": 431,
+      "sha256": "5fc86c70ef17522145a4d93de277d1dd67583cebc48c187bf9d5297fb83bf4b7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T18:34:43Z"
+    },
+    "dotcsv/ErdosProblems": {
+      "full_name": "dotcsv/ErdosProblems",
+      "head_sha": "ca173695c800130e4453ba1987dd886d603ba5fd",
+      "bundle": "bundles/dotcsv__ErdosProblems.tar.gz",
+      "bundle_bytes": 838997,
+      "lean_files": 78,
+      "sha256": "57de85ab09b5dde70bfe30f687f0f74e93ec505549fd92607f281679669b478a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T18:34:43Z"
+    },
+    "david44hello/paper_high-dimensional-spin-glass-frsb": {
+      "full_name": "david44hello/paper_high-dimensional-spin-glass-frsb",
+      "head_sha": "fc722fde27ac77ee6176375896a603ea133ae0f7",
+      "bundle": "bundles/david44hello__paper_high-dimensional-spin-glass-frsb.tar.gz",
+      "bundle_bytes": 84393,
+      "lean_files": 37,
+      "sha256": "b82375f68a1ccd7a4549587629dbbb75217e85e3877c3dca092143d3e45f77dd",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T18:34:44Z"
+    },
+    "volodimier/connected-sombor-turan": {
+      "full_name": "volodimier/connected-sombor-turan",
+      "head_sha": "3c13c15bcb92b94d63bbbdac1577a802289aae2d",
+      "bundle": "bundles/volodimier__connected-sombor-turan.tar.gz",
+      "bundle_bytes": 60221,
+      "lean_files": 38,
+      "sha256": "60414587ad79f00f1d304f01f86b646b0049e87ecf5402197dc516126f659dfd",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T18:34:44Z"
     }
   }
 }
