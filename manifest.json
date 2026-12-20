@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-20T06:38:15Z",
+  "updated_at_utc": "2026-12-20T06:38:20Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -23482,6 +23482,156 @@
       "sha256": "2e47f991f1348a0a71e93f7a7f621382bd4de1b2939395f3efaf68c6480e39bc",
       "status": "updated",
       "updated_at_utc": "2026-12-20T06:38:15Z"
+    },
+    "hutchisonkim/bracket-shift-collisions": {
+      "full_name": "hutchisonkim/bracket-shift-collisions",
+      "head_sha": "655d261891ea3bac7bc62a2bd226b3d4000aef0d",
+      "bundle": "bundles/hutchisonkim__bracket-shift-collisions.tar.gz",
+      "bundle_bytes": 33732,
+      "lean_files": 14,
+      "sha256": "d99c8545ecdba4f2e78c26cf038eb485379786990705d311c51d8f10846356f4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T06:38:15Z"
+    },
+    "mathdiscoveries/arxiv-2103-17140-deeply-critical-oriented-clique": {
+      "full_name": "mathdiscoveries/arxiv-2103-17140-deeply-critical-oriented-clique",
+      "head_sha": "98a0bb2e425b6f40ca56088d534387ccdc0c3fc2",
+      "bundle": "bundles/mathdiscoveries__arxiv-2103-17140-deeply-critical-oriented-clique.tar.gz",
+      "bundle_bytes": 26580,
+      "lean_files": 7,
+      "sha256": "b8b631c863864e445e6d43f33860a9b92689601301d084acad46c6f1ed6e60ed",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T06:38:15Z"
+    },
+    "syzygy1/DoroLean": {
+      "full_name": "syzygy1/DoroLean",
+      "head_sha": "9504af2f53aaff538bf0e2800cc101b152e20132",
+      "bundle": "bundles/syzygy1__DoroLean.tar.gz",
+      "bundle_bytes": 43168,
+      "lean_files": 20,
+      "sha256": "ca27be0b54e342b3f517793c16bad879b15293473b1a652c3fb65d30d11a62bd",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T06:38:15Z"
+    },
+    "math-optimization-problems/c3b-kakeya-sum-difference": {
+      "full_name": "math-optimization-problems/c3b-kakeya-sum-difference",
+      "head_sha": "f085c8f90ddfc68273feee05b121a921342d963b",
+      "bundle": "bundles/math-optimization-problems__c3b-kakeya-sum-difference.tar.gz",
+      "bundle_bytes": 56085,
+      "lean_files": 8,
+      "sha256": "ae1528c9d72b2b0fd2185cfdebfa7b3fd1bb5ae3c34c6b0cdc8f91f6edc636a7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T06:38:15Z"
+    },
+    "cpsbvbng26-dotcom/golden-window-palomar": {
+      "full_name": "cpsbvbng26-dotcom/golden-window-palomar",
+      "head_sha": "bec0f09721f172a73d4001d3c001c57eb1046c9e",
+      "bundle": "bundles/cpsbvbng26-dotcom__golden-window-palomar.tar.gz",
+      "bundle_bytes": 55868,
+      "lean_files": 4,
+      "sha256": "21dbef673ca2412652af384b7bdcc4078d33e65d50036facf442ae3c51787186",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T06:38:15Z"
+    },
+    "math-optimization-problems/c53a-davenport-constant": {
+      "full_name": "math-optimization-problems/c53a-davenport-constant",
+      "head_sha": "29e86901ff0e0a9ef48710b62a486c1cd16f444f",
+      "bundle": "bundles/math-optimization-problems__c53a-davenport-constant.tar.gz",
+      "bundle_bytes": 62332,
+      "lean_files": 11,
+      "sha256": "a277f0d87e55859d9da981fd99f9be87d86bd6fddb97fb5d25ca0e387354deed",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T06:38:15Z"
+    },
+    "raichll/t-tour-lean": {
+      "full_name": "raichll/t-tour-lean",
+      "head_sha": "d649b04568137554fc7599cbece72f8cf8e3fc89",
+      "bundle": "bundles/raichll__t-tour-lean.tar.gz",
+      "bundle_bytes": 20774,
+      "lean_files": 8,
+      "sha256": "d3e4ef9d90fc6a3aec38773bb7793724aaa3c6b41100d62b57a6ff9c52047b91",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T06:38:16Z"
+    },
+    "qc2-lean/qubits-or-ai-predictor": {
+      "full_name": "qc2-lean/qubits-or-ai-predictor",
+      "head_sha": "53ac04010bc91a018cb45890f601050ab8e833e8",
+      "bundle": "bundles/qc2-lean__qubits-or-ai-predictor.tar.gz",
+      "bundle_bytes": 76261,
+      "lean_files": 19,
+      "sha256": "eb2645f0d076218b670415d26c08764cc57d97e5374c410bc1069781f6b35409",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T06:38:16Z"
+    },
+    "jjtripodo-lgtm/four-phase-noise-threshold": {
+      "full_name": "jjtripodo-lgtm/four-phase-noise-threshold",
+      "head_sha": "e84760ef8b87ef000aeb587359d5ff9f760b8507",
+      "bundle": "bundles/jjtripodo-lgtm__four-phase-noise-threshold.tar.gz",
+      "bundle_bytes": 63066,
+      "lean_files": 17,
+      "sha256": "f3e4c3821e4302b4ec63d08df3a1adbd440af5f99da8de086831ef8eef08c6fe",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T06:38:16Z"
+    },
+    "Ranbaixin/mo-515469-lean": {
+      "full_name": "Ranbaixin/mo-515469-lean",
+      "head_sha": "6648e39b2d4e7470d87f8f48231ef5f9c648366e",
+      "bundle": "bundles/Ranbaixin__mo-515469-lean.tar.gz",
+      "bundle_bytes": 104923,
+      "lean_files": 4,
+      "sha256": "e303629cb71604fb87ceb781f1320c76534b925a35c152e2c4f70785db58bcb1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T06:38:16Z"
+    },
+    "singletaps/ghz-sum-difference": {
+      "full_name": "singletaps/ghz-sum-difference",
+      "head_sha": "99add087d89a9c63cc22c74440b671d1c708a5ac",
+      "bundle": "bundles/singletaps__ghz-sum-difference.tar.gz",
+      "bundle_bytes": 24546,
+      "lean_files": 17,
+      "sha256": "3f0c4b46e90684398298bcdc9958b99803de30688ce8eea3d6ed21bbbe6827e6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T06:38:16Z"
+    },
+    "bocowgill/simon-quitting-game": {
+      "full_name": "bocowgill/simon-quitting-game",
+      "head_sha": "126bfc2f6c53cf906203e157f8fad2a6648de79a",
+      "bundle": "bundles/bocowgill__simon-quitting-game.tar.gz",
+      "bundle_bytes": 84748,
+      "lean_files": 68,
+      "sha256": "b57d6990e4a0e51c29b467c6556d0315c1d282fe6f6272edc25342091037cf73",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T06:38:16Z"
+    },
+    "jgeneson/maximal-stanley-wilf-limits": {
+      "full_name": "jgeneson/maximal-stanley-wilf-limits",
+      "head_sha": "ef0bd4b42f512a382ed308dfc37f44622b23f757",
+      "bundle": "bundles/jgeneson__maximal-stanley-wilf-limits.tar.gz",
+      "bundle_bytes": 105360,
+      "lean_files": 61,
+      "sha256": "ce57d49211962ab2d3f1970e43df7e7b443a643e1965e124126e2c21fb20e968",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T06:38:16Z"
+    },
+    "evnsnclr/spencer-10c-finite-palomar": {
+      "full_name": "evnsnclr/spencer-10c-finite-palomar",
+      "head_sha": "ff7522494a638934b772436582f9a6b112e2bad1",
+      "bundle": "bundles/evnsnclr__spencer-10c-finite-palomar.tar.gz",
+      "bundle_bytes": 94380,
+      "lean_files": 94,
+      "sha256": "c099e6b4208e80a30e581cf34487a92b7b2194289fe326710e56d999787e8bff",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T06:38:16Z"
+    },
+    "bocowgill/planar-quitting-games": {
+      "full_name": "bocowgill/planar-quitting-games",
+      "head_sha": "08c9bed3bab33a086b2aa72d54e2ca0d4a0fddd9",
+      "bundle": "bundles/bocowgill__planar-quitting-games.tar.gz",
+      "bundle_bytes": 75182,
+      "lean_files": 27,
+      "sha256": "1d094c9b5a8601e5546f2c3d67ad381fcd05ea93ef6dc578a3d8b90c9e61a6aa",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T06:38:16Z"
     }
   }
 }
