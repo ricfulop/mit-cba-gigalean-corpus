@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-19T18:42:51Z",
+  "updated_at_utc": "2026-12-20T00:45:28Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -678,13 +678,13 @@
     },
     "cslib-community/cslib-frontier": {
       "full_name": "cslib-community/cslib-frontier",
-      "head_sha": "74e7a4a169b0b890168e4b03b8f6458520f457bd",
+      "head_sha": "08c4c47b274d0ed5412b8f8512782bb4220bdd8f",
       "bundle": "bundles/cslib-community__cslib-frontier.tar.gz",
-      "bundle_bytes": 110976958,
-      "lean_files": 23563,
-      "sha256": "6ee7d77526a298f70308289aa1b333a3474a681f434b907fad9ad4ae45fbf65c",
+      "bundle_bytes": 111858687,
+      "lean_files": 23587,
+      "sha256": "e633a56979d37661ebce03369b9a0113b4d7b32d76c1d40a4cee67ea180e5985",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T18:37:59Z"
+      "updated_at_utc": "2026-12-20T00:44:18Z"
     },
     "TauCetiProject/TauCeti": {
       "full_name": "TauCetiProject/TauCeti",
@@ -1947,13 +1947,13 @@
     },
     "FormalizedFormalLogic/Foundation": {
       "full_name": "FormalizedFormalLogic/Foundation",
-      "head_sha": "1281c92e36b125a5b1a9950acd4764030577449e",
+      "head_sha": "a486426f5aadac886aea66e790d23e9c9ac7cc52",
       "bundle": "bundles/FormalizedFormalLogic__Foundation.tar.gz",
-      "bundle_bytes": 703261,
+      "bundle_bytes": 703245,
       "lean_files": 332,
-      "sha256": "ae4de62713cd2a9b583f04f983175ef3e33a8d4d9cb8dd47e1f5565f017d01ce",
+      "sha256": "a692894782eb717687dd8fe19b7071df3a283243d08d9fbd7ccd8f3fb0b32211",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T06:36:46Z"
+      "updated_at_utc": "2026-12-20T00:43:28Z"
     },
     "leanprover-community/lean-perfectoid-spaces": {
       "full_name": "leanprover-community/lean-perfectoid-spaces",
@@ -2087,13 +2087,13 @@
     },
     "rhovision-org/quantum-logical-framework": {
       "full_name": "rhovision-org/quantum-logical-framework",
-      "head_sha": "f09cb647fb4a4f2667039003df0be873c41f202c",
+      "head_sha": "7cbb95a21a48f2e31551ac61156dfb7681e5f533",
       "bundle": "bundles/rhovision-org__quantum-logical-framework.tar.gz",
-      "bundle_bytes": 1445277,
-      "lean_files": 432,
-      "sha256": "b546011f9ab7a9315910ec96e03a4e8e5ce8ae40b44bcddc6ba0b49b5ce7392a",
+      "bundle_bytes": 1452370,
+      "lean_files": 433,
+      "sha256": "632eb1b5ca333c1f78d6c4f494ba8685fdc63b08c0ace3710b35ff989c59e506",
       "status": "updated",
-      "updated_at_utc": "2026-12-18T18:34:41Z"
+      "updated_at_utc": "2026-12-20T00:43:29Z"
     },
     "isitsolved/lean-receipts": {
       "full_name": "isitsolved/lean-receipts",
@@ -3527,13 +3527,13 @@
     },
     "leanprover/lean-kernel-arena": {
       "full_name": "leanprover/lean-kernel-arena",
-      "head_sha": "56cac6c06cebae44942062ccafc298921397e2c6",
+      "head_sha": "990640a2f18a6985ab6bf4b2460f914a21e0ea80",
       "bundle": "bundles/leanprover__lean-kernel-arena.tar.gz",
-      "bundle_bytes": 111651,
+      "bundle_bytes": 111640,
       "lean_files": 120,
-      "sha256": "7d3a49a5898c689e45ce6820efdfa018a8f967ec491a908bbc256076b01a1f1f",
+      "sha256": "1968a861739f28d69b76e91225bce214bd792422258534f32fcc3f351dd20e54",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T18:34:27Z"
+      "updated_at_utc": "2026-12-20T00:43:27Z"
     },
     "ilyasergey/langlib": {
       "full_name": "ilyasergey/langlib",
@@ -4957,13 +4957,13 @@
     },
     "the-omega-institute/trureturing": {
       "full_name": "the-omega-institute/trureturing",
-      "head_sha": "e5da0bdfa63dd37ec6335fd52bea23d81966d5f7",
+      "head_sha": "a835af67c31e2424cddc6d30392785a4f2592e88",
       "bundle": "bundles/the-omega-institute__trureturing.tar.gz",
-      "bundle_bytes": 148754881,
-      "lean_files": 38563,
-      "sha256": "8bac8af9175f9fee589de8ec89dbab42ff7b7a9f127de4b7f28f69c59070b522",
+      "bundle_bytes": 148832738,
+      "lean_files": 38566,
+      "sha256": "94a81c1d377b7b9459022bed805cb88625b849d794aec8af1c249e9b48f93f72",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T18:41:01Z"
+      "updated_at_utc": "2026-12-20T00:44:29Z"
     },
     "lexifina/lean-us-law": {
       "full_name": "lexifina/lean-us-law",
@@ -7656,13 +7656,13 @@
     },
     "lanyonai/MaxwellEquations": {
       "full_name": "lanyonai/MaxwellEquations",
-      "head_sha": "801558f7f5e5f47398f9be0b6365c0193dcb2691",
+      "head_sha": "37061ddff1b29c86d9d87bd2c04fb6f7697c1091",
       "bundle": "bundles/lanyonai__MaxwellEquations.tar.gz",
-      "bundle_bytes": 37740,
-      "lean_files": 6,
-      "sha256": "95064708554de3794017cb5bc789bcd046fda6dc82544fe4ecf91e3bab73c31c",
+      "bundle_bytes": 139435,
+      "lean_files": 14,
+      "sha256": "149315cd3f511a3599a263cd17dc318baaa2e010f6e8267fdd18ccb3d575e1a0",
       "status": "updated",
-      "updated_at_utc": "2026-12-10T06:49:18Z"
+      "updated_at_utc": "2026-12-20T00:43:27Z"
     },
     "ecyrbe/lean-redis": {
       "full_name": "ecyrbe/lean-redis",
@@ -21015,13 +21015,13 @@
     },
     "zksecurity/leap": {
       "full_name": "zksecurity/leap",
-      "head_sha": "e87588a2fcbc4d7a4cf0347ec8d7159691e9fae1",
+      "head_sha": "a22d1e8c2aa52f8287fb7ebdcff00323f637e638",
       "bundle": "bundles/zksecurity__leap.tar.gz",
-      "bundle_bytes": 15284071,
+      "bundle_bytes": 15306713,
       "lean_files": 3062,
-      "sha256": "4949a2e348b6b0ac418be5f3cb91f36bbca75539c816f90da85fa43adbea6abc",
+      "sha256": "1c8b1b9df33928d3d6d11859f0c1ad561e649ff7ec07f21fd654c2eff1f3814f",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T18:35:15Z"
+      "updated_at_utc": "2026-12-20T00:43:34Z"
     },
     "takkyu2/honeycomb-neel-lean": {
       "full_name": "takkyu2/honeycomb-neel-lean",
@@ -22475,13 +22475,13 @@
     },
     "royvanrijn/jacobian-research": {
       "full_name": "royvanrijn/jacobian-research",
-      "head_sha": "45dea3bbd8b6cd1f1469ee01e933a49b946f5db2",
+      "head_sha": "393f7365b72866efe876253fcc061cbb1b111678",
       "bundle": "bundles/royvanrijn__jacobian-research.tar.gz",
-      "bundle_bytes": 613686,
+      "bundle_bytes": 613680,
       "lean_files": 314,
-      "sha256": "15df92ba9523a4d88acadd2719e7db6c374466b7a4163a4f443075a60341f88d",
+      "sha256": "bdd767e87e7db18949ec8f3700799f4748b98e97f1ea7c966cf931df802cc06d",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T12:46:08Z"
+      "updated_at_utc": "2026-12-20T00:45:28Z"
     },
     "QuantQJ/palomar-oeis-a166944": {
       "full_name": "QuantQJ/palomar-oeis-a166944",
@@ -23272,6 +23272,76 @@
       "sha256": "680cfe9ab7780b18016ffc5c10802c1a8aeeffbf83822e2f32951df12c6383ac",
       "status": "updated",
       "updated_at_utc": "2026-12-19T18:42:51Z"
+    },
+    "linh-math-proofs/kolsch-polujan-extremal-linear-shifts": {
+      "full_name": "linh-math-proofs/kolsch-polujan-extremal-linear-shifts",
+      "head_sha": "9fe5b6b2049b11de8da4429650f6265de3127742",
+      "bundle": "bundles/linh-math-proofs__kolsch-polujan-extremal-linear-shifts.tar.gz",
+      "bundle_bytes": 19710,
+      "lean_files": 4,
+      "sha256": "36ce2158645742ecf7c71afe34f78b996890ddc7b7979c833a407be2f1cbe1d0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T00:43:27Z"
+    },
+    "benkeene/degree-six-bounds": {
+      "full_name": "benkeene/degree-six-bounds",
+      "head_sha": "dfe0a7785035a5ea03c91f91ca21cd1aecaa96fa",
+      "bundle": "bundles/benkeene__degree-six-bounds.tar.gz",
+      "bundle_bytes": 137261,
+      "lean_files": 25,
+      "sha256": "f3147031fa878f61a349ee1dfe37f87dbeff166d52ba80db6b721d7d7ef3bc57",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T00:43:27Z"
+    },
+    "math-optimization-problems/c71a-fourier-entropy-influence": {
+      "full_name": "math-optimization-problems/c71a-fourier-entropy-influence",
+      "head_sha": "ba71bff9cc0a59ecc9eb13b4b9ac24f66245b91a",
+      "bundle": "bundles/math-optimization-problems__c71a-fourier-entropy-influence.tar.gz",
+      "bundle_bytes": 180597,
+      "lean_files": 59,
+      "sha256": "8e82be051dbd6986f613529f32dd1dd4d170b4909eb8052c3bbbc1a1f7e5f905",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T00:43:27Z"
+    },
+    "truth-mines/kalai-meagher-conjecture": {
+      "full_name": "truth-mines/kalai-meagher-conjecture",
+      "head_sha": "59e221e8e987003a574d21d8950acedd262cac89",
+      "bundle": "bundles/truth-mines__kalai-meagher-conjecture.tar.gz",
+      "bundle_bytes": 217986,
+      "lean_files": 14,
+      "sha256": "2f119e2eaecf840104d058d7ae3f0b23cf34251299877a57975841e051e995c3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T00:43:27Z"
+    },
+    "ataibrahimtekin/factorial-stopping-prime": {
+      "full_name": "ataibrahimtekin/factorial-stopping-prime",
+      "head_sha": "ff2ba677d3980e32ed52beb6ad3f2bf91b26074c",
+      "bundle": "bundles/ataibrahimtekin__factorial-stopping-prime.tar.gz",
+      "bundle_bytes": 256553,
+      "lean_files": 36,
+      "sha256": "5fe3e5bb043ef511a2d93e724d593d01023c5b3db5c91c73be82a96ca5f690a4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T00:43:27Z"
+    },
+    "math-optimization-problems/c30a-stanley-wilf-constant": {
+      "full_name": "math-optimization-problems/c30a-stanley-wilf-constant",
+      "head_sha": "b227b23e26819b0e8fba53c41370b9c02cdedbef",
+      "bundle": "bundles/math-optimization-problems__c30a-stanley-wilf-constant.tar.gz",
+      "bundle_bytes": 2168960,
+      "lean_files": 30,
+      "sha256": "aa7283f65d681646c19a5f28ff71379260d4f094bf9a5119ee3b23c99acd9ee3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T00:43:27Z"
+    },
+    "kmrasmussen/kv-prove": {
+      "full_name": "kmrasmussen/kv-prove",
+      "head_sha": "4fde18b4799c34ba44a54421700fbc6dc33172d4",
+      "bundle": "bundles/kmrasmussen__kv-prove.tar.gz",
+      "bundle_bytes": 79479841,
+      "lean_files": 29628,
+      "sha256": "3ad1aef61348e3ff34b5497ee7994fa2a0210c6642726bb2ce16e2601cc34250",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T00:43:40Z"
     }
   }
 }
