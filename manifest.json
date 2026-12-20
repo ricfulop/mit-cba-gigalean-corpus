@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-20T06:38:20Z",
+  "updated_at_utc": "2026-12-20T06:38:26Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -14895,13 +14895,13 @@
     },
     "ahaytoumi97/erdos-943-seven-eighteenths": {
       "full_name": "ahaytoumi97/erdos-943-seven-eighteenths",
-      "head_sha": "1f884dc11f78cefce82299f82e80293ad39d7b53",
+      "head_sha": "76739482680f5b769ff4ac3695e6b44b44a2e4ef",
       "bundle": "bundles/ahaytoumi97__erdos-943-seven-eighteenths.tar.gz",
-      "bundle_bytes": 100939,
+      "bundle_bytes": 101621,
       "lean_files": 11,
-      "sha256": "bb3251f312fd7e628dfb187d62432a26e9b0d7e8eb39ebc926d64c9a845884b2",
+      "sha256": "7e9f6e9ba9b3a1f821c77baee7b55f1935a2b535d4e6ad556aeeb55ab40e1743",
       "status": "updated",
-      "updated_at_utc": "2026-12-18T12:36:35Z"
+      "updated_at_utc": "2026-12-20T06:38:16Z"
     },
     "skyho0526/cyclic-colors-hanoi": {
       "full_name": "skyho0526/cyclic-colors-hanoi",
@@ -20075,13 +20075,13 @@
     },
     "ahmedmalaa/cmgp-lean": {
       "full_name": "ahmedmalaa/cmgp-lean",
-      "head_sha": "0db3a87f10c4a05e1987299f1040cb01b9bbdb22",
+      "head_sha": "e6dfc0c93b27febfe27f28089a91bcccaa500b6e",
       "bundle": "bundles/ahmedmalaa__cmgp-lean.tar.gz",
-      "bundle_bytes": 67100,
+      "bundle_bytes": 67331,
       "lean_files": 18,
-      "sha256": "3dfefaec527050d9330ea42bd908903a6d45fe83e829f238ecb52a8cc73708e8",
+      "sha256": "33b786033f84f2c2ae15dc5187302c3adec690837ae57d9aeb05a787e73fbffb",
       "status": "updated",
-      "updated_at_utc": "2026-12-18T18:34:22Z"
+      "updated_at_utc": "2026-12-20T06:38:17Z"
     },
     "igor-kortchemski/forest-correlations": {
       "full_name": "igor-kortchemski/forest-correlations",
@@ -22055,13 +22055,13 @@
     },
     "erenciracioglu-dotcom/r3-quarter-exponent-lean": {
       "full_name": "erenciracioglu-dotcom/r3-quarter-exponent-lean",
-      "head_sha": "e7d475bf19b9e104f01e3bed2ec3d5b202236d6b",
+      "head_sha": "7b646eb8d49a60f7dbe418acc41ea847fc85ac26",
       "bundle": "bundles/erenciracioglu-dotcom__r3-quarter-exponent-lean.tar.gz",
-      "bundle_bytes": 161891,
+      "bundle_bytes": 162051,
       "lean_files": 153,
-      "sha256": "a7103d4632573ee2cef111e9de88d3474afc36d558a668be1b3d19ebcb92a76d",
+      "sha256": "9888b71d037c279a2874f1193eda25e252ed946714a79202417975ba51e93fd1",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T12:33:49Z"
+      "updated_at_utc": "2026-12-20T06:38:17Z"
     },
     "agolkjaoi/frame-stewart-lean": {
       "full_name": "agolkjaoi/frame-stewart-lean",
@@ -22745,13 +22745,13 @@
     },
     "pragyaangaur/discrete-geometry-palomar": {
       "full_name": "pragyaangaur/discrete-geometry-palomar",
-      "head_sha": "57654955daa00814bffe1a271673799b14d3e963",
+      "head_sha": "53d39697cae9dd2262eeeb4957e6718e16906f4c",
       "bundle": "bundles/pragyaangaur__discrete-geometry-palomar.tar.gz",
-      "bundle_bytes": 220566,
+      "bundle_bytes": 220852,
       "lean_files": 80,
-      "sha256": "36315f1c36dd235446bcced94bf122f3d50e0cc3a47ef9f78149ae5595234d0a",
+      "sha256": "259b7cd6b522a231f0119d67b905dab75c8387f7b359145155a164118261de81",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T18:34:15Z"
+      "updated_at_utc": "2026-12-20T06:38:17Z"
     },
     "Leo66Gao/erdos509-palomar": {
       "full_name": "Leo66Gao/erdos509-palomar",
@@ -23632,6 +23632,116 @@
       "sha256": "1d094c9b5a8601e5546f2c3d67ad381fcd05ea93ef6dc578a3d8b90c9e61a6aa",
       "status": "updated",
       "updated_at_utc": "2026-12-20T06:38:16Z"
+    },
+    "TWildberger/jsp-000822-erdos989": {
+      "full_name": "TWildberger/jsp-000822-erdos989",
+      "head_sha": "08ba98a46bbee80020f42625ed0beae424e8f0c2",
+      "bundle": "bundles/TWildberger__jsp-000822-erdos989.tar.gz",
+      "bundle_bytes": 114318,
+      "lean_files": 16,
+      "sha256": "772e419349dc69ec8f905a04844d025eab3dd743833ac623fd973198eaf90183",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T06:38:16Z"
+    },
+    "bocowgill/conditional-log-rank": {
+      "full_name": "bocowgill/conditional-log-rank",
+      "head_sha": "51cad25b3b813abfc86ee74805a472b7622294c5",
+      "bundle": "bundles/bocowgill__conditional-log-rank.tar.gz",
+      "bundle_bytes": 64698,
+      "lean_files": 23,
+      "sha256": "3a028ebcaef255843a033084a29916ef1650a31e6004be183d49d3b938e6b3f8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T06:38:16Z"
+    },
+    "Wangzhonghan311/mds-tensors": {
+      "full_name": "Wangzhonghan311/mds-tensors",
+      "head_sha": "ef3c3a753f46c1ace1ca831ab9e7934a30716681",
+      "bundle": "bundles/Wangzhonghan311__mds-tensors.tar.gz",
+      "bundle_bytes": 35493,
+      "lean_files": 23,
+      "sha256": "59d53975f6bda505b6a6b97a0e687d393892a134c5ff864b70314bf9df234815",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T06:38:16Z"
+    },
+    "TWildberger/erdos-320-egyptian-subsums": {
+      "full_name": "TWildberger/erdos-320-egyptian-subsums",
+      "head_sha": "7768a5593a5c064a317668bbb0d23a323ef15c20",
+      "bundle": "bundles/TWildberger__erdos-320-egyptian-subsums.tar.gz",
+      "bundle_bytes": 164508,
+      "lean_files": 11,
+      "sha256": "b563e4043340702db6461ed3da5bd6be6873b4f5c1a0f859061054bfd2c54a26",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T06:38:16Z"
+    },
+    "william851119/projected-multijoints": {
+      "full_name": "william851119/projected-multijoints",
+      "head_sha": "fc0a3439274a50403eb29625715f6b584e2f692d",
+      "bundle": "bundles/william851119__projected-multijoints.tar.gz",
+      "bundle_bytes": 54636,
+      "lean_files": 27,
+      "sha256": "55cf1df0785033a22964930ce5e2860cfc2072cd130203f97f393d71f85e0879",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T06:38:16Z"
+    },
+    "ksepehr/math": {
+      "full_name": "ksepehr/math",
+      "head_sha": "4007e1399c376932ecd6fa29fb4db87932a71974",
+      "bundle": "bundles/ksepehr__math.tar.gz",
+      "bundle_bytes": 66844,
+      "lean_files": 2,
+      "sha256": "cdeda0529e4d7b6773a380956c1a1feafa1afde1501e9948344752f7ba70b4aa",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T06:38:16Z"
+    },
+    "jtraverso/cklot-hamilton-decomposition-conjectures": {
+      "full_name": "jtraverso/cklot-hamilton-decomposition-conjectures",
+      "head_sha": "dd2b44a8c73e0630a201a53a0d7fc31cb0ac72f5",
+      "bundle": "bundles/jtraverso__cklot-hamilton-decomposition-conjectures.tar.gz",
+      "bundle_bytes": 175645,
+      "lean_files": 50,
+      "sha256": "13dc4cfb5086e5d50678382b3460bb5e1cf5eec96993e42acc72f520fdf042a6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T06:38:16Z"
+    },
+    "LckyLke/wilf-five": {
+      "full_name": "LckyLke/wilf-five",
+      "head_sha": "72ae995d9d0440f4e5d678898fa46ff0d7c57e5d",
+      "bundle": "bundles/LckyLke__wilf-five.tar.gz",
+      "bundle_bytes": 170632,
+      "lean_files": 77,
+      "sha256": "d8e30af8037eb12b57de8de58862cd57708851a301a15eae6a23130dc5dbcb71",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T06:38:16Z"
+    },
+    "PhatDot1/binary-geometries-polygons": {
+      "full_name": "PhatDot1/binary-geometries-polygons",
+      "head_sha": "6e3d78a6ef7ba018b1ef415fc0c6e8cc7c7f35ba",
+      "bundle": "bundles/PhatDot1__binary-geometries-polygons.tar.gz",
+      "bundle_bytes": 34496,
+      "lean_files": 19,
+      "sha256": "b0f46ad1080f95c737d79aa50d76b09ee493c7794c255ada8a57924b06ed620f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T06:38:16Z"
+    },
+    "TWildberger/erdos-916-thomassen-wheel": {
+      "full_name": "TWildberger/erdos-916-thomassen-wheel",
+      "head_sha": "0bf36956baad59e2189572dd5b360e2c151076f6",
+      "bundle": "bundles/TWildberger__erdos-916-thomassen-wheel.tar.gz",
+      "bundle_bytes": 207914,
+      "lean_files": 12,
+      "sha256": "fc78b3992cb3105f2d0221feaf6917fdb79c9e4eee5f0eac4cee05a3b7233624",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T06:38:17Z"
+    },
+    "takkyu2/square-xy-bec-lean": {
+      "full_name": "takkyu2/square-xy-bec-lean",
+      "head_sha": "42f6a6dec145181bd6fcd54874a673cd358875d0",
+      "bundle": "bundles/takkyu2__square-xy-bec-lean.tar.gz",
+      "bundle_bytes": 226393,
+      "lean_files": 38,
+      "sha256": "2166a35bc8972a4dba7101b91c0e486cb8b5820903ef2d7f626d55821cb5457d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T06:38:17Z"
     }
   }
 }
