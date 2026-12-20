@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-20T06:38:38Z",
+  "updated_at_utc": "2026-12-20T06:38:41Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -3327,13 +3327,13 @@
     },
     "leanprover/lean-eval-leaderboard": {
       "full_name": "leanprover/lean-eval-leaderboard",
-      "head_sha": "26b477a199ef7cd3a89e789da2e82fe232e36475",
+      "head_sha": "42c11b51100d22ab25f8c7da0cb34b38414ecc20",
       "bundle": "bundles/leanprover__lean-eval-leaderboard.tar.gz",
-      "bundle_bytes": 321352,
-      "lean_files": 372,
-      "sha256": "3c8eb17014b61b325a15e2eef6b4d393c7b7c8eb40d569049697d22a9dd4d64b",
+      "bundle_bytes": 324275,
+      "lean_files": 376,
+      "sha256": "5441e28a50261494aeedac6a238ac8ac77f678365020ad083c51c055316cacc5",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T06:36:37Z"
+      "updated_at_utc": "2026-12-20T06:38:20Z"
     },
     "fraware/leanverifier": {
       "full_name": "fraware/leanverifier",
@@ -8756,13 +8756,13 @@
     },
     "FromOceans/counting-unlabeled-graphs": {
       "full_name": "FromOceans/counting-unlabeled-graphs",
-      "head_sha": "f35b83587d0e73882946f2b11f853176f230610a",
+      "head_sha": "38277219a74adac10c42d97c8846eef49b2fe7ec",
       "bundle": "bundles/FromOceans__counting-unlabeled-graphs.tar.gz",
-      "bundle_bytes": 318358,
-      "lean_files": 303,
-      "sha256": "7aadc523db54f4a10267ccebd96c1927a7396d938f543ef943806cbda60aa68e",
+      "bundle_bytes": 397315,
+      "lean_files": 400,
+      "sha256": "1ac59ec33c9e4125c870c446cf2e23d97255915b9849df2266c5ea108b1235db",
       "status": "updated",
-      "updated_at_utc": "2026-12-13T18:38:56Z"
+      "updated_at_utc": "2026-12-20T06:38:21Z"
     },
     "Bergschaf/lean-banach-tarski": {
       "full_name": "Bergschaf/lean-banach-tarski",
@@ -17975,13 +17975,13 @@
     },
     "Th0rgal/lean-ui": {
       "full_name": "Th0rgal/lean-ui",
-      "head_sha": "bb402c2c9727a4c001d173e733ff27ba1390e166",
+      "head_sha": "781983149056f79fbe9303cf4623ee6210fde4f4",
       "bundle": "bundles/Th0rgal__lean-ui.tar.gz",
-      "bundle_bytes": 528708,
-      "lean_files": 91,
-      "sha256": "d910a0c84c7b9b45788bcf865da0c0a1a6bfaf3922f01293b66745ca161ada09",
+      "bundle_bytes": 538922,
+      "lean_files": 92,
+      "sha256": "c1e40630a314dac42b06ae16b0e7c1faa392683dee0b5a728db1f3f5f8daf678",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T18:34:23Z"
+      "updated_at_utc": "2026-12-20T06:38:21Z"
     },
     "ianchan16384-ship-it/PalomarLeanKrzyz": {
       "full_name": "ianchan16384-ship-it/PalomarLeanKrzyz",
@@ -18645,13 +18645,13 @@
     },
     "msakai/cpl": {
       "full_name": "msakai/cpl",
-      "head_sha": "0c3ab3cb75d66a427406880ceaf4953c0608b331",
+      "head_sha": "51418adb9e025621264bde84fd7611ff2006e9bd",
       "bundle": "bundles/msakai__cpl.tar.gz",
-      "bundle_bytes": 221549,
-      "lean_files": 90,
-      "sha256": "4ff66edd1657e7ad4f6a676c9340db48716b52e13ca5e7abc168c56d15e05707",
+      "bundle_bytes": 224108,
+      "lean_files": 91,
+      "sha256": "8945029cc705e3a7b3a9e8361f0024f1bd1630bc0bb19b78ddb44de2f0e83187",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T18:34:22Z"
+      "updated_at_utc": "2026-12-20T06:38:21Z"
     },
     "PianothShaveck/MetabelianBurnsideOrders": {
       "full_name": "PianothShaveck/MetabelianBurnsideOrders",
@@ -19375,13 +19375,13 @@
     },
     "ityonemo/vsr": {
       "full_name": "ityonemo/vsr",
-      "head_sha": "9601615d60a9fb27e888da449176be1421938218",
+      "head_sha": "b01a82bcb45dd95c04dd8fca171c0b09af585686",
       "bundle": "bundles/ityonemo__vsr.tar.gz",
-      "bundle_bytes": 89694,
-      "lean_files": 28,
-      "sha256": "ce39a5223fdfe78823d68f49a4d010fa8cbad8a7509d44e29ac649b0daa862e7",
+      "bundle_bytes": 175402,
+      "lean_files": 51,
+      "sha256": "23cb24c0972217d84b2914fc9b395e128cc8453cc4a2d6a26861a88b99f21f1d",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T00:42:24Z"
+      "updated_at_utc": "2026-12-20T06:38:20Z"
     },
     "izulin/thinmatmul": {
       "full_name": "izulin/thinmatmul",
@@ -22985,13 +22985,13 @@
     },
     "methuku-git-hub/ordinary-designs-lean": {
       "full_name": "methuku-git-hub/ordinary-designs-lean",
-      "head_sha": "ffa3519c49e64ff7a2b7608201a914cffac9774d",
+      "head_sha": "d8eaba1c12a110b9f74421df78a3ab1706c88c2f",
       "bundle": "bundles/methuku-git-hub__ordinary-designs-lean.tar.gz",
-      "bundle_bytes": 539498,
+      "bundle_bytes": 539140,
       "lean_files": 514,
-      "sha256": "0c0d8ed5e82d85f38d37f9709fbe64fed7d51bac1247b229b180b3d0a755cb6c",
+      "sha256": "58568765e0e8995e2467ab458232c884551cc8ca72e51bcc2ad3d448af94c14d",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T18:34:20Z"
+      "updated_at_utc": "2026-12-20T06:38:20Z"
     },
     "xishan2024/lean-formalizations-8": {
       "full_name": "xishan2024/lean-formalizations-8",
@@ -24032,6 +24032,96 @@
       "sha256": "2faf800f8a70bdcee84c74c0683936691512d2b0706135c32fe7454d02924a57",
       "status": "updated",
       "updated_at_utc": "2026-12-20T06:38:20Z"
+    },
+    "david44hello/paper_brocard-factorial-powers": {
+      "full_name": "david44hello/paper_brocard-factorial-powers",
+      "head_sha": "d523a57cbc0c93e8a412d0e88fbbb021b1539141",
+      "bundle": "bundles/david44hello__paper_brocard-factorial-powers.tar.gz",
+      "bundle_bytes": 110909,
+      "lean_files": 28,
+      "sha256": "b00d819879144a7a284a740c134db19d89f32d5191dde52528558f5d8542deae",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T06:38:20Z"
+    },
+    "math-optimization-problems/c83a-wirsing-constant": {
+      "full_name": "math-optimization-problems/c83a-wirsing-constant",
+      "head_sha": "ee39a03c71fcb0b09f2ad9419890547a79d47584",
+      "bundle": "bundles/math-optimization-problems__c83a-wirsing-constant.tar.gz",
+      "bundle_bytes": 1495904,
+      "lean_files": 69,
+      "sha256": "55f98aa09acc66ea1f66119fc8a3710a987c6c1a2389735d20544ee8c07ceeed",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T06:38:20Z"
+    },
+    "kejace/vbkp-lagrangian-multiforms": {
+      "full_name": "kejace/vbkp-lagrangian-multiforms",
+      "head_sha": "777631eeb46af1f57c159547d946e127abd994ab",
+      "bundle": "bundles/kejace__vbkp-lagrangian-multiforms.tar.gz",
+      "bundle_bytes": 1240496,
+      "lean_files": 217,
+      "sha256": "5dd7ae2c845fceadfea889895957bcdb6a1744dd6f0d40b2f003e0e7f889ba32",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T06:38:21Z"
+    },
+    "lixiviant-ai/palomar-spatial-uniform-relaxation": {
+      "full_name": "lixiviant-ai/palomar-spatial-uniform-relaxation",
+      "head_sha": "ea1a68548503c881d15778604a70408075cbcc3a",
+      "bundle": "bundles/lixiviant-ai__palomar-spatial-uniform-relaxation.tar.gz",
+      "bundle_bytes": 1501767,
+      "lean_files": 821,
+      "sha256": "9660f6d78b2552aa92737bd9211de094a63d092f8305b929996b41b9278ab121",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T06:38:21Z"
+    },
+    "math-optimization-problems/c42a-turan-power-sum-constant": {
+      "full_name": "math-optimization-problems/c42a-turan-power-sum-constant",
+      "head_sha": "c64c94f80b19abec8f2f8853028dfd48ba945030",
+      "bundle": "bundles/math-optimization-problems__c42a-turan-power-sum-constant.tar.gz",
+      "bundle_bytes": 1296153,
+      "lean_files": 208,
+      "sha256": "77c150b5b4bdc88cc845fbe546de79e18c151a98d208b852b30d7cfe4f566f0b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T06:38:21Z"
+    },
+    "linh-math-proofs/kuca-2603-18974-alg-complexity": {
+      "full_name": "linh-math-proofs/kuca-2603-18974-alg-complexity",
+      "head_sha": "e2a28302690390d32446670806f251e5d9ceac6c",
+      "bundle": "bundles/linh-math-proofs__kuca-2603-18974-alg-complexity.tar.gz",
+      "bundle_bytes": 30066,
+      "lean_files": 5,
+      "sha256": "ccecfa249a50a26d944fbf959ea2d676a82c185ea44bee55a8b257eed394c26b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T06:38:21Z"
+    },
+    "math-optimization-problems/c82a-zhang-zagier-height": {
+      "full_name": "math-optimization-problems/c82a-zhang-zagier-height",
+      "head_sha": "ea8e124551a8c78358fc406346a0388b8d3905ff",
+      "bundle": "bundles/math-optimization-problems__c82a-zhang-zagier-height.tar.gz",
+      "bundle_bytes": 1201541,
+      "lean_files": 153,
+      "sha256": "2d8623132d918a2f3d74bbab7065d076cf15eb80b222366e8d6d4208eee56f76",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T06:38:21Z"
+    },
+    "manthedan/lonely-runner-formal": {
+      "full_name": "manthedan/lonely-runner-formal",
+      "head_sha": "d4190ee5299e48ffd871e5f87795281763ceada9",
+      "bundle": "bundles/manthedan__lonely-runner-formal.tar.gz",
+      "bundle_bytes": 1594764,
+      "lean_files": 913,
+      "sha256": "b2a63ca8be8e9cd90e117a4b3e517f309c8ab4135a617791889a7f60a5ab99b6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T06:38:21Z"
+    },
+    "david44hello/paper_constant-rate-robust-passive-quantum-memory": {
+      "full_name": "david44hello/paper_constant-rate-robust-passive-quantum-memory",
+      "head_sha": "6b668ac0384a26aebc1c5d0c44ccd7265020de96",
+      "bundle": "bundles/david44hello__paper_constant-rate-robust-passive-quantum-memory.tar.gz",
+      "bundle_bytes": 331190,
+      "lean_files": 120,
+      "sha256": "0106d61df51c239fa2d712df833494cda32d96781efa626c6fdbc2bd65604b14",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T06:38:21Z"
     }
   }
 }
