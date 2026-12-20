@@ -2,10 +2,10 @@
 
 Full Lean 4 source archive (`.lean` files + `lean-toolchain` / `lakefile.*` / `formalization.yaml`) for the repositories indexed by **[MIT CBA GigaLean](https://github.com/ricfulop/mit-cba-gigalean)**.
 
-- **Updated UTC:** `2026-12-20T06:53:34Z`
-- **Mirrored Lean 4 Archives:** `2424` active bundles across `2432` Lean 4 repositories
-- **Indexed `.lean` Files:** `6,453,731`
-- **Total Compressed LFS Bundle Size:** `28062.14 MiB` (`27.40 GiB`)
+- **Updated UTC:** `2026-12-20T07:00:39Z`
+- **Mirrored Lean 4 Archives:** `2426` active bundles across `2434` Lean 4 repositories
+- **Indexed `.lean` Files:** `6,476,715`
+- **Total Compressed LFS Bundle Size:** `28080.28 MiB` (`27.42 GiB`)
 - **CBA Forgejo Pull-Mirror:** `https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus`
 
 ## Quick Usage
@@ -95,6 +95,7 @@ git clone https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus.git
 | `chenson2018/finite-integral-ra` | 20,975 | 65.59 MiB | `32c82f43` | `bundles/chenson2018__finite-integral-ra.tar.gz` |
 | `jklaise/erdos-gyarfas-cubic-planar` | 20,100 | 180.19 MiB | `e7a195f3` | `bundles/jklaise__erdos-gyarfas-cubic-planar.tar.gz` |
 | `OurGoldbachProofs/Our-Proof-Nero` | 18,818 | 15.51 MiB | `70687271` | `bundles/OurGoldbachProofs__Our-Proof-Nero.tar.gz` |
+| `lukasliehr/Thomson-15-Points` | 18,501 | 13.97 MiB | `dfd99ebf` | `bundles/lukasliehr__Thomson-15-Points.tar.gz` |
 | `pyca/verified-garbage` | 18,272 | 71.79 MiB | `209cec2b` | `bundles/pyca__verified-garbage.tar.gz` |
 | `ElVec1o/lonely-runner-eight-and-nine-runners` | 18,154 | 12.74 MiB | `6d3b16cd` | `bundles/ElVec1o__lonely-runner-eight-and-nine-runners.tar.gz` |
 | `dzhang314/RKResearch` | 17,437 | 76.15 MiB | `22c9654d` | `bundles/dzhang314__RKResearch.tar.gz` |
@@ -129,10 +130,10 @@ git clone https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus.git
 | `visvirial/collatz-conjecture-lean` | 11,957 | 42.10 MiB | `c7d1eb39` | `bundles/visvirial__collatz-conjecture-lean.tar.gz` |
 | `vive-code-lang/vive` | 11,805 | 13.94 MiB | `e2da57d0` | `bundles/vive-code-lang__vive.tar.gz` |
 | `SlopDotCash/proximityprize` | 11,792 | 31.29 MiB | `03053e18` | `bundles/SlopDotCash__proximityprize.tar.gz` |
+| `litlfred/qou` | 11,592 | 26.03 MiB | `d50adb01` | `bundles/litlfred__qou.tar.gz` |
 | `TUMcps/CORALean` | 11,454 | 7.29 MiB | `1dd2d3cc` | `bundles/TUMcps__CORALean.tar.gz` |
 | `agenticsnz/unsorry` | 11,315 | 0.78 MiB | `943b5158` | `bundles/agenticsnz__unsorry.tar.gz` |
 | `aimir/symmetric-subgroup-asymptotics` | 11,285 | 17.39 MiB | `46c43616` | `bundles/aimir__symmetric-subgroup-asymptotics.tar.gz` |
-| `litlfred/qou` | 11,269 | 25.33 MiB | `b045ae51` | `bundles/litlfred__qou.tar.gz` |
 | `eureka-aii/eureka` | 11,143 | 0.65 MiB | `dd287680` | `bundles/eureka-aii__eureka.tar.gz` |
 | `quantum-atlas-ai/qatlib` | 10,969 | 25.27 MiB | `3ddfa827` | `bundles/quantum-atlas-ai__qatlib.tar.gz` |
 | `51mns/Local-TP2` | 10,949 | 22.30 MiB | `f6b3098e` | `bundles/51mns__Local-TP2.tar.gz` |
@@ -206,6 +207,7 @@ git clone https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus.git
 | `wcook04/proof-reader` | 4,294 | 11.06 MiB | `ebcd7b2f` | `bundles/wcook04__proof-reader.tar.gz` |
 | `JonasMoss/univariateML` | 4,284 | 12.21 MiB | `c81aa0cd` | `bundles/JonasMoss__univariateML.tar.gz` |
 | `SamuelSchlesinger/complexitylib-v1` | 4,235 | 7.07 MiB | `1d31cd76` | `bundles/SamuelSchlesinger__complexitylib-v1.tar.gz` |
+| `eunomia-bpf/bpf-benchmark` | 4,160 | 3.47 MiB | `ac59fa9a` | `bundles/eunomia-bpf__bpf-benchmark.tar.gz` |
 | `RBarish-UTokyo/Convex-Polyhedron-Edge-Unfolding-Complexity` | 4,113 | 81.42 MiB | `84d9c20d` | `bundles/RBarish-UTokyo__Convex-Polyhedron-Edge-Unfolding-Complexity.tar.gz` |
 | `Pauli-Group/Hegemon` | 4,027 | 9.66 MiB | `b3a9582e` | `bundles/Pauli-Group__Hegemon.tar.gz` |
 | `CBirkbeck/LeanBridge` | 4,020 | 695.57 MiB | `22e05974` | `bundles/CBirkbeck__LeanBridge.tar.gz` |

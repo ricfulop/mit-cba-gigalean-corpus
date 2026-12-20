@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-20T06:53:34Z",
+  "updated_at_utc": "2026-12-20T07:00:39Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -19295,13 +19295,13 @@
     },
     "litlfred/qou": {
       "full_name": "litlfred/qou",
-      "head_sha": "b045ae518b6f8f60ee2ac280d90e61716938fd43",
+      "head_sha": "d50adb012f74f6d80af26229fd872cd02e48933e",
       "bundle": "bundles/litlfred__qou.tar.gz",
-      "bundle_bytes": 26563968,
-      "lean_files": 11269,
-      "sha256": "0739be832ab048c46e1a4d9e32567ae6a7c2160c771d054cec524496687981cf",
+      "bundle_bytes": 27296390,
+      "lean_files": 11592,
+      "sha256": "a387855f27058a4331d8213d021c32828ab0c1efdabf1fbc351f33257021b2f8",
       "status": "updated",
-      "updated_at_utc": "2026-12-18T00:59:44Z"
+      "updated_at_utc": "2026-12-20T06:56:38Z"
     },
     "predictable-machines/lean4-tree-sitter": {
       "full_name": "predictable-machines/lean4-tree-sitter",
@@ -24312,6 +24312,26 @@
       "sha256": "c6b52b078930844733dc56b4cdb40fb43b5ab7fc0d2800a4bfa5b18714b9c739",
       "status": "updated",
       "updated_at_utc": "2026-12-20T06:44:01Z"
+    },
+    "lukasliehr/Thomson-15-Points": {
+      "full_name": "lukasliehr/Thomson-15-Points",
+      "head_sha": "dfd99ebf0dd46cd001c20d7a79033d0934b56c69",
+      "bundle": "bundles/lukasliehr__Thomson-15-Points.tar.gz",
+      "bundle_bytes": 14645689,
+      "lean_files": 18501,
+      "sha256": "195b6b6fe258a5875b2962d57c71b2da94a64f8de5743f44e2898871dad2a703",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T06:57:43Z"
+    },
+    "eunomia-bpf/bpf-benchmark": {
+      "full_name": "eunomia-bpf/bpf-benchmark",
+      "head_sha": "ac59fa9a18f04565f27b5d8f38d60b949298ea1b",
+      "bundle": "bundles/eunomia-bpf__bpf-benchmark.tar.gz",
+      "bundle_bytes": 3641284,
+      "lean_files": 4160,
+      "sha256": "3a0b720fa86b90939be1aad9581739d47bb77ede57732c1e5ab4a8637252bf31",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T07:00:39Z"
     }
   }
 }
