@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-20T00:45:28Z",
+  "updated_at_utc": "2026-12-20T06:38:15Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -18925,13 +18925,13 @@
     },
     "chasenorman/PremiseSelection": {
       "full_name": "chasenorman/PremiseSelection",
-      "head_sha": "b6a53dd3ae8ea5049471123adc730c372c673b4f",
+      "head_sha": "49f6cfd71e35aa19cb9a4005b8bf45764fe2346a",
       "bundle": "bundles/chasenorman__PremiseSelection.tar.gz",
-      "bundle_bytes": 8785,
+      "bundle_bytes": 8793,
       "lean_files": 5,
-      "sha256": "91f3cb81a9c0836b1fb0b604b2a7a56d1b591ac8a61f5e281745f701e86c08e2",
+      "sha256": "bef2c480f2f4a6b9f0251fa17d558ab0ae4dee01440058a653393a1cab6ec6b5",
       "status": "updated",
-      "updated_at_utc": "2026-12-18T18:34:19Z"
+      "updated_at_utc": "2026-12-20T06:38:15Z"
     },
     "Tyorden/fries-clar-lean": {
       "full_name": "Tyorden/fries-clar-lean",
@@ -23342,6 +23342,146 @@
       "sha256": "3ad1aef61348e3ff34b5497ee7994fa2a0210c6642726bb2ce16e2601cc34250",
       "status": "updated",
       "updated_at_utc": "2026-12-20T00:43:40Z"
+    },
+    "Inaccessible-Aleph/erdos-629-proofs": {
+      "full_name": "Inaccessible-Aleph/erdos-629-proofs",
+      "head_sha": "94ba11628fe39b95ab945a82018cfa5a478e6fb1",
+      "bundle": "bundles/Inaccessible-Aleph__erdos-629-proofs.tar.gz",
+      "bundle_bytes": 16040,
+      "lean_files": 2,
+      "sha256": "6b0e510bbc86f04f715fcd5a856edcde3680e3fba32a05c513a35afc890918a7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T06:38:15Z"
+    },
+    "TWildberger/claudes-cycles-m2-impossible": {
+      "full_name": "TWildberger/claudes-cycles-m2-impossible",
+      "head_sha": "a4d2999b9c528fd971f1f54096f87e17a602c524",
+      "bundle": "bundles/TWildberger__claudes-cycles-m2-impossible.tar.gz",
+      "bundle_bytes": 14036,
+      "lean_files": 4,
+      "sha256": "18ada3090d5255864782a6d8825b671b726711f4575c2cb3047ecad6217ca814",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T06:38:15Z"
+    },
+    "Inaccessible-Aleph/erdos-619-proofs": {
+      "full_name": "Inaccessible-Aleph/erdos-619-proofs",
+      "head_sha": "5176a9684500d7e630e4c19b2fa579130380a843",
+      "bundle": "bundles/Inaccessible-Aleph__erdos-619-proofs.tar.gz",
+      "bundle_bytes": 11214,
+      "lean_files": 2,
+      "sha256": "2f25f14acad7e96965550ddb1e03f24b085232b0edec106010febd4fb3b691ef",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T06:38:15Z"
+    },
+    "Inaccessible-Aleph/erdos-781-proofs": {
+      "full_name": "Inaccessible-Aleph/erdos-781-proofs",
+      "head_sha": "a7a0ad444a99c82e0e98de7194b75c6d1abddce6",
+      "bundle": "bundles/Inaccessible-Aleph__erdos-781-proofs.tar.gz",
+      "bundle_bytes": 15241,
+      "lean_files": 2,
+      "sha256": "65fc131af5938f1bdaced5cc7b6302d23a3c2f731c6f5d48be0a270fe79b54ae",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T06:38:15Z"
+    },
+    "jtraverso/lovasz-paths-cycles": {
+      "full_name": "jtraverso/lovasz-paths-cycles",
+      "head_sha": "b406f19b01ca052abcf431554708108dc4c2e81d",
+      "bundle": "bundles/jtraverso__lovasz-paths-cycles.tar.gz",
+      "bundle_bytes": 17008,
+      "lean_files": 6,
+      "sha256": "a9414c616715f0aa69b2d540c82db060378fd36dc440652856207c2293812d96",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T06:38:15Z"
+    },
+    "TWildberger/erdos-90-sawin-lemma2": {
+      "full_name": "TWildberger/erdos-90-sawin-lemma2",
+      "head_sha": "6372c16ab91237428e91d413c7be51478a69ca95",
+      "bundle": "bundles/TWildberger__erdos-90-sawin-lemma2.tar.gz",
+      "bundle_bytes": 18803,
+      "lean_files": 4,
+      "sha256": "15b65f1ce3b4ac0e70ea5ba6b4ea02038c34e93adcd689bb1d03d5b7de0d9482",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T06:38:15Z"
+    },
+    "math-optimization-problems/c41b-ambidextrous-sofa": {
+      "full_name": "math-optimization-problems/c41b-ambidextrous-sofa",
+      "head_sha": "91ce06d2a370809956263a954c2dfef7c3e738d5",
+      "bundle": "bundles/math-optimization-problems__c41b-ambidextrous-sofa.tar.gz",
+      "bundle_bytes": 21036,
+      "lean_files": 7,
+      "sha256": "1be65565fd7ad83a3e2f4b3b70398ffd4cf5f82405b62e973505c860e91cadcf",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T06:38:15Z"
+    },
+    "silverdavi/lonely-runner-barriers-palomar": {
+      "full_name": "silverdavi/lonely-runner-barriers-palomar",
+      "head_sha": "8552356ff334a36c5e21c13d05e30fb72d8bc5a0",
+      "bundle": "bundles/silverdavi__lonely-runner-barriers-palomar.tar.gz",
+      "bundle_bytes": 20128,
+      "lean_files": 6,
+      "sha256": "8a9aadac815e1d7f7f86511de9e6244e0c37bd6fdf245b1a294cd5d5ffceb2e1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T06:38:15Z"
+    },
+    "Ranbaixin/palomar-sidon-shell": {
+      "full_name": "Ranbaixin/palomar-sidon-shell",
+      "head_sha": "8b8bcde7fbfa15f8f0f60d3090400d788dd6d715",
+      "bundle": "bundles/Ranbaixin__palomar-sidon-shell.tar.gz",
+      "bundle_bytes": 37933,
+      "lean_files": 2,
+      "sha256": "baf5a41bb6efb843f69f38f50fb873c912c7df5d08bba9ef79a2750647602ab6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T06:38:15Z"
+    },
+    "mathdiscoveries/arxiv-1901-07502-palindromic-subseq-no-triple": {
+      "full_name": "mathdiscoveries/arxiv-1901-07502-palindromic-subseq-no-triple",
+      "head_sha": "b2f9e6bc2868735a3ed3b826d949f896e2d6110c",
+      "bundle": "bundles/mathdiscoveries__arxiv-1901-07502-palindromic-subseq-no-triple.tar.gz",
+      "bundle_bytes": 14019,
+      "lean_files": 9,
+      "sha256": "7c57faebcb3ba5b2694216ac31566b90f9bdff901aa2678da7b6e6983ceb74bc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T06:38:15Z"
+    },
+    "liuhua3251/erdos-1127-davies": {
+      "full_name": "liuhua3251/erdos-1127-davies",
+      "head_sha": "239abdfec13324b9724afc04ca32002dd7632814",
+      "bundle": "bundles/liuhua3251__erdos-1127-davies.tar.gz",
+      "bundle_bytes": 26657,
+      "lean_files": 7,
+      "sha256": "6ac28fbe790b4c2e7ff976c700356b4a8cf7ac3f466a2ca149b65bd007631692",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T06:38:15Z"
+    },
+    "stalex444/padovan-record-stability": {
+      "full_name": "stalex444/padovan-record-stability",
+      "head_sha": "6a413c77d519b5342cf171f40a46e87040bb56aa",
+      "bundle": "bundles/stalex444__padovan-record-stability.tar.gz",
+      "bundle_bytes": 20846,
+      "lean_files": 9,
+      "sha256": "79c80e977e25ebe2274f3719adacb6aeb1f5217914b51752d4110c0ffec0a514",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T06:38:15Z"
+    },
+    "kbuehler17/erdos-oblath-lean": {
+      "full_name": "kbuehler17/erdos-oblath-lean",
+      "head_sha": "aa8fdb0a3d6d211f3e36a8bc0dd734967fe35d27",
+      "bundle": "bundles/kbuehler17__erdos-oblath-lean.tar.gz",
+      "bundle_bytes": 28654,
+      "lean_files": 21,
+      "sha256": "4309b1349ab7c662492121d314f1899a5e4065200bbbe0416e3e865a614e17e7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T06:38:15Z"
+    },
+    "TWildberger/erdos-778-star": {
+      "full_name": "TWildberger/erdos-778-star",
+      "head_sha": "8efd3b6f7e1358a60ce4a315d207c2e97dda8fa7",
+      "bundle": "bundles/TWildberger__erdos-778-star.tar.gz",
+      "bundle_bytes": 37323,
+      "lean_files": 4,
+      "sha256": "2e47f991f1348a0a71e93f7a7f621382bd4de1b2939395f3efaf68c6480e39bc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T06:38:15Z"
     }
   }
 }
