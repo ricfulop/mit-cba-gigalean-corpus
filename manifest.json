@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-20T06:38:26Z",
+  "updated_at_utc": "2026-12-20T06:38:31Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -4677,13 +4677,13 @@
     },
     "jsm28/AperiodicMonotilesLean": {
       "full_name": "jsm28/AperiodicMonotilesLean",
-      "head_sha": "6b357182441ff5a985e43e0b9b6eab3829b86f14",
+      "head_sha": "fe0fc606147c73900377acee53459a25d438de44",
       "bundle": "bundles/jsm28__AperiodicMonotilesLean.tar.gz",
-      "bundle_bytes": 27053,
-      "lean_files": 11,
-      "sha256": "4b03f6f8f2b043e527c71e1de4093140ff30cc5afd3a6053bfb0a9d2a6c87cd0",
+      "bundle_bytes": 27597,
+      "lean_files": 12,
+      "sha256": "e708d55d70badf28e107a91213f147ca3d9288d2063ca0212df992d4986b8918",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T00:42:22Z"
+      "updated_at_utc": "2026-12-20T06:38:17Z"
     },
     "apgoucher/z2_eq_bm4": {
       "full_name": "apgoucher/z2_eq_bm4",
@@ -8066,13 +8066,13 @@
     },
     "lanyonai/ElectrostaticVlasov": {
       "full_name": "lanyonai/ElectrostaticVlasov",
-      "head_sha": "f43676e2eb1c39917747ef373b8402aa60867016",
+      "head_sha": "e19cbec65ea8ff4545a80bd27687323fc5ca3449",
       "bundle": "bundles/lanyonai__ElectrostaticVlasov.tar.gz",
-      "bundle_bytes": 40237,
-      "lean_files": 6,
-      "sha256": "d5346e9d2751ff420b50255bc8b844c90c0cde9cb54a9749d190fe0b0ba0f6e1",
+      "bundle_bytes": 70623,
+      "lean_files": 8,
+      "sha256": "dbc6e04e94d013706525d15bb1fa2fda800cce48c5ee605c67edad98f7ae98c6",
       "status": "updated",
-      "updated_at_utc": "2026-12-10T06:49:22Z"
+      "updated_at_utc": "2026-12-20T06:38:17Z"
     },
     "YellPika/quasi-borel-spaces": {
       "full_name": "YellPika/quasi-borel-spaces",
@@ -22855,13 +22855,13 @@
     },
     "josh150/langton-separated-clocks": {
       "full_name": "josh150/langton-separated-clocks",
-      "head_sha": "6b8fea17ca1c63b96e17a105efd4df9a1488aba4",
+      "head_sha": "88761acb1ff5344611ebd41db698bc648123f5a1",
       "bundle": "bundles/josh150__langton-separated-clocks.tar.gz",
-      "bundle_bytes": 63187,
+      "bundle_bytes": 63362,
       "lean_files": 46,
-      "sha256": "d4c04a8a50f61e122c20b6e3a819f3cc5df6ab4c2a08dc119e18d7ab590a456c",
+      "sha256": "3c214e17820d35bd43170f5547de27cfa150c1e59d13a0a7dd8d801fa67f0625",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T18:34:17Z"
+      "updated_at_utc": "2026-12-20T06:38:18Z"
     },
     "gdroguski/strong-fermat": {
       "full_name": "gdroguski/strong-fermat",
@@ -23740,6 +23740,126 @@
       "bundle_bytes": 226393,
       "lean_files": 38,
       "sha256": "2166a35bc8972a4dba7101b91c0e486cb8b5820903ef2d7f626d55821cb5457d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T06:38:17Z"
+    },
+    "jjtripodo-lgtm/ternary-hamming-landmarks": {
+      "full_name": "jjtripodo-lgtm/ternary-hamming-landmarks",
+      "head_sha": "5e2243e4f8ec5ae924d149bc46bdcd733b44787f",
+      "bundle": "bundles/jjtripodo-lgtm__ternary-hamming-landmarks.tar.gz",
+      "bundle_bytes": 88945,
+      "lean_files": 105,
+      "sha256": "93c3e15c977fad0748bfdc3705cfd6cec02e38d9f97c00c24cb6dbe66405ecd1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T06:38:17Z"
+    },
+    "agalatan/janson-chaos-palomar": {
+      "full_name": "agalatan/janson-chaos-palomar",
+      "head_sha": "babc987018bb42ce57691f51b491d67729781299",
+      "bundle": "bundles/agalatan__janson-chaos-palomar.tar.gz",
+      "bundle_bytes": 230435,
+      "lean_files": 73,
+      "sha256": "233d5f046969943251a3e34eb838522891ea04e0ee6788afe5ae4251b9e3dbf2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T06:38:17Z"
+    },
+    "Wangzhonghan311/12n846": {
+      "full_name": "Wangzhonghan311/12n846",
+      "head_sha": "c205fee035b164a3dae6a6aaeedb23492ebc6c73",
+      "bundle": "bundles/Wangzhonghan311__12n846.tar.gz",
+      "bundle_bytes": 58608,
+      "lean_files": 41,
+      "sha256": "0ec9afbfa13b0591befbb1b219c18caa3d8c662843e6f3da07980e37d44db476",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T06:38:17Z"
+    },
+    "TomaszHoogendijk/lean-proofs": {
+      "full_name": "TomaszHoogendijk/lean-proofs",
+      "head_sha": "835c0a2dea6609f31c04786944cc1d1eb7732245",
+      "bundle": "bundles/TomaszHoogendijk__lean-proofs.tar.gz",
+      "bundle_bytes": 100015,
+      "lean_files": 59,
+      "sha256": "ef4db46f8b2578f7079d04b079c0073eec79434f199d178c982cb5ac426bd1f2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T06:38:17Z"
+    },
+    "bocowgill/stable-matching-count-concentration": {
+      "full_name": "bocowgill/stable-matching-count-concentration",
+      "head_sha": "84508b907c1464739206fe52e2681bdefe3b3984",
+      "bundle": "bundles/bocowgill__stable-matching-count-concentration.tar.gz",
+      "bundle_bytes": 257632,
+      "lean_files": 100,
+      "sha256": "45c0ea431a95fc07147475fdbb6d5bc549b8ba5298251efd5d825765aebbf191",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T06:38:17Z"
+    },
+    "gdahia/IndepNumRandomCayleySumGraphs": {
+      "full_name": "gdahia/IndepNumRandomCayleySumGraphs",
+      "head_sha": "41a144589fabd9b2b07c0fa7cf112b435a7ab73d",
+      "bundle": "bundles/gdahia__IndepNumRandomCayleySumGraphs.tar.gz",
+      "bundle_bytes": 80541,
+      "lean_files": 40,
+      "sha256": "b5d9173d2592243fc034bee69a3a77550fc71b46ce0211db890eb15a700c676e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T06:38:17Z"
+    },
+    "jjtripodo-lgtm/quantum-observable-rank-lean": {
+      "full_name": "jjtripodo-lgtm/quantum-observable-rank-lean",
+      "head_sha": "f6f00b5d4e43a053f5ab6b898e5225a484a450f4",
+      "bundle": "bundles/jjtripodo-lgtm__quantum-observable-rank-lean.tar.gz",
+      "bundle_bytes": 136244,
+      "lean_files": 95,
+      "sha256": "04817f896a91524e802f10bbf6fa8cdc6c6f21e9962d07198281bbdf3a07b3a9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T06:38:17Z"
+    },
+    "egor1729/polytope-approximation-lean": {
+      "full_name": "egor1729/polytope-approximation-lean",
+      "head_sha": "72b86b43e5bda9729ba04347beb50e895588f7c5",
+      "bundle": "bundles/egor1729__polytope-approximation-lean.tar.gz",
+      "bundle_bytes": 309916,
+      "lean_files": 41,
+      "sha256": "dc6b328a8a203825cd488da3cadd4b2c7421d47040d3f8411ce8dd43cbbf3d31",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T06:38:17Z"
+    },
+    "math-optimization-problems/c94a-online-bin-packing": {
+      "full_name": "math-optimization-problems/c94a-online-bin-packing",
+      "head_sha": "ae96e05f1facf03e385b740bf2def51e833353e4",
+      "bundle": "bundles/math-optimization-problems__c94a-online-bin-packing.tar.gz",
+      "bundle_bytes": 357818,
+      "lean_files": 21,
+      "sha256": "975fb8390be8941af02bf1c2e9686a3c6f1f20c9d7d1ec08f6b1b394ff8cf90e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T06:38:17Z"
+    },
+    "methuku-git-hub/loose-triangle-ramsey-lean": {
+      "full_name": "methuku-git-hub/loose-triangle-ramsey-lean",
+      "head_sha": "f96ab4768a7b6b1a0bafa53715ac7fefefa24fbb",
+      "bundle": "bundles/methuku-git-hub__loose-triangle-ramsey-lean.tar.gz",
+      "bundle_bytes": 71092,
+      "lean_files": 27,
+      "sha256": "0ed1bd1931ab185ff1b93932454787d78e566c2d3bb47074c793e4cc731b9adf",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T06:38:17Z"
+    },
+    "dtarkent2-sys/gaussian-mixture-modes-direct-sum": {
+      "full_name": "dtarkent2-sys/gaussian-mixture-modes-direct-sum",
+      "head_sha": "e378d87431c5c2ef8e19b9a599480232e64815cb",
+      "bundle": "bundles/dtarkent2-sys__gaussian-mixture-modes-direct-sum.tar.gz",
+      "bundle_bytes": 121121,
+      "lean_files": 43,
+      "sha256": "e0def1eff179f548a8a3daca33c3c18fd89cc10fcd7dc5ac4ceb5a9596e0ac33",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T06:38:17Z"
+    },
+    "GurdjieffTrader/lean-aportes": {
+      "full_name": "GurdjieffTrader/lean-aportes",
+      "head_sha": "bbce9e39b011fdd70a40fc9e3cad025582da5dd3",
+      "bundle": "bundles/GurdjieffTrader__lean-aportes.tar.gz",
+      "bundle_bytes": 158877,
+      "lean_files": 63,
+      "sha256": "980a884ff6be429b18b997d452b3aaae0fd671e9ab630e1443930350f50fcb8b",
       "status": "updated",
       "updated_at_utc": "2026-12-20T06:38:17Z"
     }
