@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-20T07:00:39Z",
+  "updated_at_utc": "2026-12-20T12:36:06Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -6546,13 +6546,13 @@
     },
     "startigerjln/GRH-Alpoge-Shortest": {
       "full_name": "startigerjln/GRH-Alpoge-Shortest",
-      "head_sha": "cc47dbbee7e9662a6ebe6da98ffce2292dd403a4",
+      "head_sha": "ec9b75d2307d1974331efe8e3fe13d6a44fdfa12",
       "bundle": "bundles/startigerjln__GRH-Alpoge-Shortest.tar.gz",
-      "bundle_bytes": 2089,
+      "bundle_bytes": 2144,
       "lean_files": 1,
-      "sha256": "3d3043b06fd271f0faed3b61f50afbef726d32c67824d8bbc0fbb107f0007588",
+      "sha256": "00d29e58b470e1928c17b04e05f63078d2ab16097e96addad33deef82c163d71",
       "status": "updated",
-      "updated_at_utc": "2026-12-10T06:49:07Z"
+      "updated_at_utc": "2026-12-20T12:36:05Z"
     },
     "SamuelSchlesinger/sensitivity-conjecture": {
       "full_name": "SamuelSchlesinger/sensitivity-conjecture",
@@ -19835,13 +19835,13 @@
     },
     "mathdiscoveries/holbrook-quadratic-commuting-product-counterexample": {
       "full_name": "mathdiscoveries/holbrook-quadratic-commuting-product-counterexample",
-      "head_sha": "ca908c83fce62281c07126b2895511181d026a7a",
+      "head_sha": "b49c930cb5365726f7adaefdd8082f98f572d9ca",
       "bundle": "bundles/mathdiscoveries__holbrook-quadratic-commuting-product-counterexample.tar.gz",
-      "bundle_bytes": 20587,
+      "bundle_bytes": 20601,
       "lean_files": 7,
-      "sha256": "957aa12455e6ccad16b8e9358e42068e6e554bf95f650f2ed695f723f497346a",
+      "sha256": "03b724040b03b92d418fd5c6ec5687c2fa70c68fe22f49b4c866c351903728f6",
       "status": "updated",
-      "updated_at_utc": "2026-12-18T18:34:19Z"
+      "updated_at_utc": "2026-12-20T12:36:05Z"
     },
     "tunaovul/erdos41-even-palomar": {
       "full_name": "tunaovul/erdos41-even-palomar",
@@ -23465,13 +23465,13 @@
     },
     "kbuehler17/erdos-oblath-lean": {
       "full_name": "kbuehler17/erdos-oblath-lean",
-      "head_sha": "aa8fdb0a3d6d211f3e36a8bc0dd734967fe35d27",
+      "head_sha": "b5e85d2cc06c35d9a042ab40e4d919a4f822a11a",
       "bundle": "bundles/kbuehler17__erdos-oblath-lean.tar.gz",
-      "bundle_bytes": 28654,
+      "bundle_bytes": 28818,
       "lean_files": 21,
-      "sha256": "4309b1349ab7c662492121d314f1899a5e4065200bbbe0416e3e865a614e17e7",
+      "sha256": "cd454dc2affd39369b5a7787d23b8994e862566ca6309c04098310f3e31a0d6f",
       "status": "updated",
-      "updated_at_utc": "2026-12-20T06:38:15Z"
+      "updated_at_utc": "2026-12-20T12:36:05Z"
     },
     "TWildberger/erdos-778-star": {
       "full_name": "TWildberger/erdos-778-star",
@@ -24332,6 +24332,126 @@
       "sha256": "3a0b720fa86b90939be1aad9581739d47bb77ede57732c1e5ab4a8637252bf31",
       "status": "updated",
       "updated_at_utc": "2026-12-20T07:00:39Z"
+    },
+    "nyapicom/erdos97-three-unit-distance": {
+      "full_name": "nyapicom/erdos97-three-unit-distance",
+      "head_sha": "7b0c16fc77e5dc6f409f1c1442d58d9484a8028f",
+      "bundle": "bundles/nyapicom__erdos97-three-unit-distance.tar.gz",
+      "bundle_bytes": 22656,
+      "lean_files": 6,
+      "sha256": "129e5218c0c04a6f328c4f1e92aab25c53b64135ce29f6097bab07ef1609c905",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T12:36:05Z"
+    },
+    "Ranbaixin/erdos-976-lean": {
+      "full_name": "Ranbaixin/erdos-976-lean",
+      "head_sha": "46a9e73b2886b43285b5deda9d32ae47f2f31663",
+      "bundle": "bundles/Ranbaixin__erdos-976-lean.tar.gz",
+      "bundle_bytes": 27959,
+      "lean_files": 2,
+      "sha256": "ce15cd1fdaa353f2ef627cea84672601beaabf9da84e3054d5cfa89c98fbc6ea",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T12:36:05Z"
+    },
+    "stalex444/plastic-beta-expansion-clock-periods": {
+      "full_name": "stalex444/plastic-beta-expansion-clock-periods",
+      "head_sha": "4a73ca511a7b953c93382dee7c9fb7632f254716",
+      "bundle": "bundles/stalex444__plastic-beta-expansion-clock-periods.tar.gz",
+      "bundle_bytes": 28929,
+      "lean_files": 5,
+      "sha256": "2db512a30be0adfb45097a909071f9ede226fce266af7eb504b8930b22f249e3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T12:36:05Z"
+    },
+    "ExtremeRay/spectral-lmi": {
+      "full_name": "ExtremeRay/spectral-lmi",
+      "head_sha": "b27ed63b8b29861c5fbf965b382bc86baeb642d2",
+      "bundle": "bundles/ExtremeRay__spectral-lmi.tar.gz",
+      "bundle_bytes": 37750,
+      "lean_files": 23,
+      "sha256": "07ca004845641ee4c1710b12238acc7c70f82504296dbf9df8679b87a182a8ed",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T12:36:05Z"
+    },
+    "mathdiscoveries/arxiv-1905-03283-konieczny-conj-1-1-disproof": {
+      "full_name": "mathdiscoveries/arxiv-1905-03283-konieczny-conj-1-1-disproof",
+      "head_sha": "92510a820be779e30fcaf8a8421c8e5119538be5",
+      "bundle": "bundles/mathdiscoveries__arxiv-1905-03283-konieczny-conj-1-1-disproof.tar.gz",
+      "bundle_bytes": 25334,
+      "lean_files": 7,
+      "sha256": "df7e7275d3ad498cdd03e352a9d6814d2198b1d43db387f3d45dd6e614e5d5ff",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T12:36:05Z"
+    },
+    "ExtremeRay/bkt-318": {
+      "full_name": "ExtremeRay/bkt-318",
+      "head_sha": "e061d3f11d9340cf2723acc2dc11d98365f467fa",
+      "bundle": "bundles/ExtremeRay__bkt-318.tar.gz",
+      "bundle_bytes": 48799,
+      "lean_files": 24,
+      "sha256": "defef001c23089fb07fe5a5af9b73ac01d1ca0a6740c9fbc25ba85af60193d07",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T12:36:05Z"
+    },
+    "jtraverso/frieze-random-mst-zeta3": {
+      "full_name": "jtraverso/frieze-random-mst-zeta3",
+      "head_sha": "a3ebc15c4210411f7e80b1eaba112dfa0566bb4c",
+      "bundle": "bundles/jtraverso__frieze-random-mst-zeta3.tar.gz",
+      "bundle_bytes": 50580,
+      "lean_files": 14,
+      "sha256": "133347f56194b7b296a674667d3a93653992239a704ae692c469c4bc73ccecfb",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T12:36:05Z"
+    },
+    "nyapicom/erdos91-nine": {
+      "full_name": "nyapicom/erdos91-nine",
+      "head_sha": "c8977ea12674f14c2ae00ed2601557576f638577",
+      "bundle": "bundles/nyapicom__erdos91-nine.tar.gz",
+      "bundle_bytes": 59051,
+      "lean_files": 7,
+      "sha256": "f5ce438017bb7a77990c59f1dd324b709d78ba0aaa224f60c436f2b9243af378",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T12:36:05Z"
+    },
+    "zblore/boxworld-k-outcomes-lean": {
+      "full_name": "zblore/boxworld-k-outcomes-lean",
+      "head_sha": "94dd6a0166cb78cb90b654a3dce15ba71cbd2b4a",
+      "bundle": "bundles/zblore__boxworld-k-outcomes-lean.tar.gz",
+      "bundle_bytes": 52845,
+      "lean_files": 14,
+      "sha256": "a7174ed0a8ef315fbf6bd952af6e262a1040de824f0ab8d0f50342c1218d95c8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T12:36:05Z"
+    },
+    "Ranbaixin/palomar-squarefree-fourier": {
+      "full_name": "Ranbaixin/palomar-squarefree-fourier",
+      "head_sha": "5d3d19ca6cbca4ba0c187298d763b60fd4e98d0a",
+      "bundle": "bundles/Ranbaixin__palomar-squarefree-fourier.tar.gz",
+      "bundle_bytes": 100355,
+      "lean_files": 2,
+      "sha256": "61ed45cf3ee259b2b421cb021277fcbc84e8112441b22caa9a67add4951746f6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T12:36:06Z"
+    },
+    "igor-kortchemski/duquesne-theorem-lean": {
+      "full_name": "igor-kortchemski/duquesne-theorem-lean",
+      "head_sha": "dc172b27ac712c714bf198191f861f15ebd2db5b",
+      "bundle": "bundles/igor-kortchemski__duquesne-theorem-lean.tar.gz",
+      "bundle_bytes": 93433,
+      "lean_files": 26,
+      "sha256": "98b87a07e5ffc517451ef798e243b8775f887dfd2707fbf45c842acba8c34775",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T12:36:06Z"
+    },
+    "DICTOR-Master/white-red-queens-lean": {
+      "full_name": "DICTOR-Master/white-red-queens-lean",
+      "head_sha": "4fce017596e802fdb57836368b1f520ab184b4c3",
+      "bundle": "bundles/DICTOR-Master__white-red-queens-lean.tar.gz",
+      "bundle_bytes": 94621,
+      "lean_files": 55,
+      "sha256": "5f88dd467e337737cb45df37cddceee91c39287a542d5173fa27945b1ef1ff90",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T12:36:06Z"
     }
   }
 }
