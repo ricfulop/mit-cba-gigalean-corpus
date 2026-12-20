@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-20T18:34:42Z",
+  "updated_at_utc": "2026-12-20T18:34:46Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -4677,13 +4677,13 @@
     },
     "jsm28/AperiodicMonotilesLean": {
       "full_name": "jsm28/AperiodicMonotilesLean",
-      "head_sha": "fe0fc606147c73900377acee53459a25d438de44",
+      "head_sha": "29198608fae0a934f8818e11df93e7fbf6156378",
       "bundle": "bundles/jsm28__AperiodicMonotilesLean.tar.gz",
-      "bundle_bytes": 27597,
+      "bundle_bytes": 27334,
       "lean_files": 12,
-      "sha256": "e708d55d70badf28e107a91213f147ca3d9288d2063ca0212df992d4986b8918",
+      "sha256": "71fadeeb616749617c087d5b8dafbc293d21fde7eab06193d8ef5fee6bc3df6a",
       "status": "updated",
-      "updated_at_utc": "2026-12-20T06:38:17Z"
+      "updated_at_utc": "2026-12-20T18:34:42Z"
     },
     "apgoucher/z2_eq_bm4": {
       "full_name": "apgoucher/z2_eq_bm4",
@@ -16445,13 +16445,13 @@
     },
     "physlib-community/PhyslibFrontier_mirror": {
       "full_name": "physlib-community/PhyslibFrontier_mirror",
-      "head_sha": "796c4375e6a6174280b0359817236a51ef8778f3",
+      "head_sha": "eb65a6b96a7d1f640d7526d0e52810a9d14f4171",
       "bundle": "bundles/physlib-community__PhyslibFrontier_mirror.tar.gz",
-      "bundle_bytes": 126106,
-      "lean_files": 78,
-      "sha256": "03cb1a589fab8cb433143a69398bd38755f13c4583ee9637102026fe58359d23",
+      "bundle_bytes": 127538,
+      "lean_files": 80,
+      "sha256": "37d467307e9c79863564e26f71b823ccca50b1729d97d8c4d01fd15f0d82352d",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T12:33:51Z"
+      "updated_at_utc": "2026-12-20T18:34:42Z"
     },
     "8xp4jtb47i5h/cube-dismantling-lean": {
       "full_name": "8xp4jtb47i5h/cube-dismantling-lean",
@@ -17695,13 +17695,13 @@
     },
     "timbrigham/lean-mind-map": {
       "full_name": "timbrigham/lean-mind-map",
-      "head_sha": "8816c7e3e7476c53fa05bace8c6ee16fd2c05355",
+      "head_sha": "320482de36077e8f0225f2f1f7855639595f598c",
       "bundle": "bundles/timbrigham__lean-mind-map.tar.gz",
-      "bundle_bytes": 102031,
-      "lean_files": 53,
-      "sha256": "ed474e75dd345fd1162bbe42448aa418e9cd600d16e322d971ec05ae62fe0bd7",
+      "bundle_bytes": 108761,
+      "lean_files": 54,
+      "sha256": "8b3c894db6f1d1f8d149d44a09b7c6680a89fab9a50b2ffcd30c13529c8706a4",
       "status": "updated",
-      "updated_at_utc": "2026-12-20T06:38:18Z"
+      "updated_at_utc": "2026-12-20T18:34:43Z"
     },
     "mathdiscoveries/curling-number-conjecture-partial": {
       "full_name": "mathdiscoveries/curling-number-conjecture-partial",
@@ -19305,13 +19305,13 @@
     },
     "predictable-machines/lean4-tree-sitter": {
       "full_name": "predictable-machines/lean4-tree-sitter",
-      "head_sha": "304cac223591c8a30d84e122faef9a714199ccf2",
+      "head_sha": "21b819344b4f1febceca539d4b9fe500a6481b66",
       "bundle": "bundles/predictable-machines__lean4-tree-sitter.tar.gz",
-      "bundle_bytes": 19644,
+      "bundle_bytes": 19640,
       "lean_files": 40,
-      "sha256": "e70fe0f0711967b886d1ab245ae3d21386fceac19850e21e1fcfcc17af94edd6",
+      "sha256": "b4325c435508e9d541c96a9c15fe1bf871607d5f7ef66692a180015307051f30",
       "status": "updated",
-      "updated_at_utc": "2026-12-20T06:38:19Z"
+      "updated_at_utc": "2026-12-20T18:34:43Z"
     },
     "mizchi/formal-methods-playground": {
       "full_name": "mizchi/formal-methods-playground",
@@ -20075,13 +20075,13 @@
     },
     "ahmedmalaa/cmgp-lean": {
       "full_name": "ahmedmalaa/cmgp-lean",
-      "head_sha": "e6dfc0c93b27febfe27f28089a91bcccaa500b6e",
+      "head_sha": "48286db93928562d02d244561a77fd12ec866316",
       "bundle": "bundles/ahmedmalaa__cmgp-lean.tar.gz",
-      "bundle_bytes": 67331,
+      "bundle_bytes": 67288,
       "lean_files": 18,
-      "sha256": "33b786033f84f2c2ae15dc5187302c3adec690837ae57d9aeb05a787e73fbffb",
+      "sha256": "6b9a2d7c8f9325556a2751a408067e0585eafd301ef3227cb03d4c97a0f7ad7e",
       "status": "updated",
-      "updated_at_utc": "2026-12-20T06:38:17Z"
+      "updated_at_utc": "2026-12-20T18:34:42Z"
     },
     "igor-kortchemski/forest-correlations": {
       "full_name": "igor-kortchemski/forest-correlations",
@@ -21395,13 +21395,13 @@
     },
     "yxchen-leo/dyadic-series": {
       "full_name": "yxchen-leo/dyadic-series",
-      "head_sha": "66a36299f2716264b0674692c662bb1a5678a25e",
+      "head_sha": "d3596e68cbb03e5270e7c70a2394f421c518ca2f",
       "bundle": "bundles/yxchen-leo__dyadic-series.tar.gz",
-      "bundle_bytes": 34623,
-      "lean_files": 8,
-      "sha256": "678db20ef4fefca9b60df3a26211a225307678187914a5ecc4e0e6e8a18a3ba0",
+      "bundle_bytes": 39571,
+      "lean_files": 10,
+      "sha256": "5ab81a41c7144a4ce10c4de327db8f9a28ae80170bceb311757188a48ad3a524",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T06:36:35Z"
+      "updated_at_utc": "2026-12-20T18:34:42Z"
     },
     "VjekoKovac/lean-hyperbolic-corners": {
       "full_name": "VjekoKovac/lean-hyperbolic-corners",
@@ -22875,13 +22875,13 @@
     },
     "ahaytoumi97/erdos-15-formalization": {
       "full_name": "ahaytoumi97/erdos-15-formalization",
-      "head_sha": "1496821d7e533dcffc12671116322cc78a6bf25d",
+      "head_sha": "19ea848d2438c47e9aac6cc8d729b7986e53d39c",
       "bundle": "bundles/ahaytoumi97__erdos-15-formalization.tar.gz",
-      "bundle_bytes": 26841,
+      "bundle_bytes": 26843,
       "lean_files": 2,
-      "sha256": "7f87fd6e40ad9d82b4204582dedcb1abdaf61d02efdd09d781818c516d4a5fa3",
+      "sha256": "f232ff1e0b776d6c5fcef73bcbccfb22a5fe422835895e71174ed258c3f9be37",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T18:34:18Z"
+      "updated_at_utc": "2026-12-20T18:34:43Z"
     },
     "AniruthAnanth/subtraction-periods": {
       "full_name": "AniruthAnanth/subtraction-periods",
@@ -23855,13 +23855,13 @@
     },
     "GurdjieffTrader/lean-aportes": {
       "full_name": "GurdjieffTrader/lean-aportes",
-      "head_sha": "bbce9e39b011fdd70a40fc9e3cad025582da5dd3",
+      "head_sha": "c9cf1509b7949a1b38cd7e725f3fb496a75573af",
       "bundle": "bundles/GurdjieffTrader__lean-aportes.tar.gz",
-      "bundle_bytes": 158877,
-      "lean_files": 63,
-      "sha256": "980a884ff6be429b18b997d452b3aaae0fd671e9ab630e1443930350f50fcb8b",
+      "bundle_bytes": 218917,
+      "lean_files": 79,
+      "sha256": "a64bf8ea2ff78ebb2080a49d359977921e226fb4de00913f0a57dd32c7ae4846",
       "status": "updated",
-      "updated_at_utc": "2026-12-20T06:38:17Z"
+      "updated_at_utc": "2026-12-20T18:34:42Z"
     },
     "bocowgill/uniform-nash-spline-certificates": {
       "full_name": "bocowgill/uniform-nash-spline-certificates",
@@ -24702,6 +24702,76 @@
       "sha256": "1e73550ac8feccb11f64d2501c2943151345b92aa996dd65391e4cc8c6444bd3",
       "status": "updated",
       "updated_at_utc": "2026-12-20T18:34:42Z"
+    },
+    "Ranbaixin/tribonacci-shift-complexity": {
+      "full_name": "Ranbaixin/tribonacci-shift-complexity",
+      "head_sha": "5bd53a7a0236dd1152188a89e456fd9d1bf91b8f",
+      "bundle": "bundles/Ranbaixin__tribonacci-shift-complexity.tar.gz",
+      "bundle_bytes": 26898,
+      "lean_files": 37,
+      "sha256": "bafa7f62fa31758c3b7b2cccc30708d3354bcff8a964f9c14b7b2bb7b8e03a70",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T18:34:42Z"
+    },
+    "atodorov284/carlitz-ax-schanuel": {
+      "full_name": "atodorov284/carlitz-ax-schanuel",
+      "head_sha": "bf012738ecb3634b1e331a79028c9c1139c62cc4",
+      "bundle": "bundles/atodorov284__carlitz-ax-schanuel.tar.gz",
+      "bundle_bytes": 401331,
+      "lean_files": 86,
+      "sha256": "df190f0d16971d42bb568b64557af551b9f7989fcebd6d7c488c1ba12b06bf39",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T18:34:42Z"
+    },
+    "dsm054/graphs_even_hole_free_bisimplicial": {
+      "full_name": "dsm054/graphs_even_hole_free_bisimplicial",
+      "head_sha": "af96954a6fc6db708d9677951a77d6c3b1215be4",
+      "bundle": "bundles/dsm054__graphs_even_hole_free_bisimplicial.tar.gz",
+      "bundle_bytes": 243388,
+      "lean_files": 150,
+      "sha256": "a9052e9c27b60e7884668dd268e5ab30e8bb179470cdb6af2deabcd053d08712",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T18:34:42Z"
+    },
+    "psoberon-math/asymptotic-sierksma-lean": {
+      "full_name": "psoberon-math/asymptotic-sierksma-lean",
+      "head_sha": "1709524d166daa31cb7108233faaafb819f62c0e",
+      "bundle": "bundles/psoberon-math__asymptotic-sierksma-lean.tar.gz",
+      "bundle_bytes": 540855,
+      "lean_files": 385,
+      "sha256": "f109b19be7bd4ac7ed24e0f8a7056626d780e387e55018288469c32ac4668336",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T18:34:43Z"
+    },
+    "lukasniebel/2dbubbles_rigidity": {
+      "full_name": "lukasniebel/2dbubbles_rigidity",
+      "head_sha": "8ae95585a797a0c72c7c9bc2754695a8625456a1",
+      "bundle": "bundles/lukasniebel__2dbubbles_rigidity.tar.gz",
+      "bundle_bytes": 526219,
+      "lean_files": 231,
+      "sha256": "09706d355b3c4a6a33c322c3429eeda645cd084ce0db89997bc35c158b4b5940",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T18:34:43Z"
+    },
+    "jjtripodo-lgtm/platypus-v2-lean": {
+      "full_name": "jjtripodo-lgtm/platypus-v2-lean",
+      "head_sha": "1d2f1981c2c08e043387622824f384065a5c944f",
+      "bundle": "bundles/jjtripodo-lgtm__platypus-v2-lean.tar.gz",
+      "bundle_bytes": 365563,
+      "lean_files": 331,
+      "sha256": "6a9d99f9081f17fe3bc0a0d0fbe9f2c4f6e1cf628a19178510c8432963794f2d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T18:34:43Z"
+    },
+    "kejace/waring-rank-esymm4": {
+      "full_name": "kejace/waring-rank-esymm4",
+      "head_sha": "b859511c072202766d83e7d227b7face7397f71f",
+      "bundle": "bundles/kejace__waring-rank-esymm4.tar.gz",
+      "bundle_bytes": 46557,
+      "lean_files": 9,
+      "sha256": "386b1cc8690d61838ef31058cb2616c3c050f312472dafb2996f49e2839ace75",
+      "status": "updated",
+      "updated_at_utc": "2026-12-20T18:34:43Z"
     }
   }
 }
