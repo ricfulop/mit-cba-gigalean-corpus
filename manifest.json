@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-20T18:40:27Z",
+  "updated_at_utc": "2026-12-21T00:53:00Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -113,13 +113,13 @@
     },
     "google-deepmind/formal-papers-1800s": {
       "full_name": "google-deepmind/formal-papers-1800s",
-      "head_sha": "ac90513ca7b645f8adf28ddb04efa8bd86c5b94d",
+      "head_sha": "9d1e5015e449d37d47ac8cafa1afb2296934785c",
       "bundle": "bundles/google-deepmind__formal-papers-1800s.tar.gz",
-      "bundle_bytes": 21462,
-      "lean_files": 1,
-      "sha256": "5748441250b062cc3c6e886903797e49aa69eda572ba7889fb5de4852274ec7e",
+      "bundle_bytes": 26935,
+      "lean_files": 2,
+      "sha256": "927ca4fdbb683af99cc10b09b2e0cd7d62acbe96bff9fbd4df46b2f673d7aed3",
       "status": "updated",
-      "updated_at_utc": "2026-12-12T06:45:54Z"
+      "updated_at_utc": "2026-12-21T00:52:59Z"
     },
     "google-deepmind/formal-papers-1920s": {
       "full_name": "google-deepmind/formal-papers-1920s",
@@ -143,23 +143,23 @@
     },
     "google-deepmind/formal-papers-1900s": {
       "full_name": "google-deepmind/formal-papers-1900s",
-      "head_sha": "5f598859e1769dfa683673e217d44e6ec1cbb070",
+      "head_sha": "b6e844f3178f116752623a8f58cebbe42022e37a",
       "bundle": "bundles/google-deepmind__formal-papers-1900s.tar.gz",
-      "bundle_bytes": 23111,
-      "lean_files": 2,
-      "sha256": "90ecd41474e7995ecccef7cb27d1231e37f6bba627a4e8d605dc5d175866792b",
+      "bundle_bytes": 28356,
+      "lean_files": 3,
+      "sha256": "5be8f7481c0f1577d72a03d59a380a71abbd99acc2e13fe88e6b5a2553a6e4cd",
       "status": "updated",
-      "updated_at_utc": "2026-12-12T06:45:54Z"
+      "updated_at_utc": "2026-12-21T00:52:59Z"
     },
     "google-deepmind/formal-papers-1910s": {
       "full_name": "google-deepmind/formal-papers-1910s",
-      "head_sha": "ffd31916f0f9114289cdf3c207a9c66331a7dbfb",
+      "head_sha": "c74e50a8bc5483e42dd49c62c08a64fea389815a",
       "bundle": "bundles/google-deepmind__formal-papers-1910s.tar.gz",
-      "bundle_bytes": 25114,
-      "lean_files": 2,
-      "sha256": "a2f8676e634dc049db3260493599f31829ed629c2975c89403ace0c78d4e3dd8",
+      "bundle_bytes": 30889,
+      "lean_files": 3,
+      "sha256": "fb619c2fc2bc72b7f84d539bb95daf4b4d0370708289cabdbe3c461a2c059724",
       "status": "updated",
-      "updated_at_utc": "2026-12-12T06:45:54Z"
+      "updated_at_utc": "2026-12-21T00:52:59Z"
     },
     "google-deepmind/formal-papers-1600s": {
       "full_name": "google-deepmind/formal-papers-1600s",
@@ -6736,13 +6736,13 @@
     },
     "lhcnetop/lean_petri_nets": {
       "full_name": "lhcnetop/lean_petri_nets",
-      "head_sha": "ca636a256e972c9230118eac0596fe76abccaefb",
+      "head_sha": "072bddd4d46f36540e572daab1d657305c72d6d3",
       "bundle": "bundles/lhcnetop__lean_petri_nets.tar.gz",
-      "bundle_bytes": 13447,
-      "lean_files": 10,
-      "sha256": "3d3bb3166c9d2c4c4cd0c92f6421b8ca87195b69a0447b104ad1bc5d3b5af66f",
+      "bundle_bytes": 13485,
+      "lean_files": 11,
+      "sha256": "02e54334ab07e27ab4a7269cdf9cb724d4178acd17b7de8824fb6c7237c08b93",
       "status": "updated",
-      "updated_at_utc": "2026-12-20T18:34:41Z"
+      "updated_at_utc": "2026-12-21T00:52:59Z"
     },
     "AeneasVerif/icfp-tutorial": {
       "full_name": "AeneasVerif/icfp-tutorial",
@@ -24942,6 +24942,116 @@
       "sha256": "7d33243e6172157c3ba0cb59776909d1d2bbe0babb4f5f045fcf03bd1267617d",
       "status": "updated",
       "updated_at_utc": "2026-12-20T18:38:37Z"
+    },
+    "Ranbaixin/clustered-frequencies": {
+      "full_name": "Ranbaixin/clustered-frequencies",
+      "head_sha": "6c9be8ae712313baf8051fceb6103fc7256066ce",
+      "bundle": "bundles/Ranbaixin__clustered-frequencies.tar.gz",
+      "bundle_bytes": 18873,
+      "lean_files": 2,
+      "sha256": "86143e7cebe9538e29b7861af6eef5540b279b3f57970ade70638c04ef868b0c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T00:52:58Z"
+    },
+    "kbuehler17/eci-theorem1-palomar": {
+      "full_name": "kbuehler17/eci-theorem1-palomar",
+      "head_sha": "3b9dba096e850ce9fd731ea6f12e4d851737bd0f",
+      "bundle": "bundles/kbuehler17__eci-theorem1-palomar.tar.gz",
+      "bundle_bytes": 20414,
+      "lean_files": 4,
+      "sha256": "a95eb62193f63a4d85e9b876f8a0240a570abffc75625a6697674eaae99bff40",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T00:52:58Z"
+    },
+    "Ranbaixin/periodic-pascal-rows": {
+      "full_name": "Ranbaixin/periodic-pascal-rows",
+      "head_sha": "3cb8823343b648320e395cba9ef03fa94d23b5e8",
+      "bundle": "bundles/Ranbaixin__periodic-pascal-rows.tar.gz",
+      "bundle_bytes": 19456,
+      "lean_files": 2,
+      "sha256": "f188ac224bdb380e4b2db1fe7f31838c612e26dba5ba5444119bea727e682002",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T00:52:58Z"
+    },
+    "theslyprofessor/palomar-c-3c-v2": {
+      "full_name": "theslyprofessor/palomar-c-3c-v2",
+      "head_sha": "20d98f8da59a62be1946893f517d2b81dfd91f8e",
+      "bundle": "bundles/theslyprofessor__palomar-c-3c-v2.tar.gz",
+      "bundle_bytes": 31499,
+      "lean_files": 2,
+      "sha256": "e72df50f5f0d6cea35f389681a5f72e1a6e582ff6815e6378b2947ec7b460a2e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T00:52:58Z"
+    },
+    "Ranbaixin/three-square-orbits": {
+      "full_name": "Ranbaixin/three-square-orbits",
+      "head_sha": "5e84026d44c1a8c6aaf2d7ee4372e5a737c939b5",
+      "bundle": "bundles/Ranbaixin__three-square-orbits.tar.gz",
+      "bundle_bytes": 32972,
+      "lean_files": 2,
+      "sha256": "c8766c6f512624d6f83d88f18ec3cb68c0e7ff2c3fd993bf896805c6e6b0f346",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T00:52:59Z"
+    },
+    "stalex444/quartic-beta-expansion-never-periodic": {
+      "full_name": "stalex444/quartic-beta-expansion-never-periodic",
+      "head_sha": "50072006ef798cedb21c769e9a3df35af5e3f6cd",
+      "bundle": "bundles/stalex444__quartic-beta-expansion-never-periodic.tar.gz",
+      "bundle_bytes": 27160,
+      "lean_files": 6,
+      "sha256": "8ab56125194427935e94aa7a72d6b8ad3477c75ce46e1641c5386b5c49e63a4d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T00:52:59Z"
+    },
+    "josh150/matched-ants": {
+      "full_name": "josh150/matched-ants",
+      "head_sha": "9be000947b66a873a4fb933246c5699a7b1dde59",
+      "bundle": "bundles/josh150__matched-ants.tar.gz",
+      "bundle_bytes": 32108,
+      "lean_files": 11,
+      "sha256": "873789761818dd201f050788b8f99a8bb15f77405bd1a33cb9c12855c0c59435",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T00:52:59Z"
+    },
+    "josh150/optimal-ranking-spans": {
+      "full_name": "josh150/optimal-ranking-spans",
+      "head_sha": "7d41ef588d534b1783e735cc3d1b5e6b83fbfd84",
+      "bundle": "bundles/josh150__optimal-ranking-spans.tar.gz",
+      "bundle_bytes": 23663,
+      "lean_files": 2,
+      "sha256": "117663da463fda83d39529f9f4229f72f4262fbe786d696663f5d3a1305c0fd9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T00:52:59Z"
+    },
+    "josh150/rrrll-logarithmic-growth": {
+      "full_name": "josh150/rrrll-logarithmic-growth",
+      "head_sha": "3379c78393310814552a4833922824a616a97a86",
+      "bundle": "bundles/josh150__rrrll-logarithmic-growth.tar.gz",
+      "bundle_bytes": 41202,
+      "lean_files": 23,
+      "sha256": "7a75fb41050d7891cecad9ce0b6ba80834ac259b9438d79c02b37b71f4bebb24",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T00:52:59Z"
+    },
+    "TWildberger/erdos-1012-woodall-cycle-thresholds": {
+      "full_name": "TWildberger/erdos-1012-woodall-cycle-thresholds",
+      "head_sha": "b753da0fa134b37c65b59f2d6c24f14fd3e46366",
+      "bundle": "bundles/TWildberger__erdos-1012-woodall-cycle-thresholds.tar.gz",
+      "bundle_bytes": 79405,
+      "lean_files": 9,
+      "sha256": "803e4eba5326a72bca05848ca53f14b42bb38ed597f1902032ca71cc2960211b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T00:52:59Z"
+    },
+    "stalex444/plastic-beta-expansion-carry-set": {
+      "full_name": "stalex444/plastic-beta-expansion-carry-set",
+      "head_sha": "fb80dbd77775292b5f37021c0496ae3ffc2ab82a",
+      "bundle": "bundles/stalex444__plastic-beta-expansion-carry-set.tar.gz",
+      "bundle_bytes": 47712,
+      "lean_files": 15,
+      "sha256": "c23c978f04f35c4bb6196b6a794e083149d2bd5de8b832d120fc28e0c75251be",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T00:53:00Z"
     }
   }
 }
