@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-21T00:53:13Z",
+  "updated_at_utc": "2026-12-21T00:53:18Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -4447,13 +4447,13 @@
     },
     "nakanoasaservice/uuid58": {
       "full_name": "nakanoasaservice/uuid58",
-      "head_sha": "7c12a4e34a7ea6e253f4a9ae87ebed3f695d6f37",
+      "head_sha": "43b2149992131bf2e11e53e1f4bc28acc622d40f",
       "bundle": "bundles/nakanoasaservice__uuid58.tar.gz",
-      "bundle_bytes": 69072,
+      "bundle_bytes": 69074,
       "lean_files": 25,
-      "sha256": "82c44c976135b81c0a202d23332562ea2981834b538ed8bcc261af467d4fe513",
+      "sha256": "f1baa1f4e2106df1891cf76af86f7d28234047cb625152d3457e2f1e4b0291cf",
       "status": "updated",
-      "updated_at_utc": "2026-12-15T06:49:39Z"
+      "updated_at_utc": "2026-12-21T00:53:05Z"
     },
     "scidonia/leanin": {
       "full_name": "scidonia/leanin",
@@ -9446,13 +9446,13 @@
     },
     "strata-org/specimen": {
       "full_name": "strata-org/specimen",
-      "head_sha": "08e4cad41fb6046048d66792ca3ea1089613b909",
+      "head_sha": "accc8a4e8f63a3314254719e6d2de03c55cda520",
       "bundle": "bundles/strata-org__specimen.tar.gz",
-      "bundle_bytes": 959799,
-      "lean_files": 387,
-      "sha256": "6a29c5f4128fe567f38293f447f2f88966dad41625ac9a171e1d6909e569f00a",
+      "bundle_bytes": 1002520,
+      "lean_files": 404,
+      "sha256": "43f83292248db33fd3e98d15822f2df18939ce2a6f2c03d23f8eee7898d58707",
       "status": "updated",
-      "updated_at_utc": "2026-12-20T18:34:46Z"
+      "updated_at_utc": "2026-12-21T00:53:06Z"
     },
     "sysghent/learn-lean-riddles": {
       "full_name": "sysghent/learn-lean-riddles",
@@ -13425,23 +13425,23 @@
     },
     "david44hello/paper_moreto-character-zeros": {
       "full_name": "david44hello/paper_moreto-character-zeros",
-      "head_sha": "d27c0f1f372822b251fa19a06ce806b0be9fd3cf",
+      "head_sha": "c9705f8e4facee54a96cf1c93e88ca5d3a3b7a8b",
       "bundle": "bundles/david44hello__paper_moreto-character-zeros.tar.gz",
-      "bundle_bytes": 308165,
+      "bundle_bytes": 308599,
       "lean_files": 25,
-      "sha256": "74bad9c311fafea862c27580da93bf43bbd8ee4348e81ba395d0ad18bdb53875",
+      "sha256": "902e147a981d6e84d18cc6587c961ace9233bd0086875fb37f57b87e8dd8509c",
       "status": "updated",
-      "updated_at_utc": "2026-12-11T00:55:44Z"
+      "updated_at_utc": "2026-12-21T00:53:05Z"
     },
     "david44hello/paper_boyle-handelman-spectral-conjecture": {
       "full_name": "david44hello/paper_boyle-handelman-spectral-conjecture",
-      "head_sha": "e298519b543f9bbe3c7f47cfaced8deceb078bab",
+      "head_sha": "49b81606ddfa72d64d626230db2d3c2725268107",
       "bundle": "bundles/david44hello__paper_boyle-handelman-spectral-conjecture.tar.gz",
-      "bundle_bytes": 327556,
+      "bundle_bytes": 327612,
       "lean_files": 28,
-      "sha256": "70a985a9797870cbf82735b1f0fa458d572271b7b01f4feaaba3b81a7d5db274",
+      "sha256": "335093327dfd48231d22a3c528d87a9ec6f295aacda8fad2413857a36ee28086",
       "status": "updated",
-      "updated_at_utc": "2026-12-20T18:34:44Z"
+      "updated_at_utc": "2026-12-21T00:53:05Z"
     },
     "VanGogh7777/c153-lean": {
       "full_name": "VanGogh7777/c153-lean",
@@ -13525,13 +13525,13 @@
     },
     "david44hello/paper_lauret-linowitz-lens-spaces": {
       "full_name": "david44hello/paper_lauret-linowitz-lens-spaces",
-      "head_sha": "2f1f7c703ddb81108f69f8f703ff9cab3b04b192",
+      "head_sha": "a0a53bc52334c8eafdef93e61c6658af12b0a314",
       "bundle": "bundles/david44hello__paper_lauret-linowitz-lens-spaces.tar.gz",
-      "bundle_bytes": 238155,
+      "bundle_bytes": 238141,
       "lean_files": 21,
-      "sha256": "f60a287d4a71fbc03adfce526d836db0394b2a09957b66bef045d0c73eee0b69",
+      "sha256": "bacb50a830887219793d3771dd2fa59ca7f8e46cd227982f235f0d4d8e42a103",
       "status": "updated",
-      "updated_at_utc": "2026-12-20T18:34:44Z"
+      "updated_at_utc": "2026-12-21T00:53:05Z"
     },
     "ChironTheCentaur/rh-lab-littlewood-mod4": {
       "full_name": "ChironTheCentaur/rh-lab-littlewood-mod4",
@@ -13645,13 +13645,13 @@
     },
     "david44hello/paper_kolountzakis-lev-level-zero-tilings": {
       "full_name": "david44hello/paper_kolountzakis-lev-level-zero-tilings",
-      "head_sha": "fbd0605d1c805bb18a0a3555262ac294545a8e8e",
+      "head_sha": "6ef4bc33bd9b49eec142083d2abfa3f0f31de6f7",
       "bundle": "bundles/david44hello__paper_kolountzakis-lev-level-zero-tilings.tar.gz",
-      "bundle_bytes": 363048,
+      "bundle_bytes": 363461,
       "lean_files": 30,
-      "sha256": "d16dfede3b32d2d060b9dbf8d2527b872b72e8bbdc44ef285ce2442de241951f",
+      "sha256": "fc149065be7f669eca0d4dff5b95aa149e14a596c7f5cfb80d636f0b75db4afc",
       "status": "updated",
-      "updated_at_utc": "2026-12-11T00:55:47Z"
+      "updated_at_utc": "2026-12-21T00:53:06Z"
     },
     "david44hello/paper_lopez-2002-2025-cmc-graph-thresholds": {
       "full_name": "david44hello/paper_lopez-2002-2025-cmc-graph-thresholds",
@@ -19225,13 +19225,13 @@
     },
     "conao3/lean-ritsuryo": {
       "full_name": "conao3/lean-ritsuryo",
-      "head_sha": "0186b8af7d8361e57ac7a1e98f913b7dc4fd0c1a",
+      "head_sha": "57ced65d0fe2fa5119c642bfb012b0e2238fe0c1",
       "bundle": "bundles/conao3__lean-ritsuryo.tar.gz",
-      "bundle_bytes": 139275,
+      "bundle_bytes": 139291,
       "lean_files": 61,
-      "sha256": "ea585f7afa5b33b19ac1b57e049e9fba001d16b426e6fa445f3136646452f520",
+      "sha256": "7616cc2a6a87996d7800a76c26a90dddc9ad93f01285c3f4114c028038c83c12",
       "status": "updated",
-      "updated_at_utc": "2026-12-17T12:35:22Z"
+      "updated_at_utc": "2026-12-21T00:53:05Z"
     },
     "scilean/NumLeanOpenCL": {
       "full_name": "scilean/NumLeanOpenCL",
@@ -24785,13 +24785,13 @@
     },
     "dotcsv/ErdosProblems": {
       "full_name": "dotcsv/ErdosProblems",
-      "head_sha": "ca173695c800130e4453ba1987dd886d603ba5fd",
+      "head_sha": "7c4e85c38393b267f9b0a892f6c61ab1aef2df59",
       "bundle": "bundles/dotcsv__ErdosProblems.tar.gz",
-      "bundle_bytes": 838997,
-      "lean_files": 78,
-      "sha256": "57de85ab09b5dde70bfe30f687f0f74e93ec505549fd92607f281679669b478a",
+      "bundle_bytes": 1014920,
+      "lean_files": 137,
+      "sha256": "b85c394acf7666aa9588d6ab054d17ac57d3b902fcd68d7053292691d7442261",
       "status": "updated",
-      "updated_at_utc": "2026-12-20T18:34:43Z"
+      "updated_at_utc": "2026-12-21T00:53:05Z"
     },
     "david44hello/paper_high-dimensional-spin-glass-frsb": {
       "full_name": "david44hello/paper_high-dimensional-spin-glass-frsb",
@@ -25222,6 +25222,76 @@
       "sha256": "6ac0fb903069c080a7ab07e4ee96f452a8eb99debe6531566761da261c18bb27",
       "status": "updated",
       "updated_at_utc": "2026-12-21T00:53:04Z"
+    },
+    "david44hello/paper_kusner-7d-manhattan-14": {
+      "full_name": "david44hello/paper_kusner-7d-manhattan-14",
+      "head_sha": "b92f7759269f5de118e5299e0b891b743efa4f95",
+      "bundle": "bundles/david44hello__paper_kusner-7d-manhattan-14.tar.gz",
+      "bundle_bytes": 99888,
+      "lean_files": 12,
+      "sha256": "3609e440f71f49dde99b7cceab6fcae8f288962cb1b87ad12e402b4705f66765",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T00:53:04Z"
+    },
+    "david44hello/paper_2d-thermal-triviality-joint-separability-barriers": {
+      "full_name": "david44hello/paper_2d-thermal-triviality-joint-separability-barriers",
+      "head_sha": "8f6c33a17460600f4d37be17aa296371e308e142",
+      "bundle": "bundles/david44hello__paper_2d-thermal-triviality-joint-separability-barriers.tar.gz",
+      "bundle_bytes": 55841,
+      "lean_files": 28,
+      "sha256": "ebeb12372fc31e8a0fe702fdbfa8c67b9ac10e6051f95be10ae2987885edde8a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T00:53:04Z"
+    },
+    "Sobral-Aelson/EndpointFN-lean": {
+      "full_name": "Sobral-Aelson/EndpointFN-lean",
+      "head_sha": "7e6e2b0bcf7c3a2ac1b493a4cbc8e71b46a0d949",
+      "bundle": "bundles/Sobral-Aelson__EndpointFN-lean.tar.gz",
+      "bundle_bytes": 365842,
+      "lean_files": 302,
+      "sha256": "c664afbaddfbd91ed90bacf6327829cae81646df2a90b97767b969d0f4d7446a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T00:53:04Z"
+    },
+    "mathdiscoveries/sendov-critical-gap": {
+      "full_name": "mathdiscoveries/sendov-critical-gap",
+      "head_sha": "439abbe90d6b8bdf941e3a1a0d6abb4694b644ca",
+      "bundle": "bundles/mathdiscoveries__sendov-critical-gap.tar.gz",
+      "bundle_bytes": 512400,
+      "lean_files": 20,
+      "sha256": "b44b7e471605fb63b077e84d4dbc873336365774eac8852b19f9f2a8237e42a0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T00:53:05Z"
+    },
+    "david44hello/paper_grh-elliptic-curves-totally-real-cm": {
+      "full_name": "david44hello/paper_grh-elliptic-curves-totally-real-cm",
+      "head_sha": "a741b0ddbe409aa84f22f77e203ff073c294b911",
+      "bundle": "bundles/david44hello__paper_grh-elliptic-curves-totally-real-cm.tar.gz",
+      "bundle_bytes": 73343,
+      "lean_files": 15,
+      "sha256": "5bb1d1164f9a86c2f9bd130fb392fd29a42f8aaae23fca3809f01068b1cfa9ff",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T00:53:05Z"
+    },
+    "Sobral-Aelson/surfacelike-energies-lean": {
+      "full_name": "Sobral-Aelson/surfacelike-energies-lean",
+      "head_sha": "f134fe3b761a67a95763bd99689b08ac893ca56f",
+      "bundle": "bundles/Sobral-Aelson__surfacelike-energies-lean.tar.gz",
+      "bundle_bytes": 281633,
+      "lean_files": 285,
+      "sha256": "23e361adb74b16f8a8e0cd862c2f9e4465eea21f83ec72c9ce8c183b9f5f5961",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T00:53:06Z"
+    },
+    "EvSorensen/stationary-horizon": {
+      "full_name": "EvSorensen/stationary-horizon",
+      "head_sha": "c8e20464581bbff13a1d90b60e3c8cd81d0434d4",
+      "bundle": "bundles/EvSorensen__stationary-horizon.tar.gz",
+      "bundle_bytes": 491005,
+      "lean_files": 532,
+      "sha256": "ccf8c026c42224db69a29f095c318d2495e699afa2f07411133f893565cb59d5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T00:53:06Z"
     }
   }
 }
