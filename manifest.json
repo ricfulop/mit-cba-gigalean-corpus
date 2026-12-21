@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-21T00:53:00Z",
+  "updated_at_utc": "2026-12-21T00:53:06Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -7106,13 +7106,13 @@
     },
     "informatica-unica/pl-lean": {
       "full_name": "informatica-unica/pl-lean",
-      "head_sha": "7c1ab943cdab13397739743f415f3ced8865be86",
+      "head_sha": "93b653419861de53fff995df8f14d847e7b787ce",
       "bundle": "bundles/informatica-unica__pl-lean.tar.gz",
-      "bundle_bytes": 106914,
-      "lean_files": 16,
-      "sha256": "53d5980f2e402e556edf88e47cb1d65e855f50ac96c0ab7faa178282434727f0",
+      "bundle_bytes": 115136,
+      "lean_files": 17,
+      "sha256": "8fe3cd76fc36da07373c5dd5a8289153203e33259ba798e46f4cca339da99afe",
       "status": "updated",
-      "updated_at_utc": "2026-12-16T00:46:43Z"
+      "updated_at_utc": "2026-12-21T00:53:00Z"
     },
     "FormalizedFormalLogic/Incompleteness": {
       "full_name": "FormalizedFormalLogic/Incompleteness",
@@ -7806,13 +7806,13 @@
     },
     "Seasawher/lean-book": {
       "full_name": "Seasawher/lean-book",
-      "head_sha": "103f10db191398fb8666471a217eb658701d7f44",
+      "head_sha": "374648a926dc8c81335efbc41d1429aee29e84d4",
       "bundle": "bundles/Seasawher__lean-book.tar.gz",
-      "bundle_bytes": 7353,
+      "bundle_bytes": 7366,
       "lean_files": 4,
-      "sha256": "1a3c5404db7abd99007a404636d9033a4500fd4c6f8850ad881bfc9217acd5c4",
+      "sha256": "d8e888df0490b5b665746726dc4e948b3516797fdb6b07f1a9aaed88543fc3b5",
       "status": "updated",
-      "updated_at_utc": "2026-12-16T18:34:48Z"
+      "updated_at_utc": "2026-12-21T00:53:00Z"
     },
     "formalabstracts/formalabstracts": {
       "full_name": "formalabstracts/formalabstracts",
@@ -16445,13 +16445,13 @@
     },
     "physlib-community/PhyslibFrontier_mirror": {
       "full_name": "physlib-community/PhyslibFrontier_mirror",
-      "head_sha": "eb65a6b96a7d1f640d7526d0e52810a9d14f4171",
+      "head_sha": "1a7a02048f6f07a0fba7eaad807ae97b016daaf4",
       "bundle": "bundles/physlib-community__PhyslibFrontier_mirror.tar.gz",
-      "bundle_bytes": 127538,
-      "lean_files": 80,
-      "sha256": "37d467307e9c79863564e26f71b823ccca50b1729d97d8c4d01fd15f0d82352d",
+      "bundle_bytes": 133310,
+      "lean_files": 84,
+      "sha256": "1f6e796f64232212aec2bba76fac4d39b9d719569ae9956e0ae95020e06ab288",
       "status": "updated",
-      "updated_at_utc": "2026-12-20T18:34:42Z"
+      "updated_at_utc": "2026-12-21T00:53:02Z"
     },
     "8xp4jtb47i5h/cube-dismantling-lean": {
       "full_name": "8xp4jtb47i5h/cube-dismantling-lean",
@@ -21375,13 +21375,13 @@
     },
     "0thernes/erdos142-nilpotent-slice-rank-eg": {
       "full_name": "0thernes/erdos142-nilpotent-slice-rank-eg",
-      "head_sha": "26f18aa7ae23cd5576eda9f2f85a84908d1af149",
+      "head_sha": "2b1c4c875017134589cb08f41730ce76a32ca8bd",
       "bundle": "bundles/0thernes__erdos142-nilpotent-slice-rank-eg.tar.gz",
-      "bundle_bytes": 85694,
+      "bundle_bytes": 86276,
       "lean_files": 12,
-      "sha256": "5650b3685503e16d8e25079fcc5b90030e9a93259f039f68e7af7f9d70f0559d",
+      "sha256": "3e394d6bca519ee526c22f2a5a36d8386e7c5700a5bfa06d6acc8ff8200343f6",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T06:36:34Z"
+      "updated_at_utc": "2026-12-21T00:53:02Z"
     },
     "yxchen-leo/skew-hilbert-norm": {
       "full_name": "yxchen-leo/skew-hilbert-norm",
@@ -23855,13 +23855,13 @@
     },
     "GurdjieffTrader/lean-aportes": {
       "full_name": "GurdjieffTrader/lean-aportes",
-      "head_sha": "c9cf1509b7949a1b38cd7e725f3fb496a75573af",
+      "head_sha": "ca1831a8825fcbe2e9eced3072f14b39bbea4a2a",
       "bundle": "bundles/GurdjieffTrader__lean-aportes.tar.gz",
-      "bundle_bytes": 218917,
-      "lean_files": 79,
-      "sha256": "a64bf8ea2ff78ebb2080a49d359977921e226fb4de00913f0a57dd32c7ae4846",
+      "bundle_bytes": 268413,
+      "lean_files": 92,
+      "sha256": "4955634190b1d893d48fa2fd12a692626b0f1badd5e010897d90c65ba10d971f",
       "status": "updated",
-      "updated_at_utc": "2026-12-20T18:34:42Z"
+      "updated_at_utc": "2026-12-21T00:53:02Z"
     },
     "bocowgill/uniform-nash-spline-certificates": {
       "full_name": "bocowgill/uniform-nash-spline-certificates",
@@ -25052,6 +25052,106 @@
       "sha256": "c23c978f04f35c4bb6196b6a794e083149d2bd5de8b832d120fc28e0c75251be",
       "status": "updated",
       "updated_at_utc": "2026-12-21T00:53:00Z"
+    },
+    "bjoernkjoshanssen/arithmetical-degrees": {
+      "full_name": "bjoernkjoshanssen/arithmetical-degrees",
+      "head_sha": "168466aa4dbbffc167620188b51259e111555c45",
+      "bundle": "bundles/bjoernkjoshanssen__arithmetical-degrees.tar.gz",
+      "bundle_bytes": 67686,
+      "lean_files": 37,
+      "sha256": "cac2b06426dec74f7bc246d8d87d06e26d74085af77638c2eba63a8df4f40e0e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T00:53:00Z"
+    },
+    "pk2008uno-jpg/erdos-1088-polynomial-bound": {
+      "full_name": "pk2008uno-jpg/erdos-1088-polynomial-bound",
+      "head_sha": "2630cfd8750e2f8b1b9e16499efa206fe06f1bfa",
+      "bundle": "bundles/pk2008uno-jpg__erdos-1088-polynomial-bound.tar.gz",
+      "bundle_bytes": 17726,
+      "lean_files": 2,
+      "sha256": "853dcb78d010b7f2923af23abad8c083cf7f36e3c52cc0913ec3e514a6eff41c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T00:53:00Z"
+    },
+    "jgeneson/erdos-490-limit": {
+      "full_name": "jgeneson/erdos-490-limit",
+      "head_sha": "767b27ec0256f5030055b6ff1f279c9b9d708c16",
+      "bundle": "bundles/jgeneson__erdos-490-limit.tar.gz",
+      "bundle_bytes": 103067,
+      "lean_files": 56,
+      "sha256": "a7d09a3ac3cad243afb151a0c2c379761432975f0fb7c113e0600e5894d86a36",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T00:53:00Z"
+    },
+    "DICTOR-Master/diamond-stacking-rules-lean": {
+      "full_name": "DICTOR-Master/diamond-stacking-rules-lean",
+      "head_sha": "e6d75f958a7e5ddebec5dbb721449dc41d1e7a40",
+      "bundle": "bundles/DICTOR-Master__diamond-stacking-rules-lean.tar.gz",
+      "bundle_bytes": 81733,
+      "lean_files": 28,
+      "sha256": "72b9451a5ee1cbf4eb44e51ff93ddf0e19769d286040dbf9772864a7ef27131d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T00:53:00Z"
+    },
+    "adkn-ox/erdos-538-lean": {
+      "full_name": "adkn-ox/erdos-538-lean",
+      "head_sha": "e78f2e42d9a026aa8d9ee03c2d2551beda42c7e6",
+      "bundle": "bundles/adkn-ox__erdos-538-lean.tar.gz",
+      "bundle_bytes": 148028,
+      "lean_files": 16,
+      "sha256": "eae67ea9627b566a0da2a2e04c10481523f540889caf3474f3efc3393da2e69e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T00:53:00Z"
+    },
+    "juankysoriano/erdos-539-fans": {
+      "full_name": "juankysoriano/erdos-539-fans",
+      "head_sha": "57b1574c4d0e17ac7047dba30f4da68ecc632886",
+      "bundle": "bundles/juankysoriano__erdos-539-fans.tar.gz",
+      "bundle_bytes": 41766,
+      "lean_files": 32,
+      "sha256": "9021fd39332f3c40aee3785f5e3c1213babc03189af91f3976138251acb81768",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T00:53:00Z"
+    },
+    "igor-kortchemski/preferential-attachment-seed": {
+      "full_name": "igor-kortchemski/preferential-attachment-seed",
+      "head_sha": "c54d0919cca80ca7c7a4c5ac357eecabcfa4c376",
+      "bundle": "bundles/igor-kortchemski__preferential-attachment-seed.tar.gz",
+      "bundle_bytes": 275477,
+      "lean_files": 63,
+      "sha256": "b765a8ef43009f08e01a3df0c91043e6580db099317eb2c08dfbf76f7f0a4009",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T00:53:01Z"
+    },
+    "atp89/fixed-round-tree-search": {
+      "full_name": "atp89/fixed-round-tree-search",
+      "head_sha": "dad96b3a3d2ca6b6d6bf091b1277156f8519af28",
+      "bundle": "bundles/atp89__fixed-round-tree-search.tar.gz",
+      "bundle_bytes": 24908,
+      "lean_files": 9,
+      "sha256": "e5416ed4b3d1f5ad98e1476c2b0fe0bfa5eba7759d0b013567deb22bc2e26491",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T00:53:01Z"
+    },
+    "macgregor-sudo/cartan-cubic-rigidity": {
+      "full_name": "macgregor-sudo/cartan-cubic-rigidity",
+      "head_sha": "1c921b988e92d1661df6d328449ff43a8aab879d",
+      "bundle": "bundles/macgregor-sudo__cartan-cubic-rigidity.tar.gz",
+      "bundle_bytes": 310875,
+      "lean_files": 93,
+      "sha256": "213ed0bf48558bea324d916be4f73089fcad5503e6ba1ea0154687e212461088",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T00:53:01Z"
+    },
+    "bocowgill/subgame-perfect-equilibrium-counterexamples": {
+      "full_name": "bocowgill/subgame-perfect-equilibrium-counterexamples",
+      "head_sha": "301a6c03503f350b4c459a8cb9a5d79fd8e208ff",
+      "bundle": "bundles/bocowgill__subgame-perfect-equilibrium-counterexamples.tar.gz",
+      "bundle_bytes": 191816,
+      "lean_files": 62,
+      "sha256": "02ea071164cfbe2934761f6329c4ea0e17b03adb91b3c877af8d840d0f7e0973",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T00:53:02Z"
     }
   }
 }
