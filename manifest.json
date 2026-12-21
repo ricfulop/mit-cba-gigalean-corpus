@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-21T01:03:19Z",
+  "updated_at_utc": "2026-12-21T06:46:54Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -15445,13 +15445,13 @@
     },
     "truth-mines/number-field-subexponential-abc": {
       "full_name": "truth-mines/number-field-subexponential-abc",
-      "head_sha": "e92dc93a86e2d164fd0f4148809d153c9ed3fb7a",
+      "head_sha": "17afdb9370bf0e391fe3e9be3dbdcebed7b17203",
       "bundle": "bundles/truth-mines__number-field-subexponential-abc.tar.gz",
-      "bundle_bytes": 128597,
+      "bundle_bytes": 128773,
       "lean_files": 9,
-      "sha256": "c648a79c2d0df84c8ac4a19111666ca6297df1305e7fa82b7ddce4168ee90e13",
+      "sha256": "5c37a34588d6078ef6c13808e6215923ee87d8fd9068418ee3f9e863536e15a6",
       "status": "updated",
-      "updated_at_utc": "2026-12-12T12:41:27Z"
+      "updated_at_utc": "2026-12-21T06:46:54Z"
     },
     "RoaminS/sga3-group-scheme-exponent-lean4": {
       "full_name": "RoaminS/sga3-group-scheme-exponent-lean4",
@@ -17405,13 +17405,13 @@
     },
     "Ranbaixin/palomar-a377157": {
       "full_name": "Ranbaixin/palomar-a377157",
-      "head_sha": "32f0993a6f09fa083d3feef768b36ce02262ea8b",
+      "head_sha": "54604c4448596ecea6a48372a91603b6c419639c",
       "bundle": "bundles/Ranbaixin__palomar-a377157.tar.gz",
-      "bundle_bytes": 23688,
+      "bundle_bytes": 23743,
       "lean_files": 2,
-      "sha256": "20598832ce717271b3458265009af11850c4087cbed10feb15d0c162a9d7276a",
+      "sha256": "b38edec00224e06c03ddc20ed64e29d50001e08a202613606d7532ba961ed920",
       "status": "updated",
-      "updated_at_utc": "2026-12-15T00:55:25Z"
+      "updated_at_utc": "2026-12-21T06:46:53Z"
     },
     "rbethencourt/wowii-434d-proof": {
       "full_name": "rbethencourt/wowii-434d-proof",
@@ -19845,13 +19845,13 @@
     },
     "tunaovul/erdos41-even-palomar": {
       "full_name": "tunaovul/erdos41-even-palomar",
-      "head_sha": "67567dcdee62ab7341aa31a77ee1d62798759d27",
+      "head_sha": "9acedd09ed08a1cd6d5ac76f7cf599600599500b",
       "bundle": "bundles/tunaovul__erdos41-even-palomar.tar.gz",
-      "bundle_bytes": 21694,
+      "bundle_bytes": 21703,
       "lean_files": 9,
-      "sha256": "e6d72c4bf498dad4902e80734661eca2344a22ba1ecc01259a010e0516df01b5",
+      "sha256": "f28c0bbd5da298de3aa7b6d936934b905283df65013ee0f9ee4463d499a400e8",
       "status": "updated",
-      "updated_at_utc": "2026-12-18T18:34:19Z"
+      "updated_at_utc": "2026-12-21T06:46:53Z"
     },
     "tonerio/wowii_odd_cycle_domination": {
       "full_name": "tonerio/wowii_odd_cycle_domination",
@@ -19885,13 +19885,13 @@
     },
     "tunaovul/balandraud-palomar": {
       "full_name": "tunaovul/balandraud-palomar",
-      "head_sha": "5575a1b6dcff7bc475f3bb17c207b4c5eaf3f729",
+      "head_sha": "2bc0e7a228a919429fc4eea34fb8df483a8cdf59",
       "bundle": "bundles/tunaovul__balandraud-palomar.tar.gz",
-      "bundle_bytes": 27856,
+      "bundle_bytes": 27869,
       "lean_files": 6,
-      "sha256": "20cf7a848433ee4c48cbc07da92c2d8c72c08b9486982a5dfc61561f54391428",
+      "sha256": "d8601bed02520811f2ce7b453de942fb1fef652d655e8cfae0caefb420ef3e52",
       "status": "updated",
-      "updated_at_utc": "2026-12-18T18:34:20Z"
+      "updated_at_utc": "2026-12-21T06:46:54Z"
     },
     "tonerio/baranczuk_slusarski_q85": {
       "full_name": "tonerio/baranczuk_slusarski_q85",
@@ -23575,13 +23575,13 @@
     },
     "Ranbaixin/mo-515469-lean": {
       "full_name": "Ranbaixin/mo-515469-lean",
-      "head_sha": "6648e39b2d4e7470d87f8f48231ef5f9c648366e",
+      "head_sha": "eef1a290886e2b81e26a0e099d00f17648e79f95",
       "bundle": "bundles/Ranbaixin__mo-515469-lean.tar.gz",
-      "bundle_bytes": 104923,
+      "bundle_bytes": 104981,
       "lean_files": 4,
-      "sha256": "e303629cb71604fb87ceb781f1320c76534b925a35c152e2c4f70785db58bcb1",
+      "sha256": "2eafbbf4d9aaab0547b299f1ad5bb3453c6d44164ffa982fe288834ced536962",
       "status": "updated",
-      "updated_at_utc": "2026-12-20T06:38:16Z"
+      "updated_at_utc": "2026-12-21T06:46:54Z"
     },
     "singletaps/ghz-sum-difference": {
       "full_name": "singletaps/ghz-sum-difference",
@@ -23595,13 +23595,13 @@
     },
     "bocowgill/simon-quitting-game": {
       "full_name": "bocowgill/simon-quitting-game",
-      "head_sha": "126bfc2f6c53cf906203e157f8fad2a6648de79a",
+      "head_sha": "ae3e352160dc4c3d9140c4dad1cbed4767d3227d",
       "bundle": "bundles/bocowgill__simon-quitting-game.tar.gz",
-      "bundle_bytes": 84748,
+      "bundle_bytes": 84788,
       "lean_files": 68,
-      "sha256": "b57d6990e4a0e51c29b467c6556d0315c1d282fe6f6272edc25342091037cf73",
+      "sha256": "4b5dda7daf5f57f16887d15b24f3d8e6b3430ffc0e7b81c66c2a4518792e152c",
       "status": "updated",
-      "updated_at_utc": "2026-12-20T06:38:16Z"
+      "updated_at_utc": "2026-12-21T06:46:54Z"
     },
     "jgeneson/maximal-stanley-wilf-limits": {
       "full_name": "jgeneson/maximal-stanley-wilf-limits",
@@ -23625,13 +23625,13 @@
     },
     "bocowgill/planar-quitting-games": {
       "full_name": "bocowgill/planar-quitting-games",
-      "head_sha": "08c9bed3bab33a086b2aa72d54e2ca0d4a0fddd9",
+      "head_sha": "b0033a4601d67e86d7487251085e08d3f2d9b366",
       "bundle": "bundles/bocowgill__planar-quitting-games.tar.gz",
-      "bundle_bytes": 75182,
+      "bundle_bytes": 75241,
       "lean_files": 27,
-      "sha256": "1d094c9b5a8601e5546f2c3d67ad381fcd05ea93ef6dc578a3d8b90c9e61a6aa",
+      "sha256": "2bef47b688479633f6cc65153035cb73c1aa2e594a2cf48f3ffbdee6d19c310e",
       "status": "updated",
-      "updated_at_utc": "2026-12-20T06:38:16Z"
+      "updated_at_utc": "2026-12-21T06:46:54Z"
     },
     "TWildberger/jsp-000822-erdos989": {
       "full_name": "TWildberger/jsp-000822-erdos989",
@@ -23715,13 +23715,13 @@
     },
     "PhatDot1/binary-geometries-polygons": {
       "full_name": "PhatDot1/binary-geometries-polygons",
-      "head_sha": "6e3d78a6ef7ba018b1ef415fc0c6e8cc7c7f35ba",
+      "head_sha": "1209304fb79fe3ce9ea3988fa2ab57d321fea26d",
       "bundle": "bundles/PhatDot1__binary-geometries-polygons.tar.gz",
-      "bundle_bytes": 34496,
+      "bundle_bytes": 34729,
       "lean_files": 19,
-      "sha256": "b0f46ad1080f95c737d79aa50d76b09ee493c7794c255ada8a57924b06ed620f",
+      "sha256": "0eabd8d1729d793439c8a93a8cbf5cfff0723779061bcf41fcd193f62342f4dd",
       "status": "updated",
-      "updated_at_utc": "2026-12-20T06:38:16Z"
+      "updated_at_utc": "2026-12-21T06:46:54Z"
     },
     "TWildberger/erdos-916-thomassen-wheel": {
       "full_name": "TWildberger/erdos-916-thomassen-wheel",
@@ -24965,13 +24965,13 @@
     },
     "Ranbaixin/periodic-pascal-rows": {
       "full_name": "Ranbaixin/periodic-pascal-rows",
-      "head_sha": "3cb8823343b648320e395cba9ef03fa94d23b5e8",
+      "head_sha": "413f997938a9ad9d60a5bde0d4ec5641f68fa4e9",
       "bundle": "bundles/Ranbaixin__periodic-pascal-rows.tar.gz",
-      "bundle_bytes": 19456,
+      "bundle_bytes": 19535,
       "lean_files": 2,
-      "sha256": "f188ac224bdb380e4b2db1fe7f31838c612e26dba5ba5444119bea727e682002",
+      "sha256": "016960e08f0d84759c602c96cd89e35b427b83bff94b06bd6247ee698c5505d5",
       "status": "updated",
-      "updated_at_utc": "2026-12-21T00:52:58Z"
+      "updated_at_utc": "2026-12-21T06:46:53Z"
     },
     "theslyprofessor/palomar-c-3c-v2": {
       "full_name": "theslyprofessor/palomar-c-3c-v2",
@@ -25432,6 +25432,66 @@
       "sha256": "264e50db867f9407214fea45d2cc1ad6e3e21ac38a16c56d0a087efe9d0df04c",
       "status": "updated",
       "updated_at_utc": "2026-12-21T00:55:30Z"
+    },
+    "theslyprofessor/palomar-erdos539-v1": {
+      "full_name": "theslyprofessor/palomar-erdos539-v1",
+      "head_sha": "e78294b267f189da7f80b268fe35403ace3bde5c",
+      "bundle": "bundles/theslyprofessor__palomar-erdos539-v1.tar.gz",
+      "bundle_bytes": 10604,
+      "lean_files": 2,
+      "sha256": "94217fcf87452f3c06bbba4d0d19d63fd0c6d485e095996e842989b82a7080f7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T06:46:53Z"
+    },
+    "nyapicom/erdos116-log": {
+      "full_name": "nyapicom/erdos116-log",
+      "head_sha": "0db82ced1529d019a7c3caed19365d694d389588",
+      "bundle": "bundles/nyapicom__erdos116-log.tar.gz",
+      "bundle_bytes": 52181,
+      "lean_files": 5,
+      "sha256": "c93f05dc61f26b5fc62a6bd78d78d91a752c3f0ed6f76830f55f6967ecb0bff4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T06:46:54Z"
+    },
+    "patators-commits/hellman-cover-deterministic-converse": {
+      "full_name": "patators-commits/hellman-cover-deterministic-converse",
+      "head_sha": "25fe2ceed712ace3709483edfe3f906624415ed8",
+      "bundle": "bundles/patators-commits__hellman-cover-deterministic-converse.tar.gz",
+      "bundle_bytes": 73620,
+      "lean_files": 9,
+      "sha256": "9d70bf95429616c202b290b630c84156f544a40ed6ac5b5400b7f36e1c8465e9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T06:46:54Z"
+    },
+    "patators-commits/erdos-64-structural": {
+      "full_name": "patators-commits/erdos-64-structural",
+      "head_sha": "39496eadfada6c312bd3bee194bf90fa8820a912",
+      "bundle": "bundles/patators-commits__erdos-64-structural.tar.gz",
+      "bundle_bytes": 45642,
+      "lean_files": 8,
+      "sha256": "0916f9723e77f503b96181289a27b52d09e849cd113fd880d8079c3fc9ccbf14",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T06:46:54Z"
+    },
+    "patators-commits/erdos-64-extremal-records": {
+      "full_name": "patators-commits/erdos-64-extremal-records",
+      "head_sha": "84ed3111dffb9583f6b1260f12fefebc3fbf6748",
+      "bundle": "bundles/patators-commits__erdos-64-extremal-records.tar.gz",
+      "bundle_bytes": 112958,
+      "lean_files": 33,
+      "sha256": "cb07698136fc47e4b8b10bcb7d57b12ce7c7da624562bf7116127b526a1c3669",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T06:46:54Z"
+    },
+    "truth-mines/power-transitive-operators": {
+      "full_name": "truth-mines/power-transitive-operators",
+      "head_sha": "63050f97734f3c7619807a132c35832b32db66d4",
+      "bundle": "bundles/truth-mines__power-transitive-operators.tar.gz",
+      "bundle_bytes": 86882,
+      "lean_files": 12,
+      "sha256": "4ce3f3b014e16a215e00b5abcbdecb9e838e9582f90fa4d5291199ce07887085",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T06:46:54Z"
     }
   }
 }
