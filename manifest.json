@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-21T06:46:54Z",
+  "updated_at_utc": "2026-12-21T06:47:00Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -4647,13 +4647,13 @@
     },
     "stefanpenner/git-mq": {
       "full_name": "stefanpenner/git-mq",
-      "head_sha": "122096c42f6d47bd6fe0a5d9a8fc317641d98148",
+      "head_sha": "f77195b3d0d77eb9443562eae8894c0a2ec45974",
       "bundle": "bundles/stefanpenner__git-mq.tar.gz",
       "bundle_bytes": 7144,
       "lean_files": 1,
-      "sha256": "e65ed9904362787b4c3bb58795dd90c11784ee8e1e90b3d96e80c07855e9113c",
+      "sha256": "760704274c0f979c2a5d6c506b5b6caca99291ddb2f44b36a1e28d8b05871869",
       "status": "updated",
-      "updated_at_utc": "2026-12-18T12:36:37Z"
+      "updated_at_utc": "2026-12-21T06:46:57Z"
     },
     "SamuelSchlesinger/shannon-1948-formalization": {
       "full_name": "SamuelSchlesinger/shannon-1948-formalization",
@@ -15045,13 +15045,13 @@
     },
     "truth-mines/moser-worm-direct-cover": {
       "full_name": "truth-mines/moser-worm-direct-cover",
-      "head_sha": "8c9f6fe9a80e06eeeb2981d685cf5ade3fc1513c",
+      "head_sha": "eab1c8c395f6706a8bd91d52d6252dbdad0bd23a",
       "bundle": "bundles/truth-mines__moser-worm-direct-cover.tar.gz",
-      "bundle_bytes": 459150,
+      "bundle_bytes": 459740,
       "lean_files": 18,
-      "sha256": "251786be24d959a84933af62308c1746087c41d4dde05cb084bda3f0a7ee1c89",
+      "sha256": "64f027a5d611eb58c2ecb51d1ed652b04959705d3974be6e5457b3e618308b38",
       "status": "updated",
-      "updated_at_utc": "2026-12-12T06:45:58Z"
+      "updated_at_utc": "2026-12-21T06:46:55Z"
     },
     "mathdiscoveries/optimal-frustration-free-gap-thresholds": {
       "full_name": "mathdiscoveries/optimal-frustration-free-gap-thresholds",
@@ -15125,13 +15125,13 @@
     },
     "T-Brick/c0deine": {
       "full_name": "T-Brick/c0deine",
-      "head_sha": "1c2c30b1f7916dfa2f7fa40e5aa011e30b075520",
+      "head_sha": "5c89f9913e7801cdb2f886d95d8ae9cda35139d5",
       "bundle": "bundles/T-Brick__c0deine.tar.gz",
-      "bundle_bytes": 136574,
+      "bundle_bytes": 136874,
       "lean_files": 79,
-      "sha256": "512b493ba01cc7985ae1dd066270023ec22091c3acff0257d49ff01cf5e4d21a",
+      "sha256": "0cda09a65da6f5f0493c8478fb3c514b8c6a2c14d63459bde9b9ef97a5c8b165",
       "status": "updated",
-      "updated_at_utc": "2026-12-21T00:53:03Z"
+      "updated_at_utc": "2026-12-21T06:46:57Z"
     },
     "VanGogh7777/c202-lean": {
       "full_name": "VanGogh7777/c202-lean",
@@ -16445,13 +16445,13 @@
     },
     "physlib-community/PhyslibFrontier_mirror": {
       "full_name": "physlib-community/PhyslibFrontier_mirror",
-      "head_sha": "1a7a02048f6f07a0fba7eaad807ae97b016daaf4",
+      "head_sha": "d7f0ba1f5e41c1bdc65a2857325cb1441142e452",
       "bundle": "bundles/physlib-community__PhyslibFrontier_mirror.tar.gz",
-      "bundle_bytes": 133310,
-      "lean_files": 84,
-      "sha256": "1f6e796f64232212aec2bba76fac4d39b9d719569ae9956e0ae95020e06ab288",
+      "bundle_bytes": 137819,
+      "lean_files": 86,
+      "sha256": "c03faf98ca6ffb90daa403379ba6a27c452d23b661c54ed6bb28c69cfaa097b8",
       "status": "updated",
-      "updated_at_utc": "2026-12-21T00:53:02Z"
+      "updated_at_utc": "2026-12-21T06:46:56Z"
     },
     "8xp4jtb47i5h/cube-dismantling-lean": {
       "full_name": "8xp4jtb47i5h/cube-dismantling-lean",
@@ -19605,13 +19605,13 @@
     },
     "methuku-git-hub/locally-ramsey-lean": {
       "full_name": "methuku-git-hub/locally-ramsey-lean",
-      "head_sha": "8b73c26e8647dc9347a6f5165e4deb59e7c8128d",
+      "head_sha": "84d821b6d8a5696d48cc539eed88e98aeadf78ce",
       "bundle": "bundles/methuku-git-hub__locally-ramsey-lean.tar.gz",
-      "bundle_bytes": 350939,
+      "bundle_bytes": 350935,
       "lean_files": 171,
-      "sha256": "951146f1341fff78d448ccc5772deb211223022e944f9d236541f48db404f9c2",
+      "sha256": "bded7c45922d232825e27fa2bbd3b09af87bd060473b89d084df5fbb3f0c35fb",
       "status": "updated",
-      "updated_at_utc": "2026-12-18T12:36:36Z"
+      "updated_at_utc": "2026-12-21T06:46:56Z"
     },
     "lflowers01/oeis-a161800": {
       "full_name": "lflowers01/oeis-a161800",
@@ -22175,13 +22175,13 @@
     },
     "methuku-git-hub/list-efl-lean": {
       "full_name": "methuku-git-hub/list-efl-lean",
-      "head_sha": "b14be5d12ecd3ae13dfa59ad005748d08dfce0f1",
+      "head_sha": "4d3c26d6779add044b111d0eb8d97fbf1c3ab39f",
       "bundle": "bundles/methuku-git-hub__list-efl-lean.tar.gz",
-      "bundle_bytes": 792395,
+      "bundle_bytes": 792432,
       "lean_files": 83,
-      "sha256": "6d4686d2920c6a4f27ee79b50dab131d8f51144d698ec2c01cae029c88500940",
+      "sha256": "ca4c94022481405ced813b9e3fc3a0fec9d8e674e2a46a451eb5c1bf948f9c5f",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T12:33:51Z"
+      "updated_at_utc": "2026-12-21T06:46:57Z"
     },
     "leanprover/lp": {
       "full_name": "leanprover/lp",
@@ -22935,13 +22935,13 @@
     },
     "methuku-git-hub/resolvable-designs-lean": {
       "full_name": "methuku-git-hub/resolvable-designs-lean",
-      "head_sha": "dfd862649132ec249b1d55884ee65c086c00c852",
+      "head_sha": "7487d75d9a3e1ca9e9a7388f74edb7ce9f4e38e3",
       "bundle": "bundles/methuku-git-hub__resolvable-designs-lean.tar.gz",
-      "bundle_bytes": 381788,
+      "bundle_bytes": 381771,
       "lean_files": 468,
-      "sha256": "e8a68803b4d744efa39cdbd1976ffa338779ec927a65d7bbbd02b5df3e52a0df",
+      "sha256": "f2bffbdaea5a56cf4160f7211b518af68c15c2c7662b30d5a5b52ae1bbeca624",
       "status": "updated",
-      "updated_at_utc": "2026-12-20T06:38:19Z"
+      "updated_at_utc": "2026-12-21T06:46:57Z"
     },
     "dj3500/sublinear-mis-lower-bound-lean": {
       "full_name": "dj3500/sublinear-mis-lower-bound-lean",
@@ -23775,13 +23775,13 @@
     },
     "TomaszHoogendijk/lean-proofs": {
       "full_name": "TomaszHoogendijk/lean-proofs",
-      "head_sha": "835c0a2dea6609f31c04786944cc1d1eb7732245",
+      "head_sha": "569d82900c1aa722591c755d376810d7a8b2f673",
       "bundle": "bundles/TomaszHoogendijk__lean-proofs.tar.gz",
-      "bundle_bytes": 100015,
-      "lean_files": 59,
-      "sha256": "ef4db46f8b2578f7079d04b079c0073eec79434f199d178c982cb5ac426bd1f2",
+      "bundle_bytes": 126575,
+      "lean_files": 74,
+      "sha256": "08410e702423e59beecf31b31cee48a9f821e14c9e9a0bfa9a15e72ae92372ac",
       "status": "updated",
-      "updated_at_utc": "2026-12-20T06:38:17Z"
+      "updated_at_utc": "2026-12-21T06:46:55Z"
     },
     "bocowgill/stable-matching-count-concentration": {
       "full_name": "bocowgill/stable-matching-count-concentration",
@@ -23855,23 +23855,23 @@
     },
     "GurdjieffTrader/lean-aportes": {
       "full_name": "GurdjieffTrader/lean-aportes",
-      "head_sha": "ca1831a8825fcbe2e9eced3072f14b39bbea4a2a",
+      "head_sha": "8c6e1d12956754fe8dbfc9dfa94c5f7e2403c778",
       "bundle": "bundles/GurdjieffTrader__lean-aportes.tar.gz",
-      "bundle_bytes": 268413,
-      "lean_files": 92,
-      "sha256": "4955634190b1d893d48fa2fd12a692626b0f1badd5e010897d90c65ba10d971f",
+      "bundle_bytes": 450081,
+      "lean_files": 127,
+      "sha256": "d6cd5be48435365def7c5e1536dc8b9fd400e3b12f2de6a3b40bdaf2d9617d08",
       "status": "updated",
-      "updated_at_utc": "2026-12-21T00:53:02Z"
+      "updated_at_utc": "2026-12-21T06:46:56Z"
     },
     "bocowgill/uniform-nash-spline-certificates": {
       "full_name": "bocowgill/uniform-nash-spline-certificates",
-      "head_sha": "654741d3430bf1044062580646ffe92602513111",
+      "head_sha": "421f1479304b5a63509301e69644f2c89c941820",
       "bundle": "bundles/bocowgill__uniform-nash-spline-certificates.tar.gz",
-      "bundle_bytes": 390380,
+      "bundle_bytes": 390500,
       "lean_files": 190,
-      "sha256": "f0a969a0844aeff0c98cf45c2432cad41da103630fd8b91490ff8c242ce5d664",
+      "sha256": "e2fe6595927bdd9bfd955dce727b0d3968f16155d7f1492c3a04ffe99e01f2b8",
       "status": "updated",
-      "updated_at_utc": "2026-12-20T06:38:18Z"
+      "updated_at_utc": "2026-12-21T06:46:56Z"
     },
     "math-optimization-problems/c91a-edit-distance": {
       "full_name": "math-optimization-problems/c91a-edit-distance",
@@ -24775,13 +24775,13 @@
     },
     "obinnaokechukwu/math-results": {
       "full_name": "obinnaokechukwu/math-results",
-      "head_sha": "320e99bf3ce08ed237b8e59ad11bff89e92e92ea",
+      "head_sha": "47b976515d9490cda3f1448e77754bfba21077d6",
       "bundle": "bundles/obinnaokechukwu__math-results.tar.gz",
-      "bundle_bytes": 641973,
+      "bundle_bytes": 642070,
       "lean_files": 431,
-      "sha256": "5fc86c70ef17522145a4d93de277d1dd67583cebc48c187bf9d5297fb83bf4b7",
+      "sha256": "25a7993d08b05f10c183a45ef0e6bd65dd9cd16730351a0c0ff6ebeb2ab3afd6",
       "status": "updated",
-      "updated_at_utc": "2026-12-20T18:34:43Z"
+      "updated_at_utc": "2026-12-21T06:46:57Z"
     },
     "dotcsv/ErdosProblems": {
       "full_name": "dotcsv/ErdosProblems",
@@ -25145,13 +25145,13 @@
     },
     "bocowgill/subgame-perfect-equilibrium-counterexamples": {
       "full_name": "bocowgill/subgame-perfect-equilibrium-counterexamples",
-      "head_sha": "301a6c03503f350b4c459a8cb9a5d79fd8e208ff",
+      "head_sha": "0541ba61788224675380608b2ea1e8238d2cec02",
       "bundle": "bundles/bocowgill__subgame-perfect-equilibrium-counterexamples.tar.gz",
-      "bundle_bytes": 191816,
+      "bundle_bytes": 191704,
       "lean_files": 62,
-      "sha256": "02ea071164cfbe2934761f6329c4ea0e17b03adb91b3c877af8d840d0f7e0973",
+      "sha256": "75f9c46af9f315d234faef8bc9e41865dff40eb7d2cf2f36cdb512bd2b960f2f",
       "status": "updated",
-      "updated_at_utc": "2026-12-21T00:53:02Z"
+      "updated_at_utc": "2026-12-21T06:46:55Z"
     },
     "david44hello/paper_fonarev-minimal-lefschetz-grassmannians": {
       "full_name": "david44hello/paper_fonarev-minimal-lefschetz-grassmannians",
@@ -25492,6 +25492,36 @@
       "sha256": "4ce3f3b014e16a215e00b5abcbdecb9e838e9582f90fa4d5291199ce07887085",
       "status": "updated",
       "updated_at_utc": "2026-12-21T06:46:54Z"
+    },
+    "mathdiscoveries/line-graph-perfect-matchings": {
+      "full_name": "mathdiscoveries/line-graph-perfect-matchings",
+      "head_sha": "31e533ea173909e92235247e12fa6cfc85c779b5",
+      "bundle": "bundles/mathdiscoveries__line-graph-perfect-matchings.tar.gz",
+      "bundle_bytes": 174848,
+      "lean_files": 14,
+      "sha256": "61f2af0a7ea1c6ad551c434dcb0806ad0bbd45274e840f3dc171b907230fdcb2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T06:46:55Z"
+    },
+    "mcdoll/DynamicalSystems": {
+      "full_name": "mcdoll/DynamicalSystems",
+      "head_sha": "cb2650442f9084bc5d3f703cafa1ea506c7727d1",
+      "bundle": "bundles/mcdoll__DynamicalSystems.tar.gz",
+      "bundle_bytes": 63854,
+      "lean_files": 39,
+      "sha256": "80c9905f885a5670326bc5cf1325324ca61fea80fff622eb267dd6b5e04498e2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T06:46:55Z"
+    },
+    "math-optimization-problems/c97a-reciprocal-fourier-extremal-constant": {
+      "full_name": "math-optimization-problems/c97a-reciprocal-fourier-extremal-constant",
+      "head_sha": "65ca7297933b04a25d3e11821a0282afc1a5790d",
+      "bundle": "bundles/math-optimization-problems__c97a-reciprocal-fourier-extremal-constant.tar.gz",
+      "bundle_bytes": 788891,
+      "lean_files": 100,
+      "sha256": "7f282a11433600d817d4ed046bfb9ff3920655658dc41bf37dfd5a79dc74a6bb",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T06:46:56Z"
     }
   }
 }
