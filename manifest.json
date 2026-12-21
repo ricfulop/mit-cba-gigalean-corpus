@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-21T12:43:47Z",
+  "updated_at_utc": "2026-12-21T18:34:16Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -18295,13 +18295,13 @@
     },
     "skyho0526/perfect-mondrian-partition": {
       "full_name": "skyho0526/perfect-mondrian-partition",
-      "head_sha": "17e4caa35884f07043b6e4f767c47334f754e091",
+      "head_sha": "a755fe66c3feb45606cd03fb881285261bfefd4e",
       "bundle": "bundles/skyho0526__perfect-mondrian-partition.tar.gz",
-      "bundle_bytes": 12841,
+      "bundle_bytes": 12875,
       "lean_files": 5,
-      "sha256": "6dc7cd8365dd5c7138a63179960a4c046e068d2e5a2afb080e1ea101dfc0d493",
+      "sha256": "a2d8cabf003f0d4fc8abf11e5f157fb00bc3cc4cbdad5c5ee9b731cfd2c4caee",
       "status": "updated",
-      "updated_at_utc": "2026-12-16T00:46:43Z"
+      "updated_at_utc": "2026-12-21T18:34:16Z"
     },
     "MColbrook/nonplastic-banach-ball-lean": {
       "full_name": "MColbrook/nonplastic-banach-ball-lean",
@@ -23525,13 +23525,13 @@
     },
     "cpsbvbng26-dotcom/golden-window-palomar": {
       "full_name": "cpsbvbng26-dotcom/golden-window-palomar",
-      "head_sha": "73fcb5fc9a7aa0d4e4834edc7603a0be2a34781d",
+      "head_sha": "345abc66773174983003db7726556238573c60a4",
       "bundle": "bundles/cpsbvbng26-dotcom__golden-window-palomar.tar.gz",
-      "bundle_bytes": 56266,
+      "bundle_bytes": 56269,
       "lean_files": 4,
-      "sha256": "4fdb106bc51a5e07e0c0d69379960fdc1661795826b161132d1423012dd0b924",
+      "sha256": "f692e1c4cfde8c6c36057a5e4094826e9e8a8283a276961437338aa4a34ed94c",
       "status": "updated",
-      "updated_at_utc": "2026-12-20T18:34:41Z"
+      "updated_at_utc": "2026-12-21T18:34:16Z"
     },
     "math-optimization-problems/c53a-davenport-constant": {
       "full_name": "math-optimization-problems/c53a-davenport-constant",
@@ -25465,13 +25465,13 @@
     },
     "patators-commits/erdos-64-structural": {
       "full_name": "patators-commits/erdos-64-structural",
-      "head_sha": "39496eadfada6c312bd3bee194bf90fa8820a912",
+      "head_sha": "208721902dd1623f06567d55d9cecab25bc298dd",
       "bundle": "bundles/patators-commits__erdos-64-structural.tar.gz",
-      "bundle_bytes": 45642,
+      "bundle_bytes": 45921,
       "lean_files": 8,
-      "sha256": "0916f9723e77f503b96181289a27b52d09e849cd113fd880d8079c3fc9ccbf14",
+      "sha256": "808441534e9c58ba10f2849d8c2120fdc972c243e7d8a041dbedc5efc6ffa5b2",
       "status": "updated",
-      "updated_at_utc": "2026-12-21T06:46:54Z"
+      "updated_at_utc": "2026-12-21T18:34:15Z"
     },
     "patators-commits/erdos-64-extremal-records": {
       "full_name": "patators-commits/erdos-64-extremal-records",
@@ -25755,23 +25755,23 @@
     },
     "young3325/Degree-Monotone-Path-Saturation": {
       "full_name": "young3325/Degree-Monotone-Path-Saturation",
-      "head_sha": "cdb9af1145a15e4769371fcbdb6fd40ee3658c51",
+      "head_sha": "14039359c008768b969e053552bca4495ffe6fc4",
       "bundle": "bundles/young3325__Degree-Monotone-Path-Saturation.tar.gz",
-      "bundle_bytes": 55194,
+      "bundle_bytes": 55205,
       "lean_files": 19,
-      "sha256": "3f5dc638d5f687080c6f031b83da8bc9d0f3f87ab6830dc6ed89c06bd764612b",
+      "sha256": "db17a37abe23f4d0af64d19b83e8e639cdf678ba5aeefd2b764fdd04d231205a",
       "status": "updated",
-      "updated_at_utc": "2026-12-21T12:37:45Z"
+      "updated_at_utc": "2026-12-21T18:34:16Z"
     },
     "patators-commits/erdos-161-nikiforov-unconditional": {
       "full_name": "patators-commits/erdos-161-nikiforov-unconditional",
-      "head_sha": "eeb8646d28cbc0061ace233dbd76fa68626a4581",
+      "head_sha": "4297c869fd41b58d89cf8500de95b989f47e6afa",
       "bundle": "bundles/patators-commits__erdos-161-nikiforov-unconditional.tar.gz",
-      "bundle_bytes": 110347,
+      "bundle_bytes": 110666,
       "lean_files": 10,
-      "sha256": "e5fc08bbefe34e91b10aea9bfd3a2c5354c36415616e5ba81605964052b23a8e",
+      "sha256": "6667acd798fc792822a567876366e59e840f8d1c87ad80513951a17f70ec9ff0",
       "status": "updated",
-      "updated_at_utc": "2026-12-21T12:37:45Z"
+      "updated_at_utc": "2026-12-21T18:34:16Z"
     },
     "mathdiscoveries/gcd-omega-graph-nested-colourings-threshold": {
       "full_name": "mathdiscoveries/gcd-omega-graph-nested-colourings-threshold",
@@ -26092,6 +26092,106 @@
       "sha256": "5247a05b2036cdd71a1855e745c5661110045b46f6d2f266144d3b4160435220",
       "status": "updated",
       "updated_at_utc": "2026-12-21T12:38:40Z"
+    },
+    "kbuehler17/ssw-four-colours-lean": {
+      "full_name": "kbuehler17/ssw-four-colours-lean",
+      "head_sha": "867f4bd2c714898b1cba794abfa8f2524b5cb073",
+      "bundle": "bundles/kbuehler17__ssw-four-colours-lean.tar.gz",
+      "bundle_bytes": 10645,
+      "lean_files": 3,
+      "sha256": "f4b15191d813bcea1e4c6d36ef2f9caa92681c4de048454bf5b229263f6a0d24",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T18:34:15Z"
+    },
+    "TWildberger/order6-skolem-positivity-lean": {
+      "full_name": "TWildberger/order6-skolem-positivity-lean",
+      "head_sha": "4d5cfa7c5d11bea680cc9f6ec04813024930682e",
+      "bundle": "bundles/TWildberger__order6-skolem-positivity-lean.tar.gz",
+      "bundle_bytes": 31538,
+      "lean_files": 4,
+      "sha256": "a06e9688467f145764f9b5d127c463e006ad62bfca2d1ee0fc2e0ff9768b15d1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T18:34:15Z"
+    },
+    "jtraverso/kahn-list-edge-colouring": {
+      "full_name": "jtraverso/kahn-list-edge-colouring",
+      "head_sha": "b8d8ccb59a79d62547a49fe4781ef0ea42796369",
+      "bundle": "bundles/jtraverso__kahn-list-edge-colouring.tar.gz",
+      "bundle_bytes": 15740,
+      "lean_files": 7,
+      "sha256": "348db772d25ca4a519d14342970a619cdcc8d0cf2173b3ebd374483b429879c3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T18:34:15Z"
+    },
+    "TWildberger/green38-shannon-c7-lean": {
+      "full_name": "TWildberger/green38-shannon-c7-lean",
+      "head_sha": "f8b8a56fc4b486c23255324385b8cc13c20c7a71",
+      "bundle": "bundles/TWildberger__green38-shannon-c7-lean.tar.gz",
+      "bundle_bytes": 22242,
+      "lean_files": 8,
+      "sha256": "2df715c0f0bb634c38eaab1e2038e56ef20893611aedef4db2bf33b0ac67d573",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T18:34:15Z"
+    },
+    "TomaszHoogendijk/palomar-proofs": {
+      "full_name": "TomaszHoogendijk/palomar-proofs",
+      "head_sha": "10b5208870de04d32353df4ab4ce48092032ec9b",
+      "bundle": "bundles/TomaszHoogendijk__palomar-proofs.tar.gz",
+      "bundle_bytes": 31091,
+      "lean_files": 15,
+      "sha256": "8091019280144ce042fe96dd6e83658a9a422ad337ee05911ca020f78e8ee108",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T18:34:15Z"
+    },
+    "DICTOR-Master/held-by-shape-lean": {
+      "full_name": "DICTOR-Master/held-by-shape-lean",
+      "head_sha": "653e7a32a61ff3c23df7703559979989a9f625c3",
+      "bundle": "bundles/DICTOR-Master__held-by-shape-lean.tar.gz",
+      "bundle_bytes": 61633,
+      "lean_files": 7,
+      "sha256": "e69899d9e427765b6beaac79c6434c216018fbd71133d9d2784a16e77817b95f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T18:34:15Z"
+    },
+    "TWildberger/jsp-000657-erdos800": {
+      "full_name": "TWildberger/jsp-000657-erdos800",
+      "head_sha": "7ad2a7f59987b2242bed77da044fa0759cf2ccad",
+      "bundle": "bundles/TWildberger__jsp-000657-erdos800.tar.gz",
+      "bundle_bytes": 40211,
+      "lean_files": 8,
+      "sha256": "9fa0feb262dc002f93ce2d32d79eb1165359ec6e3babf638586593e99f1262ec",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T18:34:15Z"
+    },
+    "TWildberger/erdos-921-kst-odd-girth-chromatic": {
+      "full_name": "TWildberger/erdos-921-kst-odd-girth-chromatic",
+      "head_sha": "c29e8e409863994a4491b81fc2d921ec2a252719",
+      "bundle": "bundles/TWildberger__erdos-921-kst-odd-girth-chromatic.tar.gz",
+      "bundle_bytes": 61422,
+      "lean_files": 7,
+      "sha256": "4660f139fa1d68233fbc727f237ab6f01748376ecf63bd960385ff403fbb6097",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T18:34:16Z"
+    },
+    "mathdiscoveries/diameter-of-the-two-color-necklace-swap-graph": {
+      "full_name": "mathdiscoveries/diameter-of-the-two-color-necklace-swap-graph",
+      "head_sha": "4404bdabfd928a9253501f2d3ee559609dffebcf",
+      "bundle": "bundles/mathdiscoveries__diameter-of-the-two-color-necklace-swap-graph.tar.gz",
+      "bundle_bytes": 32429,
+      "lean_files": 21,
+      "sha256": "2858a96970f30469bf39be97c185e5e3558b73a2239bdb7e4617df34e7c8d597",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T18:34:16Z"
+    },
+    "patators-commits/erdos-30-sidon-5a-all-n": {
+      "full_name": "patators-commits/erdos-30-sidon-5a-all-n",
+      "head_sha": "f1976c8aec5c67bcca29af1f5ccae0d92a000cec",
+      "bundle": "bundles/patators-commits__erdos-30-sidon-5a-all-n.tar.gz",
+      "bundle_bytes": 61184,
+      "lean_files": 9,
+      "sha256": "ded189cb79f52ccb9b85456cbd9e84b9598d76184bfa44f53c39a71fd2c1df5d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T18:34:16Z"
     }
   }
 }
