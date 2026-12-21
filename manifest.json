@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-21T06:51:50Z",
+  "updated_at_utc": "2026-12-21T12:37:45Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -19855,13 +19855,13 @@
     },
     "tonerio/wowii_odd_cycle_domination": {
       "full_name": "tonerio/wowii_odd_cycle_domination",
-      "head_sha": "089c9321f90061db6878499dcf3a080fa8f65bbc",
+      "head_sha": "1f0f46658f9fafaab877de7d71ee577094dbde15",
       "bundle": "bundles/tonerio__wowii_odd_cycle_domination.tar.gz",
-      "bundle_bytes": 32120,
+      "bundle_bytes": 32395,
       "lean_files": 3,
-      "sha256": "acc756380d8e75abbd92aba4b26eced8af51d987f8a280f79f8d9dcd458b8a02",
+      "sha256": "12e006b17d8bb7301f6806f4294a121e3d2bae62a9483d0381494efbacfa8d64",
       "status": "updated",
-      "updated_at_utc": "2026-12-18T18:34:19Z"
+      "updated_at_utc": "2026-12-21T12:37:44Z"
     },
     "truth-mines/ramsey-multiplicity-uniform-bound": {
       "full_name": "truth-mines/ramsey-multiplicity-uniform-bound",
@@ -19895,13 +19895,13 @@
     },
     "tonerio/baranczuk_slusarski_q85": {
       "full_name": "tonerio/baranczuk_slusarski_q85",
-      "head_sha": "7541532b335fb513c56ad3e1a3a3c2f126ada83f",
+      "head_sha": "4b145385f3e32146971ccc7bf77e356ff61ff0e4",
       "bundle": "bundles/tonerio__baranczuk_slusarski_q85.tar.gz",
-      "bundle_bytes": 49222,
+      "bundle_bytes": 49404,
       "lean_files": 27,
-      "sha256": "ef378110a927dc6c92ef6acf82e46f82412b674ee25a8f270fe5b4bb9f252f12",
+      "sha256": "97bcbc22e25b44f57d2faab17dbeda6e2ddcf0c8726149e4bb4584141ccc8bc3",
       "status": "updated",
-      "updated_at_utc": "2026-12-18T18:34:20Z"
+      "updated_at_utc": "2026-12-21T12:37:45Z"
     },
     "truth-mines/toeplitz-spectral-value-jumps": {
       "full_name": "truth-mines/toeplitz-spectral-value-jumps",
@@ -21855,13 +21855,13 @@
     },
     "mrsoarer-rgb/c49a-sunflower-lean4": {
       "full_name": "mrsoarer-rgb/c49a-sunflower-lean4",
-      "head_sha": "d8bb6c0d7941c753ea5ce39d4d22aa7e768821f9",
+      "head_sha": "90fb94111cde54c936e4269b95ee5d9f131f925c",
       "bundle": "bundles/mrsoarer-rgb__c49a-sunflower-lean4.tar.gz",
-      "bundle_bytes": 27758,
+      "bundle_bytes": 27761,
       "lean_files": 2,
-      "sha256": "84f48d6df86dd7e47978f9b17fdd6c4c3c820e9ecf14abe3e065cb309f41314a",
+      "sha256": "05e3492e56390973c73aab9b136a405bdb6e9e9102ba87aa21f1163c447cf114",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T12:33:47Z"
+      "updated_at_utc": "2026-12-21T12:37:45Z"
     },
     "recurshawn/hat-guessing-fan5": {
       "full_name": "recurshawn/hat-guessing-fan5",
@@ -22495,13 +22495,13 @@
     },
     "dumbjack/erdos-738-lean": {
       "full_name": "dumbjack/erdos-738-lean",
-      "head_sha": "62612ce1d832962af00be505a74f09f305a8ffea",
+      "head_sha": "a986378924708f597fe8cacf87d49b0623c2efa6",
       "bundle": "bundles/dumbjack__erdos-738-lean.tar.gz",
-      "bundle_bytes": 10920,
+      "bundle_bytes": 11047,
       "lean_files": 4,
-      "sha256": "784db11de3b40776c957b929869592df8bf691c7b9fcbe9c1311ea54bca0b83b",
+      "sha256": "48d2d28db15cdb1db7515c486a7a4752c7915f462e4436310c206186038ebb56",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T18:34:10Z"
+      "updated_at_utc": "2026-12-21T12:37:44Z"
     },
     "josh150/four-move-rankings": {
       "full_name": "josh150/four-move-rankings",
@@ -25612,6 +25612,116 @@
       "sha256": "dc21f295e1c834520f05537cda31829e7dc649ceb1cf10da6445e174ab265b12",
       "status": "updated",
       "updated_at_utc": "2026-12-21T06:48:50Z"
+    },
+    "pml777/collatz-cycle-bound-lean": {
+      "full_name": "pml777/collatz-cycle-bound-lean",
+      "head_sha": "3f25790c2cb45b3026e1ce48d1c0e52a67bc0af2",
+      "bundle": "bundles/pml777__collatz-cycle-bound-lean.tar.gz",
+      "bundle_bytes": 10014,
+      "lean_files": 4,
+      "sha256": "5ac5965e73dae42c7421a3ad51d6f652b20eef2c583ccebfda327157ad4758fc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T12:37:44Z"
+    },
+    "Ranbaixin/palomar-deleted-repunits": {
+      "full_name": "Ranbaixin/palomar-deleted-repunits",
+      "head_sha": "726334039444268ddeae48d251a081972a12cfe4",
+      "bundle": "bundles/Ranbaixin__palomar-deleted-repunits.tar.gz",
+      "bundle_bytes": 14236,
+      "lean_files": 2,
+      "sha256": "64571bba31705fd8ff4e6418c915930008a193953e1f198671aa5738fd5fdf1f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T12:37:44Z"
+    },
+    "Presencis-com/arxiv-2608-27697-proof": {
+      "full_name": "Presencis-com/arxiv-2608-27697-proof",
+      "head_sha": "576f3dcfab60018196ae918b58ed271e00fa8a69",
+      "bundle": "bundles/Presencis-com__arxiv-2608-27697-proof.tar.gz",
+      "bundle_bytes": 9486,
+      "lean_files": 3,
+      "sha256": "bbe23ef7cce154bd08310c1f20311b00d499a6fccaf77f74bfe520400305bcda",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T12:37:44Z"
+    },
+    "0xAttrition/ramsey-r5-k23": {
+      "full_name": "0xAttrition/ramsey-r5-k23",
+      "head_sha": "235a5b038b8b992ffe3dc206f5f6290478d15254",
+      "bundle": "bundles/0xAttrition__ramsey-r5-k23.tar.gz",
+      "bundle_bytes": 7891,
+      "lean_files": 4,
+      "sha256": "8128fb930eaceebadc0b9245ca4f45ff0d5f8681296b4018f639ae5aa9cfe5ad",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T12:37:44Z"
+    },
+    "Presencis-com/erdos-895-hindman-proof": {
+      "full_name": "Presencis-com/erdos-895-hindman-proof",
+      "head_sha": "100ecbbf58822a43ed3b6fcc4ac59c960c70167a",
+      "bundle": "bundles/Presencis-com__erdos-895-hindman-proof.tar.gz",
+      "bundle_bytes": 14403,
+      "lean_files": 3,
+      "sha256": "ea92d434c11042892f9ead0d9079b46d0ecc32ba0b8c51ec80a379fab9944177",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T12:37:44Z"
+    },
+    "mimaowang/random-majority-tournaments": {
+      "full_name": "mimaowang/random-majority-tournaments",
+      "head_sha": "a60f3119790e12a4952d01145cf551c996bdb3c3",
+      "bundle": "bundles/mimaowang__random-majority-tournaments.tar.gz",
+      "bundle_bytes": 14311,
+      "lean_files": 2,
+      "sha256": "86d9ba76264807b5c16dad42b75ec1c218b35d8842efee7dc605b69c901a5da9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T12:37:44Z"
+    },
+    "Presencis-com/central-binomial-gcd-disproof": {
+      "full_name": "Presencis-com/central-binomial-gcd-disproof",
+      "head_sha": "9dec236993c0f9b9ad45a13a47533ad53579d9f1",
+      "bundle": "bundles/Presencis-com__central-binomial-gcd-disproof.tar.gz",
+      "bundle_bytes": 14081,
+      "lean_files": 3,
+      "sha256": "7cc8fc186bda1d1958a06d75951bf3148b689c7d24b83e76c5e4a12d944572af",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T12:37:44Z"
+    },
+    "Presencis-com/erdos-62-large-girth-disproof": {
+      "full_name": "Presencis-com/erdos-62-large-girth-disproof",
+      "head_sha": "49bf5c0e320d6b2c9448c1fc641db7c1556da615",
+      "bundle": "bundles/Presencis-com__erdos-62-large-girth-disproof.tar.gz",
+      "bundle_bytes": 17640,
+      "lean_files": 3,
+      "sha256": "dadc8bfbb9081edcc889945a24838ebf94e2f1091c8f81da2d4ee2d130acef4d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T12:37:44Z"
+    },
+    "Presencis-com/arxiv-2605-14229-proof": {
+      "full_name": "Presencis-com/arxiv-2605-14229-proof",
+      "head_sha": "b0454e14a4c6867dddedbb570f7d163d012a13c6",
+      "bundle": "bundles/Presencis-com__arxiv-2605-14229-proof.tar.gz",
+      "bundle_bytes": 22466,
+      "lean_files": 3,
+      "sha256": "30dc5a92128ecfb95d0f22d73bfdd151dce7e98f83b5df2c063becf1f534bb99",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T12:37:44Z"
+    },
+    "sehoon-prolly/clow-kim-stacho-lean": {
+      "full_name": "sehoon-prolly/clow-kim-stacho-lean",
+      "head_sha": "61fe94963474b11e1e5a12694df5eaccd20c5603",
+      "bundle": "bundles/sehoon-prolly__clow-kim-stacho-lean.tar.gz",
+      "bundle_bytes": 11518,
+      "lean_files": 3,
+      "sha256": "de88b35614d963186cbff5b2fc3bd0f5d632ad86f674159ae02345995df3c162",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T12:37:44Z"
+    },
+    "truth-mines/pestov-conjecture-counterexample": {
+      "full_name": "truth-mines/pestov-conjecture-counterexample",
+      "head_sha": "70dcbf23007b71f735c92a5e7470bae3faebb6b5",
+      "bundle": "bundles/truth-mines__pestov-conjecture-counterexample.tar.gz",
+      "bundle_bytes": 23253,
+      "lean_files": 18,
+      "sha256": "8326064d563a28c5571ea44d63607e77eebf5aebfe13de560c625b7df461e51d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T12:37:45Z"
     }
   }
 }
