@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-21T12:37:45Z",
+  "updated_at_utc": "2026-12-21T12:37:49Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -16795,13 +16795,13 @@
     },
     "dumbjack/geometric-quasiplanar-lean": {
       "full_name": "dumbjack/geometric-quasiplanar-lean",
-      "head_sha": "6c9a0bd6266eaec565f5fc46dbcde7311b816d7b",
+      "head_sha": "27ebddf0ba7476dd86bdb398763d21bc5dc3cc4a",
       "bundle": "bundles/dumbjack__geometric-quasiplanar-lean.tar.gz",
-      "bundle_bytes": 114238,
+      "bundle_bytes": 114346,
       "lean_files": 68,
-      "sha256": "0a8e287f4230c173f0d32de0584f81f410c467982124a2437a68d0f752aab897",
+      "sha256": "d0ca1dfd468fb69e6f6bac91a4d5810cacb1002aff6de3f7df6dcc7af3e085b7",
       "status": "updated",
-      "updated_at_utc": "2026-12-18T06:40:44Z"
+      "updated_at_utc": "2026-12-21T12:37:46Z"
     },
     "znhjsnb/palomar-proofs-2": {
       "full_name": "znhjsnb/palomar-proofs-2",
@@ -21245,13 +21245,13 @@
     },
     "tonerio/bmo5_infinite_accumulation": {
       "full_name": "tonerio/bmo5_infinite_accumulation",
-      "head_sha": "a72fc5466872c78961d79fca917acd24bbd58613",
+      "head_sha": "8ef665902aa8758c37a5c9b83141a20d03521c8a",
       "bundle": "bundles/tonerio__bmo5_infinite_accumulation.tar.gz",
-      "bundle_bytes": 67502,
+      "bundle_bytes": 67645,
       "lean_files": 34,
-      "sha256": "ff4f71938e85dcd77d3b01c9639d945f43776dbc5b5ae7d7bd9ed5b814261e47",
+      "sha256": "2f90a0319c1e55df9c847c97c3c7570b81183630e2151f62710f579e8eb8fdc9",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T06:36:33Z"
+      "updated_at_utc": "2026-12-21T12:37:45Z"
     },
     "xa8zz/erdos-872-order-lean": {
       "full_name": "xa8zz/erdos-872-order-lean",
@@ -25722,6 +25722,136 @@
       "sha256": "8326064d563a28c5571ea44d63607e77eebf5aebfe13de560c625b7df461e51d",
       "status": "updated",
       "updated_at_utc": "2026-12-21T12:37:45Z"
+    },
+    "ad-he-nx/babai-invariant-groups-lean": {
+      "full_name": "ad-he-nx/babai-invariant-groups-lean",
+      "head_sha": "44a9ccb68ce8661bb326ede32d7da15c287978e5",
+      "bundle": "bundles/ad-he-nx__babai-invariant-groups-lean.tar.gz",
+      "bundle_bytes": 32612,
+      "lean_files": 20,
+      "sha256": "828b5cc1ffeaad738bc51832783b383dd8116bfdfb3c80302cc164d35cf1e879",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T12:37:45Z"
+    },
+    "couldbeme/mann-mandelbrot-lean": {
+      "full_name": "couldbeme/mann-mandelbrot-lean",
+      "head_sha": "d3aa89737cca05deffc92568f663ea33f490366b",
+      "bundle": "bundles/couldbeme__mann-mandelbrot-lean.tar.gz",
+      "bundle_bytes": 52292,
+      "lean_files": 18,
+      "sha256": "70d92d8e0675b66220488429da82dca5014a1bcf325a98f8969e2055f23250a9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T12:37:45Z"
+    },
+    "0xAttrition/reinforcement-five-voters": {
+      "full_name": "0xAttrition/reinforcement-five-voters",
+      "head_sha": "c7cd37d55337a3115e2da5bd183339de3688fa7a",
+      "bundle": "bundles/0xAttrition__reinforcement-five-voters.tar.gz",
+      "bundle_bytes": 43239,
+      "lean_files": 7,
+      "sha256": "b24e4cb15f00d15ec635c9d7c6fcd1205f406a50bbafd4e78e87d68a2a8a3267",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T12:37:45Z"
+    },
+    "young3325/Degree-Monotone-Path-Saturation": {
+      "full_name": "young3325/Degree-Monotone-Path-Saturation",
+      "head_sha": "cdb9af1145a15e4769371fcbdb6fd40ee3658c51",
+      "bundle": "bundles/young3325__Degree-Monotone-Path-Saturation.tar.gz",
+      "bundle_bytes": 55194,
+      "lean_files": 19,
+      "sha256": "3f5dc638d5f687080c6f031b83da8bc9d0f3f87ab6830dc6ed89c06bd764612b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T12:37:45Z"
+    },
+    "patators-commits/erdos-161-nikiforov-unconditional": {
+      "full_name": "patators-commits/erdos-161-nikiforov-unconditional",
+      "head_sha": "eeb8646d28cbc0061ace233dbd76fa68626a4581",
+      "bundle": "bundles/patators-commits__erdos-161-nikiforov-unconditional.tar.gz",
+      "bundle_bytes": 110347,
+      "lean_files": 10,
+      "sha256": "e5fc08bbefe34e91b10aea9bfd3a2c5354c36415616e5ba81605964052b23a8e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T12:37:45Z"
+    },
+    "mathdiscoveries/gcd-omega-graph-nested-colourings-threshold": {
+      "full_name": "mathdiscoveries/gcd-omega-graph-nested-colourings-threshold",
+      "head_sha": "436148ef1b0c507afb35ea3a2cae56749eb08fa8",
+      "bundle": "bundles/mathdiscoveries__gcd-omega-graph-nested-colourings-threshold.tar.gz",
+      "bundle_bytes": 32983,
+      "lean_files": 11,
+      "sha256": "af129229732d7587d8ad527c7535b4586345edbc8af922ccc4804118e7edbdf9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T12:37:45Z"
+    },
+    "zblore/oqp34-lean": {
+      "full_name": "zblore/oqp34-lean",
+      "head_sha": "d991cc4e8455b649a28aba074c483db08861b991",
+      "bundle": "bundles/zblore__oqp34-lean.tar.gz",
+      "bundle_bytes": 80822,
+      "lean_files": 24,
+      "sha256": "eab4fd8b870e5f71d5bd2250f381634b4cc685e0af6b9d66b423caf54bfe61dd",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T12:37:45Z"
+    },
+    "rolottr/erdos-169-four-ap-reciprocals": {
+      "full_name": "rolottr/erdos-169-four-ap-reciprocals",
+      "head_sha": "41f833c921e0e8ec32e70df6c26b22037ad98938",
+      "bundle": "bundles/rolottr__erdos-169-four-ap-reciprocals.tar.gz",
+      "bundle_bytes": 79649,
+      "lean_files": 16,
+      "sha256": "a88ea128a1ac4b952be022bd044278fa337d4dfa5166d782a8830704e9a7725e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T12:37:45Z"
+    },
+    "Presencis-com/ame-15-8-and-17-8-proof": {
+      "full_name": "Presencis-com/ame-15-8-and-17-8-proof",
+      "head_sha": "789d4f7b275cb8682b0813e98774904ea334ca24",
+      "bundle": "bundles/Presencis-com__ame-15-8-and-17-8-proof.tar.gz",
+      "bundle_bytes": 134265,
+      "lean_files": 34,
+      "sha256": "19da1761be4847260a22db44779f9c84d8384c911eaa81b64b59d4aaf67ef823",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T12:37:45Z"
+    },
+    "mathdiscoveries/k-player-war-smallest-cycle-and-period": {
+      "full_name": "mathdiscoveries/k-player-war-smallest-cycle-and-period",
+      "head_sha": "fe3dcd3585c513596ec78b8b4328914a68fcd05a",
+      "bundle": "bundles/mathdiscoveries__k-player-war-smallest-cycle-and-period.tar.gz",
+      "bundle_bytes": 71301,
+      "lean_files": 16,
+      "sha256": "efad333555cd0ea517481835f17ff6dfa6f492f76ec8179fb67780ae32fa6d96",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T12:37:46Z"
+    },
+    "rolottr/erdos-151-clique-transversals-cap16": {
+      "full_name": "rolottr/erdos-151-clique-transversals-cap16",
+      "head_sha": "919c6a1f46cc8ae03acebe2ec01eaf0a08f5c0b0",
+      "bundle": "bundles/rolottr__erdos-151-clique-transversals-cap16.tar.gz",
+      "bundle_bytes": 116015,
+      "lean_files": 60,
+      "sha256": "ab22bf25ab025b2185af99c07ba3d86d92ad0d5c9eda81c1da479a85bb275d19",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T12:37:46Z"
+    },
+    "Sinity/odd-upper-counts": {
+      "full_name": "Sinity/odd-upper-counts",
+      "head_sha": "42979445afd687b4bff921d9bc2123b011090f3b",
+      "bundle": "bundles/Sinity__odd-upper-counts.tar.gz",
+      "bundle_bytes": 73889,
+      "lean_files": 2,
+      "sha256": "34f5ff3e37be7f64c589efa414a6dbbcd66146051b8231414077eef90ae0dcbb",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T12:37:46Z"
+    },
+    "kryptonite309/ring-loading-249-200-lean": {
+      "full_name": "kryptonite309/ring-loading-249-200-lean",
+      "head_sha": "cc88b8d81701af5057075fef5e51f99d7736caa2",
+      "bundle": "bundles/kryptonite309__ring-loading-249-200-lean.tar.gz",
+      "bundle_bytes": 170637,
+      "lean_files": 36,
+      "sha256": "b5d140a208e0787b9fc877335938430b3b0576c2bd657be73329e4047e4ab319",
+      "status": "updated",
+      "updated_at_utc": "2026-12-21T12:37:46Z"
     }
   }
 }
