@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-22T18:34:38Z",
+  "updated_at_utc": "2026-12-22T18:34:43Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -8286,13 +8286,13 @@
     },
     "cryspen/hax-lean": {
       "full_name": "cryspen/hax-lean",
-      "head_sha": "4ab7afa35b8f0e0d7902d7c660875d93af4ad88e",
+      "head_sha": "394c3c03509e70b46598d4d11beac0bcadb1bd67",
       "bundle": "bundles/cryspen__hax-lean.tar.gz",
-      "bundle_bytes": 133114,
-      "lean_files": 42,
-      "sha256": "9fa9853d6cbc4a8dfe0bab2da633b97afcbbde5a40a8c4e826127f121fc855e0",
+      "bundle_bytes": 137101,
+      "lean_files": 49,
+      "sha256": "13f70c3c39b13bc12a16241c335cc35ff349117671ee7a0b0220030693720d23",
       "status": "updated",
-      "updated_at_utc": "2026-12-14T12:44:02Z"
+      "updated_at_utc": "2026-12-22T18:34:34Z"
     },
     "dannypsnl/violet-legacy": {
       "full_name": "dannypsnl/violet-legacy",
@@ -17185,13 +17185,13 @@
     },
     "Dayapguy/leanpaper": {
       "full_name": "Dayapguy/leanpaper",
-      "head_sha": "d17c4cc84101e889bb77583c34c91587c16b6cf3",
+      "head_sha": "28eaf5bc16aef55369e3ee0f753310b211d2c6cc",
       "bundle": "bundles/Dayapguy__leanpaper.tar.gz",
-      "bundle_bytes": 18273,
-      "lean_files": 7,
-      "sha256": "a7c76793fe2e30580a310ccf683ac8cbe6d677849e099a4f8895d71f6bf52e4a",
+      "bundle_bytes": 20339,
+      "lean_files": 11,
+      "sha256": "76995d5448418b1a6f253b896e15f0197102f330f7af937e818f0630dbf1d987",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T12:36:27Z"
+      "updated_at_utc": "2026-12-22T18:34:35Z"
     },
     "rbethencourt/wowii-418b-proof": {
       "full_name": "rbethencourt/wowii-418b-proof",
@@ -21385,13 +21385,13 @@
     },
     "yxchen-leo/skew-hilbert-norm": {
       "full_name": "yxchen-leo/skew-hilbert-norm",
-      "head_sha": "1cf14d2041bf9790fee87563e22361d09e9f6386",
+      "head_sha": "27e5de0507995a5d33ed21a2eb8bf8aee35db026",
       "bundle": "bundles/yxchen-leo__skew-hilbert-norm.tar.gz",
-      "bundle_bytes": 48324,
-      "lean_files": 15,
-      "sha256": "03cad09e0d31986a0a6b2770a45e4360018c9d703770534eebd3cdb034eb76f6",
+      "bundle_bytes": 65072,
+      "lean_files": 31,
+      "sha256": "619d76b8a619601ad20940aeef70c800691d352f992f6ca88271334f6770a363",
       "status": "updated",
-      "updated_at_utc": "2026-12-21T18:34:17Z"
+      "updated_at_utc": "2026-12-22T18:34:35Z"
     },
     "yxchen-leo/dyadic-series": {
       "full_name": "yxchen-leo/dyadic-series",
@@ -21415,13 +21415,13 @@
     },
     "yxchen-leo/circulant-entropy": {
       "full_name": "yxchen-leo/circulant-entropy",
-      "head_sha": "0f006f11276544efce2be28333bef13f280ebcc5",
+      "head_sha": "d35d04ed6a4b8a8f9effd9274917a2fda978c8ef",
       "bundle": "bundles/yxchen-leo__circulant-entropy.tar.gz",
-      "bundle_bytes": 95356,
-      "lean_files": 22,
-      "sha256": "9bc99385d581939a7cd68e852482df3b29df5d0025f05ab88338e6e5b323ef82",
+      "bundle_bytes": 117440,
+      "lean_files": 37,
+      "sha256": "c0a96baca773ca2cd9572a7fc59472b0f2b270271e1f58bd827cccac4b7ceb27",
       "status": "updated",
-      "updated_at_utc": "2026-12-21T00:53:03Z"
+      "updated_at_utc": "2026-12-22T18:34:36Z"
     },
     "atp89/lyapunov-degree": {
       "full_name": "atp89/lyapunov-degree",
@@ -23775,13 +23775,13 @@
     },
     "TomaszHoogendijk/lean-proofs": {
       "full_name": "TomaszHoogendijk/lean-proofs",
-      "head_sha": "569d82900c1aa722591c755d376810d7a8b2f673",
+      "head_sha": "fb845cd76c0edd33cf932d57e5044194607ade74",
       "bundle": "bundles/TomaszHoogendijk__lean-proofs.tar.gz",
-      "bundle_bytes": 126575,
+      "bundle_bytes": 126923,
       "lean_files": 74,
-      "sha256": "08410e702423e59beecf31b31cee48a9f821e14c9e9a0bfa9a15e72ae92372ac",
+      "sha256": "f08e53c1f7a45dbc296d2ceab044e6c8943e4ca4f9459856846bf3cdd2ed6d65",
       "status": "updated",
-      "updated_at_utc": "2026-12-21T06:46:55Z"
+      "updated_at_utc": "2026-12-22T18:34:34Z"
     },
     "bocowgill/stable-matching-count-concentration": {
       "full_name": "bocowgill/stable-matching-count-concentration",
@@ -24485,13 +24485,13 @@
     },
     "joelcanary/congruent-number-curves-lean": {
       "full_name": "joelcanary/congruent-number-curves-lean",
-      "head_sha": "a6ef91e58c2595692a9439fa0b16dd08d6d065fe",
+      "head_sha": "0c5a48ac948b1c0aac238a899ce05061ce1bf750",
       "bundle": "bundles/joelcanary__congruent-number-curves-lean.tar.gz",
-      "bundle_bytes": 291518,
+      "bundle_bytes": 291576,
       "lean_files": 68,
-      "sha256": "bb51de12d188f8af59ec6fb8b0bf1ef3f14d309a7865122c0cc704fecd8d230d",
+      "sha256": "5dfac3467c6c0df69b04574d5ee35acc3eec10c4868f9fa53c1109aac20170b7",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T12:36:28Z"
+      "updated_at_utc": "2026-12-22T18:34:34Z"
     },
     "igor-kortchemski/predator-prey-complete-graphs": {
       "full_name": "igor-kortchemski/predator-prey-complete-graphs",
@@ -27472,6 +27472,96 @@
       "sha256": "5c19b9df3801575ac2829d3b9705b59e2ca8fff35bfe0e26923e910321be8651",
       "status": "updated",
       "updated_at_utc": "2026-12-22T18:34:34Z"
+    },
+    "igor-kortchemski/self-similar-markov-chains": {
+      "full_name": "igor-kortchemski/self-similar-markov-chains",
+      "head_sha": "45c23d50d35dc2a7207c5f62c4656639854f8f50",
+      "bundle": "bundles/igor-kortchemski__self-similar-markov-chains.tar.gz",
+      "bundle_bytes": 374006,
+      "lean_files": 100,
+      "sha256": "d315e049416de311ca9047bac3ffd0fb709ea173fa27edeb16e4f27f69d521ff",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T18:34:34Z"
+    },
+    "DICTOR-Master/aristotles-pyramid-lean": {
+      "full_name": "DICTOR-Master/aristotles-pyramid-lean",
+      "head_sha": "facd2ec2109e0abfbb317ff82220dc2098bd5afe",
+      "bundle": "bundles/DICTOR-Master__aristotles-pyramid-lean.tar.gz",
+      "bundle_bytes": 318088,
+      "lean_files": 77,
+      "sha256": "2c2cd4c02ccb35871e1934ae24129fee1512ecde941b1afe65ae04e4b7cff340",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T18:34:34Z"
+    },
+    "h-lu/minimum-dwell-time-periodic-stability": {
+      "full_name": "h-lu/minimum-dwell-time-periodic-stability",
+      "head_sha": "7e34a9eaf959c6ce9473a2ae298395de5df57d5d",
+      "bundle": "bundles/h-lu__minimum-dwell-time-periodic-stability.tar.gz",
+      "bundle_bytes": 71889,
+      "lean_files": 38,
+      "sha256": "cfdb66c3db38228fbf5e51c239fbce31c0fa67749da650e742c1fc93779ae62c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T18:34:34Z"
+    },
+    "igor-kortchemski/critical-cauchy-condensation": {
+      "full_name": "igor-kortchemski/critical-cauchy-condensation",
+      "head_sha": "6b068a9f2d036fdc6cd835d87b4f827790285c93",
+      "bundle": "bundles/igor-kortchemski__critical-cauchy-condensation.tar.gz",
+      "bundle_bytes": 378716,
+      "lean_files": 121,
+      "sha256": "2c9a39a8222123c4024b0ae404c4bd0d1efb0a0acee168981feb1225747d0aec",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T18:34:34Z"
+    },
+    "u5n/odd-perfect-p2": {
+      "full_name": "u5n/odd-perfect-p2",
+      "head_sha": "bd3485868289c901845f7515f1437375e7960f04",
+      "bundle": "bundles/u5n__odd-perfect-p2.tar.gz",
+      "bundle_bytes": 43922,
+      "lean_files": 33,
+      "sha256": "492310f971849ef602b8294e0b5fa4a427607f14116049a0a8b2d65e151470e4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T18:34:35Z"
+    },
+    "Solarys431/grantham-perrin-lean": {
+      "full_name": "Solarys431/grantham-perrin-lean",
+      "head_sha": "535af99f6f8546e3c9f39ae41b40a12005ecd725",
+      "bundle": "bundles/Solarys431__grantham-perrin-lean.tar.gz",
+      "bundle_bytes": 100635,
+      "lean_files": 55,
+      "sha256": "552e04f3083bcfac9ebe59d1c03f796b19124d40e96176d984588a3d649c6648",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T18:34:35Z"
+    },
+    "kbuehler17/a-lean-proof-of-theorem-2-for-even-cycle-intersecting-families-of-permutations": {
+      "full_name": "kbuehler17/a-lean-proof-of-theorem-2-for-even-cycle-intersecting-families-of-permutations",
+      "head_sha": "1acdc3f5c11d9af1d8e87aedb32c7daff5cb94cc",
+      "bundle": "bundles/kbuehler17__a-lean-proof-of-theorem-2-for-even-cycle-intersecting-families-of-permutations.tar.gz",
+      "bundle_bytes": 23494,
+      "lean_files": 6,
+      "sha256": "93511c390bd4d3ee7ddcf31d3905836311cce91f381cd2ac0ef52fdeb62dc0c2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T18:34:35Z"
+    },
+    "DaidipyaMathur/ISP-LP": {
+      "full_name": "DaidipyaMathur/ISP-LP",
+      "head_sha": "ac770d098fc6949f6f4e09dd19b050b156bdc533",
+      "bundle": "bundles/DaidipyaMathur__ISP-LP.tar.gz",
+      "bundle_bytes": 95118,
+      "lean_files": 18,
+      "sha256": "cd0be7778fcfbeae6f8d229fe290d2e630ff7522ac2e2bbd76dd1732ce1fefd7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T18:34:35Z"
+    },
+    "xiewenhan228-create/eisenstein-catalan-lean4": {
+      "full_name": "xiewenhan228-create/eisenstein-catalan-lean4",
+      "head_sha": "c0577dce6adaa53ec5336736a1c28bb30726f44a",
+      "bundle": "bundles/xiewenhan228-create__eisenstein-catalan-lean4.tar.gz",
+      "bundle_bytes": 129014,
+      "lean_files": 13,
+      "sha256": "0946681b5b724d479e58dcd7703c1f55badd36811c3ff761e56f239180066838",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T18:34:36Z"
     }
   }
 }
