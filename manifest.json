@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-22T12:36:26Z",
+  "updated_at_utc": "2026-12-22T12:36:32Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -5477,13 +5477,13 @@
     },
     "Seasawher/mdgen": {
       "full_name": "Seasawher/mdgen",
-      "head_sha": "49be26c90d8971816a7127593f801edc954bbd9b",
+      "head_sha": "93990afbdd09b02f69eb51bbce549f28e2851d25",
       "bundle": "bundles/Seasawher__mdgen.tar.gz",
-      "bundle_bytes": 12024,
-      "lean_files": 17,
-      "sha256": "362f33271cf9f85f95900a13501008510e5bb1f535d046f65667180934774ddf",
+      "bundle_bytes": 12566,
+      "lean_files": 16,
+      "sha256": "8ad87b5b8b3a04b503e140dd4f4676f83eab96146afa58245eaa26ee4bc88d73",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T18:34:16Z"
+      "updated_at_utc": "2026-12-22T12:36:28Z"
     },
     "nomeata/lean-wf-induct": {
       "full_name": "nomeata/lean-wf-induct",
@@ -7206,13 +7206,13 @@
     },
     "kummahiih/python-category-equations": {
       "full_name": "kummahiih/python-category-equations",
-      "head_sha": "89b692af5b861c19be0add210ed5a9253811ea1e",
+      "head_sha": "6f392ebdc70c21d07a80016ee78b831e5eac78aa",
       "bundle": "bundles/kummahiih__python-category-equations.tar.gz",
-      "bundle_bytes": 4574,
+      "bundle_bytes": 4844,
       "lean_files": 1,
-      "sha256": "c81b0fd5f3c96206c4fdcd6a164f22f23e1f7dc71c1ed96500ea4421e68f28f0",
+      "sha256": "5e00ae845ce058babe9271880f0fcb16c87e3fc73802698190027a5c8173271e",
       "status": "updated",
-      "updated_at_utc": "2026-12-10T06:49:13Z"
+      "updated_at_utc": "2026-12-22T12:36:27Z"
     },
     "AdrienChampion/collChoSoWel": {
       "full_name": "AdrienChampion/collChoSoWel",
@@ -17185,13 +17185,13 @@
     },
     "Dayapguy/leanpaper": {
       "full_name": "Dayapguy/leanpaper",
-      "head_sha": "0971502a68e9b37b71f37f40d790393c54c3d1e4",
+      "head_sha": "d17c4cc84101e889bb77583c34c91587c16b6cf3",
       "bundle": "bundles/Dayapguy__leanpaper.tar.gz",
-      "bundle_bytes": 15961,
-      "lean_files": 4,
-      "sha256": "7bd0a76be18c4afe469a6cbae1b1519b55ce5a01bab12d73c74b6dc98253038e",
+      "bundle_bytes": 18273,
+      "lean_files": 7,
+      "sha256": "a7c76793fe2e30580a310ccf683ac8cbe6d677849e099a4f8895d71f6bf52e4a",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T06:40:50Z"
+      "updated_at_utc": "2026-12-22T12:36:27Z"
     },
     "rbethencourt/wowii-418b-proof": {
       "full_name": "rbethencourt/wowii-418b-proof",
@@ -25085,13 +25085,13 @@
     },
     "DICTOR-Master/diamond-stacking-rules-lean": {
       "full_name": "DICTOR-Master/diamond-stacking-rules-lean",
-      "head_sha": "89ed7e7d19a84d4f7bf94754aed8a4b04b6a29a2",
+      "head_sha": "35800437df2a0f80290be9eef227ffb29e7f99eb",
       "bundle": "bundles/DICTOR-Master__diamond-stacking-rules-lean.tar.gz",
-      "bundle_bytes": 138963,
-      "lean_files": 35,
-      "sha256": "c46cccb82efb4fc61fdeb2f198fa4f022121be720054d5db2f07c6ce4761fc03",
+      "bundle_bytes": 145534,
+      "lean_files": 36,
+      "sha256": "cbfacc161d5f6ff784bc3f5faafd1f07196ef95c4a0170e89ddd99d7a4b0cc08",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T06:40:51Z"
+      "updated_at_utc": "2026-12-22T12:36:28Z"
     },
     "adkn-ox/erdos-538-lean": {
       "full_name": "adkn-ox/erdos-538-lean",
@@ -26205,13 +26205,13 @@
     },
     "methuku-git-hub/random-greedy-matching-lean": {
       "full_name": "methuku-git-hub/random-greedy-matching-lean",
-      "head_sha": "c3534aa673bcda7d4c18a607925e5e7a30b36907",
+      "head_sha": "42a16aec2a6ecba3a157f2b8c2bd492265fbb89d",
       "bundle": "bundles/methuku-git-hub__random-greedy-matching-lean.tar.gz",
-      "bundle_bytes": 100990,
+      "bundle_bytes": 101089,
       "lean_files": 25,
-      "sha256": "048303837a4abad62f4b2ae55f40086a4823848e88011c5430bd985159f7ff5d",
+      "sha256": "8a99e1d8df8c18b6e7834123a6a7fcc1faea6f58ea7cb3e78b2d7b463ca0e5ae",
       "status": "updated",
-      "updated_at_utc": "2026-12-21T18:34:16Z"
+      "updated_at_utc": "2026-12-22T12:36:27Z"
     },
     "mathdiscoveries/cubic-gonality-gap-4-5": {
       "full_name": "mathdiscoveries/cubic-gonality-gap-4-5",
@@ -26485,13 +26485,13 @@
     },
     "opencompl/riscv-lean": {
       "full_name": "opencompl/riscv-lean",
-      "head_sha": "0e3365ac7b670d79d70e9b4a8b7fba782607c44f",
+      "head_sha": "10895ccbbcf4de1a9429509f343eaf086c031d10",
       "bundle": "bundles/opencompl__riscv-lean.tar.gz",
-      "bundle_bytes": 21114,
+      "bundle_bytes": 24862,
       "lean_files": 8,
-      "sha256": "fcd1279536bcad55f68775dccfdd8d6b2a487bc3ed9044c87f390ae07ab19917",
+      "sha256": "c4d036f662a4facaf8506c6f9cf1fafd872cda862ae032ef17a798be1bbebe15",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T06:40:50Z"
+      "updated_at_utc": "2026-12-22T12:36:27Z"
     },
     "mrsoarer-rgb/c37a-palomar-lean4": {
       "full_name": "mrsoarer-rgb/c37a-palomar-lean4",
@@ -26942,6 +26942,96 @@
       "sha256": "d1ed26acd78df4014a1c40937d1a28bac0538e3c3a7c1f56327cb1f8c99b9752",
       "status": "updated",
       "updated_at_utc": "2026-12-22T12:36:26Z"
+    },
+    "bjoernkjoshanssen/continuous-degrees": {
+      "full_name": "bjoernkjoshanssen/continuous-degrees",
+      "head_sha": "be0e19253d22c2721d0ea5a3debb913dcbfa6c19",
+      "bundle": "bundles/bjoernkjoshanssen__continuous-degrees.tar.gz",
+      "bundle_bytes": 35627,
+      "lean_files": 20,
+      "sha256": "ce77a35f9d108e94dfb297e24544c680a59428bdab95fd092f8553eb7d8bffc1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T12:36:26Z"
+    },
+    "dawncx0825/JSP000571-chvatal-palomar": {
+      "full_name": "dawncx0825/JSP000571-chvatal-palomar",
+      "head_sha": "26908e821b96d55ff30d5dc164a6493987482f45",
+      "bundle": "bundles/dawncx0825__JSP000571-chvatal-palomar.tar.gz",
+      "bundle_bytes": 12489,
+      "lean_files": 8,
+      "sha256": "8ff2cf365568a41ced4371fd67869e27b2ef27c775d0fcf89fe2d6b80aadb27e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T12:36:26Z"
+    },
+    "mathdiscoveries/arxiv-1504-06239-corrales-valencia-conj-4-11": {
+      "full_name": "mathdiscoveries/arxiv-1504-06239-corrales-valencia-conj-4-11",
+      "head_sha": "998866dfe9ddbf54b223e2875772ca59c07a2d80",
+      "bundle": "bundles/mathdiscoveries__arxiv-1504-06239-corrales-valencia-conj-4-11.tar.gz",
+      "bundle_bytes": 67642,
+      "lean_files": 10,
+      "sha256": "44ec29fdb1d109ae54f0c6b68778a8263eb92585e34838187b2887bb4f12b428",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T12:36:26Z"
+    },
+    "math-optimization-problems/c106a-cerny-reset-threshold": {
+      "full_name": "math-optimization-problems/c106a-cerny-reset-threshold",
+      "head_sha": "6fa2e01bb29a5b062220d6384695f7a31aee24e4",
+      "bundle": "bundles/math-optimization-problems__c106a-cerny-reset-threshold.tar.gz",
+      "bundle_bytes": 90827,
+      "lean_files": 25,
+      "sha256": "329c7552ae97caa16275b403a16f1e024c73a2bcb5595278fe1ead21d24ffd5c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T12:36:26Z"
+    },
+    "brainsandmolecules/sunflower-c49a-lean": {
+      "full_name": "brainsandmolecules/sunflower-c49a-lean",
+      "head_sha": "e315a3c9c6083ee358759d6692d90ad7a9fee03f",
+      "bundle": "bundles/brainsandmolecules__sunflower-c49a-lean.tar.gz",
+      "bundle_bytes": 56257,
+      "lean_files": 26,
+      "sha256": "66b12296e3989093127d5e7a54f553e90c34709237cbd74071b151480b0058fa",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T12:36:26Z"
+    },
+    "bocowgill/capture-game-classes": {
+      "full_name": "bocowgill/capture-game-classes",
+      "head_sha": "9cf37561bbcfb3e7002c02b9aaf6f3a41b051b2f",
+      "bundle": "bundles/bocowgill__capture-game-classes.tar.gz",
+      "bundle_bytes": 62344,
+      "lean_files": 37,
+      "sha256": "b577ea9371b2579d9ba523567823fd95b23fbe8dcb50700e369c6d181ff6b2ad",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T12:36:27Z"
+    },
+    "mathdiscoveries/rado-numbers-last-exception": {
+      "full_name": "mathdiscoveries/rado-numbers-last-exception",
+      "head_sha": "7f934f403d0cb94e9ce897618ed292b3dff7ac2f",
+      "bundle": "bundles/mathdiscoveries__rado-numbers-last-exception.tar.gz",
+      "bundle_bytes": 34069,
+      "lean_files": 8,
+      "sha256": "91251ff90c87d3e46970359f6efd1df01413c6a8340c27652068b447387bcd80",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T12:36:27Z"
+    },
+    "igor-kortchemski/stable-bgw-tail-bounds": {
+      "full_name": "igor-kortchemski/stable-bgw-tail-bounds",
+      "head_sha": "5390b60fced654055b91f319ecc0ecb7302f9170",
+      "bundle": "bundles/igor-kortchemski__stable-bgw-tail-bounds.tar.gz",
+      "bundle_bytes": 152993,
+      "lean_files": 62,
+      "sha256": "2c5f8421ff675ea4cecd700fbab27696f0afc74c3fd3156dbd8b6d8b36874cf2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T12:36:27Z"
+    },
+    "dawncx0825/JSP000417-random-real-roots-palomar": {
+      "full_name": "dawncx0825/JSP000417-random-real-roots-palomar",
+      "head_sha": "a96c404c94a15838ef3a3d365abb6a7bea99315d",
+      "bundle": "bundles/dawncx0825__JSP000417-random-real-roots-palomar.tar.gz",
+      "bundle_bytes": 42645,
+      "lean_files": 36,
+      "sha256": "88dd16760a9be0052e73f2f07a6cbf4ea9d49f89ab7cdc4f4432c83e33138979",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T12:36:27Z"
     }
   }
 }
