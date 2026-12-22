@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-22T06:40:54Z",
+  "updated_at_utc": "2026-12-22T06:41:00Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -15015,13 +15015,13 @@
     },
     "DICTOR-Master/goldberg-revisited-part2-lean": {
       "full_name": "DICTOR-Master/goldberg-revisited-part2-lean",
-      "head_sha": "823768bc8a5d4a3acec9698e6fa6d00f36467c32",
+      "head_sha": "1498e9cb097a05b6bb09648c5eea400127cf522a",
       "bundle": "bundles/DICTOR-Master__goldberg-revisited-part2-lean.tar.gz",
-      "bundle_bytes": 136864,
-      "lean_files": 49,
-      "sha256": "f925891d7d043263c977f6321cd51cbb7f38f17514b506609fa81eaff01b59c9",
+      "bundle_bytes": 144508,
+      "lean_files": 50,
+      "sha256": "282b0b5807fb0a1c79c99be0e97c28373893d2b9bf0a5351a81a88bcd508349b",
       "status": "updated",
-      "updated_at_utc": "2026-12-12T06:45:57Z"
+      "updated_at_utc": "2026-12-22T06:40:51Z"
     },
     "Arthur742Ramos/crawford-sobel-lean": {
       "full_name": "Arthur742Ramos/crawford-sobel-lean",
@@ -15685,13 +15685,13 @@
     },
     "BasisResearch/mosshi": {
       "full_name": "BasisResearch/mosshi",
-      "head_sha": "c3c3213f3c51c8fceee38959eb9f70dc68aef361",
+      "head_sha": "b968f3d3c84a47116f63b342ea768d40d4a39293",
       "bundle": "bundles/BasisResearch__mosshi.tar.gz",
-      "bundle_bytes": 110170,
-      "lean_files": 23,
-      "sha256": "b1801cb740e650412f1082d4011172a8faa3529481d179841a7ee70e50a68921",
+      "bundle_bytes": 118308,
+      "lean_files": 27,
+      "sha256": "d0bb7ad96754f096ed2644cc99a47be62bb9240738ec569a3d35fec1d20496d3",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T00:42:21Z"
+      "updated_at_utc": "2026-12-22T06:40:52Z"
     },
     "mathdiscoveries/four-moment-martingale-option-pricing": {
       "full_name": "mathdiscoveries/four-moment-martingale-option-pricing",
@@ -20125,13 +20125,13 @@
     },
     "DICTOR-Master/dicto-heptahedra-networks-lean": {
       "full_name": "DICTOR-Master/dicto-heptahedra-networks-lean",
-      "head_sha": "15338820e49a66724e15ace9ef73195df6107a69",
+      "head_sha": "bf421376f3462f3bbdf778a7ce443baed0c285a9",
       "bundle": "bundles/DICTOR-Master__dicto-heptahedra-networks-lean.tar.gz",
-      "bundle_bytes": 86754,
-      "lean_files": 21,
-      "sha256": "1568e20c13c60ee6c6240456ce57606aaf796dd77183820d3e2c842ff23e3bd4",
+      "bundle_bytes": 105974,
+      "lean_files": 24,
+      "sha256": "69c8fa3de61ca86e82e818902e62e3cd3df7cb1f3af8ca638ac2388426e38e01",
       "status": "updated",
-      "updated_at_utc": "2026-12-18T18:34:23Z"
+      "updated_at_utc": "2026-12-22T06:40:52Z"
     },
     "atp89/williamson-bazavov-order-transfer": {
       "full_name": "atp89/williamson-bazavov-order-transfer",
@@ -21395,13 +21395,13 @@
     },
     "yxchen-leo/dyadic-series": {
       "full_name": "yxchen-leo/dyadic-series",
-      "head_sha": "d3596e68cbb03e5270e7c70a2394f421c518ca2f",
+      "head_sha": "6d84a0524a741422f195ccb4a64033b326021306",
       "bundle": "bundles/yxchen-leo__dyadic-series.tar.gz",
-      "bundle_bytes": 39571,
-      "lean_files": 10,
-      "sha256": "5ab81a41c7144a4ce10c4de327db8f9a28ae80170bceb311757188a48ad3a524",
+      "bundle_bytes": 77945,
+      "lean_files": 44,
+      "sha256": "b7143f2920d0390c4b84d3f34e0982b3ae5df41b291b5a003471d90157083175",
       "status": "updated",
-      "updated_at_utc": "2026-12-20T18:34:42Z"
+      "updated_at_utc": "2026-12-22T06:40:52Z"
     },
     "VjekoKovac/lean-hyperbolic-corners": {
       "full_name": "VjekoKovac/lean-hyperbolic-corners",
@@ -22135,13 +22135,13 @@
     },
     "math-optimization-problems/c10b-complex-grothendieck-constant": {
       "full_name": "math-optimization-problems/c10b-complex-grothendieck-constant",
-      "head_sha": "c3f06f0f360627fafca8b02f15c1f1eccfd182aa",
+      "head_sha": "c692aeb2bd90e3efd313a5e4170fe55397c82580",
       "bundle": "bundles/math-optimization-problems__c10b-complex-grothendieck-constant.tar.gz",
-      "bundle_bytes": 250188,
-      "lean_files": 177,
-      "sha256": "bb8a4fca562dd2e306a26cdf2293cfb97fd1d9f924588776aa228806d1a4e91c",
+      "bundle_bytes": 859500,
+      "lean_files": 412,
+      "sha256": "de76e9e09027a568f87619aa50e5a55cdf0abbd915b68dc34f728a9c597acb5b",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T12:33:50Z"
+      "updated_at_utc": "2026-12-22T06:40:52Z"
     },
     "shaivsaga/formal-conjectures-proofs": {
       "full_name": "shaivsaga/formal-conjectures-proofs",
@@ -25505,13 +25505,13 @@
     },
     "mcdoll/DynamicalSystems": {
       "full_name": "mcdoll/DynamicalSystems",
-      "head_sha": "422e7f0b8faabeacaf23fd1ea9f5944cd427188b",
+      "head_sha": "6b37ab42389a305ce8f48240f47b81594e5c3326",
       "bundle": "bundles/mcdoll__DynamicalSystems.tar.gz",
-      "bundle_bytes": 64449,
-      "lean_files": 40,
-      "sha256": "4e604d9ecf75838e3f9a711cd63e80ca207af6aaf3873e1bb8c352389c3d85b7",
+      "bundle_bytes": 69289,
+      "lean_files": 41,
+      "sha256": "1c901975b1445fa98842ceb4fc049b29a672b09975853beb6abe4aca6da4fd59",
       "status": "updated",
-      "updated_at_utc": "2026-12-21T12:37:47Z"
+      "updated_at_utc": "2026-12-22T06:40:51Z"
     },
     "math-optimization-problems/c97a-reciprocal-fourier-extremal-constant": {
       "full_name": "math-optimization-problems/c97a-reciprocal-fourier-extremal-constant",
@@ -26552,6 +26552,96 @@
       "sha256": "ac24135bf3f00c4d446346168f74192c881ee798427d966fb61e83b665583ce7",
       "status": "updated",
       "updated_at_utc": "2026-12-22T06:40:51Z"
+    },
+    "dawncx0825/jsp-000230-erdos-267": {
+      "full_name": "dawncx0825/jsp-000230-erdos-267",
+      "head_sha": "9d132a24bbcba79abcd94dad715edd1ee8cae14c",
+      "bundle": "bundles/dawncx0825__jsp-000230-erdos-267.tar.gz",
+      "bundle_bytes": 21842,
+      "lean_files": 14,
+      "sha256": "569b67a998c161ba1c58bc8d9155c093ec95c8566db28a2ff2605518f004e33b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T06:40:51Z"
+    },
+    "anotb/central-binomial-runs": {
+      "full_name": "anotb/central-binomial-runs",
+      "head_sha": "84f5acdf590ea43af4d25916d79c8d73e0df1884",
+      "bundle": "bundles/anotb__central-binomial-runs.tar.gz",
+      "bundle_bytes": 76016,
+      "lean_files": 43,
+      "sha256": "aedb0b9df0feab249c0aca62ff92e9f381a63888f702f38dbc24459c9682ae8c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T06:40:51Z"
+    },
+    "igor-kortchemski/simply-generated-noncrossing-partitions": {
+      "full_name": "igor-kortchemski/simply-generated-noncrossing-partitions",
+      "head_sha": "7d8757099ed75421ce9c221c3252101a1eaf4f9f",
+      "bundle": "bundles/igor-kortchemski__simply-generated-noncrossing-partitions.tar.gz",
+      "bundle_bytes": 232074,
+      "lean_files": 101,
+      "sha256": "c707e227fc78aadda43d5ff6dc21eec6e7e6d2fbe21a75b40caf7967aabb16a1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T06:40:51Z"
+    },
+    "taecoshida/line-sum-palomar": {
+      "full_name": "taecoshida/line-sum-palomar",
+      "head_sha": "fb7ded25601b8bc5f2be2f593c15c7d9a68a91cf",
+      "bundle": "bundles/taecoshida__line-sum-palomar.tar.gz",
+      "bundle_bytes": 175951,
+      "lean_files": 163,
+      "sha256": "a3302ce6602c55befe361d68cf4a0174b0ee6f96e1155f0b8dd9318cd1c078b6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T06:40:52Z"
+    },
+    "gdahia/ContainersForSumsets": {
+      "full_name": "gdahia/ContainersForSumsets",
+      "head_sha": "3f3ae3efc671a5b43faad6d9edc4f174a68235f4",
+      "bundle": "bundles/gdahia__ContainersForSumsets.tar.gz",
+      "bundle_bytes": 108144,
+      "lean_files": 66,
+      "sha256": "45df7dbc596067b069c896439ffee276277f06d03d574f2ed5be4921574c203b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T06:40:52Z"
+    },
+    "couldbeme/teapot-theorem-lean": {
+      "full_name": "couldbeme/teapot-theorem-lean",
+      "head_sha": "0bf240cb84c39a2a90292db553295f94674ad993",
+      "bundle": "bundles/couldbeme__teapot-theorem-lean.tar.gz",
+      "bundle_bytes": 429935,
+      "lean_files": 48,
+      "sha256": "a7a606c7467d9590897269fe253509f7c35abcff7708ed829f45ce9f30bd738c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T06:40:52Z"
+    },
+    "lixiviant-ai/palomar-spatial-memory": {
+      "full_name": "lixiviant-ai/palomar-spatial-memory",
+      "head_sha": "a6b348a8634739ce4c752e4aabbecedacc801dd8",
+      "bundle": "bundles/lixiviant-ai__palomar-spatial-memory.tar.gz",
+      "bundle_bytes": 307054,
+      "lean_files": 152,
+      "sha256": "6e403cce1d4949a9b015fda7e7d8e5021bd76b4c3f2c8fb44ceff1c3b6256c01",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T06:40:52Z"
+    },
+    "jacobalansussman/congruent-numbers-palomar": {
+      "full_name": "jacobalansussman/congruent-numbers-palomar",
+      "head_sha": "a1b33b82999899295aa63ea2649f79f279f6e142",
+      "bundle": "bundles/jacobalansussman__congruent-numbers-palomar.tar.gz",
+      "bundle_bytes": 75014,
+      "lean_files": 19,
+      "sha256": "2cd9b10c21f7f785a1168b53704fe91d5861bdf5179a7a79f476553f6d1db84e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T06:40:53Z"
+    },
+    "rolottr/erdos-471-ulam-seed": {
+      "full_name": "rolottr/erdos-471-ulam-seed",
+      "head_sha": "b4b4ffc9e4458c0474f699726b81a1e618303c4b",
+      "bundle": "bundles/rolottr__erdos-471-ulam-seed.tar.gz",
+      "bundle_bytes": 32075,
+      "lean_files": 11,
+      "sha256": "ab639db5bbc3e56abbf5e60abdcb04d863e94d642d4ef60125ff16a75c447a83",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T06:40:53Z"
     }
   }
 }
