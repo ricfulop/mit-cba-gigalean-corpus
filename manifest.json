@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-22T18:34:32Z",
+  "updated_at_utc": "2026-12-22T18:34:38Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -1107,13 +1107,13 @@
     },
     "leanprover-community/mathlib-phrasebook": {
       "full_name": "leanprover-community/mathlib-phrasebook",
-      "head_sha": "b45564c7967659411ddc0374fd430f332d321046",
+      "head_sha": "b9a4e8e1b3b0a29ee928d3d194d73332ae73c0ff",
       "bundle": "bundles/leanprover-community__mathlib-phrasebook.tar.gz",
-      "bundle_bytes": 58999,
+      "bundle_bytes": 58998,
       "lean_files": 34,
-      "sha256": "e4e75437d049bd273251735781b3f0437e8210df677ec3e55e81d6edfb0300a8",
+      "sha256": "d6a34841a1eb947ae55ef0227924aa5d141e7ab3bfb6c6b2b5fc0dada1de234d",
       "status": "updated",
-      "updated_at_utc": "2026-12-21T18:34:16Z"
+      "updated_at_utc": "2026-12-22T18:34:33Z"
     },
     "yuma-mizuno/lean-math-workshop": {
       "full_name": "yuma-mizuno/lean-math-workshop",
@@ -12505,13 +12505,13 @@
     },
     "DICTOR-Master/goldberg-revisited-lean": {
       "full_name": "DICTOR-Master/goldberg-revisited-lean",
-      "head_sha": "75780376b39a6bce343736c784139cad75a3cfc6",
+      "head_sha": "c77c45d13d8409bd463f6e0ef50d5d35570e9142",
       "bundle": "bundles/DICTOR-Master__goldberg-revisited-lean.tar.gz",
-      "bundle_bytes": 74429,
-      "lean_files": 24,
-      "sha256": "4cc54d930ac90606fd1f4ad467da143b4148ffaf6700ed85081722bf85c0c955",
+      "bundle_bytes": 104793,
+      "lean_files": 32,
+      "sha256": "4f4bb23f12e944d4b7a120a74ddc621c7b6e7138d853c691b1a8bc59997352a3",
       "status": "updated",
-      "updated_at_utc": "2026-12-11T00:55:37Z"
+      "updated_at_utc": "2026-12-22T18:34:32Z"
     },
     "imperialsailren-netizen/erdos-161-lean": {
       "full_name": "imperialsailren-netizen/erdos-161-lean",
@@ -20075,13 +20075,13 @@
     },
     "ahmedmalaa/cmgp-lean": {
       "full_name": "ahmedmalaa/cmgp-lean",
-      "head_sha": "48286db93928562d02d244561a77fd12ec866316",
+      "head_sha": "4ed6702d0f5ded3448829996484b63463e563323",
       "bundle": "bundles/ahmedmalaa__cmgp-lean.tar.gz",
-      "bundle_bytes": 67288,
+      "bundle_bytes": 67295,
       "lean_files": 18,
-      "sha256": "6b9a2d7c8f9325556a2751a408067e0585eafd301ef3227cb03d4c97a0f7ad7e",
+      "sha256": "01a2e0af545087982f14c843357fb3cabe2c11f0f77adcde6b1826d02e5b0c2d",
       "status": "updated",
-      "updated_at_utc": "2026-12-20T18:34:42Z"
+      "updated_at_utc": "2026-12-22T18:34:33Z"
     },
     "igor-kortchemski/forest-correlations": {
       "full_name": "igor-kortchemski/forest-correlations",
@@ -26855,13 +26855,13 @@
     },
     "Sinity/odd-tiles": {
       "full_name": "Sinity/odd-tiles",
-      "head_sha": "380c546c657d58df3c3fca8831f423314dd73ba7",
+      "head_sha": "2e97d73ba16ad8dfaca5bc5df7437db80c159016",
       "bundle": "bundles/Sinity__odd-tiles.tar.gz",
-      "bundle_bytes": 15236,
+      "bundle_bytes": 15466,
       "lean_files": 2,
-      "sha256": "e69b6b0e52428f332d57928860a9427b9037ec9a310819c132ceed6712433cc2",
+      "sha256": "daf3685a641a8c65b22fe1e0f602b82e1ea801be6d2cb8545bec1d4febf82ab4",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T12:36:25Z"
+      "updated_at_utc": "2026-12-22T18:34:33Z"
     },
     "SalienceCassandra/palomar-reflected-queues": {
       "full_name": "SalienceCassandra/palomar-reflected-queues",
@@ -26985,13 +26985,13 @@
     },
     "brainsandmolecules/sunflower-c49a-lean": {
       "full_name": "brainsandmolecules/sunflower-c49a-lean",
-      "head_sha": "e315a3c9c6083ee358759d6692d90ad7a9fee03f",
+      "head_sha": "ff7c63e1ffbe6868381c1ee68215eed414eb76f7",
       "bundle": "bundles/brainsandmolecules__sunflower-c49a-lean.tar.gz",
-      "bundle_bytes": 56257,
-      "lean_files": 26,
-      "sha256": "66b12296e3989093127d5e7a54f553e90c34709237cbd74071b151480b0058fa",
+      "bundle_bytes": 78149,
+      "lean_files": 42,
+      "sha256": "b78c8e179aabd74dc5fbdbf8bd9bd9db60648c80416398be6020ee171337bd7e",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T12:36:26Z"
+      "updated_at_utc": "2026-12-22T18:34:33Z"
     },
     "bocowgill/capture-game-classes": {
       "full_name": "bocowgill/capture-game-classes",
@@ -27372,6 +27372,106 @@
       "sha256": "7783456a671100fbf3998ffae3eb5b9d92e9b74295638ec1df2a9d7226c02943",
       "status": "updated",
       "updated_at_utc": "2026-12-22T18:34:32Z"
+    },
+    "convarianceco-create/shifted-factorials-lean": {
+      "full_name": "convarianceco-create/shifted-factorials-lean",
+      "head_sha": "835588f6156b099cfcbdbdebb6c446bdf88240a7",
+      "bundle": "bundles/convarianceco-create__shifted-factorials-lean.tar.gz",
+      "bundle_bytes": 64767,
+      "lean_files": 47,
+      "sha256": "bbbb76c86d30998702dad03d8db80caa3cd2b96eb804234013777935911b2e33",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T18:34:32Z"
+    },
+    "jjtripodo-lgtm/cubic-bent-counting-lean": {
+      "full_name": "jjtripodo-lgtm/cubic-bent-counting-lean",
+      "head_sha": "6ce68f4ff2ec15ed6a4430a3b37461c23fe3116d",
+      "bundle": "bundles/jjtripodo-lgtm__cubic-bent-counting-lean.tar.gz",
+      "bundle_bytes": 78395,
+      "lean_files": 64,
+      "sha256": "d8516f1608ed45a8494ab234b4e79d57146056ec47f1d4d6ec7d75497e0b96d6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T18:34:32Z"
+    },
+    "haoruilee/jsp-000125-lean": {
+      "full_name": "haoruilee/jsp-000125-lean",
+      "head_sha": "fd8baec0b182c8e595009d92360a32d9ac07d1ca",
+      "bundle": "bundles/haoruilee__jsp-000125-lean.tar.gz",
+      "bundle_bytes": 115506,
+      "lean_files": 14,
+      "sha256": "4fa4458a4a7d18c3270a30a5d3727837b25ad5bf2daee208b7f16677cd4ac34b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T18:34:32Z"
+    },
+    "patators-commits/cover-hellman-deterministic-bandit": {
+      "full_name": "patators-commits/cover-hellman-deterministic-bandit",
+      "head_sha": "ed3387995e83f8bdc74fc1f011eb507a5b3c8163",
+      "bundle": "bundles/patators-commits__cover-hellman-deterministic-bandit.tar.gz",
+      "bundle_bytes": 103896,
+      "lean_files": 10,
+      "sha256": "0322d10166f005ed1a4407564e78615cb8b183cfc0805a6dcad56370d0797188",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T18:34:32Z"
+    },
+    "truth-mines/three-color-diagonal-ramsey": {
+      "full_name": "truth-mines/three-color-diagonal-ramsey",
+      "head_sha": "19e1db1787b6d221e359546be49dc96ecd19b766",
+      "bundle": "bundles/truth-mines__three-color-diagonal-ramsey.tar.gz",
+      "bundle_bytes": 136268,
+      "lean_files": 44,
+      "sha256": "3aae0195c71a665a428a472a279ab8f3b8f02bf18c484bae711521786c3800e4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T18:34:32Z"
+    },
+    "mathdiscoveries/arxiv-1612-09045-krishnapur-sarkar-anticoncentration": {
+      "full_name": "mathdiscoveries/arxiv-1612-09045-krishnapur-sarkar-anticoncentration",
+      "head_sha": "f08559942003f44732647e8779cb2ec68f977e3b",
+      "bundle": "bundles/mathdiscoveries__arxiv-1612-09045-krishnapur-sarkar-anticoncentration.tar.gz",
+      "bundle_bytes": 62821,
+      "lean_files": 11,
+      "sha256": "7e7f1d6ef0de63b34543cad9ae18d59c6bf289a6843aa276c5b33cb22e63f090",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T18:34:33Z"
+    },
+    "kenatiod/PellPrimeCoverage": {
+      "full_name": "kenatiod/PellPrimeCoverage",
+      "head_sha": "1d46eb918f37dd7848b914f0c4daf5c43084b782",
+      "bundle": "bundles/kenatiod__PellPrimeCoverage.tar.gz",
+      "bundle_bytes": 129302,
+      "lean_files": 18,
+      "sha256": "bc5b1e2ea5a256fa810672d589467f858892db5ff62053dd77c2f09c5cec756b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T18:34:33Z"
+    },
+    "barislabs/perfect-power-products": {
+      "full_name": "barislabs/perfect-power-products",
+      "head_sha": "d0c62fc4dacd01635eb2051c3aea2ac8beae340f",
+      "bundle": "bundles/barislabs__perfect-power-products.tar.gz",
+      "bundle_bytes": 153042,
+      "lean_files": 102,
+      "sha256": "f584cabbc78b6721793ed651079b75d3929b819a844c82e3a9fc8edaaac09aed",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T18:34:33Z"
+    },
+    "bocowgill/chess-lost-wins": {
+      "full_name": "bocowgill/chess-lost-wins",
+      "head_sha": "6a59c2debb54f83a66cc85e7a525860de9bc5853",
+      "bundle": "bundles/bocowgill__chess-lost-wins.tar.gz",
+      "bundle_bytes": 203872,
+      "lean_files": 136,
+      "sha256": "bb3ac9a300104d4ccca9fd440cf2a86e13a9e8301f32935e6b21fb2f1ff521cc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T18:34:33Z"
+    },
+    "mathdiscoveries/second-numerical-index-hilbert-function-spaces": {
+      "full_name": "mathdiscoveries/second-numerical-index-hilbert-function-spaces",
+      "head_sha": "9756711a11c436e2529ecdf830b82b244dd178df",
+      "bundle": "bundles/mathdiscoveries__second-numerical-index-hilbert-function-spaces.tar.gz",
+      "bundle_bytes": 265408,
+      "lean_files": 17,
+      "sha256": "5c19b9df3801575ac2829d3b9705b59e2ca8fff35bfe0e26923e910321be8651",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T18:34:34Z"
     }
   }
 }
