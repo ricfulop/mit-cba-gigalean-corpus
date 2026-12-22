@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-22T07:12:00Z",
+  "updated_at_utc": "2026-12-22T12:36:26Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -22505,13 +22505,13 @@
     },
     "josh150/four-move-rankings": {
       "full_name": "josh150/four-move-rankings",
-      "head_sha": "231221baa0fd49b8f006a157492a4e1b499bf015",
+      "head_sha": "226bef57c45a5590c1330903e48cf98550d44e43",
       "bundle": "bundles/josh150__four-move-rankings.tar.gz",
-      "bundle_bytes": 21293,
+      "bundle_bytes": 21299,
       "lean_files": 3,
-      "sha256": "9df0937af0fb95cfda0bf1a6a187b18245fa8325a0ab4e934d07ba6fb30a3931",
+      "sha256": "4067183f8d4dac10926f2860b5381c890f6fdc86c0a70b78f03b6131e87e854a",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T18:34:10Z"
+      "updated_at_utc": "2026-12-22T12:36:25Z"
     },
     "Miyukaze/who-is-born-first-lean": {
       "full_name": "Miyukaze/who-is-born-first-lean",
@@ -26145,13 +26145,13 @@
     },
     "DICTOR-Master/held-by-shape-lean": {
       "full_name": "DICTOR-Master/held-by-shape-lean",
-      "head_sha": "653e7a32a61ff3c23df7703559979989a9f625c3",
+      "head_sha": "cd93ea36bec1f1f449ffc98f4b4db7c97ab45317",
       "bundle": "bundles/DICTOR-Master__held-by-shape-lean.tar.gz",
-      "bundle_bytes": 61633,
-      "lean_files": 7,
-      "sha256": "e69899d9e427765b6beaac79c6434c216018fbd71133d9d2784a16e77817b95f",
+      "bundle_bytes": 72402,
+      "lean_files": 8,
+      "sha256": "ce7aff392a89452fffff90a92001f4ad01ff59b88da25fde3db3cafbde117f21",
       "status": "updated",
-      "updated_at_utc": "2026-12-21T18:34:15Z"
+      "updated_at_utc": "2026-12-22T12:36:26Z"
     },
     "TWildberger/jsp-000657-erdos800": {
       "full_name": "TWildberger/jsp-000657-erdos800",
@@ -26812,6 +26812,136 @@
       "sha256": "b801e4fc7cb444322b8be634fc076010977336573f2b7b2408b95734b3fdb62b",
       "status": "updated",
       "updated_at_utc": "2026-12-22T06:52:17Z"
+    },
+    "Quasimondo/Quasimondo-Lean": {
+      "full_name": "Quasimondo/Quasimondo-Lean",
+      "head_sha": "58b7a97bba93376dc50dacf94dfcfc244f686908",
+      "bundle": "bundles/Quasimondo__Quasimondo-Lean.tar.gz",
+      "bundle_bytes": 4257,
+      "lean_files": 2,
+      "sha256": "eb973c80f08b5f59c3cf6fa57fbf715a09d50a8c4e41eda3292ef2b2aca3755c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T12:36:25Z"
+    },
+    "sehoon-prolly/digit-product-chains": {
+      "full_name": "sehoon-prolly/digit-product-chains",
+      "head_sha": "a643ceab72944d3b7109c3ab46d10988ebb4acd7",
+      "bundle": "bundles/sehoon-prolly__digit-product-chains.tar.gz",
+      "bundle_bytes": 10843,
+      "lean_files": 2,
+      "sha256": "b7a10a67e0ef89898812f8c70ded43073868468b51f3243b7a9e18d332ab3fb2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T12:36:25Z"
+    },
+    "TWildberger/wowii-domination-counterexamples": {
+      "full_name": "TWildberger/wowii-domination-counterexamples",
+      "head_sha": "c03b439ca16685151ce6c6b89646fd5636e56500",
+      "bundle": "bundles/TWildberger__wowii-domination-counterexamples.tar.gz",
+      "bundle_bytes": 17466,
+      "lean_files": 4,
+      "sha256": "12765b49976b3cc4098780b76d50b861565e3558c43af2c6cc2ad914b87e14a5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T12:36:25Z"
+    },
+    "dumbjack/uniform-forests-lean": {
+      "full_name": "dumbjack/uniform-forests-lean",
+      "head_sha": "cef8b750de2b216a62c4ff9ce6e9a550dd9e4284",
+      "bundle": "bundles/dumbjack__uniform-forests-lean.tar.gz",
+      "bundle_bytes": 20313,
+      "lean_files": 8,
+      "sha256": "26d5f9f303fc4450c3b4d3856f84e3147e48731ba04cb48cc222fa7ede8d79a0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T12:36:25Z"
+    },
+    "Sinity/odd-tiles": {
+      "full_name": "Sinity/odd-tiles",
+      "head_sha": "380c546c657d58df3c3fca8831f423314dd73ba7",
+      "bundle": "bundles/Sinity__odd-tiles.tar.gz",
+      "bundle_bytes": 15236,
+      "lean_files": 2,
+      "sha256": "e69b6b0e52428f332d57928860a9427b9037ec9a310819c132ceed6712433cc2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T12:36:25Z"
+    },
+    "SalienceCassandra/palomar-reflected-queues": {
+      "full_name": "SalienceCassandra/palomar-reflected-queues",
+      "head_sha": "239f568b221e5d4dc7c97035d5a4a578037d59ef",
+      "bundle": "bundles/SalienceCassandra__palomar-reflected-queues.tar.gz",
+      "bundle_bytes": 21634,
+      "lean_files": 8,
+      "sha256": "ed166c310631d1bf883be1d63ab72918a1599a50c0e2fc1356dc21965f93de9e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T12:36:25Z"
+    },
+    "dumbjack/turan-k5-lean": {
+      "full_name": "dumbjack/turan-k5-lean",
+      "head_sha": "62db03bfbe15b5ce390b794f69083d4d29b16562",
+      "bundle": "bundles/dumbjack__turan-k5-lean.tar.gz",
+      "bundle_bytes": 30631,
+      "lean_files": 6,
+      "sha256": "fb296a8d5954351098c8358accdbe2eaf689a07bb0ebc27d27c1619a13eec9be",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T12:36:25Z"
+    },
+    "SalienceCassandra/palomar-signed-queues": {
+      "full_name": "SalienceCassandra/palomar-signed-queues",
+      "head_sha": "d9ac700fa8f4d8e01c2cc64ab6f670657054f2ac",
+      "bundle": "bundles/SalienceCassandra__palomar-signed-queues.tar.gz",
+      "bundle_bytes": 12906,
+      "lean_files": 2,
+      "sha256": "17912b53925cded8ddeeb12daebfb643bd9425f25ea8614107e95549e0ad9f04",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T12:36:25Z"
+    },
+    "TWildberger/erdos-97-fishburn-reeds": {
+      "full_name": "TWildberger/erdos-97-fishburn-reeds",
+      "head_sha": "f08bc8590d1473b9bb016317c1c8e05287a74805",
+      "bundle": "bundles/TWildberger__erdos-97-fishburn-reeds.tar.gz",
+      "bundle_bytes": 29149,
+      "lean_files": 4,
+      "sha256": "2cf802ab4d10fbcd727ada0226360cfe1a61a51c28b48bfd7948ac7b022ede04",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T12:36:25Z"
+    },
+    "SalienceCassandra/palomar-plaquette-gap": {
+      "full_name": "SalienceCassandra/palomar-plaquette-gap",
+      "head_sha": "64e68eeadceb6c9657c6918e916f9b8a9758da2b",
+      "bundle": "bundles/SalienceCassandra__palomar-plaquette-gap.tar.gz",
+      "bundle_bytes": 39134,
+      "lean_files": 3,
+      "sha256": "dccefa93f46b044432787800f573c15bd1b3ecd5b85ad7c4ecc02950b2418e04",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T12:36:25Z"
+    },
+    "TWildberger/green-13-fourier-uniform-4ap": {
+      "full_name": "TWildberger/green-13-fourier-uniform-4ap",
+      "head_sha": "a2358d7fd0ceebefa4dbdad891c31cf3ef54bef9",
+      "bundle": "bundles/TWildberger__green-13-fourier-uniform-4ap.tar.gz",
+      "bundle_bytes": 42001,
+      "lean_files": 4,
+      "sha256": "3fd37da657a75fede219a84e07951a81f352422ca323e6da134db91ae98462a8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T12:36:25Z"
+    },
+    "scilean/SphereDragChallenge": {
+      "full_name": "scilean/SphereDragChallenge",
+      "head_sha": "0aff2c42f815866ef2d34485bbbe61db17418a5d",
+      "bundle": "bundles/scilean__SphereDragChallenge.tar.gz",
+      "bundle_bytes": 17019,
+      "lean_files": 5,
+      "sha256": "edd54532d91dfb57672af63928dfd816ca8a9efd13ecb333f20834805b396c88",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T12:36:26Z"
+    },
+    "rolottr/erdos-201-three-ap-ratio": {
+      "full_name": "rolottr/erdos-201-three-ap-ratio",
+      "head_sha": "62301b99e057733e54de7e3d376a5570b59bc976",
+      "bundle": "bundles/rolottr__erdos-201-three-ap-ratio.tar.gz",
+      "bundle_bytes": 26548,
+      "lean_files": 13,
+      "sha256": "d1ed26acd78df4014a1c40937d1a28bac0538e3c3a7c1f56327cb1f8c99b9752",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T12:36:26Z"
     }
   }
 }
