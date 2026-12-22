@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-22T12:36:46Z",
+  "updated_at_utc": "2026-12-22T12:36:53Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -3347,13 +3347,13 @@
     },
     "kongtou20070406/proofline": {
       "full_name": "kongtou20070406/proofline",
-      "head_sha": "263629766e5c92540be2844f83e366292dcc991a",
+      "head_sha": "29fd769f252712fedc06b84fee35fc59b2bdc60d",
       "bundle": "bundles/kongtou20070406__proofline.tar.gz",
-      "bundle_bytes": 45680,
+      "bundle_bytes": 45843,
       "lean_files": 8,
-      "sha256": "d74a2936fb2b9103f125cd7847d0ea2c95d47edeb029b857cce4725c9668c581",
+      "sha256": "31a9167107857926d4a409b6c200429fdf22b2fde1bca4cdaf87ef8f722cb614",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T06:40:57Z"
+      "updated_at_utc": "2026-12-22T12:36:34Z"
     },
     "leanprover/KLR": {
       "full_name": "leanprover/KLR",
@@ -19225,13 +19225,13 @@
     },
     "conao3/lean-ritsuryo": {
       "full_name": "conao3/lean-ritsuryo",
-      "head_sha": "3d3261050ffec4bc308fe83fbd2a981628e04b33",
+      "head_sha": "18b512581f432edc6d3ee2feef851b1cd7febaae",
       "bundle": "bundles/conao3__lean-ritsuryo.tar.gz",
-      "bundle_bytes": 139292,
+      "bundle_bytes": 139289,
       "lean_files": 61,
-      "sha256": "82f6a8eafe0881a48cb041f148b35addd1c52821252220673d74ca2a98ab19c3",
+      "sha256": "e99bfad0eb7ccd82a4d5299a6ff26df42462a970c4e0878328f8f63f6e39f5c1",
       "status": "updated",
-      "updated_at_utc": "2026-12-21T12:37:50Z"
+      "updated_at_utc": "2026-12-22T12:36:33Z"
     },
     "scilean/NumLeanOpenCL": {
       "full_name": "scilean/NumLeanOpenCL",
@@ -19475,13 +19475,13 @@
     },
     "kim-em/asm_extern": {
       "full_name": "kim-em/asm_extern",
-      "head_sha": "2149cd10f9f7c88c2c207ae8bf1b6fdc0f20df75",
+      "head_sha": "592da91df84fca982ce5f447eac494c49f5aa640",
       "bundle": "bundles/kim-em__asm_extern.tar.gz",
-      "bundle_bytes": 750234,
-      "lean_files": 307,
-      "sha256": "64ef02e89455334ab2cf29d3915b2ec2c18d23f8287591863271cc19ef609da4",
+      "bundle_bytes": 810683,
+      "lean_files": 325,
+      "sha256": "54a216aa065edf3edf192a76c59372420e787f10f56a76938184d48e94dd18c3",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T06:40:58Z"
+      "updated_at_utc": "2026-12-22T12:36:34Z"
     },
     "epfl-thl2/graph-tsp-lean": {
       "full_name": "epfl-thl2/graph-tsp-lean",
@@ -19705,13 +19705,13 @@
     },
     "lflowers01/kalai-meagher-triangulations": {
       "full_name": "lflowers01/kalai-meagher-triangulations",
-      "head_sha": "85b32e377bd1b48f8f9752be250b72e877e5f0af",
+      "head_sha": "539640eb2d5ffacfd47a9b9f0d081dd5a8607d76",
       "bundle": "bundles/lflowers01__kalai-meagher-triangulations.tar.gz",
-      "bundle_bytes": 329942,
+      "bundle_bytes": 330047,
       "lean_files": 13,
-      "sha256": "6f299f7f214fc2c1b5d6f774b6a3b82ac7833fc5db6985f1cbf72719c1fffcfa",
+      "sha256": "3087e29752fb2bc49f53e59facf56a0d5a7f670dc55cb06208366ec16a40db33",
       "status": "updated",
-      "updated_at_utc": "2026-12-18T12:36:38Z"
+      "updated_at_utc": "2026-12-22T12:36:32Z"
     },
     "boryspaulewicz/matematyka_dla_psychologow": {
       "full_name": "boryspaulewicz/matematyka_dla_psychologow",
@@ -20355,13 +20355,13 @@
     },
     "lflowers01/cycles-weight-divisible-by-k": {
       "full_name": "lflowers01/cycles-weight-divisible-by-k",
-      "head_sha": "773e6c906b131b36ee17c635c7cdf516c23e1d8c",
+      "head_sha": "e316afb5cc142919a2313d49c4d304a22e2bc391",
       "bundle": "bundles/lflowers01__cycles-weight-divisible-by-k.tar.gz",
-      "bundle_bytes": 181645,
+      "bundle_bytes": 181910,
       "lean_files": 13,
-      "sha256": "1aaa4e68614878cedb6ca2aabd22a245f29aa9f402d21c6a40ecebc74a5e3008",
+      "sha256": "3004b6dd5358e3c745f9104261f4deff06325ca233ac39a72875c10f1c76a0bf",
       "status": "updated",
-      "updated_at_utc": "2026-12-18T18:34:26Z"
+      "updated_at_utc": "2026-12-22T12:36:32Z"
     },
     "Saigyukari/ordinary-lieb-dominance": {
       "full_name": "Saigyukari/ordinary-lieb-dominance",
@@ -22275,13 +22275,13 @@
     },
     "tmoemke/trianglefree-lean": {
       "full_name": "tmoemke/trianglefree-lean",
-      "head_sha": "863f72b3f9e69ca4f04a4582dcb7fb25b0bc57e1",
+      "head_sha": "341f3b2552e00b1f947ebc34538823625f095c9d",
       "bundle": "bundles/tmoemke__trianglefree-lean.tar.gz",
-      "bundle_bytes": 1339765,
+      "bundle_bytes": 1339847,
       "lean_files": 1362,
-      "sha256": "fbb05e3ecaee8ed889088a447da6a5bf9f31d4e8f9fbbb5de3fb9a99d6c55ecf",
+      "sha256": "d2359f55b7f96b9754c6f088295d548146d7f9187d2351272882b008b2261a6d",
       "status": "updated",
-      "updated_at_utc": "2026-12-21T18:34:21Z"
+      "updated_at_utc": "2026-12-22T12:36:33Z"
     },
     "shaikidris/goldbach-small-summand-palomar": {
       "full_name": "shaikidris/goldbach-small-summand-palomar",
@@ -22985,13 +22985,13 @@
     },
     "methuku-git-hub/ordinary-designs-lean": {
       "full_name": "methuku-git-hub/ordinary-designs-lean",
-      "head_sha": "2a9ed7650e2d05b41a6433387ad56a694a9a34ae",
+      "head_sha": "7b39081f6f87c4959167244e0a1e654f43c491db",
       "bundle": "bundles/methuku-git-hub__ordinary-designs-lean.tar.gz",
-      "bundle_bytes": 539156,
+      "bundle_bytes": 539206,
       "lean_files": 514,
-      "sha256": "81d814adf8bdc406c019c04ea7cc24f22b3534097edd7fc73b4a883918eaee0d",
+      "sha256": "26dc012eef899e7a340c54ddb787de9d3c436ee3de95a9bea2fbac54b9eaf0e7",
       "status": "updated",
-      "updated_at_utc": "2026-12-21T06:46:58Z"
+      "updated_at_utc": "2026-12-22T12:36:32Z"
     },
     "xishan2024/lean-formalizations-8": {
       "full_name": "xishan2024/lean-formalizations-8",
@@ -23855,13 +23855,13 @@
     },
     "GurdjieffTrader/lean-aportes": {
       "full_name": "GurdjieffTrader/lean-aportes",
-      "head_sha": "ae4e2f1d1f3e699ebf8376e640abd358d51abb7e",
+      "head_sha": "53990c9b2f27882120326419bd96d57ce07a018f",
       "bundle": "bundles/GurdjieffTrader__lean-aportes.tar.gz",
-      "bundle_bytes": 325790,
-      "lean_files": 102,
-      "sha256": "56615d045a3250a97b200d9580bd32f10c6c80eb9df37275aa0e09657918451b",
+      "bundle_bytes": 325811,
+      "lean_files": 104,
+      "sha256": "5441dda31aa18dea1fe2a3971cece4d0adb2ef9ab401c0756f5e12bd2e63e0fe",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T06:40:56Z"
+      "updated_at_utc": "2026-12-22T12:36:32Z"
     },
     "bocowgill/uniform-nash-spline-certificates": {
       "full_name": "bocowgill/uniform-nash-spline-certificates",
@@ -24035,13 +24035,13 @@
     },
     "david44hello/paper_brocard-factorial-powers": {
       "full_name": "david44hello/paper_brocard-factorial-powers",
-      "head_sha": "05386274da9e50cea9f19bfa0f668aed26774f2b",
+      "head_sha": "b97dd89ab2e57fb30b98a31bf9f3b5867c00dabf",
       "bundle": "bundles/david44hello__paper_brocard-factorial-powers.tar.gz",
-      "bundle_bytes": 111543,
-      "lean_files": 28,
-      "sha256": "5cd144b9343a25ad2e530ad1d2bf9704e11a5f4fec694c712d77eaf4009c09ff",
+      "bundle_bytes": 145374,
+      "lean_files": 36,
+      "sha256": "ac374ca3e44444bb512204c71aac53a81427e5e1d0f69463ffd0d5d11131896b",
       "status": "updated",
-      "updated_at_utc": "2026-12-20T18:34:45Z"
+      "updated_at_utc": "2026-12-22T12:36:32Z"
     },
     "math-optimization-problems/c83a-wirsing-constant": {
       "full_name": "math-optimization-problems/c83a-wirsing-constant",
@@ -24095,13 +24095,13 @@
     },
     "math-optimization-problems/c82a-zhang-zagier-height": {
       "full_name": "math-optimization-problems/c82a-zhang-zagier-height",
-      "head_sha": "ea8e124551a8c78358fc406346a0388b8d3905ff",
+      "head_sha": "cd1aeecb8329ba1114f09e6b1fec2d11f6c85885",
       "bundle": "bundles/math-optimization-problems__c82a-zhang-zagier-height.tar.gz",
-      "bundle_bytes": 1201541,
-      "lean_files": 153,
-      "sha256": "2d8623132d918a2f3d74bbab7065d076cf15eb80b222366e8d6d4208eee56f76",
+      "bundle_bytes": 1710244,
+      "lean_files": 261,
+      "sha256": "78b4ba04ab71d1a5ab3b27b438b6e999d78b0463485c191682fdb2fcbef48372",
       "status": "updated",
-      "updated_at_utc": "2026-12-20T06:38:21Z"
+      "updated_at_utc": "2026-12-22T12:36:34Z"
     },
     "manthedan/lonely-runner-formal": {
       "full_name": "manthedan/lonely-runner-formal",
@@ -25555,13 +25555,13 @@
     },
     "david44hello/paper_critical-besov-steering-3d-navier-stokes": {
       "full_name": "david44hello/paper_critical-besov-steering-3d-navier-stokes",
-      "head_sha": "f681ceefe9a14de6a73426a0f1c716b143b99d27",
+      "head_sha": "eb7e5ed9de4146685a2aed41a4389bfb7ed97cfc",
       "bundle": "bundles/david44hello__paper_critical-besov-steering-3d-navier-stokes.tar.gz",
-      "bundle_bytes": 197028,
+      "bundle_bytes": 197019,
       "lean_files": 17,
-      "sha256": "964acbb4d8b5b2a7d1792f980c085f599473f7715eab9fd2281726f5920744aa",
+      "sha256": "60c1d27a2b46cdb75ece1b68230e172231874a95c4291dd1e3219c8b4300d84a",
       "status": "updated",
-      "updated_at_utc": "2026-12-21T06:46:58Z"
+      "updated_at_utc": "2026-12-22T12:36:34Z"
     },
     "david44hello/paper_quadratic-mass-action-limit-cycles": {
       "full_name": "david44hello/paper_quadratic-mass-action-limit-cycles",
@@ -25995,13 +25995,13 @@
     },
     "david44hello/paper_boundary-insensitivity-quantum-thermalization": {
       "full_name": "david44hello/paper_boundary-insensitivity-quantum-thermalization",
-      "head_sha": "c0ad1074b7ed4f6ae5e4a583641bb263fabafc74",
+      "head_sha": "50f10e0dcfaac318f7c52f9b7972a08957f847a0",
       "bundle": "bundles/david44hello__paper_boundary-insensitivity-quantum-thermalization.tar.gz",
-      "bundle_bytes": 922109,
-      "lean_files": 55,
-      "sha256": "aa40ad1880e742629aad970cc475525898071ae5114f2d8e4e995e4d488bb1f2",
+      "bundle_bytes": 1094757,
+      "lean_files": 97,
+      "sha256": "9c1136362285ec18366d1c19bd587a92e487f5f3e7462d4b921ba5c9d2426b07",
       "status": "updated",
-      "updated_at_utc": "2026-12-21T12:37:50Z"
+      "updated_at_utc": "2026-12-22T12:36:34Z"
     },
     "patators-commits/erdos-687-log-gain-10-69": {
       "full_name": "patators-commits/erdos-687-log-gain-10-69",
@@ -27122,6 +27122,36 @@
       "sha256": "7fa50f7ac63eae3a891f67914f5017c7b3ccb16baace5efa4fa4653ebab7737b",
       "status": "updated",
       "updated_at_utc": "2026-12-22T12:36:31Z"
+    },
+    "gubkinpavel/weak-nonlinear-carleson": {
+      "full_name": "gubkinpavel/weak-nonlinear-carleson",
+      "head_sha": "6f151a50367be67307cbde7349a8a72a016f660f",
+      "bundle": "bundles/gubkinpavel__weak-nonlinear-carleson.tar.gz",
+      "bundle_bytes": 326770,
+      "lean_files": 124,
+      "sha256": "4cc3dd1f265029b9c4889af775d6dc1e910fe2a79e607da90fc2f8b6819e835a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T12:36:32Z"
+    },
+    "mrbartosiak/gauss-circle-23-74": {
+      "full_name": "mrbartosiak/gauss-circle-23-74",
+      "head_sha": "362d18f154d5cbb533e23449d2deda9ad4700e80",
+      "bundle": "bundles/mrbartosiak__gauss-circle-23-74.tar.gz",
+      "bundle_bytes": 1888944,
+      "lean_files": 1491,
+      "sha256": "53d3c7432735689bc6c8b44110e690c7dcf3d1119574c81a57d00d4f5f65c468",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T12:36:33Z"
+    },
+    "lflowers01/oeis-a289315": {
+      "full_name": "lflowers01/oeis-a289315",
+      "head_sha": "bc642d5cc31ca02abb0c83beaca3e6f8b1981270",
+      "bundle": "bundles/lflowers01__oeis-a289315.tar.gz",
+      "bundle_bytes": 75527,
+      "lean_files": 10,
+      "sha256": "cca83b91ea8d5ec339013049ba4bd3ee6c2e40745f2f59d1af49347ddf6fb8c1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T12:36:34Z"
     }
   }
 }
