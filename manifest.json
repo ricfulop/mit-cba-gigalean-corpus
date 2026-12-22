@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-22T12:36:53Z",
+  "updated_at_utc": "2026-12-22T12:36:58Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -3527,13 +3527,13 @@
     },
     "leanprover/lean-kernel-arena": {
       "full_name": "leanprover/lean-kernel-arena",
-      "head_sha": "54aba9629398390e38c9e35a5214bae7d502a1c0",
+      "head_sha": "c145eacc41cb876d265acbdb584b7c55cd6b1e40",
       "bundle": "bundles/leanprover__lean-kernel-arena.tar.gz",
-      "bundle_bytes": 110659,
+      "bundle_bytes": 110667,
       "lean_files": 120,
-      "sha256": "3819c0eefb9acc27af4075bdcd55448de311517ce4f67bc461dad1b918fd0f3f",
+      "sha256": "b02fdcf2ba4339a1c6b9905c654d637fcd3b961386e5df2b84a5c5c40df36d57",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T06:40:59Z"
+      "updated_at_utc": "2026-12-22T12:36:35Z"
     },
     "ilyasergey/langlib": {
       "full_name": "ilyasergey/langlib",
@@ -3647,23 +3647,23 @@
     },
     "josevalim/lynx": {
       "full_name": "josevalim/lynx",
-      "head_sha": "ed9a7a746b849b258f49f7b398f42cd8516e8a9b",
+      "head_sha": "062b0b51782ba09df6067b536bcb13c3013758b5",
       "bundle": "bundles/josevalim__lynx.tar.gz",
-      "bundle_bytes": 1260016,
+      "bundle_bytes": 1260356,
       "lean_files": 200,
-      "sha256": "7050f5861323b23f4f802f48051fd160459cc7399e78520b46abef6f293ad20b",
+      "sha256": "9bce4a63277544b553e071c7bb492d97c66eef52e01ffed48f8daaf147599d6b",
       "status": "updated",
-      "updated_at_utc": "2026-12-21T18:34:24Z"
+      "updated_at_utc": "2026-12-22T12:36:39Z"
     },
     "lean-dojo/SymLean": {
       "full_name": "lean-dojo/SymLean",
-      "head_sha": "f321495424f6a1f3fd77e7e50a4fc81dd0ca0926",
+      "head_sha": "0f50ca0bad59a475fe093da6741233e3c8eb49f6",
       "bundle": "bundles/lean-dojo__SymLean.tar.gz",
-      "bundle_bytes": 2376665,
-      "lean_files": 800,
-      "sha256": "736c86b65a34fe85e43f1f2f85154b05e96c35f0088ce13f3ffacd52b7f7d654",
+      "bundle_bytes": 2403698,
+      "lean_files": 807,
+      "sha256": "e47a72e81850b0cb706c1dd6235414112e5e01434263fd7e854b5c73adbd4c01",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T06:41:03Z"
+      "updated_at_utc": "2026-12-22T12:36:38Z"
     },
     "WuProver/groebner_proj": {
       "full_name": "WuProver/groebner_proj",
@@ -9036,13 +9036,13 @@
     },
     "kitproj/go2lean": {
       "full_name": "kitproj/go2lean",
-      "head_sha": "0e2875fbc2fe58c38185da2555de71c2c75343ed",
+      "head_sha": "20f8335bde97eee6f17cb61bb11b00dd959feb50",
       "bundle": "bundles/kitproj__go2lean.tar.gz",
-      "bundle_bytes": 731179,
-      "lean_files": 348,
-      "sha256": "4ddecfdf9c91da586020b83e8dc13598ca0b6154616c6f6209174691739438a6",
+      "bundle_bytes": 734195,
+      "lean_files": 355,
+      "sha256": "77ab4fbae83377790326e73a9ec939ea9f340abc5b5324750f20f7d9a5faa532",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T06:41:00Z"
+      "updated_at_utc": "2026-12-22T12:36:36Z"
     },
     "z-tech/z-lean": {
       "full_name": "z-tech/z-lean",
@@ -18455,13 +18455,13 @@
     },
     "Commutator-IO/GrothendieckArchivesProofs": {
       "full_name": "Commutator-IO/GrothendieckArchivesProofs",
-      "head_sha": "fdaf30ecd0f180c88f140078fe0cd8c813e0ee16",
+      "head_sha": "103ed101bdcab6d7e8567ba1072c1b19f16b6f21",
       "bundle": "bundles/Commutator-IO__GrothendieckArchivesProofs.tar.gz",
-      "bundle_bytes": 3299927,
-      "lean_files": 604,
-      "sha256": "6b2807ade1e610088382ba085ed71e30b558c9744e27eaaeb28bb77be7f7fae1",
+      "bundle_bytes": 3345462,
+      "lean_files": 611,
+      "sha256": "cb57b380de3494aced31c7dbe22239c13f515711aae428a325c5238eee4f2147",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T06:41:01Z"
+      "updated_at_utc": "2026-12-22T12:36:37Z"
     },
     "kzoacn/math": {
       "full_name": "kzoacn/math",
@@ -18875,13 +18875,13 @@
     },
     "bjbraams/lean-plasma": {
       "full_name": "bjbraams/lean-plasma",
-      "head_sha": "b819bbedc9317df82045f7a44d127684ac06134d",
+      "head_sha": "756062985edb137f5447f93e24a0ea000747f947",
       "bundle": "bundles/bjbraams__lean-plasma.tar.gz",
-      "bundle_bytes": 1204723,
-      "lean_files": 353,
-      "sha256": "fa0ad7a9aad0e57064fb2d42b34bf29ff3428ed7423ffdf662e148ecb8ec0a27",
+      "bundle_bytes": 1206830,
+      "lean_files": 355,
+      "sha256": "79928fe0a4f10b73311d31db708afa2c252d47c1c9af295374eec9f24f3bdab5",
       "status": "updated",
-      "updated_at_utc": "2026-12-21T18:34:23Z"
+      "updated_at_utc": "2026-12-22T12:36:36Z"
     },
     "futurepaul/math": {
       "full_name": "futurepaul/math",
@@ -20925,13 +20925,13 @@
     },
     "duckki/leanfmt": {
       "full_name": "duckki/leanfmt",
-      "head_sha": "311002d6ef2ee05aa539400c4d13c2fe1a67421f",
+      "head_sha": "a702cea7c28862a234d38586a1387a1bf6d70e03",
       "bundle": "bundles/duckki__leanfmt.tar.gz",
-      "bundle_bytes": 380131,
+      "bundle_bytes": 380261,
       "lean_files": 53,
-      "sha256": "e4d4c5eee01fd2358026d52f2f6149fa09c8aa8471ab635fcd0dacf0578b2fbd",
+      "sha256": "1b012c9e164b774c085a55a48d360ebf7c5ab134245e3caa099e778b1abc5ea1",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T06:36:42Z"
+      "updated_at_utc": "2026-12-22T12:36:38Z"
     },
     "WillWhistler/PlanarUndecidability": {
       "full_name": "WillWhistler/PlanarUndecidability",
@@ -25265,13 +25265,13 @@
     },
     "david44hello/paper_grh-elliptic-curves-totally-real-cm": {
       "full_name": "david44hello/paper_grh-elliptic-curves-totally-real-cm",
-      "head_sha": "433cb44f64fc59b58e28434665c5030564d02052",
+      "head_sha": "8e1d41bdfb3365c4f810a6be7553697e88e97da8",
       "bundle": "bundles/david44hello__paper_grh-elliptic-curves-totally-real-cm.tar.gz",
-      "bundle_bytes": 73185,
+      "bundle_bytes": 73577,
       "lean_files": 15,
-      "sha256": "440a7ca50bdd2344b7c1f65e8e545756c63ad8729139c3499c659a31573542bc",
+      "sha256": "3f5d5de17977bf0ada992a38f3faf35f77d3582d3062f177e7d0bc44d2bffe78",
       "status": "updated",
-      "updated_at_utc": "2026-12-21T18:34:22Z"
+      "updated_at_utc": "2026-12-22T12:36:35Z"
     },
     "Sobral-Aelson/surfacelike-energies-lean": {
       "full_name": "Sobral-Aelson/surfacelike-energies-lean",
@@ -25335,13 +25335,13 @@
     },
     "fritzo/hstar-lean": {
       "full_name": "fritzo/hstar-lean",
-      "head_sha": "b5600385e9f31408a267846fb43085ea4d4ea8c4",
+      "head_sha": "451a645b9ffd49e875213e74a702c38e733502a5",
       "bundle": "bundles/fritzo__hstar-lean.tar.gz",
-      "bundle_bytes": 2051260,
-      "lean_files": 813,
-      "sha256": "ac3a4bd16f4ddcb3f4f4aaf731512f41393bc4de4b9bc0990f8a93b118ce80db",
+      "bundle_bytes": 2083653,
+      "lean_files": 817,
+      "sha256": "00d11c976b3297a5095ae985d089a905f8128ab6f6d7e53d371792a55e09cf3e",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T06:41:01Z"
+      "updated_at_utc": "2026-12-22T12:36:38Z"
     },
     "formal-js/lean262": {
       "full_name": "formal-js/lean262",
@@ -26735,23 +26735,23 @@
     },
     "kim-em/lean-hardware-float": {
       "full_name": "kim-em/lean-hardware-float",
-      "head_sha": "81c899162583cd077e6b2c92e451650027922ca9",
+      "head_sha": "62e5335bae71eeae49df4306970e88a9fa965772",
       "bundle": "bundles/kim-em__lean-hardware-float.tar.gz",
-      "bundle_bytes": 1371433,
-      "lean_files": 431,
-      "sha256": "9728e39b92b8ea27abb7a7d0e26ae88183fbbc42d088e3e12b1ebc17a2127091",
+      "bundle_bytes": 1411874,
+      "lean_files": 441,
+      "sha256": "0a85cc389a9e4697bcb299858f8bea8bef8c5ce712b0236b654ef7d249aa8ba9",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T06:41:04Z"
+      "updated_at_utc": "2026-12-22T12:36:39Z"
     },
     "pCwOrM/lean-tr-law": {
       "full_name": "pCwOrM/lean-tr-law",
-      "head_sha": "9ebec510e81fc37d306fbebcfbe7d5f2c164b9bf",
+      "head_sha": "e35dccd33f9af6a10cfd97e92619e9f70d3fc03e",
       "bundle": "bundles/pCwOrM__lean-tr-law.tar.gz",
       "bundle_bytes": 163452,
       "lean_files": 72,
-      "sha256": "6da67a862623e2d9b0234429667b09499ec209dd177497bf72da7994891ae9ef",
+      "sha256": "03f59612e953c976b1dd248ab3947cba575aa42301363d6fd591cc008f1729cd",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T06:41:04Z"
+      "updated_at_utc": "2026-12-22T12:36:38Z"
     },
     "catskillsresearch/pedersen-2014": {
       "full_name": "catskillsresearch/pedersen-2014",
@@ -27152,6 +27152,46 @@
       "sha256": "cca83b91ea8d5ec339013049ba4bd3ee6c2e40745f2f59d1af49347ddf6fb8c1",
       "status": "updated",
       "updated_at_utc": "2026-12-22T12:36:34Z"
+    },
+    "dionyziuz/quantum-tensor-entropy-palomar": {
+      "full_name": "dionyziuz/quantum-tensor-entropy-palomar",
+      "head_sha": "9fe0f29c5064f81bb8f66866764ac3b13fad1ab3",
+      "bundle": "bundles/dionyziuz__quantum-tensor-entropy-palomar.tar.gz",
+      "bundle_bytes": 518666,
+      "lean_files": 14,
+      "sha256": "2532759b3df95538facff2d8722f391aa83b049d490e84bdafd41304b1e70a9f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T12:36:35Z"
+    },
+    "RoaminS/oqp15-universal-bounds-lean4": {
+      "full_name": "RoaminS/oqp15-universal-bounds-lean4",
+      "head_sha": "2158497ad4e71bb18c4e1a6c4edd10a9201ca50e",
+      "bundle": "bundles/RoaminS__oqp15-universal-bounds-lean4.tar.gz",
+      "bundle_bytes": 4100399,
+      "lean_files": 361,
+      "sha256": "ee6b551841e84399cc299597c3731f5b31ad41e6d0ccf5ba358144b5dd74ef31",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T12:36:36Z"
+    },
+    "Alimi-Moemke-Research/wtap-lean": {
+      "full_name": "Alimi-Moemke-Research/wtap-lean",
+      "head_sha": "6df0fc79ac653f3561065491e1ebe4af4421e2c4",
+      "bundle": "bundles/Alimi-Moemke-Research__wtap-lean.tar.gz",
+      "bundle_bytes": 2730587,
+      "lean_files": 511,
+      "sha256": "d5b4e2c47aaef7f9f558f5d46a94cd8f64c5142ff64d9fc2258b0273e2760552",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T12:36:36Z"
+    },
+    "joangorting/ainders-sofa-41b-palomar": {
+      "full_name": "joangorting/ainders-sofa-41b-palomar",
+      "head_sha": "ab0d5fc326be88c01d2c9bc382b84c4673da44c6",
+      "bundle": "bundles/joangorting__ainders-sofa-41b-palomar.tar.gz",
+      "bundle_bytes": 5515165,
+      "lean_files": 72,
+      "sha256": "95a4748095d23f82e3b0ce37de6d19936109b431dbd0a693ccbb2f6a7a5f3f43",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T12:36:38Z"
     }
   }
 }
