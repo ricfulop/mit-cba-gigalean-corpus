@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-22T12:45:52Z",
+  "updated_at_utc": "2026-12-22T18:34:32Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -22625,13 +22625,13 @@
     },
     "rolottr/erdos-663-growing-k": {
       "full_name": "rolottr/erdos-663-growing-k",
-      "head_sha": "883570e1cda6db7c3be0876bcda2f95d2debafa2",
+      "head_sha": "38f40f3a6d243d9fe6ac4a39915028229e9007b0",
       "bundle": "bundles/rolottr__erdos-663-growing-k.tar.gz",
-      "bundle_bytes": 21779,
+      "bundle_bytes": 22343,
       "lean_files": 7,
-      "sha256": "844a1af5ee3e6015705f804115f0ae2b198c7518063103248b0fd96698ed75a7",
+      "sha256": "2f5e04987194b2cb01b0078b024587b0a3c71f3441927605144bc1b7f65e846e",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T18:34:13Z"
+      "updated_at_utc": "2026-12-22T18:34:32Z"
     },
     "valeriocini/superpolynomial-secret-sharing": {
       "full_name": "valeriocini/superpolynomial-secret-sharing",
@@ -26135,13 +26135,13 @@
     },
     "TomaszHoogendijk/palomar-proofs": {
       "full_name": "TomaszHoogendijk/palomar-proofs",
-      "head_sha": "9a03b41bb83c99d557f743d43a90f4c2eafb2bc0",
+      "head_sha": "5578d4939b426d48b1188080ed831722e8460480",
       "bundle": "bundles/TomaszHoogendijk__palomar-proofs.tar.gz",
-      "bundle_bytes": 32515,
+      "bundle_bytes": 32660,
       "lean_files": 15,
-      "sha256": "c14980d22d10a195ef38cde2a3ff2843d3644647daf9f391fde49311d2c4b5cf",
+      "sha256": "a30f344ff28ded5ac04eee10c4b70822803072475b7fa355ed586103b752c759",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T06:40:49Z"
+      "updated_at_utc": "2026-12-22T18:34:32Z"
     },
     "DICTOR-Master/held-by-shape-lean": {
       "full_name": "DICTOR-Master/held-by-shape-lean",
@@ -27242,6 +27242,136 @@
       "sha256": "c0c00898e3f8b1c038d41a0b647d6a0bf1f1bbdf1978214caf0b0c0e4e9707ae",
       "status": "updated",
       "updated_at_utc": "2026-12-22T12:37:10Z"
+    },
+    "TWildberger/wowii-domination-pathcover-counterexamples": {
+      "full_name": "TWildberger/wowii-domination-pathcover-counterexamples",
+      "head_sha": "d275f16df66df51acc7638def0ad8c8cc8299e5c",
+      "bundle": "bundles/TWildberger__wowii-domination-pathcover-counterexamples.tar.gz",
+      "bundle_bytes": 18542,
+      "lean_files": 4,
+      "sha256": "5aff85809dc8aed6214bbffe944e87e867b49fe82230ba494bab16344198fddd",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T18:34:31Z"
+    },
+    "TWildberger/erdos-301-unit-fraction-free-density": {
+      "full_name": "TWildberger/erdos-301-unit-fraction-free-density",
+      "head_sha": "ea79499566bb4b07d49bdfa821e9a3eb1f29ea04",
+      "bundle": "bundles/TWildberger__erdos-301-unit-fraction-free-density.tar.gz",
+      "bundle_bytes": 22928,
+      "lean_files": 5,
+      "sha256": "0846441299a00467404686d0f4624ac08081f4e54feaef6e294a172a26414ae2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T18:34:31Z"
+    },
+    "Ranbaixin/palomar-tanglegram-obstructions": {
+      "full_name": "Ranbaixin/palomar-tanglegram-obstructions",
+      "head_sha": "ad476e7d410601e599ddca266b00c31feffbd3e9",
+      "bundle": "bundles/Ranbaixin__palomar-tanglegram-obstructions.tar.gz",
+      "bundle_bytes": 20558,
+      "lean_files": 2,
+      "sha256": "13ca29810260deb22f0703f683daf9078c36a5d8cd521f746dc9c16a7536fabc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T18:34:31Z"
+    },
+    "TWildberger/erdos-576-punctured-cube-turan": {
+      "full_name": "TWildberger/erdos-576-punctured-cube-turan",
+      "head_sha": "3f705e1ac0f69e422f97fe84e1b030685ff8f486",
+      "bundle": "bundles/TWildberger__erdos-576-punctured-cube-turan.tar.gz",
+      "bundle_bytes": 18746,
+      "lean_files": 4,
+      "sha256": "d92887cd8d2008257284a8bf73876aa73760dce5017e3453ced566ed1a2158d0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T18:34:31Z"
+    },
+    "Paulee314/oeis-a338483-lean": {
+      "full_name": "Paulee314/oeis-a338483-lean",
+      "head_sha": "fab10e2ccc66090cca5041018a91bcc3947897d1",
+      "bundle": "bundles/Paulee314__oeis-a338483-lean.tar.gz",
+      "bundle_bytes": 20788,
+      "lean_files": 6,
+      "sha256": "9244445c2f110054b7cae719fa82872e8ff662116df6a2a22d6a18d27a58452d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T18:34:31Z"
+    },
+    "barislabs/waring-repeated-blocks": {
+      "full_name": "barislabs/waring-repeated-blocks",
+      "head_sha": "295097a09b109aa9620d1e2e9e2428118028c57f",
+      "bundle": "bundles/barislabs__waring-repeated-blocks.tar.gz",
+      "bundle_bytes": 33002,
+      "lean_files": 2,
+      "sha256": "72c1f1aee0d2eb1e3513e30c1e09a620b2e8fb40fb82ed1cae46236d7094ea05",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T18:34:32Z"
+    },
+    "mathdiscoveries/arxiv-1701-04472-fixed-points-morphisms": {
+      "full_name": "mathdiscoveries/arxiv-1701-04472-fixed-points-morphisms",
+      "head_sha": "9bd17b97fd5822cd733d7be4461be8e4330254b7",
+      "bundle": "bundles/mathdiscoveries__arxiv-1701-04472-fixed-points-morphisms.tar.gz",
+      "bundle_bytes": 27517,
+      "lean_files": 7,
+      "sha256": "0d8d80dd3a1b39e21717aace39f20af79f65b565ce33adf4b09ed114189c7b2d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T18:34:32Z"
+    },
+    "haoruilee/jsp-000728-lean": {
+      "full_name": "haoruilee/jsp-000728-lean",
+      "head_sha": "7471ea824f98daccdee8e76c9bf592a5a82dd616",
+      "bundle": "bundles/haoruilee__jsp-000728-lean.tar.gz",
+      "bundle_bytes": 61023,
+      "lean_files": 7,
+      "sha256": "9fa3950836bcd408a8c36af73fa88376c920e19721cc4b79092dca6b3097e397",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T18:34:32Z"
+    },
+    "haoruilee/jsp-000819-lean": {
+      "full_name": "haoruilee/jsp-000819-lean",
+      "head_sha": "1736cb3dc225adacaa74bf300cf43414275dcaa9",
+      "bundle": "bundles/haoruilee__jsp-000819-lean.tar.gz",
+      "bundle_bytes": 45863,
+      "lean_files": 7,
+      "sha256": "913f76743d482633130d76c0dafef8fbfe59209794757f29ae206256e95e1ec5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T18:34:32Z"
+    },
+    "bocowgill/chess-strategy-graph": {
+      "full_name": "bocowgill/chess-strategy-graph",
+      "head_sha": "01615def6e2c8d49438ccd5eee8da54ab7037124",
+      "bundle": "bundles/bocowgill__chess-strategy-graph.tar.gz",
+      "bundle_bytes": 37597,
+      "lean_files": 24,
+      "sha256": "f12e9fadd3cc180b8487b407181ed99770f09db4e28f3b063aa803fe0242cf04",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T18:34:32Z"
+    },
+    "haoruilee/jsp-000954-lean": {
+      "full_name": "haoruilee/jsp-000954-lean",
+      "head_sha": "e06f68f4b4afc9a40ea542d6a3f54796de1a9e6d",
+      "bundle": "bundles/haoruilee__jsp-000954-lean.tar.gz",
+      "bundle_bytes": 69315,
+      "lean_files": 6,
+      "sha256": "d9d881a8d909dbf511a73d60184e4ba7f31873d70558f43cdced828b035aa91e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T18:34:32Z"
+    },
+    "ahmedmalaa/causal-influence-functions-lean": {
+      "full_name": "ahmedmalaa/causal-influence-functions-lean",
+      "head_sha": "43248975857d869c1a49d174b3e2627ddec945c8",
+      "bundle": "bundles/ahmedmalaa__causal-influence-functions-lean.tar.gz",
+      "bundle_bytes": 43488,
+      "lean_files": 11,
+      "sha256": "6cc61b49d0a92ca8892046e2f068d8a44b36a0bf6141a2e25ce2017958e102f2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T18:34:32Z"
+    },
+    "patators-commits/nikiforov-blowup-one-third": {
+      "full_name": "patators-commits/nikiforov-blowup-one-third",
+      "head_sha": "892f05f539177a59db555ad98d79ac69ee96e167",
+      "bundle": "bundles/patators-commits__nikiforov-blowup-one-third.tar.gz",
+      "bundle_bytes": 75707,
+      "lean_files": 9,
+      "sha256": "7783456a671100fbf3998ffae3eb5b9d92e9b74295638ec1df2a9d7226c02943",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T18:34:32Z"
     }
   }
 }
