@@ -2,10 +2,10 @@
 
 Full Lean 4 source archive (`.lean` files + `lean-toolchain` / `lakefile.*` / `formalization.yaml`) for the repositories indexed by **[MIT CBA GigaLean](https://github.com/ricfulop/mit-cba-gigalean)**.
 
-- **Updated UTC:** `2026-12-22T07:00:55Z`
+- **Updated UTC:** `2026-12-22T07:12:00Z`
 - **Mirrored Lean 4 Archives:** `2674` active bundles across `2682` Lean 4 repositories
-- **Indexed `.lean` Files:** `6,835,982`
-- **Total Compressed LFS Bundle Size:** `29548.17 MiB` (`28.86 GiB`)
+- **Indexed `.lean` Files:** `6,848,051`
+- **Total Compressed LFS Bundle Size:** `29661.48 MiB` (`28.97 GiB`)
 - **CBA Forgejo Pull-Mirror:** `https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus`
 
 ## Quick Usage
@@ -36,7 +36,7 @@ git clone https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus.git
 | `AxiomMath/CFSG` | 228,491 | 466.60 MiB | `a41915e0` | `bundles/AxiomMath__CFSG.tar.gz` |
 | `pj-mathematician/square-packing-proofs` | 205,675 | 694.15 MiB | `8243d23b` | `bundles/pj-mathematician__square-packing-proofs.tar.gz` |
 | `CocoSgt/riemann-hypothesis-lean` | 174,793 | 224.24 MiB | `7cbf7a0c` | `bundles/CocoSgt__riemann-hypothesis-lean.tar.gz` |
-| `lefttosolve2/open-math-agents` | 165,087 | 1181.74 MiB | `49e48cdb` | `bundles/lefttosolve2__open-math-agents.tar.gz` |
+| `lefttosolve2/open-math-agents` | 171,870 | 1287.83 MiB | `3d0a19af` | `bundles/lefttosolve2__open-math-agents.tar.gz` |
 | `math-yiluo/Langlands-lib` | 116,784 | 212.97 MiB | `40aef41c` | `bundles/math-yiluo__Langlands-lib.tar.gz` |
 | `LeanPool/lean-pool` | 112,178 | 507.27 MiB | `37c95bb1` | `bundles/LeanPool__lean-pool.tar.gz` |
 | `VladimirReshetnikov/ProveIt` | 108,508 | 110.65 MiB | `94c980c0` | `bundles/VladimirReshetnikov__ProveIt.tar.gz` |
@@ -53,9 +53,9 @@ git clone https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus.git
 | `michael-haufschild-gib/hgt` | 74,398 | 185.41 MiB | `1bfed6b6` | `bundles/michael-haufschild-gib__hgt.tar.gz` |
 | `latticedefect/rh-lean` | 73,584 | 134.51 MiB | `7b1a9e7c` | `bundles/latticedefect__rh-lean.tar.gz` |
 | `math-proof/lemma` | 72,292 | 44.46 MiB | `f41d9976` | `bundles/math-proof__lemma.tar.gz` |
+| `facebookresearch/atlas-lean` | 65,506 | 141.50 MiB | `e3648d35` | `bundles/facebookresearch__atlas-lean.tar.gz` |
 | `lankp/Formalization-Project` | 64,756 | 199.84 MiB | `bdf9c7e2` | `bundles/lankp__Formalization-Project.tar.gz` |
 | `AxiomMath/Stacks` | 64,216 | 198.69 MiB | `d759079e` | `bundles/AxiomMath__Stacks.tar.gz` |
-| `facebookresearch/atlas-lean` | 62,993 | 135.00 MiB | `5c927746` | `bundles/facebookresearch__atlas-lean.tar.gz` |
 | `anthropics/fermats-last-theorem` | 60,478 | 186.21 MiB | `6e837e75` | `bundles/anthropics__fermats-last-theorem.tar.gz` |
 | `Layr-Labs/evm.fast` | 59,691 | 132.50 MiB | `4cd98a15` | `bundles/Layr-Labs__evm.fast.tar.gz` |
 | `nickgou-nuke/info-geometry-lean` | 58,522 | 72.72 MiB | `73513a3e` | `bundles/nickgou-nuke__info-geometry-lean.tar.gz` |
@@ -117,6 +117,7 @@ git clone https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus.git
 | `FlareZ123/sniper` | 15,015 | 23.05 MiB | `45f5eec7` | `bundles/FlareZ123__sniper.tar.gz` |
 | `kirill-kondrashov/mlc` | 14,962 | 4.00 MiB | `4b4ea67c` | `bundles/kirill-kondrashov__mlc.tar.gz` |
 | `tomato414941/truth-mines` | 14,464 | 93.19 MiB | `ba3174f5` | `bundles/tomato414941__truth-mines.tar.gz` |
+| `litlfred/qou` | 14,365 | 26.76 MiB | `9676a201` | `bundles/litlfred__qou.tar.gz` |
 | `vltanh/phylogenetics-open-questions` | 14,039 | 15.99 MiB | `a657f5fb` | `bundles/vltanh__phylogenetics-open-questions.tar.gz` |
 | `platypii/integer-mult-bounds-lean` | 13,585 | 25.83 MiB | `47580a68` | `bundles/platypii__integer-mult-bounds-lean.tar.gz` |
 | `iroha1203/AlgebraicArchitectureTheoryV2` | 13,500 | 16.42 MiB | `b1faa775` | `bundles/iroha1203__AlgebraicArchitectureTheoryV2.tar.gz` |
@@ -135,7 +136,6 @@ git clone https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus.git
 | `vive-code-lang/vive` | 11,805 | 13.94 MiB | `3683a48a` | `bundles/vive-code-lang__vive.tar.gz` |
 | `SlopDotCash/proximityprize` | 11,792 | 31.29 MiB | `03053e18` | `bundles/SlopDotCash__proximityprize.tar.gz` |
 | `TUMcps/CORALean` | 11,615 | 7.49 MiB | `49d57582` | `bundles/TUMcps__CORALean.tar.gz` |
-| `litlfred/qou` | 11,592 | 26.03 MiB | `d50adb01` | `bundles/litlfred__qou.tar.gz` |
 | `agenticsnz/unsorry` | 11,315 | 0.78 MiB | `943b5158` | `bundles/agenticsnz__unsorry.tar.gz` |
 | `aimir/symmetric-subgroup-asymptotics` | 11,285 | 17.39 MiB | `46c43616` | `bundles/aimir__symmetric-subgroup-asymptotics.tar.gz` |
 | `FractalDevTeam/Principia-Fractalis` | 11,206 | 35.28 MiB | `6a3ed518` | `bundles/FractalDevTeam__Principia-Fractalis.tar.gz` |

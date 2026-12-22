@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-22T07:00:55Z",
+  "updated_at_utc": "2026-12-22T07:12:00Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -2657,13 +2657,13 @@
     },
     "lefttosolve2/open-math-agents": {
       "full_name": "lefttosolve2/open-math-agents",
-      "head_sha": "49e48cdb7e97ae5af8aac6f05a0de329aec8ae28",
+      "head_sha": "3d0a19af7eb8f3457612a1dda274b0c18d0555ec",
       "bundle": "bundles/lefttosolve2__open-math-agents.tar.gz",
-      "bundle_bytes": 1239148016,
-      "lean_files": 165087,
-      "sha256": "a92b0e0245fa4a756d5e14c295ed48d9372a10cb0a54b0e1c4763ee6987acbff",
+      "bundle_bytes": 1350384036,
+      "lean_files": 171870,
+      "sha256": "3561767929b5d00e30f1a757117f1435a7fc24897cbf99dbea94368a5ade2f51",
       "status": "updated",
-      "updated_at_utc": "2026-12-20T06:52:25Z"
+      "updated_at_utc": "2026-12-22T07:06:00Z"
     },
     "AxiomMath/CFSG": {
       "full_name": "AxiomMath/CFSG",
@@ -4977,13 +4977,13 @@
     },
     "facebookresearch/atlas-lean": {
       "full_name": "facebookresearch/atlas-lean",
-      "head_sha": "5c9277465d97a360f70733c75b6c137c970388b6",
+      "head_sha": "e3648d35d4c993659114d5283ebf8d0992403219",
       "bundle": "bundles/facebookresearch__atlas-lean.tar.gz",
-      "bundle_bytes": 141560105,
-      "lean_files": 62993,
-      "sha256": "7c961f643e16c49170a1a98486f8ce942fa27d49eb9c4c1f10e57f6a85d0b98f",
+      "bundle_bytes": 148377401,
+      "lean_files": 65506,
+      "sha256": "131c771dde7c6df7c6db63d3db7c6ed37305a1b4b86474c03b863e1092c26001",
       "status": "updated",
-      "updated_at_utc": "2026-12-20T06:53:34Z"
+      "updated_at_utc": "2026-12-22T07:02:21Z"
     },
     "T-Brick/lean2wasm": {
       "full_name": "T-Brick/lean2wasm",
@@ -19295,13 +19295,13 @@
     },
     "litlfred/qou": {
       "full_name": "litlfred/qou",
-      "head_sha": "d50adb012f74f6d80af26229fd872cd02e48933e",
+      "head_sha": "9676a20141aec569a9599a3d234b4431b0846ed2",
       "bundle": "bundles/litlfred__qou.tar.gz",
-      "bundle_bytes": 27296390,
-      "lean_files": 11592,
-      "sha256": "a387855f27058a4331d8213d021c32828ab0c1efdabf1fbc351f33257021b2f8",
+      "bundle_bytes": 28059676,
+      "lean_files": 14365,
+      "sha256": "f8a5f82bc01eb094d75946965c23166bed2d5795ae5034477c00c1949ca291d0",
       "status": "updated",
-      "updated_at_utc": "2026-12-20T06:56:38Z"
+      "updated_at_utc": "2026-12-22T07:03:17Z"
     },
     "predictable-machines/lean4-tree-sitter": {
       "full_name": "predictable-machines/lean4-tree-sitter",
