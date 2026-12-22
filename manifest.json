@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-22T18:34:43Z",
+  "updated_at_utc": "2026-12-22T18:34:48Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -15125,13 +15125,13 @@
     },
     "T-Brick/c0deine": {
       "full_name": "T-Brick/c0deine",
-      "head_sha": "808fa30e651bc034e20072d143515ba610e2a870",
+      "head_sha": "a18119435e59ce30aadeb3c5776e491dc141dbe5",
       "bundle": "bundles/T-Brick__c0deine.tar.gz",
-      "bundle_bytes": 138232,
+      "bundle_bytes": 138554,
       "lean_files": 79,
-      "sha256": "d7641ddf378257eaed3b31c3c4c20391f7df1a5e0a98e2789cce9c2912bd7132",
+      "sha256": "be522ee7f8c85a84b5efde5a53396191a5226c2c158a61a7247a62bb0c4b0ab2",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T06:40:54Z"
+      "updated_at_utc": "2026-12-22T18:34:37Z"
     },
     "VanGogh7777/c202-lean": {
       "full_name": "VanGogh7777/c202-lean",
@@ -16445,13 +16445,13 @@
     },
     "physlib-community/PhyslibFrontier_mirror": {
       "full_name": "physlib-community/PhyslibFrontier_mirror",
-      "head_sha": "74e09eed05d16fbb9f730e169762219c46ca20e0",
+      "head_sha": "f1e781dbf1c592bc494bd8b2a1a3350ef4935dd0",
       "bundle": "bundles/physlib-community__PhyslibFrontier_mirror.tar.gz",
-      "bundle_bytes": 171172,
-      "lean_files": 96,
-      "sha256": "d322155da4a22cb523cf2d6bbda02e3aa99a32d3f69734a77da2449f2e390169",
+      "bundle_bytes": 186142,
+      "lean_files": 103,
+      "sha256": "75b335218972b62b36752b23db2d179306ca5ad6ea1e2bb364f5baf1322d4d0f",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T12:36:30Z"
+      "updated_at_utc": "2026-12-22T18:34:36Z"
     },
     "8xp4jtb47i5h/cube-dismantling-lean": {
       "full_name": "8xp4jtb47i5h/cube-dismantling-lean",
@@ -19165,13 +19165,13 @@
     },
     "DatabaseTheory/DBLib": {
       "full_name": "DatabaseTheory/DBLib",
-      "head_sha": "68e1c94ad348435b53f79ed14817f40337c6c2ef",
+      "head_sha": "944a079cafb3534662124332d3c59a7f93fa7e21",
       "bundle": "bundles/DatabaseTheory__DBLib.tar.gz",
-      "bundle_bytes": 152364,
-      "lean_files": 60,
-      "sha256": "f7e4f9879aadd71cc2bdef015803949835cd758c435ea13a77d31d653409ea55",
+      "bundle_bytes": 200583,
+      "lean_files": 81,
+      "sha256": "c75738c3f050586bd165b5545f477c803d5efb1112da572529e53161c8fa4e6a",
       "status": "updated",
-      "updated_at_utc": "2026-12-18T00:43:27Z"
+      "updated_at_utc": "2026-12-22T18:34:37Z"
     },
     "david44hello/paper_non-periods": {
       "full_name": "david44hello/paper_non-periods",
@@ -21435,13 +21435,13 @@
     },
     "yxchen-leo/permutation-non-d-finiteness": {
       "full_name": "yxchen-leo/permutation-non-d-finiteness",
-      "head_sha": "5c4ce503174684a1e0e746f480b6292f18fe021a",
+      "head_sha": "55a7aa9630a631befa192bdf7ffcb1ddd04c0d91",
       "bundle": "bundles/yxchen-leo__permutation-non-d-finiteness.tar.gz",
-      "bundle_bytes": 111850,
+      "bundle_bytes": 111938,
       "lean_files": 14,
-      "sha256": "d523e2544485ed97fc24ac1ff51ee51cfd8738e6bd79734e00b3aa81b8402a1d",
+      "sha256": "10c7f5b614aab468445ab7d852b24b5d5ccd25e6f6b7013aa4b701eda4ccf24f",
       "status": "updated",
-      "updated_at_utc": "2026-12-21T00:53:03Z"
+      "updated_at_utc": "2026-12-22T18:34:36Z"
     },
     "math-optimization-problems/c57a-bloch-constant": {
       "full_name": "math-optimization-problems/c57a-bloch-constant",
@@ -21455,13 +21455,13 @@
     },
     "yxchen-leo/polynomial-lobe-triangles": {
       "full_name": "yxchen-leo/polynomial-lobe-triangles",
-      "head_sha": "dbba9ca0a5221cadfc09fb9ad90fbd3f95c8f0fc",
+      "head_sha": "5161c11ffeab5d3c4a2f5ffc900a286dc434ccbb",
       "bundle": "bundles/yxchen-leo__polynomial-lobe-triangles.tar.gz",
-      "bundle_bytes": 215418,
-      "lean_files": 33,
-      "sha256": "31399828f68733f51d3c734bf2f9f2529ebd7049568e7052fcd4979421be6efe",
+      "bundle_bytes": 273136,
+      "lean_files": 79,
+      "sha256": "1f82ac80570399e77defe91edb0fd117e6ad0382c9b8923e8492107f91d4f7e3",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T06:40:54Z"
+      "updated_at_utc": "2026-12-22T18:34:37Z"
     },
     "yxchen-leo/planar-cosine-sums": {
       "full_name": "yxchen-leo/planar-cosine-sums",
@@ -23915,13 +23915,13 @@
     },
     "DICTOR-Master/goldberg-revisited-part3-lean": {
       "full_name": "DICTOR-Master/goldberg-revisited-part3-lean",
-      "head_sha": "bc1e0d8792bcc386dee36fe32cda02f8449a6dd4",
+      "head_sha": "eb2ab196394d7ecc62220f0b441d465d5b536003",
       "bundle": "bundles/DICTOR-Master__goldberg-revisited-part3-lean.tar.gz",
-      "bundle_bytes": 425410,
-      "lean_files": 174,
-      "sha256": "498e2c197f09c9f666dbf12d7b03c5a5f342f7a89631ed2cb08c3ba3b76c5271",
+      "bundle_bytes": 461947,
+      "lean_files": 184,
+      "sha256": "82948926b60bb2872eb59cfea8396056c6df2483d1af925954b80eb7d3627f7b",
       "status": "updated",
-      "updated_at_utc": "2026-12-20T06:38:18Z"
+      "updated_at_utc": "2026-12-22T18:34:37Z"
     },
     "gdroguski/gundersen-8": {
       "full_name": "gdroguski/gundersen-8",
@@ -27562,6 +27562,96 @@
       "sha256": "0946681b5b724d479e58dcd7703c1f55badd36811c3ff761e56f239180066838",
       "status": "updated",
       "updated_at_utc": "2026-12-22T18:34:36Z"
+    },
+    "bamiaux/dyadic-rank-one": {
+      "full_name": "bamiaux/dyadic-rank-one",
+      "head_sha": "1e2f7fcaca930a34630265df18b40111e1483bff",
+      "bundle": "bundles/bamiaux__dyadic-rank-one.tar.gz",
+      "bundle_bytes": 443990,
+      "lean_files": 124,
+      "sha256": "1ae307f28682b432f5198e653a4ae68f740e45c58c2c41b3c3c63a84e58d3365",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T18:34:36Z"
+    },
+    "Ranbaixin/three-weight-code-involutions": {
+      "full_name": "Ranbaixin/three-weight-code-involutions",
+      "head_sha": "c102e83f878b7a089f76de3836aa9b2e804d4544",
+      "bundle": "bundles/Ranbaixin__three-weight-code-involutions.tar.gz",
+      "bundle_bytes": 9412,
+      "lean_files": 7,
+      "sha256": "a51d8a88325aa60210b6a1876c87737c1844e1026e2acf37869cacbb57919780",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T18:34:36Z"
+    },
+    "jjtripodo-lgtm/cost-of-forgetting-lean": {
+      "full_name": "jjtripodo-lgtm/cost-of-forgetting-lean",
+      "head_sha": "f14c6aec75abcbd5394ac59dfb2afec25d357e50",
+      "bundle": "bundles/jjtripodo-lgtm__cost-of-forgetting-lean.tar.gz",
+      "bundle_bytes": 233079,
+      "lean_files": 190,
+      "sha256": "bc94c1e29d447f03efaeacab42cc92ee941d112ea6126b84a0f82e824817f780",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T18:34:36Z"
+    },
+    "vltanh/lean4-shannon1948": {
+      "full_name": "vltanh/lean4-shannon1948",
+      "head_sha": "a6cf548ed232f488d0420109eb399043f80890fe",
+      "bundle": "bundles/vltanh__lean4-shannon1948.tar.gz",
+      "bundle_bytes": 487059,
+      "lean_files": 58,
+      "sha256": "3fa1421972619f82e866a62b34c55bd3ec2e11dd7dfd4129d8cf8e318b6a2cfa",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T18:34:36Z"
+    },
+    "muhuuh/erdos-122-lean": {
+      "full_name": "muhuuh/erdos-122-lean",
+      "head_sha": "d430f6dfb40aedd67442c6445c6b30bf16000dbe",
+      "bundle": "bundles/muhuuh__erdos-122-lean.tar.gz",
+      "bundle_bytes": 110754,
+      "lean_files": 2,
+      "sha256": "c45378527c12c80bc2ccd4d7a7968af1967eebe15502bf120a527183e6a5ef21",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T18:34:36Z"
+    },
+    "xiaruizhan/Bellissard": {
+      "full_name": "xiaruizhan/Bellissard",
+      "head_sha": "99b3474c07de674e11f7e9e86e0ad244d4847700",
+      "bundle": "bundles/xiaruizhan__Bellissard.tar.gz",
+      "bundle_bytes": 630996,
+      "lean_files": 364,
+      "sha256": "b8c89fa8245a96e30d30b0b67f3d60598c443cc51d6b0017cc564628ef967fe7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T18:34:36Z"
+    },
+    "Sinity/consecutive-squares": {
+      "full_name": "Sinity/consecutive-squares",
+      "head_sha": "1de63d9c4426cc4c122a5841cca820b12ae3049b",
+      "bundle": "bundles/Sinity__consecutive-squares.tar.gz",
+      "bundle_bytes": 129467,
+      "lean_files": 2,
+      "sha256": "1a36b8c061e419751dc5460975cb95e8ff4bc61c74c4ac0c315df4a7d218323f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T18:34:36Z"
+    },
+    "vltanh/lean4-myers-diff": {
+      "full_name": "vltanh/lean4-myers-diff",
+      "head_sha": "d465c08fd30a7acdc49779507f73d326f89db856",
+      "bundle": "bundles/vltanh__lean4-myers-diff.tar.gz",
+      "bundle_bytes": 43783,
+      "lean_files": 20,
+      "sha256": "d46f1a13d266d3538d44ebbb8b63b9c82bdf5e35e9b388c0a5f0548f126a405f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T18:34:37Z"
+    },
+    "vltanh/lean4-shellsort": {
+      "full_name": "vltanh/lean4-shellsort",
+      "head_sha": "abecf1402ce483e3f8f8fd8ba583d7b0c8455ac1",
+      "bundle": "bundles/vltanh__lean4-shellsort.tar.gz",
+      "bundle_bytes": 49449,
+      "lean_files": 29,
+      "sha256": "676b7ef76bcba1d1e1d72ed733f77bd2973a8ad526c2207eb321fd7a0a8f1a12",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T18:34:37Z"
     }
   }
 }
