@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-22T00:45:07Z",
+  "updated_at_utc": "2026-12-22T06:40:49Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -25005,23 +25005,23 @@
     },
     "josh150/matched-ants": {
       "full_name": "josh150/matched-ants",
-      "head_sha": "9be000947b66a873a4fb933246c5699a7b1dde59",
+      "head_sha": "aba857c6a0163720580be8b16d8c4701414830a3",
       "bundle": "bundles/josh150__matched-ants.tar.gz",
-      "bundle_bytes": 32108,
+      "bundle_bytes": 32183,
       "lean_files": 11,
-      "sha256": "873789761818dd201f050788b8f99a8bb15f77405bd1a33cb9c12855c0c59435",
+      "sha256": "03c73bbb5c97092d3434c4d6c249203619147d19bb00d48f6edaeab7d3663d9d",
       "status": "updated",
-      "updated_at_utc": "2026-12-21T00:52:59Z"
+      "updated_at_utc": "2026-12-22T06:40:49Z"
     },
     "josh150/optimal-ranking-spans": {
       "full_name": "josh150/optimal-ranking-spans",
-      "head_sha": "7d41ef588d534b1783e735cc3d1b5e6b83fbfd84",
+      "head_sha": "235d4fa2b81540ce9a0d59f8d5d604b9b452ecc7",
       "bundle": "bundles/josh150__optimal-ranking-spans.tar.gz",
-      "bundle_bytes": 23663,
+      "bundle_bytes": 23742,
       "lean_files": 2,
-      "sha256": "117663da463fda83d39529f9f4229f72f4262fbe786d696663f5d3a1305c0fd9",
+      "sha256": "cba0b44cb506c2f783a29a3d63c3a076008dc52a722f0299f62f41aef6173741",
       "status": "updated",
-      "updated_at_utc": "2026-12-21T00:52:59Z"
+      "updated_at_utc": "2026-12-22T06:40:49Z"
     },
     "josh150/rrrll-logarithmic-growth": {
       "full_name": "josh150/rrrll-logarithmic-growth",
@@ -25615,13 +25615,13 @@
     },
     "pml777/collatz-cycle-bound-lean": {
       "full_name": "pml777/collatz-cycle-bound-lean",
-      "head_sha": "3f25790c2cb45b3026e1ce48d1c0e52a67bc0af2",
+      "head_sha": "327bb986e50c23093e6290c8907c046fdc0040df",
       "bundle": "bundles/pml777__collatz-cycle-bound-lean.tar.gz",
-      "bundle_bytes": 10014,
+      "bundle_bytes": 10024,
       "lean_files": 4,
-      "sha256": "5ac5965e73dae42c7421a3ad51d6f652b20eef2c583ccebfda327157ad4758fc",
+      "sha256": "b93424486c5a2149cb6e204b6ac2018a2a735bbedcba17e144d430109138ba3f",
       "status": "updated",
-      "updated_at_utc": "2026-12-21T12:37:44Z"
+      "updated_at_utc": "2026-12-22T06:40:48Z"
     },
     "Ranbaixin/palomar-deleted-repunits": {
       "full_name": "Ranbaixin/palomar-deleted-repunits",
@@ -26135,13 +26135,13 @@
     },
     "TomaszHoogendijk/palomar-proofs": {
       "full_name": "TomaszHoogendijk/palomar-proofs",
-      "head_sha": "10b5208870de04d32353df4ab4ce48092032ec9b",
+      "head_sha": "9a03b41bb83c99d557f743d43a90f4c2eafb2bc0",
       "bundle": "bundles/TomaszHoogendijk__palomar-proofs.tar.gz",
-      "bundle_bytes": 31091,
+      "bundle_bytes": 32515,
       "lean_files": 15,
-      "sha256": "8091019280144ce042fe96dd6e83658a9a422ad337ee05911ca020f78e8ee108",
+      "sha256": "c14980d22d10a195ef38cde2a3ff2843d3644647daf9f391fde49311d2c4b5cf",
       "status": "updated",
-      "updated_at_utc": "2026-12-21T18:34:15Z"
+      "updated_at_utc": "2026-12-22T06:40:49Z"
     },
     "DICTOR-Master/held-by-shape-lean": {
       "full_name": "DICTOR-Master/held-by-shape-lean",
@@ -26332,6 +26332,116 @@
       "sha256": "1c5af2f38e2bfd5a9abb4890ef2b8fef1d3e2ff728ff89774db16bcc3844e372",
       "status": "updated",
       "updated_at_utc": "2026-12-21T18:34:32Z"
+    },
+    "Ranbaixin/base-three-cofactors": {
+      "full_name": "Ranbaixin/base-three-cofactors",
+      "head_sha": "cec26e65b951ad8ac14eabdedc84bd8995593340",
+      "bundle": "bundles/Ranbaixin__base-three-cofactors.tar.gz",
+      "bundle_bytes": 10347,
+      "lean_files": 2,
+      "sha256": "14f842dd4948f207a988d3390b947f0d4588fd628f8636fafba2392c148d538b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T06:40:48Z"
+    },
+    "theslyprofessor/palomar-c-51a-v2": {
+      "full_name": "theslyprofessor/palomar-c-51a-v2",
+      "head_sha": "55f8008daad35873c2dd64a4e7053376b30efc56",
+      "bundle": "bundles/theslyprofessor__palomar-c-51a-v2.tar.gz",
+      "bundle_bytes": 32068,
+      "lean_files": 2,
+      "sha256": "29cab77a5279e37c8f22a7e9f871924e7434cfa2d826717a2da6774687f3acab",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T06:40:48Z"
+    },
+    "Ranbaixin/pascal-weight-cutoffs": {
+      "full_name": "Ranbaixin/pascal-weight-cutoffs",
+      "head_sha": "f2c1b52e35ce083f120e1373ff4d7eaea2f685d6",
+      "bundle": "bundles/Ranbaixin__pascal-weight-cutoffs.tar.gz",
+      "bundle_bytes": 18278,
+      "lean_files": 2,
+      "sha256": "9142202dcd286e9d7e803d5f16c86a5cc6db7fb8cd47d46112de5c1f6df13111",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T06:40:48Z"
+    },
+    "AlexxRussell/erdos-436-parts-ii-palomar": {
+      "full_name": "AlexxRussell/erdos-436-parts-ii-palomar",
+      "head_sha": "390af4092413f2f48b383e03a6c1e70369fdd96b",
+      "bundle": "bundles/AlexxRussell__erdos-436-parts-ii-palomar.tar.gz",
+      "bundle_bytes": 27372,
+      "lean_files": 3,
+      "sha256": "0721cbce1ae016ccd1e5215d655255ecd82d41ac06ce0b2f64fb69d87a492884",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T06:40:49Z"
+    },
+    "skyho0526/skew-quaternary-conference-matrix-98": {
+      "full_name": "skyho0526/skew-quaternary-conference-matrix-98",
+      "head_sha": "6cb470acea70cb207f0e53fb702da3966ebbeec9",
+      "bundle": "bundles/skyho0526__skew-quaternary-conference-matrix-98.tar.gz",
+      "bundle_bytes": 21626,
+      "lean_files": 26,
+      "sha256": "7500068cd1beab4ac8048588a83997152258e89e81d46f32bf8031ef883f6483",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T06:40:49Z"
+    },
+    "skyho0526/skew-orthogonal-design-od196": {
+      "full_name": "skyho0526/skew-orthogonal-design-od196",
+      "head_sha": "a160f990c9dad193ec5d87a39bd80a57d3b506e0",
+      "bundle": "bundles/skyho0526__skew-orthogonal-design-od196.tar.gz",
+      "bundle_bytes": 19214,
+      "lean_files": 28,
+      "sha256": "bba7e8526837b6557f4299db8cc18895403b1aef5cf3e98619d066082ea36f34",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T06:40:49Z"
+    },
+    "Verified-Superintelligence/odd-sunflowers-lean": {
+      "full_name": "Verified-Superintelligence/odd-sunflowers-lean",
+      "head_sha": "48e090b33232df74411706067c06634efcefc12d",
+      "bundle": "bundles/Verified-Superintelligence__odd-sunflowers-lean.tar.gz",
+      "bundle_bytes": 21921,
+      "lean_files": 8,
+      "sha256": "5af152b854e6117c36236389aa1cdd8d54e4f4adad3fd851e77447616c63fff3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T06:40:49Z"
+    },
+    "tunaovul/erdos552-parsons-palomar": {
+      "full_name": "tunaovul/erdos552-parsons-palomar",
+      "head_sha": "076eaa80236eddd90cf1a8580b47e85489ea97a8",
+      "bundle": "bundles/tunaovul__erdos552-parsons-palomar.tar.gz",
+      "bundle_bytes": 20588,
+      "lean_files": 6,
+      "sha256": "ba959e503f4b24f5dc6d8b7640043dd2ba92b050ab2a2c3756f98a1e7dde2cd0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T06:40:49Z"
+    },
+    "skyho0526/square-colouring-minor-free-refutation": {
+      "full_name": "skyho0526/square-colouring-minor-free-refutation",
+      "head_sha": "47d1bbca9569e258c10d8b7feec554abd59cf518",
+      "bundle": "bundles/skyho0526__square-colouring-minor-free-refutation.tar.gz",
+      "bundle_bytes": 26486,
+      "lean_files": 31,
+      "sha256": "763988803edf4a450e419862895740a9d8357ac81822685ae210c9c7f48f1fd8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T06:40:49Z"
+    },
+    "skyho0526/cycle-double-cover-three-families-disproof": {
+      "full_name": "skyho0526/cycle-double-cover-three-families-disproof",
+      "head_sha": "9b6dc3b9ab4b3987bae70265c1f3707e6b65e606",
+      "bundle": "bundles/skyho0526__cycle-double-cover-three-families-disproof.tar.gz",
+      "bundle_bytes": 32151,
+      "lean_files": 28,
+      "sha256": "f9d2c615e60133566c65e9ef12959574622b8efb63fdf60a242c5109927316d4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T06:40:49Z"
+    },
+    "tunaovul/erdos1052-unitary-perfect-v2-palomar": {
+      "full_name": "tunaovul/erdos1052-unitary-perfect-v2-palomar",
+      "head_sha": "beca4a73426f0a8696bf69e942449e544badcf05",
+      "bundle": "bundles/tunaovul__erdos1052-unitary-perfect-v2-palomar.tar.gz",
+      "bundle_bytes": 20700,
+      "lean_files": 7,
+      "sha256": "f619dda51b1a273c66044296a4e42f470842d1bb63fccc5449901c1d04bbdbbe",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T06:40:49Z"
     }
   }
 }
