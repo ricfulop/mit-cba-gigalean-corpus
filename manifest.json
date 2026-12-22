@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-22T12:36:32Z",
+  "updated_at_utc": "2026-12-22T12:36:39Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -5657,13 +5657,13 @@
     },
     "ANR-FALSE/PadicModForms": {
       "full_name": "ANR-FALSE/PadicModForms",
-      "head_sha": "0e7837fda416f52913166337d7e51fc0d0ffb3ba",
+      "head_sha": "c40f436044c6a4ee4fd54be7145f2dfe7394c817",
       "bundle": "bundles/ANR-FALSE__PadicModForms.tar.gz",
-      "bundle_bytes": 100651,
-      "lean_files": 64,
-      "sha256": "29890f373f81cdbfde1f16e6854af0d4c32bc6feebd62f5dd8f0c99695a89725",
+      "bundle_bytes": 100294,
+      "lean_files": 63,
+      "sha256": "6b7577518cbc04af434d7d593ea1f359e1b5bd996945b47b9fb3793ae07241a2",
       "status": "updated",
-      "updated_at_utc": "2026-12-09T18:36:51Z"
+      "updated_at_utc": "2026-12-22T12:36:29Z"
     },
     "mathlib-initiative/literature-links": {
       "full_name": "mathlib-initiative/literature-links",
@@ -12575,13 +12575,13 @@
     },
     "0thernes/erdos-142-ten-frontiers": {
       "full_name": "0thernes/erdos-142-ten-frontiers",
-      "head_sha": "59dbedc69dd19fdc63d3a9e36c7c3d59bd1e1cb5",
+      "head_sha": "cd6e06f2d6a15bbae6663cf277593d45576e866c",
       "bundle": "bundles/0thernes__erdos-142-ten-frontiers.tar.gz",
-      "bundle_bytes": 123619,
+      "bundle_bytes": 123970,
       "lean_files": 31,
-      "sha256": "dac1c2ad2d7b3a9702b10e6a64459aeb4aa35bc9ffb581fa3d4fb9bdfeba4bcf",
+      "sha256": "9e11e16e79d77853828b140a99fcec876f7943a916e0be02a8d0c75824832f9d",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T06:40:53Z"
+      "updated_at_utc": "2026-12-22T12:36:29Z"
     },
     "gdahia/HypergraphRemovalLemma": {
       "full_name": "gdahia/HypergraphRemovalLemma",
@@ -19605,13 +19605,13 @@
     },
     "methuku-git-hub/locally-ramsey-lean": {
       "full_name": "methuku-git-hub/locally-ramsey-lean",
-      "head_sha": "84d821b6d8a5696d48cc539eed88e98aeadf78ce",
+      "head_sha": "7ff4567d1522d74fc61637dcd0607b7f026bc5a1",
       "bundle": "bundles/methuku-git-hub__locally-ramsey-lean.tar.gz",
-      "bundle_bytes": 350935,
+      "bundle_bytes": 350997,
       "lean_files": 171,
-      "sha256": "bded7c45922d232825e27fa2bbd3b09af87bd060473b89d084df5fbb3f0c35fb",
+      "sha256": "64c76d6dc04b7663128d06b2fc4f880c9ce27a4f06872009e78507e923f2e54c",
       "status": "updated",
-      "updated_at_utc": "2026-12-21T06:46:56Z"
+      "updated_at_utc": "2026-12-22T12:36:29Z"
     },
     "lflowers01/oeis-a161800": {
       "full_name": "lflowers01/oeis-a161800",
@@ -20125,13 +20125,13 @@
     },
     "DICTOR-Master/dicto-heptahedra-networks-lean": {
       "full_name": "DICTOR-Master/dicto-heptahedra-networks-lean",
-      "head_sha": "bf421376f3462f3bbdf778a7ce443baed0c285a9",
+      "head_sha": "2b3d3d42f0a06ae20cd162dc55c7c4f6d50b5f36",
       "bundle": "bundles/DICTOR-Master__dicto-heptahedra-networks-lean.tar.gz",
-      "bundle_bytes": 105974,
+      "bundle_bytes": 106044,
       "lean_files": 24,
-      "sha256": "69c8fa3de61ca86e82e818902e62e3cd3df7cb1f3af8ca638ac2388426e38e01",
+      "sha256": "01ecc748a519aa5bb9b9054b67cc07f6fd86a4ba51cdc3a18c9419f8a1147887",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T06:40:52Z"
+      "updated_at_utc": "2026-12-22T12:36:28Z"
     },
     "atp89/williamson-bazavov-order-transfer": {
       "full_name": "atp89/williamson-bazavov-order-transfer",
@@ -23835,13 +23835,13 @@
     },
     "methuku-git-hub/loose-triangle-ramsey-lean": {
       "full_name": "methuku-git-hub/loose-triangle-ramsey-lean",
-      "head_sha": "f96ab4768a7b6b1a0bafa53715ac7fefefa24fbb",
+      "head_sha": "677bb4873baac7cc44f8352b654ed6f9a418094e",
       "bundle": "bundles/methuku-git-hub__loose-triangle-ramsey-lean.tar.gz",
-      "bundle_bytes": 71092,
+      "bundle_bytes": 71191,
       "lean_files": 27,
-      "sha256": "0ed1bd1931ab185ff1b93932454787d78e566c2d3bb47074c793e4cc731b9adf",
+      "sha256": "07768f87e48572aea3873130ece93748526969fe03c88c1d9c3ede307520ee7d",
       "status": "updated",
-      "updated_at_utc": "2026-12-20T06:38:17Z"
+      "updated_at_utc": "2026-12-22T12:36:28Z"
     },
     "dtarkent2-sys/gaussian-mixture-modes-direct-sum": {
       "full_name": "dtarkent2-sys/gaussian-mixture-modes-direct-sum",
@@ -24485,13 +24485,13 @@
     },
     "joelcanary/congruent-number-curves-lean": {
       "full_name": "joelcanary/congruent-number-curves-lean",
-      "head_sha": "7a8a572f8b2b50e7a05d3aae6bc9cd10cbbfc941",
+      "head_sha": "a6ef91e58c2595692a9439fa0b16dd08d6d065fe",
       "bundle": "bundles/joelcanary__congruent-number-curves-lean.tar.gz",
-      "bundle_bytes": 248027,
-      "lean_files": 63,
-      "sha256": "eb2d1da8e164e247f7b715b89c8e50bb5e1e8e7875c466f98e29c64054ea1b79",
+      "bundle_bytes": 291518,
+      "lean_files": 68,
+      "sha256": "bb51de12d188f8af59ec6fb8b0bf1ef3f14d309a7865122c0cc704fecd8d230d",
       "status": "updated",
-      "updated_at_utc": "2026-12-21T18:34:17Z"
+      "updated_at_utc": "2026-12-22T12:36:28Z"
     },
     "igor-kortchemski/predator-prey-complete-graphs": {
       "full_name": "igor-kortchemski/predator-prey-complete-graphs",
@@ -25885,13 +25885,13 @@
     },
     "DICTOR-Master/reading-the-voids-lean": {
       "full_name": "DICTOR-Master/reading-the-voids-lean",
-      "head_sha": "0d7502f04da18318e4c3e366c7020faf0f2c9606",
+      "head_sha": "11fcc45a52fb47208c6c6bcfa3aa6025498780a0",
       "bundle": "bundles/DICTOR-Master__reading-the-voids-lean.tar.gz",
-      "bundle_bytes": 209543,
-      "lean_files": 33,
-      "sha256": "74c49134659db2ba7ab94e80cdf1189c1b5ff75138644586dba77ee2f35e30ae",
+      "bundle_bytes": 218314,
+      "lean_files": 34,
+      "sha256": "36eaa5969e5083ac1cad529a4be9463cb39ea9c3a30ee67b942c8d52c2f72ae6",
       "status": "updated",
-      "updated_at_utc": "2026-12-21T12:37:46Z"
+      "updated_at_utc": "2026-12-22T12:36:28Z"
     },
     "mbucic4/polynomial-diameter-palomar": {
       "full_name": "mbucic4/polynomial-diameter-palomar",
@@ -26635,13 +26635,13 @@
     },
     "rolottr/erdos-471-ulam-seed": {
       "full_name": "rolottr/erdos-471-ulam-seed",
-      "head_sha": "b4b4ffc9e4458c0474f699726b81a1e618303c4b",
+      "head_sha": "c7f1435f781cf824734b7ccc1e46db282a0bdeab",
       "bundle": "bundles/rolottr__erdos-471-ulam-seed.tar.gz",
-      "bundle_bytes": 32075,
-      "lean_files": 11,
-      "sha256": "ab639db5bbc3e56abbf5e60abdcb04d863e94d642d4ef60125ff16a75c447a83",
+      "bundle_bytes": 36592,
+      "lean_files": 12,
+      "sha256": "63b0f80a5ae66b4dcc91bc011e96884654b6130a895d085434d869775d7c7c1b",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T06:40:53Z"
+      "updated_at_utc": "2026-12-22T12:36:29Z"
     },
     "dtarkent2-sys/adaptive-dyadic-gamma-flips": {
       "full_name": "dtarkent2-sys/adaptive-dyadic-gamma-flips",
@@ -27032,6 +27032,76 @@
       "sha256": "88dd16760a9be0052e73f2f07a6cbf4ea9d49f89ab7cdc4f4432c83e33138979",
       "status": "updated",
       "updated_at_utc": "2026-12-22T12:36:27Z"
+    },
+    "truth-mines/five-body-global-motion": {
+      "full_name": "truth-mines/five-body-global-motion",
+      "head_sha": "43d3e78ee59b3d6f149a3f48da02b8c474c96ae8",
+      "bundle": "bundles/truth-mines__five-body-global-motion.tar.gz",
+      "bundle_bytes": 177723,
+      "lean_files": 184,
+      "sha256": "52428abd7e26ac0c572d62ad01948a31bed9a9b996dbcbb32f685a7279ead619",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T12:36:28Z"
+    },
+    "xliu2022/Path-Cycle-Inducibility-lean": {
+      "full_name": "xliu2022/Path-Cycle-Inducibility-lean",
+      "head_sha": "89d48b41680a37e5f3772c45a68b6fddc52e12c8",
+      "bundle": "bundles/xliu2022__Path-Cycle-Inducibility-lean.tar.gz",
+      "bundle_bytes": 290236,
+      "lean_files": 221,
+      "sha256": "6e9f634158fcfbed362c045cc21f39fdb27d1f38554416098206b58a25f16584",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T12:36:28Z"
+    },
+    "eunomia-bpf/llvmbpf": {
+      "full_name": "eunomia-bpf/llvmbpf",
+      "head_sha": "60ecd2eef1e28612290716a4f214bb0ea0a9dcfe",
+      "bundle": "bundles/eunomia-bpf__llvmbpf.tar.gz",
+      "bundle_bytes": 40621,
+      "lean_files": 30,
+      "sha256": "075ca681fd45116b0f904a4a8ac27d638d31cf90f6ce2cdb9e42d44f5f5d45ac",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T12:36:28Z"
+    },
+    "mkanat/reasonspace": {
+      "full_name": "mkanat/reasonspace",
+      "head_sha": "fd597138de085a0770e832735ef2f2eafacb9eff",
+      "bundle": "bundles/mkanat__reasonspace.tar.gz",
+      "bundle_bytes": 144093,
+      "lean_files": 92,
+      "sha256": "c91f3ead2d784b02de4be948ed017a818200ace23d7765065f7c5aa2f1ec78eb",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T12:36:29Z"
+    },
+    "igor-kortchemski/minimal-factorizations-long-cycle": {
+      "full_name": "igor-kortchemski/minimal-factorizations-long-cycle",
+      "head_sha": "39081438a0080f0a8c1913d9d1a1dedb6dfd98de",
+      "bundle": "bundles/igor-kortchemski__minimal-factorizations-long-cycle.tar.gz",
+      "bundle_bytes": 431304,
+      "lean_files": 52,
+      "sha256": "c97b9c3eb044b03fe867d9b8d0eefe2d80b635477f00a76606a4dd977eba98b7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T12:36:29Z"
+    },
+    "nananito-ux/viramelis-ii-lean": {
+      "full_name": "nananito-ux/viramelis-ii-lean",
+      "head_sha": "f0b53a3cb31c16ab54d68ddc8ac086df517f2381",
+      "bundle": "bundles/nananito-ux__viramelis-ii-lean.tar.gz",
+      "bundle_bytes": 374513,
+      "lean_files": 208,
+      "sha256": "79acc7161bca6911b5e68f4fdf5738a45e168b600e95e7b41b059c0e6fdf8cf8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T12:36:29Z"
+    },
+    "tunaovul/erdos643-uniform-palomar": {
+      "full_name": "tunaovul/erdos643-uniform-palomar",
+      "head_sha": "57cc26ad84b742b29d251150967179918b5765a7",
+      "bundle": "bundles/tunaovul__erdos643-uniform-palomar.tar.gz",
+      "bundle_bytes": 378180,
+      "lean_files": 439,
+      "sha256": "9603769e584af25c3ed6841ffc9b92f21053bff0591ec7e9f8d60f69bc8310ef",
+      "status": "updated",
+      "updated_at_utc": "2026-12-22T12:36:29Z"
     }
   }
 }
