@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-23T18:35:28Z",
+  "updated_at_utc": "2026-12-23T18:35:35Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -8286,13 +8286,13 @@
     },
     "cryspen/hax-lean": {
       "full_name": "cryspen/hax-lean",
-      "head_sha": "394c3c03509e70b46598d4d11beac0bcadb1bd67",
+      "head_sha": "a604416f77101dbccf470ee5bd767eba7dd5caf2",
       "bundle": "bundles/cryspen__hax-lean.tar.gz",
-      "bundle_bytes": 137101,
+      "bundle_bytes": 137380,
       "lean_files": 49,
-      "sha256": "13f70c3c39b13bc12a16241c335cc35ff349117671ee7a0b0220030693720d23",
+      "sha256": "4a829fe1743f3fd00b9547c7d8e9fccc04596fb140006f9fd6cd3c750b19153e",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T18:34:34Z"
+      "updated_at_utc": "2026-12-23T18:35:01Z"
     },
     "dannypsnl/violet-legacy": {
       "full_name": "dannypsnl/violet-legacy",
@@ -8326,13 +8326,13 @@
     },
     "MichaelStollBayreuth/Weights": {
       "full_name": "MichaelStollBayreuth/Weights",
-      "head_sha": "c6ce7ce670ee9c4ea06e27b23a21bd8037bd4703",
+      "head_sha": "8e4dbfd247447c679b7ce00181ca6c5d962c0378",
       "bundle": "bundles/MichaelStollBayreuth__Weights.tar.gz",
-      "bundle_bytes": 30914,
+      "bundle_bytes": 30916,
       "lean_files": 6,
-      "sha256": "eca7850af01d86cd675b4b3deb6d7139c873eebe6d24aeaba2ce691573883e44",
+      "sha256": "4aa99e0473f7df8032e1c47987f1d4563e12b313021d7af00321e426d8e2f6c2",
       "status": "updated",
-      "updated_at_utc": "2026-12-10T06:49:25Z"
+      "updated_at_utc": "2026-12-23T18:35:01Z"
     },
     "fpvandoorn/LeanCourse23": {
       "full_name": "fpvandoorn/LeanCourse23",
@@ -14715,13 +14715,13 @@
     },
     "Svyable/erdos-514-ii-palomar": {
       "full_name": "Svyable/erdos-514-ii-palomar",
-      "head_sha": "71cad9c1f1b781fec7fdfc5fd0b9ed6e507afb46",
+      "head_sha": "edb693cbea42301ad3445e62dc550ef9fc08e0c7",
       "bundle": "bundles/Svyable__erdos-514-ii-palomar.tar.gz",
-      "bundle_bytes": 175580,
-      "lean_files": 73,
-      "sha256": "8cae04b3c268e8f737ea1141f6f36f328101fb19f10261ba6b1d68bc34d241cd",
+      "bundle_bytes": 182927,
+      "lean_files": 81,
+      "sha256": "5ec05bc8d5f85cf1b81fc7a4fa89a2eaea064caaa6f822b5ebb44af6a5dfa23a",
       "status": "updated",
-      "updated_at_utc": "2026-12-18T18:34:23Z"
+      "updated_at_utc": "2026-12-23T18:35:00Z"
     },
     "jtraverso/cklot-bipartite-hamilton-decompositions": {
       "full_name": "jtraverso/cklot-bipartite-hamilton-decompositions",
@@ -20125,13 +20125,13 @@
     },
     "DICTOR-Master/dicto-heptahedra-networks-lean": {
       "full_name": "DICTOR-Master/dicto-heptahedra-networks-lean",
-      "head_sha": "2b3d3d42f0a06ae20cd162dc55c7c4f6d50b5f36",
+      "head_sha": "15764f30d15e59541bfb04a646fc45c2cb0d798e",
       "bundle": "bundles/DICTOR-Master__dicto-heptahedra-networks-lean.tar.gz",
-      "bundle_bytes": 106044,
+      "bundle_bytes": 106950,
       "lean_files": 24,
-      "sha256": "01ecc748a519aa5bb9b9054b67cc07f6fd86a4ba51cdc3a18c9419f8a1147887",
+      "sha256": "52f4ab21118c69f7819472e397f731a28cf98e87c2f73690267bdbea9361dd33",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T12:36:28Z"
+      "updated_at_utc": "2026-12-23T18:35:01Z"
     },
     "atp89/williamson-bazavov-order-transfer": {
       "full_name": "atp89/williamson-bazavov-order-transfer",
@@ -27495,13 +27495,13 @@
     },
     "h-lu/minimum-dwell-time-periodic-stability": {
       "full_name": "h-lu/minimum-dwell-time-periodic-stability",
-      "head_sha": "7e34a9eaf959c6ce9473a2ae298395de5df57d5d",
+      "head_sha": "ec80426dbd90a621a0610ecab25266c3996e7394",
       "bundle": "bundles/h-lu__minimum-dwell-time-periodic-stability.tar.gz",
-      "bundle_bytes": 71889,
+      "bundle_bytes": 71977,
       "lean_files": 38,
-      "sha256": "cfdb66c3db38228fbf5e51c239fbce31c0fa67749da650e742c1fc93779ae62c",
+      "sha256": "068154a4d6f3b03810e66248eaaf00dafece181633fc38e1bf2d619d19b6ddc6",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T18:34:34Z"
+      "updated_at_utc": "2026-12-23T18:35:01Z"
     },
     "igor-kortchemski/critical-cauchy-condensation": {
       "full_name": "igor-kortchemski/critical-cauchy-condensation",
@@ -28672,6 +28672,106 @@
       "sha256": "4d59b00d5aa3ee98cb78f54c8369e39eba255c6d5e48a175f06ff4dbca1f98b5",
       "status": "updated",
       "updated_at_utc": "2026-12-23T18:35:00Z"
+    },
+    "nicogarrr/erdos19-f3-triangle-lean": {
+      "full_name": "nicogarrr/erdos19-f3-triangle-lean",
+      "head_sha": "6760d1e07ac79adf99593b86a601058bfbc65dcf",
+      "bundle": "bundles/nicogarrr__erdos19-f3-triangle-lean.tar.gz",
+      "bundle_bytes": 300611,
+      "lean_files": 112,
+      "sha256": "0682699153c8fa1e8fe5aa61fa3f63d28b658a5f4303cb1922d70c61710d1de5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:35:00Z"
+    },
+    "RoaminS/oqp40-bmv-lower-lean4": {
+      "full_name": "RoaminS/oqp40-bmv-lower-lean4",
+      "head_sha": "b2cdd152a8ee749dc853f43f9af42febdf15e06b",
+      "bundle": "bundles/RoaminS__oqp40-bmv-lower-lean4.tar.gz",
+      "bundle_bytes": 26402,
+      "lean_files": 10,
+      "sha256": "ef3734958aca5d0d04f670111988619de1bb23b61b2b2af28dfc367fb34dce99",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:35:00Z"
+    },
+    "VanGogh7777/c110-lean": {
+      "full_name": "VanGogh7777/c110-lean",
+      "head_sha": "c5c569317360a664480c4e208f0154b4923b8a01",
+      "bundle": "bundles/VanGogh7777__c110-lean.tar.gz",
+      "bundle_bytes": 190658,
+      "lean_files": 6,
+      "sha256": "5509c86e3ca3165f9fe0b94131f7fc209bcac1afe41f01073d3c6e503888315a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:35:00Z"
+    },
+    "mathdiscoveries/arxiv-2304-10407-adaptive-greedy-rejection-sampl-synthesis": {
+      "full_name": "mathdiscoveries/arxiv-2304-10407-adaptive-greedy-rejection-sampl-synthesis",
+      "head_sha": "44cdb387e8f1bd7aa51efd999f837a50e502a634",
+      "bundle": "bundles/mathdiscoveries__arxiv-2304-10407-adaptive-greedy-rejection-sampl-synthesis.tar.gz",
+      "bundle_bytes": 232234,
+      "lean_files": 15,
+      "sha256": "ef2149f08364ce00eca8c9ca7abb86bd50324b49547b87b20267defaa2483557",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:35:00Z"
+    },
+    "takkyu2/kitaev-gap-lean": {
+      "full_name": "takkyu2/kitaev-gap-lean",
+      "head_sha": "394492e58e470e328b7c784cdf43ac21ef6868e3",
+      "bundle": "bundles/takkyu2__kitaev-gap-lean.tar.gz",
+      "bundle_bytes": 277107,
+      "lean_files": 26,
+      "sha256": "1ca29d35f9af6d8dc495934b13c89a2505a61c2f3333d88526ed51f330f3b34c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:35:01Z"
+    },
+    "linh-math-proofs/choe-jung-2502-20987-q71": {
+      "full_name": "linh-math-proofs/choe-jung-2502-20987-q71",
+      "head_sha": "21c07e566daeb9932c549287a4445a846189d6a7",
+      "bundle": "bundles/linh-math-proofs__choe-jung-2502-20987-q71.tar.gz",
+      "bundle_bytes": 37034,
+      "lean_files": 5,
+      "sha256": "b222479e9358e84cbb21f6cc23b83dd84368aa4989df38e29a873a394390a554",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:35:01Z"
+    },
+    "igor-kortchemski/minimal-factorization-trajectories": {
+      "full_name": "igor-kortchemski/minimal-factorization-trajectories",
+      "head_sha": "1decd1a011b01c441a44116f56831cb2a4e915c7",
+      "bundle": "bundles/igor-kortchemski__minimal-factorization-trajectories.tar.gz",
+      "bundle_bytes": 334742,
+      "lean_files": 80,
+      "sha256": "fbeff423836c5a6776581276e86bd0318967809b1fca1483e60d5ca9fde9e712",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:35:01Z"
+    },
+    "u5n/ArithmeticTensorCore": {
+      "full_name": "u5n/ArithmeticTensorCore",
+      "head_sha": "f894436eb00fe4e1341339271e12e238397c292d",
+      "bundle": "bundles/u5n__ArithmeticTensorCore.tar.gz",
+      "bundle_bytes": 46837,
+      "lean_files": 17,
+      "sha256": "98bbf285d102933063ff181847a747f3f1872a95eb1526e155b35305f0186a26",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:35:01Z"
+    },
+    "linh-math-proofs/alecu-lozin-treewidth-unions": {
+      "full_name": "linh-math-proofs/alecu-lozin-treewidth-unions",
+      "head_sha": "3c8bb6e91477940cdd0174f19efb2e4206f76c3d",
+      "bundle": "bundles/linh-math-proofs__alecu-lozin-treewidth-unions.tar.gz",
+      "bundle_bytes": 28881,
+      "lean_files": 5,
+      "sha256": "80e3019f6981865249d8d8a6b563a0d8d5917fe52a6b7a605d72b9fb71062202",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:35:01Z"
+    },
+    "bocowgill/chess-delayed-information": {
+      "full_name": "bocowgill/chess-delayed-information",
+      "head_sha": "fa4030fe88b2b49ab049e1f84161e6d271766ec8",
+      "bundle": "bundles/bocowgill__chess-delayed-information.tar.gz",
+      "bundle_bytes": 369026,
+      "lean_files": 206,
+      "sha256": "3e7623f48bea7769b4a7c272252d80ec95902bfb1e31317ad61b9f1de1264a72",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:35:01Z"
     }
   }
 }
