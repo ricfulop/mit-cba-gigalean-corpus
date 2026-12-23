@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-23T18:35:04Z",
+  "updated_at_utc": "2026-12-23T18:35:12Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -5217,13 +5217,13 @@
     },
     "jsm28/IMOLean": {
       "full_name": "jsm28/IMOLean",
-      "head_sha": "67916e6145aa2c1617f6733c723a8c989fc97272",
+      "head_sha": "b15bcf31e3efdca6c62c8e10297d1c419b038957",
       "bundle": "bundles/jsm28__IMOLean.tar.gz",
-      "bundle_bytes": 32555,
+      "bundle_bytes": 32544,
       "lean_files": 39,
-      "sha256": "8e4c7b06befff0f92345360dbbda1ef8deba78741a3be29a1f468f8bbcafc571",
+      "sha256": "9c65ba7bde13d867d9d47546e16e6f6284f4d1d848ef0e36c946ad2312871288",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T00:42:20Z"
+      "updated_at_utc": "2026-12-23T18:34:56Z"
     },
     "palladin/lean-eff": {
       "full_name": "palladin/lean-eff",
@@ -23525,13 +23525,13 @@
     },
     "cpsbvbng26-dotcom/golden-window-palomar": {
       "full_name": "cpsbvbng26-dotcom/golden-window-palomar",
-      "head_sha": "345abc66773174983003db7726556238573c60a4",
+      "head_sha": "f5f29fc41c341572ab33ea15b55c4bb6ff88cb5b",
       "bundle": "bundles/cpsbvbng26-dotcom__golden-window-palomar.tar.gz",
-      "bundle_bytes": 56269,
+      "bundle_bytes": 56481,
       "lean_files": 4,
-      "sha256": "f692e1c4cfde8c6c36057a5e4094826e9e8a8283a276961437338aa4a34ed94c",
+      "sha256": "b6c43ba04178bfb71c9379ede3fee8089b14d1c449f2bc0f88ea56a4c21401ea",
       "status": "updated",
-      "updated_at_utc": "2026-12-21T18:34:16Z"
+      "updated_at_utc": "2026-12-23T18:34:56Z"
     },
     "math-optimization-problems/c53a-davenport-constant": {
       "full_name": "math-optimization-problems/c53a-davenport-constant",
@@ -26135,23 +26135,23 @@
     },
     "TomaszHoogendijk/palomar-proofs": {
       "full_name": "TomaszHoogendijk/palomar-proofs",
-      "head_sha": "5578d4939b426d48b1188080ed831722e8460480",
+      "head_sha": "ce8c8119bfcea45edc41279cbd006ebbaaf65cf3",
       "bundle": "bundles/TomaszHoogendijk__palomar-proofs.tar.gz",
-      "bundle_bytes": 32660,
-      "lean_files": 15,
-      "sha256": "a30f344ff28ded5ac04eee10c4b70822803072475b7fa355ed586103b752c759",
+      "bundle_bytes": 74586,
+      "lean_files": 31,
+      "sha256": "e376450f2883a2ee26880eed2555c90584fa4b63341db27cb046c2621da5bc00",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T18:34:32Z"
+      "updated_at_utc": "2026-12-23T18:34:56Z"
     },
     "DICTOR-Master/held-by-shape-lean": {
       "full_name": "DICTOR-Master/held-by-shape-lean",
-      "head_sha": "cd93ea36bec1f1f449ffc98f4b4db7c97ab45317",
+      "head_sha": "1988bf376f3a84a3443e4b80be75258d64e5febc",
       "bundle": "bundles/DICTOR-Master__held-by-shape-lean.tar.gz",
-      "bundle_bytes": 72402,
+      "bundle_bytes": 73202,
       "lean_files": 8,
-      "sha256": "ce7aff392a89452fffff90a92001f4ad01ff59b88da25fde3db3cafbde117f21",
+      "sha256": "023ff0f5f8f1aaa2fd8d6c386ee48bf4c1f3e21c629fe58c1cbcacd663d9fd43",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T12:36:26Z"
+      "updated_at_utc": "2026-12-23T18:34:57Z"
     },
     "TWildberger/jsp-000657-erdos800": {
       "full_name": "TWildberger/jsp-000657-erdos800",
@@ -28282,6 +28282,116 @@
       "sha256": "c83ffc343484620a785ed8798c4d2a6a8c3ddaec9722122fc3486e00a5606a61",
       "status": "updated",
       "updated_at_utc": "2026-12-23T18:34:55Z"
+    },
+    "joangorting/ainders-sound-ciris-ur5e-palomar": {
+      "full_name": "joangorting/ainders-sound-ciris-ur5e-palomar",
+      "head_sha": "3bdd461e444e9a918fa8bdf97b84681972aa9d49",
+      "bundle": "bundles/joangorting__ainders-sound-ciris-ur5e-palomar.tar.gz",
+      "bundle_bytes": 86941,
+      "lean_files": 21,
+      "sha256": "20dd28b1a2eb1947ad2ef75775810badb51f4f336d8947348089436648738b23",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:55Z"
+    },
+    "infinityscroll/coven-meyerowitz-lean": {
+      "full_name": "infinityscroll/coven-meyerowitz-lean",
+      "head_sha": "52a5cfa7ddfc146afaa28d4f338d1acc2dc0d5f6",
+      "bundle": "bundles/infinityscroll__coven-meyerowitz-lean.tar.gz",
+      "bundle_bytes": 71329,
+      "lean_files": 44,
+      "sha256": "a7c5d180f67bcb82642bb7222c94ca802e2f48a4b457a9ba7fbeba28852cc281",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:56Z"
+    },
+    "lIlab171/gilbert-pollak-lean": {
+      "full_name": "lIlab171/gilbert-pollak-lean",
+      "head_sha": "45507fdeb67c03069d72bf97acce777154925122",
+      "bundle": "bundles/lIlab171__gilbert-pollak-lean.tar.gz",
+      "bundle_bytes": 94158,
+      "lean_files": 2,
+      "sha256": "e851bb0e1712dbceed0fcc348cd61691a829674d01afe56131954927c35ab627",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:56Z"
+    },
+    "mathdiscoveries/matching-query-complexity-sharp-constants-converse": {
+      "full_name": "mathdiscoveries/matching-query-complexity-sharp-constants-converse",
+      "head_sha": "487775226924d5acb8519373edb383eb77fcee49",
+      "bundle": "bundles/mathdiscoveries__matching-query-complexity-sharp-constants-converse.tar.gz",
+      "bundle_bytes": 72832,
+      "lean_files": 11,
+      "sha256": "3273cde64719875217db75aac404878a0549c49d08d02b4444319e2f3fb3ea7c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:56Z"
+    },
+    "mathdiscoveries/arxiv-1711-04292-cyclic-deficiency-graphs": {
+      "full_name": "mathdiscoveries/arxiv-1711-04292-cyclic-deficiency-graphs",
+      "head_sha": "846e98295d98fbbcc6d85776b86d2c2fd182dc62",
+      "bundle": "bundles/mathdiscoveries__arxiv-1711-04292-cyclic-deficiency-graphs.tar.gz",
+      "bundle_bytes": 67496,
+      "lean_files": 11,
+      "sha256": "e86ac18ccc03cf95ccec4479b1b293dc4801e6e520af51a60f43d1f6442f190e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:56Z"
+    },
+    "joangorting/ainders-korenblum-68a-palomar": {
+      "full_name": "joangorting/ainders-korenblum-68a-palomar",
+      "head_sha": "aab670252e15acedeefa7036daa9fdb853617a6f",
+      "bundle": "bundles/joangorting__ainders-korenblum-68a-palomar.tar.gz",
+      "bundle_bytes": 114215,
+      "lean_files": 16,
+      "sha256": "39f1885f6af1ad2006a5201988fa5b8951561d768cb0090098639c7446766f5f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:56Z"
+    },
+    "joangorting/ainders-gfm-inverter-stability-lean4": {
+      "full_name": "joangorting/ainders-gfm-inverter-stability-lean4",
+      "head_sha": "024428b2c8089b3f2974ad76115a334b3e2330b3",
+      "bundle": "bundles/joangorting__ainders-gfm-inverter-stability-lean4.tar.gz",
+      "bundle_bytes": 120601,
+      "lean_files": 18,
+      "sha256": "56ff81789ab2a6059a71a554695f49148dd601aa3dbe2bfe0051942cd48d3bd2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:56Z"
+    },
+    "Tariolle/seven-cosines": {
+      "full_name": "Tariolle/seven-cosines",
+      "head_sha": "02eed9bf2e6008f2491689f662063cf15222b545",
+      "bundle": "bundles/Tariolle__seven-cosines.tar.gz",
+      "bundle_bytes": 75524,
+      "lean_files": 48,
+      "sha256": "aef16a7efa908010640d15c6cda36920c60d09a09dd1e5dfb8fcc998ce3ab6a2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:56Z"
+    },
+    "dawncx0825/JSP000396-sieved-gaps-palomar": {
+      "full_name": "dawncx0825/JSP000396-sieved-gaps-palomar",
+      "head_sha": "0cde9ff46c6fe07468791a533e19fac3edddcfa7",
+      "bundle": "bundles/dawncx0825__JSP000396-sieved-gaps-palomar.tar.gz",
+      "bundle_bytes": 21638,
+      "lean_files": 12,
+      "sha256": "0a0c8f3ca5b3afac4b7067c33c201160b6883fa0e28d4993d6fbbb63804d9546",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:56Z"
+    },
+    "ethn-y/erdos-1032": {
+      "full_name": "ethn-y/erdos-1032",
+      "head_sha": "30d2f072d1ddc611818a0ac16781d85c8996094a",
+      "bundle": "bundles/ethn-y__erdos-1032.tar.gz",
+      "bundle_bytes": 21648,
+      "lean_files": 2,
+      "sha256": "a9f964a35a4e4bd33c2a7b5670dff3a56c065925e1f9d0d0cc22b9fa57412f6b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:57Z"
+    },
+    "rolottr/erdos-563-balanced-subsets": {
+      "full_name": "rolottr/erdos-563-balanced-subsets",
+      "head_sha": "11b68cc8c856976c1b8b1b92244d6018718a6900",
+      "bundle": "bundles/rolottr__erdos-563-balanced-subsets.tar.gz",
+      "bundle_bytes": 58515,
+      "lean_files": 12,
+      "sha256": "6d1eaab0f77346710e10ec446065840b75a4fd39e9874dde2eccf46ccad3efe7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:57Z"
     }
   }
 }
