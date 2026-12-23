@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-23T18:35:21Z",
+  "updated_at_utc": "2026-12-23T18:35:28Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -25885,13 +25885,13 @@
     },
     "DICTOR-Master/reading-the-voids-lean": {
       "full_name": "DICTOR-Master/reading-the-voids-lean",
-      "head_sha": "11fcc45a52fb47208c6c6bcfa3aa6025498780a0",
+      "head_sha": "8ad3e979820340f72a8ddcbaf7f5d3381e6ad3d6",
       "bundle": "bundles/DICTOR-Master__reading-the-voids-lean.tar.gz",
-      "bundle_bytes": 218314,
+      "bundle_bytes": 224692,
       "lean_files": 34,
-      "sha256": "36eaa5969e5083ac1cad529a4be9463cb39ea9c3a30ee67b942c8d52c2f72ae6",
+      "sha256": "37f4183e8990efccfb51531627f119c8ac49c87ebc023a24a7d5cd0c07c1b8fb",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T12:36:28Z"
+      "updated_at_utc": "2026-12-23T18:34:59Z"
     },
     "mbucic4/polynomial-diameter-palomar": {
       "full_name": "mbucic4/polynomial-diameter-palomar",
@@ -28532,6 +28532,146 @@
       "sha256": "d4a7b34c0c42c63556e413fee0a5c5033f7d22e6a34248186d9355053cfd0426",
       "status": "updated",
       "updated_at_utc": "2026-12-23T18:34:58Z"
+    },
+    "u5n/fon-der-flaass-palomar": {
+      "full_name": "u5n/fon-der-flaass-palomar",
+      "head_sha": "b5fd3102cd6a00d9b3696cc5842de97a04753be8",
+      "bundle": "bundles/u5n__fon-der-flaass-palomar.tar.gz",
+      "bundle_bytes": 201589,
+      "lean_files": 108,
+      "sha256": "3b92de0289d04195ee6eee032315feb9bbef77d564c10c4d2c751a263ef7f832",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:58Z"
+    },
+    "mathdiscoveries/indefinite-symmetric-rlct": {
+      "full_name": "mathdiscoveries/indefinite-symmetric-rlct",
+      "head_sha": "61cc124df86a1e39e40337c79a1f600778e29636",
+      "bundle": "bundles/mathdiscoveries__indefinite-symmetric-rlct.tar.gz",
+      "bundle_bytes": 170491,
+      "lean_files": 14,
+      "sha256": "10ed156941afd5120a2a24e3011c7ea9f58fdf5a32ea9d7982ae25f8ede03b92",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:58Z"
+    },
+    "joangorting/ainders-chvatal-sankoff-31b-palomar": {
+      "full_name": "joangorting/ainders-chvatal-sankoff-31b-palomar",
+      "head_sha": "e5d4ec3280d1fb0016097d55584cff51653b52f3",
+      "bundle": "bundles/joangorting__ainders-chvatal-sankoff-31b-palomar.tar.gz",
+      "bundle_bytes": 267450,
+      "lean_files": 52,
+      "sha256": "cf52b0f1d7d072f66d1e490425e6ca864f49116040d576fbb12d34c13a1859dd",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:59Z"
+    },
+    "DaidipyaMathur/InvariantSubset-LP": {
+      "full_name": "DaidipyaMathur/InvariantSubset-LP",
+      "head_sha": "6896a22258095f201892b5386d551cd8e761787b",
+      "bundle": "bundles/DaidipyaMathur__InvariantSubset-LP.tar.gz",
+      "bundle_bytes": 152540,
+      "lean_files": 15,
+      "sha256": "030684bc6da8716f83162d1b474fc0c8a9ca4211f93b623529d8fa1257f48a98",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:59Z"
+    },
+    "SalienceCassandra/palomar-sibling-traces": {
+      "full_name": "SalienceCassandra/palomar-sibling-traces",
+      "head_sha": "32fe88ab9c1df3ffcb15895b7732d7b35a77f063",
+      "bundle": "bundles/SalienceCassandra__palomar-sibling-traces.tar.gz",
+      "bundle_bytes": 11147,
+      "lean_files": 2,
+      "sha256": "785aed23ce7cd489a419c0658b4c68e70980cb1295fdf287a3078d99ff56896a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:59Z"
+    },
+    "math-optimization-problems/c70a-reverse-brunn-minkowski-constant": {
+      "full_name": "math-optimization-problems/c70a-reverse-brunn-minkowski-constant",
+      "head_sha": "20ade254bbb6bfb54ef8cf6bdcededfb6a5bb5d0",
+      "bundle": "bundles/math-optimization-problems__c70a-reverse-brunn-minkowski-constant.tar.gz",
+      "bundle_bytes": 251742,
+      "lean_files": 50,
+      "sha256": "c0028e281848b7aaf820d342d528879a55766d9d0b2fbfc4db9ff2e375dca3b3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:59Z"
+    },
+    "ethn-y/erdos-1153-lean": {
+      "full_name": "ethn-y/erdos-1153-lean",
+      "head_sha": "03bd3e064c0b95e8e7d335fa0f3e3de0713ca777",
+      "bundle": "bundles/ethn-y__erdos-1153-lean.tar.gz",
+      "bundle_bytes": 233781,
+      "lean_files": 71,
+      "sha256": "d183960cca45ef2cf29bc19a28c55bc3f5ace1fb1cefd1bed3f68e6496a17040",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:59Z"
+    },
+    "gdahia/AlmostAllBSG": {
+      "full_name": "gdahia/AlmostAllBSG",
+      "head_sha": "6996c4f412197d0144e0fe2869a9d802d938e65f",
+      "bundle": "bundles/gdahia__AlmostAllBSG.tar.gz",
+      "bundle_bytes": 69485,
+      "lean_files": 20,
+      "sha256": "7b0ba942aff86677de097ade687c41a3a39ed25c1ac8a8c90a1ed6024fa114a4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:59Z"
+    },
+    "takkyu2/nagaoka-two-holes-lean": {
+      "full_name": "takkyu2/nagaoka-two-holes-lean",
+      "head_sha": "9eece8513aefb6923fd75844b3d1456f997b5cc7",
+      "bundle": "bundles/takkyu2__nagaoka-two-holes-lean.tar.gz",
+      "bundle_bytes": 75565,
+      "lean_files": 54,
+      "sha256": "8241e8a6e83dfcae5ad5600be1b72ae2bbbcf3433ced6645037edf80e853fd27",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:59Z"
+    },
+    "SalienceCassandra/palomar-history-decoder": {
+      "full_name": "SalienceCassandra/palomar-history-decoder",
+      "head_sha": "d1a1fd560da93b8ed9fc2ac9a392ec7b55a0c514",
+      "bundle": "bundles/SalienceCassandra__palomar-history-decoder.tar.gz",
+      "bundle_bytes": 19699,
+      "lean_files": 11,
+      "sha256": "520b144e628e5d3dd4cbfde8ce7d536073f7e719c337086ecd2dacdf87bbd934",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:59Z"
+    },
+    "SalienceCassandra/palomar-translation-witnesses": {
+      "full_name": "SalienceCassandra/palomar-translation-witnesses",
+      "head_sha": "e109b9c0f02af057a3fedba857bd93c30f24b76d",
+      "bundle": "bundles/SalienceCassandra__palomar-translation-witnesses.tar.gz",
+      "bundle_bytes": 14261,
+      "lean_files": 2,
+      "sha256": "33e5ca8442d3f8a1469a370fad60f2be145b6a1de84534bd4c1af8891c986b9d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:35:00Z"
+    },
+    "igor-kortchemski/triangulating-stable-laminations": {
+      "full_name": "igor-kortchemski/triangulating-stable-laminations",
+      "head_sha": "9d421015ea171be44cdbebadca6182e124c0b252",
+      "bundle": "bundles/igor-kortchemski__triangulating-stable-laminations.tar.gz",
+      "bundle_bytes": 274516,
+      "lean_files": 41,
+      "sha256": "d0153e13258a4b09daaf48290f80b2d6fff52042a867e661e5d42857b403c984",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:35:00Z"
+    },
+    "linh-math-proofs/marmor-path-intersecting-families": {
+      "full_name": "linh-math-proofs/marmor-path-intersecting-families",
+      "head_sha": "4359dde11d6293d123a703babba02784111caa77",
+      "bundle": "bundles/linh-math-proofs__marmor-path-intersecting-families.tar.gz",
+      "bundle_bytes": 22552,
+      "lean_files": 6,
+      "sha256": "2814819ac3c250c9890db68e3df35cf6437033f196df6f4cc4c9e52ca764e239",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:35:00Z"
+    },
+    "CarlosLizamaChile/hyponormal-lean-palomar": {
+      "full_name": "CarlosLizamaChile/hyponormal-lean-palomar",
+      "head_sha": "31f563e93319899638d499d050635dd73d915e56",
+      "bundle": "bundles/CarlosLizamaChile__hyponormal-lean-palomar.tar.gz",
+      "bundle_bytes": 265372,
+      "lean_files": 101,
+      "sha256": "4d59b00d5aa3ee98cb78f54c8369e39eba255c6d5e48a175f06ff4dbca1f98b5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:35:00Z"
     }
   }
 }
