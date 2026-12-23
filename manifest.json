@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-23T18:35:45Z",
+  "updated_at_utc": "2026-12-23T18:35:50Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -15125,13 +15125,13 @@
     },
     "T-Brick/c0deine": {
       "full_name": "T-Brick/c0deine",
-      "head_sha": "a18119435e59ce30aadeb3c5776e491dc141dbe5",
+      "head_sha": "3fa42cdc6249377a1165e76a673904a7c8735e8c",
       "bundle": "bundles/T-Brick__c0deine.tar.gz",
-      "bundle_bytes": 138554,
-      "lean_files": 79,
-      "sha256": "be522ee7f8c85a84b5efde5a53396191a5226c2c158a61a7247a62bb0c4b0ab2",
+      "bundle_bytes": 139641,
+      "lean_files": 80,
+      "sha256": "535cadbc2cfd934339b6ab2114294bb6c58ce464e5ef81fc3fafaf134b3dd7a0",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T18:34:37Z"
+      "updated_at_utc": "2026-12-23T18:35:06Z"
     },
     "VanGogh7777/c202-lean": {
       "full_name": "VanGogh7777/c202-lean",
@@ -24005,13 +24005,13 @@
     },
     "1-13rm0d/sublemma": {
       "full_name": "1-13rm0d/sublemma",
-      "head_sha": "3c3d57c69050075668c376a1edb90b05c2ff8e3a",
+      "head_sha": "215e54e967398fbf05b8fe46bdf19bfff5e00e2c",
       "bundle": "bundles/1-13rm0d__sublemma.tar.gz",
-      "bundle_bytes": 114198,
-      "lean_files": 21,
-      "sha256": "fd6f788223f006f429399d609f98fbbb94cb798d9f9dc145c5786a2c7865f10d",
+      "bundle_bytes": 147176,
+      "lean_files": 26,
+      "sha256": "bc97aba46f83bb8a79d294829758fa669ce5ab722aae3f5ae61bd990958eee85",
       "status": "updated",
-      "updated_at_utc": "2026-12-21T18:34:19Z"
+      "updated_at_utc": "2026-12-23T18:35:06Z"
     },
     "VanGogh7777/c201-lean": {
       "full_name": "VanGogh7777/c201-lean",
@@ -25155,13 +25155,13 @@
     },
     "david44hello/paper_fonarev-minimal-lefschetz-grassmannians": {
       "full_name": "david44hello/paper_fonarev-minimal-lefschetz-grassmannians",
-      "head_sha": "7b41ea1783c47b1627d26b829574a0c930666cac",
+      "head_sha": "33cbfcac5f50110b6c25e8db73b97fe2d989de65",
       "bundle": "bundles/david44hello__paper_fonarev-minimal-lefschetz-grassmannians.tar.gz",
-      "bundle_bytes": 55343,
+      "bundle_bytes": 55964,
       "lean_files": 17,
-      "sha256": "58b559e0f63e15f70625be59b6bd019299ae43b7b4f84ab00ba21f30024d521a",
+      "sha256": "b090176d7cbee616ce6ca0241f3971c688095c566d96df125af27d8fdc8ebdb7",
       "status": "updated",
-      "updated_at_utc": "2026-12-21T00:53:02Z"
+      "updated_at_utc": "2026-12-23T18:35:07Z"
     },
     "RoaminS/erdos142-kelley-meka-lean4": {
       "full_name": "RoaminS/erdos142-kelley-meka-lean4",
@@ -25935,13 +25935,13 @@
     },
     "twinheterodox/riemann-hypothesis": {
       "full_name": "twinheterodox/riemann-hypothesis",
-      "head_sha": "0b752fbb8f4f00494d7abc76b25e1b5a19a7d980",
+      "head_sha": "8b73d4b9b68cc4f968c71ed2a6a45a22f00d2dea",
       "bundle": "bundles/twinheterodox__riemann-hypothesis.tar.gz",
-      "bundle_bytes": 135078,
+      "bundle_bytes": 135086,
       "lean_files": 128,
-      "sha256": "b36ee0a008f4565a8918c2b18c32f1da41c12ceaa7177b2ff1b527b78380f094",
+      "sha256": "1280199cc47390244650d23e4382a7cb405f273b214ec2fb7b4435cb63671659",
       "status": "updated",
-      "updated_at_utc": "2026-12-21T12:37:48Z"
+      "updated_at_utc": "2026-12-23T18:35:06Z"
     },
     "seefun/sleep-is-all-you-need": {
       "full_name": "seefun/sleep-is-all-you-need",
@@ -28952,6 +28952,116 @@
       "sha256": "0f38f85363bc54a004347466b4496eb3bba61cc680ebe45b1aad88cb82391736",
       "status": "updated",
       "updated_at_utc": "2026-12-23T18:35:05Z"
+    },
+    "jjtripodo-lgtm/rare-excursion-lean": {
+      "full_name": "jjtripodo-lgtm/rare-excursion-lean",
+      "head_sha": "7a4387f793c27c21f8ee4944fed01f296f56baaf",
+      "bundle": "bundles/jjtripodo-lgtm__rare-excursion-lean.tar.gz",
+      "bundle_bytes": 696728,
+      "lean_files": 425,
+      "sha256": "74fe3a075d8f998c070fa779352d1558334af1b1be0a62192453d31549611dcd",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:35:05Z"
+    },
+    "Vulkin-prog/elliott-halberstam-windows-lean": {
+      "full_name": "Vulkin-prog/elliott-halberstam-windows-lean",
+      "head_sha": "4efb3b705af54850a096b06076dcd656c5898155",
+      "bundle": "bundles/Vulkin-prog__elliott-halberstam-windows-lean.tar.gz",
+      "bundle_bytes": 497618,
+      "lean_files": 273,
+      "sha256": "4e4b9bb1bf5311bd0f84aa8d7eecbd026c948a9ccf91f80569f7c26310e9b6ab",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:35:05Z"
+    },
+    "VictorLiwentao/fpp-limit-shapes": {
+      "full_name": "VictorLiwentao/fpp-limit-shapes",
+      "head_sha": "7d0aec23c5ac20d7b8aaa4b8565d68dd92866f22",
+      "bundle": "bundles/VictorLiwentao__fpp-limit-shapes.tar.gz",
+      "bundle_bytes": 373885,
+      "lean_files": 207,
+      "sha256": "3b63077148498c7ba3c65d62c8ea0ee25c1732f6386a6aef1a0016f72de798b8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:35:06Z"
+    },
+    "linh-math-proofs/huang-jafari-semigroup-algebras": {
+      "full_name": "linh-math-proofs/huang-jafari-semigroup-algebras",
+      "head_sha": "1062591a80b124a7841894258fc30301bd01b970",
+      "bundle": "bundles/linh-math-proofs__huang-jafari-semigroup-algebras.tar.gz",
+      "bundle_bytes": 26357,
+      "lean_files": 3,
+      "sha256": "78933ace85bb56f6ed33d1a85e3ca929061b80f2832ca1e6052e8ade7d8da0d1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:35:06Z"
+    },
+    "linh-math-proofs/bailey-cameron-diagonal-graphs": {
+      "full_name": "linh-math-proofs/bailey-cameron-diagonal-graphs",
+      "head_sha": "136d0451d61393cd79d9783ed49ada30c5927def",
+      "bundle": "bundles/linh-math-proofs__bailey-cameron-diagonal-graphs.tar.gz",
+      "bundle_bytes": 70483,
+      "lean_files": 13,
+      "sha256": "5976a9e84ea89c7a7f442a4ecf5fbbe7e307a02888172b189a05406c2ff45983",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:35:06Z"
+    },
+    "h-lu/fixed-input-global-controllability": {
+      "full_name": "h-lu/fixed-input-global-controllability",
+      "head_sha": "0bc14f3bf76abb5cf28a4ec49d607596ed5ed62d",
+      "bundle": "bundles/h-lu__fixed-input-global-controllability.tar.gz",
+      "bundle_bytes": 96012,
+      "lean_files": 66,
+      "sha256": "c759f1366e58a9b9af78aeb05555d36bcd5dc45ef2c899ac0c0352e9645a20d0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:35:06Z"
+    },
+    "b-vignali/entropic-time-lean": {
+      "full_name": "b-vignali/entropic-time-lean",
+      "head_sha": "97461fb5e01bf8defc9e9372f1278bef5ead69dc",
+      "bundle": "bundles/b-vignali__entropic-time-lean.tar.gz",
+      "bundle_bytes": 993308,
+      "lean_files": 166,
+      "sha256": "a371d59beeb0faff60855b063f95ab4e40d2da50441a782c45e4f0b9b842ab03",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:35:07Z"
+    },
+    "barislabs/vatter-unimodality": {
+      "full_name": "barislabs/vatter-unimodality",
+      "head_sha": "c80f5add42c1dacda49ad869366b3fa64190de61",
+      "bundle": "bundles/barislabs__vatter-unimodality.tar.gz",
+      "bundle_bytes": 217083,
+      "lean_files": 134,
+      "sha256": "78a569db967713ebd0e98ded7accb7e7a7300c9653f770a014984cd1378d5a00",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:35:07Z"
+    },
+    "volodimier/rms-diameter": {
+      "full_name": "volodimier/rms-diameter",
+      "head_sha": "de55067fd43fd9ec5bca3cd8e22780817dd499e9",
+      "bundle": "bundles/volodimier__rms-diameter.tar.gz",
+      "bundle_bytes": 38139,
+      "lean_files": 35,
+      "sha256": "ea0871f52bd1ab8dbf0f125472f53206e88f8c271890c0667552c486d09c09d6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:35:07Z"
+    },
+    "jcy13220675751-png/extremal-sine-sums": {
+      "full_name": "jcy13220675751-png/extremal-sine-sums",
+      "head_sha": "3510b027ba9328b28bfe50987cc2a3c6f1e22b81",
+      "bundle": "bundles/jcy13220675751-png__extremal-sine-sums.tar.gz",
+      "bundle_bytes": 447134,
+      "lean_files": 210,
+      "sha256": "dd389e76cd4575958255bf459461ec5a000f3689932dc4f2d13b39c8f36ddc7f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:35:07Z"
+    },
+    "david44hello/paper_blackadar_1985_semiprojective_two_sphere": {
+      "full_name": "david44hello/paper_blackadar_1985_semiprojective_two_sphere",
+      "head_sha": "512e3d9e6a6d688ba552d062e076366f755af3fe",
+      "bundle": "bundles/david44hello__paper_blackadar_1985_semiprojective_two_sphere.tar.gz",
+      "bundle_bytes": 140426,
+      "lean_files": 48,
+      "sha256": "0976a74c755fa650419d8d97158dd1c04018b3315b998d15e160155d8c2842fd",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:35:07Z"
     }
   }
 }
