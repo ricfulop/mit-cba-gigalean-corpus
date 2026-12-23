@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-23T12:39:34Z",
+  "updated_at_utc": "2026-12-23T18:34:52Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -23,13 +23,13 @@
     },
     "Sanexxxx777/ProofForge": {
       "full_name": "Sanexxxx777/ProofForge",
-      "head_sha": "4c07d6fa72660ac3370df509cbb7efd0386cc869",
+      "head_sha": "b4ca863b52ee401591207f5da5fe77e2c005d6df",
       "bundle": "bundles/Sanexxxx777__ProofForge.tar.gz",
-      "bundle_bytes": 13054,
+      "bundle_bytes": 13157,
       "lean_files": 2,
-      "sha256": "a8e47c465a354e77f19356c71a2f9d4c1dc454dfc91bb62ab02c104350443195",
+      "sha256": "8751e50b2da6ae26305f81a480c34ab0a59b8ac56279ff178e80eb847ec212db",
       "status": "updated",
-      "updated_at_utc": "2026-12-07T06:52:16Z"
+      "updated_at_utc": "2026-12-23T18:34:51Z"
     },
     "google-deepmind/formal-papers-2007": {
       "full_name": "google-deepmind/formal-papers-2007",
@@ -15555,13 +15555,13 @@
     },
     "ricfulop/gigalean-lean4": {
       "full_name": "ricfulop/gigalean-lean4",
-      "head_sha": "4531746c23f98a1c3178ecf8f415016dfe7e1163",
+      "head_sha": "ed95604ac401d037c2cc2923adb4cfeb10e4cf7e",
       "bundle": "bundles/ricfulop__gigalean-lean4.tar.gz",
-      "bundle_bytes": 6443,
+      "bundle_bytes": 8036,
       "lean_files": 3,
-      "sha256": "a0c7d01f37fda17157225c114ff9ad0f1eade871612e896d8f00b4203a4d71d9",
+      "sha256": "b1e9a54b9034c8e0b67ba1969abb08239342ad11ef92c193741678ffdaa2cfa8",
       "status": "updated",
-      "updated_at_utc": "2026-12-12T18:38:59Z"
+      "updated_at_utc": "2026-12-23T18:34:51Z"
     },
     "Ranbaixin/mo-515847-lean": {
       "full_name": "Ranbaixin/mo-515847-lean",
@@ -26815,13 +26815,13 @@
     },
     "Quasimondo/Quasimondo-Lean": {
       "full_name": "Quasimondo/Quasimondo-Lean",
-      "head_sha": "58b7a97bba93376dc50dacf94dfcfc244f686908",
+      "head_sha": "32d54a8593e9ef520a80de472790782067871c9d",
       "bundle": "bundles/Quasimondo__Quasimondo-Lean.tar.gz",
-      "bundle_bytes": 4257,
-      "lean_files": 2,
-      "sha256": "eb973c80f08b5f59c3cf6fa57fbf715a09d50a8c4e41eda3292ef2b2aca3755c",
+      "bundle_bytes": 4900,
+      "lean_files": 4,
+      "sha256": "3934b4d5bb3ce4b61b87368683d9ee44a049c0a22c5326ddb81dbdeef285abc3",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T12:36:25Z"
+      "updated_at_utc": "2026-12-23T18:34:52Z"
     },
     "sehoon-prolly/digit-product-chains": {
       "full_name": "sehoon-prolly/digit-product-chains",
@@ -27872,6 +27872,126 @@
       "sha256": "73398d8b9044e56a4c0f1d49a0cc5cd5339ee4ab731e399ea99499c3690eabbf",
       "status": "updated",
       "updated_at_utc": "2026-12-22T18:37:03Z"
+    },
+    "Ranbaixin/four-point-weber": {
+      "full_name": "Ranbaixin/four-point-weber",
+      "head_sha": "f9640ac934e6b58ac5a5b518db6bb4610b8ffa16",
+      "bundle": "bundles/Ranbaixin__four-point-weber.tar.gz",
+      "bundle_bytes": 15142,
+      "lean_files": 2,
+      "sha256": "0064deb3b16c677f6f79b214d0e3a8d818c831e1999a2a3ee03793749126ae0f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:51Z"
+    },
+    "sohan-bhat/merca-divisor-conjectures-lean": {
+      "full_name": "sohan-bhat/merca-divisor-conjectures-lean",
+      "head_sha": "ba540275640c42c6d3358a61db22e22bfd3a7653",
+      "bundle": "bundles/sohan-bhat__merca-divisor-conjectures-lean.tar.gz",
+      "bundle_bytes": 17432,
+      "lean_files": 3,
+      "sha256": "f4d2ce2d5284350e859fdc0adc6c3d7b2944cf7627d954c90c7f69fd3441ed6b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:51Z"
+    },
+    "SeanYooo/erdos1045-even": {
+      "full_name": "SeanYooo/erdos1045-even",
+      "head_sha": "056af90d9c12acf2a09c40dd97339d27affb5d91",
+      "bundle": "bundles/SeanYooo__erdos1045-even.tar.gz",
+      "bundle_bytes": 14376,
+      "lean_files": 2,
+      "sha256": "e661d805a249c5444d16f6feee006d80203b926811e2efc867c9210ce608ab5e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:52Z"
+    },
+    "TWildberger/litt-1-eisenstein-algebraic-ode": {
+      "full_name": "TWildberger/litt-1-eisenstein-algebraic-ode",
+      "head_sha": "d10d3ccb35a8b35e7bac50d705ee8d5d0e411e99",
+      "bundle": "bundles/TWildberger__litt-1-eisenstein-algebraic-ode.tar.gz",
+      "bundle_bytes": 15647,
+      "lean_files": 4,
+      "sha256": "4038c2f993b34b87e481f6d623368ea5de7261ce2b06224c829d354928ca26c9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:52Z"
+    },
+    "nicogarrr/erdos-64-j29-m9": {
+      "full_name": "nicogarrr/erdos-64-j29-m9",
+      "head_sha": "6930990e0a2bfa5ddabc675f92302eeef1be25cc",
+      "bundle": "bundles/nicogarrr__erdos-64-j29-m9.tar.gz",
+      "bundle_bytes": 23167,
+      "lean_files": 2,
+      "sha256": "36a8570386d4f37475c8a3289e634f21d649ba18f3b1355536581ea5e936c1dc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:52Z"
+    },
+    "cbnnexus/covering-array-weighted-pairs": {
+      "full_name": "cbnnexus/covering-array-weighted-pairs",
+      "head_sha": "dc5331f969fead37fa9f91b3167284645f068874",
+      "bundle": "bundles/cbnnexus__covering-array-weighted-pairs.tar.gz",
+      "bundle_bytes": 23740,
+      "lean_files": 2,
+      "sha256": "33f9a10609e171c1fbeaf373164dc9790620b2f55998434bc8e53fd8b64be2ce",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:52Z"
+    },
+    "Ranbaixin/quadratic-mersenne-divisors": {
+      "full_name": "Ranbaixin/quadratic-mersenne-divisors",
+      "head_sha": "ecd458c38f24cf16c9436ea5dd3997f0758906c8",
+      "bundle": "bundles/Ranbaixin__quadratic-mersenne-divisors.tar.gz",
+      "bundle_bytes": 19026,
+      "lean_files": 2,
+      "sha256": "f4087686944d4f76dc6b2725523fd3a2668fbace6030f3c848d68316136bcf49",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:52Z"
+    },
+    "TWildberger/oeis-a226163-legendre-factorial-det": {
+      "full_name": "TWildberger/oeis-a226163-legendre-factorial-det",
+      "head_sha": "30e985e20dabe597a64e1bd068f676295dc1cd0e",
+      "bundle": "bundles/TWildberger__oeis-a226163-legendre-factorial-det.tar.gz",
+      "bundle_bytes": 20812,
+      "lean_files": 4,
+      "sha256": "1c279b1a2b44ae6169003c5eb809e35cf9a32d074f164f40b3d0dc4939bb151a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:52Z"
+    },
+    "LegatronX/majority-margins-lean": {
+      "full_name": "LegatronX/majority-margins-lean",
+      "head_sha": "1906f3931117e9b20c22a17bf8e10496a6774e57",
+      "bundle": "bundles/LegatronX__majority-margins-lean.tar.gz",
+      "bundle_bytes": 19758,
+      "lean_files": 2,
+      "sha256": "2cdb7447e0081e9e33fac65a532b0cd52a170f3cca805d99196682ab3cabf4eb",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:52Z"
+    },
+    "seshubonam/collatz-syracuse-wave1-lean": {
+      "full_name": "seshubonam/collatz-syracuse-wave1-lean",
+      "head_sha": "5d33d6c215b0fb71205d4c5040ef6430f5fc536d",
+      "bundle": "bundles/seshubonam__collatz-syracuse-wave1-lean.tar.gz",
+      "bundle_bytes": 24545,
+      "lean_files": 3,
+      "sha256": "5a549ea9d677e738bc42c66406bf5f2dabdebde827707a39927779733003c558",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:52Z"
+    },
+    "Ranbaixin/shared-prime-endpoints": {
+      "full_name": "Ranbaixin/shared-prime-endpoints",
+      "head_sha": "e3522917883a676940adf8df728892e88eb97e7a",
+      "bundle": "bundles/Ranbaixin__shared-prime-endpoints.tar.gz",
+      "bundle_bytes": 25331,
+      "lean_files": 2,
+      "sha256": "75e7e7ef60bccda2b6ffda514ad59d46d65e3ebcc7dcffc94622e77cd3fa3fe9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:52Z"
+    },
+    "TWildberger/erdos-620-shearer-erdos-rogers": {
+      "full_name": "TWildberger/erdos-620-shearer-erdos-rogers",
+      "head_sha": "b215cd2d7e7a721b8687c3bab5263c6ce71bc9f6",
+      "bundle": "bundles/TWildberger__erdos-620-shearer-erdos-rogers.tar.gz",
+      "bundle_bytes": 25756,
+      "lean_files": 4,
+      "sha256": "7e81bda63ad672edc2f91804f78409895b9b602ee7b2e5135378f53b7e735681",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:52Z"
     }
   }
 }
