@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-23T18:36:29Z",
+  "updated_at_utc": "2026-12-23T18:36:35Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -379,13 +379,13 @@
     },
     "google-deepmind/formal-papers-2013": {
       "full_name": "google-deepmind/formal-papers-2013",
-      "head_sha": "995836181b2b1a21dcf59899da1093e02b303ffd",
+      "head_sha": "6b60e80b298aef2db83865b8c3d1d138ea6e2d18",
       "bundle": "bundles/google-deepmind__formal-papers-2013.tar.gz",
-      "bundle_bytes": 7097068,
+      "bundle_bytes": 7097811,
       "lean_files": 726,
-      "sha256": "969e9106de311a5a392b00962407de0a2ea35ffad47403defe7d563c8bea9ee3",
+      "sha256": "459653d742fc428adb8ca2b771cba872429142ee6721a9a584eddeecff3c52e2",
       "status": "updated",
-      "updated_at_utc": "2026-12-12T06:46:08Z"
+      "updated_at_utc": "2026-12-23T18:35:25Z"
     },
     "google-deepmind/formal-papers-2012": {
       "full_name": "google-deepmind/formal-papers-2012",
@@ -1727,13 +1727,13 @@
     },
     "vihdzp/combinatorial-games": {
       "full_name": "vihdzp/combinatorial-games",
-      "head_sha": "6b1de25631d59c0042ac94b40ae2f27ccfbf0e53",
+      "head_sha": "a93511ec369435aa4fd949853865c5da4391e085",
       "bundle": "bundles/vihdzp__combinatorial-games.tar.gz",
-      "bundle_bytes": 248220,
-      "lean_files": 72,
-      "sha256": "a88257782b165abe8b15e1bebe5274ede458d9de3c3af4f1cfe550e3c0d8c0a8",
+      "bundle_bytes": 250114,
+      "lean_files": 73,
+      "sha256": "c33184e53e79920818de58aef675170a8765a18784f375b3c8ac568098d83a54",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T06:40:59Z"
+      "updated_at_utc": "2026-12-23T18:35:24Z"
     },
     "AxiomMath/Weil": {
       "full_name": "AxiomMath/Weil",
@@ -3527,13 +3527,13 @@
     },
     "leanprover/lean-kernel-arena": {
       "full_name": "leanprover/lean-kernel-arena",
-      "head_sha": "e1b0de229177a1bc8dedca2280c250e3c287d2e8",
+      "head_sha": "04e57d4cd87d31f5dc7b5f105573bfea344d3e8c",
       "bundle": "bundles/leanprover__lean-kernel-arena.tar.gz",
-      "bundle_bytes": 115227,
-      "lean_files": 131,
-      "sha256": "bb3beacd45df11530ccca1c9d1b1211239d0381792c419b78ca76fdfe76baa38",
+      "bundle_bytes": 116080,
+      "lean_files": 134,
+      "sha256": "e426d9f37c65b2908b70a1fe7b2d5af108df108de993be5e2c6b2ca8c3982204",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T18:34:42Z"
+      "updated_at_utc": "2026-12-23T18:35:25Z"
     },
     "ilyasergey/langlib": {
       "full_name": "ilyasergey/langlib",
@@ -13595,13 +13595,13 @@
     },
     "david44hello/paper_blocki_pluricomplex_green_c2": {
       "full_name": "david44hello/paper_blocki_pluricomplex_green_c2",
-      "head_sha": "ae0115fa47095bbc45379abf5b9df7f0deb65baa",
+      "head_sha": "c06345d934e20cb996627f6cb0184b8e4d679cc8",
       "bundle": "bundles/david44hello__paper_blocki_pluricomplex_green_c2.tar.gz",
-      "bundle_bytes": 379338,
+      "bundle_bytes": 379671,
       "lean_files": 21,
-      "sha256": "ad36a4c64c4473a485d009dead1485bf67dc2404a10cd05c036428dff80c6c3a",
+      "sha256": "d5b4bfab33a41c08756fce6c8ea74a7e557a332cbb7af4b9ed2c603e00f241cb",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T18:34:41Z"
+      "updated_at_utc": "2026-12-23T18:35:25Z"
     },
     "mathdiscoveries/the-ouroboros-conjecture": {
       "full_name": "mathdiscoveries/the-ouroboros-conjecture",
@@ -13695,23 +13695,23 @@
     },
     "david44hello/paper_mps-horseshoe-conjecture": {
       "full_name": "david44hello/paper_mps-horseshoe-conjecture",
-      "head_sha": "908b0aad3e8ca13d48719d884ec3e64d01e2ddc3",
+      "head_sha": "b384a60d1bc40d987a5c672f924b35daef5f735e",
       "bundle": "bundles/david44hello__paper_mps-horseshoe-conjecture.tar.gz",
-      "bundle_bytes": 447908,
-      "lean_files": 32,
-      "sha256": "7ffecd629cc1f017f61875c9208d7afa45a7e5144b9ad24ceeb0f8907966586c",
+      "bundle_bytes": 617336,
+      "lean_files": 65,
+      "sha256": "00ca6fef7795f7fa70d9ff5bbe282e8c09f1afc1a4bdeaf6d6fdab9f36b9cec5",
       "status": "updated",
-      "updated_at_utc": "2026-12-11T00:55:47Z"
+      "updated_at_utc": "2026-12-23T18:35:24Z"
     },
     "david44hello/paper_ding-clutter-common-apex-lehman": {
       "full_name": "david44hello/paper_ding-clutter-common-apex-lehman",
-      "head_sha": "67eb072478c0ba0d89a0a33e3970afcdfdfd77ba",
+      "head_sha": "09547e25f89f87a2d3705f81a35e4401f17f88b0",
       "bundle": "bundles/david44hello__paper_ding-clutter-common-apex-lehman.tar.gz",
-      "bundle_bytes": 351257,
+      "bundle_bytes": 350970,
       "lean_files": 21,
-      "sha256": "c06a05048d0137b153e71cb33f76df9d0d40d02d0287344930a2f053c3b874e7",
+      "sha256": "96545f118fb0026fe092476a0cbd5791f73a3bb23dff8af6cd9d88b69a315ea7",
       "status": "updated",
-      "updated_at_utc": "2026-12-20T18:34:46Z"
+      "updated_at_utc": "2026-12-23T18:35:24Z"
     },
     "0xAttrition/four-way-disjoint-tournament": {
       "full_name": "0xAttrition/four-way-disjoint-tournament",
@@ -24115,13 +24115,13 @@
     },
     "david44hello/paper_constant-rate-robust-passive-quantum-memory": {
       "full_name": "david44hello/paper_constant-rate-robust-passive-quantum-memory",
-      "head_sha": "08c8d0259944ae3e649471f20f284f9c7d26d4d3",
+      "head_sha": "4f964537fcc8995376c56abc8bea3f5f819c206d",
       "bundle": "bundles/david44hello__paper_constant-rate-robust-passive-quantum-memory.tar.gz",
-      "bundle_bytes": 331446,
-      "lean_files": 120,
-      "sha256": "c12e0bc8f9a81a6136f70ee78c3d2175158875f38a635139b42cfb52d0a0fd0c",
+      "bundle_bytes": 328890,
+      "lean_files": 113,
+      "sha256": "ac4d8a63061ac6409c2c8717e45604ae8aed13eff69181179ca5dd5918a47220",
       "status": "updated",
-      "updated_at_utc": "2026-12-20T18:34:46Z"
+      "updated_at_utc": "2026-12-23T18:35:23Z"
     },
     "gaato/math": {
       "full_name": "gaato/math",
@@ -24175,13 +24175,13 @@
     },
     "peigongdsd/gate": {
       "full_name": "peigongdsd/gate",
-      "head_sha": "6820e37a24e2307331be33ed1e01af0cab5c5dc9",
+      "head_sha": "2a4eb982394cdcf0b07c18d49ed27664640bd5e3",
       "bundle": "bundles/peigongdsd__gate.tar.gz",
-      "bundle_bytes": 473984,
+      "bundle_bytes": 473986,
       "lean_files": 228,
-      "sha256": "2c7f52fc021b3858266579bb3526ac391638d1c2c244b961b678ab4839d223ff",
+      "sha256": "b451f0317eb8687025aa8c405fb4d3ded98a464b988677c15991abebf66e6139",
       "status": "updated",
-      "updated_at_utc": "2026-12-21T18:34:23Z"
+      "updated_at_utc": "2026-12-23T18:35:26Z"
     },
     "vltanh/lean4-quadratic-probing": {
       "full_name": "vltanh/lean4-quadratic-probing",
@@ -27735,13 +27735,13 @@
     },
     "david44hello/paper_doped-hubbard-magnetic-coexistence-hole-binding": {
       "full_name": "david44hello/paper_doped-hubbard-magnetic-coexistence-hole-binding",
-      "head_sha": "a163978c8c5fe1c28dec9c438a464b4913064f42",
+      "head_sha": "1092dd9b4a9f444401cdff071add54646691b6ec",
       "bundle": "bundles/david44hello__paper_doped-hubbard-magnetic-coexistence-hole-binding.tar.gz",
-      "bundle_bytes": 692399,
+      "bundle_bytes": 692763,
       "lean_files": 234,
-      "sha256": "8997ec14004e7dbba4b712ac3091de1cc2978f9797a17cdc4f90c2d9934f106b",
+      "sha256": "b228ed04c38429e6ae42655cc921f48d6d6eadccbb2cc94ee9e6b25dc79771b2",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T18:34:40Z"
+      "updated_at_utc": "2026-12-23T18:35:26Z"
     },
     "tuomokuusi/SOLAareunique": {
       "full_name": "tuomokuusi/SOLAareunique",
@@ -29502,6 +29502,66 @@
       "sha256": "2bdc3c6212b994aa56b94225986396b814e9d85f06b5d980d7521a27d69554b5",
       "status": "updated",
       "updated_at_utc": "2026-12-23T18:35:23Z"
+    },
+    "igor-kortchemski/growth-fragmentation-martingales": {
+      "full_name": "igor-kortchemski/growth-fragmentation-martingales",
+      "head_sha": "f79d43fef634ac61fc02a05cc04cead973b6984c",
+      "bundle": "bundles/igor-kortchemski__growth-fragmentation-martingales.tar.gz",
+      "bundle_bytes": 2897240,
+      "lean_files": 1211,
+      "sha256": "a4f432c3e0ab25f13f9f24921988200a2c54132ca8d798ea5ba42345dddb68c5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:35:24Z"
+    },
+    "david44hello/paper_optical-cavity-chemistry-paradox": {
+      "full_name": "david44hello/paper_optical-cavity-chemistry-paradox",
+      "head_sha": "21b21cd06937411c1d0b3b2db9c9e5f469522be9",
+      "bundle": "bundles/david44hello__paper_optical-cavity-chemistry-paradox.tar.gz",
+      "bundle_bytes": 353678,
+      "lean_files": 67,
+      "sha256": "7132ac84e596071b3f1ee6cbeeff432d6be7baa8667078a3c14b34f0bd8b726d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:35:24Z"
+    },
+    "david44hello/paper_kac-spin-glass-frsb": {
+      "full_name": "david44hello/paper_kac-spin-glass-frsb",
+      "head_sha": "a69a0039aaf4ca8ede8b04d02095eb14c7f4abf6",
+      "bundle": "bundles/david44hello__paper_kac-spin-glass-frsb.tar.gz",
+      "bundle_bytes": 922891,
+      "lean_files": 341,
+      "sha256": "4c6cf11c781ccad5f8f6fc3353bc6f4d13d478c414ec6b5fb07784a486267de4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:35:24Z"
+    },
+    "joangorting/ainders-truncated-cube-translative-palomar": {
+      "full_name": "joangorting/ainders-truncated-cube-translative-palomar",
+      "head_sha": "729799d0c89bf00cb423de5de43d1aca81af81f3",
+      "bundle": "bundles/joangorting__ainders-truncated-cube-translative-palomar.tar.gz",
+      "bundle_bytes": 4594331,
+      "lean_files": 38,
+      "sha256": "293d656e1b60d8cd3e7dda23d74050091e05643df8cb75bbd17a5da83effe296",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:35:25Z"
+    },
+    "david44hello/paper_hard-sphere-landau-lifshitz-fluctuations": {
+      "full_name": "david44hello/paper_hard-sphere-landau-lifshitz-fluctuations",
+      "head_sha": "f0bb53b752496e9d6efabfaee57faf819b2c8d23",
+      "bundle": "bundles/david44hello__paper_hard-sphere-landau-lifshitz-fluctuations.tar.gz",
+      "bundle_bytes": 2191899,
+      "lean_files": 524,
+      "sha256": "0e03a45a9bd0eb3b6c05eabc880caae6abc6e37dd4db262ad46afa01a3e778dc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:35:26Z"
+    },
+    "linh-math-proofs/szykula-avg-reset-o-sqrt-n-whp-expectation-and-lower-tail": {
+      "full_name": "linh-math-proofs/szykula-avg-reset-o-sqrt-n-whp-expectation-and-lower-tail",
+      "head_sha": "7e0c5722d8ec84f0eb505e81b64313c00d2a3843",
+      "bundle": "bundles/linh-math-proofs__szykula-avg-reset-o-sqrt-n-whp-expectation-and-lower-tail.tar.gz",
+      "bundle_bytes": 854722,
+      "lean_files": 30,
+      "sha256": "10d9eee63ef72f103db326643f5dcdc78fba6d9cbe8c4477380985cd666c4495",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:35:26Z"
     }
   }
 }
