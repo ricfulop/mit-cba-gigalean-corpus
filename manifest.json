@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-23T18:36:08Z",
+  "updated_at_utc": "2026-12-23T18:36:14Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -4447,13 +4447,13 @@
     },
     "nakanoasaservice/uuid58": {
       "full_name": "nakanoasaservice/uuid58",
-      "head_sha": "8f367e7f1175a4f32e72593edc33f35d4915f823",
+      "head_sha": "607b4de600b25868ce31ea2ce3f9afce19e8cceb",
       "bundle": "bundles/nakanoasaservice__uuid58.tar.gz",
-      "bundle_bytes": 69078,
+      "bundle_bytes": 69075,
       "lean_files": 25,
-      "sha256": "4744308ba3744db2bcb41e12840a38ca7fce4bc7bcda7476d9dc9f0f42aab620",
+      "sha256": "448f665c83976ef7ca0521a31e57f92545b47d4b0450e0e80b86968bca5f0141",
       "status": "updated",
-      "updated_at_utc": "2026-12-21T12:37:50Z"
+      "updated_at_utc": "2026-12-23T18:35:13Z"
     },
     "scidonia/leanin": {
       "full_name": "scidonia/leanin",
@@ -5827,13 +5827,13 @@
     },
     "MichaelStollBayreuth/HyperellipticCurves": {
       "full_name": "MichaelStollBayreuth/HyperellipticCurves",
-      "head_sha": "6099617c61e2b2b0550059e40de9ff9028b0bb1c",
+      "head_sha": "98b1e69ea36f62c0e795325b63c09f093597b518",
       "bundle": "bundles/MichaelStollBayreuth__HyperellipticCurves.tar.gz",
-      "bundle_bytes": 829990,
+      "bundle_bytes": 828631,
       "lean_files": 326,
-      "sha256": "193b8539809b4c9e8c64aba735f2b72d9b782c06738fcea7c2319cb6faee7209",
+      "sha256": "d10a29bfbe91f7ea71db8b94b3f1420e02f61272314f17e697bbccc74e3b9c72",
       "status": "updated",
-      "updated_at_utc": "2026-12-09T18:36:54Z"
+      "updated_at_utc": "2026-12-23T18:35:14Z"
     },
     "kaspanet/docs": {
       "full_name": "kaspanet/docs",
@@ -6296,13 +6296,13 @@
     },
     "dg996/dvns-law": {
       "full_name": "dg996/dvns-law",
-      "head_sha": "61c05cabc662f83399c70e161a9e30b88492ffcf",
+      "head_sha": "987864bbadcf94d8801dcef23b4104410c93eb74",
       "bundle": "bundles/dg996__dvns-law.tar.gz",
-      "bundle_bytes": 143723,
+      "bundle_bytes": 156184,
       "lean_files": 20,
-      "sha256": "643da6c2ae71c3f5f2df751bd298b77827c805557768c487325d48dfbfb39350",
+      "sha256": "f36b32806b1dc22b29b061d1075cd4b650e3f829ecda6e04407004914dbd9d53",
       "status": "updated",
-      "updated_at_utc": "2026-12-13T12:41:49Z"
+      "updated_at_utc": "2026-12-23T18:35:15Z"
     },
     "SamuelSchlesinger/leanlings": {
       "full_name": "SamuelSchlesinger/leanlings",
@@ -9356,13 +9356,13 @@
     },
     "atuzlak/kicad-splitplane": {
       "full_name": "atuzlak/kicad-splitplane",
-      "head_sha": "b0dd8ad91d3e0660b64608740614c9559dc8f8e4",
+      "head_sha": "087c071f09442920547838c64f8a7d8c1906b860",
       "bundle": "bundles/atuzlak__kicad-splitplane.tar.gz",
-      "bundle_bytes": 109403,
+      "bundle_bytes": 109405,
       "lean_files": 19,
-      "sha256": "7d906a852578ffea0f731d88db85887ec164db11535d257e2db25fa69d079588",
+      "sha256": "00d13dccc2bde6cee65f80ac067b7a73040a092b883a94c44b009f4b66deea59",
       "status": "updated",
-      "updated_at_utc": "2026-12-18T18:34:28Z"
+      "updated_at_utc": "2026-12-23T18:35:13Z"
     },
     "Arthur742Ramos/Metatheory": {
       "full_name": "Arthur742Ramos/Metatheory",
@@ -19665,13 +19665,13 @@
     },
     "david44hello/paper_siegel-hilbert-periods": {
       "full_name": "david44hello/paper_siegel-hilbert-periods",
-      "head_sha": "9027b293bb134095510be523d8e51b4e812f94e2",
+      "head_sha": "9b6a1a9db654aa445bd78b31c333915380fe0801",
       "bundle": "bundles/david44hello__paper_siegel-hilbert-periods.tar.gz",
-      "bundle_bytes": 90716,
+      "bundle_bytes": 91026,
       "lean_files": 20,
-      "sha256": "e2b7dcbb05b40dbdb928b1dd0ec93140beb256b40ba3e3f03a554c93cd643916",
+      "sha256": "f0c2a0e6a1de9367a26dfb6575b5d56699da26a277277b0c71067d3442b5eb64",
       "status": "updated",
-      "updated_at_utc": "2026-12-18T12:36:37Z"
+      "updated_at_utc": "2026-12-23T18:35:14Z"
     },
     "vltanh/lean4-shields-kazarinoff": {
       "full_name": "vltanh/lean4-shields-kazarinoff",
@@ -21585,13 +21585,13 @@
     },
     "twinheterodox/factorial-series": {
       "full_name": "twinheterodox/factorial-series",
-      "head_sha": "3c4c58c4cf3092e5fc3602c9e5a1e2cb0e1f092a",
+      "head_sha": "c21c7906ed4224303a62cae6cf8ded93a7d12f82",
       "bundle": "bundles/twinheterodox__factorial-series.tar.gz",
-      "bundle_bytes": 60864,
+      "bundle_bytes": 60871,
       "lean_files": 74,
-      "sha256": "283c396f8009aa2f4344b484c0815e8c8ca8d4c7b2a2e5f6e1206613f60d278d",
+      "sha256": "bc3a58353cd3c5c30137db5376ae47c743e6581631dab2b800a30659dbb49bdc",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T06:36:38Z"
+      "updated_at_utc": "2026-12-23T18:35:12Z"
     },
     "max-otc/crx-erdos-212": {
       "full_name": "max-otc/crx-erdos-212",
@@ -23855,13 +23855,13 @@
     },
     "GurdjieffTrader/lean-aportes": {
       "full_name": "GurdjieffTrader/lean-aportes",
-      "head_sha": "4b2ab632098bbf3c570ab780f73a434fd52f00f0",
+      "head_sha": "d6a4a6e39dbf21728bc818a215ea44f45b0b5c74",
       "bundle": "bundles/GurdjieffTrader__lean-aportes.tar.gz",
-      "bundle_bytes": 527053,
-      "lean_files": 119,
-      "sha256": "d13c3065ff1023b6e252ab1efef5c0fdcc26e57d944a0668539b95f5f1b1a273",
+      "bundle_bytes": 587098,
+      "lean_files": 150,
+      "sha256": "79fc4ec3954fe67d01b7ced52537a130ec9f9eba9c40e3903c7831cb0e5a095b",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T12:37:46Z"
+      "updated_at_utc": "2026-12-23T18:35:12Z"
     },
     "bocowgill/uniform-nash-spline-certificates": {
       "full_name": "bocowgill/uniform-nash-spline-certificates",
@@ -25235,13 +25235,13 @@
     },
     "david44hello/paper_2d-thermal-triviality-joint-separability-barriers": {
       "full_name": "david44hello/paper_2d-thermal-triviality-joint-separability-barriers",
-      "head_sha": "8f6c33a17460600f4d37be17aa296371e308e142",
+      "head_sha": "daff95ab2d6bba10b2b8dda6363c602a974c852b",
       "bundle": "bundles/david44hello__paper_2d-thermal-triviality-joint-separability-barriers.tar.gz",
-      "bundle_bytes": 55841,
+      "bundle_bytes": 56017,
       "lean_files": 28,
-      "sha256": "ebeb12372fc31e8a0fe702fdbfa8c67b9ac10e6051f95be10ae2987885edde8a",
+      "sha256": "855c72bc31e011e9a80f99df9bbba0be3abbc9dea5a0c1a3a38cb80a6c674436",
       "status": "updated",
-      "updated_at_utc": "2026-12-21T00:53:04Z"
+      "updated_at_utc": "2026-12-23T18:35:13Z"
     },
     "Sobral-Aelson/EndpointFN-lean": {
       "full_name": "Sobral-Aelson/EndpointFN-lean",
@@ -29232,6 +29232,76 @@
       "sha256": "65420cb8258a74e3a533dc46db947da71fb75cd6948727bd7efa0afd96accae8",
       "status": "updated",
       "updated_at_utc": "2026-12-23T18:35:11Z"
+    },
+    "joangorting/ainders-caccetta-haggkvist-96a-palomar": {
+      "full_name": "joangorting/ainders-caccetta-haggkvist-96a-palomar",
+      "head_sha": "8e45dce68bef02c196f1c9ee8a7b311cd7a301df",
+      "bundle": "bundles/joangorting__ainders-caccetta-haggkvist-96a-palomar.tar.gz",
+      "bundle_bytes": 1417128,
+      "lean_files": 120,
+      "sha256": "1959787706938779c7e844ad19133abdefe7f32a24605dff1ff3a05fc5f5d02f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:35:12Z"
+    },
+    "Sinity/tile-gcd": {
+      "full_name": "Sinity/tile-gcd",
+      "head_sha": "c057ae03dfe808552aff7c0f1e6785ae51e6efd3",
+      "bundle": "bundles/Sinity__tile-gcd.tar.gz",
+      "bundle_bytes": 111709,
+      "lean_files": 25,
+      "sha256": "337323267bccb6a8831744072b7774606a4fa4d952616d44fbb4e08d6093d77e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:35:12Z"
+    },
+    "Sinity/one-square-of-each-size": {
+      "full_name": "Sinity/one-square-of-each-size",
+      "head_sha": "909058276ef36559bee6dd2389397c4842147730",
+      "bundle": "bundles/Sinity__one-square-of-each-size.tar.gz",
+      "bundle_bytes": 175339,
+      "lean_files": 16,
+      "sha256": "e0b79702a3fa386015740a5b3343c833caeca7870b7173e3333c231d423b9504",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:35:12Z"
+    },
+    "david44hello/paper_bridson-conjecture-seifert-profinite-genus": {
+      "full_name": "david44hello/paper_bridson-conjecture-seifert-profinite-genus",
+      "head_sha": "64130cad67313962ffa96e1837c8dc4aeeecd1b3",
+      "bundle": "bundles/david44hello__paper_bridson-conjecture-seifert-profinite-genus.tar.gz",
+      "bundle_bytes": 566863,
+      "lean_files": 70,
+      "sha256": "fc9ca8e029611be9992a5edb8a91d5b08282cfda7b0f6d28812957af492d2cdf",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:35:13Z"
+    },
+    "kzhang66/witsenhausen-palomar": {
+      "full_name": "kzhang66/witsenhausen-palomar",
+      "head_sha": "f7c260c18292df3c7a2dd6cba0a2059131ea0a0b",
+      "bundle": "bundles/kzhang66__witsenhausen-palomar.tar.gz",
+      "bundle_bytes": 875219,
+      "lean_files": 995,
+      "sha256": "079f9a9e85bcd3113b9e9d1725e4f4b53624f738512fd5c389c79b9b5e72fa21",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:35:13Z"
+    },
+    "david44hello/paper_nonequilibrium-mermin-wagner-dissipation-floor": {
+      "full_name": "david44hello/paper_nonequilibrium-mermin-wagner-dissipation-floor",
+      "head_sha": "be91000503bbaf69475c2791dfe7e2db9c9e7808",
+      "bundle": "bundles/david44hello__paper_nonequilibrium-mermin-wagner-dissipation-floor.tar.gz",
+      "bundle_bytes": 220326,
+      "lean_files": 51,
+      "sha256": "86e4927625424e24fa0ee8555766b7308933007d9329cf1383dd820d988bdcca",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:35:14Z"
+    },
+    "lioristhmus/protective-withdrawal": {
+      "full_name": "lioristhmus/protective-withdrawal",
+      "head_sha": "ca9b4ae81d2c943641b007dd07da6ed21b119586",
+      "bundle": "bundles/lioristhmus__protective-withdrawal.tar.gz",
+      "bundle_bytes": 392462,
+      "lean_files": 470,
+      "sha256": "f96d90443dfe43116c57f51cff2231ce157ea0693ef81295b3d3dd716149bfa5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:35:15Z"
     }
   }
 }
