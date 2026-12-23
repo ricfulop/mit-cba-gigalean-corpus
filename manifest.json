@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-23T18:34:57Z",
+  "updated_at_utc": "2026-12-23T18:35:04Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -15585,13 +15585,13 @@
     },
     "ricfulop/gigalean-vscode": {
       "full_name": "ricfulop/gigalean-vscode",
-      "head_sha": "1fc4d423212262b6db7b490a54d94850696fc0a2",
+      "head_sha": "ede184095fac7092e17231643005df35583fcf15",
       "bundle": "bundles/ricfulop__gigalean-vscode.tar.gz",
-      "bundle_bytes": 6336,
+      "bundle_bytes": 6606,
       "lean_files": 1,
-      "sha256": "0850923a706802f5d153cfede56a2d4815c1441540a55c045d2813a8cfdf117e",
+      "sha256": "be3a9fc889dab3263e04d1edc08b21e3ae7c62a46a2221767559d0d7f10e04d0",
       "status": "updated",
-      "updated_at_utc": "2026-12-13T01:00:02Z"
+      "updated_at_utc": "2026-12-23T18:34:54Z"
     },
     "Ranbaixin/mo-516332": {
       "full_name": "Ranbaixin/mo-516332",
@@ -28142,6 +28142,146 @@
       "sha256": "518816e4536c15a219ad7080b451f6cb1640fd73f88c7c122c23f91a619d8a6a",
       "status": "updated",
       "updated_at_utc": "2026-12-23T18:34:54Z"
+    },
+    "mk1over137-source/hopf-casimir": {
+      "full_name": "mk1over137-source/hopf-casimir",
+      "head_sha": "61a8cf1fb046047c5277f75b20fcac7b632ea72f",
+      "bundle": "bundles/mk1over137-source__hopf-casimir.tar.gz",
+      "bundle_bytes": 44733,
+      "lean_files": 15,
+      "sha256": "8c5d26b24f19e67042fe3764efd57019cb65f6bd0467f2eb05475491e70fc4ee",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:54Z"
+    },
+    "TWildberger/wowii-leaf-bounds-and-counterexamples": {
+      "full_name": "TWildberger/wowii-leaf-bounds-and-counterexamples",
+      "head_sha": "1a64c41e46602490bb65620ca2939ea9cfc5771d",
+      "bundle": "bundles/TWildberger__wowii-leaf-bounds-and-counterexamples.tar.gz",
+      "bundle_bytes": 48390,
+      "lean_files": 4,
+      "sha256": "89ffa0d1d0dc98dd12189ffb116db5483fbafa2f9cd4a8ae20d92a214398f9bc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:54Z"
+    },
+    "davidturturean/robust-sensitivity": {
+      "full_name": "davidturturean/robust-sensitivity",
+      "head_sha": "443fbfaa4d803b83ffee0ff14decc48c97894085",
+      "bundle": "bundles/davidturturean__robust-sensitivity.tar.gz",
+      "bundle_bytes": 38615,
+      "lean_files": 20,
+      "sha256": "d9f41b5a063bcc81a6682fa7c55a6e9050150710b8d7a06222a626bddcf9e871",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:54Z"
+    },
+    "TWildberger/kourovka-coprime-commutators-and-orbits": {
+      "full_name": "TWildberger/kourovka-coprime-commutators-and-orbits",
+      "head_sha": "937636e3388180ed4d971f2bd95b89ce6d6cb485",
+      "bundle": "bundles/TWildberger__kourovka-coprime-commutators-and-orbits.tar.gz",
+      "bundle_bytes": 49728,
+      "lean_files": 5,
+      "sha256": "7aa887af9ac9564068d4a378ac041a343d61e5559a165c0a69bc605255d77ae7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:54Z"
+    },
+    "rolottr/erdos-1011-five-colour-46": {
+      "full_name": "rolottr/erdos-1011-five-colour-46",
+      "head_sha": "7d0e1013f03cabb39c3ef04b02da3ec339d9e277",
+      "bundle": "bundles/rolottr__erdos-1011-five-colour-46.tar.gz",
+      "bundle_bytes": 30622,
+      "lean_files": 7,
+      "sha256": "77214077b39ecd94abca877dc604bea528a88ee32af33701794b248c674c4e1b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:55Z"
+    },
+    "RoaminS/oqp35-universal-bounds-lean4": {
+      "full_name": "RoaminS/oqp35-universal-bounds-lean4",
+      "head_sha": "04b7261ad26ed701fb0149f09bacefb2cab22c71",
+      "bundle": "bundles/RoaminS__oqp35-universal-bounds-lean4.tar.gz",
+      "bundle_bytes": 42762,
+      "lean_files": 27,
+      "sha256": "7a1bace6a50769351642ea5e1c5353ad12e5f97e95bf7cc9480c13e9231dc145",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:55Z"
+    },
+    "DICTOR-Master/spheroid-13-rd-lean": {
+      "full_name": "DICTOR-Master/spheroid-13-rd-lean",
+      "head_sha": "084e93cb96e4796b13406544f1702b0b289fa165",
+      "bundle": "bundles/DICTOR-Master__spheroid-13-rd-lean.tar.gz",
+      "bundle_bytes": 48231,
+      "lean_files": 8,
+      "sha256": "b39eb84d0f3c8fc823fefc98fd747ed030a69f67fd56b8d503410aff4e801da1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:55Z"
+    },
+    "rexhaxyz/erdos-574-palomar": {
+      "full_name": "rexhaxyz/erdos-574-palomar",
+      "head_sha": "2c6ce46cc3a6c0e7134a6ab69b8fa318a34e699e",
+      "bundle": "bundles/rexhaxyz__erdos-574-palomar.tar.gz",
+      "bundle_bytes": 13156,
+      "lean_files": 4,
+      "sha256": "4ecf7f1a29409dff269ed274f9da671fc0e6da59f7a222cc5961ab1a24742214",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:55Z"
+    },
+    "TWildberger/oqp-38-low-dim-ppt-squared": {
+      "full_name": "TWildberger/oqp-38-low-dim-ppt-squared",
+      "head_sha": "a1149f262cde81bc328bc86feb745cca5f9632a6",
+      "bundle": "bundles/TWildberger__oqp-38-low-dim-ppt-squared.tar.gz",
+      "bundle_bytes": 66829,
+      "lean_files": 6,
+      "sha256": "7cb7ba5267e90d3a484219ac8f70cb8f2f9c59dac012bd3f130d00877b6b1349",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:55Z"
+    },
+    "bocowgill/strategy-transfer": {
+      "full_name": "bocowgill/strategy-transfer",
+      "head_sha": "0b8ef82fc4d4d6b3239564e9ce8d302676c9996b",
+      "bundle": "bundles/bocowgill__strategy-transfer.tar.gz",
+      "bundle_bytes": 27881,
+      "lean_files": 12,
+      "sha256": "b250c8f3f9b1e5ddab33ce8bf41dc250585f6181ae988f001f4e0f12fbd03ac5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:55Z"
+    },
+    "cbnnexus/gdd-block-size-four-2-5-lean": {
+      "full_name": "cbnnexus/gdd-block-size-four-2-5-lean",
+      "head_sha": "d3eb35a8188d9ef9e0a3f3164da164e3dc739d16",
+      "bundle": "bundles/cbnnexus__gdd-block-size-four-2-5-lean.tar.gz",
+      "bundle_bytes": 69529,
+      "lean_files": 21,
+      "sha256": "7f6e702cffc039c969605cfe5d210b28da9d5a1d1519f76274f1fd7131f7888f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:55Z"
+    },
+    "truth-mines/hereditarily-indecomposable-isometries": {
+      "full_name": "truth-mines/hereditarily-indecomposable-isometries",
+      "head_sha": "8a7daa90484a8b123826d89463ac27f0677f8db6",
+      "bundle": "bundles/truth-mines__hereditarily-indecomposable-isometries.tar.gz",
+      "bundle_bytes": 65989,
+      "lean_files": 22,
+      "sha256": "c32ec111dd12f628e1253a561c9805a98f86fe5c31b19374266041cc164a2dd1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:55Z"
+    },
+    "jjtripodo-lgtm/theseus-heralded-recovery": {
+      "full_name": "jjtripodo-lgtm/theseus-heralded-recovery",
+      "head_sha": "72dc18648825217c68bf401283a24e5e679921d1",
+      "bundle": "bundles/jjtripodo-lgtm__theseus-heralded-recovery.tar.gz",
+      "bundle_bytes": 69739,
+      "lean_files": 2,
+      "sha256": "3aaf358cac47be9fd3b79bea6ceacd2561045b27079248e1d33bd26c6e3cf4b6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:55Z"
+    },
+    "Gtorens/szemeredi-petruska-lean": {
+      "full_name": "Gtorens/szemeredi-petruska-lean",
+      "head_sha": "339f872da2b66e4d7c0da324c85e913550c6bb00",
+      "bundle": "bundles/Gtorens__szemeredi-petruska-lean.tar.gz",
+      "bundle_bytes": 76794,
+      "lean_files": 13,
+      "sha256": "c83ffc343484620a785ed8798c4d2a6a8c3ddaec9722122fc3486e00a5606a61",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:55Z"
     }
   }
 }
