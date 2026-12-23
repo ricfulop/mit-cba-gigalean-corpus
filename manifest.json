@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-23T18:34:52Z",
+  "updated_at_utc": "2026-12-23T18:34:57Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -27992,6 +27992,156 @@
       "sha256": "7e81bda63ad672edc2f91804f78409895b9b602ee7b2e5135378f53b7e735681",
       "status": "updated",
       "updated_at_utc": "2026-12-23T18:34:52Z"
+    },
+    "dgaz52/halperin": {
+      "full_name": "dgaz52/halperin",
+      "head_sha": "b8d73368aabdb87993ee6c481fd134b788ab6236",
+      "bundle": "bundles/dgaz52__halperin.tar.gz",
+      "bundle_bytes": 24996,
+      "lean_files": 14,
+      "sha256": "7c3e894150911854838cd3eac6fbc51aa7616fef9a54a951e83e63c6575971b6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:52Z"
+    },
+    "TWildberger/ruskey-savage-kreweras-hypercube": {
+      "full_name": "TWildberger/ruskey-savage-kreweras-hypercube",
+      "head_sha": "149c5edc2085dcc72eb668a05483a7428bdb32b5",
+      "bundle": "bundles/TWildberger__ruskey-savage-kreweras-hypercube.tar.gz",
+      "bundle_bytes": 30651,
+      "lean_files": 4,
+      "sha256": "50b7fb738a39732b811d12af369646c2c0e1a3e4ef73082ed2a467da29650a58",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:53Z"
+    },
+    "TWildberger/erdos-833-hypergraph-degree": {
+      "full_name": "TWildberger/erdos-833-hypergraph-degree",
+      "head_sha": "934f05d5015b1a1bf005272c3b27a86a42159c89",
+      "bundle": "bundles/TWildberger__erdos-833-hypergraph-degree.tar.gz",
+      "bundle_bytes": 24533,
+      "lean_files": 4,
+      "sha256": "94f74e77e40e7d4fbe463c623a2853229afa905e6ceac8340d3474093a7670bc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:53Z"
+    },
+    "SalienceCassandra/palomar-elastic-035": {
+      "full_name": "SalienceCassandra/palomar-elastic-035",
+      "head_sha": "2b57c0964b1fa22714f2453cf75330428eac2718",
+      "bundle": "bundles/SalienceCassandra__palomar-elastic-035.tar.gz",
+      "bundle_bytes": 30260,
+      "lean_files": 5,
+      "sha256": "6be131d002f658054ab7a4a478e2ca76e4b9536925ce1c98346aad7df10f4cc1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:53Z"
+    },
+    "tangodelta217/three-ququart-gupb": {
+      "full_name": "tangodelta217/three-ququart-gupb",
+      "head_sha": "726cb5f02a128c105f4b2720469669f8c6e8a578",
+      "bundle": "bundles/tangodelta217__three-ququart-gupb.tar.gz",
+      "bundle_bytes": 34140,
+      "lean_files": 2,
+      "sha256": "be0671691ee34ecb1f6e57dbbb1bfdc98067871dfa01e08c85412ab992398e42",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:53Z"
+    },
+    "fireflyprotector/erdos-1075-lean": {
+      "full_name": "fireflyprotector/erdos-1075-lean",
+      "head_sha": "1856aab3151bfddc6e5851a9e64abd8297c4cd89",
+      "bundle": "bundles/fireflyprotector__erdos-1075-lean.tar.gz",
+      "bundle_bytes": 28933,
+      "lean_files": 17,
+      "sha256": "00ca0e7793146b6fb47f0cf9331fd137b0ebd3219b2afb4f5e44951db9b4a6a2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:53Z"
+    },
+    "tunaovul/erdos576-cube-minus-edge-palomar": {
+      "full_name": "tunaovul/erdos576-cube-minus-edge-palomar",
+      "head_sha": "4e7ff74bafcb8f919bb99e29fb13145aceecd0ac",
+      "bundle": "bundles/tunaovul__erdos576-cube-minus-edge-palomar.tar.gz",
+      "bundle_bytes": 20601,
+      "lean_files": 8,
+      "sha256": "99d005cdf9ab16c40a486b4599a4758c1a1203fa259f80956836893c8606d3f2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:53Z"
+    },
+    "TWildberger/wowii-255-sharp-and-indep-counterexamples": {
+      "full_name": "TWildberger/wowii-255-sharp-and-indep-counterexamples",
+      "head_sha": "08a31db40429cbd0989b50c41455e7a747d6484e",
+      "bundle": "bundles/TWildberger__wowii-255-sharp-and-indep-counterexamples.tar.gz",
+      "bundle_bytes": 30747,
+      "lean_files": 4,
+      "sha256": "101174bd3926a5b82c650c29a8662d2afd7dff5aed6540b397b8981924b1707f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:53Z"
+    },
+    "TWildberger/oqp-15-vadd-two-qubit-spectrum": {
+      "full_name": "TWildberger/oqp-15-vadd-two-qubit-spectrum",
+      "head_sha": "b0d10e002945900e26390951948df81ea5b8aabb",
+      "bundle": "bundles/TWildberger__oqp-15-vadd-two-qubit-spectrum.tar.gz",
+      "bundle_bytes": 39379,
+      "lean_files": 5,
+      "sha256": "efc3438fa19e464aca3ac8ee3869c460e486de2ba25307e15c381b47c65d8c08",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:53Z"
+    },
+    "tunaovul/f2-ramsey-2-5-palomar": {
+      "full_name": "tunaovul/f2-ramsey-2-5-palomar",
+      "head_sha": "66b63e6211848e798c9d8d298ac2576f5e9fcf25",
+      "bundle": "bundles/tunaovul__f2-ramsey-2-5-palomar.tar.gz",
+      "bundle_bytes": 28545,
+      "lean_files": 13,
+      "sha256": "ed4e59e9bc1c6cecb7dd0eb4d0a904625a34085838c14b7a000bdbfd3c3a1bea",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:53Z"
+    },
+    "SalienceCassandra/palomar-automata": {
+      "full_name": "SalienceCassandra/palomar-automata",
+      "head_sha": "2032a70b573fe5491b7f8b1e1c1c5947c6efaa28",
+      "bundle": "bundles/SalienceCassandra__palomar-automata.tar.gz",
+      "bundle_bytes": 43841,
+      "lean_files": 2,
+      "sha256": "20f7099f1f47d80322315170e1f37f7221608d2b26f069f52a52c980e38c2bbf",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:53Z"
+    },
+    "sehoon-prolly/square-packing-12": {
+      "full_name": "sehoon-prolly/square-packing-12",
+      "head_sha": "b55b8572b82ef786d472959acc3d7e5c8d84e311",
+      "bundle": "bundles/sehoon-prolly__square-packing-12.tar.gz",
+      "bundle_bytes": 17879,
+      "lean_files": 6,
+      "sha256": "24960ecaa56a78b5b914a35d2b17e878f4c367789113b295183861da5a213736",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:53Z"
+    },
+    "haoruilee/jsp-000626-lean": {
+      "full_name": "haoruilee/jsp-000626-lean",
+      "head_sha": "45c91517ede66821888ba523e6bc3bb0c1539295",
+      "bundle": "bundles/haoruilee__jsp-000626-lean.tar.gz",
+      "bundle_bytes": 41547,
+      "lean_files": 6,
+      "sha256": "8744e3f554ec033d1c4960bc45de6ef21df6564a3cba8e90c11cdab08c3e0c20",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:54Z"
+    },
+    "joangorting/ainders-nonsep-3d-dff-lean4": {
+      "full_name": "joangorting/ainders-nonsep-3d-dff-lean4",
+      "head_sha": "5b51a1b24ab33ad0fc8afb1c1b1564865766bae7",
+      "bundle": "bundles/joangorting__ainders-nonsep-3d-dff-lean4.tar.gz",
+      "bundle_bytes": 49789,
+      "lean_files": 10,
+      "sha256": "4a65488a04b1cfb91fbb858c5071000757deba9334c50975d27003288fd450b2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:54Z"
+    },
+    "joangorting/ainders-markov-clinical-epistasis-lean4": {
+      "full_name": "joangorting/ainders-markov-clinical-epistasis-lean4",
+      "head_sha": "de1491be3030144ae3331a7465bbf2b90bc3d3f0",
+      "bundle": "bundles/joangorting__ainders-markov-clinical-epistasis-lean4.tar.gz",
+      "bundle_bytes": 53466,
+      "lean_files": 11,
+      "sha256": "518816e4536c15a219ad7080b451f6cb1640fd73f88c7c122c23f91a619d8a6a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:54Z"
     }
   }
 }
