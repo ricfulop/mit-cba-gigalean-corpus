@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-23T18:36:19Z",
+  "updated_at_utc": "2026-12-23T18:36:24Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -9696,13 +9696,13 @@
     },
     "hgoldstein95/basalt": {
       "full_name": "hgoldstein95/basalt",
-      "head_sha": "ffca97ec79534b2f75b50058cfb8655a24416920",
+      "head_sha": "f0211a8798134abe588e3ffd0f5190cb731bd2ed",
       "bundle": "bundles/hgoldstein95__basalt.tar.gz",
-      "bundle_bytes": 228425,
+      "bundle_bytes": 228411,
       "lean_files": 121,
-      "sha256": "df75ebd2127bf8ee6dadcbcc698a5059a1f34c28f03bd32b554accc4faf0d454",
+      "sha256": "f3fbe027c9c3644f2e7e19fa2e0fb8bbfcde7db760f23ba6307607f827278de5",
       "status": "updated",
-      "updated_at_utc": "2026-12-10T06:49:43Z"
+      "updated_at_utc": "2026-12-23T18:35:20Z"
     },
     "RemyDegenne/kolmogorov_extension4": {
       "full_name": "RemyDegenne/kolmogorov_extension4",
@@ -13425,23 +13425,23 @@
     },
     "david44hello/paper_moreto-character-zeros": {
       "full_name": "david44hello/paper_moreto-character-zeros",
-      "head_sha": "c9705f8e4facee54a96cf1c93e88ca5d3a3b7a8b",
+      "head_sha": "81c128a5c5229073712365a34bbd89ffcb1dbd86",
       "bundle": "bundles/david44hello__paper_moreto-character-zeros.tar.gz",
-      "bundle_bytes": 308599,
+      "bundle_bytes": 308403,
       "lean_files": 25,
-      "sha256": "902e147a981d6e84d18cc6587c961ace9233bd0086875fb37f57b87e8dd8509c",
+      "sha256": "a95f15afd4a75be7feb77e9a0713174608e77bdff8e62ec825431b46facd857f",
       "status": "updated",
-      "updated_at_utc": "2026-12-21T00:53:05Z"
+      "updated_at_utc": "2026-12-23T18:35:20Z"
     },
     "david44hello/paper_boyle-handelman-spectral-conjecture": {
       "full_name": "david44hello/paper_boyle-handelman-spectral-conjecture",
-      "head_sha": "49b81606ddfa72d64d626230db2d3c2725268107",
+      "head_sha": "98815a1c9d1c7670926e31e78cd4a177e2adb34a",
       "bundle": "bundles/david44hello__paper_boyle-handelman-spectral-conjecture.tar.gz",
-      "bundle_bytes": 327612,
+      "bundle_bytes": 327081,
       "lean_files": 28,
-      "sha256": "335093327dfd48231d22a3c528d87a9ec6f295aacda8fad2413857a36ee28086",
+      "sha256": "60c854feb214c755940fc3ed4e8ea94542a1f00fa9e2012f8bb6fbdd26680f89",
       "status": "updated",
-      "updated_at_utc": "2026-12-21T00:53:05Z"
+      "updated_at_utc": "2026-12-23T18:35:19Z"
     },
     "VanGogh7777/c153-lean": {
       "full_name": "VanGogh7777/c153-lean",
@@ -13655,13 +13655,13 @@
     },
     "david44hello/paper_lopez-2002-2025-cmc-graph-thresholds": {
       "full_name": "david44hello/paper_lopez-2002-2025-cmc-graph-thresholds",
-      "head_sha": "9fa7ddc4f7d663fbe0a66639506a90cca8c4643c",
+      "head_sha": "84888da18f93092ede68d2cd78f1e0cf73085fac",
       "bundle": "bundles/david44hello__paper_lopez-2002-2025-cmc-graph-thresholds.tar.gz",
-      "bundle_bytes": 98464,
+      "bundle_bytes": 98610,
       "lean_files": 19,
-      "sha256": "45839bdb8c1eaea0e8eda0c57630eaf73ae3334939752eaa0e9afe76880c14b8",
+      "sha256": "b2768eb3f81cde87b7195fef990d86c3a6731983713e17c237d431f165d3482d",
       "status": "updated",
-      "updated_at_utc": "2026-12-11T00:55:47Z"
+      "updated_at_utc": "2026-12-23T18:35:20Z"
     },
     "0xAttrition/five-way-disjoint-tournament": {
       "full_name": "0xAttrition/five-way-disjoint-tournament",
@@ -19695,13 +19695,13 @@
     },
     "david44hello/paper_deligne-absolute-hodge-conjecture": {
       "full_name": "david44hello/paper_deligne-absolute-hodge-conjecture",
-      "head_sha": "6d2ac3a014ac447c137fde849d8ad34a2911102e",
+      "head_sha": "fbadf6c6209c66e738a0f06b5eaebf1b30b562d2",
       "bundle": "bundles/david44hello__paper_deligne-absolute-hodge-conjecture.tar.gz",
-      "bundle_bytes": 47258,
+      "bundle_bytes": 47150,
       "lean_files": 12,
-      "sha256": "cb299840ac855296bd3b6a372be7c12a23b997c46159989b437a66f338e5e435",
+      "sha256": "f0501420e9c955e7d255bfd06ec1603245795f930136349695a5f3a4e1ed5e6e",
       "status": "updated",
-      "updated_at_utc": "2026-12-18T12:36:37Z"
+      "updated_at_utc": "2026-12-23T18:35:19Z"
     },
     "lflowers01/kalai-meagher-triangulations": {
       "full_name": "lflowers01/kalai-meagher-triangulations",
@@ -24795,13 +24795,13 @@
     },
     "david44hello/paper_high-dimensional-spin-glass-frsb": {
       "full_name": "david44hello/paper_high-dimensional-spin-glass-frsb",
-      "head_sha": "fc722fde27ac77ee6176375896a603ea133ae0f7",
+      "head_sha": "d696c98fb421adde82bb76077ed1d5e7090de6f9",
       "bundle": "bundles/david44hello__paper_high-dimensional-spin-glass-frsb.tar.gz",
-      "bundle_bytes": 84393,
+      "bundle_bytes": 84729,
       "lean_files": 37,
-      "sha256": "b82375f68a1ccd7a4549587629dbbb75217e85e3877c3dca092143d3e45f77dd",
+      "sha256": "e48e1fbf827122b318d470c34b22c0553fce0f43757d47a0d4c762b9d371f358",
       "status": "updated",
-      "updated_at_utc": "2026-12-20T18:34:44Z"
+      "updated_at_utc": "2026-12-23T18:35:18Z"
     },
     "volodimier/connected-sombor-turan": {
       "full_name": "volodimier/connected-sombor-turan",
@@ -26285,13 +26285,13 @@
     },
     "MnO2/cedarwood": {
       "full_name": "MnO2/cedarwood",
-      "head_sha": "58775d126f609a3873f61fb9f381f9092d1f2b2f",
+      "head_sha": "a891bfe9e9736a50377a2dd919aad1ae38ed0cfc",
       "bundle": "bundles/MnO2__cedarwood.tar.gz",
-      "bundle_bytes": 183054,
+      "bundle_bytes": 183124,
       "lean_files": 29,
-      "sha256": "f36ea350dfa51a78b11620ca94e760573563b51c92cd53a12779c4ee7d78dff4",
+      "sha256": "da98946ad5d009967b99739f91eaa539150fa84457900502066e96c634be013d",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T18:34:40Z"
+      "updated_at_utc": "2026-12-23T18:35:19Z"
     },
     "NicholasWierenga/matmul-rank-4x4-lower-40": {
       "full_name": "NicholasWierenga/matmul-rank-4x4-lower-40",
@@ -29382,6 +29382,86 @@
       "sha256": "27a9b2084dcb5dbbfa9f18eb871e4d64bd66730bd9d9c0ba8fc4395c13f5348e",
       "status": "updated",
       "updated_at_utc": "2026-12-23T18:35:17Z"
+    },
+    "david44hello/paper_rna-ensemble-shape-cone": {
+      "full_name": "david44hello/paper_rna-ensemble-shape-cone",
+      "head_sha": "4709e73376b1cee90b33bbf425614772460d0ce7",
+      "bundle": "bundles/david44hello__paper_rna-ensemble-shape-cone.tar.gz",
+      "bundle_bytes": 149694,
+      "lean_files": 49,
+      "sha256": "9988d07aeecee942018219fd25901f41b4339d8ee973c17d73bea8759bf24e0f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:35:18Z"
+    },
+    "david44hello/paper_entanglement_doubles_qec_dissipation_floor": {
+      "full_name": "david44hello/paper_entanglement_doubles_qec_dissipation_floor",
+      "head_sha": "ed52d1c80d1175eedc9be3c3167888c19b2791df",
+      "bundle": "bundles/david44hello__paper_entanglement_doubles_qec_dissipation_floor.tar.gz",
+      "bundle_bytes": 155983,
+      "lean_files": 52,
+      "sha256": "d2c486cdff711faf1af12454a175e010d4b77af4d39ee1ad4ea87122dacc6d65",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:35:18Z"
+    },
+    "david44hello/paper_3d-steep-lennard-jones-crystallization": {
+      "full_name": "david44hello/paper_3d-steep-lennard-jones-crystallization",
+      "head_sha": "cb1f930e0822ed2a1dd30da99131a6e331af8d78",
+      "bundle": "bundles/david44hello__paper_3d-steep-lennard-jones-crystallization.tar.gz",
+      "bundle_bytes": 905863,
+      "lean_files": 360,
+      "sha256": "f09a6758fc93b2824f9effb5e900fd6acff2acfb272d084ffdc68fec59641dd4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:35:19Z"
+    },
+    "joangorting/ainders-octahedron-translative-palomar": {
+      "full_name": "joangorting/ainders-octahedron-translative-palomar",
+      "head_sha": "00c02be3c95cd070de739cb606ba8c74fc795bd7",
+      "bundle": "bundles/joangorting__ainders-octahedron-translative-palomar.tar.gz",
+      "bundle_bytes": 2801245,
+      "lean_files": 41,
+      "sha256": "a760893279b8489fa063c8c3368c1eaef4fc400dc08a7e820569cb1eac044b37",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:35:19Z"
+    },
+    "david44hello/paper_3d-ising-magnetic-mass-gap": {
+      "full_name": "david44hello/paper_3d-ising-magnetic-mass-gap",
+      "head_sha": "14b1891ffa4ef98c8f511a0575a574c5c429c010",
+      "bundle": "bundles/david44hello__paper_3d-ising-magnetic-mass-gap.tar.gz",
+      "bundle_bytes": 519677,
+      "lean_files": 148,
+      "sha256": "77f727ea92a938691e7fd21cb25ddb920696ff9fcff3365efc82a10dbfdce3a3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:35:19Z"
+    },
+    "h-lu/i41-quadratic-cyclicity": {
+      "full_name": "h-lu/i41-quadratic-cyclicity",
+      "head_sha": "7f547f2784c5bb0ea6d894abfc8bcd4785fb7d09",
+      "bundle": "bundles/h-lu__i41-quadratic-cyclicity.tar.gz",
+      "bundle_bytes": 317592,
+      "lean_files": 139,
+      "sha256": "ac69126ea23bf060a44b8edffb9ceb74ea87b4b64c563bfeaaf1b458c10fd5bc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:35:19Z"
+    },
+    "linh-math-proofs/polynomial-progression-complexity-equality-length-five": {
+      "full_name": "linh-math-proofs/polynomial-progression-complexity-equality-length-five",
+      "head_sha": "23089a4da95b9ef480416b2893680b08ba463cb9",
+      "bundle": "bundles/linh-math-proofs__polynomial-progression-complexity-equality-length-five.tar.gz",
+      "bundle_bytes": 103727,
+      "lean_files": 18,
+      "sha256": "45065a82347b83948587aa89df1b38e050c4df18a4b72353255583aa07b44282",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:35:20Z"
+    },
+    "artnoage/brownian-transport": {
+      "full_name": "artnoage/brownian-transport",
+      "head_sha": "ac6a06bdce1b85551826fa568bd026f7de897021",
+      "bundle": "bundles/artnoage__brownian-transport.tar.gz",
+      "bundle_bytes": 1295364,
+      "lean_files": 287,
+      "sha256": "f0c4a01ce17aa1a796aa541021686d403d62372f38a6954133fdc3aa9efcff62",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:35:20Z"
     }
   }
 }
