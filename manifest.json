@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-23T18:36:24Z",
+  "updated_at_utc": "2026-12-23T18:36:29Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -11865,13 +11865,13 @@
     },
     "google/lean-virtio": {
       "full_name": "google/lean-virtio",
-      "head_sha": "b1c31c6381adeed995cfbfa0c27ab0b8f00b06fc",
+      "head_sha": "02325c50b2e3264dbe09549d60b1839062d4c7a3",
       "bundle": "bundles/google__lean-virtio.tar.gz",
-      "bundle_bytes": 860195,
+      "bundle_bytes": 863531,
       "lean_files": 104,
-      "sha256": "897a16c0a98d58c173689f01e68a3b2712157f8c9abe4578aba77d3fea01605d",
+      "sha256": "b47283274f0d2c03e0ab338127c43e44543e6632da3f94318000e3f96958c1ae",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T18:34:23Z"
+      "updated_at_utc": "2026-12-23T18:35:21Z"
     },
     "lamm-mit/Principia": {
       "full_name": "lamm-mit/Principia",
@@ -13525,13 +13525,13 @@
     },
     "david44hello/paper_lauret-linowitz-lens-spaces": {
       "full_name": "david44hello/paper_lauret-linowitz-lens-spaces",
-      "head_sha": "a0a53bc52334c8eafdef93e61c6658af12b0a314",
+      "head_sha": "0f16e49fd0bc9e6d1989758fd9812f9964af95cc",
       "bundle": "bundles/david44hello__paper_lauret-linowitz-lens-spaces.tar.gz",
-      "bundle_bytes": 238141,
+      "bundle_bytes": 238115,
       "lean_files": 21,
-      "sha256": "bacb50a830887219793d3771dd2fa59ca7f8e46cd227982f235f0d4d8e42a103",
+      "sha256": "d5209cda844a0e29788f693883d92b09f0f08b26404030c57ee9e069542b8792",
       "status": "updated",
-      "updated_at_utc": "2026-12-21T00:53:05Z"
+      "updated_at_utc": "2026-12-23T18:35:21Z"
     },
     "ChironTheCentaur/rh-lab-littlewood-mod4": {
       "full_name": "ChironTheCentaur/rh-lab-littlewood-mod4",
@@ -13645,13 +13645,13 @@
     },
     "david44hello/paper_kolountzakis-lev-level-zero-tilings": {
       "full_name": "david44hello/paper_kolountzakis-lev-level-zero-tilings",
-      "head_sha": "a612b3d031b9fc00a98745b763eb4a508ef65f2a",
+      "head_sha": "c2cb404ba3c98dc9873d65d12a0ab56978d74ef3",
       "bundle": "bundles/david44hello__paper_kolountzakis-lev-level-zero-tilings.tar.gz",
-      "bundle_bytes": 363400,
+      "bundle_bytes": 363490,
       "lean_files": 30,
-      "sha256": "a89b33a4f4ec3981025fd6e738348e0461a24ca4b6149b86b0476fbf90115d77",
+      "sha256": "875974bf439220c27cb8b8d2fc04b3a7e68e09aacc0e00b72060c432a341036e",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T18:34:41Z"
+      "updated_at_utc": "2026-12-23T18:35:23Z"
     },
     "david44hello/paper_lopez-2002-2025-cmc-graph-thresholds": {
       "full_name": "david44hello/paper_lopez-2002-2025-cmc-graph-thresholds",
@@ -16855,13 +16855,13 @@
     },
     "yxchen-leo/A279609-RH": {
       "full_name": "yxchen-leo/A279609-RH",
-      "head_sha": "de74c9e23f17059b73aca6d1663db268db043da6",
+      "head_sha": "7483bd89c12ddf70a738832e21bfeb7154436b04",
       "bundle": "bundles/yxchen-leo__A279609-RH.tar.gz",
-      "bundle_bytes": 755599,
+      "bundle_bytes": 755682,
       "lean_files": 210,
-      "sha256": "0ac70c34584b8512755bf8f20611198489b12ff466df261a010c53be6209552b",
+      "sha256": "be82f6223f0dc8fecf3d0eba67f464022952ac1b1af4c43bfa1f9e5b5bdb0f98",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T18:34:40Z"
+      "updated_at_utc": "2026-12-23T18:35:21Z"
     },
     "Arthur742Ramos/private-forecast": {
       "full_name": "Arthur742Ramos/private-forecast",
@@ -17725,13 +17725,13 @@
     },
     "djsaunde/tilecert": {
       "full_name": "djsaunde/tilecert",
-      "head_sha": "499bc76d6513d7dd32b0ca67ba082adc9c6d9516",
+      "head_sha": "876dedcba234fd14a02a5410da1f1fc26a90945e",
       "bundle": "bundles/djsaunde__tilecert.tar.gz",
-      "bundle_bytes": 574358,
-      "lean_files": 74,
-      "sha256": "acbc4fbc908eaf155769817383d2ec4c862d61bf7f87145af8f1b749d7608d5d",
+      "bundle_bytes": 591807,
+      "lean_files": 75,
+      "sha256": "b3714b64b776b1e9e56a374d5427eea95478025e08a198f5f5349572c6c6b034",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T18:34:40Z"
+      "updated_at_utc": "2026-12-23T18:35:20Z"
     },
     "OurGoldbachProofs/char2-twin-primes-goldbach": {
       "full_name": "OurGoldbachProofs/char2-twin-primes-goldbach",
@@ -21995,13 +21995,13 @@
     },
     "math-optimization-problems/c1c-barnard-steinerberger-constant": {
       "full_name": "math-optimization-problems/c1c-barnard-steinerberger-constant",
-      "head_sha": "22a7a324ad9254b48b0596668410f3cfcfecf8f5",
+      "head_sha": "29089e095ad5f74eb3a5d4824957a6d380526beb",
       "bundle": "bundles/math-optimization-problems__c1c-barnard-steinerberger-constant.tar.gz",
-      "bundle_bytes": 104476,
-      "lean_files": 29,
-      "sha256": "4efc7f7b6db7eae9e9cb8d5bd46bccfab1cdae21d04fad473225117137547d77",
+      "bundle_bytes": 3134888,
+      "lean_files": 43,
+      "sha256": "b483f4f366d56f14d27b29990e3e2caeebf05cc52e54419308e3c75af9b1f027",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T12:33:48Z"
+      "updated_at_utc": "2026-12-23T18:35:21Z"
     },
     "mathdiscoveries/calibrated-pvg-refinement-paradox": {
       "full_name": "mathdiscoveries/calibrated-pvg-refinement-paradox",
@@ -24035,13 +24035,13 @@
     },
     "david44hello/paper_brocard-factorial-powers": {
       "full_name": "david44hello/paper_brocard-factorial-powers",
-      "head_sha": "238f0d2944ec18f711ad4635e4782ef5e13bff07",
+      "head_sha": "5d7c1ef9f58a587e5b3d48587dfd6dd40155f668",
       "bundle": "bundles/david44hello__paper_brocard-factorial-powers.tar.gz",
-      "bundle_bytes": 145362,
+      "bundle_bytes": 145510,
       "lean_files": 36,
-      "sha256": "b12371aa879eefe7a20975441c02897bd02e1cccc132cb39b364b98d85b71b29",
+      "sha256": "d0722a5d1ea2ce9cb1d12f793e481da2b12741e68bbe2ba1961838d7307c88e6",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T18:34:40Z"
+      "updated_at_utc": "2026-12-23T18:35:22Z"
     },
     "math-optimization-problems/c83a-wirsing-constant": {
       "full_name": "math-optimization-problems/c83a-wirsing-constant",
@@ -24085,23 +24085,23 @@
     },
     "linh-math-proofs/kuca-2603-18974-alg-complexity": {
       "full_name": "linh-math-proofs/kuca-2603-18974-alg-complexity",
-      "head_sha": "9bfa35d1c63c4cf1f10e65fd2ecaf6c1efa17698",
+      "head_sha": "218fc9588fe49fc5fa24cf2690d2f2f3fbe5fe74",
       "bundle": "bundles/linh-math-proofs__kuca-2603-18974-alg-complexity.tar.gz",
-      "bundle_bytes": 29728,
+      "bundle_bytes": 29966,
       "lean_files": 5,
-      "sha256": "8e5f2927c20a4d0be35be835fdd618d892673ff5c9d7031908e3c091ec9f3ce4",
+      "sha256": "99fbc72006208cc8c4ca00f1217c00534eea87b61db3ec27bccb5c879e9e516d",
       "status": "updated",
-      "updated_at_utc": "2026-12-20T18:34:46Z"
+      "updated_at_utc": "2026-12-23T18:35:22Z"
     },
     "math-optimization-problems/c82a-zhang-zagier-height": {
       "full_name": "math-optimization-problems/c82a-zhang-zagier-height",
-      "head_sha": "cd1aeecb8329ba1114f09e6b1fec2d11f6c85885",
+      "head_sha": "2493ad7b76b218f2b6b27aa53b31795953e10e79",
       "bundle": "bundles/math-optimization-problems__c82a-zhang-zagier-height.tar.gz",
-      "bundle_bytes": 1710244,
+      "bundle_bytes": 1710211,
       "lean_files": 261,
-      "sha256": "78b4ba04ab71d1a5ab3b27b438b6e999d78b0463485c191682fdb2fcbef48372",
+      "sha256": "63414f70511da3beccc6af380f38b9a4f84681cc30bfc0df4742b54d9b569f36",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T12:36:34Z"
+      "updated_at_utc": "2026-12-23T18:35:21Z"
     },
     "manthedan/lonely-runner-formal": {
       "full_name": "manthedan/lonely-runner-formal",
@@ -25565,13 +25565,13 @@
     },
     "david44hello/paper_quadratic-mass-action-limit-cycles": {
       "full_name": "david44hello/paper_quadratic-mass-action-limit-cycles",
-      "head_sha": "46b0e201cfdaa567b594f37dcd0a60ce30500eb6",
+      "head_sha": "ac6668bd3d154b3efc4e714a1cd133457f3f2f29",
       "bundle": "bundles/david44hello__paper_quadratic-mass-action-limit-cycles.tar.gz",
-      "bundle_bytes": 637632,
+      "bundle_bytes": 637159,
       "lean_files": 772,
-      "sha256": "ffef514eae8371ab842c506d9a01563a710b4843435e2a5927b7f2bab8ae179a",
+      "sha256": "0032e5c41b5c008eb786ce7084ec94300ed31bfaa3275aa10975ef1831a9c929",
       "status": "updated",
-      "updated_at_utc": "2026-12-21T06:46:59Z"
+      "updated_at_utc": "2026-12-23T18:35:23Z"
     },
     "futurepaul/bitcoinmath": {
       "full_name": "futurepaul/bitcoinmath",
@@ -27155,13 +27155,13 @@
     },
     "dionyziuz/quantum-tensor-entropy-palomar": {
       "full_name": "dionyziuz/quantum-tensor-entropy-palomar",
-      "head_sha": "9fe0f29c5064f81bb8f66866764ac3b13fad1ab3",
+      "head_sha": "de163f2593325ae6d62fc316086f943b9d69679f",
       "bundle": "bundles/dionyziuz__quantum-tensor-entropy-palomar.tar.gz",
-      "bundle_bytes": 518666,
+      "bundle_bytes": 518665,
       "lean_files": 14,
-      "sha256": "2532759b3df95538facff2d8722f391aa83b049d490e84bdafd41304b1e70a9f",
+      "sha256": "f060213f746920fa9150965e8c7f3c2411557d788595b3aafa5b43dc351247f3",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T12:36:35Z"
+      "updated_at_utc": "2026-12-23T18:35:22Z"
     },
     "RoaminS/oqp15-universal-bounds-lean4": {
       "full_name": "RoaminS/oqp15-universal-bounds-lean4",
@@ -29462,6 +29462,46 @@
       "sha256": "f0c4a01ce17aa1a796aa541021686d403d62372f38a6954133fdc3aa9efcff62",
       "status": "updated",
       "updated_at_utc": "2026-12-23T18:35:20Z"
+    },
+    "david44hello/paper_negative-spatial-curvature-cosmic-acceleration": {
+      "full_name": "david44hello/paper_negative-spatial-curvature-cosmic-acceleration",
+      "head_sha": "323a7d9ba10ec638a8718a96957cf3c84e5ab604",
+      "bundle": "bundles/david44hello__paper_negative-spatial-curvature-cosmic-acceleration.tar.gz",
+      "bundle_bytes": 572334,
+      "lean_files": 262,
+      "sha256": "6295a500b988d35d65a046f33f8deeb16573293466595d324301dfe7de32b5f7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:35:22Z"
+    },
+    "david44hello/paper_2d-bose-gas-bkt-superfluid-transition": {
+      "full_name": "david44hello/paper_2d-bose-gas-bkt-superfluid-transition",
+      "head_sha": "432890e31e10a2d2d233aeea70d56f1000fc04a9",
+      "bundle": "bundles/david44hello__paper_2d-bose-gas-bkt-superfluid-transition.tar.gz",
+      "bundle_bytes": 1066190,
+      "lean_files": 382,
+      "sha256": "9225f00869959006bf6fe998ac9021d21450fbc8fa9ae49efd1827cf4d69ebc3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:35:22Z"
+    },
+    "david44hello/paper_qmc_sign_problem_lower_bounds": {
+      "full_name": "david44hello/paper_qmc_sign_problem_lower_bounds",
+      "head_sha": "8be7971cb67aea5089b5739a2d8d2088561cfc28",
+      "bundle": "bundles/david44hello__paper_qmc_sign_problem_lower_bounds.tar.gz",
+      "bundle_bytes": 1631737,
+      "lean_files": 97,
+      "sha256": "070404be71b287f4793851fdb1711b50382476c4e664836e54a83546a7eadac4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:35:23Z"
+    },
+    "pinfloyd/minimum-overlap-1b-219136-lean": {
+      "full_name": "pinfloyd/minimum-overlap-1b-219136-lean",
+      "head_sha": "52aa3ea0d36fa4eb188237236fbcfba4c3038576",
+      "bundle": "bundles/pinfloyd__minimum-overlap-1b-219136-lean.tar.gz",
+      "bundle_bytes": 2102479,
+      "lean_files": 51,
+      "sha256": "2bdc3c6212b994aa56b94225986396b814e9d85f06b5d980d7521a27d69554b5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:35:23Z"
     }
   }
 }
