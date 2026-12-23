@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-23T18:35:12Z",
+  "updated_at_utc": "2026-12-23T18:35:21Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -1107,13 +1107,13 @@
     },
     "leanprover-community/mathlib-phrasebook": {
       "full_name": "leanprover-community/mathlib-phrasebook",
-      "head_sha": "b9a4e8e1b3b0a29ee928d3d194d73332ae73c0ff",
+      "head_sha": "160467f8992f316a307a5942219d3b4a3d98230c",
       "bundle": "bundles/leanprover-community__mathlib-phrasebook.tar.gz",
-      "bundle_bytes": 58998,
-      "lean_files": 34,
-      "sha256": "d6a34841a1eb947ae55ef0227924aa5d141e7ab3bfb6c6b2b5fc0dada1de234d",
+      "bundle_bytes": 67314,
+      "lean_files": 36,
+      "sha256": "90145306910c31cef892c55dd362505b74db7be62d81bb2a8f611b5daba30997",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T18:34:33Z"
+      "updated_at_utc": "2026-12-23T18:34:58Z"
     },
     "yuma-mizuno/lean-math-workshop": {
       "full_name": "yuma-mizuno/lean-math-workshop",
@@ -28392,6 +28392,146 @@
       "sha256": "6d1eaab0f77346710e10ec446065840b75a4fd39e9874dde2eccf46ccad3efe7",
       "status": "updated",
       "updated_at_utc": "2026-12-23T18:34:57Z"
+    },
+    "bocowgill/chess-pawn-development": {
+      "full_name": "bocowgill/chess-pawn-development",
+      "head_sha": "2e036e1d66ac12e3686f13cc029ace3a862f764a",
+      "bundle": "bundles/bocowgill__chess-pawn-development.tar.gz",
+      "bundle_bytes": 91500,
+      "lean_files": 50,
+      "sha256": "7f8a7cf101de3686208616cbae672bed8475ee7342b42e51e52f41429e0602ae",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:57Z"
+    },
+    "barislabs/binary-cubes": {
+      "full_name": "barislabs/binary-cubes",
+      "head_sha": "e21209c028487070f7fc5aecd09d8539588d0920",
+      "bundle": "bundles/barislabs__binary-cubes.tar.gz",
+      "bundle_bytes": 132804,
+      "lean_files": 29,
+      "sha256": "7a9cde08a1b54f4e4df68aa258b4f2436771c717367c96634757cdc3250f328a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:57Z"
+    },
+    "LegatronX/equal-runs-min-entropy-lean": {
+      "full_name": "LegatronX/equal-runs-min-entropy-lean",
+      "head_sha": "f748e003eff189617b59ebee5e3013bd548d9f63",
+      "bundle": "bundles/LegatronX__equal-runs-min-entropy-lean.tar.gz",
+      "bundle_bytes": 123442,
+      "lean_files": 17,
+      "sha256": "4e4515073b0e6f7a221e4377d1b7671e0129281969e4940fed351b0f637249cc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:57Z"
+    },
+    "jjtripodo-lgtm/clockwork-qubit-memory-lean": {
+      "full_name": "jjtripodo-lgtm/clockwork-qubit-memory-lean",
+      "head_sha": "24be8b80ca7d7429cffa9b9f5d40c5e132951bcd",
+      "bundle": "bundles/jjtripodo-lgtm__clockwork-qubit-memory-lean.tar.gz",
+      "bundle_bytes": 102543,
+      "lean_files": 61,
+      "sha256": "efb46ee144ccee93b136474eb20d57d83b127116da69e2b0742b5bf4cf570be8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:57Z"
+    },
+    "nananito-ux/viramelis-iii-lean": {
+      "full_name": "nananito-ux/viramelis-iii-lean",
+      "head_sha": "f3d058db3f7277819f4f65a55abfd1f18d49f3d5",
+      "bundle": "bundles/nananito-ux__viramelis-iii-lean.tar.gz",
+      "bundle_bytes": 81539,
+      "lean_files": 74,
+      "sha256": "75f82ff21214f325c725bacec6672b97ae2591bf2e8b6fda49499fa45cb7a941",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:57Z"
+    },
+    "rolottr/erdos-394-factorial-gap": {
+      "full_name": "rolottr/erdos-394-factorial-gap",
+      "head_sha": "8550ea428107b532b4382bc0de2d64f3c25838ad",
+      "bundle": "bundles/rolottr__erdos-394-factorial-gap.tar.gz",
+      "bundle_bytes": 67035,
+      "lean_files": 22,
+      "sha256": "024e253689ea94b664b7f01926b711db5c43dbcf8d8eff43ed82da71478666f8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:57Z"
+    },
+    "mathdiscoveries/second-numerical-index-c-k-l2-and-its-dual": {
+      "full_name": "mathdiscoveries/second-numerical-index-c-k-l2-and-its-dual",
+      "head_sha": "0275d463cf8faae97be75fe57e854596050011b0",
+      "bundle": "bundles/mathdiscoveries__second-numerical-index-c-k-l2-and-its-dual.tar.gz",
+      "bundle_bytes": 76275,
+      "lean_files": 13,
+      "sha256": "6507de89dc2a823abb9af2c22aca68b5fe30594473d8dbda7360f1fa8df69318",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:57Z"
+    },
+    "josh150/odd-ant-connectivity": {
+      "full_name": "josh150/odd-ant-connectivity",
+      "head_sha": "e5c5b002f639d6c1efa881c4cefa90fe0ac5b703",
+      "bundle": "bundles/josh150__odd-ant-connectivity.tar.gz",
+      "bundle_bytes": 50909,
+      "lean_files": 13,
+      "sha256": "40991a660671e9030de02217c03fff7719c1a056e507ce5331d723c44089598b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:57Z"
+    },
+    "linh-math-proofs/lutfalla-2505-05426-c1": {
+      "full_name": "linh-math-proofs/lutfalla-2505-05426-c1",
+      "head_sha": "4b7a6067ab3efbea5432e9992a5d65f1ba5c143c",
+      "bundle": "bundles/linh-math-proofs__lutfalla-2505-05426-c1.tar.gz",
+      "bundle_bytes": 21010,
+      "lean_files": 4,
+      "sha256": "3c3e682db291aa40abed3f850f0eebcbd9536465243744420cef6cce3e0e9b68",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:58Z"
+    },
+    "linh-math-proofs/kim-lew-1912-12605-c81": {
+      "full_name": "linh-math-proofs/kim-lew-1912-12605-c81",
+      "head_sha": "e5c19150bd48a28327075ceea697cbfd276ed7c8",
+      "bundle": "bundles/linh-math-proofs__kim-lew-1912-12605-c81.tar.gz",
+      "bundle_bytes": 18825,
+      "lean_files": 5,
+      "sha256": "7a08935d78de59262181103ce7674efc8f5f5733e2c1c76a2f7ea9a71c84a4ce",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:58Z"
+    },
+    "takkyu2/kagome-plateau-lean": {
+      "full_name": "takkyu2/kagome-plateau-lean",
+      "head_sha": "dda57e77aa796949feee1fa971b6af60c2a04d8b",
+      "bundle": "bundles/takkyu2__kagome-plateau-lean.tar.gz",
+      "bundle_bytes": 176772,
+      "lean_files": 19,
+      "sha256": "7529db7a85d1682e8d2e231954e4446f8bd6c62638bd355af69f27502e2d4b86",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:58Z"
+    },
+    "artnoage/p358-small-coalitions": {
+      "full_name": "artnoage/p358-small-coalitions",
+      "head_sha": "d4ba11bead22557dd29a795e41398e4410b3b2cd",
+      "bundle": "bundles/artnoage__p358-small-coalitions.tar.gz",
+      "bundle_bytes": 181621,
+      "lean_files": 58,
+      "sha256": "9f19fc8ef8ada04b8df83dc79ae8cb26665f460eb5b4ebc1089aa7cbe84dd6ca",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:58Z"
+    },
+    "truth-mines/extremal-kerr-horizon-nonuniqueness": {
+      "full_name": "truth-mines/extremal-kerr-horizon-nonuniqueness",
+      "head_sha": "e1818441adabf3d179487a0aec4f98442c39a57b",
+      "bundle": "bundles/truth-mines__extremal-kerr-horizon-nonuniqueness.tar.gz",
+      "bundle_bytes": 215171,
+      "lean_files": 22,
+      "sha256": "8852f7de80a868312992dead7d50b14975eb86340d082e2f86a7d7b81d263f64",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:58Z"
+    },
+    "mathdiscoveries/lychrel-base6": {
+      "full_name": "mathdiscoveries/lychrel-base6",
+      "head_sha": "80f9b57369d50a56c554c70c24634c3afd33266c",
+      "bundle": "bundles/mathdiscoveries__lychrel-base6.tar.gz",
+      "bundle_bytes": 58375,
+      "lean_files": 9,
+      "sha256": "d4a7b34c0c42c63556e413fee0a5c5033f7d22e6a34248186d9355053cfd0426",
+      "status": "updated",
+      "updated_at_utc": "2026-12-23T18:34:58Z"
     }
   }
 }
