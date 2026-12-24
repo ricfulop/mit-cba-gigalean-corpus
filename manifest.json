@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-24T18:34:56Z",
+  "updated_at_utc": "2026-12-24T18:35:03Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -32872,6 +32872,156 @@
       "sha256": "03577ae737d24d859e113a53288dea89d6ddbdadf5108712007225dac469d302",
       "status": "updated",
       "updated_at_utc": "2026-12-24T18:34:34Z"
+    },
+    "joangorting/ainders-binaural-head-beamforming-lean4": {
+      "full_name": "joangorting/ainders-binaural-head-beamforming-lean4",
+      "head_sha": "0a0174e52a3e93fabdb908805587a2ee056226b5",
+      "bundle": "bundles/joangorting__ainders-binaural-head-beamforming-lean4.tar.gz",
+      "bundle_bytes": 122027,
+      "lean_files": 21,
+      "sha256": "c318904a26ee9aead69dfa7142bdfe8b15d135ba97384457b459a45deb441fcd",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:34Z"
+    },
+    "truth-mines/nearly-trivial-group-actions": {
+      "full_name": "truth-mines/nearly-trivial-group-actions",
+      "head_sha": "0466b57738f6be7493f854a9b243e673daa929c8",
+      "bundle": "bundles/truth-mines__nearly-trivial-group-actions.tar.gz",
+      "bundle_bytes": 102298,
+      "lean_files": 36,
+      "sha256": "bdb07abf0fa49d6252b2b9f49834225892fee63c2fb3886a4657e05597cda267",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:34Z"
+    },
+    "RemyDegenne/challenge-gen": {
+      "full_name": "RemyDegenne/challenge-gen",
+      "head_sha": "8385c167ff1b4f830ef16e292853945aae2f421e",
+      "bundle": "bundles/RemyDegenne__challenge-gen.tar.gz",
+      "bundle_bytes": 46740,
+      "lean_files": 6,
+      "sha256": "44739c4205b08af3e94d678dbb0ead62986e6682be44ef73b9bafd55d849fec2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:34Z"
+    },
+    "fhnack/gomboc-245-edges": {
+      "full_name": "fhnack/gomboc-245-edges",
+      "head_sha": "24f3911b7b4e6e62240dbb2368eff45812648825",
+      "bundle": "bundles/fhnack__gomboc-245-edges.tar.gz",
+      "bundle_bytes": 104102,
+      "lean_files": 23,
+      "sha256": "8433466d75cc9a1855d50a5ba396d1ef0d2eeaeeee5d1ed44ed2cdb083d03132",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:34Z"
+    },
+    "agostbiro/my-lean": {
+      "full_name": "agostbiro/my-lean",
+      "head_sha": "b2833d3d025ef60e605f4404de9ae056fbdfeda2",
+      "bundle": "bundles/agostbiro__my-lean.tar.gz",
+      "bundle_bytes": 44210,
+      "lean_files": 24,
+      "sha256": "f1fa1fefc3ee17aced3210906d43a197a752e650a211735f81845ed08c17fc2e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:34Z"
+    },
+    "lowrank/min-width-relu-lean": {
+      "full_name": "lowrank/min-width-relu-lean",
+      "head_sha": "8c7ea32998b27d787838f993f45803318241565f",
+      "bundle": "bundles/lowrank__min-width-relu-lean.tar.gz",
+      "bundle_bytes": 62848,
+      "lean_files": 20,
+      "sha256": "55e142b29d75639aff451c9d903a682ff485439d2b100fa3dc73fbafd5df326a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:34Z"
+    },
+    "gsierra99/ExFormMathL4": {
+      "full_name": "gsierra99/ExFormMathL4",
+      "head_sha": "37bd7ff50124ca68969a17e5d00f0ad6bac783ef",
+      "bundle": "bundles/gsierra99__ExFormMathL4.tar.gz",
+      "bundle_bytes": 65366,
+      "lean_files": 52,
+      "sha256": "3e63edd81431b38aaeabb108bf5ca928fe5050573b10d03a9c236d8da94a5500",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:35Z"
+    },
+    "fgdorais/lean4-automata": {
+      "full_name": "fgdorais/lean4-automata",
+      "head_sha": "498abd233d7ac51d104d5c3e01eafbb59587bece",
+      "bundle": "bundles/fgdorais__lean4-automata.tar.gz",
+      "bundle_bytes": 17523,
+      "lean_files": 21,
+      "sha256": "1d2cc52191f699565f2f08191d22294e18e1cc9b8f336252bf7496b3c3fdbe1a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:35Z"
+    },
+    "matheusmonteiro15/property-b-three": {
+      "full_name": "matheusmonteiro15/property-b-three",
+      "head_sha": "50bee9bfb409bab17f4bbaeb71c210b7797a7f30",
+      "bundle": "bundles/matheusmonteiro15__property-b-three.tar.gz",
+      "bundle_bytes": 125525,
+      "lean_files": 16,
+      "sha256": "855fcf41c33697e2abf88bfc5fe20bd3dace949504b8df231e724eb32fd931f9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:35Z"
+    },
+    "kim-em/lean-archive": {
+      "full_name": "kim-em/lean-archive",
+      "head_sha": "05ed086dcde71d2104f1999ae114a4a90ca512ca",
+      "bundle": "bundles/kim-em__lean-archive.tar.gz",
+      "bundle_bytes": 100244,
+      "lean_files": 21,
+      "sha256": "41b5f3a67f47b3df2fbec31fba7aa68b176fdfe20176f4ed9893b6d199aaddc9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:35Z"
+    },
+    "m4lvin/Gossip-in-Lean": {
+      "full_name": "m4lvin/Gossip-in-Lean",
+      "head_sha": "b3b7fe4d76195e0cf8a6d7e2c64eefefa691a62c",
+      "bundle": "bundles/m4lvin__Gossip-in-Lean.tar.gz",
+      "bundle_bytes": 33816,
+      "lean_files": 12,
+      "sha256": "f3e9df6ee0fb13ce0e8bc28fa74bf35075ec58cb5981b6f0f7106a26e7eae9d2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:35Z"
+    },
+    "MinaBasilious/logic_induction": {
+      "full_name": "MinaBasilious/logic_induction",
+      "head_sha": "1227ffa3138b77c9dacc5fb40ab402b695acb288",
+      "bundle": "bundles/MinaBasilious__logic_induction.tar.gz",
+      "bundle_bytes": 12666,
+      "lean_files": 9,
+      "sha256": "fb59453342ea2fae04e08797f1f27d1b7e054d9ec91654d5fbc99c440bc7b2b7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:35Z"
+    },
+    "math-optimization-problems/c95a-ring-loading": {
+      "full_name": "math-optimization-problems/c95a-ring-loading",
+      "head_sha": "8610db3c8c32a38a1ad00a22a95eb5c9f30aacd1",
+      "bundle": "bundles/math-optimization-problems__c95a-ring-loading.tar.gz",
+      "bundle_bytes": 224587,
+      "lean_files": 39,
+      "sha256": "f2f9e5c12c6cd6b065d521ee509fe029b6de179a1f247ce7395671b8354d878e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:35Z"
+    },
+    "monsterkrampe/Possibly-Infinite-Trees": {
+      "full_name": "monsterkrampe/Possibly-Infinite-Trees",
+      "head_sha": "463405f768a545160ea48e48da0f11a2676b5d3e",
+      "bundle": "bundles/monsterkrampe__Possibly-Infinite-Trees.tar.gz",
+      "bundle_bytes": 37092,
+      "lean_files": 7,
+      "sha256": "8c8f6d04d8b60eafe5b7aea765a91fd5319e4dcb4b2bb838553abd2d4b3687c2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:35Z"
+    },
+    "jonaprieto/lean-grip-tptp": {
+      "full_name": "jonaprieto/lean-grip-tptp",
+      "head_sha": "0843f9ac634aa5f6e06e3f79c13e937ddaf40c33",
+      "bundle": "bundles/jonaprieto__lean-grip-tptp.tar.gz",
+      "bundle_bytes": 43069,
+      "lean_files": 27,
+      "sha256": "cb7b7aa9f95fd7a949e3da13b778f027d7012c1393e38ce93e017a984787274d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:35Z"
     }
   }
 }
