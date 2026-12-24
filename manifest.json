@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-24T06:42:29Z",
+  "updated_at_utc": "2026-12-24T06:42:34Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -4717,13 +4717,13 @@
     },
     "rkirov/linear-algebra-done-right-lean": {
       "full_name": "rkirov/linear-algebra-done-right-lean",
-      "head_sha": "a14d6b44c7cf5a69a8a321c8ff3496830ddfd410",
+      "head_sha": "ed1afed67e968d51779e09adf1b89622138008ed",
       "bundle": "bundles/rkirov__linear-algebra-done-right-lean.tar.gz",
-      "bundle_bytes": 365901,
+      "bundle_bytes": 375446,
       "lean_files": 38,
-      "sha256": "f670ee8dc43d76fccf8d2359792742855745a9a3c351374f7f1708a887c5dbfd",
+      "sha256": "888be82dd3bcb531fcc3754db05fd8fc45754c9e315b5c9e3338514935e78a2f",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T06:40:55Z"
+      "updated_at_utc": "2026-12-24T06:41:47Z"
     },
     "Lean-MoDS/StatsMLlib": {
       "full_name": "Lean-MoDS/StatsMLlib",
@@ -29055,13 +29055,13 @@
     },
     "david44hello/paper_blackadar_1985_semiprojective_two_sphere": {
       "full_name": "david44hello/paper_blackadar_1985_semiprojective_two_sphere",
-      "head_sha": "512e3d9e6a6d688ba552d062e076366f755af3fe",
+      "head_sha": "1df66249e051586d4af209e56c1e2fe524956a44",
       "bundle": "bundles/david44hello__paper_blackadar_1985_semiprojective_two_sphere.tar.gz",
-      "bundle_bytes": 140426,
+      "bundle_bytes": 136918,
       "lean_files": 48,
-      "sha256": "0976a74c755fa650419d8d97158dd1c04018b3315b998d15e160155d8c2842fd",
+      "sha256": "ccfb7d878f2675db12e3501be28cfc414a66849a5737365ba18ef3cec93d5923",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:07Z"
+      "updated_at_utc": "2026-12-24T06:41:47Z"
     },
     "haoruilee/jsp-000364-lean": {
       "full_name": "haoruilee/jsp-000364-lean",
@@ -31112,6 +31112,136 @@
       "sha256": "677bd0a0aa1b43597420273920d665d77e226ea072cdd70cbde69ea8fc8101d5",
       "status": "updated",
       "updated_at_utc": "2026-12-24T06:41:45Z"
+    },
+    "dagurtomas/LeanCondensed": {
+      "full_name": "dagurtomas/LeanCondensed",
+      "head_sha": "339ecc99fdc4bdb68ef248c16da0148dce61a639",
+      "bundle": "bundles/dagurtomas__LeanCondensed.tar.gz",
+      "bundle_bytes": 168724,
+      "lean_files": 43,
+      "sha256": "4f24754d6b2385cf801b1105e1813f058da86bf38c66c1fe283a22186d6a7a43",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:45Z"
+    },
+    "EgoFakeFantasy/PCFAlephOmega4": {
+      "full_name": "EgoFakeFantasy/PCFAlephOmega4",
+      "head_sha": "c9632115a553dcb3b6120b2946d894421f83d7d3",
+      "bundle": "bundles/EgoFakeFantasy__PCFAlephOmega4.tar.gz",
+      "bundle_bytes": 200168,
+      "lean_files": 30,
+      "sha256": "80f5a0ce4962a4659c00402ba805870438d2706aced775f481abc8d0cf85cb83",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:45Z"
+    },
+    "Polarnova/ProbabilityApproximation": {
+      "full_name": "Polarnova/ProbabilityApproximation",
+      "head_sha": "a2fc5bda874d9b69186c0ba165bf79f3b9897662",
+      "bundle": "bundles/Polarnova__ProbabilityApproximation.tar.gz",
+      "bundle_bytes": 455110,
+      "lean_files": 83,
+      "sha256": "04625bcf10963da72caaca37b8fdf104a459a65465b033c6f1c196587059e6da",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:45Z"
+    },
+    "DiagonaLean/DiagonaLean": {
+      "full_name": "DiagonaLean/DiagonaLean",
+      "head_sha": "e80a7007aea8cb2c791b0281dc338a22c5a1ea6c",
+      "bundle": "bundles/DiagonaLean__DiagonaLean.tar.gz",
+      "bundle_bytes": 623414,
+      "lean_files": 343,
+      "sha256": "e8b4940f630e5eaf4a946b3cda25de4ff7388faca024c8b91f17fb09a0e4018c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:45Z"
+    },
+    "mrdouglasny/bochner": {
+      "full_name": "mrdouglasny/bochner",
+      "head_sha": "58405ecd328cf8383a1c0b53d37605fe61a0b3f6",
+      "bundle": "bundles/mrdouglasny__bochner.tar.gz",
+      "bundle_bytes": 117185,
+      "lean_files": 16,
+      "sha256": "eb4d6606445eefdf68ab74fcad9ab3ad5c299af02db0e80bb3a86ada3b9897bb",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:46Z"
+    },
+    "leanprover/verso-web-components": {
+      "full_name": "leanprover/verso-web-components",
+      "head_sha": "d883797188e756f99cf9eaae821be76dd8b4841a",
+      "bundle": "bundles/leanprover__verso-web-components.tar.gz",
+      "bundle_bytes": 28697,
+      "lean_files": 41,
+      "sha256": "d7c8f698bd83ca208c30d0109f97f5af3de584a4f97d147052dc734072fad460",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:46Z"
+    },
+    "JamesGallicchio/lean-openapi": {
+      "full_name": "JamesGallicchio/lean-openapi",
+      "head_sha": "27613464557994f7bd2535d4e85c4a29f819483b",
+      "bundle": "bundles/JamesGallicchio__lean-openapi.tar.gz",
+      "bundle_bytes": 25195,
+      "lean_files": 8,
+      "sha256": "d77026f176b7c704e016fa89a64c26a2ab93922000486605b8dd6a76c9c7caf0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:46Z"
+    },
+    "CarlKCarlK/range-set-blaze-lean": {
+      "full_name": "CarlKCarlK/range-set-blaze-lean",
+      "head_sha": "878bf2de1201fbae707b9efdfd4df71d4b16f36d",
+      "bundle": "bundles/CarlKCarlK__range-set-blaze-lean.tar.gz",
+      "bundle_bytes": 42094,
+      "lean_files": 5,
+      "sha256": "9f5a8d901d4af8c4b2fc0694269209b4608a4c0a4bf01ad788fa5d165f1fa73a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:46Z"
+    },
+    "conao3/lean-leanassay": {
+      "full_name": "conao3/lean-leanassay",
+      "head_sha": "e13db624326c0b776f8486924462b5ee87937f08",
+      "bundle": "bundles/conao3__lean-leanassay.tar.gz",
+      "bundle_bytes": 61819,
+      "lean_files": 62,
+      "sha256": "fd277c6000ea4f1112a09c44ccf348749e56b33964443c7009ddeea6c463e770",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:46Z"
+    },
+    "kkaunda/spgf": {
+      "full_name": "kkaunda/spgf",
+      "head_sha": "0b5d5bbf84ef3ed705c2ed62e3b0e8a21ff6927a",
+      "bundle": "bundles/kkaunda__spgf.tar.gz",
+      "bundle_bytes": 10493,
+      "lean_files": 2,
+      "sha256": "d78bfd14d3eb2e2e54b9059a4ba13eedaa57c27a3d335db9fa6aec3ca42a124e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:47Z"
+    },
+    "strata-org/Strata-Boole": {
+      "full_name": "strata-org/Strata-Boole",
+      "head_sha": "9d50fd7bdc29d32eea0ef437c6aeceae65f74903",
+      "bundle": "bundles/strata-org__Strata-Boole.tar.gz",
+      "bundle_bytes": 215353,
+      "lean_files": 128,
+      "sha256": "b7667745fbde671561acd666650fb18cf3c4b4027ce37391dbc9dea9f5d86a71",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:47Z"
+    },
+    "lamafab/algebra": {
+      "full_name": "lamafab/algebra",
+      "head_sha": "7209452ae82651c60730e612f2c59384621de75b",
+      "bundle": "bundles/lamafab__algebra.tar.gz",
+      "bundle_bytes": 136284,
+      "lean_files": 38,
+      "sha256": "cbe671a663e548d01a809ffbc6dcb3ccd06684d37181ea98cb0dd66c98794591",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:47Z"
+    },
+    "large-loris-models/great-gramma-formalization": {
+      "full_name": "large-loris-models/great-gramma-formalization",
+      "head_sha": "989fd77dc39b7d2e97bee8719a797efa3afac9fc",
+      "bundle": "bundles/large-loris-models__great-gramma-formalization.tar.gz",
+      "bundle_bytes": 93895,
+      "lean_files": 23,
+      "sha256": "2949dac913b59c50596e42f255279c178435aae3d691b80f9d2f385d5963409b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:47Z"
     }
   }
 }
