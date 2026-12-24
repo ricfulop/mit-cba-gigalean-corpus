@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-24T06:41:32Z",
+  "updated_at_utc": "2026-12-24T06:41:39Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -23425,13 +23425,13 @@
     },
     "Ranbaixin/palomar-sidon-shell": {
       "full_name": "Ranbaixin/palomar-sidon-shell",
-      "head_sha": "8b8bcde7fbfa15f8f0f60d3090400d788dd6d715",
+      "head_sha": "d1e1b828c477e3876e8d2f609ba4d9bacc5288bc",
       "bundle": "bundles/Ranbaixin__palomar-sidon-shell.tar.gz",
-      "bundle_bytes": 37933,
+      "bundle_bytes": 38355,
       "lean_files": 2,
-      "sha256": "baf5a41bb6efb843f69f38f50fb873c912c7df5d08bba9ef79a2750647602ab6",
+      "sha256": "e03254772717775b07aa24a1a32f52249ea97a6aa09fbb196787f51cbc7cae1a",
       "status": "updated",
-      "updated_at_utc": "2026-12-20T06:38:15Z"
+      "updated_at_utc": "2026-12-24T06:41:29Z"
     },
     "mathdiscoveries/arxiv-1901-07502-palindromic-subseq-no-triple": {
       "full_name": "mathdiscoveries/arxiv-1901-07502-palindromic-subseq-no-triple",
@@ -24345,13 +24345,13 @@
     },
     "Ranbaixin/erdos-976-lean": {
       "full_name": "Ranbaixin/erdos-976-lean",
-      "head_sha": "46a9e73b2886b43285b5deda9d32ae47f2f31663",
+      "head_sha": "a9ffae6db6932f2a17d385aaae00c449408ad610",
       "bundle": "bundles/Ranbaixin__erdos-976-lean.tar.gz",
-      "bundle_bytes": 27959,
+      "bundle_bytes": 28368,
       "lean_files": 2,
-      "sha256": "ce15cd1fdaa353f2ef627cea84672601beaabf9da84e3054d5cfa89c98fbc6ea",
+      "sha256": "37543b2335a08618256cc080d76c8ac8d510480c1597db0a76531db09b5292ba",
       "status": "updated",
-      "updated_at_utc": "2026-12-20T12:36:05Z"
+      "updated_at_utc": "2026-12-24T06:41:29Z"
     },
     "stalex444/plastic-beta-expansion-clock-periods": {
       "full_name": "stalex444/plastic-beta-expansion-clock-periods",
@@ -29962,6 +29962,136 @@
       "sha256": "fbad554b266aace10a29af3fd0fdd32bd6e65c3e2e30fc4758bdbe9aa413d446",
       "status": "updated",
       "updated_at_utc": "2026-12-24T06:41:28Z"
+    },
+    "argumentcomputer/OpenSSL.lean": {
+      "full_name": "argumentcomputer/OpenSSL.lean",
+      "head_sha": "7187dab2f60097194167dbfa5afd862c276f4cd7",
+      "bundle": "bundles/argumentcomputer__OpenSSL.lean.tar.gz",
+      "bundle_bytes": 1680,
+      "lean_files": 2,
+      "sha256": "daa312287bcee00799950d1b078c727c63b61ca1cd4fe3d2192cdc58675d6faf",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:28Z"
+    },
+    "atlas-ignota/CoqLeanTranslation": {
+      "full_name": "atlas-ignota/CoqLeanTranslation",
+      "head_sha": "2fb870d5e4e6154295d55451f6bdf3de464bd94f",
+      "bundle": "bundles/atlas-ignota__CoqLeanTranslation.tar.gz",
+      "bundle_bytes": 6418,
+      "lean_files": 4,
+      "sha256": "2ef8d5d723f9d7a809271cf9443c2e6a4e289ad300ea79d23fc3007458b5c3ee",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:28Z"
+    },
+    "hargup/lean-http-client": {
+      "full_name": "hargup/lean-http-client",
+      "head_sha": "8e36007ba3661bfc3fc63dcbcc27e7834c5f46d7",
+      "bundle": "bundles/hargup__lean-http-client.tar.gz",
+      "bundle_bytes": 14193,
+      "lean_files": 10,
+      "sha256": "ac656264f003577ef8b16f7543de79a5b4623de274728fb56dd4a2222855754d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:28Z"
+    },
+    "TristanCacqueray/advent-of-lean": {
+      "full_name": "TristanCacqueray/advent-of-lean",
+      "head_sha": "9704a783fbd0250f3d6c996f4f3125267adcc03f",
+      "bundle": "bundles/TristanCacqueray__advent-of-lean.tar.gz",
+      "bundle_bytes": 13578,
+      "lean_files": 12,
+      "sha256": "6e991d148bd17232a33eba6d6ba5b83479d1351d9a72dfbaf25d1be207406eb6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:28Z"
+    },
+    "MohanadAhmed/LeanMathSigProc": {
+      "full_name": "MohanadAhmed/LeanMathSigProc",
+      "head_sha": "8cf113d9dabb65d4d930de378d9a89cf5fb64af8",
+      "bundle": "bundles/MohanadAhmed__LeanMathSigProc.tar.gz",
+      "bundle_bytes": 14327,
+      "lean_files": 5,
+      "sha256": "bc52ef32bd2c55fe40eafacec104cb9f8710f083f950444b60b96f8ffcaf2acf",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:28Z"
+    },
+    "adamtopaz/lean_extras": {
+      "full_name": "adamtopaz/lean_extras",
+      "head_sha": "4a0bb800e69eb55ddc89902c898e40ed781bd366",
+      "bundle": "bundles/adamtopaz__lean_extras.tar.gz",
+      "bundle_bytes": 5410,
+      "lean_files": 7,
+      "sha256": "b81c518baab7279ae1b5965639406515fda5cb76db47f44d448bb7c94003e96f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:29Z"
+    },
+    "namin/reviser": {
+      "full_name": "namin/reviser",
+      "head_sha": "34ea0476ca44f62f0e24c0d185de66aac2f46408",
+      "bundle": "bundles/namin__reviser.tar.gz",
+      "bundle_bytes": 14945,
+      "lean_files": 11,
+      "sha256": "1ae0d7edacfb3f61398595ad3109bf50d4922309aa20918157d481538240177b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:29Z"
+    },
+    "abenenson/godel-loeb": {
+      "full_name": "abenenson/godel-loeb",
+      "head_sha": "69c42a4c0efd5dfaed1d0a334144e70d1d577553",
+      "bundle": "bundles/abenenson__godel-loeb.tar.gz",
+      "bundle_bytes": 12419,
+      "lean_files": 10,
+      "sha256": "92276ae982c96df13687cd7c70029aa6ce5aa023cee316465542cbaf9dab6beb",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:29Z"
+    },
+    "nomeata/lean4-memo-nat": {
+      "full_name": "nomeata/lean4-memo-nat",
+      "head_sha": "5509789e08ef51026067d1ca586f50ed96d36da5",
+      "bundle": "bundles/nomeata__lean4-memo-nat.tar.gz",
+      "bundle_bytes": 9137,
+      "lean_files": 9,
+      "sha256": "c5ceeabc12d2766fca869f73096a4afdd7f4a73174f232488202d251142370f2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:29Z"
+    },
+    "goens/lean-hoare": {
+      "full_name": "goens/lean-hoare",
+      "head_sha": "aa2d88ae418d58ee22460a9097a2fad62c47eb38",
+      "bundle": "bundles/goens__lean-hoare.tar.gz",
+      "bundle_bytes": 12106,
+      "lean_files": 16,
+      "sha256": "ec8a2361f9e1cf73f1f85158a36e9316fc728618d62c9a18dc46f66d4def1ec9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:29Z"
+    },
+    "pandaman64/LeanToDo": {
+      "full_name": "pandaman64/LeanToDo",
+      "head_sha": "a6f118af9176fdbe0e2bcc4f073ca982dcbbb172",
+      "bundle": "bundles/pandaman64__LeanToDo.tar.gz",
+      "bundle_bytes": 10263,
+      "lean_files": 10,
+      "sha256": "f9cd5cf9a3670d3cfaf42e62b0324deeff356cf43b4422b78db2531c9b8f089b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:29Z"
+    },
+    "HannahSantos/FMCn_Lean": {
+      "full_name": "HannahSantos/FMCn_Lean",
+      "head_sha": "7a8ee0d4ed770230ded8d85583f8bad310ba791f",
+      "bundle": "bundles/HannahSantos__FMCn_Lean.tar.gz",
+      "bundle_bytes": 10856,
+      "lean_files": 17,
+      "sha256": "33805bdfb631d7b2b543d7d73bb18a3bc572915b4ad79b93143afcc8b1310c8e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:29Z"
+    },
+    "carlohamalainen/datastar-lean": {
+      "full_name": "carlohamalainen/datastar-lean",
+      "head_sha": "82beaf859ea8e4a33e4284104cece59fe559b062",
+      "bundle": "bundles/carlohamalainen__datastar-lean.tar.gz",
+      "bundle_bytes": 11544,
+      "lean_files": 14,
+      "sha256": "32e5173dcb5f608bf7cd3ba2b1c4e1cacaff7f251f8dc8d8b555d391e1341398",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:29Z"
     }
   }
 }
