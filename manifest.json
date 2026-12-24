@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-24T06:42:34Z",
+  "updated_at_utc": "2026-12-24T06:42:38Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -4647,13 +4647,13 @@
     },
     "stefanpenner/git-mq": {
       "full_name": "stefanpenner/git-mq",
-      "head_sha": "f77195b3d0d77eb9443562eae8894c0a2ec45974",
+      "head_sha": "14a6ae2bc498c64795259d0dc48419678fdba6bb",
       "bundle": "bundles/stefanpenner__git-mq.tar.gz",
-      "bundle_bytes": 7144,
+      "bundle_bytes": 7141,
       "lean_files": 1,
-      "sha256": "760704274c0f979c2a5d6c506b5b6caca99291ddb2f44b36a1e28d8b05871869",
+      "sha256": "30d1a4189185be1bd95abd8850ee99b70e03779fed70fc07133d4310901302ce",
       "status": "updated",
-      "updated_at_utc": "2026-12-21T06:46:57Z"
+      "updated_at_utc": "2026-12-24T06:41:49Z"
     },
     "SamuelSchlesinger/shannon-1948-formalization": {
       "full_name": "SamuelSchlesinger/shannon-1948-formalization",
@@ -13385,13 +13385,13 @@
     },
     "richardsondx/lean-alberta-law": {
       "full_name": "richardsondx/lean-alberta-law",
-      "head_sha": "22907d8183b59378e53a94efddaef960c9bedda2",
+      "head_sha": "14dd6f831bd6e927ac97ba124cdc449718731211",
       "bundle": "bundles/richardsondx__lean-alberta-law.tar.gz",
-      "bundle_bytes": 840116,
+      "bundle_bytes": 840130,
       "lean_files": 31,
-      "sha256": "68d6961937137a7b54946c473bb850a04dff9b6d1c914ca4f31f672405aaf6a8",
+      "sha256": "80f9a529e6ef21b3e92cbb9c67a85a9d972edf0aa7a97c2f553149b43243dad8",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T00:42:23Z"
+      "updated_at_utc": "2026-12-24T06:41:48Z"
     },
     "mathdiscoveries/hadwiger-nelson-fractional": {
       "full_name": "mathdiscoveries/hadwiger-nelson-fractional",
@@ -16445,13 +16445,13 @@
     },
     "physlib-community/PhyslibFrontier_mirror": {
       "full_name": "physlib-community/PhyslibFrontier_mirror",
-      "head_sha": "8e718c3cb486cd7549c489b09e24d60ef2914e78",
+      "head_sha": "d3463ebdaf726550cb88ddb16208f3fa895675e8",
       "bundle": "bundles/physlib-community__PhyslibFrontier_mirror.tar.gz",
-      "bundle_bytes": 376765,
-      "lean_files": 166,
-      "sha256": "e66f03801d1054e5b7d8ca2d985a07ec08e9c0ecd9ad71275fcc56b41ebfd734",
+      "bundle_bytes": 416670,
+      "lean_files": 199,
+      "sha256": "3555a0375be8dbc156426635014e4334d0df096ad3b7a421626d0d7d86af714d",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T00:44:29Z"
+      "updated_at_utc": "2026-12-24T06:41:50Z"
     },
     "8xp4jtb47i5h/cube-dismantling-lean": {
       "full_name": "8xp4jtb47i5h/cube-dismantling-lean",
@@ -29195,13 +29195,13 @@
     },
     "david44hello/paper_landau-zero-drag-speed-limit-dilute-bose-gas": {
       "full_name": "david44hello/paper_landau-zero-drag-speed-limit-dilute-bose-gas",
-      "head_sha": "c6dea09a1cd7e52d78ececf3ea8dc393bef1f10f",
+      "head_sha": "62e85cc972759f6f5aadcde6d19c4146dd2e90fe",
       "bundle": "bundles/david44hello__paper_landau-zero-drag-speed-limit-dilute-bose-gas.tar.gz",
-      "bundle_bytes": 634049,
+      "bundle_bytes": 630518,
       "lean_files": 160,
-      "sha256": "603ba0f2501071140d80df55acca01f21a672d04b97923802dc4cce3fa065df7",
+      "sha256": "df8f5adadcc272e45f408ac72ec35dc3cc4a53df22400b32b2f57006f8429400",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:10Z"
+      "updated_at_utc": "2026-12-24T06:41:50Z"
     },
     "Sinity/square-free-large-lists": {
       "full_name": "Sinity/square-free-large-lists",
@@ -31242,6 +31242,116 @@
       "sha256": "2949dac913b59c50596e42f255279c178435aae3d691b80f9d2f385d5963409b",
       "status": "updated",
       "updated_at_utc": "2026-12-24T06:41:47Z"
+    },
+    "npflueger/demazure": {
+      "full_name": "npflueger/demazure",
+      "head_sha": "21522a502e3c07c09d5efd62c8dff19f95039662",
+      "bundle": "bundles/npflueger__demazure.tar.gz",
+      "bundle_bytes": 133324,
+      "lean_files": 16,
+      "sha256": "2ed3c71a05ffb6107e62f85786ded4204073d5f254f4fc2bb484a953bcedb882",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:48Z"
+    },
+    "MichaelStollBayreuth/Heights": {
+      "full_name": "MichaelStollBayreuth/Heights",
+      "head_sha": "68bcf904583bd402208ef4832d1bc0783752b141",
+      "bundle": "bundles/MichaelStollBayreuth__Heights.tar.gz",
+      "bundle_bytes": 75505,
+      "lean_files": 20,
+      "sha256": "5916b93d634dcd5336bcfb3294553c868c4ed0357bb36975c7b41e98101636f6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:48Z"
+    },
+    "pitmonticone/LeanCHANGE": {
+      "full_name": "pitmonticone/LeanCHANGE",
+      "head_sha": "c1957bb4a6a7f54ed73e2ea00e30f9c1d4e015de",
+      "bundle": "bundles/pitmonticone__LeanCHANGE.tar.gz",
+      "bundle_bytes": 27376,
+      "lean_files": 7,
+      "sha256": "644501eb79c84788210b5b8c1e8314fcc6177045017f76da6245d53108103f92",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:48Z"
+    },
+    "riccardobrasca/KummerCriterion": {
+      "full_name": "riccardobrasca/KummerCriterion",
+      "head_sha": "624f47eb995c4a6c19b784c1dd73029c6fd10d31",
+      "bundle": "bundles/riccardobrasca__KummerCriterion.tar.gz",
+      "bundle_bytes": 383905,
+      "lean_files": 127,
+      "sha256": "f8cdcdc51b611bcbd2a7961545a10c28ce4ab3bc310043f24fdba150fca150d3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:48Z"
+    },
+    "alok/ConvolutedProofs": {
+      "full_name": "alok/ConvolutedProofs",
+      "head_sha": "44733fbcdc57d0c10b40e103e92517911c27d252",
+      "bundle": "bundles/alok__ConvolutedProofs.tar.gz",
+      "bundle_bytes": 5650,
+      "lean_files": 1,
+      "sha256": "f2e37e1d920e0e8f3a3c7180dfab2dc288b6459abe31dc7f9cc6773eefb50ccd",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:48Z"
+    },
+    "Volland/little-leaner": {
+      "full_name": "Volland/little-leaner",
+      "head_sha": "590f325d68bf6fdc8235aff56a1b3b45a9a3ce11",
+      "bundle": "bundles/Volland__little-leaner.tar.gz",
+      "bundle_bytes": 25325,
+      "lean_files": 86,
+      "sha256": "4bf71608d4b51dec7a7b763b8ca7b5e74eee8fe4ebd11cc1c0ec43cc39cc508f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:49Z"
+    },
+    "shosonoda/lean-ridgelet": {
+      "full_name": "shosonoda/lean-ridgelet",
+      "head_sha": "e9af79a1042c19891a9991addb92b75947886343",
+      "bundle": "bundles/shosonoda__lean-ridgelet.tar.gz",
+      "bundle_bytes": 827029,
+      "lean_files": 251,
+      "sha256": "45c60e2fc8c1a8e5f6f6889b3e358c6e37eea8da5ee0f4bfaa0f204254615a1b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:49Z"
+    },
+    "bjbraams/lean-SCV": {
+      "full_name": "bjbraams/lean-SCV",
+      "head_sha": "8e67c93adb9342d922c06bf1fbe5301a98847c0e",
+      "bundle": "bundles/bjbraams__lean-SCV.tar.gz",
+      "bundle_bytes": 434460,
+      "lean_files": 175,
+      "sha256": "3c5827466d68dc726ddc6844735633c8353a51460b6c364e68aada44116b29a9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:49Z"
+    },
+    "Beneficial-AI-Foundation/leantls": {
+      "full_name": "Beneficial-AI-Foundation/leantls",
+      "head_sha": "91a87ee33b8ca09cc6ea8890bfc86c2b0b7ac2f6",
+      "bundle": "bundles/Beneficial-AI-Foundation__leantls.tar.gz",
+      "bundle_bytes": 589931,
+      "lean_files": 204,
+      "sha256": "eb94c0a000d482109e150d56dfc1cdb9a217bd35a9931dfc33b0f0111d855768",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:49Z"
+    },
+    "micah541/kaczynski-mathematical-works": {
+      "full_name": "micah541/kaczynski-mathematical-works",
+      "head_sha": "f1836ae5f3cafb467a3553fe0848f2494ba1978a",
+      "bundle": "bundles/micah541__kaczynski-mathematical-works.tar.gz",
+      "bundle_bytes": 305948,
+      "lean_files": 39,
+      "sha256": "eaf3ace50a40b1fc873129f03385c24cc4ddf06e2c948eda0bc3a4943d30b80e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:50Z"
+    },
+    "arademaker/vizagrams": {
+      "full_name": "arademaker/vizagrams",
+      "head_sha": "40be865b6e8c4c2744a0cb77f8e22eab68dad118",
+      "bundle": "bundles/arademaker__vizagrams.tar.gz",
+      "bundle_bytes": 259370,
+      "lean_files": 119,
+      "sha256": "4682d11f90c6cc41a31aa96d1fc2b75899146d8858f7e2228a1b9068fc3799d9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:50Z"
     }
   }
 }
