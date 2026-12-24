@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-24T06:42:05Z",
+  "updated_at_utc": "2026-12-24T06:42:11Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -22065,13 +22065,13 @@
     },
     "agolkjaoi/frame-stewart-lean": {
       "full_name": "agolkjaoi/frame-stewart-lean",
-      "head_sha": "b9e78a11649fbbb41541add27ec144b9d1f06642",
+      "head_sha": "cf3e17def809fa43817f45dc1e88db8e6cd80928",
       "bundle": "bundles/agolkjaoi__frame-stewart-lean.tar.gz",
-      "bundle_bytes": 190759,
-      "lean_files": 55,
-      "sha256": "ad26a4b261e6084f9ae21a9339b2efc11e400cc3db7e905b8089798007145e58",
+      "bundle_bytes": 201169,
+      "lean_files": 60,
+      "sha256": "d1d75833607ecd3d2a0e2f23e9cd0d78c554c5f53bed37567bbcce9e5dfcab1e",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T12:33:49Z"
+      "updated_at_utc": "2026-12-24T06:41:38Z"
     },
     "math-optimization-problems/c57c-univalent-bloch-constant": {
       "full_name": "math-optimization-problems/c57c-univalent-bloch-constant",
@@ -25875,13 +25875,13 @@
     },
     "gdahia/InducedRamsey": {
       "full_name": "gdahia/InducedRamsey",
-      "head_sha": "936b90394eda6461d8ce4e653bb9efdb3350f690",
+      "head_sha": "2e75f46644722750db174886d4d4baaad10fa7b5",
       "bundle": "bundles/gdahia__InducedRamsey.tar.gz",
-      "bundle_bytes": 84748,
+      "bundle_bytes": 84750,
       "lean_files": 42,
-      "sha256": "06964ed6084c40e5daf0e38764c66940ec6e83f0d1d5174949f6e23c53f6480d",
+      "sha256": "f765a76ea05053cd12abb806473bf3fdd0e39cdd93d006b8e78a2362723bfd2f",
       "status": "updated",
-      "updated_at_utc": "2026-12-21T12:37:46Z"
+      "updated_at_utc": "2026-12-24T06:41:38Z"
     },
     "DICTOR-Master/reading-the-voids-lean": {
       "full_name": "DICTOR-Master/reading-the-voids-lean",
@@ -30622,6 +30622,136 @@
       "sha256": "2bd1e70a5ea9f140bb351992469688ba6206c6de7669b5e9619ccbcf54def4ac",
       "status": "updated",
       "updated_at_utc": "2026-12-24T06:41:36Z"
+    },
+    "oOo0oOo/LeanParanoia": {
+      "full_name": "oOo0oOo/LeanParanoia",
+      "head_sha": "2513e013cf40344abf8d8603dfdaa617d5884e5d",
+      "bundle": "bundles/oOo0oOo__LeanParanoia.tar.gz",
+      "bundle_bytes": 22235,
+      "lean_files": 128,
+      "sha256": "a2a81178aeb1c8394e89b89febe0d791acd25c30746d72b18f5c32f7aab0e6fc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:37Z"
+    },
+    "BochaoKong/nullstellensatz": {
+      "full_name": "BochaoKong/nullstellensatz",
+      "head_sha": "029697242294aea7989bf5d391199696a43490df",
+      "bundle": "bundles/BochaoKong__nullstellensatz.tar.gz",
+      "bundle_bytes": 100099,
+      "lean_files": 59,
+      "sha256": "207e827f2bb0d13df74d89f15189bf5225da72a2ebcf97b9c87e57cf6d07b50a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:37Z"
+    },
+    "bjoernkjoshanssen/interest": {
+      "full_name": "bjoernkjoshanssen/interest",
+      "head_sha": "84ebdc5b9e42acfce73da6e405824c2f2844e8a0",
+      "bundle": "bundles/bjoernkjoshanssen__interest.tar.gz",
+      "bundle_bytes": 69820,
+      "lean_files": 14,
+      "sha256": "6568b882245354eb48f3d2d8ad2fad29befb87b70d31bc57120901cb059e544f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:37Z"
+    },
+    "zksecurity/bulletproofs-formal-verification": {
+      "full_name": "zksecurity/bulletproofs-formal-verification",
+      "head_sha": "6d1193175de04feb4e478f4991f70859a14830fd",
+      "bundle": "bundles/zksecurity__bulletproofs-formal-verification.tar.gz",
+      "bundle_bytes": 189489,
+      "lean_files": 57,
+      "sha256": "828c61cdd1aedc04e3c8299fd1f624f3d5fbb39477871b12937553ddee500714",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:37Z"
+    },
+    "YaelDillies/misc-yd": {
+      "full_name": "YaelDillies/misc-yd",
+      "head_sha": "f2f1d413b681dfd7a0f0e8481aee3ab7e0bae7ba",
+      "bundle": "bundles/YaelDillies__misc-yd.tar.gz",
+      "bundle_bytes": 34614,
+      "lean_files": 17,
+      "sha256": "21f6096500af3ab708e6722019dc60c119096ede4221f8196f7265422aa77c07",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:37Z"
+    },
+    "YaelDillies/forbidden-matrix": {
+      "full_name": "YaelDillies/forbidden-matrix",
+      "head_sha": "9bc4c623e43ed6703037bf7afe42efe92472d15d",
+      "bundle": "bundles/YaelDillies__forbidden-matrix.tar.gz",
+      "bundle_bytes": 21856,
+      "lean_files": 8,
+      "sha256": "e5abd6bfd1ad296df1a90c62ac1e131e880f8038c1fc4ec89bc1ce5a81cdac9b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:37Z"
+    },
+    "fgdorais/extra4": {
+      "full_name": "fgdorais/extra4",
+      "head_sha": "8686c95f124715e46545411b80044da0782ffd93",
+      "bundle": "bundles/fgdorais__extra4.tar.gz",
+      "bundle_bytes": 40085,
+      "lean_files": 64,
+      "sha256": "b952a73a21ce2773f687ae6e13ba1e0dccb14c7da6859f864e648274c4c28245",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:37Z"
+    },
+    "Command-Master/lean-bourgain": {
+      "full_name": "Command-Master/lean-bourgain",
+      "head_sha": "07fe8b2feac3e72d4f0bd1c8d094e1ebd0a02ffb",
+      "bundle": "bundles/Command-Master__lean-bourgain.tar.gz",
+      "bundle_bytes": 63947,
+      "lean_files": 25,
+      "sha256": "3e954c92dce3802ef71607f7b3eab6086f8110617e9e8087781e7dcb92e6f3f6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:38Z"
+    },
+    "igrep/lean-workshop": {
+      "full_name": "igrep/lean-workshop",
+      "head_sha": "15fdf3838b133ddc4d2832289e8b0baee4b0c055",
+      "bundle": "bundles/igrep__lean-workshop.tar.gz",
+      "bundle_bytes": 56049,
+      "lean_files": 15,
+      "sha256": "262554495818c1eb388d83e9369f6557209d98eda255a5150274979ed7b639a6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:38Z"
+    },
+    "kbuzzard/FilterGame": {
+      "full_name": "kbuzzard/FilterGame",
+      "head_sha": "b039326bfbbfb59ee574714e38bb1caed698a316",
+      "bundle": "bundles/kbuzzard__FilterGame.tar.gz",
+      "bundle_bytes": 22640,
+      "lean_files": 33,
+      "sha256": "deedeb07f1111a1c863dfcfbf4c37007d273056b0e010793071bbeae0f8e4fc3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:38Z"
+    },
+    "LeastAuthority/STIR": {
+      "full_name": "LeastAuthority/STIR",
+      "head_sha": "ba62894cfde72da5d0df96a4f3cdb19c21e9efce",
+      "bundle": "bundles/LeastAuthority__STIR.tar.gz",
+      "bundle_bytes": 14582,
+      "lean_files": 13,
+      "sha256": "fe37c416a0c22ebde30055cb8e5779ca0e088da469fd5197ba7ac41f15785944",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:38Z"
+    },
+    "lean-phys-community/PhysLean_notes": {
+      "full_name": "lean-phys-community/PhysLean_notes",
+      "head_sha": "1f0b07af5387a306098e4b4e620d6867ef99089d",
+      "bundle": "bundles/lean-phys-community__PhysLean_notes.tar.gz",
+      "bundle_bytes": 9111,
+      "lean_files": 13,
+      "sha256": "c6cd7a58e208a1abc0bc32d3cd42431d22bfda01dd8da97ee065f6d50257fdf6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:38Z"
+    },
+    "AlexLoitzl/pumping_cfg": {
+      "full_name": "AlexLoitzl/pumping_cfg",
+      "head_sha": "cc4c1f157919f94c2c4cdbaabf50b60abba2822a",
+      "bundle": "bundles/AlexLoitzl__pumping_cfg.tar.gz",
+      "bundle_bytes": 35072,
+      "lean_files": 14,
+      "sha256": "03a14a2d637d04096f48a332650ed83745d7fed6512df044a4c7dc6fe4438e7f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:38Z"
     }
   }
 }
