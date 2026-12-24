@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-24T12:40:34Z",
+  "updated_at_utc": "2026-12-24T18:34:28Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -32132,6 +32132,156 @@
       "sha256": "8fa63e1f40b672795bca3470c69a1b23349238506eed67855d099f51b7456b8d",
       "status": "updated",
       "updated_at_utc": "2026-12-24T06:52:37Z"
+    },
+    "alok/lean-autograd": {
+      "full_name": "alok/lean-autograd",
+      "head_sha": "e3dc1c4d3c677a759c50d4637fd3ee77bae1402c",
+      "bundle": "bundles/alok__lean-autograd.tar.gz",
+      "bundle_bytes": 5216,
+      "lean_files": 5,
+      "sha256": "ed79143fcb6480e57ccb3c03775510063871f53e70f44816c2fc1a6883a8da6e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:27Z"
+    },
+    "Dragons382/bergman-20-15-lean": {
+      "full_name": "Dragons382/bergman-20-15-lean",
+      "head_sha": "efd1dd330611fa0cae610d93218f1ab9e326751a",
+      "bundle": "bundles/Dragons382__bergman-20-15-lean.tar.gz",
+      "bundle_bytes": 11662,
+      "lean_files": 2,
+      "sha256": "63b2a590a27ee5b864462618f3ed68186fc4e5b680df75800dc93573565dea23",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:27Z"
+    },
+    "frenzymath/metalib": {
+      "full_name": "frenzymath/metalib",
+      "head_sha": "3163e9292f06c2d3b16bec77e78989c9917c76a2",
+      "bundle": "bundles/frenzymath__metalib.tar.gz",
+      "bundle_bytes": 6422,
+      "lean_files": 6,
+      "sha256": "a665f84f88816963bd3b6c58bdc1646edcdee6a7c79683606c9e4b587579e83b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:27Z"
+    },
+    "RSoulatIOHK/Pigment": {
+      "full_name": "RSoulatIOHK/Pigment",
+      "head_sha": "3b725487634e3a89489b33ce2b5f79643d77c909",
+      "bundle": "bundles/RSoulatIOHK__Pigment.tar.gz",
+      "bundle_bytes": 13100,
+      "lean_files": 6,
+      "sha256": "0a4949e7a8e830c3b8db7bb1219902b8b02073ebc60191403401b5167f8ab0e3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:27Z"
+    },
+    "argumentcomputer/Bellanova.lean": {
+      "full_name": "argumentcomputer/Bellanova.lean",
+      "head_sha": "e0929d903d9f4092c3f203c2370f9ba6cee6ecbc",
+      "bundle": "bundles/argumentcomputer__Bellanova.lean.tar.gz",
+      "bundle_bytes": 2809,
+      "lean_files": 6,
+      "sha256": "3d6e6bde230af06fe17b3f3986154a23b34664c63c1429adbaf5d7ca10190fd9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:28Z"
+    },
+    "Joonas-vonlerber/Type-Theory-Game": {
+      "full_name": "Joonas-vonlerber/Type-Theory-Game",
+      "head_sha": "7f9847f42852355546c4f477befd8680b0c2d05e",
+      "bundle": "bundles/Joonas-vonlerber__Type-Theory-Game.tar.gz",
+      "bundle_bytes": 6383,
+      "lean_files": 23,
+      "sha256": "15cf0c5a43da2d2ddbe085b0dec2e00c6f101d560ca109b3f1cd204a4e2f220f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:28Z"
+    },
+    "nbhby/local-control-repeated-writes": {
+      "full_name": "nbhby/local-control-repeated-writes",
+      "head_sha": "20f090c982e7ff3e4082715ccf7397bd480cafc6",
+      "bundle": "bundles/nbhby__local-control-repeated-writes.tar.gz",
+      "bundle_bytes": 12871,
+      "lean_files": 2,
+      "sha256": "9872549f855d3479191e76faa82bfbfc9477c4305f81f0b1ceaf059753803bf2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:28Z"
+    },
+    "nbhby/borrowed-register-depth": {
+      "full_name": "nbhby/borrowed-register-depth",
+      "head_sha": "22f85b609e0b0ce5111da230dcdc3a8071d040da",
+      "bundle": "bundles/nbhby__borrowed-register-depth.tar.gz",
+      "bundle_bytes": 12450,
+      "lean_files": 2,
+      "sha256": "53b3f0357208dcd0a31ff12374896bd4b679e3128cfd39e886a7b81436e53fee",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:28Z"
+    },
+    "nbhby/pair-histories-diffusion": {
+      "full_name": "nbhby/pair-histories-diffusion",
+      "head_sha": "45c9d097fbabac753a767aa68a678aa85910c6ba",
+      "bundle": "bundles/nbhby__pair-histories-diffusion.tar.gz",
+      "bundle_bytes": 12867,
+      "lean_files": 2,
+      "sha256": "61249d343cf3b3296d40666605c76bb04c761838cf2a01064741fa2de41e99b7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:28Z"
+    },
+    "PatrickMassot/checkdecls": {
+      "full_name": "PatrickMassot/checkdecls",
+      "head_sha": "3d425859e73fcfbef85b9638c2a91708ef4a22d4",
+      "bundle": "bundles/PatrickMassot__checkdecls.tar.gz",
+      "bundle_bytes": 4960,
+      "lean_files": 2,
+      "sha256": "96d294f52a7ebadc1073602196609a54c3f274c08a5d29d0d811ebc710640ca0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:28Z"
+    },
+    "nbhby/optimal-dephasing-schedules": {
+      "full_name": "nbhby/optimal-dephasing-schedules",
+      "head_sha": "6b20ed231478dd08bb7f2ea17e1e1fab1c62bfd2",
+      "bundle": "bundles/nbhby__optimal-dephasing-schedules.tar.gz",
+      "bundle_bytes": 17004,
+      "lean_files": 2,
+      "sha256": "a612a78ce2ec86d2b9444e6932f70b9b1e17fa30644621accfced5e703e27e34",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:28Z"
+    },
+    "jtristan/lffi": {
+      "full_name": "jtristan/lffi",
+      "head_sha": "ff7808b3e14856df75866c99eafdd90fe8f399c3",
+      "bundle": "bundles/jtristan__lffi.tar.gz",
+      "bundle_bytes": 5921,
+      "lean_files": 5,
+      "sha256": "6b138e019874b0cee8058b9de3077c1e92724fa2b6dff8e232b63f025e7eaeff",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:28Z"
+    },
+    "Dragons382/wow177-lean": {
+      "full_name": "Dragons382/wow177-lean",
+      "head_sha": "80cf295847e330e152b3d629e216deba34bc3b8e",
+      "bundle": "bundles/Dragons382__wow177-lean.tar.gz",
+      "bundle_bytes": 23661,
+      "lean_files": 5,
+      "sha256": "ac3a0daddafa641132e8223333b0eb747cf67beec7b07c0694bda6c42cdb9f8e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:28Z"
+    },
+    "misaka10987/archimedes": {
+      "full_name": "misaka10987/archimedes",
+      "head_sha": "b4c0284d1401af801476548edc0ba0978b7bde83",
+      "bundle": "bundles/misaka10987__archimedes.tar.gz",
+      "bundle_bytes": 5129,
+      "lean_files": 2,
+      "sha256": "fdd74b7fd87c3364f9bb6321f19b3021b8974d7b7b9bee5f511951122ae7b818",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:28Z"
+    },
+    "guanyangwang/ktv-swap-lean-comparator": {
+      "full_name": "guanyangwang/ktv-swap-lean-comparator",
+      "head_sha": "fd4dc985900b1fba59791067dcf3bf9341a94bda",
+      "bundle": "bundles/guanyangwang__ktv-swap-lean-comparator.tar.gz",
+      "bundle_bytes": 6326,
+      "lean_files": 3,
+      "sha256": "d2244101775e8bf40fdc25ecfb334d46f42cdade576ca4d93f6a5b9ad578f14d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:28Z"
     }
   }
 }
