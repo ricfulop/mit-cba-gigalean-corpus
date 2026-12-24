@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-24T18:35:03Z",
+  "updated_at_utc": "2026-12-24T18:35:08Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -33022,6 +33022,156 @@
       "sha256": "cb7b7aa9f95fd7a949e3da13b778f027d7012c1393e38ce93e017a984787274d",
       "status": "updated",
       "updated_at_utc": "2026-12-24T18:34:35Z"
+    },
+    "abenenson/rellich-kondrachov": {
+      "full_name": "abenenson/rellich-kondrachov",
+      "head_sha": "6d40b4ec1ef436cc3fc7e956b388fa444a06709c",
+      "bundle": "bundles/abenenson__rellich-kondrachov.tar.gz",
+      "bundle_bytes": 89439,
+      "lean_files": 46,
+      "sha256": "3a67b5d39cb9a6d3f562ec71cb2067bb0d15f7c8f03eb865788a4d756393620e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:36Z"
+    },
+    "RikHeurter/LeanBscThesisFormalisation": {
+      "full_name": "RikHeurter/LeanBscThesisFormalisation",
+      "head_sha": "9d1f1a6726fcc90dac608bc582be9e841a42ee3d",
+      "bundle": "bundles/RikHeurter__LeanBscThesisFormalisation.tar.gz",
+      "bundle_bytes": 30372,
+      "lean_files": 6,
+      "sha256": "d91430425641c79eb3017c785d34a54018acc878f8fc544bb7b4858ac20772bb",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:36Z"
+    },
+    "artnoage/litts-game-lean": {
+      "full_name": "artnoage/litts-game-lean",
+      "head_sha": "1eddaa800e0b31ff08e4342a7708b71ef774408e",
+      "bundle": "bundles/artnoage__litts-game-lean.tar.gz",
+      "bundle_bytes": 139125,
+      "lean_files": 66,
+      "sha256": "fb1ea9fca5195ded3db09d42b3df86a9b78be41b31836a93ad8b8ee1cc0fbb2b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:36Z"
+    },
+    "lindy-labs/wadray_verification": {
+      "full_name": "lindy-labs/wadray_verification",
+      "head_sha": "2e0d2e5d2397fd3cdfd1ff289674e915d5ed5905",
+      "bundle": "bundles/lindy-labs__wadray_verification.tar.gz",
+      "bundle_bytes": 28308,
+      "lean_files": 8,
+      "sha256": "0db04b4b095a776d6a93c7a0b051326f4edd6044c58ada2e474a861836663b14",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:36Z"
+    },
+    "sweeneyde/1mfld": {
+      "full_name": "sweeneyde/1mfld",
+      "head_sha": "83e961ba28dd8182e7bae844756aba614eb1512e",
+      "bundle": "bundles/sweeneyde__1mfld.tar.gz",
+      "bundle_bytes": 72394,
+      "lean_files": 29,
+      "sha256": "8217ffeb8062cbebe4da29eeaa7a1751301ca0331afd10d14f6976982782322b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:36Z"
+    },
+    "leanprover/hex-number-field": {
+      "full_name": "leanprover/hex-number-field",
+      "head_sha": "0ddac47ec69a5cc87c54d6da968ef153999b9cc2",
+      "bundle": "bundles/leanprover__hex-number-field.tar.gz",
+      "bundle_bytes": 50541,
+      "lean_files": 18,
+      "sha256": "9b31e21ffd2d329a1bbf933a44c11efe489431e3612f1802bca3e15d81e2dc2e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:36Z"
+    },
+    "takkyu2/interchange-3d4d-lean": {
+      "full_name": "takkyu2/interchange-3d4d-lean",
+      "head_sha": "5d1555d90b27f211e54e1e42fbe9199107dd509f",
+      "bundle": "bundles/takkyu2__interchange-3d4d-lean.tar.gz",
+      "bundle_bytes": 152757,
+      "lean_files": 93,
+      "sha256": "7496d52d17d8d18b0e4a3503aed7d2c93e479518ff32f2118c3b103d1e0dd44e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:36Z"
+    },
+    "mlyean/lean-coxeter": {
+      "full_name": "mlyean/lean-coxeter",
+      "head_sha": "090860845785119b69b0cb4330e3fd0aca1da639",
+      "bundle": "bundles/mlyean__lean-coxeter.tar.gz",
+      "bundle_bytes": 26170,
+      "lean_files": 10,
+      "sha256": "c52e57cb3c733c9f008407be29731a530cef5da783a91d1670663672104a7bb7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:36Z"
+    },
+    "JD-Jones-ASES/persistent-sos": {
+      "full_name": "JD-Jones-ASES/persistent-sos",
+      "head_sha": "54dc5a01cc16e850e3350ba0aa1bd8a8e5b67c5d",
+      "bundle": "bundles/JD-Jones-ASES__persistent-sos.tar.gz",
+      "bundle_bytes": 221648,
+      "lean_files": 32,
+      "sha256": "8636a4bbcc7d8b930059341d6224a1363d55d84fa691d76e0cfe851c38a5d9c4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:37Z"
+    },
+    "NethermindEth/FF_CVC5_Lean": {
+      "full_name": "NethermindEth/FF_CVC5_Lean",
+      "head_sha": "10d55d4a8534b1be46e168eec9b9d779790173a8",
+      "bundle": "bundles/NethermindEth__FF_CVC5_Lean.tar.gz",
+      "bundle_bytes": 19616,
+      "lean_files": 11,
+      "sha256": "79dda7410418869c127728d46fb2db22dac8f409f8e197bb6581454af2ce09ac",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:37Z"
+    },
+    "Project-Navi/cd-formalization": {
+      "full_name": "Project-Navi/cd-formalization",
+      "head_sha": "d216937b2f22a64844df5ec2e80f7867c9f35d64",
+      "bundle": "bundles/Project-Navi__cd-formalization.tar.gz",
+      "bundle_bytes": 32114,
+      "lean_files": 15,
+      "sha256": "cfea89dd36a6b4339e43a5ff5bfca60df026747dc57f2a46af505fa4e6a48e15",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:37Z"
+    },
+    "igor-kortchemski/boundary-random-planar-maps-looptrees": {
+      "full_name": "igor-kortchemski/boundary-random-planar-maps-looptrees",
+      "head_sha": "17c2beb92f6fcf7f6d6da037165a4ace7729012c",
+      "bundle": "bundles/igor-kortchemski__boundary-random-planar-maps-looptrees.tar.gz",
+      "bundle_bytes": 230467,
+      "lean_files": 143,
+      "sha256": "962f8503378781bb000653c264a4a04ffdf797a22f69c61d92bdfc41435a498b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:37Z"
+    },
+    "mitchell-horner/ErdosStoneSimonovitsKovariSosTuran": {
+      "full_name": "mitchell-horner/ErdosStoneSimonovitsKovariSosTuran",
+      "head_sha": "3e702959f73b7c66eefcba8964274a4f5a6f9568",
+      "bundle": "bundles/mitchell-horner__ErdosStoneSimonovitsKovariSosTuran.tar.gz",
+      "bundle_bytes": 45278,
+      "lean_files": 28,
+      "sha256": "c41d05dbe9b814127e50138683e48fb3c2f378ab3a0d0ecb2c54544da51a7a5e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:37Z"
+    },
+    "JadAbouHawili/Raymond-Smullyan-KnightsAndKnaves": {
+      "full_name": "JadAbouHawili/Raymond-Smullyan-KnightsAndKnaves",
+      "head_sha": "be909528c65d1e91894484d2db551a261ab06c91",
+      "bundle": "bundles/JadAbouHawili__Raymond-Smullyan-KnightsAndKnaves.tar.gz",
+      "bundle_bytes": 31717,
+      "lean_files": 33,
+      "sha256": "7d3b837f5927126774522a8ec3ecea69f5f011f9970e9976827016aea8d516db",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:37Z"
+    },
+    "mathdiscoveries/finite-rank-c0-subspaces-norm-attaining": {
+      "full_name": "mathdiscoveries/finite-rank-c0-subspaces-norm-attaining",
+      "head_sha": "7547daeac8360bfd92a3fe3ac4a0817ecce33c44",
+      "bundle": "bundles/mathdiscoveries__finite-rank-c0-subspaces-norm-attaining.tar.gz",
+      "bundle_bytes": 246532,
+      "lean_files": 26,
+      "sha256": "e6b0743875ed85492ce6abb8c9f4c9d0a528ef8c9090709d5d4494e8097e4f35",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:37Z"
     }
   }
 }
