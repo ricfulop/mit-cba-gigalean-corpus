@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-24T18:35:13Z",
+  "updated_at_utc": "2026-12-24T18:35:17Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -24485,13 +24485,13 @@
     },
     "joelcanary/congruent-number-curves-lean": {
       "full_name": "joelcanary/congruent-number-curves-lean",
-      "head_sha": "9e1caaff7135e0d57192fef4a52c04e921d83c6a",
+      "head_sha": "5840b302bc013ae413ebf6195f6de7369c1e4ab7",
       "bundle": "bundles/joelcanary__congruent-number-curves-lean.tar.gz",
-      "bundle_bytes": 365069,
+      "bundle_bytes": 365108,
       "lean_files": 80,
-      "sha256": "74eea4b6674c8f9f68ecd4f8bda0b107373411e4c9dfbcff982d23fa6fce33ae",
+      "sha256": "b42b825e51aea32bee51da275cb1e142e45494707ef31f8cdb3e964dae4016cc",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T06:41:43Z"
+      "updated_at_utc": "2026-12-24T18:34:40Z"
     },
     "igor-kortchemski/predator-prey-complete-graphs": {
       "full_name": "igor-kortchemski/predator-prey-complete-graphs",
@@ -27555,13 +27555,13 @@
     },
     "xiewenhan228-create/eisenstein-catalan-lean4": {
       "full_name": "xiewenhan228-create/eisenstein-catalan-lean4",
-      "head_sha": "c0577dce6adaa53ec5336736a1c28bb30726f44a",
+      "head_sha": "c4d6b46ece6b63761f087ccf059ee8182061db67",
       "bundle": "bundles/xiewenhan228-create__eisenstein-catalan-lean4.tar.gz",
-      "bundle_bytes": 129014,
-      "lean_files": 13,
-      "sha256": "0946681b5b724d479e58dcd7703c1f55badd36811c3ff761e56f239180066838",
+      "bundle_bytes": 183434,
+      "lean_files": 16,
+      "sha256": "4ca294de71103be20305611945d76fba0b0d5c9ba9c793a6d9c177f1327d2d4a",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T18:34:36Z"
+      "updated_at_utc": "2026-12-24T18:34:39Z"
     },
     "bamiaux/dyadic-rank-one": {
       "full_name": "bamiaux/dyadic-rank-one",
@@ -28865,13 +28865,13 @@
     },
     "VictorLiwentao/lieb-oxford": {
       "full_name": "VictorLiwentao/lieb-oxford",
-      "head_sha": "d2512c481841e8ebe75f406085d3b023eaf06854",
+      "head_sha": "da9030939386a82a8423f8d0e50d6fb34965dabd",
       "bundle": "bundles/VictorLiwentao__lieb-oxford.tar.gz",
-      "bundle_bytes": 131819,
+      "bundle_bytes": 131992,
       "lean_files": 76,
-      "sha256": "0fb9aeca1fb4b2858db07970e8ec6edfdb5e592c8578f87a6a8bbaa2d340a381",
+      "sha256": "4ebeaa4f18ee0d56bd58e7a5deb82eb365478c1f7bc077c66759cf6dd5c41677",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:03Z"
+      "updated_at_utc": "2026-12-24T18:34:39Z"
     },
     "DICTOR-Master/hecatogdoecontahedron-lean": {
       "full_name": "DICTOR-Master/hecatogdoecontahedron-lean",
@@ -33322,6 +33322,126 @@
       "sha256": "28e984ffdc5947d9ab6b2dbd00535c9956698a4fee9cf5c3d20cab95373caf08",
       "status": "updated",
       "updated_at_utc": "2026-12-24T18:34:39Z"
+    },
+    "ysf/lean-proofs": {
+      "full_name": "ysf/lean-proofs",
+      "head_sha": "20512b75336369c61cdbb47174726311023d43b6",
+      "bundle": "bundles/ysf__lean-proofs.tar.gz",
+      "bundle_bytes": 236257,
+      "lean_files": 22,
+      "sha256": "ecee94e448ecd7fbcacce7633c6d3a5348ce047e8cbc11c148a95f0e370ddc7d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:39Z"
+    },
+    "hyperpolymath/marches": {
+      "full_name": "hyperpolymath/marches",
+      "head_sha": "e3e70fc18581c67e80ee67e8457054da53d61649",
+      "bundle": "bundles/hyperpolymath__marches.tar.gz",
+      "bundle_bytes": 27047,
+      "lean_files": 15,
+      "sha256": "63709dadf0b3815b8b7fcba3a2164421ffa00a316e0c3c8c3f4b5385ea6e5269",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:39Z"
+    },
+    "haoruilee/jsp-000898-lean": {
+      "full_name": "haoruilee/jsp-000898-lean",
+      "head_sha": "48ec778221d9d5df31e0371f2e0da7717d23280c",
+      "bundle": "bundles/haoruilee__jsp-000898-lean.tar.gz",
+      "bundle_bytes": 470574,
+      "lean_files": 107,
+      "sha256": "2d1fb991bf7575cad0c2f4bb03eae29a26d84e7c89e5553db61eb8c8dd3cafa5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:39Z"
+    },
+    "smmercuri/adele-ring_locally-compact": {
+      "full_name": "smmercuri/adele-ring_locally-compact",
+      "head_sha": "e8e34608c139ee95a1e21d9d24f138524196a2e1",
+      "bundle": "bundles/smmercuri__adele-ring_locally-compact.tar.gz",
+      "bundle_bytes": 30251,
+      "lean_files": 19,
+      "sha256": "ee90737e9215c62bb73092f0b1346dcf6d8fb8d21e1ee27ea529f83134a11d6c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:39Z"
+    },
+    "spitters/ParamTransfer": {
+      "full_name": "spitters/ParamTransfer",
+      "head_sha": "3819349e8f10e03641718a9cbddfbd9c15df2b22",
+      "bundle": "bundles/spitters__ParamTransfer.tar.gz",
+      "bundle_bytes": 301224,
+      "lean_files": 128,
+      "sha256": "c2b60ba779a4f550162cd8124985675d04b71af385b82db63f3bcb08f32daab4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:39Z"
+    },
+    "ValentinStrach/finitely-many-disks": {
+      "full_name": "ValentinStrach/finitely-many-disks",
+      "head_sha": "e8c55ca7f8b5091e1b755c82c1c95c0ce3a6f3e9",
+      "bundle": "bundles/ValentinStrach__finitely-many-disks.tar.gz",
+      "bundle_bytes": 69411,
+      "lean_files": 24,
+      "sha256": "2cd0ac7a25298ebb717eae6d3543de8864511a94258620167d066eeeb6ead33d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:40Z"
+    },
+    "luong-anh/linial-counterexamples": {
+      "full_name": "luong-anh/linial-counterexamples",
+      "head_sha": "9a88064a6282daecf3de8b2aee2810a0e85ca2c7",
+      "bundle": "bundles/luong-anh__linial-counterexamples.tar.gz",
+      "bundle_bytes": 79332,
+      "lean_files": 16,
+      "sha256": "546429aed28c84d67bdfcd9e89e342410d2db32dc0fc1eae5f43ca7a9188f137",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:40Z"
+    },
+    "formal-audit/lean4-numpy-hypergeometric": {
+      "full_name": "formal-audit/lean4-numpy-hypergeometric",
+      "head_sha": "d4faf80ae939c2a08156ff8cd516fef65a085f5e",
+      "bundle": "bundles/formal-audit__lean4-numpy-hypergeometric.tar.gz",
+      "bundle_bytes": 68746,
+      "lean_files": 43,
+      "sha256": "1b557a9e445b89f80b700dc13b11ead3ce6b90408f8a1c6e0cba128ed93c393d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:40Z"
+    },
+    "chenle02/total-coloring-lean": {
+      "full_name": "chenle02/total-coloring-lean",
+      "head_sha": "ea04814493bdb216d538ca81961db9dd22c66c5f",
+      "bundle": "bundles/chenle02__total-coloring-lean.tar.gz",
+      "bundle_bytes": 221282,
+      "lean_files": 118,
+      "sha256": "4f83276e006026ccb488ffab60d0f9a3a00259fd153190d11515dba742930228",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:40Z"
+    },
+    "mrdouglasny/hille-yosida": {
+      "full_name": "mrdouglasny/hille-yosida",
+      "head_sha": "680e9499ee866763e737c8d888c1248684ced667",
+      "bundle": "bundles/mrdouglasny__hille-yosida.tar.gz",
+      "bundle_bytes": 109007,
+      "lean_files": 17,
+      "sha256": "a2530ffa9f9143cb65f95481c6d36bc53e4650522173fb7f65e4bbca43f7f75a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:40Z"
+    },
+    "jingyuanli-hk/vNM-Theorem-pub": {
+      "full_name": "jingyuanli-hk/vNM-Theorem-pub",
+      "head_sha": "a0c8155f947fab0ecc8893c155c5d297f8b1916c",
+      "bundle": "bundles/jingyuanli-hk__vNM-Theorem-pub.tar.gz",
+      "bundle_bytes": 35623,
+      "lean_files": 8,
+      "sha256": "8c8caa3d8ad705dc7ad7cc1b6670b882982547de0221f4d554bbb56e769d3f68",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:40Z"
+    },
+    "mathdiscoveries/arxiv-1901-08334-overcomplete-independent-compon-synthesis": {
+      "full_name": "mathdiscoveries/arxiv-1901-08334-overcomplete-independent-compon-synthesis",
+      "head_sha": "88d2f10c0c4e84926a51b969e948664d1cda49e0",
+      "bundle": "bundles/mathdiscoveries__arxiv-1901-08334-overcomplete-independent-compon-synthesis.tar.gz",
+      "bundle_bytes": 438384,
+      "lean_files": 34,
+      "sha256": "2c8d4bce3c79e8f8794ccb265bc98e65eee7b4b159697ac6102844e5848e9d88",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:40Z"
     }
   }
 }
