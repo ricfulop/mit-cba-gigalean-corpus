@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-24T18:35:36Z",
+  "updated_at_utc": "2026-12-24T18:35:40Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -3527,13 +3527,13 @@
     },
     "leanprover/lean-kernel-arena": {
       "full_name": "leanprover/lean-kernel-arena",
-      "head_sha": "6ed640319fff60d8146f790b5078603e6d5b8165",
+      "head_sha": "4cdd4fc1392f392e7fa78857f8c945320adaf4dd",
       "bundle": "bundles/leanprover__lean-kernel-arena.tar.gz",
-      "bundle_bytes": 116083,
+      "bundle_bytes": 116076,
       "lean_files": 134,
-      "sha256": "5fe7e0eacecbfed31f804ae9023752d61e54326281dfe65dc67985658c3db170",
+      "sha256": "95316b20c577d5b8008ee4e0f692fc7b626ea6310ac843ecb0cfc759ab588eb5",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T06:42:03Z"
+      "updated_at_utc": "2026-12-24T18:34:52Z"
     },
     "ilyasergey/langlib": {
       "full_name": "ilyasergey/langlib",
@@ -11865,13 +11865,13 @@
     },
     "google/lean-virtio": {
       "full_name": "google/lean-virtio",
-      "head_sha": "02325c50b2e3264dbe09549d60b1839062d4c7a3",
+      "head_sha": "16f20a139b5a70b8887c85d4ff765e59635568da",
       "bundle": "bundles/google__lean-virtio.tar.gz",
-      "bundle_bytes": 863531,
+      "bundle_bytes": 856729,
       "lean_files": 104,
-      "sha256": "b47283274f0d2c03e0ab338127c43e44543e6632da3f94318000e3f96958c1ae",
+      "sha256": "f86a6ec12eb1b20dc481770bd66197834f944f7d843d72fdb213821dc0da4ee1",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:21Z"
+      "updated_at_utc": "2026-12-24T18:34:50Z"
     },
     "lamm-mit/Principia": {
       "full_name": "lamm-mit/Principia",
@@ -14765,13 +14765,13 @@
     },
     "dxogrp/morew": {
       "full_name": "dxogrp/morew",
-      "head_sha": "27140df0f99a5ed08f147e856b3ff050991d177b",
+      "head_sha": "854e2ea4cede3b59714038da0bf9cb4ac66aa390",
       "bundle": "bundles/dxogrp__morew.tar.gz",
-      "bundle_bytes": 910692,
+      "bundle_bytes": 910670,
       "lean_files": 642,
-      "sha256": "fde850c46970c6eae391c28d7b2324adc6dae3973862d3acf25fcb1bdf56a28c",
+      "sha256": "757a900af26564e330dde52c926fd745701fade89e81d76e02da6cff5d0f04ea",
       "status": "updated",
-      "updated_at_utc": "2026-12-13T18:38:57Z"
+      "updated_at_utc": "2026-12-24T18:34:51Z"
     },
     "szilagyipal/lean-hungarian-law": {
       "full_name": "szilagyipal/lean-hungarian-law",
@@ -19245,13 +19245,13 @@
     },
     "scilean/NumLeanAD": {
       "full_name": "scilean/NumLeanAD",
-      "head_sha": "afcc90f4da1c47496841484c0a5344abc2a74b7d",
+      "head_sha": "03f8477e0a99fe973ae4e5e2e2696a3fcca9bfd0",
       "bundle": "bundles/scilean__NumLeanAD.tar.gz",
-      "bundle_bytes": 829574,
+      "bundle_bytes": 829843,
       "lean_files": 301,
-      "sha256": "037b74c48496be495cbb15862889de506f6b691b5690e192985802bae05c8640",
+      "sha256": "079989a69fd7338eede897fc432ef852f27108e1ba53edfffcafd38aefa3e864",
       "status": "updated",
-      "updated_at_utc": "2026-12-17T12:35:25Z"
+      "updated_at_utc": "2026-12-24T18:34:52Z"
     },
     "scilean/SciLean": {
       "full_name": "scilean/SciLean",
@@ -24775,13 +24775,13 @@
     },
     "obinnaokechukwu/math-results": {
       "full_name": "obinnaokechukwu/math-results",
-      "head_sha": "a2dc6ff21e0be5d74276f75b33c786ab5542be08",
+      "head_sha": "258d1c25831eacb880e55b6d7a9ac85b17a82469",
       "bundle": "bundles/obinnaokechukwu__math-results.tar.gz",
-      "bundle_bytes": 2992510,
+      "bundle_bytes": 4177082,
       "lean_files": 1966,
-      "sha256": "81a7e6781fae2a21c2ea139ffca887f4f051f3caf8948b82e4491fe2aee10635",
+      "sha256": "d224e836de096e1e4400286a94dd102d45903b5a1b7c866724a6495cec6730da",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T06:42:02Z"
+      "updated_at_utc": "2026-12-24T18:34:51Z"
     },
     "dotcsv/ErdosProblems": {
       "full_name": "dotcsv/ErdosProblems",
@@ -29115,13 +29115,13 @@
     },
     "lucianjasperdomeisen/beat-lieb": {
       "full_name": "lucianjasperdomeisen/beat-lieb",
-      "head_sha": "aa595be4b2cbed0b7050a6d69d402d432da9c242",
+      "head_sha": "0733dc27436c72e1c9dee38920f9f807c0a58030",
       "bundle": "bundles/lucianjasperdomeisen__beat-lieb.tar.gz",
-      "bundle_bytes": 1105104,
-      "lean_files": 94,
-      "sha256": "522b72c6b7651cf519ad4b8b5fe33b3f452d53d07dcd43509f7e910f5b928f53",
+      "bundle_bytes": 1216610,
+      "lean_files": 134,
+      "sha256": "ff8501cb12d2999c8d0419811b182386a5e952836066d8c382d8e916901c1d85",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T06:42:02Z"
+      "updated_at_utc": "2026-12-24T18:34:51Z"
     },
     "haoruilee/jsp-000711-lean": {
       "full_name": "haoruilee/jsp-000711-lean",
@@ -33902,6 +33902,96 @@
       "sha256": "3771bc5bd9970653a69a9756057dea34a234476ec72198d977c72b672fd1b789",
       "status": "updated",
       "updated_at_utc": "2026-12-24T18:34:49Z"
+    },
+    "david44hello/paper_3d-ising-nontrivial-scattering": {
+      "full_name": "david44hello/paper_3d-ising-nontrivial-scattering",
+      "head_sha": "dda63b2079b2df66a9b0833e9b75ac870c7f599c",
+      "bundle": "bundles/david44hello__paper_3d-ising-nontrivial-scattering.tar.gz",
+      "bundle_bytes": 1139273,
+      "lean_files": 96,
+      "sha256": "d4a7d2a58f116b24a66e431e5da0c9d2143933059fb1dea4a068fdd56944869d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:49Z"
+    },
+    "david44hello/paper_laughlin-fqhe-disordered-continuum": {
+      "full_name": "david44hello/paper_laughlin-fqhe-disordered-continuum",
+      "head_sha": "fa29842cdfe76ddeeb819ac1ae3c6d65e191d1f6",
+      "bundle": "bundles/david44hello__paper_laughlin-fqhe-disordered-continuum.tar.gz",
+      "bundle_bytes": 968060,
+      "lean_files": 171,
+      "sha256": "e93da4f0283f7982ff4c9ec9cb7ceb4d6aafc98277b75a8a63eb88fb9b54e3dd",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:50Z"
+    },
+    "TristenHarr/RiemannHypothesis": {
+      "full_name": "TristenHarr/RiemannHypothesis",
+      "head_sha": "6bb96fc887444dce0a15c763bf2a7e4ab7fd79c7",
+      "bundle": "bundles/TristenHarr__RiemannHypothesis.tar.gz",
+      "bundle_bytes": 1239855,
+      "lean_files": 62,
+      "sha256": "1dcb40d6df2584944830cd3fe6dcce89195c6ebf789a1e27c11545b5220e4556",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:50Z"
+    },
+    "h-lu/critical-excitation-ratio": {
+      "full_name": "h-lu/critical-excitation-ratio",
+      "head_sha": "8a24d6e8eff2d79b8443efd6bd0b87ad975c7015",
+      "bundle": "bundles/h-lu__critical-excitation-ratio.tar.gz",
+      "bundle_bytes": 326274,
+      "lean_files": 254,
+      "sha256": "5e80dbb334c9787f8426f362e7b7d0f465b610d3860b0671bb4341a4d225a889",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:50Z"
+    },
+    "dawncx0825/jsp-000196-erdos-212-lean": {
+      "full_name": "dawncx0825/jsp-000196-erdos-212-lean",
+      "head_sha": "fb16a5ccc159faad1444191414e7dc13c8e8871a",
+      "bundle": "bundles/dawncx0825__jsp-000196-erdos-212-lean.tar.gz",
+      "bundle_bytes": 52271,
+      "lean_files": 18,
+      "sha256": "29b9a13bbc58929da5538b98c0ab739bf1571b581c05b3020cd5bfbb8ce80755",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:50Z"
+    },
+    "gearashi/stemularity-lean-proofs": {
+      "full_name": "gearashi/stemularity-lean-proofs",
+      "head_sha": "140ba8325d4835993a664da349ab9fd282b63b6b",
+      "bundle": "bundles/gearashi__stemularity-lean-proofs.tar.gz",
+      "bundle_bytes": 4102443,
+      "lean_files": 393,
+      "sha256": "3a4c07612d135a8685c7e3b29bf834a4cf5e3537c88ea4b80237ece7e6b391cd",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:51Z"
+    },
+    "david44hello/paper_3d-ising-stable-particles-scattering": {
+      "full_name": "david44hello/paper_3d-ising-stable-particles-scattering",
+      "head_sha": "8f13f8ffe98b8d047202bbb9f755fccdb90bbcec",
+      "bundle": "bundles/david44hello__paper_3d-ising-stable-particles-scattering.tar.gz",
+      "bundle_bytes": 1842889,
+      "lean_files": 114,
+      "sha256": "5840e0af2615f54ac9ae907834a0c0f8d8dd5a1e422874b3b8cb9dbf3bb83f32",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:51Z"
+    },
+    "YijunYuan/HarderNarasimhan": {
+      "full_name": "YijunYuan/HarderNarasimhan",
+      "head_sha": "14b3090e1e169b77fe381102a1289f24c2b08a11",
+      "bundle": "bundles/YijunYuan__HarderNarasimhan.tar.gz",
+      "bundle_bytes": 60460,
+      "lean_files": 22,
+      "sha256": "8c97cd53f156a79a84659ad32b59c94bd33fa3aaa07f8e842b7f1f5b20fb2eab",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:52Z"
+    },
+    "david44hello/paper_depolarizing-capacity-quadratic-criterion": {
+      "full_name": "david44hello/paper_depolarizing-capacity-quadratic-criterion",
+      "head_sha": "dabaf9e2cb3fa1b5e209040a2ade4c75758ed8b5",
+      "bundle": "bundles/david44hello__paper_depolarizing-capacity-quadratic-criterion.tar.gz",
+      "bundle_bytes": 485118,
+      "lean_files": 86,
+      "sha256": "b4c3004144d93f0d4149d1d619b6b47b772ee4191db00c72526f05f6ec5e3ae0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:52Z"
     }
   }
 }
