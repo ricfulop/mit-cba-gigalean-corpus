@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-24T06:42:43Z",
+  "updated_at_utc": "2026-12-24T06:42:49Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -13435,13 +13435,13 @@
     },
     "david44hello/paper_boyle-handelman-spectral-conjecture": {
       "full_name": "david44hello/paper_boyle-handelman-spectral-conjecture",
-      "head_sha": "98815a1c9d1c7670926e31e78cd4a177e2adb34a",
+      "head_sha": "09b7fd6bc6c478cf21cf54fc2c27bf1376c91fe0",
       "bundle": "bundles/david44hello__paper_boyle-handelman-spectral-conjecture.tar.gz",
-      "bundle_bytes": 327081,
+      "bundle_bytes": 322402,
       "lean_files": 28,
-      "sha256": "60c854feb214c755940fc3ed4e8ea94542a1f00fa9e2012f8bb6fbdd26680f89",
+      "sha256": "dea338dfea5155b82faebd1acba0b77bcffc4f66865b86adea142d0df29659df",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:19Z"
+      "updated_at_utc": "2026-12-24T06:41:56Z"
     },
     "VanGogh7777/c153-lean": {
       "full_name": "VanGogh7777/c153-lean",
@@ -19645,13 +19645,13 @@
     },
     "david44hello/paper_kontsevich-zagier-problem-1-decidable": {
       "full_name": "david44hello/paper_kontsevich-zagier-problem-1-decidable",
-      "head_sha": "7a545cbbfb83907e488bbd2c749895318dde52ab",
+      "head_sha": "b24116651befa02a5fa89d1d7fd718ee10cfb9f2",
       "bundle": "bundles/david44hello__paper_kontsevich-zagier-problem-1-decidable.tar.gz",
-      "bundle_bytes": 104947,
+      "bundle_bytes": 101481,
       "lean_files": 34,
-      "sha256": "ff43180b0be5403ce7f9ffb4104f4909130bba637c47111717283e2ec02c0a71",
+      "sha256": "7f834be63b3c517defa15a82588d542cff354ab8cffd5e2aa728a9280682017d",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:10Z"
+      "updated_at_utc": "2026-12-24T06:41:56Z"
     },
     "lflowers01/periodic-costas": {
       "full_name": "lflowers01/periodic-costas",
@@ -19695,13 +19695,13 @@
     },
     "david44hello/paper_deligne-absolute-hodge-conjecture": {
       "full_name": "david44hello/paper_deligne-absolute-hodge-conjecture",
-      "head_sha": "fbadf6c6209c66e738a0f06b5eaebf1b30b562d2",
+      "head_sha": "b0c706f1fcc0ee64f82f31828de2fc7b57bd26f6",
       "bundle": "bundles/david44hello__paper_deligne-absolute-hodge-conjecture.tar.gz",
-      "bundle_bytes": 47150,
+      "bundle_bytes": 47171,
       "lean_files": 12,
-      "sha256": "f0501420e9c955e7d255bfd06ec1603245795f930136349695a5f3a4e1ed5e6e",
+      "sha256": "833768ac9670e1c360549953663ed3bd1a55c49f87289c53a26de3026d0dfbfc",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:19Z"
+      "updated_at_utc": "2026-12-24T06:41:55Z"
     },
     "lflowers01/kalai-meagher-triangulations": {
       "full_name": "lflowers01/kalai-meagher-triangulations",
@@ -20815,13 +20815,13 @@
     },
     "miolini/tlean": {
       "full_name": "miolini/tlean",
-      "head_sha": "371a7ef8d956967a31ac412d313c006f75abedce",
+      "head_sha": "687179a671a10fd0e9937a40004ccc07113a1a07",
       "bundle": "bundles/miolini__tlean.tar.gz",
-      "bundle_bytes": 511094,
-      "lean_files": 125,
-      "sha256": "100618ca56fc1b688df4401fdf8904f94fd10ece81af4494a91cd9ff1e04ceba",
+      "bundle_bytes": 579426,
+      "lean_files": 183,
+      "sha256": "9de0f82a1e1b98f2928411d8471226928cc8b818a328da7521dcdd2d870c821b",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T06:40:56Z"
+      "updated_at_utc": "2026-12-24T06:41:54Z"
     },
     "macgregor-sudo/projective-face-lattices": {
       "full_name": "macgregor-sudo/projective-face-lattices",
@@ -29255,23 +29255,23 @@
     },
     "Sinity/one-square-of-each-size": {
       "full_name": "Sinity/one-square-of-each-size",
-      "head_sha": "4ca69b31ede5c2c40e9b48232fd7faf64e66ef3f",
+      "head_sha": "b14feffc5c3602424c75cda23e3e609e23b3d2d0",
       "bundle": "bundles/Sinity__one-square-of-each-size.tar.gz",
-      "bundle_bytes": 175899,
+      "bundle_bytes": 175979,
       "lean_files": 16,
-      "sha256": "030df01b95a8c9863feaa127c69054d84ebaba39a7f3fe8b5dcc6cc2d17252af",
+      "sha256": "19769ad5b09a5a02bebaaf757424bcce8a39e2a0ba750894faf077ba4f6c82d3",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T00:44:29Z"
+      "updated_at_utc": "2026-12-24T06:41:55Z"
     },
     "david44hello/paper_bridson-conjecture-seifert-profinite-genus": {
       "full_name": "david44hello/paper_bridson-conjecture-seifert-profinite-genus",
-      "head_sha": "64130cad67313962ffa96e1837c8dc4aeeecd1b3",
+      "head_sha": "31373dbd07ed2f4815aa142b11ee17c738779d83",
       "bundle": "bundles/david44hello__paper_bridson-conjecture-seifert-profinite-genus.tar.gz",
-      "bundle_bytes": 566863,
+      "bundle_bytes": 563268,
       "lean_files": 70,
-      "sha256": "fc9ca8e029611be9992a5edb8a91d5b08282cfda7b0f6d28812957af492d2cdf",
+      "sha256": "61aa405d737292e013068783ef54f3a894ef70b295f3c9e5fd02dc8568761e17",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:13Z"
+      "updated_at_utc": "2026-12-24T06:41:55Z"
     },
     "kzhang66/witsenhausen-palomar": {
       "full_name": "kzhang66/witsenhausen-palomar",
@@ -29325,13 +29325,13 @@
     },
     "david44hello/paper_exact_law_turbulent_mixing_heat_salt": {
       "full_name": "david44hello/paper_exact_law_turbulent_mixing_heat_salt",
-      "head_sha": "604564af881cd93c2e17530440256af2f91d2d8d",
+      "head_sha": "1ed90ecaa43dbabeda42705517536d9cb1a54842",
       "bundle": "bundles/david44hello__paper_exact_law_turbulent_mixing_heat_salt.tar.gz",
-      "bundle_bytes": 96012,
+      "bundle_bytes": 92439,
       "lean_files": 25,
-      "sha256": "71ef874b9ea8732594cd26144f34cedb071e3fea815822a29020b1399a67ceba",
+      "sha256": "8d3fb219d996a2b65168a5eea8d3e82d8b5003f180db47a841946aadcbbbb04b",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:16Z"
+      "updated_at_utc": "2026-12-24T06:41:54Z"
     },
     "joangorting/ainders-cuboctahedron-translative-palomar": {
       "full_name": "joangorting/ainders-cuboctahedron-translative-palomar",
@@ -29345,13 +29345,13 @@
     },
     "david44hello/paper_laughlin-charge-anyon-braiding-closed-surfaces": {
       "full_name": "david44hello/paper_laughlin-charge-anyon-braiding-closed-surfaces",
-      "head_sha": "11bb747b3cd05630ed9ae25cb74bdd10be69d0a9",
+      "head_sha": "b9de8684a71d114a7c19e5d77cad19665bdc6f90",
       "bundle": "bundles/david44hello__paper_laughlin-charge-anyon-braiding-closed-surfaces.tar.gz",
-      "bundle_bytes": 1355286,
+      "bundle_bytes": 1351762,
       "lean_files": 127,
-      "sha256": "eba8244b5e8c485d69483715e82fb0dc8c23865daa65f10cdd1fda3a6a89d61c",
+      "sha256": "f9c2873e14b1d56d34c4dc245934de71b7ba5336299079cc7cd505e411018f77",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:17Z"
+      "updated_at_utc": "2026-12-24T06:41:54Z"
     },
     "joangorting/ainders-tetrahedron-translative-palomar": {
       "full_name": "joangorting/ainders-tetrahedron-translative-palomar",
@@ -29375,13 +29375,13 @@
     },
     "david44hello/paper_nash-smooth-surface-embedding-5d": {
       "full_name": "david44hello/paper_nash-smooth-surface-embedding-5d",
-      "head_sha": "5f466910cc9faea4785b25c943636a25e480cf34",
+      "head_sha": "b6f01644d21e281f3df7d3ed44cc60e31d206767",
       "bundle": "bundles/david44hello__paper_nash-smooth-surface-embedding-5d.tar.gz",
-      "bundle_bytes": 812533,
+      "bundle_bytes": 808982,
       "lean_files": 284,
-      "sha256": "27a9b2084dcb5dbbfa9f18eb871e4d64bd66730bd9d9c0ba8fc4395c13f5348e",
+      "sha256": "1718f40b6f9de99c3b2dcf2c8419237d27aa5725a23ff6a380e4c23aceab5f02",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:17Z"
+      "updated_at_utc": "2026-12-24T06:41:55Z"
     },
     "david44hello/paper_rna-ensemble-shape-cone": {
       "full_name": "david44hello/paper_rna-ensemble-shape-cone",
@@ -29395,13 +29395,13 @@
     },
     "david44hello/paper_entanglement_doubles_qec_dissipation_floor": {
       "full_name": "david44hello/paper_entanglement_doubles_qec_dissipation_floor",
-      "head_sha": "ed52d1c80d1175eedc9be3c3167888c19b2791df",
+      "head_sha": "a807323016f9036640f5b7be696a3f0c2b9f7e44",
       "bundle": "bundles/david44hello__paper_entanglement_doubles_qec_dissipation_floor.tar.gz",
-      "bundle_bytes": 155983,
+      "bundle_bytes": 152362,
       "lean_files": 52,
-      "sha256": "d2c486cdff711faf1af12454a175e010d4b77af4d39ee1ad4ea87122dacc6d65",
+      "sha256": "95ff08b00731bec5425a19602dcbc8f767769d2d4aaadd260bba1497ded28a53",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:18Z"
+      "updated_at_utc": "2026-12-24T06:41:55Z"
     },
     "david44hello/paper_3d-steep-lennard-jones-crystallization": {
       "full_name": "david44hello/paper_3d-steep-lennard-jones-crystallization",
@@ -31412,6 +31412,56 @@
       "sha256": "67f23eb503e56c3d8a3eebc1150d97df867d5ca0e59a2d0f81dca335e3188849",
       "status": "updated",
       "updated_at_utc": "2026-12-24T06:41:53Z"
+    },
+    "Th0rgal/morpho-verity": {
+      "full_name": "Th0rgal/morpho-verity",
+      "head_sha": "59362257390b9fc2cb031919be9beec1cf866764",
+      "bundle": "bundles/Th0rgal__morpho-verity.tar.gz",
+      "bundle_bytes": 148023,
+      "lean_files": 40,
+      "sha256": "89e65d97332dbda48881cc26829bfe1b70d2ab5b024b54a8a331a45a56adf0ef",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:53Z"
+    },
+    "mrdouglasny/gaussian-field": {
+      "full_name": "mrdouglasny/gaussian-field",
+      "head_sha": "1283a2721377a36e80672799fcc1f69a494c8ea0",
+      "bundle": "bundles/mrdouglasny__gaussian-field.tar.gz",
+      "bundle_bytes": 648574,
+      "lean_files": 119,
+      "sha256": "6a1a80c2b7800b8ca904be4c99cf6d0b122da2b8aed3f97da88ebe77afaa63f0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:54Z"
+    },
+    "mrdouglasny/markov-semigroups": {
+      "full_name": "mrdouglasny/markov-semigroups",
+      "head_sha": "0b5dd80ad918f7e8ab23bb2fac5eb9c7d373a795",
+      "bundle": "bundles/mrdouglasny__markov-semigroups.tar.gz",
+      "bundle_bytes": 449896,
+      "lean_files": 64,
+      "sha256": "6f4234cf14879cef98b7d3aad0b15e43a029ae2e72d0effda42062599d7d38b7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:54Z"
+    },
+    "KentBeck/BPlusTreeLean": {
+      "full_name": "KentBeck/BPlusTreeLean",
+      "head_sha": "acf2ec564a47f43a08b4621b680af609badd5118",
+      "bundle": "bundles/KentBeck__BPlusTreeLean.tar.gz",
+      "bundle_bytes": 18026,
+      "lean_files": 5,
+      "sha256": "e5f76476292853d8d47dcac9d1ca7f856c23437393bfbfa42767301e248cb2e3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:55Z"
+    },
+    "compiler64/category-theory-notes": {
+      "full_name": "compiler64/category-theory-notes",
+      "head_sha": "9ef29ace6a625706210ea9c59819780a2371b5e6",
+      "bundle": "bundles/compiler64__category-theory-notes.tar.gz",
+      "bundle_bytes": 14301,
+      "lean_files": 2,
+      "sha256": "d828e170671398e7115674fdc4e1f3a6493cc8e011be5da37b6b8e54ec2915f5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:56Z"
     }
   }
 }
