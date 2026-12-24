@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-24T18:35:17Z",
+  "updated_at_utc": "2026-12-24T18:35:22Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -13225,13 +13225,13 @@
     },
     "VictorLiwentao/ballier-stein-domino": {
       "full_name": "VictorLiwentao/ballier-stein-domino",
-      "head_sha": "272a2f9acaa641b9e822541d70d20014c942b7ee",
+      "head_sha": "6dddfdc667831a2e32f00a59ef472debecfcc8fd",
       "bundle": "bundles/VictorLiwentao__ballier-stein-domino.tar.gz",
-      "bundle_bytes": 49183,
+      "bundle_bytes": 49341,
       "lean_files": 28,
-      "sha256": "c9e422eab5322b6d58c9c8853f57054ef7c3359a958d883694c5a5915120403f",
+      "sha256": "380bc7644002c75daee916d95b7e898005679e6cffd1f9c15b974732dedce785",
       "status": "updated",
-      "updated_at_utc": "2026-12-11T00:55:42Z"
+      "updated_at_utc": "2026-12-24T18:34:41Z"
     },
     "CoolRmal/mazya-refined-cauchy": {
       "full_name": "CoolRmal/mazya-refined-cauchy",
@@ -27055,13 +27055,13 @@
     },
     "eunomia-bpf/llvmbpf": {
       "full_name": "eunomia-bpf/llvmbpf",
-      "head_sha": "60ecd2eef1e28612290716a4f214bb0ea0a9dcfe",
+      "head_sha": "bb15290612ad5ff30795a99213c49a74b00615f5",
       "bundle": "bundles/eunomia-bpf__llvmbpf.tar.gz",
-      "bundle_bytes": 40621,
-      "lean_files": 30,
-      "sha256": "075ca681fd45116b0f904a4a8ac27d638d31cf90f6ce2cdb9e42d44f5f5d45ac",
+      "bundle_bytes": 265480,
+      "lean_files": 57,
+      "sha256": "a2c9bae9a50c090339153034dd07c4997e77d3f472a821afc4a040abf0bec32d",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T12:36:28Z"
+      "updated_at_utc": "2026-12-24T18:34:41Z"
     },
     "mkanat/reasonspace": {
       "full_name": "mkanat/reasonspace",
@@ -27105,13 +27105,13 @@
     },
     "VictorLiwentao/witsenhausen-counterexample": {
       "full_name": "VictorLiwentao/witsenhausen-counterexample",
-      "head_sha": "f9d61caa5e6c3e0edd9830ac9f03cc2c88253e7b",
+      "head_sha": "cdc75e72cbf70797867eb070e0542a5653f36fc2",
       "bundle": "bundles/VictorLiwentao__witsenhausen-counterexample.tar.gz",
-      "bundle_bytes": 138266,
+      "bundle_bytes": 138402,
       "lean_files": 98,
-      "sha256": "ce0830c66c125c8ed59aa4662a58cd3a6a3112ab79a67dd8466569f5c4c1b016",
+      "sha256": "408f8d7c7f55d1f582041605124f8df946f318cb83ce98bfcf993d8d5f97bff1",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T12:36:30Z"
+      "updated_at_utc": "2026-12-24T18:34:41Z"
     },
     "vltanh/lean4-two-size-caching": {
       "full_name": "vltanh/lean4-two-size-caching",
@@ -28905,13 +28905,13 @@
     },
     "VictorLiwentao/nirenberg-problem": {
       "full_name": "VictorLiwentao/nirenberg-problem",
-      "head_sha": "c682eb806fbb29182489f14d73d5bf422000a5e3",
+      "head_sha": "796408c27e186005dbe0adc276e91fac80d52419",
       "bundle": "bundles/VictorLiwentao__nirenberg-problem.tar.gz",
-      "bundle_bytes": 230819,
+      "bundle_bytes": 230974,
       "lean_files": 139,
-      "sha256": "720100f13d73ec8ce30ae71deccc172ff942be43b24a8097954118620ac23f5c",
+      "sha256": "e1a22835c3d1d1b89fcb8a704842e23f643ad787d2194c0de4a71e5f18d83a0b",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:04Z"
+      "updated_at_utc": "2026-12-24T18:34:41Z"
     },
     "formal-audit/lean4-numpy-poisson-rng": {
       "full_name": "formal-audit/lean4-numpy-poisson-rng",
@@ -33442,6 +33442,116 @@
       "sha256": "2c8d4bce3c79e8f8794ccb265bc98e65eee7b4b159697ac6102844e5848e9d88",
       "status": "updated",
       "updated_at_utc": "2026-12-24T18:34:40Z"
+    },
+    "a-dangelo/Lean-AG": {
+      "full_name": "a-dangelo/Lean-AG",
+      "head_sha": "35d2ef18d5c2b3800312c1b3e2c67d176a19e6fd",
+      "bundle": "bundles/a-dangelo__Lean-AG.tar.gz",
+      "bundle_bytes": 15988,
+      "lean_files": 3,
+      "sha256": "caa1a0b36a5471617774fa633ec38fc876a08229dbed4bc5fde19f7c4094554e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:41Z"
+    },
+    "formal-audit/lean4-scipy-barnard": {
+      "full_name": "formal-audit/lean4-scipy-barnard",
+      "head_sha": "10af98fedefb0549a7a85ea3636c211ea4e1ac7e",
+      "bundle": "bundles/formal-audit__lean4-scipy-barnard.tar.gz",
+      "bundle_bytes": 18399,
+      "lean_files": 14,
+      "sha256": "6a056effa36dc5fc8047baa71e4329269d6ba77ec564b16b7b1c54cdf5ffa3df",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:41Z"
+    },
+    "NathanHowell/lean-argparse": {
+      "full_name": "NathanHowell/lean-argparse",
+      "head_sha": "9fed9f7971cc568733d7dec791e57ce0b2c05c54",
+      "bundle": "bundles/NathanHowell__lean-argparse.tar.gz",
+      "bundle_bytes": 105806,
+      "lean_files": 38,
+      "sha256": "5e68bc8c97e76e322f2c81ee06a249cdbcbb5834e7fadff584e5589f18e63276",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:41Z"
+    },
+    "yxchen-leo/constant-margin-matrix-inequality": {
+      "full_name": "yxchen-leo/constant-margin-matrix-inequality",
+      "head_sha": "236b3531a4f0ab61c671c681ef1fe0ce85e42ba5",
+      "bundle": "bundles/yxchen-leo__constant-margin-matrix-inequality.tar.gz",
+      "bundle_bytes": 57177,
+      "lean_files": 40,
+      "sha256": "7b7eb4b615e99dd1a09e8573f9096d3351cab7965b346eddf59e6065e6747838",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:41Z"
+    },
+    "ValentinStrach/a379263-starting-values": {
+      "full_name": "ValentinStrach/a379263-starting-values",
+      "head_sha": "c07bb88eef6acad9f47a4036d092872fd190904c",
+      "bundle": "bundles/ValentinStrach__a379263-starting-values.tar.gz",
+      "bundle_bytes": 13832,
+      "lean_files": 5,
+      "sha256": "b6115ac97ce673754f5babc5d81158aa2763c999c346fe1fb518e5c835e5629a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:41Z"
+    },
+    "formal-audit/lean4-numpy-introselect": {
+      "full_name": "formal-audit/lean4-numpy-introselect",
+      "head_sha": "9618b304b1777337fa6f88ff3347f84b19c9cc35",
+      "bundle": "bundles/formal-audit__lean4-numpy-introselect.tar.gz",
+      "bundle_bytes": 30170,
+      "lean_files": 17,
+      "sha256": "c85e09b47880fc073ef9fa0bdf30d59e341957f0268d55dbc68efd0b2af6adf2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:42Z"
+    },
+    "igor-kortchemski/biconditioned-trees-maps": {
+      "full_name": "igor-kortchemski/biconditioned-trees-maps",
+      "head_sha": "d13391149c222396d88896424fe570b2d354f503",
+      "bundle": "bundles/igor-kortchemski__biconditioned-trees-maps.tar.gz",
+      "bundle_bytes": 714077,
+      "lean_files": 195,
+      "sha256": "e18d0d7215699f31c6983f2763a75172bbe404487baf04d59a96b0e90b651698",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:42Z"
+    },
+    "kim-em/supertransitivity-index-bound": {
+      "full_name": "kim-em/supertransitivity-index-bound",
+      "head_sha": "cbd07a6cd3f8332d31ea800064d3cd5f6be1dc29",
+      "bundle": "bundles/kim-em__supertransitivity-index-bound.tar.gz",
+      "bundle_bytes": 275948,
+      "lean_files": 200,
+      "sha256": "bda6cbe613e551f54a59067b7affc6f0b61d5500ee20ddedbcf397479d9a4682",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:42Z"
+    },
+    "ixixi/pisot-composite-floors": {
+      "full_name": "ixixi/pisot-composite-floors",
+      "head_sha": "3434cc4e3aa0de585edc8853fa2cc6aa1aec2a00",
+      "bundle": "bundles/ixixi__pisot-composite-floors.tar.gz",
+      "bundle_bytes": 46978,
+      "lean_files": 27,
+      "sha256": "208b50d6673f66049e8ac988cda68bbede1791772e82f8ea14bea6c46d3025ab",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:42Z"
+    },
+    "jjtripodo-lgtm/atlas-twelve-covariance-lean": {
+      "full_name": "jjtripodo-lgtm/atlas-twelve-covariance-lean",
+      "head_sha": "9fd017d12158b8cde7e32b0ce9bf34a89ced7c03",
+      "bundle": "bundles/jjtripodo-lgtm__atlas-twelve-covariance-lean.tar.gz",
+      "bundle_bytes": 782292,
+      "lean_files": 159,
+      "sha256": "2577cd9cc5dfb48892fa4e26d8fd1a8c77984a03347c7b004241d4b4deb78c7a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:42Z"
+    },
+    "DICTOR-Master/truncated-icosahedral-hecatodihedron-lean": {
+      "full_name": "DICTOR-Master/truncated-icosahedral-hecatodihedron-lean",
+      "head_sha": "d293cace2c750f68d4e1c1497c43ffe273746b28",
+      "bundle": "bundles/DICTOR-Master__truncated-icosahedral-hecatodihedron-lean.tar.gz",
+      "bundle_bytes": 252320,
+      "lean_files": 62,
+      "sha256": "564403552f6a1fb22fdc06909d5a2c568cef92b6dc61bdbe0d95b02763574789",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:42Z"
     }
   }
 }
