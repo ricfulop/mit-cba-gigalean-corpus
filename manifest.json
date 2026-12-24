@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-24T06:42:17Z",
+  "updated_at_utc": "2026-12-24T06:42:23Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -8236,13 +8236,13 @@
     },
     "lenianiva/lean4-nix": {
       "full_name": "lenianiva/lean4-nix",
-      "head_sha": "2ad74592e34c2e6ff5e8bec9d8abab8f4e9c3a37",
+      "head_sha": "3122d58dfc84cc1be436815b315c5a41731d5773",
       "bundle": "bundles/lenianiva__lean4-nix.tar.gz",
-      "bundle_bytes": 7990,
+      "bundle_bytes": 7915,
       "lean_files": 7,
-      "sha256": "ab96f99738d630e677cb5a8023c4197deeb20a6c1993b53a0e8ecbff4b39630c",
+      "sha256": "30e3c5a751bcb8ab85c3f1f9d47a3d5f89d8df264fc9cd3a66b8afb2fa07beee",
       "status": "updated",
-      "updated_at_utc": "2026-12-10T06:49:24Z"
+      "updated_at_utc": "2026-12-24T06:41:41Z"
     },
     "Bacon-labs/tamago": {
       "full_name": "Bacon-labs/tamago",
@@ -25885,13 +25885,13 @@
     },
     "DICTOR-Master/reading-the-voids-lean": {
       "full_name": "DICTOR-Master/reading-the-voids-lean",
-      "head_sha": "8ad3e979820340f72a8ddcbaf7f5d3381e6ad3d6",
+      "head_sha": "f7b774c4f1228a84d46cb8a86158a54e8d53379f",
       "bundle": "bundles/DICTOR-Master__reading-the-voids-lean.tar.gz",
-      "bundle_bytes": 224692,
-      "lean_files": 34,
-      "sha256": "37f4183e8990efccfb51531627f119c8ac49c87ebc023a24a7d5cd0c07c1b8fb",
+      "bundle_bytes": 309665,
+      "lean_files": 46,
+      "sha256": "db067e2f1877d6ae8d6ceec247dce5fdf5684297bb7aafa03d7c5ce2dad423ad",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:34:59Z"
+      "updated_at_utc": "2026-12-24T06:41:42Z"
     },
     "mbucic4/polynomial-diameter-palomar": {
       "full_name": "mbucic4/polynomial-diameter-palomar",
@@ -30882,6 +30882,136 @@
       "sha256": "106574c2211814376cf88383a6b4eba95fa20928307d0c923e5a4a64c9deea0b",
       "status": "updated",
       "updated_at_utc": "2026-12-24T06:41:40Z"
+    },
+    "vince-gonzalez/gonzalgo": {
+      "full_name": "vince-gonzalez/gonzalgo",
+      "head_sha": "c00221284fafc799c875a18b290341f5ad8f6f9c",
+      "bundle": "bundles/vince-gonzalez__gonzalgo.tar.gz",
+      "bundle_bytes": 33067,
+      "lean_files": 10,
+      "sha256": "6356df0210527330139ed7e91ee5edf0472a41d9716393d6563c2964a392dc60",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:41Z"
+    },
+    "chrisflav/db": {
+      "full_name": "chrisflav/db",
+      "head_sha": "a5b5f5487f63e73b5607b500bc1d46875616e2d5",
+      "bundle": "bundles/chrisflav__db.tar.gz",
+      "bundle_bytes": 161667,
+      "lean_files": 50,
+      "sha256": "5ea9df44b072880151473212e7e9472f74f3d3bfa44f6a0192783d9f7a6d808b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:41Z"
+    },
+    "mathlib-initiative/lean_scout": {
+      "full_name": "mathlib-initiative/lean_scout",
+      "head_sha": "5e0b4f64876955f3ab00c90d52a2b99481a9a2e0",
+      "bundle": "bundles/mathlib-initiative__lean_scout.tar.gz",
+      "bundle_bytes": 28933,
+      "lean_files": 28,
+      "sha256": "76ac6dbfa193500b44a0f8635f4d47f95cf2a9f64a1f635c64bf8639f6c304a3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:41Z"
+    },
+    "chenle02/neumann-cosine-lean": {
+      "full_name": "chenle02/neumann-cosine-lean",
+      "head_sha": "384daeca3fbf74fa51c077fe1dba2337495b97a6",
+      "bundle": "bundles/chenle02__neumann-cosine-lean.tar.gz",
+      "bundle_bytes": 81893,
+      "lean_files": 19,
+      "sha256": "51746c7dc41d613cd89c2f49bbc489a6a3e8b2f43abbf97db856fc858372db4e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:41Z"
+    },
+    "alok/LeanBench": {
+      "full_name": "alok/LeanBench",
+      "head_sha": "250d2a892bf8c91ec3ae5de8517793e18379f97b",
+      "bundle": "bundles/alok__LeanBench.tar.gz",
+      "bundle_bytes": 79013,
+      "lean_files": 30,
+      "sha256": "d7666bccb6913609adfac661a5b7dfd87439fb96c31156f892aed659156a0856",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:41Z"
+    },
+    "zilberstein/pomsets-with-formulae": {
+      "full_name": "zilberstein/pomsets-with-formulae",
+      "head_sha": "0e0fd2785ce70f2f2e7e9cee9386bc9a66f73953",
+      "bundle": "bundles/zilberstein__pomsets-with-formulae.tar.gz",
+      "bundle_bytes": 105501,
+      "lean_files": 42,
+      "sha256": "56e7c3ff4e53b022546653114ed9858d275ea1c362e6c685db97a6dd71261ecc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:41Z"
+    },
+    "NUS-Math-Formalization/CalculusSkeleton": {
+      "full_name": "NUS-Math-Formalization/CalculusSkeleton",
+      "head_sha": "f4bf3019d96956065c81ad1e516081c0f5a71516",
+      "bundle": "bundles/NUS-Math-Formalization__CalculusSkeleton.tar.gz",
+      "bundle_bytes": 15662,
+      "lean_files": 41,
+      "sha256": "7514b6d017fb668d7b38eb59c72a7b36ca4b1f3e1e0ea986b71bcade2bceb6e2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:42Z"
+    },
+    "ionathanch/CBPV": {
+      "full_name": "ionathanch/CBPV",
+      "head_sha": "36cbc6598a3aceb9813bad2e30889299dd1826e9",
+      "bundle": "bundles/ionathanch__CBPV.tar.gz",
+      "bundle_bytes": 38094,
+      "lean_files": 19,
+      "sha256": "602e119ed0492e04fc056fb24b0011f0d66d0b0d08e6fb639478b3bda698998f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:42Z"
+    },
+    "joehattori/crosvm-verif": {
+      "full_name": "joehattori/crosvm-verif",
+      "head_sha": "e264cedf1e5ff5db4033f49501d6d103a03bc999",
+      "bundle": "bundles/joehattori__crosvm-verif.tar.gz",
+      "bundle_bytes": 180919,
+      "lean_files": 33,
+      "sha256": "272a5de7f70f9b57982e2127555865cba2b0ece5ade3ed9235eb0255e416d222",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:42Z"
+    },
+    "RileyBetts/lean-tee": {
+      "full_name": "RileyBetts/lean-tee",
+      "head_sha": "425e8ebd94664326f8e4c22e25a4dabe1420a623",
+      "bundle": "bundles/RileyBetts__lean-tee.tar.gz",
+      "bundle_bytes": 34523,
+      "lean_files": 28,
+      "sha256": "74402f76554efc47bde92639623d64ff71de7b7a578351329782b1fc371373c3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:42Z"
+    },
+    "alok/TetraGray": {
+      "full_name": "alok/TetraGray",
+      "head_sha": "573f83420aa0f19cb2230c27ca019943ced9541f",
+      "bundle": "bundles/alok__TetraGray.tar.gz",
+      "bundle_bytes": 24427,
+      "lean_files": 21,
+      "sha256": "3acbbd4cd79ab0210cd0e7ffab10ad9a76ee64793ff4b6f7cacdaf4b550cac6d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:42Z"
+    },
+    "mgignoux/lean4-gl-coalgebras": {
+      "full_name": "mgignoux/lean4-gl-coalgebras",
+      "head_sha": "1faed382f0c4d2b6656801a595b9dd2a4b0c2ea6",
+      "bundle": "bundles/mgignoux__lean4-gl-coalgebras.tar.gz",
+      "bundle_bytes": 76121,
+      "lean_files": 17,
+      "sha256": "579727235e26e597c38bcf4162fde466faf8449fcb17d93aae28b93130688021",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:42Z"
+    },
+    "formalproofs/MDPLib": {
+      "full_name": "formalproofs/MDPLib",
+      "head_sha": "e4173f245e459707f0feaf092c5589c5a4334c72",
+      "bundle": "bundles/formalproofs__MDPLib.tar.gz",
+      "bundle_bytes": 36543,
+      "lean_files": 12,
+      "sha256": "aa9f8fc6168d712f4ba0a405f555d4f746584b18697a68b6c834d3cd54133f17",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:43Z"
     }
   }
 }
