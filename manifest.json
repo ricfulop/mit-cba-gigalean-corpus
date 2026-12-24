@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-24T18:35:44Z",
+  "updated_at_utc": "2026-12-24T18:35:48Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -1877,13 +1877,13 @@
     },
     "chasenorman/CanonicalLean": {
       "full_name": "chasenorman/CanonicalLean",
-      "head_sha": "d3c315cc993fa9c90b3124966fe6467f18810e1e",
+      "head_sha": "a1a20567c522d4d63f27a09c7ad2c30f25a3b59e",
       "bundle": "bundles/chasenorman__CanonicalLean.tar.gz",
-      "bundle_bytes": 42357,
+      "bundle_bytes": 42491,
       "lean_files": 28,
-      "sha256": "440610b60c5a0c3a7110c404e9f01fc2c0857ff269bd56d1016bdb996819b723",
+      "sha256": "7878d170ffba3d5e34b9b040703ece901192b5155fced6557b0a1019cd3e040b",
       "status": "updated",
-      "updated_at_utc": "2026-12-18T18:34:32Z"
+      "updated_at_utc": "2026-12-24T18:34:57Z"
     },
     "ulfjack/ryu": {
       "full_name": "ulfjack/ryu",
@@ -3577,13 +3577,13 @@
     },
     "goldbach-proofs-resources/goldbach-grh-circle-toolkit": {
       "full_name": "goldbach-proofs-resources/goldbach-grh-circle-toolkit",
-      "head_sha": "70e6f4c52e0cc20cd70afcf9b7919b636da425d5",
+      "head_sha": "7effd27f0c581556c959ef9df771cb9b579952fc",
       "bundle": "bundles/goldbach-proofs-resources__goldbach-grh-circle-toolkit.tar.gz",
-      "bundle_bytes": 3811317,
-      "lean_files": 1164,
-      "sha256": "8e4a0f08ca207c68ace167297d209d3733669a7aef120c1bb98b48ac3f8df40c",
+      "bundle_bytes": 3817314,
+      "lean_files": 1166,
+      "sha256": "3c8657264196611bc8a167327c043967191dfa40a40154cf673bd7c34c112f64",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:45Z"
+      "updated_at_utc": "2026-12-24T18:34:59Z"
     },
     "marcusrossel/lean-egg": {
       "full_name": "marcusrossel/lean-egg",
@@ -11635,13 +11635,13 @@
     },
     "hyhmrright/brooks-lint": {
       "full_name": "hyhmrright/brooks-lint",
-      "head_sha": "9cbfc62f4ae96c2a5af74a7b75c5d2590d460de5",
+      "head_sha": "49d422a1190ffb245271be7661f6e19e64368588",
       "bundle": "bundles/hyhmrright__brooks-lint.tar.gz",
-      "bundle_bytes": 39770,
+      "bundle_bytes": 39778,
       "lean_files": 52,
-      "sha256": "1193e1a4d037545221477d5203b8352e9793423e8365466e081b55045b61c3ac",
+      "sha256": "9a9ff2c360e52724c2c8c9b62a16a257689bb605b3110cc1f51c13904d5fcb22",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:46Z"
+      "updated_at_utc": "2026-12-24T18:35:00Z"
     },
     "RSI-Labs/The-Last-Math-Competition": {
       "full_name": "RSI-Labs/The-Last-Math-Competition",
@@ -13495,13 +13495,13 @@
     },
     "alexodas/TruncatedSieveFlux": {
       "full_name": "alexodas/TruncatedSieveFlux",
-      "head_sha": "ffc3b8aa6ed462f605d50799100f1b235cbe6ea3",
+      "head_sha": "9bba2637223fab84d78410c3fe6beb46567d2822",
       "bundle": "bundles/alexodas__TruncatedSieveFlux.tar.gz",
-      "bundle_bytes": 514052,
-      "lean_files": 66,
-      "sha256": "619b0c564cda24ac71526d6fe72ffa36544abc46a36664d05a2f19d3f14e86fe",
+      "bundle_bytes": 514099,
+      "lean_files": 70,
+      "sha256": "a63a99ef5df41ddc330cfd829958bd51a38e5551b89e42580ce7c541182527dd",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T00:44:30Z"
+      "updated_at_utc": "2026-12-24T18:35:00Z"
     },
     "syz51/hardgap-gonek-hejhal-barrier1-palomar": {
       "full_name": "syz51/hardgap-gonek-hejhal-barrier1-palomar",
@@ -17315,13 +17315,13 @@
     },
     "sthubbar/goldbach-lean": {
       "full_name": "sthubbar/goldbach-lean",
-      "head_sha": "6a4c9c952669a47613431f48e2f60ede26f8a8d3",
+      "head_sha": "359208f9f35697b6569cebd725b2141319261c36",
       "bundle": "bundles/sthubbar__goldbach-lean.tar.gz",
-      "bundle_bytes": 20054091,
+      "bundle_bytes": 20054354,
       "lean_files": 5841,
-      "sha256": "9cfbca84c3056f3dcf4e933e13c4143dbc8791581bf04c4b8291f36c9f4c76de",
+      "sha256": "d801841efa738a6b22270505a949c270d7a34f464287952848eaa0a93cd69df1",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T06:42:21Z"
+      "updated_at_utc": "2026-12-24T18:35:00Z"
     },
     "OurGoldbachProofs/anon-manuscript": {
       "full_name": "OurGoldbachProofs/anon-manuscript",
@@ -22305,13 +22305,13 @@
     },
     "s-sergenton-boop/Theorie": {
       "full_name": "s-sergenton-boop/Theorie",
-      "head_sha": "89d64c069db0e3d291fba629538996919b43f413",
+      "head_sha": "c9db80f042398a79f36aae1111861856986a64f5",
       "bundle": "bundles/s-sergenton-boop__Theorie.tar.gz",
-      "bundle_bytes": 624813,
+      "bundle_bytes": 624549,
       "lean_files": 444,
-      "sha256": "1901d1dfa46865819af1b1ad2074e1e1d5f061bb6db5d35674b2faf18f440dce",
+      "sha256": "f234e18baeacc05acfdba1574d49de0e5ce53ad9fc3598e879a3a6e711743889",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:31Z"
+      "updated_at_utc": "2026-12-24T18:34:56Z"
     },
     "kejace/fkn-5d-linearizability": {
       "full_name": "kejace/fkn-5d-linearizability",
@@ -26315,13 +26315,13 @@
     },
     "ethereum/lean-xmss": {
       "full_name": "ethereum/lean-xmss",
-      "head_sha": "d3a6b590f9fa637ae454d21024d58ec3f8e1e2b7",
+      "head_sha": "1ae569807d1783f778be35db40db5a3456584216",
       "bundle": "bundles/ethereum__lean-xmss.tar.gz",
-      "bundle_bytes": 1360285,
+      "bundle_bytes": 1365031,
       "lean_files": 270,
-      "sha256": "1af9807b2228d011336b57221eebb35a93d35746bdec3c4752c773db3836b1ab",
+      "sha256": "c488f396c281d2cc31a41ba4ed7a350dcd3ff1a456b797916769af5e81476929",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T06:42:14Z"
+      "updated_at_utc": "2026-12-24T18:34:57Z"
     },
     "silverdavi/lonely-runner": {
       "full_name": "silverdavi/lonely-runner",
@@ -34082,6 +34082,86 @@
       "sha256": "38dd1e2ba2b0cbe19f3dddfe92733c2c1d6b9452ea3dc52e3bbc1e5f4b5d797e",
       "status": "updated",
       "updated_at_utc": "2026-12-24T18:34:55Z"
+    },
+    "david44hello/paper_one_loop_mass_gap_2d_principal_chiral_models": {
+      "full_name": "david44hello/paper_one_loop_mass_gap_2d_principal_chiral_models",
+      "head_sha": "b1f5ef0b46714b7f1e0dd7eaf683fa37a72cf373",
+      "bundle": "bundles/david44hello__paper_one_loop_mass_gap_2d_principal_chiral_models.tar.gz",
+      "bundle_bytes": 4511248,
+      "lean_files": 789,
+      "sha256": "c1bf0649f0a4280a680e9f8a98231a66093792bacc5019d8fb654393e408da91",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:56Z"
+    },
+    "int-y1/proofs": {
+      "full_name": "int-y1/proofs",
+      "head_sha": "a730c63b4fd0665de2ad9458c89f5da6370f2050",
+      "bundle": "bundles/int-y1__proofs.tar.gz",
+      "bundle_bytes": 3384617,
+      "lean_files": 2915,
+      "sha256": "71eb83ea51564e6cffc966754d4b113de947600d1912550ca3c6b361502511a8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:56Z"
+    },
+    "david44hello/paper_heisenberg-ferromagnet-dyson": {
+      "full_name": "david44hello/paper_heisenberg-ferromagnet-dyson",
+      "head_sha": "8edd3bb776410b6cb597da63615c51e3cc926b24",
+      "bundle": "bundles/david44hello__paper_heisenberg-ferromagnet-dyson.tar.gz",
+      "bundle_bytes": 1736392,
+      "lean_files": 387,
+      "sha256": "4eb1fd34d6eef1ecc959e85dfcaa9b86c1fda2c794d9dee7614408d1798e79c0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:56Z"
+    },
+    "david44hello/paper_spherical-crystallization": {
+      "full_name": "david44hello/paper_spherical-crystallization",
+      "head_sha": "f641c3496b29e4790565ac9a0e60f5cd95199e4e",
+      "bundle": "bundles/david44hello__paper_spherical-crystallization.tar.gz",
+      "bundle_bytes": 2781742,
+      "lean_files": 315,
+      "sha256": "7079ccdad352dde9bcfa0813edc5cc96c5aeb59fe2abc15c9128d1a7f88fd33d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:56Z"
+    },
+    "xroblot/SKW": {
+      "full_name": "xroblot/SKW",
+      "head_sha": "014eaea167e3f6274ff31e7c60c8ac2c6fa88674",
+      "bundle": "bundles/xroblot__SKW.tar.gz",
+      "bundle_bytes": 166594,
+      "lean_files": 47,
+      "sha256": "926bdea6fa3939ccdb0dd3e4897c11eceabc3520d4bb06bcdf74f014fb436148",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:57Z"
+    },
+    "artnoage/lean_for_optimal_transport": {
+      "full_name": "artnoage/lean_for_optimal_transport",
+      "head_sha": "cb0ff45b6360eca2330c41f2f5259db89fe0df25",
+      "bundle": "bundles/artnoage__lean_for_optimal_transport.tar.gz",
+      "bundle_bytes": 4144855,
+      "lean_files": 1278,
+      "sha256": "8663c036796188dfb65a08acb5b10d6cc58513b890d5698fa164d38ae5d7b5ea",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:58Z"
+    },
+    "bjbraams/lean-CKMA": {
+      "full_name": "bjbraams/lean-CKMA",
+      "head_sha": "830a6508e0dedcc93dcaaab021fecb8f50fe20ab",
+      "bundle": "bundles/bjbraams__lean-CKMA.tar.gz",
+      "bundle_bytes": 2045881,
+      "lean_files": 422,
+      "sha256": "6e125bc9f65fd05564e4ab7b444344f2f6540dc76677e9da2c57008dc0f8ff55",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:59Z"
+    },
+    "yuma-mizuno-lean/Mei": {
+      "full_name": "yuma-mizuno-lean/Mei",
+      "head_sha": "194ce439a08b818abebbf460eec56710939a08ca",
+      "bundle": "bundles/yuma-mizuno-lean__Mei.tar.gz",
+      "bundle_bytes": 2202369,
+      "lean_files": 1291,
+      "sha256": "13c7e445352bb0e8ca6336398aa2b80d89abe61587d116af772415c76fb978c5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:59Z"
     }
   }
 }
