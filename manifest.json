@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-24T06:43:17Z",
+  "updated_at_utc": "2026-12-24T06:43:22Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -1847,13 +1847,13 @@
     },
     "dwrensha/compfiles": {
       "full_name": "dwrensha/compfiles",
-      "head_sha": "9e1839b53139e6af90d2113e9c9ddb1eb0ab34c0",
+      "head_sha": "43576701e1f1256106ed327e47aa07ffd4483f42",
       "bundle": "bundles/dwrensha__compfiles.tar.gz",
-      "bundle_bytes": 1770013,
-      "lean_files": 602,
-      "sha256": "4ab9825ef94e96b778b807b41b13ae45539ea95a741c94b6d80c569446ebef12",
+      "bundle_bytes": 1990957,
+      "lean_files": 676,
+      "sha256": "e1366e8b147c46094d1d65428db8d3d2ee8d8c7eee81358e0bfe19e99e627bfd",
       "status": "updated",
-      "updated_at_utc": "2026-12-20T06:38:28Z"
+      "updated_at_utc": "2026-12-24T06:42:16Z"
     },
     "AxiomMath/ClusterAlgebras": {
       "full_name": "AxiomMath/ClusterAlgebras",
@@ -1947,13 +1947,13 @@
     },
     "FormalizedFormalLogic/Foundation": {
       "full_name": "FormalizedFormalLogic/Foundation",
-      "head_sha": "a26aba0dd80bfc51158d89c20684510873f5146b",
+      "head_sha": "551b8952f7be7e6abb31ff3bcde462cd7fef871f",
       "bundle": "bundles/FormalizedFormalLogic__Foundation.tar.gz",
-      "bundle_bytes": 706989,
-      "lean_files": 333,
-      "sha256": "a13ae3395c09cb234cd99ce734583ac76232d7f3c56a69387e556759f57cb00d",
+      "bundle_bytes": 719045,
+      "lean_files": 337,
+      "sha256": "69f468dbfe56b274537422558948ce2c5a3fa926e932b3dfb9a42e77b5cbbbbd",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:43Z"
+      "updated_at_utc": "2026-12-24T06:42:18Z"
     },
     "leanprover-community/lean-perfectoid-spaces": {
       "full_name": "leanprover-community/lean-perfectoid-spaces",
@@ -3787,13 +3787,13 @@
     },
     "leanprover/verso-blueprint": {
       "full_name": "leanprover/verso-blueprint",
-      "head_sha": "ffdf3a0bbc0e527a41b14de1e09fb1f2b959c87b",
+      "head_sha": "4177c199c67058b4b079eb8ef65ff4917f9bd0c2",
       "bundle": "bundles/leanprover__verso-blueprint.tar.gz",
-      "bundle_bytes": 1185746,
-      "lean_files": 516,
-      "sha256": "052da59590e9bee6d534f2402beae00c4cf85a395a777d5a8b0f0bd63be32e47",
+      "bundle_bytes": 1188983,
+      "lean_files": 528,
+      "sha256": "eb50289bf735654063db5587345f4382e276bdeefaf2b3538b830f4e2aa18129",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:47Z"
+      "updated_at_utc": "2026-12-24T06:42:20Z"
     },
     "input-output-hk/Lean-blaster": {
       "full_name": "input-output-hk/Lean-blaster",
@@ -3807,13 +3807,13 @@
     },
     "0thernes/catalytic-register-frontiers": {
       "full_name": "0thernes/catalytic-register-frontiers",
-      "head_sha": "3b7b6e693bd69ce9706926dfb6d7e37638b2e642",
+      "head_sha": "af3196d5b6ff14f4d14ee6a5f7e4cab8c619b456",
       "bundle": "bundles/0thernes__catalytic-register-frontiers.tar.gz",
-      "bundle_bytes": 114288,
-      "lean_files": 16,
-      "sha256": "c4964d5caa5e54802511f332ec030a0d54b1b412ee676cf98a24c62f7ed1d919",
+      "bundle_bytes": 271138,
+      "lean_files": 25,
+      "sha256": "e9a829502bc405b18d6ea35ba4c5b0067339d3faee483b47b2855194b2bafd5f",
       "status": "updated",
-      "updated_at_utc": "2026-12-08T06:42:10Z"
+      "updated_at_utc": "2026-12-24T06:42:17Z"
     },
     "falkara/workspace": {
       "full_name": "falkara/workspace",
@@ -6006,13 +6006,13 @@
     },
     "MichaelStollBayreuth/RatpointsLean": {
       "full_name": "MichaelStollBayreuth/RatpointsLean",
-      "head_sha": "d41ec9f9ab724c2568870a8afcfd06cc118b98ea",
+      "head_sha": "a5a14d1b0694fb928a5683f54605a19363d71cc9",
       "bundle": "bundles/MichaelStollBayreuth__RatpointsLean.tar.gz",
-      "bundle_bytes": 852142,
+      "bundle_bytes": 854267,
       "lean_files": 139,
-      "sha256": "05f04660ec148787c03ea0d84575a39936c8e6e69e6afddd3773ac7453c9936f",
+      "sha256": "b39a82c1dfa38447a9a6dc1ec053ed0d9137d82b4613bc4673eeee8a2a2899cc",
       "status": "updated",
-      "updated_at_utc": "2026-12-09T18:37:00Z"
+      "updated_at_utc": "2026-12-24T06:42:17Z"
     },
     "AnirudhG07/paralever": {
       "full_name": "AnirudhG07/paralever",
@@ -18025,13 +18025,13 @@
     },
     "facebookresearch/lean_kernel_verify": {
       "full_name": "facebookresearch/lean_kernel_verify",
-      "head_sha": "c7fe9992d40c9527c68245a6e7b8555a652ae499",
+      "head_sha": "9bc7c2b229936300afb86b9d403594a5e8e768ce",
       "bundle": "bundles/facebookresearch__lean_kernel_verify.tar.gz",
-      "bundle_bytes": 398393,
+      "bundle_bytes": 398385,
       "lean_files": 39,
-      "sha256": "de3fb5086e4b02fe897cf2713e185fa437de9480e2c35113d424c738cb90063d",
+      "sha256": "472ca23f3eeffdceacf9645d3c24743bb4750098a85ad78b88458fc77124318d",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T06:41:06Z"
+      "updated_at_utc": "2026-12-24T06:42:16Z"
     },
     "TheHugoHypothesis/sabrina-reasoner": {
       "full_name": "TheHugoHypothesis/sabrina-reasoner",
@@ -19495,13 +19495,13 @@
     },
     "valargroup/bonsai": {
       "full_name": "valargroup/bonsai",
-      "head_sha": "3ce1dfa1cc090d833f27d2688ff4b81e4e7676ec",
+      "head_sha": "862d326fe7866782465a610176bed8784dc75123",
       "bundle": "bundles/valargroup__bonsai.tar.gz",
-      "bundle_bytes": 1134222,
-      "lean_files": 289,
-      "sha256": "ead935577553beb357d33e786e8fc490b3ec0152ab921b0e7833f597e6e23285",
+      "bundle_bytes": 1253556,
+      "lean_files": 311,
+      "sha256": "26fbea4a5d1fd68b11dd839b0f477bdf50449152a6ac2446b2d106cb6000d9fe",
       "status": "updated",
-      "updated_at_utc": "2026-12-18T06:40:49Z"
+      "updated_at_utc": "2026-12-24T06:42:15Z"
     },
     "mathdiscoveries/run-game-on-the-integers": {
       "full_name": "mathdiscoveries/run-game-on-the-integers",
@@ -29545,13 +29545,13 @@
     },
     "david44hello/paper_hard-sphere-landau-lifshitz-fluctuations": {
       "full_name": "david44hello/paper_hard-sphere-landau-lifshitz-fluctuations",
-      "head_sha": "f0bb53b752496e9d6efabfaee57faf819b2c8d23",
+      "head_sha": "6c41b9b920a3d834cfe803ee2b65a4fcf46d6d8a",
       "bundle": "bundles/david44hello__paper_hard-sphere-landau-lifshitz-fluctuations.tar.gz",
-      "bundle_bytes": 2191899,
+      "bundle_bytes": 2187521,
       "lean_files": 524,
-      "sha256": "0e03a45a9bd0eb3b6c05eabc880caae6abc6e37dd4db262ad46afa01a3e778dc",
+      "sha256": "082ec8705c484613ae2445bd657a79a87a525ce14aa015fade5bc624295cb756",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:26Z"
+      "updated_at_utc": "2026-12-24T06:42:15Z"
     },
     "linh-math-proofs/szykula-avg-reset-o-sqrt-n-whp-expectation-and-lower-tail": {
       "full_name": "linh-math-proofs/szykula-avg-reset-o-sqrt-n-whp-expectation-and-lower-tail",
@@ -31752,6 +31752,76 @@
       "sha256": "28193b7618e08f37e737fa9461f6bbeed069e21e3b1171b16d6f6f3c2892d17b",
       "status": "updated",
       "updated_at_utc": "2026-12-24T06:42:14Z"
+    },
+    "Jun2M/Main-theorem-of-polytopes": {
+      "full_name": "Jun2M/Main-theorem-of-polytopes",
+      "head_sha": "1cf5a280987b5f53b4ddf185979ba02ac9f9e76a",
+      "bundle": "bundles/Jun2M__Main-theorem-of-polytopes.tar.gz",
+      "bundle_bytes": 26347,
+      "lean_files": 10,
+      "sha256": "3e1d452725e9b05189807499d47120689469c8cd776f55cbecf881b8816be74a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:42:15Z"
+    },
+    "fushanbobfan/proofnet-ir": {
+      "full_name": "fushanbobfan/proofnet-ir",
+      "head_sha": "6ba1d207d467da9a2b69421e5bca25f24049bd6a",
+      "bundle": "bundles/fushanbobfan__proofnet-ir.tar.gz",
+      "bundle_bytes": 1511875,
+      "lean_files": 354,
+      "sha256": "f8ebcdd2383f558bbcefd040148ab01018f94d86865df4c6c1bdd367d1da32c0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:42:16Z"
+    },
+    "nielstron/langlib": {
+      "full_name": "nielstron/langlib",
+      "head_sha": "54e073a80015ad06d18f47e596f7c562138a5e23",
+      "bundle": "bundles/nielstron__langlib.tar.gz",
+      "bundle_bytes": 1846322,
+      "lean_files": 653,
+      "sha256": "5fcabe1ad879de0548bfe8f538f425fcd77f2ecf2e615cf0b7cb2ee40acdb249",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:42:17Z"
+    },
+    "Linyxus/capless-lean": {
+      "full_name": "Linyxus/capless-lean",
+      "head_sha": "9beeba12d520c447791349f079256254fc413f1b",
+      "bundle": "bundles/Linyxus__capless-lean.tar.gz",
+      "bundle_bytes": 58553,
+      "lean_files": 64,
+      "sha256": "48bb442039fb034419a20cd874535b2dd1d24fe5c29770e3b36c43505f03f27a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:42:17Z"
+    },
+    "lexzaiello/DCC": {
+      "full_name": "lexzaiello/DCC",
+      "head_sha": "16f762db5d30664fe0ffc8c9f81f90aa63c8fa81",
+      "bundle": "bundles/lexzaiello__DCC.tar.gz",
+      "bundle_bytes": 307948,
+      "lean_files": 118,
+      "sha256": "07c2a81f17c9046b688db0c9387b5f188d7b5441225b0ae552b423910873f8c6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:42:17Z"
+    },
+    "AxiomMath/PrimeNumberTheoremAnd": {
+      "full_name": "AxiomMath/PrimeNumberTheoremAnd",
+      "head_sha": "d71f7b41560c1487cc6b9fbbe6914b55fd8aac13",
+      "bundle": "bundles/AxiomMath__PrimeNumberTheoremAnd.tar.gz",
+      "bundle_bytes": 852412,
+      "lean_files": 135,
+      "sha256": "48db58372a58d7cecbcbe6bac0c66e77d85048cfddb24748c476c7b0bd21c294",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:42:18Z"
+    },
+    "jyh/saltworks": {
+      "full_name": "jyh/saltworks",
+      "head_sha": "05e8ac5f53202a38ed56815df3dc3dd6960c279d",
+      "bundle": "bundles/jyh__saltworks.tar.gz",
+      "bundle_bytes": 1243360,
+      "lean_files": 224,
+      "sha256": "f93641f888b4a059785e4d2a36fd1fd254ce15ecb54c4cc6d3818f92cce02795",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:42:19Z"
     }
   }
 }
