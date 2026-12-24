@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-24T18:34:48Z",
+  "updated_at_utc": "2026-12-24T18:34:56Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -32722,6 +32722,156 @@
       "sha256": "29b5491054ad5b95ea133734c9b171e540d712439bc3283f9bf778786d180dd7",
       "status": "updated",
       "updated_at_utc": "2026-12-24T18:34:32Z"
+    },
+    "dawncx0825/JSP000894-hypergraph-jump-palomar": {
+      "full_name": "dawncx0825/JSP000894-hypergraph-jump-palomar",
+      "head_sha": "316a7ef10a59b006058f2e615bbbee2e153417b9",
+      "bundle": "bundles/dawncx0825__JSP000894-hypergraph-jump-palomar.tar.gz",
+      "bundle_bytes": 16203,
+      "lean_files": 10,
+      "sha256": "91de0344b3c08122423d78f085625d8febfb4a320b2f6d9257a6845a3bb0ef76",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:32Z"
+    },
+    "JD-Jones-ASES/x-ray-lean": {
+      "full_name": "JD-Jones-ASES/x-ray-lean",
+      "head_sha": "c0a7d9f6119ed1126a292081689fdf8927ac12ea",
+      "bundle": "bundles/JD-Jones-ASES__x-ray-lean.tar.gz",
+      "bundle_bytes": 40040,
+      "lean_files": 43,
+      "sha256": "223b1ddeafc2dae587b8056f265d6c72482a245e3ef699d5dd6e397ba92a530f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:33Z"
+    },
+    "JD-Jones-ASES/fs-formal": {
+      "full_name": "JD-Jones-ASES/fs-formal",
+      "head_sha": "4e796565301b1425c53e807a6edf408535b2e922",
+      "bundle": "bundles/JD-Jones-ASES__fs-formal.tar.gz",
+      "bundle_bytes": 83543,
+      "lean_files": 18,
+      "sha256": "1326d0b085ee2328a31d37b84fb2b6af2a1ec275ae8f0f70535c7914d50c2cd8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:33Z"
+    },
+    "haoruilee/jsp-000388-lean": {
+      "full_name": "haoruilee/jsp-000388-lean",
+      "head_sha": "529faf6143303f39e235dacaea80551e28e97f53",
+      "bundle": "bundles/haoruilee__jsp-000388-lean.tar.gz",
+      "bundle_bytes": 94979,
+      "lean_files": 9,
+      "sha256": "c583fd46ab4a46494c65ff1a57801fe13579bee176f2362d131d5627b23d4ba5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:33Z"
+    },
+    "zblore/fc-ame-12-5": {
+      "full_name": "zblore/fc-ame-12-5",
+      "head_sha": "e8c1e58c7e4dd324868b6ed6a4ce59b103e2797f",
+      "bundle": "bundles/zblore__fc-ame-12-5.tar.gz",
+      "bundle_bytes": 57968,
+      "lean_files": 11,
+      "sha256": "2683c338313c23c344ed65c736a322cb035f82f27c56deef1604d7e4710f2701",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:33Z"
+    },
+    "rolottr/erdos-307-four-odd-side": {
+      "full_name": "rolottr/erdos-307-four-odd-side",
+      "head_sha": "3bab3b91f53861ff4afe96f6d24c1b39905218ef",
+      "bundle": "bundles/rolottr__erdos-307-four-odd-side.tar.gz",
+      "bundle_bytes": 278564,
+      "lean_files": 10,
+      "sha256": "08243d33856c232603b3dd2dea50d078969fe018210586889b21d3c2a24deb68",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:33Z"
+    },
+    "mathdiscoveries/finite-rank-complex-hardy-quotient": {
+      "full_name": "mathdiscoveries/finite-rank-complex-hardy-quotient",
+      "head_sha": "a133c9fa086b5d89859e99311e223c6fdafe41af",
+      "bundle": "bundles/mathdiscoveries__finite-rank-complex-hardy-quotient.tar.gz",
+      "bundle_bytes": 78542,
+      "lean_files": 12,
+      "sha256": "126c429d77e229e4f6f0ec07aaa99e9e0654a9a50c94aee34da18dd811a63b56",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:33Z"
+    },
+    "fireflyprotector/graham-pebbling-lean": {
+      "full_name": "fireflyprotector/graham-pebbling-lean",
+      "head_sha": "52a1a00a0d73bd28150dfe844b048105d9d7f19a",
+      "bundle": "bundles/fireflyprotector__graham-pebbling-lean.tar.gz",
+      "bundle_bytes": 84891,
+      "lean_files": 35,
+      "sha256": "ae62d67274f36fe3f9aab08d4bb333c5ea960fb79a215e9f4f7b29f4406ffe81",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:33Z"
+    },
+    "alma-n/ConstructiveLogicCourseGame": {
+      "full_name": "alma-n/ConstructiveLogicCourseGame",
+      "head_sha": "9ccda2e4c0025379ec5741ee75bb4bd002b0caac",
+      "bundle": "bundles/alma-n__ConstructiveLogicCourseGame.tar.gz",
+      "bundle_bytes": 31478,
+      "lean_files": 124,
+      "sha256": "593aabeea06c0039eaeeee209dc99666bff1b340136606ea03e8ad4cdf12c800",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:33Z"
+    },
+    "aimer-qz/erdos-406-lean4-certified": {
+      "full_name": "aimer-qz/erdos-406-lean4-certified",
+      "head_sha": "d3231dbb58809b20b56045071205d24eb23cdcd0",
+      "bundle": "bundles/aimer-qz__erdos-406-lean4-certified.tar.gz",
+      "bundle_bytes": 67481,
+      "lean_files": 22,
+      "sha256": "d8737d7afd683fcbce15e9fe78ae06cb169fc951896d216fa98c6a2fdab96a38",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:34Z"
+    },
+    "homeowmorphism/positive_cone_generators_in_fnz": {
+      "full_name": "homeowmorphism/positive_cone_generators_in_fnz",
+      "head_sha": "8b8b2f8e60b5d464852ab3c6577582d18058c705",
+      "bundle": "bundles/homeowmorphism__positive_cone_generators_in_fnz.tar.gz",
+      "bundle_bytes": 81259,
+      "lean_files": 52,
+      "sha256": "8ab140ee2da3f55d31aeff43282705bdbb92cc5c0cf4d18cd461bba6f41a0490",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:34Z"
+    },
+    "alok/Leantix": {
+      "full_name": "alok/Leantix",
+      "head_sha": "8c0e578a9c8a149ea9744903942276ee3e54bb9f",
+      "bundle": "bundles/alok__Leantix.tar.gz",
+      "bundle_bytes": 8486,
+      "lean_files": 12,
+      "sha256": "c28b09f9786089e271f2fe7c7afb43c4fafc9e53106257b5a6e5f8bfeabac0d7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:34Z"
+    },
+    "fgdorais/batteries-finite-streams": {
+      "full_name": "fgdorais/batteries-finite-streams",
+      "head_sha": "9b2328eae676d2a3ae904ef74093114b01623fd9",
+      "bundle": "bundles/fgdorais__batteries-finite-streams.tar.gz",
+      "bundle_bytes": 18115,
+      "lean_files": 10,
+      "sha256": "498b5f04daae820d63460e6085dd1d6694cc20d8dcd07ed2b27624c6c803d38c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:34Z"
+    },
+    "tdzl2003/LeanEuclid": {
+      "full_name": "tdzl2003/LeanEuclid",
+      "head_sha": "5bbba01db3936d38b205b2847ab4ad8c23f2d97c",
+      "bundle": "bundles/tdzl2003__LeanEuclid.tar.gz",
+      "bundle_bytes": 20130,
+      "lean_files": 18,
+      "sha256": "1d92835467998a127e3d1ac2bcc0bfc45e7ca09ea773e5bc39d507442a7bdb20",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:34Z"
+    },
+    "kmill/cse290q-25sp": {
+      "full_name": "kmill/cse290q-25sp",
+      "head_sha": "56994cd0491a5dbb1f7197952e40f88b76a2df28",
+      "bundle": "bundles/kmill__cse290q-25sp.tar.gz",
+      "bundle_bytes": 114354,
+      "lean_files": 57,
+      "sha256": "03577ae737d24d859e113a53288dea89d6ddbdadf5108712007225dac469d302",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:34Z"
     }
   }
 }
