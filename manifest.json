@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-24T06:41:46Z",
+  "updated_at_utc": "2026-12-24T06:41:52Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -21965,13 +21965,13 @@
     },
     "Ranbaixin/palomar-a001157": {
       "full_name": "Ranbaixin/palomar-a001157",
-      "head_sha": "1bda35f96684ec117263312cb8180d0b60cfabf3",
+      "head_sha": "f7363e91c5f92c30061b4bf92873d91d9b6f0f40",
       "bundle": "bundles/Ranbaixin__palomar-a001157.tar.gz",
-      "bundle_bytes": 64881,
+      "bundle_bytes": 65373,
       "lean_files": 2,
-      "sha256": "7d172989a482eb7234713742d3baa004260539488b0ce85b1c6a6839c3cb772d",
+      "sha256": "84841c6bf7954d913be0c09789a5e3959e006f9d154f1ef131b8db13b440087b",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T12:33:48Z"
+      "updated_at_utc": "2026-12-24T06:41:31Z"
     },
     "boweiliu0428/ballistic-annihilation-lean": {
       "full_name": "boweiliu0428/ballistic-annihilation-lean",
@@ -26935,13 +26935,13 @@
     },
     "rolottr/erdos-201-three-ap-ratio": {
       "full_name": "rolottr/erdos-201-three-ap-ratio",
-      "head_sha": "62301b99e057733e54de7e3d376a5570b59bc976",
+      "head_sha": "93c81124b5518b757363fb8ff12aed23affa742f",
       "bundle": "bundles/rolottr__erdos-201-three-ap-ratio.tar.gz",
-      "bundle_bytes": 26548,
-      "lean_files": 13,
-      "sha256": "d1ed26acd78df4014a1c40937d1a28bac0538e3c3a7c1f56327cb1f8c99b9752",
+      "bundle_bytes": 76463,
+      "lean_files": 23,
+      "sha256": "f64708cac6be4560dccc8f603fcc3ef3be0200b3d0e352fb07663c3d4d335fce",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T12:36:26Z"
+      "updated_at_utc": "2026-12-24T06:41:31Z"
     },
     "bjoernkjoshanssen/continuous-degrees": {
       "full_name": "bjoernkjoshanssen/continuous-degrees",
@@ -30232,6 +30232,136 @@
       "sha256": "919abf49ef773fc032738abbcb16f0f701996d61413e548854161d2c7c88e624",
       "status": "updated",
       "updated_at_utc": "2026-12-24T06:41:31Z"
+    },
+    "namin/climber": {
+      "full_name": "namin/climber",
+      "head_sha": "6994d29dda860c3a82de207b1f39ea89526f61c9",
+      "bundle": "bundles/namin__climber.tar.gz",
+      "bundle_bytes": 16879,
+      "lean_files": 14,
+      "sha256": "cbe77be4dd590c0685959cdd6800f8ee7bdbd9cf75dfa48c07852130f0f38bc7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:31Z"
+    },
+    "alexjgreig/QHL-Lean": {
+      "full_name": "alexjgreig/QHL-Lean",
+      "head_sha": "0e4375878eabb279accceecbb782af4625158020",
+      "bundle": "bundles/alexjgreig__QHL-Lean.tar.gz",
+      "bundle_bytes": 16387,
+      "lean_files": 12,
+      "sha256": "86fa1d1ff160abdc2bb6af48d2c531e792efd66cc696782c9701dc6e940dfdf0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:31Z"
+    },
+    "JD-Jones-ASES/PlanarMidpoint": {
+      "full_name": "JD-Jones-ASES/PlanarMidpoint",
+      "head_sha": "f277b89a3b0db20872101fd61580ecced748e7c1",
+      "bundle": "bundles/JD-Jones-ASES__PlanarMidpoint.tar.gz",
+      "bundle_bytes": 51863,
+      "lean_files": 32,
+      "sha256": "8be810632f5d4785698a5047848a439cbf40877bcd69db890eef9150b8989a01",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:32Z"
+    },
+    "Koukyosyumei/PoL": {
+      "full_name": "Koukyosyumei/PoL",
+      "head_sha": "c71ce2374efdfb85032dae8450bff8d0eb2aa71e",
+      "bundle": "bundles/Koukyosyumei__PoL.tar.gz",
+      "bundle_bytes": 13311,
+      "lean_files": 11,
+      "sha256": "490253c2869598628bb992351dba6744b824218cfcc52711c17b6dfb53a71e53",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:32Z"
+    },
+    "AdrienChampion/safeIdx": {
+      "full_name": "AdrienChampion/safeIdx",
+      "head_sha": "7d827183bc5d6490453cfcd02c7ea371277d9f66",
+      "bundle": "bundles/AdrienChampion__safeIdx.tar.gz",
+      "bundle_bytes": 15167,
+      "lean_files": 11,
+      "sha256": "620b84cfe0cf61c083b3817c042b95a70b3a0736b6508111faf712ec2da679eb",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:32Z"
+    },
+    "alok/LeanDidax2": {
+      "full_name": "alok/LeanDidax2",
+      "head_sha": "d834531c9b0537800a70c81c1baf9d0140bf95ca",
+      "bundle": "bundles/alok__LeanDidax2.tar.gz",
+      "bundle_bytes": 36198,
+      "lean_files": 26,
+      "sha256": "f867c361222e9ee7f836280561bb075965b5e987699385dc8f73db1d304e2682",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:32Z"
+    },
+    "kim-em/lean-finmap": {
+      "full_name": "kim-em/lean-finmap",
+      "head_sha": "82b8d10d3ed9b14f35a626f10b5223e281f2a991",
+      "bundle": "bundles/kim-em__lean-finmap.tar.gz",
+      "bundle_bytes": 13117,
+      "lean_files": 9,
+      "sha256": "d7b4ea223d7a6a4f109ec6cb07f86cc38f6304c49ec0c2fcd4d4d5b54ff2675f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:32Z"
+    },
+    "SorryDB/LeanUtils": {
+      "full_name": "SorryDB/LeanUtils",
+      "head_sha": "64e319af8fd54f284ec2d7509a2248cd23ef9845",
+      "bundle": "bundles/SorryDB__LeanUtils.tar.gz",
+      "bundle_bytes": 11208,
+      "lean_files": 10,
+      "sha256": "f0eae1ff014be95ec4918fe848b885608779c7c33f46512aec3fc6c67fe8f0b0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:32Z"
+    },
+    "chords-project/itc-course": {
+      "full_name": "chords-project/itc-course",
+      "head_sha": "76e33911fa8db87d3c0dee546eb7b24d208818c2",
+      "bundle": "bundles/chords-project__itc-course.tar.gz",
+      "bundle_bytes": 15231,
+      "lean_files": 9,
+      "sha256": "3397c3ee088c7decf2bbd0384104dee10b6ab8f5025a1cc34ca8704cfd3ab2e5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:32Z"
+    },
+    "lua-vr/pointwise-birkhoff": {
+      "full_name": "lua-vr/pointwise-birkhoff",
+      "head_sha": "fc06094ca0506d8d74eba8b45b34882ce5930bf4",
+      "bundle": "bundles/lua-vr__pointwise-birkhoff.tar.gz",
+      "bundle_bytes": 12084,
+      "lean_files": 7,
+      "sha256": "0620158a2d3f5ace309c243345a68f44608a4a41e38974eea451be74db6abed0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:32Z"
+    },
+    "AlexBrodbelt/metric-spaces-and-topology-game": {
+      "full_name": "AlexBrodbelt/metric-spaces-and-topology-game",
+      "head_sha": "43310970964d2ff03536ff0a93ccedcbe2f2f7f5",
+      "bundle": "bundles/AlexBrodbelt__metric-spaces-and-topology-game.tar.gz",
+      "bundle_bytes": 14080,
+      "lean_files": 20,
+      "sha256": "c5d8cf8dcd5510740dce90843330b2174bfbd7849b8fcc73709591b7b19f031b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:32Z"
+    },
+    "argumentcomputer/Vero": {
+      "full_name": "argumentcomputer/Vero",
+      "head_sha": "d35e4c6289e88626e64697df1ad6a77b0d64932c",
+      "bundle": "bundles/argumentcomputer__Vero.tar.gz",
+      "bundle_bytes": 14352,
+      "lean_files": 23,
+      "sha256": "49fec305453b0e2dd70cb5e89bf239afffd5ced59ca5aed0d5e824a799169c6c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:33Z"
+    },
+    "mrdouglasny/spectral-positivity": {
+      "full_name": "mrdouglasny/spectral-positivity",
+      "head_sha": "9af3c3a7d9146c92a0ecae5ad269848bd4c25fca",
+      "bundle": "bundles/mrdouglasny__spectral-positivity.tar.gz",
+      "bundle_bytes": 40358,
+      "lean_files": 11,
+      "sha256": "50d794a627c332bbf3d15d14eec6e1ba9c276c90344328dea1ef996e2b435722",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:33Z"
     }
   }
 }
