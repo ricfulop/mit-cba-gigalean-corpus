@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-23T18:54:38Z",
+  "updated_at_utc": "2026-12-24T00:44:40Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -3257,13 +3257,13 @@
     },
     "aeyakovenko/lean-svm": {
       "full_name": "aeyakovenko/lean-svm",
-      "head_sha": "5b137537080b9b559056a4ff604363b74a3ba92a",
+      "head_sha": "a22c55191dea479e6f4ecb2b1d0f52e9b6463514",
       "bundle": "bundles/aeyakovenko__lean-svm.tar.gz",
-      "bundle_bytes": 5116398,
+      "bundle_bytes": 5320421,
       "lean_files": 838,
-      "sha256": "6cf3df5388481edcdc09e0b7230e30b8aeb2890a4d8c0ae3bf8832f7ae4b2db3",
+      "sha256": "433702d33eeccc72805804c65f7584a6f32b4e321c3a4a6b85b58bfe11e835e3",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:45Z"
+      "updated_at_utc": "2026-12-24T00:44:31Z"
     },
     "mo271/FormalBook": {
       "full_name": "mo271/FormalBook",
@@ -4137,13 +4137,13 @@
     },
     "formal-applied-math/formal-mathfin": {
       "full_name": "formal-applied-math/formal-mathfin",
-      "head_sha": "6437131c4764eded2212ffaaf2bb7e39e4aea22e",
+      "head_sha": "fc76a8d08929897baa998478dd2cf141284c60fc",
       "bundle": "bundles/formal-applied-math__formal-mathfin.tar.gz",
-      "bundle_bytes": 5258614,
+      "bundle_bytes": 6257226,
       "lean_files": 1734,
-      "sha256": "910a19e537d99439662a3025bb9e1fc4ac4d1aea68c470ac7c553a4cc8983944",
+      "sha256": "d4335ee3f9b6da4f840189182d9ac7e832e845db9b0bd301dd1468aca5f8658f",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:36:43Z"
+      "updated_at_utc": "2026-12-24T00:44:34Z"
     },
     "agenticsnz/unsorry": {
       "full_name": "agenticsnz/unsorry",
@@ -4227,13 +4227,13 @@
     },
     "AeneasVerif/kraken": {
       "full_name": "AeneasVerif/kraken",
-      "head_sha": "7d6432febd7d0b6fd738ebc2ff401a2fc7c39536",
+      "head_sha": "0ed346cb96b11324208bfecc55392edd8e5a25c7",
       "bundle": "bundles/AeneasVerif__kraken.tar.gz",
-      "bundle_bytes": 1066982,
+      "bundle_bytes": 1068424,
       "lean_files": 212,
-      "sha256": "0e9a6a1e34907a71ab330a1b3e44ceb5abe0254dbe642111456015ef62862805",
+      "sha256": "d183910575803bf4634420d6a054cc2a3bed00e234b271eec7eccb26e642c21e",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:38:11Z"
+      "updated_at_utc": "2026-12-24T00:44:36Z"
     },
     "h5i-dev/NoCompiler": {
       "full_name": "h5i-dev/NoCompiler",
@@ -10685,13 +10685,13 @@
     },
     "LeanMachineLearning/LMLExplore": {
       "full_name": "LeanMachineLearning/LMLExplore",
-      "head_sha": "d57902737aa8ed515c939dd441c44023d5e6578e",
+      "head_sha": "37de6351a7f27a1fc28f27eae79a046f0999d8c6",
       "bundle": "bundles/LeanMachineLearning__LMLExplore.tar.gz",
-      "bundle_bytes": 4329503,
+      "bundle_bytes": 4409606,
       "lean_files": 1096,
-      "sha256": "97a8e74852a1a8c2105e6f359163cbd5426f830da681affc375fb3d2086b77c6",
+      "sha256": "ac6a708bfd54096c15188573f4c7d33276846b2d65f76875f7ada096c6851d3c",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:49Z"
+      "updated_at_utc": "2026-12-24T00:44:31Z"
     },
     "Robertboy18/TorchLean-Verified-Examples": {
       "full_name": "Robertboy18/TorchLean-Verified-Examples",
@@ -11085,13 +11085,13 @@
     },
     "zblore/csd-lean4": {
       "full_name": "zblore/csd-lean4",
-      "head_sha": "8af1de525d5443291608379e690530651ef7c64a",
+      "head_sha": "a4e77d3f2e15b0e7cdf4542d4d6a71828226662e",
       "bundle": "bundles/zblore__csd-lean4.tar.gz",
-      "bundle_bytes": 6834180,
+      "bundle_bytes": 6926092,
       "lean_files": 1449,
-      "sha256": "8a828af08ab06770c2ed409ef58358633d5650e887e4d1b95498c90a6f7ad12c",
+      "sha256": "6177cece5452178a78fa20b9e7d540881f5b03dd4c9b84f559db694075bc0b72",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:36:25Z"
+      "updated_at_utc": "2026-12-24T00:44:33Z"
     },
     "n-yamaguchi-0729/ClassFieldTheory": {
       "full_name": "n-yamaguchi-0729/ClassFieldTheory",
@@ -11225,13 +11225,13 @@
     },
     "thomasnormal/proglib": {
       "full_name": "thomasnormal/proglib",
-      "head_sha": "61888756e1bd1a9e5318c267412bac34eda2ef29",
+      "head_sha": "93fdb05cb70bac8eb36ae7cbb88659ea1d5791b7",
       "bundle": "bundles/thomasnormal__proglib.tar.gz",
-      "bundle_bytes": 4856471,
+      "bundle_bytes": 4861905,
       "lean_files": 2206,
-      "sha256": "51849cdc2f580aecacee179cffc245a57391fe795760fa1685894bf85c95f432",
+      "sha256": "8e3afa773b2ea5c62b60d6584f9f13378fa6bd22d219abcaccb8a2449064e1c0",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:36:33Z"
+      "updated_at_utc": "2026-12-24T00:44:35Z"
     },
     "CloK-Lab/OpenGA": {
       "full_name": "CloK-Lab/OpenGA",
@@ -13495,13 +13495,13 @@
     },
     "alexodas/TruncatedSieveFlux": {
       "full_name": "alexodas/TruncatedSieveFlux",
-      "head_sha": "f707618e9921e3f0c8b7e4bacc3eebd2a7a532fa",
+      "head_sha": "ffc3b8aa6ed462f605d50799100f1b235cbe6ea3",
       "bundle": "bundles/alexodas__TruncatedSieveFlux.tar.gz",
-      "bundle_bytes": 513597,
+      "bundle_bytes": 514052,
       "lean_files": 66,
-      "sha256": "fde4199c5e3c67738f4d09bbb3d3261363f14487b5406d30681524dffcb96d2c",
+      "sha256": "619b0c564cda24ac71526d6fe72ffa36544abc46a36664d05a2f19d3f14e86fe",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:46Z"
+      "updated_at_utc": "2026-12-24T00:44:30Z"
     },
     "syz51/hardgap-gonek-hejhal-barrier1-palomar": {
       "full_name": "syz51/hardgap-gonek-hejhal-barrier1-palomar",
@@ -15271,7 +15271,7 @@
       "lean_files": 858,
       "sha256": "6e6b46a5c69bccba9fbd7f55102c2a3b3ce849397ab117a84f9ec923216ea524",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:51Z"
+      "updated_at_utc": "2026-12-24T00:44:31Z"
     },
     "maebli/m-bus-parser": {
       "full_name": "maebli/m-bus-parser",
@@ -15835,13 +15835,13 @@
     },
     "intgrah/metalean": {
       "full_name": "intgrah/metalean",
-      "head_sha": "b78378e12b551b97aa8b1c435b5ec15bd2db15b6",
+      "head_sha": "3113d20b74a313ed5df10808fb553b01775d2f43",
       "bundle": "bundles/intgrah__metalean.tar.gz",
-      "bundle_bytes": 601947,
+      "bundle_bytes": 602710,
       "lean_files": 244,
-      "sha256": "2007d0b4e28b86a369946a4bc331a726eed55452f375de49a120b3d339a3bf06",
+      "sha256": "1dc23bb12a41d6d8347d5240c55ef95a6f76b9c8dcac7785a5d69c56ca5fec4a",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:33Z"
+      "updated_at_utc": "2026-12-24T00:44:30Z"
     },
     "robertmartin8/AmericanPutConvexity": {
       "full_name": "robertmartin8/AmericanPutConvexity",
@@ -16445,13 +16445,13 @@
     },
     "physlib-community/PhyslibFrontier_mirror": {
       "full_name": "physlib-community/PhyslibFrontier_mirror",
-      "head_sha": "ce23f19c0aeaf90b523f82a85da500fee4bb5c59",
+      "head_sha": "8e718c3cb486cd7549c489b09e24d60ef2914e78",
       "bundle": "bundles/physlib-community__PhyslibFrontier_mirror.tar.gz",
-      "bundle_bytes": 328347,
+      "bundle_bytes": 376765,
       "lean_files": 166,
-      "sha256": "e7635e346dd568601003f7b8168b8bcdd03fbb52a65036bf05fb37c0f7881b86",
+      "sha256": "e66f03801d1054e5b7d8ca2d985a07ec08e9c0ecd9ad71275fcc56b41ebfd734",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:09Z"
+      "updated_at_utc": "2026-12-24T00:44:29Z"
     },
     "8xp4jtb47i5h/cube-dismantling-lean": {
       "full_name": "8xp4jtb47i5h/cube-dismantling-lean",
@@ -18255,13 +18255,13 @@
     },
     "shencebebetterme/CatLib": {
       "full_name": "shencebebetterme/CatLib",
-      "head_sha": "c33c360f93312834298cfd82bed075522295a905",
+      "head_sha": "b7af65fed4f157bc9136c98dd5f1d6c90f6ac83e",
       "bundle": "bundles/shencebebetterme__CatLib.tar.gz",
-      "bundle_bytes": 33740014,
+      "bundle_bytes": 33951044,
       "lean_files": 14062,
-      "sha256": "7466eddf303b721bfe5ce654b5d2fe4996bdf637425017bbbff4722e6b499ff9",
+      "sha256": "1383b8d4309afafe7522619cf8fb835813f414bdf08a097a07a4d6d34114fcc0",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:36:37Z"
+      "updated_at_utc": "2026-12-24T00:44:40Z"
     },
     "epoch-research/LeanOpenProblems-results": {
       "full_name": "epoch-research/LeanOpenProblems-results",
@@ -25161,7 +25161,7 @@
       "lean_files": 17,
       "sha256": "b090176d7cbee616ce6ca0241f3971c688095c566d96df125af27d8fdc8ebdb7",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:07Z"
+      "updated_at_utc": "2026-12-24T00:44:29Z"
     },
     "RoaminS/erdos142-kelley-meka-lean4": {
       "full_name": "RoaminS/erdos142-kelley-meka-lean4",
@@ -26861,7 +26861,7 @@
       "lean_files": 2,
       "sha256": "0fb4528f2a8eb1706259b216a8094b0a40d0437ec8ddd48703bcd08bb4ed449f",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:04Z"
+      "updated_at_utc": "2026-12-24T00:44:29Z"
     },
     "SalienceCassandra/palomar-reflected-queues": {
       "full_name": "SalienceCassandra/palomar-reflected-queues",
@@ -29245,23 +29245,23 @@
     },
     "Sinity/tile-gcd": {
       "full_name": "Sinity/tile-gcd",
-      "head_sha": "c057ae03dfe808552aff7c0f1e6785ae51e6efd3",
+      "head_sha": "bffdaf981df6be6b6f53e7a2013c503ffaffe25f",
       "bundle": "bundles/Sinity__tile-gcd.tar.gz",
-      "bundle_bytes": 111709,
+      "bundle_bytes": 135105,
       "lean_files": 25,
-      "sha256": "337323267bccb6a8831744072b7774606a4fa4d952616d44fbb4e08d6093d77e",
+      "sha256": "d8eade5d038f93d97ecc7fd7465fac8b873fe4324ac9563eec4b2177caccea46",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:12Z"
+      "updated_at_utc": "2026-12-24T00:44:29Z"
     },
     "Sinity/one-square-of-each-size": {
       "full_name": "Sinity/one-square-of-each-size",
-      "head_sha": "909058276ef36559bee6dd2389397c4842147730",
+      "head_sha": "4ca69b31ede5c2c40e9b48232fd7faf64e66ef3f",
       "bundle": "bundles/Sinity__one-square-of-each-size.tar.gz",
-      "bundle_bytes": 175339,
+      "bundle_bytes": 175899,
       "lean_files": 16,
-      "sha256": "e0b79702a3fa386015740a5b3343c833caeca7870b7173e3333c231d423b9504",
+      "sha256": "030df01b95a8c9863feaa127c69054d84ebaba39a7f3fe8b5dcc6cc2d17252af",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:12Z"
+      "updated_at_utc": "2026-12-24T00:44:29Z"
     },
     "david44hello/paper_bridson-conjecture-seifert-profinite-genus": {
       "full_name": "david44hello/paper_bridson-conjecture-seifert-profinite-genus",
