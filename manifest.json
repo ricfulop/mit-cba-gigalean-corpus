@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-24T06:42:49Z",
+  "updated_at_utc": "2026-12-24T06:42:54Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -13425,13 +13425,13 @@
     },
     "david44hello/paper_moreto-character-zeros": {
       "full_name": "david44hello/paper_moreto-character-zeros",
-      "head_sha": "81c128a5c5229073712365a34bbd89ffcb1dbd86",
+      "head_sha": "eaffc3530aec864f7169bb5d65cca8018bd21b05",
       "bundle": "bundles/david44hello__paper_moreto-character-zeros.tar.gz",
-      "bundle_bytes": 308403,
+      "bundle_bytes": 304855,
       "lean_files": 25,
-      "sha256": "a95f15afd4a75be7feb77e9a0713174608e77bdff8e62ec825431b46facd857f",
+      "sha256": "1a8102ab3e5f0cf2f0cc215a305cb944d8d316824577a3d40c7cfe902955893f",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:20Z"
+      "updated_at_utc": "2026-12-24T06:41:57Z"
     },
     "david44hello/paper_boyle-handelman-spectral-conjecture": {
       "full_name": "david44hello/paper_boyle-handelman-spectral-conjecture",
@@ -13525,13 +13525,13 @@
     },
     "david44hello/paper_lauret-linowitz-lens-spaces": {
       "full_name": "david44hello/paper_lauret-linowitz-lens-spaces",
-      "head_sha": "0f16e49fd0bc9e6d1989758fd9812f9964af95cc",
+      "head_sha": "15f8330b2d8279c6ac7c8dbc35b9e54f3b51178b",
       "bundle": "bundles/david44hello__paper_lauret-linowitz-lens-spaces.tar.gz",
-      "bundle_bytes": 238115,
+      "bundle_bytes": 234556,
       "lean_files": 21,
-      "sha256": "d5209cda844a0e29788f693883d92b09f0f08b26404030c57ee9e069542b8792",
+      "sha256": "3f4376ea5c8de0922c66447c656070a61e2d694eac072e082851f9452e653e00",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:21Z"
+      "updated_at_utc": "2026-12-24T06:41:59Z"
     },
     "ChironTheCentaur/rh-lab-littlewood-mod4": {
       "full_name": "ChironTheCentaur/rh-lab-littlewood-mod4",
@@ -13655,13 +13655,13 @@
     },
     "david44hello/paper_lopez-2002-2025-cmc-graph-thresholds": {
       "full_name": "david44hello/paper_lopez-2002-2025-cmc-graph-thresholds",
-      "head_sha": "84888da18f93092ede68d2cd78f1e0cf73085fac",
+      "head_sha": "e1829b84a0f49cc9476dccfefedc851255237ce9",
       "bundle": "bundles/david44hello__paper_lopez-2002-2025-cmc-graph-thresholds.tar.gz",
-      "bundle_bytes": 98610,
+      "bundle_bytes": 95117,
       "lean_files": 19,
-      "sha256": "b2768eb3f81cde87b7195fef990d86c3a6731983713e17c237d431f165d3482d",
+      "sha256": "2fc9d72f20be726b301ea31ef32d1b5d7e552f4670e3cda6ffee3ddaf550c864",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:20Z"
+      "updated_at_utc": "2026-12-24T06:41:57Z"
     },
     "0xAttrition/five-way-disjoint-tournament": {
       "full_name": "0xAttrition/five-way-disjoint-tournament",
@@ -16855,13 +16855,13 @@
     },
     "yxchen-leo/A279609-RH": {
       "full_name": "yxchen-leo/A279609-RH",
-      "head_sha": "7483bd89c12ddf70a738832e21bfeb7154436b04",
+      "head_sha": "3d02388e5425b7304b047733e0febdd7c00f11d2",
       "bundle": "bundles/yxchen-leo__A279609-RH.tar.gz",
-      "bundle_bytes": 755682,
+      "bundle_bytes": 755823,
       "lean_files": 210,
-      "sha256": "be82f6223f0dc8fecf3d0eba67f464022952ac1b1af4c43bfa1f9e5b5bdb0f98",
+      "sha256": "857274f9016dcd16d22c9981ae4ac5200eadfa78c7207766c3b21006e009a49f",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:21Z"
+      "updated_at_utc": "2026-12-24T06:41:58Z"
     },
     "Arthur742Ramos/private-forecast": {
       "full_name": "Arthur742Ramos/private-forecast",
@@ -17095,13 +17095,13 @@
     },
     "twinheterodox/diophantine-approximation": {
       "full_name": "twinheterodox/diophantine-approximation",
-      "head_sha": "220f43deba40fcb2f1acec6aa2471f1bad6a545a",
+      "head_sha": "baa5117543799a82f646c9efcd8ce6d4e53d1ca9",
       "bundle": "bundles/twinheterodox__diophantine-approximation.tar.gz",
-      "bundle_bytes": 146934,
-      "lean_files": 124,
-      "sha256": "d5ab0daf82fe821494b91126f58e3a691c1d3fe5ea5430dda6b1e7d0d5731802",
+      "bundle_bytes": 270831,
+      "lean_files": 263,
+      "sha256": "281d05d2987340ca5381ccd8e250227eb2ddbc6a35ed98e2638c6b279cf1bc31",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T12:37:47Z"
+      "updated_at_utc": "2026-12-24T06:41:58Z"
     },
     "agerko1729/hilbert-16-quadratic": {
       "full_name": "agerko1729/hilbert-16-quadratic",
@@ -19175,13 +19175,13 @@
     },
     "david44hello/paper_non-periods": {
       "full_name": "david44hello/paper_non-periods",
-      "head_sha": "a7944ced5c83ed6a47c55fc9b7567f14a7031880",
+      "head_sha": "9b62b629181b076c0f9ab3a8a1cae81a5eb4311b",
       "bundle": "bundles/david44hello__paper_non-periods.tar.gz",
-      "bundle_bytes": 248941,
+      "bundle_bytes": 243953,
       "lean_files": 48,
-      "sha256": "ad81bef855af6bec5da44a7d19a8240919b73e3673b440a242c86bb67fb0e627",
+      "sha256": "ff2d2d042966ca33aa0767fca96a81e74c460f40953bd6faa8909a37be0d7fde",
       "status": "updated",
-      "updated_at_utc": "2026-12-17T06:39:22Z"
+      "updated_at_utc": "2026-12-24T06:41:56Z"
     },
     "vltanh/lean4-linderholm": {
       "full_name": "vltanh/lean4-linderholm",
@@ -29245,13 +29245,13 @@
     },
     "Sinity/tile-gcd": {
       "full_name": "Sinity/tile-gcd",
-      "head_sha": "bffdaf981df6be6b6f53e7a2013c503ffaffe25f",
+      "head_sha": "ce85c52ff8c0b3e800ef6e8fe0041e2d450f42dd",
       "bundle": "bundles/Sinity__tile-gcd.tar.gz",
-      "bundle_bytes": 135105,
-      "lean_files": 25,
-      "sha256": "d8eade5d038f93d97ecc7fd7465fac8b873fe4324ac9563eec4b2177caccea46",
+      "bundle_bytes": 135213,
+      "lean_files": 56,
+      "sha256": "29d3bb20039249a032d86721a665664c9fccba887fafb4887fcd32a4685aba04",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T00:44:29Z"
+      "updated_at_utc": "2026-12-24T06:41:57Z"
     },
     "Sinity/one-square-of-each-size": {
       "full_name": "Sinity/one-square-of-each-size",
@@ -29465,13 +29465,13 @@
     },
     "david44hello/paper_negative-spatial-curvature-cosmic-acceleration": {
       "full_name": "david44hello/paper_negative-spatial-curvature-cosmic-acceleration",
-      "head_sha": "323a7d9ba10ec638a8718a96957cf3c84e5ab604",
+      "head_sha": "48b93801a2ab0504ecc270c6df17b18cf3b84832",
       "bundle": "bundles/david44hello__paper_negative-spatial-curvature-cosmic-acceleration.tar.gz",
-      "bundle_bytes": 572334,
+      "bundle_bytes": 568752,
       "lean_files": 262,
-      "sha256": "6295a500b988d35d65a046f33f8deeb16573293466595d324301dfe7de32b5f7",
+      "sha256": "3951a162deb8c0c5592081822ba6346a2d928d172f6d8ebaeaa95103cf6f80c8",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:22Z"
+      "updated_at_utc": "2026-12-24T06:41:59Z"
     },
     "david44hello/paper_2d-bose-gas-bkt-superfluid-transition": {
       "full_name": "david44hello/paper_2d-bose-gas-bkt-superfluid-transition",
@@ -31462,6 +31462,76 @@
       "sha256": "d828e170671398e7115674fdc4e1f3a6493cc8e011be5da37b6b8e54ec2915f5",
       "status": "updated",
       "updated_at_utc": "2026-12-24T06:41:56Z"
+    },
+    "amellendijk/lean-bombieri-vinogradov": {
+      "full_name": "amellendijk/lean-bombieri-vinogradov",
+      "head_sha": "b1b0904cdaf0ddf03e410c86ae4bebdb0eace131",
+      "bundle": "bundles/amellendijk__lean-bombieri-vinogradov.tar.gz",
+      "bundle_bytes": 57185,
+      "lean_files": 26,
+      "sha256": "57916545c94f538f7a25d157d979f9d3eb6841dd211e645056e975d8fb05ffa8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:56Z"
+    },
+    "chrisflav/blueprint": {
+      "full_name": "chrisflav/blueprint",
+      "head_sha": "5735b4a58d1c2bf0acaa16757b9c0b5bb3362e0f",
+      "bundle": "bundles/chrisflav__blueprint.tar.gz",
+      "bundle_bytes": 109557,
+      "lean_files": 23,
+      "sha256": "10356307ea8b431c41a022f030e1cb03abdeb3707ea655c1ccc0f47f1babc073",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:57Z"
+    },
+    "CBirkbeck/uniform-sheafy-tate-domains-lean": {
+      "full_name": "CBirkbeck/uniform-sheafy-tate-domains-lean",
+      "head_sha": "2f45865e87d20dd460cc5a14d04850bf03be4570",
+      "bundle": "bundles/CBirkbeck__uniform-sheafy-tate-domains-lean.tar.gz",
+      "bundle_bytes": 2348287,
+      "lean_files": 398,
+      "sha256": "22b1e17445ec66436e81378bb0d916fbff3ada02a40ce62e0f194aa716609fce",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:57Z"
+    },
+    "lamafab/octra-hfhe-lean": {
+      "full_name": "lamafab/octra-hfhe-lean",
+      "head_sha": "1c5e4ff1cbee0c2101f565263e178888625b76f5",
+      "bundle": "bundles/lamafab__octra-hfhe-lean.tar.gz",
+      "bundle_bytes": 50977,
+      "lean_files": 28,
+      "sha256": "ae9c503846c6345e92a0e6d386cefa56ed7900cb081ef65aed5b6679388e0f07",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:58Z"
+    },
+    "Gusarich/tvm-lean": {
+      "full_name": "Gusarich/tvm-lean",
+      "head_sha": "e1f334f71a06eb507a5459f1376c5f35826ffc77",
+      "bundle": "bundles/Gusarich__tvm-lean.tar.gz",
+      "bundle_bytes": 2060740,
+      "lean_files": 1345,
+      "sha256": "cefd977a4556dd49e2c56a5271420c6117c9898129087e174e920f8ac15d672d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:58Z"
+    },
+    "adomani/advents": {
+      "full_name": "adomani/advents",
+      "head_sha": "1173f58fb3b25c363d952d83865d7bab2be3eb53",
+      "bundle": "bundles/adomani__advents.tar.gz",
+      "bundle_bytes": 172595,
+      "lean_files": 127,
+      "sha256": "267cffcb24a01b69f3847e98ae3a3267b0e584178542bc0c890563f5f3344cc3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:59Z"
+    },
+    "varosi/Bitmap": {
+      "full_name": "varosi/Bitmap",
+      "head_sha": "60e33fe149b70c20c5864a33a9204ed86d2fb00f",
+      "bundle": "bundles/varosi__Bitmap.tar.gz",
+      "bundle_bytes": 582918,
+      "lean_files": 119,
+      "sha256": "cbcdb8379100634bbf37f0d50b67a1a204ea77aa145151b383a76827bd125804",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:59Z"
     }
   }
 }
