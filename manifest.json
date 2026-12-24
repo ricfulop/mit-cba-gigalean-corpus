@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-24T06:41:26Z",
+  "updated_at_utc": "2026-12-24T06:41:32Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -21095,13 +21095,13 @@
     },
     "Ranbaixin/palomar-mo-139299": {
       "full_name": "Ranbaixin/palomar-mo-139299",
-      "head_sha": "5f5364af5be6e3830dec444d4d255afb1568bc3f",
+      "head_sha": "6807e2f6c71b70527dec8b65e76ca3cf2c27668e",
       "bundle": "bundles/Ranbaixin__palomar-mo-139299.tar.gz",
-      "bundle_bytes": 20916,
+      "bundle_bytes": 21348,
       "lean_files": 6,
-      "sha256": "782e071cb3429f00fcb6092d85cd3efff79daa2213532608f28eab88d7c79439",
+      "sha256": "7388fde24bf8ebff01fb272445c0c90c11999b53c6a1b257e7d5d001eb6c13a6",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T06:36:31Z"
+      "updated_at_utc": "2026-12-24T06:41:28Z"
     },
     "jasonjche/attention-parity": {
       "full_name": "jasonjche/attention-parity",
@@ -21795,13 +21795,13 @@
     },
     "Ranbaixin/palomar-mo-507680": {
       "full_name": "Ranbaixin/palomar-mo-507680",
-      "head_sha": "679c722b3eae930c3dde35891e82c48dddce3461",
+      "head_sha": "fd7e38a32df7fb64ab622a7cded1062797c6235d",
       "bundle": "bundles/Ranbaixin__palomar-mo-507680.tar.gz",
-      "bundle_bytes": 20205,
+      "bundle_bytes": 20633,
       "lean_files": 2,
-      "sha256": "4f6db6c52f5ec6c99f5cb15ba0f7bf9ea31f56e4bf67bd3e151c1232c7617baf",
+      "sha256": "c3323586e200b49480794344e7142038bd79f1adc32bf66b13483dc434f15971",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T12:33:46Z"
+      "updated_at_utc": "2026-12-24T06:41:27Z"
     },
     "saasom/weak-hall-conjecture": {
       "full_name": "saasom/weak-hall-conjecture",
@@ -24655,13 +24655,13 @@
     },
     "Ranbaixin/erdos-681-lean": {
       "full_name": "Ranbaixin/erdos-681-lean",
-      "head_sha": "628b1b3c25e27a22e2972f3b0a0e3c2bcca9173d",
+      "head_sha": "cd9e6e285f8051c68ad3c1a4eb29c70794b478e9",
       "bundle": "bundles/Ranbaixin__erdos-681-lean.tar.gz",
-      "bundle_bytes": 20656,
+      "bundle_bytes": 21058,
       "lean_files": 2,
-      "sha256": "323e86af4fedf38d3b35b0ebf910a92d926f2b8975f8b68789494e8852dd7ac3",
+      "sha256": "da2ea3b74c603438e6860a1e1f4a1c030f36879cba03f8243a74e8bd70d0847d",
       "status": "updated",
-      "updated_at_utc": "2026-12-20T18:34:41Z"
+      "updated_at_utc": "2026-12-24T06:41:28Z"
     },
     "9mdlr975/kuperberg-quadrilateral-seven-fifths": {
       "full_name": "9mdlr975/kuperberg-quadrilateral-seven-fifths",
@@ -24945,13 +24945,13 @@
     },
     "Ranbaixin/clustered-frequencies": {
       "full_name": "Ranbaixin/clustered-frequencies",
-      "head_sha": "6c9be8ae712313baf8051fceb6103fc7256066ce",
+      "head_sha": "e2fb61389a0e1d90aa51f086f828a53c64bc4b00",
       "bundle": "bundles/Ranbaixin__clustered-frequencies.tar.gz",
-      "bundle_bytes": 18873,
+      "bundle_bytes": 19304,
       "lean_files": 2,
-      "sha256": "86143e7cebe9538e29b7861af6eef5540b279b3f57970ade70638c04ef868b0c",
+      "sha256": "daeae196e4d027a16070c0c376a007476f078a1cc625906feb5799b50e287a5f",
       "status": "updated",
-      "updated_at_utc": "2026-12-21T00:52:58Z"
+      "updated_at_utc": "2026-12-24T06:41:27Z"
     },
     "kbuehler17/eci-theorem1-palomar": {
       "full_name": "kbuehler17/eci-theorem1-palomar",
@@ -27265,13 +27265,13 @@
     },
     "Ranbaixin/palomar-tanglegram-obstructions": {
       "full_name": "Ranbaixin/palomar-tanglegram-obstructions",
-      "head_sha": "ad476e7d410601e599ddca266b00c31feffbd3e9",
+      "head_sha": "ab422342dfadbf61ad9b6b6452b3205043864320",
       "bundle": "bundles/Ranbaixin__palomar-tanglegram-obstructions.tar.gz",
-      "bundle_bytes": 20558,
+      "bundle_bytes": 20958,
       "lean_files": 2,
-      "sha256": "13ca29810260deb22f0703f683daf9078c36a5d8cd521f746dc9c16a7536fabc",
+      "sha256": "0dd4e06a354ac643573d113201ee8fa0e29176fa55db89f2bfb33925d9e7147e",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T18:34:31Z"
+      "updated_at_utc": "2026-12-24T06:41:28Z"
     },
     "TWildberger/erdos-576-punctured-cube-turan": {
       "full_name": "TWildberger/erdos-576-punctured-cube-turan",
@@ -27885,13 +27885,13 @@
     },
     "sohan-bhat/merca-divisor-conjectures-lean": {
       "full_name": "sohan-bhat/merca-divisor-conjectures-lean",
-      "head_sha": "ba540275640c42c6d3358a61db22e22bfd3a7653",
+      "head_sha": "108c735117719d8ff08cde78880b7157ffcd9658",
       "bundle": "bundles/sohan-bhat__merca-divisor-conjectures-lean.tar.gz",
-      "bundle_bytes": 17432,
+      "bundle_bytes": 17416,
       "lean_files": 3,
-      "sha256": "f4d2ce2d5284350e859fdc0adc6c3d7b2944cf7627d954c90c7f69fd3441ed6b",
+      "sha256": "70d131a9f098aca507e6a8cba3254de4a94dd46f6fd38828f232fe35e45e1ceb",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:34:51Z"
+      "updated_at_utc": "2026-12-24T06:41:27Z"
     },
     "SeanYooo/erdos1045-even": {
       "full_name": "SeanYooo/erdos1045-even",
@@ -29872,6 +29872,96 @@
       "sha256": "c4a82e1bb4363a84e6298dd290dfdf69b50d9819d4e2963a85228dcddd7be0ac",
       "status": "updated",
       "updated_at_utc": "2026-12-24T06:41:26Z"
+    },
+    "kbuzzard/ComplexNumberGame": {
+      "full_name": "kbuzzard/ComplexNumberGame",
+      "head_sha": "b3bf4f90dad6ca448f671b3532db8eae06d758e5",
+      "bundle": "bundles/kbuzzard__ComplexNumberGame.tar.gz",
+      "bundle_bytes": 14171,
+      "lean_files": 8,
+      "sha256": "ccf5343457ec567790dd270ddbc389f4fa92f7b9574af86c1021d24ba7905a20",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:26Z"
+    },
+    "SnO2WMaN/lean4-mahjong": {
+      "full_name": "SnO2WMaN/lean4-mahjong",
+      "head_sha": "c62df4badbda86dbf4863c389f39768babf1a390",
+      "bundle": "bundles/SnO2WMaN__lean4-mahjong.tar.gz",
+      "bundle_bytes": 3121,
+      "lean_files": 4,
+      "sha256": "e7335428e88b254d5c388d489db511af18db6f5f019922b11b3d9a0757c0e7e2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:27Z"
+    },
+    "avigad/verification_demo": {
+      "full_name": "avigad/verification_demo",
+      "head_sha": "23c1e7fcda5b72f4ae76799d51a276bf36a94f5d",
+      "bundle": "bundles/avigad__verification_demo.tar.gz",
+      "bundle_bytes": 9713,
+      "lean_files": 8,
+      "sha256": "105cc5d5066ddbfdd0ecb0dcaf0a0fdc90fa543c7b48bad72c93ecba0f82be14",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:27Z"
+    },
+    "atrieu/lean-cryptolib": {
+      "full_name": "atrieu/lean-cryptolib",
+      "head_sha": "311841100eaced2a7b79bf0991fe85327f9cc54b",
+      "bundle": "bundles/atrieu__lean-cryptolib.tar.gz",
+      "bundle_bytes": 12916,
+      "lean_files": 11,
+      "sha256": "17c166b38800d909bbcc1229b8a744165795b5443b7cab6076e6f2176e16c74c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:27Z"
+    },
+    "lambda-fairy/taleve": {
+      "full_name": "lambda-fairy/taleve",
+      "head_sha": "f8fce3e68d03ecc0fd9be971628a55385b1228e1",
+      "bundle": "bundles/lambda-fairy__taleve.tar.gz",
+      "bundle_bytes": 7388,
+      "lean_files": 5,
+      "sha256": "668b3d3412981e4ef2fc3a4c76480bf6198e00f1dc0ce500480c714f559769bd",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:27Z"
+    },
+    "tim-br/LeanTest": {
+      "full_name": "tim-br/LeanTest",
+      "head_sha": "33873b9d68adaafa0d2987cb9a3adfef97733e95",
+      "bundle": "bundles/tim-br__LeanTest.tar.gz",
+      "bundle_bytes": 12776,
+      "lean_files": 9,
+      "sha256": "5137c0011a54e8d18a136c600a31be53d6af114d2a9bec0a45816d57ffc66611",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:27Z"
+    },
+    "morganfshirley/CommComp": {
+      "full_name": "morganfshirley/CommComp",
+      "head_sha": "16cd688070e0af6b4bcce8d78ec85df94b3fbc7d",
+      "bundle": "bundles/morganfshirley__CommComp.tar.gz",
+      "bundle_bytes": 5557,
+      "lean_files": 2,
+      "sha256": "f0e674800552b881ea53ee8d287ca110b0c2d2dfb737b151cb11a5d80d055a13",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:27Z"
+    },
+    "1a776/IMO-": {
+      "full_name": "1a776/IMO-",
+      "head_sha": "5bd21e622cca564602dde5d21bb4514ebcdd17aa",
+      "bundle": "bundles/1a776__IMO-.tar.gz",
+      "bundle_bytes": 13096,
+      "lean_files": 9,
+      "sha256": "d4e67dd2656a577d794437658a21494704cdadaf8448c0b3f667fa5515fc7785",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:27Z"
+    },
+    "alok/MusicNotation": {
+      "full_name": "alok/MusicNotation",
+      "head_sha": "5874f66f9a4190b50e8a270806cb328aa2bbf4fd",
+      "bundle": "bundles/alok__MusicNotation.tar.gz",
+      "bundle_bytes": 9916,
+      "lean_files": 7,
+      "sha256": "fbad554b266aace10a29af3fd0fdd32bd6e65c3e2e30fc4758bdbe9aa413d446",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:28Z"
     }
   }
 }
