@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-24T18:35:48Z",
+  "updated_at_utc": "2026-12-24T18:35:53Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -3257,13 +3257,13 @@
     },
     "aeyakovenko/lean-svm": {
       "full_name": "aeyakovenko/lean-svm",
-      "head_sha": "74adc5bc1ecd9956ddeb81448785620766bfd12a",
+      "head_sha": "1285f53cad9cba1d963c1488d36d51aeaf5eefb3",
       "bundle": "bundles/aeyakovenko__lean-svm.tar.gz",
-      "bundle_bytes": 5328494,
-      "lean_files": 887,
-      "sha256": "b1d51662dff3ee1f3488fbb4769d7ce74e14d2a6bf510885794ecd2585927a58",
+      "bundle_bytes": 5098161,
+      "lean_files": 894,
+      "sha256": "b57559347bed3e09cce6fe2fa78b1b1968c3e643e568367a1cef0c5b8158d4f2",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T06:42:21Z"
+      "updated_at_utc": "2026-12-24T18:35:01Z"
     },
     "mo271/FormalBook": {
       "full_name": "mo271/FormalBook",
@@ -4787,13 +4787,13 @@
     },
     "chrisflav/proetale": {
       "full_name": "chrisflav/proetale",
-      "head_sha": "ed4988c78e140a1975a023663414ff0762970c69",
+      "head_sha": "b745ff4d7d95c62a073b27056c04a4e0dc22eedc",
       "bundle": "bundles/chrisflav__proetale.tar.gz",
-      "bundle_bytes": 380412,
-      "lean_files": 177,
-      "sha256": "85864249a63954b632b6d2b0ee7f1d55e8b33dbeaa7c6b7311bae1b0d67c7b0f",
+      "bundle_bytes": 461046,
+      "lean_files": 186,
+      "sha256": "3fc393df0e909f97a7765ba6ba2577c4aafdaa3985dc1cabaaac1d627ba305c7",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T06:42:22Z"
+      "updated_at_utc": "2026-12-24T18:35:01Z"
     },
     "Goldbach-Proofs/binary-goldbach-chowla": {
       "full_name": "Goldbach-Proofs/binary-goldbach-chowla",
@@ -15545,13 +15545,13 @@
     },
     "fru1tworld/cs-study": {
       "full_name": "fru1tworld/cs-study",
-      "head_sha": "a9660ec359234c740505c1eb23f145b3eb10cc0d",
+      "head_sha": "458ec7ff7c1af42c53a1f4b322deafaadccf62f9",
       "bundle": "bundles/fru1tworld__cs-study.tar.gz",
-      "bundle_bytes": 2127554,
+      "bundle_bytes": 1235233,
       "lean_files": 139,
-      "sha256": "7829fa9ac5b99403b882ac96cb4666dfde934eceb92d4bb77a5e4c6a84da1db7",
+      "sha256": "b25125f02e6edea9b590546ae5ed5283561313fc68ddbc40813cca7e5af29732",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T06:42:26Z"
+      "updated_at_utc": "2026-12-24T18:35:05Z"
     },
     "ricfulop/gigalean-lean4": {
       "full_name": "ricfulop/gigalean-lean4",
@@ -19265,13 +19265,13 @@
     },
     "scilean/NumLean": {
       "full_name": "scilean/NumLean",
-      "head_sha": "bbb874c0b6c2b7708c1158f7f0dfa04b5c4fbb90",
+      "head_sha": "d37e7cf6df3f07dfac03d130abb7aac4a3ea6435",
       "bundle": "bundles/scilean__NumLean.tar.gz",
-      "bundle_bytes": 3006941,
-      "lean_files": 1328,
-      "sha256": "929ac9bbc70a893b67766e5267441495a8e478a2ea6b5aeb2f813415e4b1d16b",
+      "bundle_bytes": 3013441,
+      "lean_files": 1331,
+      "sha256": "6de6a519cb542f4dd0d82d581d2499792660da013f7b31c3e711f77768a493ae",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T06:42:25Z"
+      "updated_at_utc": "2026-12-24T18:35:04Z"
     },
     "pj-mathematician/square-packing-proofs": {
       "full_name": "pj-mathematician/square-packing-proofs",
@@ -31875,13 +31875,13 @@
     },
     "englib-community/Englib": {
       "full_name": "englib-community/Englib",
-      "head_sha": "6e5421a19decea03a730432e040de50e8d22b0e8",
+      "head_sha": "fe274945e2685e7fb8fdfba8bdef5ec0881e1ade",
       "bundle": "bundles/englib-community__Englib.tar.gz",
-      "bundle_bytes": 2195882,
-      "lean_files": 2011,
-      "sha256": "8aed54895b090d3c6a6b880b2552413fcb40aaa1ad6b6c32f3e9aee413d7d51c",
+      "bundle_bytes": 2292406,
+      "lean_files": 2020,
+      "sha256": "060dfc2484bd63b8b0c56952110bfef97ac183fce8f6d6b28e8ad2db121a0fb7",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T06:42:30Z"
+      "updated_at_utc": "2026-12-24T18:35:03Z"
     },
     "JonRademacher/standing-algebra": {
       "full_name": "JonRademacher/standing-algebra",
@@ -34162,6 +34162,106 @@
       "sha256": "13c7e445352bb0e8ca6336398aa2b80d89abe61587d116af772415c76fb978c5",
       "status": "updated",
       "updated_at_utc": "2026-12-24T18:34:59Z"
+    },
+    "david44hello/paper_j1-j2-heisenberg-neel-lro": {
+      "full_name": "david44hello/paper_j1-j2-heisenberg-neel-lro",
+      "head_sha": "a0c776414dcd9aee1714db6fdada04f2be49e63c",
+      "bundle": "bundles/david44hello__paper_j1-j2-heisenberg-neel-lro.tar.gz",
+      "bundle_bytes": 489703,
+      "lean_files": 72,
+      "sha256": "bd9af1f47dfc5b8e66fab35405fade519ef93dd27b92e20333e62a2d13b49631",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:35:01Z"
+    },
+    "rbeauchamp/regula": {
+      "full_name": "rbeauchamp/regula",
+      "head_sha": "f915772af6ddeb3c2262fbdb597d33c4bd166c3e",
+      "bundle": "bundles/rbeauchamp__regula.tar.gz",
+      "bundle_bytes": 412962,
+      "lean_files": 99,
+      "sha256": "ed50830679cfd3280f1bbdcbdbb0d0e695b1078080b8cc153488d967b51e53f3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:35:01Z"
+    },
+    "NYULean26/Lectures": {
+      "full_name": "NYULean26/Lectures",
+      "head_sha": "676f39558281c354da973173c7c7113b27650113",
+      "bundle": "bundles/NYULean26__Lectures.tar.gz",
+      "bundle_bytes": 102953,
+      "lean_files": 51,
+      "sha256": "19c252b9c8536532d06da6bf62ebf329f4fdece3b64d19e39e5b742e723b824e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:35:02Z"
+    },
+    "airwall73/msf-highdim": {
+      "full_name": "airwall73/msf-highdim",
+      "head_sha": "7c63f779818c4fd0f8d45b12dc47cdf0147de828",
+      "bundle": "bundles/airwall73__msf-highdim.tar.gz",
+      "bundle_bytes": 7287534,
+      "lean_files": 1012,
+      "sha256": "80210d510720cf2b77dc8286c7d1b6857b8772a662074b0e34a5b866defcaf08",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:35:02Z"
+    },
+    "QDU-Math-in-lean/elementary-number-theory": {
+      "full_name": "QDU-Math-in-lean/elementary-number-theory",
+      "head_sha": "c1f8ebc8e6fb8b54a69379e37a27651916debe94",
+      "bundle": "bundles/QDU-Math-in-lean__elementary-number-theory.tar.gz",
+      "bundle_bytes": 15762,
+      "lean_files": 23,
+      "sha256": "4268f323c160313208904d86fb07f8ccdb08aac8a5a57697ab5974187daffca3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:35:02Z"
+    },
+    "theorem-press/imprimatur": {
+      "full_name": "theorem-press/imprimatur",
+      "head_sha": "f9a0ea5acf5da27d84961f8669ca8cf31f09d306",
+      "bundle": "bundles/theorem-press__imprimatur.tar.gz",
+      "bundle_bytes": 688244,
+      "lean_files": 215,
+      "sha256": "b7d1408efa216321ddc5fef73cb71740e036a09aaa95e4fcab5aa587dafa6724",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:35:02Z"
+    },
+    "73is37backwards/loose-ends": {
+      "full_name": "73is37backwards/loose-ends",
+      "head_sha": "b6309594d007030e9d8d5a5d1e3d158af3824f26",
+      "bundle": "bundles/73is37backwards__loose-ends.tar.gz",
+      "bundle_bytes": 1832790,
+      "lean_files": 1019,
+      "sha256": "c93c5d4fc8e925ab8bcba4e0229af855994632596d4434ec5132699440834473",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:35:04Z"
+    },
+    "OurGoldbachProofs/zhi-wei-sun-conjectures": {
+      "full_name": "OurGoldbachProofs/zhi-wei-sun-conjectures",
+      "head_sha": "b91c537bd7e024e829f2de4cfc4220640de391c1",
+      "bundle": "bundles/OurGoldbachProofs__zhi-wei-sun-conjectures.tar.gz",
+      "bundle_bytes": 14776990,
+      "lean_files": 1409,
+      "sha256": "22ba2e514a91a764748202ab65c5424b1813c6b0cbf3f69afccc0b4828c577e8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:35:05Z"
+    },
+    "kylekaba/knuth-fasc8a-ex210": {
+      "full_name": "kylekaba/knuth-fasc8a-ex210",
+      "head_sha": "54412412e193ab398b202ed97ed815c3f3a9775b",
+      "bundle": "bundles/kylekaba__knuth-fasc8a-ex210.tar.gz",
+      "bundle_bytes": 23170,
+      "lean_files": 6,
+      "sha256": "3e0a6b9512383549497214b01eb07a6e68ecf9c2da1f0458c95996a0d5bc2e6a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:35:05Z"
+    },
+    "lean-ja/reference-manual-ja": {
+      "full_name": "lean-ja/reference-manual-ja",
+      "head_sha": "571ea7ac8ef57d1738fe3569dee713dcebf1b4da",
+      "bundle": "bundles/lean-ja__reference-manual-ja.tar.gz",
+      "bundle_bytes": 406541,
+      "lean_files": 79,
+      "sha256": "986b764fe0c8641994e11d31341ac2f4d9e3931cdde8cdbbef36298b1b372de3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:35:06Z"
     }
   }
 }
