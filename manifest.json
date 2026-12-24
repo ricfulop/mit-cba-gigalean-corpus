@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-24T18:35:31Z",
+  "updated_at_utc": "2026-12-24T18:35:36Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -9196,13 +9196,13 @@
     },
     "gametheoryinlean/EconCSLib": {
       "full_name": "gametheoryinlean/EconCSLib",
-      "head_sha": "343df1d29c8339bb51f633c035992c53131f04cf",
+      "head_sha": "6860015295e45a99ffded7f135d4b699c91286a9",
       "bundle": "bundles/gametheoryinlean__EconCSLib.tar.gz",
-      "bundle_bytes": 718573,
-      "lean_files": 270,
-      "sha256": "c3d3ac92df558add6919ad50c89bcbfa52ea6db34f95020ef98353ae9b3e6676",
+      "bundle_bytes": 752528,
+      "lean_files": 284,
+      "sha256": "83bd6d134ab83bc803fa8e194d9c6c464e52266a8642efdada94e076e36cf738",
       "status": "updated",
-      "updated_at_utc": "2026-12-21T12:37:51Z"
+      "updated_at_utc": "2026-12-24T18:34:48Z"
     },
     "Volland/lean-elpi": {
       "full_name": "Volland/lean-elpi",
@@ -23855,13 +23855,13 @@
     },
     "GurdjieffTrader/lean-aportes": {
       "full_name": "GurdjieffTrader/lean-aportes",
-      "head_sha": "7db66706dda9dbae52965744fae739989dd97970",
+      "head_sha": "b27d258205d0617333286b21d3c880cb7e65b753",
       "bundle": "bundles/GurdjieffTrader__lean-aportes.tar.gz",
-      "bundle_bytes": 699219,
+      "bundle_bytes": 699641,
       "lean_files": 192,
-      "sha256": "c44eac9aea6b3839463df90f5422876a7b7467a009e4b3c56e7a01fc4c2882e6",
+      "sha256": "53eb0a78eba2c3d7e5a40232dc70c502ed32937df9c9dbd7ba3986cb920a61f5",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T06:41:53Z"
+      "updated_at_utc": "2026-12-24T18:34:47Z"
     },
     "bocowgill/uniform-nash-spline-certificates": {
       "full_name": "bocowgill/uniform-nash-spline-certificates",
@@ -33772,6 +33772,136 @@
       "sha256": "fbe81ea114d3019f89f228df0207a53a07bd59d6e6e4524e26dcdc394aa4c5f1",
       "status": "updated",
       "updated_at_utc": "2026-12-24T18:34:47Z"
+    },
+    "jaalonso/Calculemus2_es": {
+      "full_name": "jaalonso/Calculemus2_es",
+      "head_sha": "97403148a5b88eb677359fa376fa6171a345b1fd",
+      "bundle": "bundles/jaalonso__Calculemus2_es.tar.gz",
+      "bundle_bytes": 175509,
+      "lean_files": 276,
+      "sha256": "cc43572f348787e6082b3534cdc8e561e0c9ad420b64f29c25bf9acf6f51c5cf",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:47Z"
+    },
+    "david44hello/paper_energy_principle_magnetized_plasmas": {
+      "full_name": "david44hello/paper_energy_principle_magnetized_plasmas",
+      "head_sha": "2d6d82ce85cc71b3eabfa65c178d86631733965c",
+      "bundle": "bundles/david44hello__paper_energy_principle_magnetized_plasmas.tar.gz",
+      "bundle_bytes": 399587,
+      "lean_files": 75,
+      "sha256": "86d376ab16cf27fcca01fb5057fb8818d8acd6a631c9c34d6f83dd56330a34c6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:47Z"
+    },
+    "tonysf/nonsmooth-nonoscillation-palomar": {
+      "full_name": "tonysf/nonsmooth-nonoscillation-palomar",
+      "head_sha": "1279eb33457cc4bb357de92e16a3ad78e8c25d16",
+      "bundle": "bundles/tonysf__nonsmooth-nonoscillation-palomar.tar.gz",
+      "bundle_bytes": 1861340,
+      "lean_files": 797,
+      "sha256": "e710637e9d7feb0598cfb92a0f7ac7ce07d32643c72a0d1efb591caac79d4ede",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:47Z"
+    },
+    "ixixi/cantor-irrationality-spectrum": {
+      "full_name": "ixixi/cantor-irrationality-spectrum",
+      "head_sha": "b91e6b8a8318f489f8dbe651aa44572bccb6ec0a",
+      "bundle": "bundles/ixixi__cantor-irrationality-spectrum.tar.gz",
+      "bundle_bytes": 119284,
+      "lean_files": 58,
+      "sha256": "57611ad3c854f14c6f74a1ff140a0e7b77c8c1cac9e298301a13493f288fc9dd",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:47Z"
+    },
+    "magnusmhalldorsson/ArrayPCP-Hardness": {
+      "full_name": "magnusmhalldorsson/ArrayPCP-Hardness",
+      "head_sha": "005682d26a255c38326781cb69cccd895456c5ed",
+      "bundle": "bundles/magnusmhalldorsson__ArrayPCP-Hardness.tar.gz",
+      "bundle_bytes": 1867638,
+      "lean_files": 941,
+      "sha256": "93774122989f40eba13c5dbb17efd8c20dbebdc43663b0e360f1ccce0a62c323",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:48Z"
+    },
+    "david44hello/paper_bruck-left-reversibility-radon-nikodym": {
+      "full_name": "david44hello/paper_bruck-left-reversibility-radon-nikodym",
+      "head_sha": "d4d6e8d2c52f2595446653f0c85c4b4be0af7fa5",
+      "bundle": "bundles/david44hello__paper_bruck-left-reversibility-radon-nikodym.tar.gz",
+      "bundle_bytes": 152456,
+      "lean_files": 40,
+      "sha256": "bbc75b7e7cb782a8404b658fe370220dd6a06ec0c0ed123fcf6cc23bf1d65bee",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:48Z"
+    },
+    "h-lu/longest-period-canard-lienard": {
+      "full_name": "h-lu/longest-period-canard-lienard",
+      "head_sha": "6ceb704ccf249b79560428aea51ce3ebc90f52e2",
+      "bundle": "bundles/h-lu__longest-period-canard-lienard.tar.gz",
+      "bundle_bytes": 1223554,
+      "lean_files": 464,
+      "sha256": "66a29ff4c1f2c7a27e52b9c7402ec47e6df4dc69f365cdf040faf6b234a56a51",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:48Z"
+    },
+    "igor-kortchemski/levy-looptrees-maps": {
+      "full_name": "igor-kortchemski/levy-looptrees-maps",
+      "head_sha": "4b7fa25f0476f054d0e64ef719c759f8b61ee109",
+      "bundle": "bundles/igor-kortchemski__levy-looptrees-maps.tar.gz",
+      "bundle_bytes": 2407384,
+      "lean_files": 302,
+      "sha256": "a0095a199bb82ead87a2ed1167d2afcbd36188926667b811c2670f7e8c78aefb",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:48Z"
+    },
+    "weso/shex_lean": {
+      "full_name": "weso/shex_lean",
+      "head_sha": "187974ae5aeae495dc2a666c9955a9ec75fdc95d",
+      "bundle": "bundles/weso__shex_lean.tar.gz",
+      "bundle_bytes": 256416,
+      "lean_files": 88,
+      "sha256": "f7b48fcec74cab7578ede799cc3f47c4aabe4c412b1558eb49ecca7adb3d862a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:49Z"
+    },
+    "david44hello/paper_yau-nodal-conjecture-surfaces-boundary": {
+      "full_name": "david44hello/paper_yau-nodal-conjecture-surfaces-boundary",
+      "head_sha": "d2e59bfe89de3cfe9f7289c3cd9c68d5dd3564c3",
+      "bundle": "bundles/david44hello__paper_yau-nodal-conjecture-surfaces-boundary.tar.gz",
+      "bundle_bytes": 704622,
+      "lean_files": 150,
+      "sha256": "e6fc6c04080a03e00dd3b4d292db5843c09614f90ec4ec7c88de16daa5db990d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:49Z"
+    },
+    "cameronfreer/vaught-conjecture-palomar": {
+      "full_name": "cameronfreer/vaught-conjecture-palomar",
+      "head_sha": "c69ad137438e2f656dc057db7ec29c30d481f7b4",
+      "bundle": "bundles/cameronfreer__vaught-conjecture-palomar.tar.gz",
+      "bundle_bytes": 2394312,
+      "lean_files": 915,
+      "sha256": "43acaf24b56b26fbb07f4943594719095ff1dbc1bc01b29a5716aabcd4a23d6a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:49Z"
+    },
+    "david44hello/paper_jwst-transmission-exclusion-cones": {
+      "full_name": "david44hello/paper_jwst-transmission-exclusion-cones",
+      "head_sha": "02e37c5310cd54902ebb5d3fd16ffb426ff26f8c",
+      "bundle": "bundles/david44hello__paper_jwst-transmission-exclusion-cones.tar.gz",
+      "bundle_bytes": 127836,
+      "lean_files": 27,
+      "sha256": "71dab352ee3e48e4af16ca7a377c44b60b06c7d4a078c5c2b0354b615c4b22d0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:49Z"
+    },
+    "korrektness/chartreux": {
+      "full_name": "korrektness/chartreux",
+      "head_sha": "d48102f5b21c6b6b3418fc8797c71689fe45fb8b",
+      "bundle": "bundles/korrektness__chartreux.tar.gz",
+      "bundle_bytes": 52290,
+      "lean_files": 26,
+      "sha256": "3771bc5bd9970653a69a9756057dea34a234476ec72198d977c72b672fd1b789",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:49Z"
     }
   }
 }
