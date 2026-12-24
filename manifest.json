@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-24T06:41:39Z",
+  "updated_at_utc": "2026-12-24T06:41:46Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -26815,13 +26815,13 @@
     },
     "Quasimondo/Quasimondo-Lean": {
       "full_name": "Quasimondo/Quasimondo-Lean",
-      "head_sha": "32d54a8593e9ef520a80de472790782067871c9d",
+      "head_sha": "f17536130afd7bd6166defd19436fa87bfa64219",
       "bundle": "bundles/Quasimondo__Quasimondo-Lean.tar.gz",
-      "bundle_bytes": 4900,
-      "lean_files": 4,
-      "sha256": "3934b4d5bb3ce4b61b87368683d9ee44a049c0a22c5326ddb81dbdeef285abc3",
+      "bundle_bytes": 10920,
+      "lean_files": 6,
+      "sha256": "5e7beb75d7382fe87e8068f9eccf140e80b134eda899b920ce87f25e6b0d8023",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:34:52Z"
+      "updated_at_utc": "2026-12-24T06:41:30Z"
     },
     "sehoon-prolly/digit-product-chains": {
       "full_name": "sehoon-prolly/digit-product-chains",
@@ -30092,6 +30092,146 @@
       "sha256": "32e5173dcb5f608bf7cd3ba2b1c4e1cacaff7f251f8dc8d8b555d391e1341398",
       "status": "updated",
       "updated_at_utc": "2026-12-24T06:41:29Z"
+    },
+    "hargoniX/mini-redis": {
+      "full_name": "hargoniX/mini-redis",
+      "head_sha": "312192dfaa8038e83edff933eec60d4885824a09",
+      "bundle": "bundles/hargoniX__mini-redis.tar.gz",
+      "bundle_bytes": 14046,
+      "lean_files": 21,
+      "sha256": "35723c2c71fae2dacee90f3a410afed92bbb07c152b7e57d964d99aaeb7ae636",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:30Z"
+    },
+    "kim-em/erdos-unit-distance-comparator": {
+      "full_name": "kim-em/erdos-unit-distance-comparator",
+      "head_sha": "8e77f7c667470da986c4ce8184861648e2cd1e0b",
+      "bundle": "bundles/kim-em__erdos-unit-distance-comparator.tar.gz",
+      "bundle_bytes": 10971,
+      "lean_files": 2,
+      "sha256": "2c551d51ffd5e3542320dbf4475de3f7f960993dca5a9e2ff8c3538bb90a7fd8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:30Z"
+    },
+    "Seasawher/import-all": {
+      "full_name": "Seasawher/import-all",
+      "head_sha": "8d660bd011fcf93c89471ded933ed061e24f22ac",
+      "bundle": "bundles/Seasawher__import-all.tar.gz",
+      "bundle_bytes": 2610,
+      "lean_files": 7,
+      "sha256": "e12acbf1224fb8790adddaf620911f8a5cd783c7095e4047eb0b0fdfda4d9e1d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:30Z"
+    },
+    "Matherunner/formalproofs": {
+      "full_name": "Matherunner/formalproofs",
+      "head_sha": "d8f3ec76b3746674984b0f73024645d28186ed42",
+      "bundle": "bundles/Matherunner__formalproofs.tar.gz",
+      "bundle_bytes": 20649,
+      "lean_files": 4,
+      "sha256": "b8995ec77c1f41ba127280d408f49f7d5be208001ab33c447bf49cfb269434b1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:30Z"
+    },
+    "fpvandoorn/BonnLeanSeminar": {
+      "full_name": "fpvandoorn/BonnLeanSeminar",
+      "head_sha": "04dad1ee150ca38d3008583767742264ef59e7b2",
+      "bundle": "bundles/fpvandoorn__BonnLeanSeminar.tar.gz",
+      "bundle_bytes": 17277,
+      "lean_files": 7,
+      "sha256": "b60d6f78e10e0c664b5f9f0f15a9be9f624e06d3d6f89fd05cbc46b3b3971b81",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:30Z"
+    },
+    "girving/bottcher": {
+      "full_name": "girving/bottcher",
+      "head_sha": "5f9446931564c402164bfaae594153bb426f6f07",
+      "bundle": "bundles/girving__bottcher.tar.gz",
+      "bundle_bytes": 13976,
+      "lean_files": 5,
+      "sha256": "37da8d64c1343ae3125cb4249100331a65de6c3d3fb81bb76e3dd545eae1039d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:30Z"
+    },
+    "SchrodingerZhu/hashbrown4lean": {
+      "full_name": "SchrodingerZhu/hashbrown4lean",
+      "head_sha": "3667007a6ffef1c72b7357b01789ff8c74da3f18",
+      "bundle": "bundles/SchrodingerZhu__hashbrown4lean.tar.gz",
+      "bundle_bytes": 7261,
+      "lean_files": 6,
+      "sha256": "a6f7d3ea7913ca3fb9306b1248b524ecaefbe54a898c414f4a5eda0f715858d6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:30Z"
+    },
+    "hargoniX/crup": {
+      "full_name": "hargoniX/crup",
+      "head_sha": "f693894353ebcc270e43cfc8ed94052dd64bf15c",
+      "bundle": "bundles/hargoniX__crup.tar.gz",
+      "bundle_bytes": 16882,
+      "lean_files": 2,
+      "sha256": "71b17b74b0eda4199821ceaba3d919f9cca53abd381779489e0340a590669770",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:30Z"
+    },
+    "pitmonticone/QuadraticIntegers": {
+      "full_name": "pitmonticone/QuadraticIntegers",
+      "head_sha": "205ad5a8b24860b1332a603e5028aa9bf8ebb495",
+      "bundle": "bundles/pitmonticone__QuadraticIntegers.tar.gz",
+      "bundle_bytes": 18575,
+      "lean_files": 10,
+      "sha256": "4e5b871a8e2c10441648279c59bf43d88628519acc775df10f4b6f743df252a1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:31Z"
+    },
+    "MichaelStollBayreuth/LegendreQF": {
+      "full_name": "MichaelStollBayreuth/LegendreQF",
+      "head_sha": "110bd878f2a93c786761618bb612f7137bb3c1ae",
+      "bundle": "bundles/MichaelStollBayreuth__LegendreQF.tar.gz",
+      "bundle_bytes": 28282,
+      "lean_files": 8,
+      "sha256": "570016f03b4f217978d3acf3080c0aa2450512f8b8f9efe5fdb42d8742e7aeb6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:31Z"
+    },
+    "TristanCacqueray/gen-zmk": {
+      "full_name": "TristanCacqueray/gen-zmk",
+      "head_sha": "5d5c01c9e6110b2193a97aed9b4128c31d0c5cf9",
+      "bundle": "bundles/TristanCacqueray__gen-zmk.tar.gz",
+      "bundle_bytes": 14030,
+      "lean_files": 7,
+      "sha256": "0ab3864bdc9a215afc704cc8db55a370cd107bf48cfa22ba3498db3bb156f4ae",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:31Z"
+    },
+    "samuelborza/IsTranscendentalPi": {
+      "full_name": "samuelborza/IsTranscendentalPi",
+      "head_sha": "40049d2c1f66846a19e7300ab7c7746c369dea12",
+      "bundle": "bundles/samuelborza__IsTranscendentalPi.tar.gz",
+      "bundle_bytes": 28693,
+      "lean_files": 10,
+      "sha256": "097f0e259db7d3a6a705bb44a44457180643d3d488c98c8b96f9d95dc58c1b49",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:31Z"
+    },
+    "Oscario0/LeanBisection": {
+      "full_name": "Oscario0/LeanBisection",
+      "head_sha": "aedbc90f9cb709c9b4da706f1bedf36cb9fada12",
+      "bundle": "bundles/Oscario0__LeanBisection.tar.gz",
+      "bundle_bytes": 16356,
+      "lean_files": 11,
+      "sha256": "56c773f2578493d4ee41f31b174e52f2ee0c4996f106e1f7c728f014a729989e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:31Z"
+    },
+    "arademaker/delphin": {
+      "full_name": "arademaker/delphin",
+      "head_sha": "db8c81c808dadd637b3928e15d543732a96b8d41",
+      "bundle": "bundles/arademaker__delphin.tar.gz",
+      "bundle_bytes": 11601,
+      "lean_files": 11,
+      "sha256": "919abf49ef773fc032738abbcb16f0f701996d61413e548854161d2c7c88e624",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:31Z"
     }
   }
 }
