@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-24T06:42:38Z",
+  "updated_at_utc": "2026-12-24T06:42:43Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -4447,13 +4447,13 @@
     },
     "nakanoasaservice/uuid58": {
       "full_name": "nakanoasaservice/uuid58",
-      "head_sha": "607b4de600b25868ce31ea2ce3f9afce19e8cceb",
+      "head_sha": "610cff2f52fd5a9f60d339a5ad335c9577be7302",
       "bundle": "bundles/nakanoasaservice__uuid58.tar.gz",
-      "bundle_bytes": 69075,
+      "bundle_bytes": 69072,
       "lean_files": 25,
-      "sha256": "448f665c83976ef7ca0521a31e57f92545b47d4b0450e0e80b86968bca5f0141",
+      "sha256": "26cc1c0087c02c82bc99f48820fdbe86266534eacd9dbf2a33658de62960fc5e",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:13Z"
+      "updated_at_utc": "2026-12-24T06:41:52Z"
     },
     "scidonia/leanin": {
       "full_name": "scidonia/leanin",
@@ -13355,13 +13355,13 @@
     },
     "david44hello/paper_premet-strade-2006-grading-problem": {
       "full_name": "david44hello/paper_premet-strade-2006-grading-problem",
-      "head_sha": "22dc4ea18e6c081d338094a94d7978ab574a9288",
+      "head_sha": "707453c8acabdb818fc9a84c9200d3f710ec87d6",
       "bundle": "bundles/david44hello__paper_premet-strade-2006-grading-problem.tar.gz",
-      "bundle_bytes": 269683,
+      "bundle_bytes": 266237,
       "lean_files": 29,
-      "sha256": "b2757449bb646fd7347ef26372162645771e35f4b228840042a10c4e34743e54",
+      "sha256": "626298b9de8f9a8fa3e6e90cc3fb542fa8ee9c40662421968a3030a0c1f5dd2b",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:11Z"
+      "updated_at_utc": "2026-12-24T06:41:51Z"
     },
     "william851119/affine-statistics-sharp-even-counts": {
       "full_name": "william851119/affine-statistics-sharp-even-counts",
@@ -13415,13 +13415,13 @@
     },
     "david44hello/paper_projective-lichnerowicz-obata": {
       "full_name": "david44hello/paper_projective-lichnerowicz-obata",
-      "head_sha": "56f19cb39ec064555eca5752096d9ee4f8cfdd2a",
+      "head_sha": "3573c1bbe701b8b2f9cb1d1e34da237b3bc9a48e",
       "bundle": "bundles/david44hello__paper_projective-lichnerowicz-obata.tar.gz",
-      "bundle_bytes": 106508,
+      "bundle_bytes": 102988,
       "lean_files": 21,
-      "sha256": "0edbe57c3a3d2fccd38413fd5a94ef77a5535fd832085d610c306917bd133cb9",
+      "sha256": "8022ba2b9c56a0815186a77b69e57888dba9b13cdc8b0103cb00c94ff95633b1",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:15Z"
+      "updated_at_utc": "2026-12-24T06:41:53Z"
     },
     "david44hello/paper_moreto-character-zeros": {
       "full_name": "david44hello/paper_moreto-character-zeros",
@@ -19235,13 +19235,13 @@
     },
     "scilean/NumLeanOpenCL": {
       "full_name": "scilean/NumLeanOpenCL",
-      "head_sha": "19e769a257d4ec17231988d1c1daf122f616e458",
+      "head_sha": "83f9ed2a9d12cf5705bd8f4b66a4ddf6638e762e",
       "bundle": "bundles/scilean__NumLeanOpenCL.tar.gz",
-      "bundle_bytes": 454636,
-      "lean_files": 156,
-      "sha256": "e1b5ab721583a8692d36d0f45f1c5cc9aa1a1256fcfd3d27a1bed58382ec1149",
+      "bundle_bytes": 466895,
+      "lean_files": 160,
+      "sha256": "12c9d3cd74bb00d2b41b7bad1610988f84ee49dc14e0e0b0642ed5bb0b52c237",
       "status": "updated",
-      "updated_at_utc": "2026-12-17T12:35:23Z"
+      "updated_at_utc": "2026-12-24T06:41:51Z"
     },
     "scilean/NumLeanAD": {
       "full_name": "scilean/NumLeanAD",
@@ -21585,13 +21585,13 @@
     },
     "twinheterodox/factorial-series": {
       "full_name": "twinheterodox/factorial-series",
-      "head_sha": "c21c7906ed4224303a62cae6cf8ded93a7d12f82",
+      "head_sha": "df0ee02231f4fd9159da2134273a230441d14c64",
       "bundle": "bundles/twinheterodox__factorial-series.tar.gz",
-      "bundle_bytes": 60871,
+      "bundle_bytes": 60864,
       "lean_files": 74,
-      "sha256": "bc3a58353cd3c5c30137db5376ae47c743e6581631dab2b800a30659dbb49bdc",
+      "sha256": "47bf9cf7af9a4be26ab14ad75a6b23e97bbef86a701a4040171bd81316dc9666",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:12Z"
+      "updated_at_utc": "2026-12-24T06:41:52Z"
     },
     "max-otc/crx-erdos-212": {
       "full_name": "max-otc/crx-erdos-212",
@@ -23855,13 +23855,13 @@
     },
     "GurdjieffTrader/lean-aportes": {
       "full_name": "GurdjieffTrader/lean-aportes",
-      "head_sha": "d6a4a6e39dbf21728bc818a215ea44f45b0b5c74",
+      "head_sha": "7db66706dda9dbae52965744fae739989dd97970",
       "bundle": "bundles/GurdjieffTrader__lean-aportes.tar.gz",
-      "bundle_bytes": 587098,
-      "lean_files": 150,
-      "sha256": "79fc4ec3954fe67d01b7ced52537a130ec9f9eba9c40e3903c7831cb0e5a095b",
+      "bundle_bytes": 699219,
+      "lean_files": 192,
+      "sha256": "c44eac9aea6b3839463df90f5422876a7b7467a009e4b3c56e7a01fc4c2882e6",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:12Z"
+      "updated_at_utc": "2026-12-24T06:41:53Z"
     },
     "bocowgill/uniform-nash-spline-certificates": {
       "full_name": "bocowgill/uniform-nash-spline-certificates",
@@ -25195,13 +25195,13 @@
     },
     "david44hello/paper_3d-critical-ising-glauber-mixing": {
       "full_name": "david44hello/paper_3d-critical-ising-glauber-mixing",
-      "head_sha": "6a6341ab1c61d00bd08652c3c7ce872549935e52",
+      "head_sha": "7149c2875f54520c1f956ad7999006d0bab5af65",
       "bundle": "bundles/david44hello__paper_3d-critical-ising-glauber-mixing.tar.gz",
-      "bundle_bytes": 54210,
-      "lean_files": 27,
-      "sha256": "97e906aea3902b9d6b7b77e295102dd52f234a2903d4f58085bb7de32c653bdd",
+      "bundle_bytes": 276758,
+      "lean_files": 89,
+      "sha256": "20edc69018f237f29012a60c314465647497b718b9b5c5cdb2d6b2f1c135f8ff",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:10Z"
+      "updated_at_utc": "2026-12-24T06:41:52Z"
     },
     "lukasliehr/Riesz-Bases": {
       "full_name": "lukasliehr/Riesz-Bases",
@@ -27625,13 +27625,13 @@
     },
     "Sinity/consecutive-squares": {
       "full_name": "Sinity/consecutive-squares",
-      "head_sha": "fa9135fd532b981c44b616585bccd47d3a8c9891",
+      "head_sha": "572e1a5866f795a6fadd927f9c0afd4e32866322",
       "bundle": "bundles/Sinity__consecutive-squares.tar.gz",
-      "bundle_bytes": 132214,
+      "bundle_bytes": 132326,
       "lean_files": 4,
-      "sha256": "b885ac033f268465f224bd8b45bfdf51049b9ed592e5d93fe20d154b2dd9fce7",
+      "sha256": "9a68ad0f400dc3ecbaf0dc6e495a0ce03f79b5c1bf382981c3e1f8ad93d9029a",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:10Z"
+      "updated_at_utc": "2026-12-24T06:41:51Z"
     },
     "vltanh/lean4-myers-diff": {
       "full_name": "vltanh/lean4-myers-diff",
@@ -29285,13 +29285,13 @@
     },
     "david44hello/paper_nonequilibrium-mermin-wagner-dissipation-floor": {
       "full_name": "david44hello/paper_nonequilibrium-mermin-wagner-dissipation-floor",
-      "head_sha": "be91000503bbaf69475c2791dfe7e2db9c9e7808",
+      "head_sha": "5f9995f8e93a03793b1dcaab581d037fc6bfe305",
       "bundle": "bundles/david44hello__paper_nonequilibrium-mermin-wagner-dissipation-floor.tar.gz",
-      "bundle_bytes": 220326,
+      "bundle_bytes": 216767,
       "lean_files": 51,
-      "sha256": "86e4927625424e24fa0ee8555766b7308933007d9329cf1383dd820d988bdcca",
+      "sha256": "74b6f8c1925e10b220e5e123f29f5d8e18ca1ef422a768f2e3d718479e8ed011",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:14Z"
+      "updated_at_utc": "2026-12-24T06:41:53Z"
     },
     "lioristhmus/protective-withdrawal": {
       "full_name": "lioristhmus/protective-withdrawal",
@@ -31352,6 +31352,66 @@
       "sha256": "4682d11f90c6cc41a31aa96d1fc2b75899146d8858f7e2228a1b9068fc3799d9",
       "status": "updated",
       "updated_at_utc": "2026-12-24T06:41:50Z"
+    },
+    "cavargar/SHSLib": {
+      "full_name": "cavargar/SHSLib",
+      "head_sha": "1963e0a033aedfd9dfad1bc135d0cc504d45ae21",
+      "bundle": "bundles/cavargar__SHSLib.tar.gz",
+      "bundle_bytes": 1166217,
+      "lean_files": 405,
+      "sha256": "dab084155b41aaf8e03afc889a8740bd4bf78a5149ee88c54a9dcd669d7a8cf5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:51Z"
+    },
+    "Corrram/copula": {
+      "full_name": "Corrram/copula",
+      "head_sha": "fe53ea2f3e6af41da8541e7d0aa2edc38ed0dcc8",
+      "bundle": "bundles/Corrram__copula.tar.gz",
+      "bundle_bytes": 892079,
+      "lean_files": 669,
+      "sha256": "e70356db5c1a6d75c36ea83c16cdae6432eae14631898c5971c844a4af5e6684",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:51Z"
+    },
+    "AmosNico/validator": {
+      "full_name": "AmosNico/validator",
+      "head_sha": "0221a68ff3e9f4fffd6332d76017eed376ad77f4",
+      "bundle": "bundles/AmosNico__validator.tar.gz",
+      "bundle_bytes": 62778,
+      "lean_files": 21,
+      "sha256": "f16e7ad8ff66fd2d767d71ea85ba358b93bfb2d3a63bde697ae0a10781f907f2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:51Z"
+    },
+    "UAI-VUT-Brno/Runtime-analysis-of-evolutionary-computation-algorithms": {
+      "full_name": "UAI-VUT-Brno/Runtime-analysis-of-evolutionary-computation-algorithms",
+      "head_sha": "5f13dde21065d1161b4ff0dd6588d11f30556ed1",
+      "bundle": "bundles/UAI-VUT-Brno__Runtime-analysis-of-evolutionary-computation-algorithms.tar.gz",
+      "bundle_bytes": 1062953,
+      "lean_files": 610,
+      "sha256": "f365105cbc7ab2dd038e1748155b2b60dbce819825bcf86ee676b6e35a6abf37",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:52Z"
+    },
+    "todbeibrot/Lean-Oscar": {
+      "full_name": "todbeibrot/Lean-Oscar",
+      "head_sha": "ed34a2063adb78c877a4526c778ceab0305c0b1c",
+      "bundle": "bundles/todbeibrot__Lean-Oscar.tar.gz",
+      "bundle_bytes": 34500,
+      "lean_files": 15,
+      "sha256": "f845fecd3d95417aa0128a6dc207e8180ee6a893aa9fa74e4b9522e1728691e8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:52Z"
+    },
+    "scidonia/lexpat": {
+      "full_name": "scidonia/lexpat",
+      "head_sha": "eea94caf270958a873bfa05599d71f2a2b3c9cfa",
+      "bundle": "bundles/scidonia__lexpat.tar.gz",
+      "bundle_bytes": 84348,
+      "lean_files": 18,
+      "sha256": "67f23eb503e56c3d8a3eebc1150d97df867d5ca0e59a2d0f81dca335e3188849",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:53Z"
     }
   }
 }
