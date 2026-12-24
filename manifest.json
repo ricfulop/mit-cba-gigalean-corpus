@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-24T18:34:28Z",
+  "updated_at_utc": "2026-12-24T18:34:33Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -32282,6 +32282,156 @@
       "sha256": "d2244101775e8bf40fdc25ecfb334d46f42cdade576ca4d93f6a5b9ad578f14d",
       "status": "updated",
       "updated_at_utc": "2026-12-24T18:34:28Z"
+    },
+    "jessealama/lint-llm-proofs": {
+      "full_name": "jessealama/lint-llm-proofs",
+      "head_sha": "d1d57fbca40375c670790ff472ea34caad60586e",
+      "bundle": "bundles/jessealama__lint-llm-proofs.tar.gz",
+      "bundle_bytes": 11014,
+      "lean_files": 13,
+      "sha256": "7f834cdfe2ff884bb1e218864b593caf234379ef77494390f6e4f8c3b5c5b07d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:29Z"
+    },
+    "fstyou/friedman-cubes-c24": {
+      "full_name": "fstyou/friedman-cubes-c24",
+      "head_sha": "d0b3c90cd798fdb19684c26abcccbb1bf17d9bc7",
+      "bundle": "bundles/fstyou__friedman-cubes-c24.tar.gz",
+      "bundle_bytes": 23878,
+      "lean_files": 15,
+      "sha256": "c1e452130c95e8caecce4bed9d4fd2ca4f3b8602750863e0cadb78d22cda64a5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:29Z"
+    },
+    "joangorting/ainders-lego-fourfold-lean4": {
+      "full_name": "joangorting/ainders-lego-fourfold-lean4",
+      "head_sha": "81565e27778ad0f4acbd71aae881aefd47aa5fdb",
+      "bundle": "bundles/joangorting__ainders-lego-fourfold-lean4.tar.gz",
+      "bundle_bytes": 27586,
+      "lean_files": 6,
+      "sha256": "2e2cc2aa77f5fd16f9503a4e6294da472b97c6c7e0fbe8671484df55a9c180c3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:29Z"
+    },
+    "zblore/fc-jacobian-poisson": {
+      "full_name": "zblore/fc-jacobian-poisson",
+      "head_sha": "e395ab52d16b1c26b354daecf0c62b361f01c7a8",
+      "bundle": "bundles/zblore__fc-jacobian-poisson.tar.gz",
+      "bundle_bytes": 14626,
+      "lean_files": 8,
+      "sha256": "6e1d402c6e6126d7dfaa40602098fe924ab4b90d8f42e9b09ce44edc9563b38e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:29Z"
+    },
+    "Theodore-Liu/erdos-603-lean": {
+      "full_name": "Theodore-Liu/erdos-603-lean",
+      "head_sha": "5c1d77275762d567ca558a096746e263df3616cf",
+      "bundle": "bundles/Theodore-Liu__erdos-603-lean.tar.gz",
+      "bundle_bytes": 14588,
+      "lean_files": 4,
+      "sha256": "be9e7944d5509d6edb81864e249e803bbb2b369484a26970632fe1367d2533f7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:29Z"
+    },
+    "pitmonticone/Hochster": {
+      "full_name": "pitmonticone/Hochster",
+      "head_sha": "ae7cf4e3618c582b2e1a35e17ec512c4e86a1789",
+      "bundle": "bundles/pitmonticone__Hochster.tar.gz",
+      "bundle_bytes": 8092,
+      "lean_files": 2,
+      "sha256": "d7822e8b42c9a203a84182f5f336569e78a98171eae4c2475bacc234a18b6efe",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:29Z"
+    },
+    "truth-mines/weak-complexity-rank-real-rank": {
+      "full_name": "truth-mines/weak-complexity-rank-real-rank",
+      "head_sha": "eb921bac849b2a7189b0435804e0ed43f7bd8454",
+      "bundle": "bundles/truth-mines__weak-complexity-rank-real-rank.tar.gz",
+      "bundle_bytes": 29784,
+      "lean_files": 8,
+      "sha256": "5de24f0830e7fb99acbf776d7fd71b347d134892e70d73bba868342aa1a29000",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:29Z"
+    },
+    "shunghsiyu/toy-verifier": {
+      "full_name": "shunghsiyu/toy-verifier",
+      "head_sha": "5fcb5e4f98b5b2b21150df9034aa9fa528c0623d",
+      "bundle": "bundles/shunghsiyu__toy-verifier.tar.gz",
+      "bundle_bytes": 8625,
+      "lean_files": 9,
+      "sha256": "5176e6390652794138229a566e699777a083d9b3030bc4439c9c0db86bada4f7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:29Z"
+    },
+    "hanwenzhu/hammer-demo-irrational-two": {
+      "full_name": "hanwenzhu/hammer-demo-irrational-two",
+      "head_sha": "723c79c604c2030c7403422c1378950696cd3680",
+      "bundle": "bundles/hanwenzhu__hammer-demo-irrational-two.tar.gz",
+      "bundle_bytes": 5940,
+      "lean_files": 4,
+      "sha256": "a0b2df7a514bf76e006acfc69fb561b5d8405bbb626890c57cbc219f41b45c8a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:29Z"
+    },
+    "Julian/generatingfunctionology.lean": {
+      "full_name": "Julian/generatingfunctionology.lean",
+      "head_sha": "6d1998e1de117018ba9ad475c801e55b4751272b",
+      "bundle": "bundles/Julian__generatingfunctionology.lean.tar.gz",
+      "bundle_bytes": 4092,
+      "lean_files": 2,
+      "sha256": "53e15c98376bfcac6060d35c38f4525c6d45252abb4e0e990bde9eaa47d0a2a4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:29Z"
+    },
+    "truth-mines/mazur-rotation-finite-rank-isometry": {
+      "full_name": "truth-mines/mazur-rotation-finite-rank-isometry",
+      "head_sha": "568d448e7cabf4b34403271e9b5c74c67b2a6558",
+      "bundle": "bundles/truth-mines__mazur-rotation-finite-rank-isometry.tar.gz",
+      "bundle_bytes": 34043,
+      "lean_files": 8,
+      "sha256": "7e90b60741baba858dd2cc5f460e9a3bbd2cc4b9dab492b4817e0050218836e5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:29Z"
+    },
+    "zblore/kochen-specker-lean": {
+      "full_name": "zblore/kochen-specker-lean",
+      "head_sha": "a9f552a11188809b15ba14ef2db5a2a8ecd3c83b",
+      "bundle": "bundles/zblore__kochen-specker-lean.tar.gz",
+      "bundle_bytes": 23993,
+      "lean_files": 10,
+      "sha256": "eba36197438eec25a5d5449e78c8000d77263121af5000fd0449752c64da5cc5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:29Z"
+    },
+    "JD-Jones-ASES/ns-lean": {
+      "full_name": "JD-Jones-ASES/ns-lean",
+      "head_sha": "035e9b0c147630e35631e4401433660f695d1fba",
+      "bundle": "bundles/JD-Jones-ASES__ns-lean.tar.gz",
+      "bundle_bytes": 22191,
+      "lean_files": 14,
+      "sha256": "0485dc2d1edb0c6503d0b01dad5f1997ba4699c24194b495c6e446aaa86c3234",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:30Z"
+    },
+    "TWildberger/green-44-sieve-and-weighing-matrices": {
+      "full_name": "TWildberger/green-44-sieve-and-weighing-matrices",
+      "head_sha": "aa403649c379e65af5dc66740c758d6e001a289a",
+      "bundle": "bundles/TWildberger__green-44-sieve-and-weighing-matrices.tar.gz",
+      "bundle_bytes": 19795,
+      "lean_files": 4,
+      "sha256": "4a7072e8312f0b4acbf2e409616eec9ffd281c9d4f66f033f03418205efe1e86",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:30Z"
+    },
+    "jamesj64/lean-modal-logic": {
+      "full_name": "jamesj64/lean-modal-logic",
+      "head_sha": "90da3f6edbcb29e071f5149fe01258264eeaf2df",
+      "bundle": "bundles/jamesj64__lean-modal-logic.tar.gz",
+      "bundle_bytes": 13227,
+      "lean_files": 13,
+      "sha256": "25b18d731fe5f795ace644857e6ca15f490b6ecb86f041301801d35a3d3353f4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:30Z"
     }
   }
 }
