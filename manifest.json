@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-24T18:35:22Z",
+  "updated_at_utc": "2026-12-24T18:35:27Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -19975,13 +19975,13 @@
     },
     "mathdiscoveries/degree2-rademacher-chaos-kurtosis-bound": {
       "full_name": "mathdiscoveries/degree2-rademacher-chaos-kurtosis-bound",
-      "head_sha": "ca55814d2ad896b4954149572922dc92e3f185d2",
+      "head_sha": "5bcea875f93f4c5dcc1275f94420144e6499c521",
       "bundle": "bundles/mathdiscoveries__degree2-rademacher-chaos-kurtosis-bound.tar.gz",
-      "bundle_bytes": 30152,
+      "bundle_bytes": 30163,
       "lean_files": 11,
-      "sha256": "e902c1240b636977084c9a30903c0f9ca6092585dd7cdafcea4a367024cffece",
+      "sha256": "9ac206a3e25d2b5fc1b96a4486fe9774359bee09874195b94704556f5c07cf4c",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:09Z"
+      "updated_at_utc": "2026-12-24T18:34:44Z"
     },
     "truth-mines/bermond-thomassen-disjoint-cycles": {
       "full_name": "truth-mines/bermond-thomassen-disjoint-cycles",
@@ -22645,13 +22645,13 @@
     },
     "MBimrose/formal-results": {
       "full_name": "MBimrose/formal-results",
-      "head_sha": "91e06aac3cf8a9a2e32c3172513b205650099298",
+      "head_sha": "3af3463112d46c7166c8c35e0ea863322b33b811",
       "bundle": "bundles/MBimrose__formal-results.tar.gz",
-      "bundle_bytes": 66845,
-      "lean_files": 4,
-      "sha256": "1519c9d8f71ad133c5fc26fa5bde935d6212b1f860ff75d84c4dd19750d57767",
+      "bundle_bytes": 179903,
+      "lean_files": 7,
+      "sha256": "b48c8c7e151a29b22d08c4ed2cce342b64a55af81304b2d232b62c7998d6404d",
       "status": "updated",
-      "updated_at_utc": "2026-12-20T06:38:19Z"
+      "updated_at_utc": "2026-12-24T18:34:43Z"
     },
     "RaduVintan/online-hypergraph-matching": {
       "full_name": "RaduVintan/online-hypergraph-matching",
@@ -24715,13 +24715,13 @@
     },
     "atodorov284/carlitz-ax-schanuel": {
       "full_name": "atodorov284/carlitz-ax-schanuel",
-      "head_sha": "b9de4139615750473af54715d45ad7c784d91663",
+      "head_sha": "0f17e94605310b1733a16048896d2922c20aabbb",
       "bundle": "bundles/atodorov284__carlitz-ax-schanuel.tar.gz",
-      "bundle_bytes": 724008,
+      "bundle_bytes": 724021,
       "lean_files": 164,
-      "sha256": "a3fbbc03348728e32bd34a69c4ed31368f041cfb61c3a48f791b5b805c3ddcac",
+      "sha256": "f43a82434e38c4fe7158fbb1a4682f01c75c11d7ea44258c9fee978fc7a554d4",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:08Z"
+      "updated_at_utc": "2026-12-24T18:34:44Z"
     },
     "dsm054/graphs_even_hole_free_bisimplicial": {
       "full_name": "dsm054/graphs_even_hole_free_bisimplicial",
@@ -25535,13 +25535,13 @@
     },
     "pragyaangaur/computational-biology": {
       "full_name": "pragyaangaur/computational-biology",
-      "head_sha": "fc2f21197b8b7fa7bea088ed0c6103cac94fafdd",
+      "head_sha": "9845390dd9a5317bffa34068075fd49ed86c8f7e",
       "bundle": "bundles/pragyaangaur__computational-biology.tar.gz",
-      "bundle_bytes": 164709,
+      "bundle_bytes": 176099,
       "lean_files": 76,
-      "sha256": "098ad153930d7719c1e276790909284325e019312d44d89d41b774e91598c9b8",
+      "sha256": "757687255e2c5313f531242b61a0997405b4481d3588b42ac2ac6d22921e154b",
       "status": "updated",
-      "updated_at_utc": "2026-12-21T06:46:58Z"
+      "updated_at_utc": "2026-12-24T18:34:44Z"
     },
     "DavetheSlayer/3d-ising-formalization-evidence": {
       "full_name": "DavetheSlayer/3d-ising-formalization-evidence",
@@ -28975,13 +28975,13 @@
     },
     "VictorLiwentao/fpp-limit-shapes": {
       "full_name": "VictorLiwentao/fpp-limit-shapes",
-      "head_sha": "7d0aec23c5ac20d7b8aaa4b8565d68dd92866f22",
+      "head_sha": "5bdb55ef6885ffe1dc682b9f455ca5800549bd30",
       "bundle": "bundles/VictorLiwentao__fpp-limit-shapes.tar.gz",
-      "bundle_bytes": 373885,
+      "bundle_bytes": 374036,
       "lean_files": 207,
-      "sha256": "3b63077148498c7ba3c65d62c8ea0ee25c1732f6386a6aef1a0016f72de798b8",
+      "sha256": "5d79684d3c2767e19abed9c33529351ca3135e512312a0bffd8c9ab4cc4a89f7",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:06Z"
+      "updated_at_utc": "2026-12-24T18:34:43Z"
     },
     "linh-math-proofs/huang-jafari-semigroup-algebras": {
       "full_name": "linh-math-proofs/huang-jafari-semigroup-algebras",
@@ -33552,6 +33552,106 @@
       "sha256": "564403552f6a1fb22fdc06909d5a2c568cef92b6dc61bdbe0d95b02763574789",
       "status": "updated",
       "updated_at_utc": "2026-12-24T18:34:42Z"
+    },
+    "plasma-ai/erdos-173": {
+      "full_name": "plasma-ai/erdos-173",
+      "head_sha": "aecd9f4346a62acacbef0f430cadd86055866207",
+      "bundle": "bundles/plasma-ai__erdos-173.tar.gz",
+      "bundle_bytes": 300348,
+      "lean_files": 72,
+      "sha256": "3a3f573b9568984503f9aa0df9ec67f2f2d9881df6a31627a9dfa081a85b4626",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:42Z"
+    },
+    "siddhartha-gadgil/LeanAideTools": {
+      "full_name": "siddhartha-gadgil/LeanAideTools",
+      "head_sha": "54587fe04c1af357a7a495c58c980734f2e168eb",
+      "bundle": "bundles/siddhartha-gadgil__LeanAideTools.tar.gz",
+      "bundle_bytes": 18968,
+      "lean_files": 12,
+      "sha256": "e90a66e29f3d29be4a2e60dd5bb633a256c7806318a0f6fd1b6c7f1167a348b4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:43Z"
+    },
+    "igor-kortchemski/additive-coalescent-coupling": {
+      "full_name": "igor-kortchemski/additive-coalescent-coupling",
+      "head_sha": "bdbc09de4834af6f2c4c14d8efccb439343195e7",
+      "bundle": "bundles/igor-kortchemski__additive-coalescent-coupling.tar.gz",
+      "bundle_bytes": 1009863,
+      "lean_files": 145,
+      "sha256": "d03ed52e697346d75b9678120f81c6d67685f57ab1851b5e6b27e4afcb8416fc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:43Z"
+    },
+    "ValentinStrach/prime-sum-sequences": {
+      "full_name": "ValentinStrach/prime-sum-sequences",
+      "head_sha": "2a878aee662ae4dc48cc42ab0fccaadea489c8d1",
+      "bundle": "bundles/ValentinStrach__prime-sum-sequences.tar.gz",
+      "bundle_bytes": 107690,
+      "lean_files": 6,
+      "sha256": "cf55e9d4e2f07dc28ca34991429920f8f6b94992f5cd9dcb35814264970afe7e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:43Z"
+    },
+    "efratshahaf-oss/no-self-authorizing-norms": {
+      "full_name": "efratshahaf-oss/no-self-authorizing-norms",
+      "head_sha": "1d2a3862de4ce9f93a7ea8cd612985564addad20",
+      "bundle": "bundles/efratshahaf-oss__no-self-authorizing-norms.tar.gz",
+      "bundle_bytes": 43442,
+      "lean_files": 5,
+      "sha256": "0e3271e4608ad1ed52d1f34aa58ba0f25d5c62ed40918e28ef02a01873121a0b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:43Z"
+    },
+    "Sinity/local-lemma-one-half": {
+      "full_name": "Sinity/local-lemma-one-half",
+      "head_sha": "3f3074e943fb809d516eae826fe22773d8f10b79",
+      "bundle": "bundles/Sinity__local-lemma-one-half.tar.gz",
+      "bundle_bytes": 33688,
+      "lean_files": 14,
+      "sha256": "ec90b0d236487c725f1246b2b152ea7ade24b429652e6ecd698743a42a9b0cf8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:43Z"
+    },
+    "JD-Jones-ASES/l2-lean": {
+      "full_name": "JD-Jones-ASES/l2-lean",
+      "head_sha": "2a40f91cc98e46a4ba95d9550fe3230dfeba8eed",
+      "bundle": "bundles/JD-Jones-ASES__l2-lean.tar.gz",
+      "bundle_bytes": 62979,
+      "lean_files": 28,
+      "sha256": "c5e2cfcfa7941ba1d86a33ffc9bd4795f483cd19ef4bb976475ef7e991ffd5e4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:43Z"
+    },
+    "mk1over137-source/atemporal-math-proofs": {
+      "full_name": "mk1over137-source/atemporal-math-proofs",
+      "head_sha": "042ee6fa328f2626f7bd77d4a61ac848b8c7857f",
+      "bundle": "bundles/mk1over137-source__atemporal-math-proofs.tar.gz",
+      "bundle_bytes": 1698194,
+      "lean_files": 769,
+      "sha256": "f541ab742109609488f356d20ffd38193f41ec5adb3211a722aaf0cf0e31ab8a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:44Z"
+    },
+    "jameskurz-filecoin/math": {
+      "full_name": "jameskurz-filecoin/math",
+      "head_sha": "c5d2221dd55b6b7481c58ab10b0f78128a87801b",
+      "bundle": "bundles/jameskurz-filecoin__math.tar.gz",
+      "bundle_bytes": 469818,
+      "lean_files": 142,
+      "sha256": "d503325e23934d8153cf199b6ef721e62038bdaee934f0f8587f0d28d6192931",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:44Z"
+    },
+    "NethermindEth/Foxglove": {
+      "full_name": "NethermindEth/Foxglove",
+      "head_sha": "0264090632fa3efe5416148a6452060c0d20c345",
+      "bundle": "bundles/NethermindEth__Foxglove.tar.gz",
+      "bundle_bytes": 163719,
+      "lean_files": 31,
+      "sha256": "34d014d5a1a4f2d6edc4f07e64a540b7fa972cd41cf5e123a8bd5c126ff05852",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:44Z"
     }
   }
 }
