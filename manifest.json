@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-24T18:35:27Z",
+  "updated_at_utc": "2026-12-24T18:35:31Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -291,13 +291,13 @@
     },
     "google-deepmind/formal-papers-2008": {
       "full_name": "google-deepmind/formal-papers-2008",
-      "head_sha": "4de6cb4f9628f3ef173903bd3382372c77385549",
+      "head_sha": "fccc872ec03febdc118c79bbf900afb300682070",
       "bundle": "bundles/google-deepmind__formal-papers-2008.tar.gz",
-      "bundle_bytes": 3060608,
-      "lean_files": 314,
-      "sha256": "1ea125be06b572d47daf025b72dde0deb8a36568fab61faec261dd5b27950a57",
+      "bundle_bytes": 3124153,
+      "lean_files": 323,
+      "sha256": "b8af7855f09ea8d57003dc44174e10417b40e43b690d8542e444236ac4a4dfcf",
       "status": "updated",
-      "updated_at_utc": "2026-12-12T06:46:01Z"
+      "updated_at_utc": "2026-12-24T18:34:45Z"
     },
     "InternLM/InternLM-Math": {
       "full_name": "InternLM/InternLM-Math",
@@ -18645,13 +18645,13 @@
     },
     "msakai/cpl": {
       "full_name": "msakai/cpl",
-      "head_sha": "fe06d73efe4010d75a0b80a7185a7ee399e41eb0",
+      "head_sha": "b6c13295cdd07eb9d396e84586c6ffdc52627ddc",
       "bundle": "bundles/msakai__cpl.tar.gz",
-      "bundle_bytes": 228648,
+      "bundle_bytes": 228803,
       "lean_files": 92,
-      "sha256": "f60f5938f4b63b0a31a7d8e1a945e5941ff035f8d3ece173b796e6fc363933d1",
+      "sha256": "a6106573ff57733de47d4ffbe7c63fce27595d726a8a3ee71bfc65030f19850b",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:11Z"
+      "updated_at_utc": "2026-12-24T18:34:47Z"
     },
     "PianothShaveck/MetabelianBurnsideOrders": {
       "full_name": "PianothShaveck/MetabelianBurnsideOrders",
@@ -29205,13 +29205,13 @@
     },
     "Sinity/square-free-large-lists": {
       "full_name": "Sinity/square-free-large-lists",
-      "head_sha": "44e2f4ec27770ef881b02af668d405dad3edffc3",
+      "head_sha": "36ffdc37e79c4f74a35dd040e3361e2f528847f4",
       "bundle": "bundles/Sinity__square-free-large-lists.tar.gz",
-      "bundle_bytes": 395349,
+      "bundle_bytes": 395446,
       "lean_files": 129,
-      "sha256": "3941ca727c301a26809e7ac86cae9644b2d2c2877ef6c132a8bf869278002934",
+      "sha256": "8bbc06c012659ce2c34c08f22e5ff5dc608e2b91e4913c96eeef46dabe49107e",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:10Z"
+      "updated_at_utc": "2026-12-24T18:34:46Z"
     },
     "haoruilee/jsp-000814-lean": {
       "full_name": "haoruilee/jsp-000814-lean",
@@ -33652,6 +33652,126 @@
       "sha256": "34d014d5a1a4f2d6edc4f07e64a540b7fa972cd41cf5e123a8bd5c126ff05852",
       "status": "updated",
       "updated_at_utc": "2026-12-24T18:34:44Z"
+    },
+    "igor-kortchemski/mesoscopic-sparse-random-maps": {
+      "full_name": "igor-kortchemski/mesoscopic-sparse-random-maps",
+      "head_sha": "84bb80e3063ccb65d4fa5643f39d494aa3d2e0f2",
+      "bundle": "bundles/igor-kortchemski__mesoscopic-sparse-random-maps.tar.gz",
+      "bundle_bytes": 1577670,
+      "lean_files": 282,
+      "sha256": "c62bbba0f6402de998545e3995f96d8b60194a90c53c9839fb52ebc06752b687",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:45Z"
+    },
+    "selanavot/omega_le_nine_quarters_all_rings": {
+      "full_name": "selanavot/omega_le_nine_quarters_all_rings",
+      "head_sha": "00976b9efed79b4c01ea42565b0832f491ccae75",
+      "bundle": "bundles/selanavot__omega_le_nine_quarters_all_rings.tar.gz",
+      "bundle_bytes": 250076,
+      "lean_files": 161,
+      "sha256": "eb19fb5b3996c6a91bc8675262b9821b573a17516d2fe36c1633fafc04ab620d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:45Z"
+    },
+    "jcobosmeta/lean-matveev-theorem": {
+      "full_name": "jcobosmeta/lean-matveev-theorem",
+      "head_sha": "f3956c0651400d26540ef6f2cdf6476ffa2ef850",
+      "bundle": "bundles/jcobosmeta__lean-matveev-theorem.tar.gz",
+      "bundle_bytes": 647668,
+      "lean_files": 217,
+      "sha256": "a7de4c8e44fa89df2238526e331ef948dbc60b8ef663e9e327b821cde36132b4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:45Z"
+    },
+    "h-lu/drr-degenerate-graphic-periods": {
+      "full_name": "h-lu/drr-degenerate-graphic-periods",
+      "head_sha": "0d2911f17a9fe5717796612254e0a4360c8dde28",
+      "bundle": "bundles/h-lu__drr-degenerate-graphic-periods.tar.gz",
+      "bundle_bytes": 219494,
+      "lean_files": 95,
+      "sha256": "d3837f40732a21a825e9af6b8f40ac2144d90261c1b7b383f6b48603d6861529",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:45Z"
+    },
+    "karirogg/strong-roberson-conjecture-for-split-off-minors": {
+      "full_name": "karirogg/strong-roberson-conjecture-for-split-off-minors",
+      "head_sha": "f93926d1c29164f03713bfee580bca8898d14014",
+      "bundle": "bundles/karirogg__strong-roberson-conjecture-for-split-off-minors.tar.gz",
+      "bundle_bytes": 61753,
+      "lean_files": 32,
+      "sha256": "873e30e1c707cda9d3b7173fe754ee89e0d2a3a2a12ca2f29f637268752b5749",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:45Z"
+    },
+    "ixixi/mills-analytic-rigidity": {
+      "full_name": "ixixi/mills-analytic-rigidity",
+      "head_sha": "9b6270e9a9e5e735c9a9412dcc568919135c2e03",
+      "bundle": "bundles/ixixi__mills-analytic-rigidity.tar.gz",
+      "bundle_bytes": 70684,
+      "lean_files": 35,
+      "sha256": "44eb4ea6548ad812b25d8c4da2918dee469827e3bb1687cb0414cbe67acec94f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:46Z"
+    },
+    "aliromman/math": {
+      "full_name": "aliromman/math",
+      "head_sha": "a287b97f4b89a8bcf8eba0d9c5994b817793a453",
+      "bundle": "bundles/aliromman__math.tar.gz",
+      "bundle_bytes": 932410,
+      "lean_files": 722,
+      "sha256": "00eb181fa9d76838b0f94760795a7b992affb5807e05c269c2ddacb554465428",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:46Z"
+    },
+    "TataSatyaPratheek/mathematical-physics-lean": {
+      "full_name": "TataSatyaPratheek/mathematical-physics-lean",
+      "head_sha": "f897b7f42c6ce9681692c9e7f9160e91bfd9028a",
+      "bundle": "bundles/TataSatyaPratheek__mathematical-physics-lean.tar.gz",
+      "bundle_bytes": 251763,
+      "lean_files": 66,
+      "sha256": "0dc739de9da636a6a7ce199ec567d966fc5fecbf9ea5b540710761b6ea474dd8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:46Z"
+    },
+    "pb64-lean/protovalidate-lean": {
+      "full_name": "pb64-lean/protovalidate-lean",
+      "head_sha": "01e811b98cfe5ee67d278f5077014089e502536d",
+      "bundle": "bundles/pb64-lean__protovalidate-lean.tar.gz",
+      "bundle_bytes": 426628,
+      "lean_files": 125,
+      "sha256": "0baf50b22effa8b8e1425030cdd6b6f769554e2e7395d4cf2c67bc0c637d833a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:46Z"
+    },
+    "themathqueen/monlib4": {
+      "full_name": "themathqueen/monlib4",
+      "head_sha": "e419fa0ccd7571cae77486fdef5a395de989df22",
+      "bundle": "bundles/themathqueen__monlib4.tar.gz",
+      "bundle_bytes": 289416,
+      "lean_files": 89,
+      "sha256": "74a95d220250019ba9b42d6adf1faaa84016387a699dda85fb06a1e2945686e3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:46Z"
+    },
+    "ogmutlu/cpslib": {
+      "full_name": "ogmutlu/cpslib",
+      "head_sha": "9bb7477bbe0076cecab8cf21363ba81302aa8f4a",
+      "bundle": "bundles/ogmutlu__cpslib.tar.gz",
+      "bundle_bytes": 551312,
+      "lean_files": 134,
+      "sha256": "49bb1d44081662efcb96dee66d871da34055e9d7ad882af5aafd1cee5c1888d2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:46Z"
+    },
+    "Sinity/connected-squares": {
+      "full_name": "Sinity/connected-squares",
+      "head_sha": "135e8397d7de834143cf3a67990c0324cc11b102",
+      "bundle": "bundles/Sinity__connected-squares.tar.gz",
+      "bundle_bytes": 222175,
+      "lean_files": 25,
+      "sha256": "fbe81ea114d3019f89f228df0207a53a07bd59d6e6e4524e26dcdc394aa4c5f1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:47Z"
     }
   }
 }
