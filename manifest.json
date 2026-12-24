@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-24T18:35:08Z",
+  "updated_at_utc": "2026-12-24T18:35:13Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -33172,6 +33172,156 @@
       "sha256": "e6b0743875ed85492ce6abb8c9f4c9d0a528ef8c9090709d5d4494e8097e4f35",
       "status": "updated",
       "updated_at_utc": "2026-12-24T18:34:37Z"
+    },
+    "JJYYY-JJY/lean-normal-forms": {
+      "full_name": "JJYYY-JJY/lean-normal-forms",
+      "head_sha": "3f80f9524d88a124a49330eb36a2acb5ed41e179",
+      "bundle": "bundles/JJYYY-JJY__lean-normal-forms.tar.gz",
+      "bundle_bytes": 263851,
+      "lean_files": 95,
+      "sha256": "ac14e8e86a56e0051727da2702206065b8ef705133024983cdf0ef840a934f16",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:37Z"
+    },
+    "niklasmohrin/lean-seminar-2023": {
+      "full_name": "niklasmohrin/lean-seminar-2023",
+      "head_sha": "01aa70443bdccddf28af8f3dca80ed5e599fe0b9",
+      "bundle": "bundles/niklasmohrin__lean-seminar-2023.tar.gz",
+      "bundle_bytes": 25661,
+      "lean_files": 16,
+      "sha256": "f09e24966909aa8d301980680e9ce12936eaa5caed3af2bea07031cf04d8c807",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:37Z"
+    },
+    "awesome-lambda-calculus/smallest-one-point-basis": {
+      "full_name": "awesome-lambda-calculus/smallest-one-point-basis",
+      "head_sha": "12cd18ed9850227e8d9e004cae87a1e38925cd83",
+      "bundle": "bundles/awesome-lambda-calculus__smallest-one-point-basis.tar.gz",
+      "bundle_bytes": 135879,
+      "lean_files": 76,
+      "sha256": "2ed625d1bf76ce41017d754d3077ebcf9714f7d19ccbc07368361562533b9c75",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:37Z"
+    },
+    "gdahia/LargeSumsetsFromSmallSubsets": {
+      "full_name": "gdahia/LargeSumsetsFromSmallSubsets",
+      "head_sha": "610ac5a8010839fb093ff28bf52b50f60caa6f4d",
+      "bundle": "bundles/gdahia__LargeSumsetsFromSmallSubsets.tar.gz",
+      "bundle_bytes": 111019,
+      "lean_files": 37,
+      "sha256": "f8912c840f0a1f6e338d334400e5f542dc0c3ee5db875a03d2ca629d34f37b1f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:37Z"
+    },
+    "alok/HexLuthor": {
+      "full_name": "alok/HexLuthor",
+      "head_sha": "5ac51d2e481ade398b002b136e75a4d29992ec34",
+      "bundle": "bundles/alok__HexLuthor.tar.gz",
+      "bundle_bytes": 12258,
+      "lean_files": 7,
+      "sha256": "8cfde5d1dae3fad820803094ae5e22faf8211f1049c07eae2d4f2e7d2dc94d74",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:38Z"
+    },
+    "bocowgill/chess-paired-openings": {
+      "full_name": "bocowgill/chess-paired-openings",
+      "head_sha": "dca16a48acc7b46ec4adc58a9a9c5df66c01cf51",
+      "bundle": "bundles/bocowgill__chess-paired-openings.tar.gz",
+      "bundle_bytes": 247339,
+      "lean_files": 154,
+      "sha256": "7a4fd02389c09a86f0d058a8b080137ff3b5d2030b0c15bdf3aa90e2ef430302",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:38Z"
+    },
+    "NaveenMaurya749/VerifiedVersionControl": {
+      "full_name": "NaveenMaurya749/VerifiedVersionControl",
+      "head_sha": "1c1f89d3e3daa613da38f680ff24be24c342e44f",
+      "bundle": "bundles/NaveenMaurya749__VerifiedVersionControl.tar.gz",
+      "bundle_bytes": 17773,
+      "lean_files": 13,
+      "sha256": "de2d57bdb1c19e1876be1e54efdff06b00763df2c85fc372773fead175629d1b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:38Z"
+    },
+    "JasonPBell/The.Pain.It.Is.Shapeless": {
+      "full_name": "JasonPBell/The.Pain.It.Is.Shapeless",
+      "head_sha": "63ab1c619d9feb1a63c2748fb5ec608f93e06989",
+      "bundle": "bundles/JasonPBell__The.Pain.It.Is.Shapeless.tar.gz",
+      "bundle_bytes": 145055,
+      "lean_files": 62,
+      "sha256": "bb0b25de7cd55174d2bfb512cf8375662907e0829784c0ef3fc1130a408aac71",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:38Z"
+    },
+    "hwatheod/galeshapley-lean": {
+      "full_name": "hwatheod/galeshapley-lean",
+      "head_sha": "70086ec78f3de1f753948a2f5e673e47cab526c3",
+      "bundle": "bundles/hwatheod__galeshapley-lean.tar.gz",
+      "bundle_bytes": 39460,
+      "lean_files": 16,
+      "sha256": "2234f20b93e394fe6d2d3daf658c3eb107c679cac814691e601cddbe1e4244e6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:38Z"
+    },
+    "mathdiscoveries/arxiv-1803-05904-a-generalization-of-the-chsh-in-synthesis": {
+      "full_name": "mathdiscoveries/arxiv-1803-05904-a-generalization-of-the-chsh-in-synthesis",
+      "head_sha": "4c7d6bf7e2bee924939a17e3e5ba2239bcf95d4a",
+      "bundle": "bundles/mathdiscoveries__arxiv-1803-05904-a-generalization-of-the-chsh-in-synthesis.tar.gz",
+      "bundle_bytes": 258646,
+      "lean_files": 26,
+      "sha256": "a90e6bf210eb00e60cfae16abe7538dde229b4ca345369ce2d6a204a32e43b07",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:38Z"
+    },
+    "israelflores8789/eig3x3-lean": {
+      "full_name": "israelflores8789/eig3x3-lean",
+      "head_sha": "d380342207a00fee4b725a7451a3a7557aaac046",
+      "bundle": "bundles/israelflores8789__eig3x3-lean.tar.gz",
+      "bundle_bytes": 38762,
+      "lean_files": 16,
+      "sha256": "8e2e5d8383d39173be7e62ee0d7dee692733f231c0a4fd674424f2f965d85b08",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:38Z"
+    },
+    "alexeikolesnikov/lean-seminar": {
+      "full_name": "alexeikolesnikov/lean-seminar",
+      "head_sha": "59556a1c3e1450a75189b93baf72b1b915a115da",
+      "bundle": "bundles/alexeikolesnikov__lean-seminar.tar.gz",
+      "bundle_bytes": 174263,
+      "lean_files": 25,
+      "sha256": "655bcce0614717146fb8024efd797d142016382907a9cc56362eb994483e91a7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:38Z"
+    },
+    "fpvandoorn/sard": {
+      "full_name": "fpvandoorn/sard",
+      "head_sha": "77da83ff581fc9bf8af67e18ba8949cf555cc41c",
+      "bundle": "bundles/fpvandoorn__sard.tar.gz",
+      "bundle_bytes": 26671,
+      "lean_files": 9,
+      "sha256": "af48f642f5d8fd3dcdfd61bd7e057a6a3d404f425d335f1887f7e7e356ee61b0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:39Z"
+    },
+    "ValentinStrach/digit-product-runs": {
+      "full_name": "ValentinStrach/digit-product-runs",
+      "head_sha": "7e8c1a56427acdbcf48769f42e2790b86a3df029",
+      "bundle": "bundles/ValentinStrach__digit-product-runs.tar.gz",
+      "bundle_bytes": 17190,
+      "lean_files": 3,
+      "sha256": "e1a8eaa5e0f192704183e50788cc91360480f3b80e7277f8acb724c9823e630e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:39Z"
+    },
+    "JD-Jones-ASES/sperner-t7-lean": {
+      "full_name": "JD-Jones-ASES/sperner-t7-lean",
+      "head_sha": "e43910643575494f9a2c1233374f1f621170481e",
+      "bundle": "bundles/JD-Jones-ASES__sperner-t7-lean.tar.gz",
+      "bundle_bytes": 36762,
+      "lean_files": 14,
+      "sha256": "28e984ffdc5947d9ab6b2dbd00535c9956698a4fee9cf5c3d20cab95373caf08",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:39Z"
     }
   }
 }
