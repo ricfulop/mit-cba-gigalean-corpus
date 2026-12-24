@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-24T06:41:59Z",
+  "updated_at_utc": "2026-12-24T06:42:05Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -17685,13 +17685,13 @@
     },
     "Ranbaixin/a160324-square-divisors": {
       "full_name": "Ranbaixin/a160324-square-divisors",
-      "head_sha": "844d0c67589e03e1e88839d57ec3409f386eb1bb",
+      "head_sha": "7972b4cc88dc303c4d0cea39d38edcee0388410a",
       "bundle": "bundles/Ranbaixin__a160324-square-divisors.tar.gz",
-      "bundle_bytes": 148336,
+      "bundle_bytes": 148778,
       "lean_files": 14,
-      "sha256": "67a11f0af592ee43dbe502915c7788295fa82302cfaa277b62d69bb67eea01d7",
+      "sha256": "8facfc40f91db65d26e3d20049973c92b7b17997437c97a59214b2486b13d085",
       "status": "updated",
-      "updated_at_utc": "2026-12-15T06:49:37Z"
+      "updated_at_utc": "2026-12-24T06:41:35Z"
     },
     "timbrigham/lean-mind-map": {
       "full_name": "timbrigham/lean-mind-map",
@@ -22025,13 +22025,13 @@
     },
     "Ranbaixin/palomar-a401163": {
       "full_name": "Ranbaixin/palomar-a401163",
-      "head_sha": "c86ca59a3db4e02d0ef34af07d4e75863f89e7a5",
+      "head_sha": "75d9f6f46f5ee261a9acf641143f6a5b3ae1ca7d",
       "bundle": "bundles/Ranbaixin__palomar-a401163.tar.gz",
-      "bundle_bytes": 161771,
+      "bundle_bytes": 162196,
       "lean_files": 3,
-      "sha256": "c62ecd4658eb380f4caeb331ecbe0ba42b7161478c4eb90298da0986f7bb488b",
+      "sha256": "a51d4b62e862a8d50dcbc20c762215c3a0f065bac605f1b66381392c2acdf117",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T12:33:49Z"
+      "updated_at_utc": "2026-12-24T06:41:36Z"
     },
     "acrobat-bit/fishburn-lean": {
       "full_name": "acrobat-bit/fishburn-lean",
@@ -26135,13 +26135,13 @@
     },
     "TomaszHoogendijk/palomar-proofs": {
       "full_name": "TomaszHoogendijk/palomar-proofs",
-      "head_sha": "ce8c8119bfcea45edc41279cbd006ebbaaf65cf3",
+      "head_sha": "690b15563519e8be907b51461c6025765134d3aa",
       "bundle": "bundles/TomaszHoogendijk__palomar-proofs.tar.gz",
-      "bundle_bytes": 74586,
-      "lean_files": 31,
-      "sha256": "e376450f2883a2ee26880eed2555c90584fa4b63341db27cb046c2621da5bc00",
+      "bundle_bytes": 113885,
+      "lean_files": 43,
+      "sha256": "9e7f55faf0198c42a0c3d9495b3c59ec9f32c9bb1737fcc5ca20c92e53d3b2a2",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:34:56Z"
+      "updated_at_utc": "2026-12-24T06:41:36Z"
     },
     "DICTOR-Master/held-by-shape-lean": {
       "full_name": "DICTOR-Master/held-by-shape-lean",
@@ -28385,13 +28385,13 @@
     },
     "rolottr/erdos-563-balanced-subsets": {
       "full_name": "rolottr/erdos-563-balanced-subsets",
-      "head_sha": "11b68cc8c856976c1b8b1b92244d6018718a6900",
+      "head_sha": "0ec06e78c56fc9fb17a34bb99752b3743c631684",
       "bundle": "bundles/rolottr__erdos-563-balanced-subsets.tar.gz",
-      "bundle_bytes": 58515,
-      "lean_files": 12,
-      "sha256": "6d1eaab0f77346710e10ec446065840b75a4fd39e9874dde2eccf46ccad3efe7",
+      "bundle_bytes": 78492,
+      "lean_files": 14,
+      "sha256": "bdb25acc93640c9be28f359d247ce7af8ada460d9907574af59ea9f870d313d1",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:34:57Z"
+      "updated_at_utc": "2026-12-24T06:41:35Z"
     },
     "bocowgill/chess-pawn-development": {
       "full_name": "bocowgill/chess-pawn-development",
@@ -30512,6 +30512,116 @@
       "sha256": "8d0779decc7206474f6fe27679876c4851f0863c4552323278e87c03ccbd613d",
       "status": "updated",
       "updated_at_utc": "2026-12-24T06:41:35Z"
+    },
+    "kmill/msri2023_graphs": {
+      "full_name": "kmill/msri2023_graphs",
+      "head_sha": "c87c12d835cabc843f7f9c83d4c947c11d8ff043",
+      "bundle": "bundles/kmill__msri2023_graphs.tar.gz",
+      "bundle_bytes": 38683,
+      "lean_files": 9,
+      "sha256": "8d70ec85de93f870c96c063763bdfa969dc9cf56557aa705ea60db1d896c4bdb",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:35Z"
+    },
+    "sinhp/LeanFibredCategories": {
+      "full_name": "sinhp/LeanFibredCategories",
+      "head_sha": "a58604a389544523aa171daf890386fb8317568b",
+      "bundle": "bundles/sinhp__LeanFibredCategories.tar.gz",
+      "bundle_bytes": 35247,
+      "lean_files": 23,
+      "sha256": "842c210ee06cbbfae747c22e8215a615f173e70666fa1e87f54217d60112d749",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:35Z"
+    },
+    "AxiomMath/PartitionPolynomial": {
+      "full_name": "AxiomMath/PartitionPolynomial",
+      "head_sha": "b2a9e8d75cc76e5c432f15f668c18826a9abab80",
+      "bundle": "bundles/AxiomMath__PartitionPolynomial.tar.gz",
+      "bundle_bytes": 120967,
+      "lean_files": 12,
+      "sha256": "a045a39afd63b415365503907bd18b0d32213507d6a823fdeca68cc86c6d3d0c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:35Z"
+    },
+    "optimisticexquisite/lean-rsa-project": {
+      "full_name": "optimisticexquisite/lean-rsa-project",
+      "head_sha": "90bbe814568802ed4b5bcfc04516de36a1a1e50f",
+      "bundle": "bundles/optimisticexquisite__lean-rsa-project.tar.gz",
+      "bundle_bytes": 11629,
+      "lean_files": 10,
+      "sha256": "ebe75c3e84e22fc373e36c294edd7b1637642bbf7a25dc2cd099a0f4f2c4bd9a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:35Z"
+    },
+    "oOo0oOo/LeanRPC": {
+      "full_name": "oOo0oOo/LeanRPC",
+      "head_sha": "062cb7f2fa55b0bd4d476f05e28de2fb3756cbce",
+      "bundle": "bundles/oOo0oOo__LeanRPC.tar.gz",
+      "bundle_bytes": 19592,
+      "lean_files": 16,
+      "sha256": "9cb099086d6a6d0bfb4f1880df2a866a1d05306890bfa600dcf5937944b09048",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:35Z"
+    },
+    "suomela/2-coloring-1-round": {
+      "full_name": "suomela/2-coloring-1-round",
+      "head_sha": "aa04b54db9a48d7a5084e263c147607af7744498",
+      "bundle": "bundles/suomela__2-coloring-1-round.tar.gz",
+      "bundle_bytes": 132519,
+      "lean_files": 114,
+      "sha256": "6deeb2d785eb4848349bc00cee8515c3708de45ca1132be551f8f8236ada2d48",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:36Z"
+    },
+    "AnirudhG07/LeanHuffmanCoding": {
+      "full_name": "AnirudhG07/LeanHuffmanCoding",
+      "head_sha": "82acb4cfbe7deffbba3c110b188286a527429b63",
+      "bundle": "bundles/AnirudhG07__LeanHuffmanCoding.tar.gz",
+      "bundle_bytes": 43154,
+      "lean_files": 17,
+      "sha256": "ab4a9af486f1da408d0e87d2f8b75f30e1766f7a2dd52c96798095e7d0fbb2e1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:36Z"
+    },
+    "vikraman/event-structures": {
+      "full_name": "vikraman/event-structures",
+      "head_sha": "cbc44b31dd3613d03da2735597d48fb9d4872fdf",
+      "bundle": "bundles/vikraman__event-structures.tar.gz",
+      "bundle_bytes": 48506,
+      "lean_files": 28,
+      "sha256": "5136d6ab548f7c4226a691d41175944e4e70e5333865a2bbbddb5b9da0838454",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:36Z"
+    },
+    "qualgebra/LeanToolkit": {
+      "full_name": "qualgebra/LeanToolkit",
+      "head_sha": "7eb676861c8768a62b031a5dc5494d7713085a26",
+      "bundle": "bundles/qualgebra__LeanToolkit.tar.gz",
+      "bundle_bytes": 39470,
+      "lean_files": 35,
+      "sha256": "0c43dc2c75a72d1d905ded39ae8e207c83fdf4b3d794d68c576e92f37414ace9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:36Z"
+    },
+    "riccardobrasca/kaplanski4": {
+      "full_name": "riccardobrasca/kaplanski4",
+      "head_sha": "0989e6dc65081ab46709aac8a204a65f58ff52ee",
+      "bundle": "bundles/riccardobrasca__kaplanski4.tar.gz",
+      "bundle_bytes": 6935,
+      "lean_files": 3,
+      "sha256": "7e84c07599e05848472267fe480251496486ef896919d16293b72e8afac7dff4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:36Z"
+    },
+    "hhu-adam/GameServer": {
+      "full_name": "hhu-adam/GameServer",
+      "head_sha": "c4a1ed4ba79c4a5272f9292af18ba36c3f5566f0",
+      "bundle": "bundles/hhu-adam__GameServer.tar.gz",
+      "bundle_bytes": 63656,
+      "lean_files": 47,
+      "sha256": "2bd1e70a5ea9f140bb351992469688ba6206c6de7669b5e9619ccbcf54def4ac",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:36Z"
     }
   }
 }
