@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-24T18:34:40Z",
+  "updated_at_utc": "2026-12-24T18:34:48Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -32572,6 +32572,156 @@
       "sha256": "de471443bc746aeb18d6c7efea9b849c27150bd32d1bdbe002db503d96f77932",
       "status": "updated",
       "updated_at_utc": "2026-12-24T18:34:31Z"
+    },
+    "thearn/collatz-algebraic-cycle-obstructions": {
+      "full_name": "thearn/collatz-algebraic-cycle-obstructions",
+      "head_sha": "c84c99efbc43581daff7a640fa82918b24848df9",
+      "bundle": "bundles/thearn__collatz-algebraic-cycle-obstructions.tar.gz",
+      "bundle_bytes": 66604,
+      "lean_files": 3,
+      "sha256": "6d2e05365421f6ee9fdb43d2532890680cd8957b9b63b0e3b1920b6d57bcd2e1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:31Z"
+    },
+    "madvorak/thue": {
+      "full_name": "madvorak/thue",
+      "head_sha": "00c5d7b5234209231e68f6f11f7304f6814002eb",
+      "bundle": "bundles/madvorak__thue.tar.gz",
+      "bundle_bytes": 9470,
+      "lean_files": 14,
+      "sha256": "3e69a66534d71a8dc6149e7308addca4464129ead7ef05c54b5474887e13884f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:31Z"
+    },
+    "yihtseu/SPG": {
+      "full_name": "yihtseu/SPG",
+      "head_sha": "6d0405cb7c1e0dea38694ed1f6665d7c937aff96",
+      "bundle": "bundles/yihtseu__SPG.tar.gz",
+      "bundle_bytes": 19453,
+      "lean_files": 23,
+      "sha256": "c4093575bbd41ff470c4f5f4ae16b7cb1905a4c2305b60bd634d6504799cbab3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:31Z"
+    },
+    "archernikov/ntp2-resilience": {
+      "full_name": "archernikov/ntp2-resilience",
+      "head_sha": "7b32e4c2c37f3692162cf235b9260c688c733550",
+      "bundle": "bundles/archernikov__ntp2-resilience.tar.gz",
+      "bundle_bytes": 57744,
+      "lean_files": 23,
+      "sha256": "7ff7d9c6e81db2db1717c21a3ccbc90e683db0e6fbe260887fb8dd76f60d264d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:31Z"
+    },
+    "pawelsberg/lean-directory-browser": {
+      "full_name": "pawelsberg/lean-directory-browser",
+      "head_sha": "5600841d55e4a634102f920ac5da3f65f893f1a7",
+      "bundle": "bundles/pawelsberg__lean-directory-browser.tar.gz",
+      "bundle_bytes": 19582,
+      "lean_files": 22,
+      "sha256": "1fc398daff41f1c2f9402ff900755819af655e53fa9667b5b9e9d6d530415f2a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:31Z"
+    },
+    "ProjectThreefold/ErdosStrausMordell": {
+      "full_name": "ProjectThreefold/ErdosStrausMordell",
+      "head_sha": "d038f8ae3275fec6eebbee23a44b111c9c81411e",
+      "bundle": "bundles/ProjectThreefold__ErdosStrausMordell.tar.gz",
+      "bundle_bytes": 10916,
+      "lean_files": 4,
+      "sha256": "346b4f8d27b9eb3b4eaed97fd41f11c2d824ea03dcde6c760b2ecf59b6f7ab02",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:32Z"
+    },
+    "haoruilee/jsp-000704-lean": {
+      "full_name": "haoruilee/jsp-000704-lean",
+      "head_sha": "ea1ba3311843322db540d2aba40043a5561d8115",
+      "bundle": "bundles/haoruilee__jsp-000704-lean.tar.gz",
+      "bundle_bytes": 62170,
+      "lean_files": 8,
+      "sha256": "345fbc72e2e1ea26969a0dda2eb566a3408f7f2fbf41b756d0d6f3cc40ba3476",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:32Z"
+    },
+    "SrGaabriel/leaner": {
+      "full_name": "SrGaabriel/leaner",
+      "head_sha": "4bbe793f7bcf69f6c74717b7a6290243de44cca4",
+      "bundle": "bundles/SrGaabriel__leaner.tar.gz",
+      "bundle_bytes": 24554,
+      "lean_files": 16,
+      "sha256": "b78d2fcb6b9437fe9990374593ca9216f45e666d13c9fd9ca2cb7d15dd71ce50",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:32Z"
+    },
+    "jjtripodo-lgtm/entropy-budget-quantum-machine-lean": {
+      "full_name": "jjtripodo-lgtm/entropy-budget-quantum-machine-lean",
+      "head_sha": "48c182af96ed82e2bf012c150223b783b7db5580",
+      "bundle": "bundles/jjtripodo-lgtm__entropy-budget-quantum-machine-lean.tar.gz",
+      "bundle_bytes": 54847,
+      "lean_files": 2,
+      "sha256": "995e57436e3e2ae4917709413573d6ece5a150250db9e1f7ab3f295b2f7892f6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:32Z"
+    },
+    "nasqret/fineqs": {
+      "full_name": "nasqret/fineqs",
+      "head_sha": "c177541d98f66b1c624acfa6947b7775228ae96e",
+      "bundle": "bundles/nasqret__fineqs.tar.gz",
+      "bundle_bytes": 16273,
+      "lean_files": 2,
+      "sha256": "44b8a73756a03a448aa7e9ddcf7776d5beec0b3e1730544142c5a278c169e92f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:32Z"
+    },
+    "p-gourseaud/odd_perfect_bigomega_linear_bounds": {
+      "full_name": "p-gourseaud/odd_perfect_bigomega_linear_bounds",
+      "head_sha": "9eb36b56b062f1c454c5f3c971b2abda19ea7938",
+      "bundle": "bundles/p-gourseaud__odd_perfect_bigomega_linear_bounds.tar.gz",
+      "bundle_bytes": 51387,
+      "lean_files": 6,
+      "sha256": "1169ad6e61701867db2e7bd472356c32b811f79fa0df5ae5cfad461a7db59d6e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:32Z"
+    },
+    "fgdorais/logic4": {
+      "full_name": "fgdorais/logic4",
+      "head_sha": "2e7020e15dd92d4925ec2db48ecc7f998b37d7f4",
+      "bundle": "bundles/fgdorais__logic4.tar.gz",
+      "bundle_bytes": 15726,
+      "lean_files": 12,
+      "sha256": "7b3d23a8cbc9cf13a040860c8555013ca4938ee9b85a4799246961dc8aa70b9b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:32Z"
+    },
+    "rolottr/erdos-406-ternary-powers": {
+      "full_name": "rolottr/erdos-406-ternary-powers",
+      "head_sha": "eee51f87b87e6fe6eae4c4e073ca9334cf2edb8d",
+      "bundle": "bundles/rolottr__erdos-406-ternary-powers.tar.gz",
+      "bundle_bytes": 33750,
+      "lean_files": 13,
+      "sha256": "2214fdfa32d8efaf1c715384a1c48022ae0b61381a8772dce83288b757a32826",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:32Z"
+    },
+    "amarmaduke/lean-stlc": {
+      "full_name": "amarmaduke/lean-stlc",
+      "head_sha": "28e48dbf68b43cb4d32e9f060a5626b8ea1ffc29",
+      "bundle": "bundles/amarmaduke__lean-stlc.tar.gz",
+      "bundle_bytes": 27318,
+      "lean_files": 16,
+      "sha256": "72e137776b2da8be3fcfaba154f28192a9a0192f9157ec00d8ca15ab36f7aac7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:32Z"
+    },
+    "haoruilee/jsp-000475-lean": {
+      "full_name": "haoruilee/jsp-000475-lean",
+      "head_sha": "a3f0ac31fde56d2b452b194d216a4709a457ed87",
+      "bundle": "bundles/haoruilee__jsp-000475-lean.tar.gz",
+      "bundle_bytes": 77600,
+      "lean_files": 9,
+      "sha256": "29b5491054ad5b95ea133734c9b171e540d712439bc3283f9bf778786d180dd7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:32Z"
     }
   }
 }
