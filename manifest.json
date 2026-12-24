@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-24T06:43:06Z",
+  "updated_at_utc": "2026-12-24T06:43:11Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -3347,13 +3347,13 @@
     },
     "kongtou20070406/proofline": {
       "full_name": "kongtou20070406/proofline",
-      "head_sha": "27d329cea14922f267ba20506c9860e37f7ca62c",
+      "head_sha": "feecac77aad02ee06ca9f3da3c22bd78630eb04c",
       "bundle": "bundles/kongtou20070406__proofline.tar.gz",
-      "bundle_bytes": 47338,
+      "bundle_bytes": 48194,
       "lean_files": 8,
-      "sha256": "166da799cb71f625cafafcb54b37f52558ed14d11d51a785747f833b607bf5c1",
+      "sha256": "2beb4757d89e84f7724404e077f5859d46ae9c6d98f7da6b712f66ec66879dc8",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:30Z"
+      "updated_at_utc": "2026-12-24T06:42:10Z"
     },
     "leanprover/KLR": {
       "full_name": "leanprover/KLR",
@@ -3617,13 +3617,13 @@
     },
     "leanprover/lean-eval": {
       "full_name": "leanprover/lean-eval",
-      "head_sha": "a9f374884eab46a1eefa067b312341de39a6b6d2",
+      "head_sha": "f5593c4cd205f13137c977037708e8f87f338f3f",
       "bundle": "bundles/leanprover__lean-eval.tar.gz",
-      "bundle_bytes": 846926,
-      "lean_files": 2611,
-      "sha256": "44c9b1d2277aeb7d818a4b5849f21c4ecbc736d3c65c44459b23484cfbbc4057",
+      "bundle_bytes": 851909,
+      "lean_files": 2618,
+      "sha256": "1842495cc7381bf58934bcf90c59e7f4edb950edf3e47d8f049c1833f048f488",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:31Z"
+      "updated_at_utc": "2026-12-24T06:42:09Z"
     },
     "nasqret/readback": {
       "full_name": "nasqret/readback",
@@ -10006,13 +10006,13 @@
     },
     "lean-explore/lean-explore": {
       "full_name": "lean-explore/lean-explore",
-      "head_sha": "7a0c30ca51d91589780818f396f4e4354274325c",
+      "head_sha": "b845cf69f33e07c7d1359d8fb080c8c316835f0e",
       "bundle": "bundles/lean-explore__lean-explore.tar.gz",
-      "bundle_bytes": 12263,
+      "bundle_bytes": 12223,
       "lean_files": 14,
-      "sha256": "5d7418e19790190d932ff1ae23b211648ab364acef56b290fe9ab0ead1f76098",
+      "sha256": "9c05e7f5b0c29c7a5d0ce0eeffd52e5d1ea06bd26a05931cb8eb0c922cbf8c93",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T06:41:00Z"
+      "updated_at_utc": "2026-12-24T06:42:08Z"
     },
     "objectionary/proof": {
       "full_name": "objectionary/proof",
@@ -25325,13 +25325,13 @@
     },
     "linh-math-proofs/campos-morris-2612-11595-c4ab4903e": {
       "full_name": "linh-math-proofs/campos-morris-2612-11595-c4ab4903e",
-      "head_sha": "46ca8c4aa379a3e7c7b69b264984214d56569818",
+      "head_sha": "2787e740a2c768fe33c685b2f5372a763a9d0438",
       "bundle": "bundles/linh-math-proofs__campos-morris-2612-11595-c4ab4903e.tar.gz",
-      "bundle_bytes": 226782,
+      "bundle_bytes": 226854,
       "lean_files": 17,
-      "sha256": "77866f69d151016ffc5f1996967be0eff8d777b7187e50f2fa6bceb31a6775a3",
+      "sha256": "bdccd8a48d75e7a66724fa16c1b826f8b793a0bd69a63b346ba58421e81824fd",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:29Z"
+      "updated_at_utc": "2026-12-24T06:42:09Z"
     },
     "fritzo/hstar-lean": {
       "full_name": "fritzo/hstar-lean",
@@ -25525,13 +25525,13 @@
     },
     "Shreyas4991/LeanVHDL": {
       "full_name": "Shreyas4991/LeanVHDL",
-      "head_sha": "48233d751a81fec0d1096777dbe711d54c7c3a1a",
+      "head_sha": "4751ed9eff0671f95ada929000da4b3dba8039d2",
       "bundle": "bundles/Shreyas4991__LeanVHDL.tar.gz",
-      "bundle_bytes": 810400,
+      "bundle_bytes": 810424,
       "lean_files": 295,
-      "sha256": "c3f3ffa5da3bc1fb86f8eabf4cb17ec900351ad651571a785cf58062d2d2e90f",
+      "sha256": "3473e03c64e1119fb76301788182d7fb39e72b3af5e88d1bdec860325c12df09",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:29Z"
+      "updated_at_utc": "2026-12-24T06:42:07Z"
     },
     "pragyaangaur/computational-biology": {
       "full_name": "pragyaangaur/computational-biology",
@@ -29515,13 +29515,13 @@
     },
     "david44hello/paper_optical-cavity-chemistry-paradox": {
       "full_name": "david44hello/paper_optical-cavity-chemistry-paradox",
-      "head_sha": "21b21cd06937411c1d0b3b2db9c9e5f469522be9",
+      "head_sha": "50f4a7764a80107aa4cd95ae9fab5e9ab1fc6c6f",
       "bundle": "bundles/david44hello__paper_optical-cavity-chemistry-paradox.tar.gz",
-      "bundle_bytes": 353678,
+      "bundle_bytes": 349727,
       "lean_files": 67,
-      "sha256": "7132ac84e596071b3f1ee6cbeeff432d6be7baa8667078a3c14b34f0bd8b726d",
+      "sha256": "03877ba3b951a14c5aa90472b607f190dd5bb4b5cb463c95aa5b570145522d6a",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:24Z"
+      "updated_at_utc": "2026-12-24T06:42:09Z"
     },
     "david44hello/paper_kac-spin-glass-frsb": {
       "full_name": "david44hello/paper_kac-spin-glass-frsb",
@@ -31622,6 +31622,96 @@
       "sha256": "db6cc207a3f83aacb284b339d74d1fcad17b93164dd94e02a5b5405cc36a6eba",
       "status": "updated",
       "updated_at_utc": "2026-12-24T06:42:06Z"
+    },
+    "rkirov/jordan_pick": {
+      "full_name": "rkirov/jordan_pick",
+      "head_sha": "7905cd4c75038b823a8204e5474996905dd50800",
+      "bundle": "bundles/rkirov__jordan_pick.tar.gz",
+      "bundle_bytes": 850728,
+      "lean_files": 120,
+      "sha256": "59ec68856866f225bfa7550b855a06fcfcaa081a9edf924e017f0598c37d04ae",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:42:06Z"
+    },
+    "chrisflav/orchestra": {
+      "full_name": "chrisflav/orchestra",
+      "head_sha": "48e3a336c31ac724c09bb19dbae02dbe38f20a91",
+      "bundle": "bundles/chrisflav__orchestra.tar.gz",
+      "bundle_bytes": 1295417,
+      "lean_files": 230,
+      "sha256": "40a7e54d24acbcc540fd46d407e228cfb8fb93198ab5ead9db74553f35638a6f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:42:07Z"
+    },
+    "leansolving/leancsp": {
+      "full_name": "leansolving/leancsp",
+      "head_sha": "c01a83743f86faaadf31cd27c972653ad2dd73c8",
+      "bundle": "bundles/leansolving__leancsp.tar.gz",
+      "bundle_bytes": 263009,
+      "lean_files": 143,
+      "sha256": "93cce3b6765a060cb58e7478e9861c5aa84b867e743fcaed3957fefa0245cc0f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:42:07Z"
+    },
+    "david44hello/paper_inversive-distance-maxwell-capacity": {
+      "full_name": "david44hello/paper_inversive-distance-maxwell-capacity",
+      "head_sha": "f4b32f695f212fff16fdee0c87950d2a8f7bb2a4",
+      "bundle": "bundles/david44hello__paper_inversive-distance-maxwell-capacity.tar.gz",
+      "bundle_bytes": 781082,
+      "lean_files": 141,
+      "sha256": "50cfa4971897ad11b51c58581b847ae1ab39a43087581d7547ecfe6cadf308a0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:42:08Z"
+    },
+    "Happyves/LeanGrowAlpha": {
+      "full_name": "Happyves/LeanGrowAlpha",
+      "head_sha": "030abfe0c0dbd0bdff41b0bd4fecd3f8b2a13a6c",
+      "bundle": "bundles/Happyves__LeanGrowAlpha.tar.gz",
+      "bundle_bytes": 230187,
+      "lean_files": 162,
+      "sha256": "c4ca20da97dd23abe32336e29584c8ea754c470f98e9ec31cc3251902ee74158",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:42:08Z"
+    },
+    "rolottr/erdos-302-sum-free-upper": {
+      "full_name": "rolottr/erdos-302-sum-free-upper",
+      "head_sha": "442e12d0cd4b5f60880d09384b912491c15bd3d8",
+      "bundle": "bundles/rolottr__erdos-302-sum-free-upper.tar.gz",
+      "bundle_bytes": 5058845,
+      "lean_files": 378,
+      "sha256": "1765a0edbf85c425189c122748164aa8e5198d925274d5e5cd666fe2a1dc0c70",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:42:08Z"
+    },
+    "2540825244/m2r-group-7": {
+      "full_name": "2540825244/m2r-group-7",
+      "head_sha": "0dc9c36399e0bf085d5c1a14f6aca15aa2604712",
+      "bundle": "bundles/2540825244__m2r-group-7.tar.gz",
+      "bundle_bytes": 145733,
+      "lean_files": 33,
+      "sha256": "20f933651f39ca552421241be8f40208883f2e262aa579c41b9e600e9dca6162",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:42:08Z"
+    },
+    "skoba/sanri": {
+      "full_name": "skoba/sanri",
+      "head_sha": "1e93851519e492ca583b2862781b6b0c1c935d7c",
+      "bundle": "bundles/skoba__sanri.tar.gz",
+      "bundle_bytes": 601511,
+      "lean_files": 141,
+      "sha256": "be5ac92d6c700474ba398ea92c9e84f5c1abe7af3dd482fd1a5c44233e5aa093",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:42:09Z"
+    },
+    "frenzymath/MiyaokaMori-CharZero": {
+      "full_name": "frenzymath/MiyaokaMori-CharZero",
+      "head_sha": "19bb10861c147ef393d002cdb03489130b653880",
+      "bundle": "bundles/frenzymath__MiyaokaMori-CharZero.tar.gz",
+      "bundle_bytes": 4796239,
+      "lean_files": 2268,
+      "sha256": "51b288c09b991c43c2d11b499d65cb9c7edb689cd467bf480cb8201cd0a0a7fd",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:42:10Z"
     }
   }
 }
