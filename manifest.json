@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-24T18:34:33Z",
+  "updated_at_utc": "2026-12-24T18:34:40Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -26815,13 +26815,13 @@
     },
     "Quasimondo/Quasimondo-Lean": {
       "full_name": "Quasimondo/Quasimondo-Lean",
-      "head_sha": "f17536130afd7bd6166defd19436fa87bfa64219",
+      "head_sha": "93a026366c09b5fd2841ddadbccdee9ebb304047",
       "bundle": "bundles/Quasimondo__Quasimondo-Lean.tar.gz",
       "bundle_bytes": 10920,
       "lean_files": 6,
-      "sha256": "5e7beb75d7382fe87e8068f9eccf140e80b134eda899b920ce87f25e6b0d8023",
+      "sha256": "34722f6befb9e4098ae48ced8e7f5f1eb5d7269af41fd0c9247c8e685be5a706",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T06:41:30Z"
+      "updated_at_utc": "2026-12-24T18:34:30Z"
     },
     "sehoon-prolly/digit-product-chains": {
       "full_name": "sehoon-prolly/digit-product-chains",
@@ -32432,6 +32432,146 @@
       "sha256": "25b18d731fe5f795ace644857e6ca15f490b6ecb86f041301801d35a3d3353f4",
       "status": "updated",
       "updated_at_utc": "2026-12-24T18:34:30Z"
+    },
+    "ValentinStrach/ulam-spiral-islands": {
+      "full_name": "ValentinStrach/ulam-spiral-islands",
+      "head_sha": "2e6ec713bd7014ee44fbb27759e97c4a79784eab",
+      "bundle": "bundles/ValentinStrach__ulam-spiral-islands.tar.gz",
+      "bundle_bytes": 14024,
+      "lean_files": 6,
+      "sha256": "214ab68d427e8b0905c38021b7777bed1b22555c41382072c13a9f5bcf83367d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:30Z"
+    },
+    "ammkrn/lean-url": {
+      "full_name": "ammkrn/lean-url",
+      "head_sha": "f47c65b15e6301a5bacb94a4d9d80065e989b6aa",
+      "bundle": "bundles/ammkrn__lean-url.tar.gz",
+      "bundle_bytes": 27377,
+      "lean_files": 19,
+      "sha256": "982d3ae8a04e6d003b6fd8ef91af442f1144fc28f4760089a814a70d145934b7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:30Z"
+    },
+    "pelicanhere/AutoGeneralization": {
+      "full_name": "pelicanhere/AutoGeneralization",
+      "head_sha": "07ed6f917b2cc8b0c29ef6dcb852e8beb9fbd2d1",
+      "bundle": "bundles/pelicanhere__AutoGeneralization.tar.gz",
+      "bundle_bytes": 31233,
+      "lean_files": 25,
+      "sha256": "a0377109310bf523fab73deecd003d72c060465dea3f9071b5b8acf4cd3288c5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:30Z"
+    },
+    "leanprover/lp-backend-soplex-ffi": {
+      "full_name": "leanprover/lp-backend-soplex-ffi",
+      "head_sha": "46c7d1e42d62d872471526d691a8626084e43e03",
+      "bundle": "bundles/leanprover__lp-backend-soplex-ffi.tar.gz",
+      "bundle_bytes": 10621,
+      "lean_files": 5,
+      "sha256": "2d593d1eaa5512bea0ce2e81d9b9063526524f1a2a814a999dbb74703608b095",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:30Z"
+    },
+    "zblore/fc-dixmier-jacobian": {
+      "full_name": "zblore/fc-dixmier-jacobian",
+      "head_sha": "14d09da17dc21fa0a5532b3153ef50a3b87fe4a8",
+      "bundle": "bundles/zblore__fc-dixmier-jacobian.tar.gz",
+      "bundle_bytes": 25733,
+      "lean_files": 12,
+      "sha256": "7c8b81b245b193554f4351d17c5250e97da1750ed4a0c74df0af53c2cad6ad34",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:30Z"
+    },
+    "fgdorais/algebra4": {
+      "full_name": "fgdorais/algebra4",
+      "head_sha": "0e8c02c857f30cd10a8d13f1f588c340ddcc3110",
+      "bundle": "bundles/fgdorais__algebra4.tar.gz",
+      "bundle_bytes": 20350,
+      "lean_files": 26,
+      "sha256": "2f025e910ab8f886021a8033c42b0a1dd664fba26fc000820374e993955f38b0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:30Z"
+    },
+    "n1ghtr1der365/minimally-tough-chordal": {
+      "full_name": "n1ghtr1der365/minimally-tough-chordal",
+      "head_sha": "196e4ef8001f3f1f46848a3c059549e14fe4ca5d",
+      "bundle": "bundles/n1ghtr1der365__minimally-tough-chordal.tar.gz",
+      "bundle_bytes": 26895,
+      "lean_files": 3,
+      "sha256": "f7e0e50c2d3d0c7c35fe76bc2ac0cffadcdbd186c4680fbf99d5bc19ea2f6f2d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:30Z"
+    },
+    "bocowgill/affine-decision-lists": {
+      "full_name": "bocowgill/affine-decision-lists",
+      "head_sha": "b6e3e9acb8b7b9938ea6e897c73d42e52b931756",
+      "bundle": "bundles/bocowgill__affine-decision-lists.tar.gz",
+      "bundle_bytes": 27111,
+      "lean_files": 13,
+      "sha256": "eec971f4e2f8bf2c60f1af5dd4ce85ee80607f3c93fd520e68ce8295cceca613",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:31Z"
+    },
+    "asnelt/flashlight": {
+      "full_name": "asnelt/flashlight",
+      "head_sha": "943749d455cb3741a42e5b7beb98a56f6e45d5c1",
+      "bundle": "bundles/asnelt__flashlight.tar.gz",
+      "bundle_bytes": 16868,
+      "lean_files": 4,
+      "sha256": "11b11bdb2bd2091670d1c66fb6db1f0fe391be1476996ebc09924c3856110403",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:31Z"
+    },
+    "haoruilee/jsp-000208-lean": {
+      "full_name": "haoruilee/jsp-000208-lean",
+      "head_sha": "8d64dd8eb934f482b50b86ebaa41bb241d9d6dce",
+      "bundle": "bundles/haoruilee__jsp-000208-lean.tar.gz",
+      "bundle_bytes": 44698,
+      "lean_files": 5,
+      "sha256": "8aa5a6a5e3dcd68b4c3bdcf3888a00e429a6f2a6295a3942e79a4bd0d0a2596c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:31Z"
+    },
+    "fstyou/oeis-a403651-proof": {
+      "full_name": "fstyou/oeis-a403651-proof",
+      "head_sha": "d662294ed30c0cd926f7077a62379202af38a479",
+      "bundle": "bundles/fstyou__oeis-a403651-proof.tar.gz",
+      "bundle_bytes": 47582,
+      "lean_files": 21,
+      "sha256": "526beff5597cd10e079e1eb68f6ed7c456ee113dc1292ff3628357371d874b26",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:31Z"
+    },
+    "TWildberger/erdos-97-convex-equidistant": {
+      "full_name": "TWildberger/erdos-97-convex-equidistant",
+      "head_sha": "2537d58016cf5c6548218e87488544853d44d530",
+      "bundle": "bundles/TWildberger__erdos-97-convex-equidistant.tar.gz",
+      "bundle_bytes": 39690,
+      "lean_files": 4,
+      "sha256": "76c528569d1b66ebb3efe0211f27d904ea099b36837ba15869990f96b2915b36",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:31Z"
+    },
+    "austinletson/use-lean-standard-action-with-bare-project": {
+      "full_name": "austinletson/use-lean-standard-action-with-bare-project",
+      "head_sha": "c4e26738deaf323d5a2349e06b45da24e2debc3f",
+      "bundle": "bundles/austinletson__use-lean-standard-action-with-bare-project.tar.gz",
+      "bundle_bytes": 4647,
+      "lean_files": 4,
+      "sha256": "f672b5be53c3275aba8022228d4fde3dd116b4972e2a0bad1b80de163964d88f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:31Z"
+    },
+    "ProjectThreefold/ErdosStrausEquivalence": {
+      "full_name": "ProjectThreefold/ErdosStrausEquivalence",
+      "head_sha": "8df70bd1964a2c29b498a476f07954a7df0bf063",
+      "bundle": "bundles/ProjectThreefold__ErdosStrausEquivalence.tar.gz",
+      "bundle_bytes": 15497,
+      "lean_files": 4,
+      "sha256": "de471443bc746aeb18d6c7efea9b849c27150bd32d1bdbe002db503d96f77932",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T18:34:31Z"
     }
   }
 }
