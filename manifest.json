@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-24T00:45:56Z",
+  "updated_at_utc": "2026-12-24T06:41:26Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -29722,6 +29722,156 @@
       "sha256": "1851096ed33f536b27c3ed6b7221be075c6accceda1fd0df063016f84fac7204",
       "status": "updated",
       "updated_at_utc": "2026-12-23T18:44:11Z"
+    },
+    "madvorak/lean4-koch": {
+      "full_name": "madvorak/lean4-koch",
+      "head_sha": "ac65108fb263acbdfc32c1ff5274cb43bfefa71d",
+      "bundle": "bundles/madvorak__lean4-koch.tar.gz",
+      "bundle_bytes": 2312,
+      "lean_files": 4,
+      "sha256": "3f67d7477caf9b5802ad8d4f9645ac128ef19f67a0b5df68eca17cc32bc0f07b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:25Z"
+    },
+    "alok/AsciiPlot": {
+      "full_name": "alok/AsciiPlot",
+      "head_sha": "c6e6107a1bc60baaf1f2be779019a3e0029414a1",
+      "bundle": "bundles/alok__AsciiPlot.tar.gz",
+      "bundle_bytes": 8257,
+      "lean_files": 3,
+      "sha256": "c0eeb3dc7e2b1138d070d219a7c7f5eb63f25b59ac150cb1c4eae42a84ca0f19",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:25Z"
+    },
+    "AdrienChampion/loadTerms.lean": {
+      "full_name": "AdrienChampion/loadTerms.lean",
+      "head_sha": "a59d2dcee52c45cbcfc739957f5ad9f050da8747",
+      "bundle": "bundles/AdrienChampion__loadTerms.lean.tar.gz",
+      "bundle_bytes": 5495,
+      "lean_files": 4,
+      "sha256": "2efc51af8a9a8ea6021cf4878a7018db9defe692f554f0629cdc9324d4e97da2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:25Z"
+    },
+    "argumentcomputer/Spark.lean": {
+      "full_name": "argumentcomputer/Spark.lean",
+      "head_sha": "8180cf3779566a5ccabfbe3679ac12cfda13e926",
+      "bundle": "bundles/argumentcomputer__Spark.lean.tar.gz",
+      "bundle_bytes": 2056,
+      "lean_files": 4,
+      "sha256": "3a7556dc78d3d89c45e07344eb36a5ae44d96a2edf38de7c75c7a127ac3c2852",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:25Z"
+    },
+    "algebraic-dev/colorized": {
+      "full_name": "algebraic-dev/colorized",
+      "head_sha": "e631ffd114535e1ace876e1b7062d672f718454f",
+      "bundle": "bundles/algebraic-dev__colorized.tar.gz",
+      "bundle_bytes": 5140,
+      "lean_files": 3,
+      "sha256": "b0bb6bc6e94f39ba205b3f8ca71d5bbf8d41b2c2da0a635deeac03ba4624ce7f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:25Z"
+    },
+    "hhu-adam/lean4web-tools": {
+      "full_name": "hhu-adam/lean4web-tools",
+      "head_sha": "7c6673988461fc5422c2f2ccb11b8addddd83ccd",
+      "bundle": "bundles/hhu-adam__lean4web-tools.tar.gz",
+      "bundle_bytes": 2086,
+      "lean_files": 4,
+      "sha256": "68bdf3cd3cb86a080ea31810415721c1e6c1908ec536b9ac644d58ad9be7eeea",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:25Z"
+    },
+    "juhp/curl-json-lean": {
+      "full_name": "juhp/curl-json-lean",
+      "head_sha": "109663387854accc63ccd25ed63993f7cd07eaba",
+      "bundle": "bundles/juhp__curl-json-lean.tar.gz",
+      "bundle_bytes": 5390,
+      "lean_files": 3,
+      "sha256": "cb7af2678069fc8ee3ae5aebc36db90425d0ad27d40d53053cff8b59d0914ff2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:25Z"
+    },
+    "hdmkindom/mathmatic_in_elementary_number_th": {
+      "full_name": "hdmkindom/mathmatic_in_elementary_number_th",
+      "head_sha": "6e6f806f88733f3d4949db1a03e79fec0d39e135",
+      "bundle": "bundles/hdmkindom__mathmatic_in_elementary_number_th.tar.gz",
+      "bundle_bytes": 8136,
+      "lean_files": 7,
+      "sha256": "2597afc4a7af8cc94b95c27b0ad63874e664588eff91fd4770dddf7267745330",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:25Z"
+    },
+    "predictable-machines/lean4-base64": {
+      "full_name": "predictable-machines/lean4-base64",
+      "head_sha": "0f457b464797b5c4bde04548307f02f58ffebbd5",
+      "bundle": "bundles/predictable-machines__lean4-base64.tar.gz",
+      "bundle_bytes": 5586,
+      "lean_files": 12,
+      "sha256": "43f4d79d1748ab33edebdfcb6201b43097e5616cce5c61649d9e4fb5aec15d3c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:26Z"
+    },
+    "zer0-star/lean-ac-library": {
+      "full_name": "zer0-star/lean-ac-library",
+      "head_sha": "d6e8ed7463aa62659c122e6fe4eb6a8242951fed",
+      "bundle": "bundles/zer0-star__lean-ac-library.tar.gz",
+      "bundle_bytes": 4636,
+      "lean_files": 3,
+      "sha256": "327ec9f1fdf442e8f303295076356fbdca69828f3676b6799673af339dae3223",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:26Z"
+    },
+    "somombo/swaps-perm": {
+      "full_name": "somombo/swaps-perm",
+      "head_sha": "bd51359b6e432a09e3c04f17928455e7af2fe59d",
+      "bundle": "bundles/somombo__swaps-perm.tar.gz",
+      "bundle_bytes": 7593,
+      "lean_files": 3,
+      "sha256": "56407d309d81607803f8a5ebba9235d6c0582d3d4783a94d55036da7cbc68b7e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:26Z"
+    },
+    "anlucia/ChromaticPolynomial": {
+      "full_name": "anlucia/ChromaticPolynomial",
+      "head_sha": "6fe1fcdab3684ad78cbdf08d1124b4f0fdac7a8b",
+      "bundle": "bundles/anlucia__ChromaticPolynomial.tar.gz",
+      "bundle_bytes": 9382,
+      "lean_files": 6,
+      "sha256": "91720f4d4e08c9babfe7b48bc347b36f2b60d5132d47d8362122e479a2279aef",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:26Z"
+    },
+    "bjoernkjoshanssen/math654": {
+      "full_name": "bjoernkjoshanssen/math654",
+      "head_sha": "208ae783f83a648220321632b61501b0564032ab",
+      "bundle": "bundles/bjoernkjoshanssen__math654.tar.gz",
+      "bundle_bytes": 9072,
+      "lean_files": 4,
+      "sha256": "03479c679b0f65a5812a82b8f7974230db891e07dc8d7b27ca15c407b6c3472b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:26Z"
+    },
+    "chantakan/lean4-devcontainer-template": {
+      "full_name": "chantakan/lean4-devcontainer-template",
+      "head_sha": "e70e8be30dae9c0ad8bd72a1e7f16a91c85d2465",
+      "bundle": "bundles/chantakan__lean4-devcontainer-template.tar.gz",
+      "bundle_bytes": 3254,
+      "lean_files": 2,
+      "sha256": "0c0b199502b976ac3dcf20237baef0ddf2bbc8b19d5b15a514f7eaa3d1cc0463",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:26Z"
+    },
+    "NethermindEth/sp1-fv-poc": {
+      "full_name": "NethermindEth/sp1-fv-poc",
+      "head_sha": "36ee28c9d3b6cb9830054fa01c673d12ebef58c0",
+      "bundle": "bundles/NethermindEth__sp1-fv-poc.tar.gz",
+      "bundle_bytes": 7087,
+      "lean_files": 9,
+      "sha256": "c4a82e1bb4363a84e6298dd290dfdf69b50d9819d4e2963a85228dcddd7be0ac",
+      "status": "updated",
+      "updated_at_utc": "2026-12-24T06:41:26Z"
     }
   }
 }
