@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-25T06:41:48Z",
+  "updated_at_utc": "2026-12-25T06:41:53Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -35432,6 +35432,156 @@
       "sha256": "6e55ec527fb9ce4e5cff1570f0a2323a274a2b26f15b1455ab2f5560bd0663d4",
       "status": "updated",
       "updated_at_utc": "2026-12-25T06:41:11Z"
+    },
+    "jkfarland-bot/AlternatingQuadratic": {
+      "full_name": "jkfarland-bot/AlternatingQuadratic",
+      "head_sha": "bee6400061e72dd9dce9aacc3f9656ffdecf0d61",
+      "bundle": "bundles/jkfarland-bot__AlternatingQuadratic.tar.gz",
+      "bundle_bytes": 24854,
+      "lean_files": 11,
+      "sha256": "bf70293a4cb91a09a9568ea9531395131eb292cf3c21f66b454e97a9ee538275",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:11Z"
+    },
+    "erenciracioglu-dotcom/erdos-243-rate-variants": {
+      "full_name": "erenciracioglu-dotcom/erdos-243-rate-variants",
+      "head_sha": "83992eff810f22a61d8b76d8d6969291e79474ba",
+      "bundle": "bundles/erenciracioglu-dotcom__erdos-243-rate-variants.tar.gz",
+      "bundle_bytes": 45117,
+      "lean_files": 14,
+      "sha256": "e81f4caece909a61a69c8497794fa5f6d4e0c17ccf3d9dc1728e9b61f41c21e9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:11Z"
+    },
+    "manuel-bodirsky/allen-interval-lean": {
+      "full_name": "manuel-bodirsky/allen-interval-lean",
+      "head_sha": "d58764ba45dba4652d3d0b00fc372bbf198155f4",
+      "bundle": "bundles/manuel-bodirsky__allen-interval-lean.tar.gz",
+      "bundle_bytes": 70293,
+      "lean_files": 42,
+      "sha256": "18976789fa35953f9d2e457cb0db52b39cc15c66cfba702da49bd7094b8b6387",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:11Z"
+    },
+    "tejasvi/merging-networks-theorem-7-2-remark-7-9-lean": {
+      "full_name": "tejasvi/merging-networks-theorem-7-2-remark-7-9-lean",
+      "head_sha": "e658723b898e63394a8b0985b0328840869a8298",
+      "bundle": "bundles/tejasvi__merging-networks-theorem-7-2-remark-7-9-lean.tar.gz",
+      "bundle_bytes": 94065,
+      "lean_files": 102,
+      "sha256": "fffc7fceeb28a9c1e32a0425a9a96c2eaa8387497b4c2a84c1c4b0944c1dad51",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:11Z"
+    },
+    "b-vignali/limits-linear-extensions-lean": {
+      "full_name": "b-vignali/limits-linear-extensions-lean",
+      "head_sha": "8dddffcc03f7ce1e21b389aa9d379d6054812002",
+      "bundle": "bundles/b-vignali__limits-linear-extensions-lean.tar.gz",
+      "bundle_bytes": 101662,
+      "lean_files": 26,
+      "sha256": "dc41fc247edb0d210df8c66c6bef29051d12bfab0f24ebe0e5dbadfceaa8c36f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:11Z"
+    },
+    "p-gourseaud/odd_perfect_top_primes": {
+      "full_name": "p-gourseaud/odd_perfect_top_primes",
+      "head_sha": "502a5e825407fd36e03cd099a2b96f33a32519b8",
+      "bundle": "bundles/p-gourseaud__odd_perfect_top_primes.tar.gz",
+      "bundle_bytes": 89101,
+      "lean_files": 10,
+      "sha256": "115279a25b68ad5b15fdc3db79e43ad1c9371eee87038a7793f7fa6955a4c5c1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:11Z"
+    },
+    "ehrlich-b/composition-algebras": {
+      "full_name": "ehrlich-b/composition-algebras",
+      "head_sha": "98d4437ce1bfd8d042b8383e0cfe28ec3e595eee",
+      "bundle": "bundles/ehrlich-b__composition-algebras.tar.gz",
+      "bundle_bytes": 81808,
+      "lean_files": 24,
+      "sha256": "36b99596d480287e5a34496cd6a0849627109f49c18d72cf6d828f7b114e2ccb",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:11Z"
+    },
+    "aminouahchiao-lab/erdos757-eight-fifteenths": {
+      "full_name": "aminouahchiao-lab/erdos757-eight-fifteenths",
+      "head_sha": "c7e4f6785ac09c1636f9aaa63546f5990e16d8a7",
+      "bundle": "bundles/aminouahchiao-lab__erdos757-eight-fifteenths.tar.gz",
+      "bundle_bytes": 90431,
+      "lean_files": 2,
+      "sha256": "93b6e72accfb1a5836c7dbaad8c5a7166f9c0e3ae199c477606cd8cb0f39cd94",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:11Z"
+    },
+    "m-ow/cr-lambda-pi-lr": {
+      "full_name": "m-ow/cr-lambda-pi-lr",
+      "head_sha": "b2bde215d89e09e3c83252ce00e301861ad27761",
+      "bundle": "bundles/m-ow__cr-lambda-pi-lr.tar.gz",
+      "bundle_bytes": 103123,
+      "lean_files": 34,
+      "sha256": "81374e6d4677a30198d4c66c164f4b7b194f6d1af8c58fa8f6764335e9fee149",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:12Z"
+    },
+    "mathdiscoveries/arxiv-1712-08910-walrasian-dynamics-in-multi-uni-synthesis": {
+      "full_name": "mathdiscoveries/arxiv-1712-08910-walrasian-dynamics-in-multi-uni-synthesis",
+      "head_sha": "f77459e944cc4cbf54c3e4ba750cda0c5c4b2b8c",
+      "bundle": "bundles/mathdiscoveries__arxiv-1712-08910-walrasian-dynamics-in-multi-uni-synthesis.tar.gz",
+      "bundle_bytes": 77956,
+      "lean_files": 11,
+      "sha256": "d66c55730f6a320afcb5e02ec5f8169063460bce029a103a263f54bfd911011b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:12Z"
+    },
+    "saiarung27/branch-number-separation": {
+      "full_name": "saiarung27/branch-number-separation",
+      "head_sha": "b83cd1e83cd3ae56a4925d22b9f49f1cf856d6bf",
+      "bundle": "bundles/saiarung27__branch-number-separation.tar.gz",
+      "bundle_bytes": 33800,
+      "lean_files": 18,
+      "sha256": "bd6de0e42923e963e93a1f72df83363bb80d9929fb283f3cc70aabee4b21c411",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:12Z"
+    },
+    "jkfarland-bot/QuarticBridge": {
+      "full_name": "jkfarland-bot/QuarticBridge",
+      "head_sha": "3196c1aed1316995b9e376d3c7604bde748aa650",
+      "bundle": "bundles/jkfarland-bot__QuarticBridge.tar.gz",
+      "bundle_bytes": 72740,
+      "lean_files": 31,
+      "sha256": "24cb1725c4f1011fd42ce72d8ddb7e49408d075c2931edc958c3b45ee0c3a17d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:12Z"
+    },
+    "truth-mines/lu-qi-keng-bergman-zeros": {
+      "full_name": "truth-mines/lu-qi-keng-bergman-zeros",
+      "head_sha": "e1d3111cee2b9716dc1c6b2ac40889e870ff870c",
+      "bundle": "bundles/truth-mines__lu-qi-keng-bergman-zeros.tar.gz",
+      "bundle_bytes": 115687,
+      "lean_files": 14,
+      "sha256": "1a67e8cd1f91606fa4a6d8133b5508cd7b8a245e18bf4f33526830136f8799c5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:12Z"
+    },
+    "Govindest/partial-fraction-six-pole": {
+      "full_name": "Govindest/partial-fraction-six-pole",
+      "head_sha": "40e178f282bf54524b9371a0d184002f9d0fc863",
+      "bundle": "bundles/Govindest__partial-fraction-six-pole.tar.gz",
+      "bundle_bytes": 16846,
+      "lean_files": 10,
+      "sha256": "a0e18881d5f73eb172134decaf75211fdc65a516ec5ea3d459b6d575727bcecb",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:12Z"
+    },
+    "jkfarland-bot/LocalModel": {
+      "full_name": "jkfarland-bot/LocalModel",
+      "head_sha": "72f20b02aa82042729491f16f0377a47c1085934",
+      "bundle": "bundles/jkfarland-bot__LocalModel.tar.gz",
+      "bundle_bytes": 54967,
+      "lean_files": 23,
+      "sha256": "d2b041e36e233ba809e6c06405dd3871fefa44af02737aff27d6711001010481",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:12Z"
     }
   }
 }
