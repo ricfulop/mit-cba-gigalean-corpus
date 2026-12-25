@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-25T06:42:52Z",
+  "updated_at_utc": "2026-12-25T06:42:56Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -18195,13 +18195,13 @@
     },
     "TaifengYi/mixed-identities": {
       "full_name": "TaifengYi/mixed-identities",
-      "head_sha": "b86a4319e0a43d52bbd2fc5d98b14be9eb02f42e",
+      "head_sha": "25564e4c28eaf7589777cf5c3014c8a9c80075fc",
       "bundle": "bundles/TaifengYi__mixed-identities.tar.gz",
-      "bundle_bytes": 86640,
+      "bundle_bytes": 86855,
       "lean_files": 35,
-      "sha256": "3f42c5e69630e0b2b939f2d893e871a0f74e834ab056608534594d51d7a19190",
+      "sha256": "153b2d7fc66498e7b319b734c628889357815dbd0e5c9e2be8a2bacb2d6d11c4",
       "status": "updated",
-      "updated_at_utc": "2026-12-15T18:42:24Z"
+      "updated_at_utc": "2026-12-25T06:41:32Z"
     },
     "leansolving/SqueezeBench": {
       "full_name": "leansolving/SqueezeBench",
@@ -20825,13 +20825,13 @@
     },
     "macgregor-sudo/projective-face-lattices": {
       "full_name": "macgregor-sudo/projective-face-lattices",
-      "head_sha": "d78acdbe78c750816e90d13c31c9cdddbb366f3d",
+      "head_sha": "e42500d9c1f969e8d0b2b45da30dc99b06188826",
       "bundle": "bundles/macgregor-sudo__projective-face-lattices.tar.gz",
-      "bundle_bytes": 1016825,
+      "bundle_bytes": 1024191,
       "lean_files": 505,
-      "sha256": "baa269fc25371f5d75a76b0ac758a5ca28579a8bdea0fcdb1bc5bce45d451ea7",
+      "sha256": "bb5519820b8e7289740fabbc0b69247a05c5bfdf391c0280142d13578118b5c2",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T00:42:24Z"
+      "updated_at_utc": "2026-12-25T06:41:32Z"
     },
     "linh-math-proofs/kawarabayashi-kreutzer-2007-12257-q15d342fb": {
       "full_name": "linh-math-proofs/kawarabayashi-kreutzer-2007-12257-q15d342fb",
@@ -29175,13 +29175,13 @@
     },
     "david44hello/paper_goldman-dense-orbit-character-varieties": {
       "full_name": "david44hello/paper_goldman-dense-orbit-character-varieties",
-      "head_sha": "ae14144d0c89a6b2a8b96da021963c20c9246017",
+      "head_sha": "76c8308ddf8433d9f4d1eb5349526883316a3439",
       "bundle": "bundles/david44hello__paper_goldman-dense-orbit-character-varieties.tar.gz",
-      "bundle_bytes": 413863,
+      "bundle_bytes": 413868,
       "lean_files": 136,
-      "sha256": "ab7205056876d68352f0061739f570fe57a8b2313ce716481b91a560cf287560",
+      "sha256": "77cb140a496201dffd0fe1b80567e7864b0c554f70361ca0bbf613462993c725",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:10Z"
+      "updated_at_utc": "2026-12-25T06:41:32Z"
     },
     "dgaz52/manin72": {
       "full_name": "dgaz52/manin72",
@@ -37112,6 +37112,126 @@
       "sha256": "7b5a51a0da643df4401b5bab748edda9ad3724c631d03a7d4bc2ba27bd29ca56",
       "status": "updated",
       "updated_at_utc": "2026-12-25T06:41:31Z"
+    },
+    "rkielgpt-creator/modular-frege-lean-formalization": {
+      "full_name": "rkielgpt-creator/modular-frege-lean-formalization",
+      "head_sha": "df764229c9a4427ae93ce2aba0a6b877180b6807",
+      "bundle": "bundles/rkielgpt-creator__modular-frege-lean-formalization.tar.gz",
+      "bundle_bytes": 968886,
+      "lean_files": 397,
+      "sha256": "a0b8c8c53be2c2f8d72c092289f54aba3aeab3f93e13afdb2a9147d18beb5c63",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:31Z"
+    },
+    "david44hello/paper_tight-frame-zones": {
+      "full_name": "david44hello/paper_tight-frame-zones",
+      "head_sha": "c93c3c3cc9fbfbd26d3c39cbc3dae4ef462fa7e9",
+      "bundle": "bundles/david44hello__paper_tight-frame-zones.tar.gz",
+      "bundle_bytes": 360462,
+      "lean_files": 144,
+      "sha256": "cea025377ecd3733a70385e304bb4bf31ba9f606d24104933800b59090f1f32c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:31Z"
+    },
+    "david44hello/paper_smale-mean-value-constant-exceeds-1-1559": {
+      "full_name": "david44hello/paper_smale-mean-value-constant-exceeds-1-1559",
+      "head_sha": "fae3dfd85da93cb6449b47399b6c43092c25160c",
+      "bundle": "bundles/david44hello__paper_smale-mean-value-constant-exceeds-1-1559.tar.gz",
+      "bundle_bytes": 234715,
+      "lean_files": 69,
+      "sha256": "09f2b9c172c2b91c4aa177564c3ac4c90a35c879110dbc48ea285192ffcca461",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:32Z"
+    },
+    "david44hello/paper_sheil-small-1974-covering": {
+      "full_name": "david44hello/paper_sheil-small-1974-covering",
+      "head_sha": "81816780d62bf5b5cf779feaeebef513a96ff0c8",
+      "bundle": "bundles/david44hello__paper_sheil-small-1974-covering.tar.gz",
+      "bundle_bytes": 56912,
+      "lean_files": 27,
+      "sha256": "193508650c01f8f0a78fd4efbac1992fa347ad4ac3a43c794bbc6f719e8b4771",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:32Z"
+    },
+    "oluceps/fourfold-restricted-sumset-sizes": {
+      "full_name": "oluceps/fourfold-restricted-sumset-sizes",
+      "head_sha": "167889d93308bb90747e6f54dbfa19cc5d1a6629",
+      "bundle": "bundles/oluceps__fourfold-restricted-sumset-sizes.tar.gz",
+      "bundle_bytes": 1101829,
+      "lean_files": 106,
+      "sha256": "1b5dfff67cfcbbe4a88aa1f62552dfe1f35d2b784d3b7b9837b061a832bf0106",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:32Z"
+    },
+    "ad-he-nx/word-representable-near-triangulations-lean": {
+      "full_name": "ad-he-nx/word-representable-near-triangulations-lean",
+      "head_sha": "0e0ec1401998944d99b4d74841ec1f853994d7fd",
+      "bundle": "bundles/ad-he-nx__word-representable-near-triangulations-lean.tar.gz",
+      "bundle_bytes": 1065529,
+      "lean_files": 171,
+      "sha256": "e2366a385e659be4713aca7807bd9b890d5c42b6f7616c01494e66007d45e3fd",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:32Z"
+    },
+    "yxchen-leo/dyadic-four-cycles": {
+      "full_name": "yxchen-leo/dyadic-four-cycles",
+      "head_sha": "c3d17f6331f6cdb739d5a4e9edf78639a9dbd44c",
+      "bundle": "bundles/yxchen-leo__dyadic-four-cycles.tar.gz",
+      "bundle_bytes": 523633,
+      "lean_files": 157,
+      "sha256": "102dabe0461b3a6cba86534ddddde547b7569c9d9bd601aeb14170f71e364a08",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:32Z"
+    },
+    "Dominik-O22/erdos424-density": {
+      "full_name": "Dominik-O22/erdos424-density",
+      "head_sha": "880d923260c4553da6747f3893b42eddc36323b5",
+      "bundle": "bundles/Dominik-O22__erdos424-density.tar.gz",
+      "bundle_bytes": 329651,
+      "lean_files": 133,
+      "sha256": "c16e0cd52ae30d227441d880b1c14acf75fb4659000b51f41aef71d941654d91",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:32Z"
+    },
+    "rkielgpt-creator/erdos-421-lean": {
+      "full_name": "rkielgpt-creator/erdos-421-lean",
+      "head_sha": "05e47cee3399db734f2f18018630574ffa9508db",
+      "bundle": "bundles/rkielgpt-creator__erdos-421-lean.tar.gz",
+      "bundle_bytes": 193424,
+      "lean_files": 148,
+      "sha256": "6f3a5a86c2c960a51af8733bef268c0618ccb7bc17429e07e97bff8b8b956173",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:33Z"
+    },
+    "savarin/NLA-RA-01-rpcholesky-pivot-count": {
+      "full_name": "savarin/NLA-RA-01-rpcholesky-pivot-count",
+      "head_sha": "c35e64f3d43b9a192a0778be37231ef4776f2a70",
+      "bundle": "bundles/savarin__NLA-RA-01-rpcholesky-pivot-count.tar.gz",
+      "bundle_bytes": 63231,
+      "lean_files": 31,
+      "sha256": "32863c98cb4c4c17fbbabca7a4827c60f268b86d52e67cd0af81cf611afbd47a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:33Z"
+    },
+    "mahdi-jfri/VizingDeterministicAlmostLinear": {
+      "full_name": "mahdi-jfri/VizingDeterministicAlmostLinear",
+      "head_sha": "77cac1b3b7d1064e0a1b15795f0b57b7173b3e45",
+      "bundle": "bundles/mahdi-jfri__VizingDeterministicAlmostLinear.tar.gz",
+      "bundle_bytes": 714251,
+      "lean_files": 127,
+      "sha256": "0b16eab74758f3189f05a52ef8801ad71f3d07a45cff8afed123f92f06b62bc8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:33Z"
+    },
+    "rwst/Confinement-Certificates": {
+      "full_name": "rwst/Confinement-Certificates",
+      "head_sha": "e773310aa60d010038c3b1a02ee09dcaacce064d",
+      "bundle": "bundles/rwst__Confinement-Certificates.tar.gz",
+      "bundle_bytes": 256405,
+      "lean_files": 40,
+      "sha256": "ff3f0a22f053154536f40423e9f318483adf3e913b4323db119903f2044917e5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:33Z"
     }
   }
 }
