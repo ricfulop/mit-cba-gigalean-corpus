@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-25T18:35:34Z",
+  "updated_at_utc": "2026-12-25T18:35:41Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -40162,6 +40162,156 @@
       "sha256": "c9411c929524cd8eae44539c914231bb90d1e9a857a365bac448f9647f9d8bf5",
       "status": "updated",
       "updated_at_utc": "2026-12-25T18:34:59Z"
+    },
+    "yooeonwoo/butson-hadamard-lean": {
+      "full_name": "yooeonwoo/butson-hadamard-lean",
+      "head_sha": "a5d7b3a11eaa4995c49d761b977f7791beecae1e",
+      "bundle": "bundles/yooeonwoo__butson-hadamard-lean.tar.gz",
+      "bundle_bytes": 11915,
+      "lean_files": 4,
+      "sha256": "4039c364d138b92fd21976adbe7ef1c48ec6933e0e4b69c2c6bb9ed016a078a7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:59Z"
+    },
+    "yooeonwoo/vizing-conjecture-suen-tarr-lean": {
+      "full_name": "yooeonwoo/vizing-conjecture-suen-tarr-lean",
+      "head_sha": "7485c585026cb0e1f50e7f4826e06e5ddb15b590",
+      "bundle": "bundles/yooeonwoo__vizing-conjecture-suen-tarr-lean.tar.gz",
+      "bundle_bytes": 11872,
+      "lean_files": 4,
+      "sha256": "8c95d21242754c49ade3867d9283452d953ac8c6d9d3998d29a64decb7839b35",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:59Z"
+    },
+    "yooeonwoo/gerstenhaber-theorem-lean": {
+      "full_name": "yooeonwoo/gerstenhaber-theorem-lean",
+      "head_sha": "d0f58e2760d3a92fa4080dc3ac9862ee779415e1",
+      "bundle": "bundles/yooeonwoo__gerstenhaber-theorem-lean.tar.gz",
+      "bundle_bytes": 12961,
+      "lean_files": 8,
+      "sha256": "4cc41330de9098b4c1ffee87166dcae625ba4c2f7b3da934bc3d1bda633aabc9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:59Z"
+    },
+    "mikesellitto/consecutive-pattern-pairs": {
+      "full_name": "mikesellitto/consecutive-pattern-pairs",
+      "head_sha": "5b6466ec79a4dc08a7af9efe0d0fffba2ef4918e",
+      "bundle": "bundles/mikesellitto__consecutive-pattern-pairs.tar.gz",
+      "bundle_bytes": 10082,
+      "lean_files": 7,
+      "sha256": "f39b36f95912e4953148a11a35cbac4085a822cfe0e28e22f5dd9f70c6875436",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:00Z"
+    },
+    "yooeonwoo/suffix-prefix-avoidance-lean": {
+      "full_name": "yooeonwoo/suffix-prefix-avoidance-lean",
+      "head_sha": "1886d8acfedaf06a2e5b4c5aeb6aff4fece25137",
+      "bundle": "bundles/yooeonwoo__suffix-prefix-avoidance-lean.tar.gz",
+      "bundle_bytes": 13300,
+      "lean_files": 7,
+      "sha256": "982a58d613cc668042841ce8773d68a32fe53b9f31065f37a285a5686dc4f898",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:00Z"
+    },
+    "liuhua3251/erdos-1090-monochromatic-lines": {
+      "full_name": "liuhua3251/erdos-1090-monochromatic-lines",
+      "head_sha": "0eea04f73abb13dafec2247c46d72a1f4aaebb0c",
+      "bundle": "bundles/liuhua3251__erdos-1090-monochromatic-lines.tar.gz",
+      "bundle_bytes": 18382,
+      "lean_files": 6,
+      "sha256": "e65176c7c050946051429514dcdb167977dba57e2c03cb09f6bd156298af1bcf",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:00Z"
+    },
+    "yooeonwoo/casas-alvero-lean": {
+      "full_name": "yooeonwoo/casas-alvero-lean",
+      "head_sha": "f73d9ed237c4411922628a9a533c1895023e2e69",
+      "bundle": "bundles/yooeonwoo__casas-alvero-lean.tar.gz",
+      "bundle_bytes": 12836,
+      "lean_files": 8,
+      "sha256": "565c29438dfba257b8c6727793d1859d2c73c27deb537e9b98c105969a4aca17",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:00Z"
+    },
+    "yooeonwoo/mean-value-tischler-lean": {
+      "full_name": "yooeonwoo/mean-value-tischler-lean",
+      "head_sha": "2c4d18576b95ee9ff916493bb37783e7122fc156",
+      "bundle": "bundles/yooeonwoo__mean-value-tischler-lean.tar.gz",
+      "bundle_bytes": 19843,
+      "lean_files": 3,
+      "sha256": "b6dc319df5fb699763acfb5d750425f7d4c92511b6e94575d869f2e24d893ea3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:00Z"
+    },
+    "yooeonwoo/kaplansky-u-invariant-357-lean": {
+      "full_name": "yooeonwoo/kaplansky-u-invariant-357-lean",
+      "head_sha": "0957cd7fe317c34d403cfa2b370b9c917e556edd",
+      "bundle": "bundles/yooeonwoo__kaplansky-u-invariant-357-lean.tar.gz",
+      "bundle_bytes": 17151,
+      "lean_files": 9,
+      "sha256": "b9ed6b4df77c386305cc5cb6dd62251ee40a9c84a4eacf234df5b44a83ea3437",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:01Z"
+    },
+    "Inaccessible-Aleph/erdos-660-altman-proofs": {
+      "full_name": "Inaccessible-Aleph/erdos-660-altman-proofs",
+      "head_sha": "4e37b379c91893a074d837c2e62feff3190a6ca2",
+      "bundle": "bundles/Inaccessible-Aleph__erdos-660-altman-proofs.tar.gz",
+      "bundle_bytes": 26135,
+      "lean_files": 5,
+      "sha256": "557fa0fd4a7ea690732a37973f444fbaed2ec107f49de1d074647cc523464903",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:01Z"
+    },
+    "yooeonwoo/lp-rogers-shephard-lean": {
+      "full_name": "yooeonwoo/lp-rogers-shephard-lean",
+      "head_sha": "591cc79c5125cebd90fcc62ad1d9cba81f6bb23d",
+      "bundle": "bundles/yooeonwoo__lp-rogers-shephard-lean.tar.gz",
+      "bundle_bytes": 17438,
+      "lean_files": 9,
+      "sha256": "a80a8b4d42d4005082c37f999c28246827873f9e5b640afef681fab4ba175bb6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:01Z"
+    },
+    "Paulee314/erdos982-lean": {
+      "full_name": "Paulee314/erdos982-lean",
+      "head_sha": "e95077cb4b72b324c41252ebdb102b6f963a5597",
+      "bundle": "bundles/Paulee314__erdos982-lean.tar.gz",
+      "bundle_bytes": 17483,
+      "lean_files": 8,
+      "sha256": "457fe3c7cee05ad7cd6e9ea967b5b31749ab9cdcbd5b0f1bd2c4a844523a0df8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:01Z"
+    },
+    "yooeonwoo/degree-sequences-triangle-free-lean": {
+      "full_name": "yooeonwoo/degree-sequences-triangle-free-lean",
+      "head_sha": "402d43cfc6b3d8fa1d5fa109fd0f2b496fed71b0",
+      "bundle": "bundles/yooeonwoo__degree-sequences-triangle-free-lean.tar.gz",
+      "bundle_bytes": 18198,
+      "lean_files": 16,
+      "sha256": "f6f3aa30d224bb6550b45b69e1e28e673e76641492ed3aa542780382cb6958ac",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:01Z"
+    },
+    "jtraverso/crossing-lemma": {
+      "full_name": "jtraverso/crossing-lemma",
+      "head_sha": "66d15be51a9994a3e74fb55dab67e0b546bfa521",
+      "bundle": "bundles/jtraverso__crossing-lemma.tar.gz",
+      "bundle_bytes": 24427,
+      "lean_files": 8,
+      "sha256": "110aad2dbb392e7feed317d4bfc19d31e3dcaa919d2f02618a9619b48e1ebf13",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:01Z"
+    },
+    "jtraverso/ivanco-light-edges": {
+      "full_name": "jtraverso/ivanco-light-edges",
+      "head_sha": "37d2a5c89e727af713c2d22b5c93fe36c859bc3a",
+      "bundle": "bundles/jtraverso__ivanco-light-edges.tar.gz",
+      "bundle_bytes": 22570,
+      "lean_files": 9,
+      "sha256": "8bb1991fa746b5e589ac37b9aa7fa8f3cf271646d2f5cac34aaa64454942bbaf",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:02Z"
     }
   }
 }
