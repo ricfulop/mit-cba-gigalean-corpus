@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-25T18:36:33Z",
+  "updated_at_utc": "2026-12-25T18:36:35Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -13605,13 +13605,13 @@
     },
     "mathdiscoveries/the-ouroboros-conjecture": {
       "full_name": "mathdiscoveries/the-ouroboros-conjecture",
-      "head_sha": "81de3da53430fb313d22c7fa9b881a2aa828305d",
+      "head_sha": "739704b88bc49788564349f33eab38877b97d1ca",
       "bundle": "bundles/mathdiscoveries__the-ouroboros-conjecture.tar.gz",
-      "bundle_bytes": 1618043,
+      "bundle_bytes": 1618033,
       "lean_files": 130,
-      "sha256": "49346e9cf729cf2ea378c33db731dd97a556611b7746647adc8c00f9769d30df",
+      "sha256": "651062357a864387c30a94c53a438c51302e60ad45d2aad55d2dbb8d8e25c9ec",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T12:33:53Z"
+      "updated_at_utc": "2026-12-25T18:35:23Z"
     },
     "VictorLiwentao/fc-palomar-proofs": {
       "full_name": "VictorLiwentao/fc-palomar-proofs",
@@ -17975,13 +17975,13 @@
     },
     "Th0rgal/lean-ui": {
       "full_name": "Th0rgal/lean-ui",
-      "head_sha": "470569a0ff13a01f0f66e9a515d9db01713f119f",
+      "head_sha": "8974ca94661fdea948f06a5c047e36eae214546a",
       "bundle": "bundles/Th0rgal__lean-ui.tar.gz",
-      "bundle_bytes": 548455,
-      "lean_files": 92,
-      "sha256": "855d0e2dadb0a93b354da02086801de75c0d6c76f66ad20346d5d2b754608839",
+      "bundle_bytes": 571299,
+      "lean_files": 94,
+      "sha256": "59bfc47d9edc0ffdbfcfcac1a103b810056a9e9f95c30c7e3642f3bfdcdf9ce0",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T06:40:57Z"
+      "updated_at_utc": "2026-12-25T18:35:22Z"
     },
     "ianchan16384-ship-it/PalomarLeanKrzyz": {
       "full_name": "ianchan16384-ship-it/PalomarLeanKrzyz",
@@ -27715,13 +27715,13 @@
     },
     "kylamadrian-hub/Dockery_LamYan": {
       "full_name": "kylamadrian-hub/Dockery_LamYan",
-      "head_sha": "faebc67847e58aa31ee45dafd41213717ac015cd",
+      "head_sha": "8ecfcb616fd0e56e8fd01b1d07fa5d0eef2b903e",
       "bundle": "bundles/kylamadrian-hub__Dockery_LamYan.tar.gz",
-      "bundle_bytes": 1962211,
+      "bundle_bytes": 1963956,
       "lean_files": 450,
-      "sha256": "49e53b98077ae65028a6eb40172791179a73f4e9fd71d8c30bf498722655749b",
+      "sha256": "02ccf2b3a906a933c1eb7d77ce968dfaf767de7eecc8e7e44697ea3523f608e8",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T18:34:39Z"
+      "updated_at_utc": "2026-12-25T18:35:22Z"
     },
     "vltanh/lean4-lru": {
       "full_name": "vltanh/lean4-lru",
@@ -29235,13 +29235,13 @@
     },
     "joangorting/ainders-caccetta-haggkvist-96a-palomar": {
       "full_name": "joangorting/ainders-caccetta-haggkvist-96a-palomar",
-      "head_sha": "8e45dce68bef02c196f1c9ee8a7b311cd7a301df",
+      "head_sha": "3c089f6b68a5391d392200d614bc2ddc57eb358e",
       "bundle": "bundles/joangorting__ainders-caccetta-haggkvist-96a-palomar.tar.gz",
-      "bundle_bytes": 1417128,
+      "bundle_bytes": 1417335,
       "lean_files": 120,
-      "sha256": "1959787706938779c7e844ad19133abdefe7f32a24605dff1ff3a05fc5f5d02f",
+      "sha256": "41b99022d4215e108975a5c9ca034b83d044b61ce6cc8cc0968a26851e44196a",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:12Z"
+      "updated_at_utc": "2026-12-25T18:35:21Z"
     },
     "Sinity/tile-gcd": {
       "full_name": "Sinity/tile-gcd",
@@ -29335,13 +29335,13 @@
     },
     "joangorting/ainders-cuboctahedron-translative-palomar": {
       "full_name": "joangorting/ainders-cuboctahedron-translative-palomar",
-      "head_sha": "835a1817f7e5f531f1fbe2b19062e2d828890561",
+      "head_sha": "3ff6155a1bdb2613ae02728971f592bcebf8fdd5",
       "bundle": "bundles/joangorting__ainders-cuboctahedron-translative-palomar.tar.gz",
-      "bundle_bytes": 2616097,
+      "bundle_bytes": 2616291,
       "lean_files": 38,
-      "sha256": "7b45b2612b5642311ea15a32985ad33007b61d0d74a7b4b22032a0dc04376583",
+      "sha256": "1b1611d40fccd49aa1854124e2a572e3d35493af9510eddcc9325d486660c3c4",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:17Z"
+      "updated_at_utc": "2026-12-25T18:35:23Z"
     },
     "david44hello/paper_laughlin-charge-anyon-braiding-closed-surfaces": {
       "full_name": "david44hello/paper_laughlin-charge-anyon-braiding-closed-surfaces",
@@ -29355,13 +29355,13 @@
     },
     "joangorting/ainders-tetrahedron-translative-palomar": {
       "full_name": "joangorting/ainders-tetrahedron-translative-palomar",
-      "head_sha": "ddef4fb033bf03bdf1c40950f9eba33886c5857e",
+      "head_sha": "a77b5cfcc72d73f662d4ac92bd23043383a59105",
       "bundle": "bundles/joangorting__ainders-tetrahedron-translative-palomar.tar.gz",
-      "bundle_bytes": 2616468,
+      "bundle_bytes": 2616679,
       "lean_files": 38,
-      "sha256": "8c8ac07ea64a64a49139083e5db1e064704f5c49b9251025e53900e7e614d922",
+      "sha256": "12394b6f94a0d1b50477d980c61669c98029ecfebbd20583bbd60666970da071",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:17Z"
+      "updated_at_utc": "2026-12-25T18:35:23Z"
     },
     "david44hello/paper_weibel_threshold_every_amplitude": {
       "full_name": "david44hello/paper_weibel_threshold_every_amplitude",
@@ -37505,23 +37505,23 @@
     },
     "david44hello/paper_reduced_baum_connes_cat0_groups": {
       "full_name": "david44hello/paper_reduced_baum_connes_cat0_groups",
-      "head_sha": "0a22ff3855fe323b00654ac0af414c0eea56c8fc",
+      "head_sha": "a3a3b27a6c29699a02dddfffa84ec7af5666db0e",
       "bundle": "bundles/david44hello__paper_reduced_baum_connes_cat0_groups.tar.gz",
-      "bundle_bytes": 312666,
+      "bundle_bytes": 312822,
       "lean_files": 83,
-      "sha256": "c1e9ac309dd50ede5f584ab0bcc481905878b36ef9f41a0209e818dc71427fee",
+      "sha256": "2d4e810214ae68b76eb4f8eab60f265818ee52b1cec618dc09c68b35a350c4c4",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:37Z"
+      "updated_at_utc": "2026-12-25T18:35:21Z"
     },
     "david44hello/paper_five-spherical-zones": {
       "full_name": "david44hello/paper_five-spherical-zones",
-      "head_sha": "b8178f600b2c3b8e9d5884af58d184b19231a379",
+      "head_sha": "713753277342e3853fe24bd8f5b654b933e85681",
       "bundle": "bundles/david44hello__paper_five-spherical-zones.tar.gz",
-      "bundle_bytes": 810681,
+      "bundle_bytes": 810741,
       "lean_files": 265,
-      "sha256": "6aeed47a5a5ac89c7999c4d982295c112baae3c1676d0d6a82c2d28f211f2993",
+      "sha256": "e1fe7f5db6db326b71058e5d0b014408ff7d38b1940c3f55490e2f6dd8dc5344",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:37Z"
+      "updated_at_utc": "2026-12-25T18:35:21Z"
     },
     "DavidAvezzano/erdos-657-lean": {
       "full_name": "DavidAvezzano/erdos-657-lean",
@@ -41422,6 +41422,76 @@
       "sha256": "e9e51c5110ca72fb34a4fee6da30fca7976db4450b7815fc4480916884476b57",
       "status": "updated",
       "updated_at_utc": "2026-12-25T18:35:21Z"
+    },
+    "lfglabs-dev/lean-infer": {
+      "full_name": "lfglabs-dev/lean-infer",
+      "head_sha": "7a7929b22f8a71bf7ff452444f09066cb577f0ac",
+      "bundle": "bundles/lfglabs-dev__lean-infer.tar.gz",
+      "bundle_bytes": 263873,
+      "lean_files": 105,
+      "sha256": "c9ebfd7bf85f52786d0b49ddfca5d11a0f9bdeec5620ff343301c59878d1d729",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:21Z"
+    },
+    "david44hello/paper_boyle-handelman-1993-generalized-spectral-conjecture": {
+      "full_name": "david44hello/paper_boyle-handelman-1993-generalized-spectral-conjecture",
+      "head_sha": "7ae375a14d672532a89fa957699e2a457f105798",
+      "bundle": "bundles/david44hello__paper_boyle-handelman-1993-generalized-spectral-conjecture.tar.gz",
+      "bundle_bytes": 553333,
+      "lean_files": 39,
+      "sha256": "89329c7772eb8c9da008baeb71d1194c0e9a91c2901e4eff034a55981ab00317",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:21Z"
+    },
+    "david44hello/paper_spherical-zone-inradius": {
+      "full_name": "david44hello/paper_spherical-zone-inradius",
+      "head_sha": "5c669aa51176aa32e9f5ccecb9090f9db110853d",
+      "bundle": "bundles/david44hello__paper_spherical-zone-inradius.tar.gz",
+      "bundle_bytes": 109136,
+      "lean_files": 80,
+      "sha256": "004b8ba9390f8e0270fc5e90a8ed1f295e986c6850b8c4aa8dcd2792f8d39e56",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:22Z"
+    },
+    "0thernes/spectral-eclipse-frontier": {
+      "full_name": "0thernes/spectral-eclipse-frontier",
+      "head_sha": "e6f6cab6e35f1a70935e5eba49c0c39da763841c",
+      "bundle": "bundles/0thernes__spectral-eclipse-frontier.tar.gz",
+      "bundle_bytes": 108331,
+      "lean_files": 15,
+      "sha256": "d92449b0ad9ec5f52c4f412c3d15daadb3e31fc8573470e5241c64bdf09fc678",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:22Z"
+    },
+    "0thernes/clifford-radon-stabilizers": {
+      "full_name": "0thernes/clifford-radon-stabilizers",
+      "head_sha": "be745d372dcbfba0d3d0e57b1ba9269fae44815f",
+      "bundle": "bundles/0thernes__clifford-radon-stabilizers.tar.gz",
+      "bundle_bytes": 173632,
+      "lean_files": 16,
+      "sha256": "ac93ffcdd070473041631025e9dc95f6155f12f17f1aabf15e83e9b049e7ff13",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:22Z"
+    },
+    "david44hello/paper_bresinsky-1975-problem": {
+      "full_name": "david44hello/paper_bresinsky-1975-problem",
+      "head_sha": "5ea295464f677faaea28e0d5f90d7f49eb2088d9",
+      "bundle": "bundles/david44hello__paper_bresinsky-1975-problem.tar.gz",
+      "bundle_bytes": 213261,
+      "lean_files": 124,
+      "sha256": "228cb09baad9a7d6ce5b94b8db7f91c556df1390466cef592f6f38e2c4f319c6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:22Z"
+    },
+    "david44hello/paper_unbounded-integers-conic-mip": {
+      "full_name": "david44hello/paper_unbounded-integers-conic-mip",
+      "head_sha": "0bf510af568d04e0d9a38b52e4f490ec15269b08",
+      "bundle": "bundles/david44hello__paper_unbounded-integers-conic-mip.tar.gz",
+      "bundle_bytes": 174144,
+      "lean_files": 19,
+      "sha256": "d35a31eec503531c6cd2ae64267afaf72190ce3bc8b54040aca204be1c4e7e9b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:23Z"
     }
   }
 }
