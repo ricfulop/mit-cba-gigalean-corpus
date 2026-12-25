@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-25T06:42:22Z",
+  "updated_at_utc": "2026-12-25T06:42:27Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -17695,13 +17695,13 @@
     },
     "timbrigham/lean-mind-map": {
       "full_name": "timbrigham/lean-mind-map",
-      "head_sha": "a78250a8f794803c38faff934569a1d2f8568236",
+      "head_sha": "c9e934930324fb6aef51a26ee000a525ff7340c1",
       "bundle": "bundles/timbrigham__lean-mind-map.tar.gz",
-      "bundle_bytes": 141078,
-      "lean_files": 65,
-      "sha256": "f485a44deef3f53d2272407a108c2ca32f27aecbc6321b6749146cafc5e32222",
+      "bundle_bytes": 143748,
+      "lean_files": 69,
+      "sha256": "7b0b88069045b329d74f8dd92b5144492877fa502a4e521c78490f9afcc9b914",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:05Z"
+      "updated_at_utc": "2026-12-25T06:41:20Z"
     },
     "mathdiscoveries/curling-number-conjecture-partial": {
       "full_name": "mathdiscoveries/curling-number-conjecture-partial",
@@ -23865,13 +23865,13 @@
     },
     "bocowgill/uniform-nash-spline-certificates": {
       "full_name": "bocowgill/uniform-nash-spline-certificates",
-      "head_sha": "421f1479304b5a63509301e69644f2c89c941820",
+      "head_sha": "cd8937928432b38ed77a3a58256db0c1c8c229d1",
       "bundle": "bundles/bocowgill__uniform-nash-spline-certificates.tar.gz",
-      "bundle_bytes": 390500,
+      "bundle_bytes": 390491,
       "lean_files": 190,
-      "sha256": "e2fe6595927bdd9bfd955dce727b0d3968f16155d7f1492c3a04ffe99e01f2b8",
+      "sha256": "bf8e7324ae4f2dd741046b139d7ba19810c122c9aac90c29910a4860111411a8",
       "status": "updated",
-      "updated_at_utc": "2026-12-21T06:46:56Z"
+      "updated_at_utc": "2026-12-25T06:41:20Z"
     },
     "math-optimization-problems/c91a-edit-distance": {
       "full_name": "math-optimization-problems/c91a-edit-distance",
@@ -33325,13 +33325,13 @@
     },
     "ysf/lean-proofs": {
       "full_name": "ysf/lean-proofs",
-      "head_sha": "20512b75336369c61cdbb47174726311023d43b6",
+      "head_sha": "802be808afba673e78a2a7d7e106337ed9ff42c7",
       "bundle": "bundles/ysf__lean-proofs.tar.gz",
-      "bundle_bytes": 236257,
-      "lean_files": 22,
-      "sha256": "ecee94e448ecd7fbcacce7633c6d3a5348ce047e8cbc11c148a95f0e370ddc7d",
+      "bundle_bytes": 300212,
+      "lean_files": 26,
+      "sha256": "5565ac5dc854d1a427508d9f5d9912432f3f7badfad090957385105e1e16feaa",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T18:34:39Z"
+      "updated_at_utc": "2026-12-25T06:41:20Z"
     },
     "hyperpolymath/marches": {
       "full_name": "hyperpolymath/marches",
@@ -36352,6 +36352,126 @@
       "sha256": "81a105e5f6612e766642cb9bee63b232c81a37a78688784e8612fd45d2ba9ca5",
       "status": "updated",
       "updated_at_utc": "2026-12-25T06:41:20Z"
+    },
+    "ATOMSLab/LeanGenetics": {
+      "full_name": "ATOMSLab/LeanGenetics",
+      "head_sha": "0b0d8265cf24dc912357e8624532cf865aa0905d",
+      "bundle": "bundles/ATOMSLab__LeanGenetics.tar.gz",
+      "bundle_bytes": 4611,
+      "lean_files": 4,
+      "sha256": "f12399f5e0707b58fec90cbeb0f03050ef271f42b3439b4cc200ab6696316d03",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:20Z"
+    },
+    "ryzfsu/quadratic-powers-repeated-prime-supports": {
+      "full_name": "ryzfsu/quadratic-powers-repeated-prime-supports",
+      "head_sha": "1a50d1d660f4182cf6bcd5567b45fd5c49283ad8",
+      "bundle": "bundles/ryzfsu__quadratic-powers-repeated-prime-supports.tar.gz",
+      "bundle_bytes": 80033,
+      "lean_files": 45,
+      "sha256": "9e824706d203d81e19ae73296b4d5d109555d9b18e497fc2099163e3d927a82e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:20Z"
+    },
+    "innov8ion/counterexample-etzion": {
+      "full_name": "innov8ion/counterexample-etzion",
+      "head_sha": "759df78fa52c9fb52671f4881f1a8754eb334c63",
+      "bundle": "bundles/innov8ion__counterexample-etzion.tar.gz",
+      "bundle_bytes": 186709,
+      "lean_files": 38,
+      "sha256": "9f952bdc48416f12f423de0204c393b3ae32e38a3cff71a7ac09beaa3799b076",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:20Z"
+    },
+    "VanGogh7777/c180-lean": {
+      "full_name": "VanGogh7777/c180-lean",
+      "head_sha": "7c0a4e34c8710b683a74c848dea9c6483a7f2862",
+      "bundle": "bundles/VanGogh7777__c180-lean.tar.gz",
+      "bundle_bytes": 29087,
+      "lean_files": 17,
+      "sha256": "6784655e7d559d42c84930911039f99e30797b9ad1381382f55a23459de17d1b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:20Z"
+    },
+    "alislille/alemetria-trade-volume-gaps": {
+      "full_name": "alislille/alemetria-trade-volume-gaps",
+      "head_sha": "212779b960ff135aa962b32dbe0eb349ef658e22",
+      "bundle": "bundles/alislille__alemetria-trade-volume-gaps.tar.gz",
+      "bundle_bytes": 117669,
+      "lean_files": 47,
+      "sha256": "26da3d5e9c2006acbef21fc193bc22eba90f4db9a496c591d40b3493391a5792",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:20Z"
+    },
+    "Govindest/sharp-rainbow-matching": {
+      "full_name": "Govindest/sharp-rainbow-matching",
+      "head_sha": "abc49c714178ec50a57cee86f3038e17be1e7398",
+      "bundle": "bundles/Govindest__sharp-rainbow-matching.tar.gz",
+      "bundle_bytes": 28849,
+      "lean_files": 12,
+      "sha256": "a5a98196d4308918c04d80f045ed73478abb175ce1dc729a9550b4b297ae1c68",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:20Z"
+    },
+    "yxchen-leo/smooth-renyi-grouping": {
+      "full_name": "yxchen-leo/smooth-renyi-grouping",
+      "head_sha": "cfa890068b687441dd914c19ae1efab235557db4",
+      "bundle": "bundles/yxchen-leo__smooth-renyi-grouping.tar.gz",
+      "bundle_bytes": 72514,
+      "lean_files": 38,
+      "sha256": "3288418e8a7d636898ef3bc709dbffe8e18539d420a3ad3e244cad0d1cd93052",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:21Z"
+    },
+    "formal-network-science/lean4-menger1927": {
+      "full_name": "formal-network-science/lean4-menger1927",
+      "head_sha": "1af941fccf821bcb921aebd7c55a69c751f7de96",
+      "bundle": "bundles/formal-network-science__lean4-menger1927.tar.gz",
+      "bundle_bytes": 258834,
+      "lean_files": 68,
+      "sha256": "ed8730f4c78cab675750c1bb1e64a4679910298a33e4e5e69426d43989485fa6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:21Z"
+    },
+    "haoruilee/jsp-000568-lean": {
+      "full_name": "haoruilee/jsp-000568-lean",
+      "head_sha": "dfd44ff05e8d0fab7d784030ca92d2fd3954a091",
+      "bundle": "bundles/haoruilee__jsp-000568-lean.tar.gz",
+      "bundle_bytes": 474828,
+      "lean_files": 94,
+      "sha256": "0a066164a12f51656e7fbf6dd949876004b36b76ad5d480dcdc31d394a51556c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:21Z"
+    },
+    "YuguangTong/formal-conjectures-proofs": {
+      "full_name": "YuguangTong/formal-conjectures-proofs",
+      "head_sha": "0e1c5c5e59fd3a3a17b27e802a59d9578468fb1c",
+      "bundle": "bundles/YuguangTong__formal-conjectures-proofs.tar.gz",
+      "bundle_bytes": 526882,
+      "lean_files": 50,
+      "sha256": "0b10340173e2cb351169558a249249f98fc199127d7e4fb809042d3de064e796",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:21Z"
+    },
+    "mandolin/mandolin-maths-r39-structural-lean": {
+      "full_name": "mandolin/mandolin-maths-r39-structural-lean",
+      "head_sha": "acd4a2dd157b9d81c8c65e79fb1d76ec179fa03d",
+      "bundle": "bundles/mandolin__mandolin-maths-r39-structural-lean.tar.gz",
+      "bundle_bytes": 172141,
+      "lean_files": 143,
+      "sha256": "9c266a6d821fd0cd219623f4af4230d9b229a7d237e2edc5cf20a7278f71672e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:21Z"
+    },
+    "Arthur742Ramos/blackwell-approachability-lean": {
+      "full_name": "Arthur742Ramos/blackwell-approachability-lean",
+      "head_sha": "2cbbb65c113e12371cb83d8869b84b9887bd669b",
+      "bundle": "bundles/Arthur742Ramos__blackwell-approachability-lean.tar.gz",
+      "bundle_bytes": 49818,
+      "lean_files": 19,
+      "sha256": "d3c2f09d98cd4bf2578230084bad3ae6a5dda31ac01797d5743e3f2517c44666",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:21Z"
     }
   }
 }
