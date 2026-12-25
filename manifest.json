@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-25T18:35:16Z",
+  "updated_at_utc": "2026-12-25T18:35:25Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -39862,6 +39862,156 @@
       "sha256": "597b43a87e011720a0846e6fb81bb828a0aefac7758c1682e22a000fd6d92de8",
       "status": "updated",
       "updated_at_utc": "2026-12-25T18:34:56Z"
+    },
+    "yooeonwoo/inscribed-rectangle-lean": {
+      "full_name": "yooeonwoo/inscribed-rectangle-lean",
+      "head_sha": "43a58b61ddccbdba3aef2d832fc399408ada3cef",
+      "bundle": "bundles/yooeonwoo__inscribed-rectangle-lean.tar.gz",
+      "bundle_bytes": 56831,
+      "lean_files": 4,
+      "sha256": "c58dc83119d1fe4a3a505f4f71f80eae48d8f9338f3d28feae77d9ab8d278e7d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:56Z"
+    },
+    "yooeonwoo/lehmer-mahler-measure-lean": {
+      "full_name": "yooeonwoo/lehmer-mahler-measure-lean",
+      "head_sha": "eeefaf1a1c6f3f20be4cbaa4101171f10d7ce761",
+      "bundle": "bundles/yooeonwoo__lehmer-mahler-measure-lean.tar.gz",
+      "bundle_bytes": 57365,
+      "lean_files": 6,
+      "sha256": "2160a256671f8337a4d6f77c68c7a261974d62dd152f93987d9e293195ad984b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:56Z"
+    },
+    "yooeonwoo/kaplansky-direct-finiteness-char0-lean": {
+      "full_name": "yooeonwoo/kaplansky-direct-finiteness-char0-lean",
+      "head_sha": "57237064bb86117a8fc3e0a02b6a7aad5a52dffa",
+      "bundle": "bundles/yooeonwoo__kaplansky-direct-finiteness-char0-lean.tar.gz",
+      "bundle_bytes": 12182,
+      "lean_files": 4,
+      "sha256": "e6f63a5dc819905383bcfd73b65e6b6bd303f34430bab530c62c019021bf06b3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:56Z"
+    },
+    "yooeonwoo/markoff-mod-p-lean": {
+      "full_name": "yooeonwoo/markoff-mod-p-lean",
+      "head_sha": "f81ed7e2fe77ae248b7a7f881bed2867ef1fcb7e",
+      "bundle": "bundles/yooeonwoo__markoff-mod-p-lean.tar.gz",
+      "bundle_bytes": 20395,
+      "lean_files": 8,
+      "sha256": "5a9d44a75332ee3a847a4b0c0ca5fb4ee4bad6feb31063dea7ab5217c7263f41",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:57Z"
+    },
+    "yooeonwoo/maxwell-conjecture-lean": {
+      "full_name": "yooeonwoo/maxwell-conjecture-lean",
+      "head_sha": "eb3634eb3ea906a68c4dee1a4cc55f14910fa776",
+      "bundle": "bundles/yooeonwoo__maxwell-conjecture-lean.tar.gz",
+      "bundle_bytes": 60819,
+      "lean_files": 22,
+      "sha256": "8c1d53ab4ac4e5283ddc3d5fce9027ef4ff7018a66b71e8d53c15090d666d612",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:57Z"
+    },
+    "yooeonwoo/microscopic-weighting-lean": {
+      "full_name": "yooeonwoo/microscopic-weighting-lean",
+      "head_sha": "b5fecc91612eccf44a4a5a92213bbc3c5f13f42a",
+      "bundle": "bundles/yooeonwoo__microscopic-weighting-lean.tar.gz",
+      "bundle_bytes": 20311,
+      "lean_files": 5,
+      "sha256": "ba825f359d18c1670a9fe81b90b23d17b073d7ef88025ead4a8cbcf65684bab7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:57Z"
+    },
+    "yooeonwoo/perm-erdos-szekeres-lean": {
+      "full_name": "yooeonwoo/perm-erdos-szekeres-lean",
+      "head_sha": "9b94defe1efa02d095aab84a3fa24541a597ceef",
+      "bundle": "bundles/yooeonwoo__perm-erdos-szekeres-lean.tar.gz",
+      "bundle_bytes": 18844,
+      "lean_files": 12,
+      "sha256": "13ecb568d7de195027146935843ebc513acc3aea9a677852e1aa7347cbb5d58c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:57Z"
+    },
+    "yooeonwoo/one-two-three-conjecture-lean": {
+      "full_name": "yooeonwoo/one-two-three-conjecture-lean",
+      "head_sha": "ce9d868ab06da017742a70b94dfe036adc1e279f",
+      "bundle": "bundles/yooeonwoo__one-two-three-conjecture-lean.tar.gz",
+      "bundle_bytes": 48665,
+      "lean_files": 30,
+      "sha256": "c6e8861e8340f7ef4da8b8b53e5ca9718e706480bbeaf4f07a13be775bd0bc0d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:57Z"
+    },
+    "yooeonwoo/ramsey-r3k-short-lean": {
+      "full_name": "yooeonwoo/ramsey-r3k-short-lean",
+      "head_sha": "e91e7dd9f968390db8767c33ab3908d65b33f0b0",
+      "bundle": "bundles/yooeonwoo__ramsey-r3k-short-lean.tar.gz",
+      "bundle_bytes": 56468,
+      "lean_files": 24,
+      "sha256": "9e533f94c8f2bbece4ed7486cf2a2a520a1fa282619657635786b2e3d405a796",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:57Z"
+    },
+    "yooeonwoo/moreira-monochromatic-sum-product-lean": {
+      "full_name": "yooeonwoo/moreira-monochromatic-sum-product-lean",
+      "head_sha": "bb80234fe1e14e6c7e3316969cb267eff506a69e",
+      "bundle": "bundles/yooeonwoo__moreira-monochromatic-sum-product-lean.tar.gz",
+      "bundle_bytes": 11648,
+      "lean_files": 4,
+      "sha256": "9212c342f4e18719c68add02cc1404cbbc165acacf744abc9915ed6bfeff5d0f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:57Z"
+    },
+    "yooeonwoo/sierksma-seven-points-lean": {
+      "full_name": "yooeonwoo/sierksma-seven-points-lean",
+      "head_sha": "9750d4225180540bd198dac26fb9ad9420012b74",
+      "bundle": "bundles/yooeonwoo__sierksma-seven-points-lean.tar.gz",
+      "bundle_bytes": 134922,
+      "lean_files": 34,
+      "sha256": "322fd474d68ca954f7a17802ffbf077d9938a337e54ad7b6d65db515c0cb829f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:57Z"
+    },
+    "yooeonwoo/small-cohen-macaulay-dim2-lean": {
+      "full_name": "yooeonwoo/small-cohen-macaulay-dim2-lean",
+      "head_sha": "2fac8c10350601c86af8306bbc301be7abc2259c",
+      "bundle": "bundles/yooeonwoo__small-cohen-macaulay-dim2-lean.tar.gz",
+      "bundle_bytes": 16634,
+      "lean_files": 5,
+      "sha256": "652beb2430a4e20650da1748025418982b5847ccac7b3f0684f14221ec3eff56",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:57Z"
+    },
+    "yooeonwoo/spectral-radius-perturbation-lean": {
+      "full_name": "yooeonwoo/spectral-radius-perturbation-lean",
+      "head_sha": "15cd775f688c4a2c6b3f7e85b205b67963a12cb5",
+      "bundle": "bundles/yooeonwoo__spectral-radius-perturbation-lean.tar.gz",
+      "bundle_bytes": 25301,
+      "lean_files": 5,
+      "sha256": "bdf45a02f7f1ae438e3eb9d182f616ed740bac17a156c6698c5545aaa9245798",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:57Z"
+    },
+    "yooeonwoo/sidorenko-conjecture-cases-lean": {
+      "full_name": "yooeonwoo/sidorenko-conjecture-cases-lean",
+      "head_sha": "ff6b550885f9a64971bfdcb8572c1699ab5f6b01",
+      "bundle": "bundles/yooeonwoo__sidorenko-conjecture-cases-lean.tar.gz",
+      "bundle_bytes": 41301,
+      "lean_files": 10,
+      "sha256": "b43b9b2f6ba751dee4066ac8e61b8c563be2dd74fa1403b575b0ba0a7610fa68",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:58Z"
+    },
+    "yooeonwoo/spencer-six-standard-deviations-lean": {
+      "full_name": "yooeonwoo/spencer-six-standard-deviations-lean",
+      "head_sha": "46e4c2b1b74a87056d19edb44d3bc1d46506e8dd",
+      "bundle": "bundles/yooeonwoo__spencer-six-standard-deviations-lean.tar.gz",
+      "bundle_bytes": 22258,
+      "lean_files": 4,
+      "sha256": "569d9336a879ae830d28b36daeeb3369971075bd57bae4b325c7c10c7923575a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:58Z"
     }
   }
 }
