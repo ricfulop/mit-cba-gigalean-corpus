@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-25T06:42:47Z",
+  "updated_at_utc": "2026-12-25T06:42:52Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -13105,13 +13105,13 @@
     },
     "twinheterodox/game-theory": {
       "full_name": "twinheterodox/game-theory",
-      "head_sha": "3dcf75e3b4956def57a6dfda421813d2280329d0",
+      "head_sha": "787e413651e94b0662759e816ea0622dfacff2c7",
       "bundle": "bundles/twinheterodox__game-theory.tar.gz",
-      "bundle_bytes": 347279,
+      "bundle_bytes": 347307,
       "lean_files": 185,
-      "sha256": "9a8a98d5bc58595ec9a29def06d842ae8fdbfd0933170bcb68f0790f5090fba1",
+      "sha256": "b167b2f675d1e550eb46f7c6e8a373f82c52d3f935823f5e811605c418e704d3",
       "status": "updated",
-      "updated_at_utc": "2026-12-16T18:34:49Z"
+      "updated_at_utc": "2026-12-25T06:41:30Z"
     },
     "ryzfsu/polynomial-prime-sums-prescribed-degrees": {
       "full_name": "ryzfsu/polynomial-prime-sums-prescribed-degrees",
@@ -14385,13 +14385,13 @@
     },
     "macgregor-sudo/finite-quantum-memory": {
       "full_name": "macgregor-sudo/finite-quantum-memory",
-      "head_sha": "cfa30b0baf15776a75eb6007e1189391b1891b56",
+      "head_sha": "cdf025c7d691b0a3f8927e4fdb3269efb4e4f1f1",
       "bundle": "bundles/macgregor-sudo__finite-quantum-memory.tar.gz",
-      "bundle_bytes": 938731,
+      "bundle_bytes": 947443,
       "lean_files": 507,
-      "sha256": "aea23bd2bbad3d9ebf8101f4a4e1d8c4046502e05eaf531ba7be9b00294da953",
+      "sha256": "1ed446831a00270fc8e4bb1d703f675c5e352c3c7248b4347b46d728ca48ced1",
       "status": "updated",
-      "updated_at_utc": "2026-12-11T06:48:45Z"
+      "updated_at_utc": "2026-12-25T06:41:31Z"
     },
     "ryanncode/tensor-sieve": {
       "full_name": "ryanncode/tensor-sieve",
@@ -22645,13 +22645,13 @@
     },
     "MBimrose/formal-results": {
       "full_name": "MBimrose/formal-results",
-      "head_sha": "3af3463112d46c7166c8c35e0ea863322b33b811",
+      "head_sha": "0577eab82fab7e6120d87198b859469364e73a97",
       "bundle": "bundles/MBimrose__formal-results.tar.gz",
-      "bundle_bytes": 179903,
-      "lean_files": 7,
-      "sha256": "b48c8c7e151a29b22d08c4ed2cce342b64a55af81304b2d232b62c7998d6404d",
+      "bundle_bytes": 239364,
+      "lean_files": 9,
+      "sha256": "f8d9ee13f798693714cd2f0871d4e0761a7bfd0ca47ae7e016f3825b89dec923",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T18:34:43Z"
+      "updated_at_utc": "2026-12-25T06:41:30Z"
     },
     "RaduVintan/online-hypergraph-matching": {
       "full_name": "RaduVintan/online-hypergraph-matching",
@@ -22745,13 +22745,13 @@
     },
     "pragyaangaur/discrete-geometry-palomar": {
       "full_name": "pragyaangaur/discrete-geometry-palomar",
-      "head_sha": "53d39697cae9dd2262eeeb4957e6718e16906f4c",
+      "head_sha": "703e5f47c3c301dcebd182984ee1677ad157b183",
       "bundle": "bundles/pragyaangaur__discrete-geometry-palomar.tar.gz",
-      "bundle_bytes": 220852,
-      "lean_files": 80,
-      "sha256": "259b7cd6b522a231f0119d67b905dab75c8387f7b359145155a164118261de81",
+      "bundle_bytes": 302625,
+      "lean_files": 125,
+      "sha256": "7dbd2460816fdc7f9edaf1b60c387b3e2aace6da469a879a0ef9c4093738a8d0",
       "status": "updated",
-      "updated_at_utc": "2026-12-20T06:38:17Z"
+      "updated_at_utc": "2026-12-25T06:41:30Z"
     },
     "Leo66Gao/erdos509-palomar": {
       "full_name": "Leo66Gao/erdos509-palomar",
@@ -29055,13 +29055,13 @@
     },
     "david44hello/paper_blackadar_1985_semiprojective_two_sphere": {
       "full_name": "david44hello/paper_blackadar_1985_semiprojective_two_sphere",
-      "head_sha": "1df66249e051586d4af209e56c1e2fe524956a44",
+      "head_sha": "c14a241c19e3fbc96f1bb4aae18baa8d877423fc",
       "bundle": "bundles/david44hello__paper_blackadar_1985_semiprojective_two_sphere.tar.gz",
-      "bundle_bytes": 136918,
+      "bundle_bytes": 136919,
       "lean_files": 48,
-      "sha256": "ccfb7d878f2675db12e3501be28cfc414a66849a5737365ba18ef3cec93d5923",
+      "sha256": "b5effdeefcb99a5eae1eb38707b132416563c64ec08a25cbf216df5b43379130",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T06:41:47Z"
+      "updated_at_utc": "2026-12-25T06:41:30Z"
     },
     "haoruilee/jsp-000364-lean": {
       "full_name": "haoruilee/jsp-000364-lean",
@@ -31195,13 +31195,13 @@
     },
     "conao3/lean-leanassay": {
       "full_name": "conao3/lean-leanassay",
-      "head_sha": "e13db624326c0b776f8486924462b5ee87937f08",
+      "head_sha": "543a423ab1d340afc26d91c5cdd0f027c76744cf",
       "bundle": "bundles/conao3__lean-leanassay.tar.gz",
-      "bundle_bytes": 61819,
-      "lean_files": 62,
-      "sha256": "fd277c6000ea4f1112a09c44ccf348749e56b33964443c7009ddeea6c463e770",
+      "bundle_bytes": 69434,
+      "lean_files": 67,
+      "sha256": "28ce74ced01f8808121a3a4740c5557d25ab160a9b64336c1de1cc224ece4d87",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T06:41:46Z"
+      "updated_at_utc": "2026-12-25T06:41:29Z"
     },
     "kkaunda/spgf": {
       "full_name": "kkaunda/spgf",
@@ -37022,6 +37022,96 @@
       "sha256": "869fac4a2e41a40882a68c80abeff2dac0c6030bfbfbafdaba42f5625e683e9f",
       "status": "updated",
       "updated_at_utc": "2026-12-25T06:41:29Z"
+    },
+    "0thernes/p-vs-np-frontier-lab": {
+      "full_name": "0thernes/p-vs-np-frontier-lab",
+      "head_sha": "1c61485a1a486c49a0b3f0b88f50bbef226df232",
+      "bundle": "bundles/0thernes__p-vs-np-frontier-lab.tar.gz",
+      "bundle_bytes": 98343,
+      "lean_files": 17,
+      "sha256": "5d5805297ef7de71f3ebca9899dd548df2725ce4b774be0aa6c3c14e826f48a8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:30Z"
+    },
+    "lpkralv/phi2-natural-boundary": {
+      "full_name": "lpkralv/phi2-natural-boundary",
+      "head_sha": "d4b9be10538d8b600f6e89fdd9b891d85588ad5e",
+      "bundle": "bundles/lpkralv__phi2-natural-boundary.tar.gz",
+      "bundle_bytes": 231934,
+      "lean_files": 175,
+      "sha256": "fecd1b9bb0f49a99b1009c1f166e81b1e67a763bd4583cdc5bc73203c2cc87bc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:30Z"
+    },
+    "david44hello/paper_dirichlet-optimal-shapes-converge-to-ball": {
+      "full_name": "david44hello/paper_dirichlet-optimal-shapes-converge-to-ball",
+      "head_sha": "1fb23e32d9ca755a54c89cd7ad0f792005f3442b",
+      "bundle": "bundles/david44hello__paper_dirichlet-optimal-shapes-converge-to-ball.tar.gz",
+      "bundle_bytes": 348919,
+      "lean_files": 46,
+      "sha256": "676e5b6934033c04c9793f4151f244fbb750d6a0ba71eaf2b125ebe0306448f2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:30Z"
+    },
+    "ixixi/floor-product-approximation": {
+      "full_name": "ixixi/floor-product-approximation",
+      "head_sha": "dee0957c50df7843bdb6ecf100c6eeaabc9961dc",
+      "bundle": "bundles/ixixi__floor-product-approximation.tar.gz",
+      "bundle_bytes": 163198,
+      "lean_files": 103,
+      "sha256": "34125a7f884360adaf3a8e93876bd9cc20c0daa3c3dec6f28594e3293252e3d1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:30Z"
+    },
+    "DICTOR-Master/heptahedra-carbon-cages-lean": {
+      "full_name": "DICTOR-Master/heptahedra-carbon-cages-lean",
+      "head_sha": "91f9b8fece62d2c2635dccb4c7eed9db11966581",
+      "bundle": "bundles/DICTOR-Master__heptahedra-carbon-cages-lean.tar.gz",
+      "bundle_bytes": 542593,
+      "lean_files": 107,
+      "sha256": "18e2769d454a1cf8d7d3e435cad1cb73fdc592ef62a1ceae053ff0937c9fd322",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:31Z"
+    },
+    "huitseeker/zk-in-starks-lean": {
+      "full_name": "huitseeker/zk-in-starks-lean",
+      "head_sha": "748802b6a925d0e5c3c84674612f1c5c77315ab2",
+      "bundle": "bundles/huitseeker__zk-in-starks-lean.tar.gz",
+      "bundle_bytes": 175185,
+      "lean_files": 55,
+      "sha256": "02ea4deba457ddfaacfaedd8d804d18ed1c0ff5145daf3bc8019bdb67c8ec745",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:31Z"
+    },
+    "ixixi/mills-hausdorff-fourier": {
+      "full_name": "ixixi/mills-hausdorff-fourier",
+      "head_sha": "afdebb40127fcfc62b840f1d78964633542159ac",
+      "bundle": "bundles/ixixi__mills-hausdorff-fourier.tar.gz",
+      "bundle_bytes": 162897,
+      "lean_files": 104,
+      "sha256": "567aff1fc7bd2616f48c65b62d72ae34a32bbe176be77622453e4423e4460601",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:31Z"
+    },
+    "VanGogh7777/c187-lean": {
+      "full_name": "VanGogh7777/c187-lean",
+      "head_sha": "5a2d0020ad2ac6e485f2633600af6b6a7af5dc21",
+      "bundle": "bundles/VanGogh7777__c187-lean.tar.gz",
+      "bundle_bytes": 562143,
+      "lean_files": 387,
+      "sha256": "e438aa6b964b17cceb77e71f4b84ae72891ad18a7925967c28f55c81f1fcb4d3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:31Z"
+    },
+    "AItoBit/Erdos-problemas-abiertos": {
+      "full_name": "AItoBit/Erdos-problemas-abiertos",
+      "head_sha": "14b44ae6054d398c27811cca29d175680142333d",
+      "bundle": "bundles/AItoBit__Erdos-problemas-abiertos.tar.gz",
+      "bundle_bytes": 56405,
+      "lean_files": 45,
+      "sha256": "7b5a51a0da643df4401b5bab748edda9ad3724c631d03a7d4bc2ba27bd29ca56",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:31Z"
     }
   }
 }
