@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-25T18:36:09Z",
+  "updated_at_utc": "2026-12-25T18:36:14Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -24695,13 +24695,13 @@
     },
     "ymontenegro/formal-conjectures-palomar": {
       "full_name": "ymontenegro/formal-conjectures-palomar",
-      "head_sha": "4e68b72228fc2656cf921a2b8e8f7de0dc4d349d",
+      "head_sha": "6840d5b080e7a6535d10bf8ce4760b9290ffd2ae",
       "bundle": "bundles/ymontenegro__formal-conjectures-palomar.tar.gz",
-      "bundle_bytes": 230981,
+      "bundle_bytes": 300591,
       "lean_files": 131,
-      "sha256": "2962646a1347984d8218627a8a695d6643020f3b3e743554b7a621f5a83819d2",
+      "sha256": "fe7a440a0af49474bf67885be9b4d2338a11806602d0ed9eea5961553868cdd6",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:18Z"
+      "updated_at_utc": "2026-12-25T18:35:12Z"
     },
     "Ranbaixin/tribonacci-shift-complexity": {
       "full_name": "Ranbaixin/tribonacci-shift-complexity",
@@ -26135,13 +26135,13 @@
     },
     "TomaszHoogendijk/palomar-proofs": {
       "full_name": "TomaszHoogendijk/palomar-proofs",
-      "head_sha": "898b76d8698a9e448d2ada4ca0aa257382d52847",
+      "head_sha": "7ff07eda718d56f2667b9cd3df2cafd5b8aad7e0",
       "bundle": "bundles/TomaszHoogendijk__palomar-proofs.tar.gz",
-      "bundle_bytes": 251483,
+      "bundle_bytes": 482894,
       "lean_files": 78,
-      "sha256": "7b964466cc474de57a509fe79e6f1e48a442799cd37e9b8a4662e6cdb8dfd0ce",
+      "sha256": "b72fec8cc6a2757ec799892f8653340573b9306784b123d9c69b91c2fda87a6b",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:19Z"
+      "updated_at_utc": "2026-12-25T18:35:12Z"
     },
     "DICTOR-Master/held-by-shape-lean": {
       "full_name": "DICTOR-Master/held-by-shape-lean",
@@ -28385,13 +28385,13 @@
     },
     "rolottr/erdos-563-balanced-subsets": {
       "full_name": "rolottr/erdos-563-balanced-subsets",
-      "head_sha": "0ec06e78c56fc9fb17a34bb99752b3743c631684",
+      "head_sha": "8229bf8580468baaef824d4bb55e309a14a871d7",
       "bundle": "bundles/rolottr__erdos-563-balanced-subsets.tar.gz",
-      "bundle_bytes": 78492,
-      "lean_files": 14,
-      "sha256": "bdb25acc93640c9be28f359d247ce7af8ada460d9907574af59ea9f870d313d1",
+      "bundle_bytes": 117768,
+      "lean_files": 17,
+      "sha256": "6d3af35fabb6748db45eb6be5d1f1826cf7d4685ee51f94dcf029f161b255b98",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T06:41:35Z"
+      "updated_at_utc": "2026-12-25T18:35:12Z"
     },
     "bocowgill/chess-pawn-development": {
       "full_name": "bocowgill/chess-pawn-development",
@@ -40972,6 +40972,126 @@
       "sha256": "8efde6c6f196fff31cad2b7f3890c2d2fe49041e0e2b8b9bb73ba9cdc00de16c",
       "status": "updated",
       "updated_at_utc": "2026-12-25T18:35:11Z"
+    },
+    "p-form/wowii426-lean": {
+      "full_name": "p-form/wowii426-lean",
+      "head_sha": "7707d9ee484fc164a2049e9c25685dbcaf41fee3",
+      "bundle": "bundles/p-form__wowii426-lean.tar.gz",
+      "bundle_bytes": 8268,
+      "lean_files": 2,
+      "sha256": "5161040ba7308e9c6d1249ccd1bc136b7f9d9cab8cf4ba843a06becfb37c7e8a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:11Z"
+    },
+    "mathdiscoveries/cheese-cut": {
+      "full_name": "mathdiscoveries/cheese-cut",
+      "head_sha": "39c8d5b67d7fd7e485259993afd8a2ceb0dd02e4",
+      "bundle": "bundles/mathdiscoveries__cheese-cut.tar.gz",
+      "bundle_bytes": 196608,
+      "lean_files": 23,
+      "sha256": "59870cd42861ea7f6c9f9d0ddcb11488a4a04a0901dfda17c05e29630780aa52",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:11Z"
+    },
+    "mikesellitto/clar-covering-polynomial": {
+      "full_name": "mikesellitto/clar-covering-polynomial",
+      "head_sha": "fd31d7bf7db6936f0e4279f2276f2c70c3b685a0",
+      "bundle": "bundles/mikesellitto__clar-covering-polynomial.tar.gz",
+      "bundle_bytes": 257759,
+      "lean_files": 14,
+      "sha256": "503f218e069eb20c898efa67a9c9d5983d07059223f669bda256b76c2bb0e483",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:12Z"
+    },
+    "p-form/wowii162-lean": {
+      "full_name": "p-form/wowii162-lean",
+      "head_sha": "2f47399e4cb9983dd0d5f63dedb59fcf79bd3515",
+      "bundle": "bundles/p-form__wowii162-lean.tar.gz",
+      "bundle_bytes": 10298,
+      "lean_files": 2,
+      "sha256": "bd188a45c0c94731b22bddbeeb220b51afbb1c0a1780f4238601af463e46f1de",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:12Z"
+    },
+    "borkchop/weak-eth-bridge-palomar": {
+      "full_name": "borkchop/weak-eth-bridge-palomar",
+      "head_sha": "2c60b3f493c8be5074b4bbec7c10642eca476d78",
+      "bundle": "bundles/borkchop__weak-eth-bridge-palomar.tar.gz",
+      "bundle_bytes": 230088,
+      "lean_files": 104,
+      "sha256": "f17175743c0b5a3a1d23868074ab19039e2f5d371762b9682cd2ded9467ea7cf",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:12Z"
+    },
+    "p-form/wowii427-lean": {
+      "full_name": "p-form/wowii427-lean",
+      "head_sha": "ca0fee5b1ac5e473cc8a071ec49e25cfbdd9d924",
+      "bundle": "bundles/p-form__wowii427-lean.tar.gz",
+      "bundle_bytes": 10948,
+      "lean_files": 2,
+      "sha256": "660a3bb7148a2034d9d39920fa96f30b73767586e1c10783b8365d9d657e7398",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:12Z"
+    },
+    "rkielgpt-creator/same-game-nondfinite-lean": {
+      "full_name": "rkielgpt-creator/same-game-nondfinite-lean",
+      "head_sha": "391892e1670f5abee7b648e36d284bc1f5b40104",
+      "bundle": "bundles/rkielgpt-creator__same-game-nondfinite-lean.tar.gz",
+      "bundle_bytes": 241854,
+      "lean_files": 124,
+      "sha256": "052b5aa980b42e73a6d40259709135f45f4eee6b147a64e302975dbe7f2ae916",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:12Z"
+    },
+    "mathdiscoveries/strong-dirac": {
+      "full_name": "mathdiscoveries/strong-dirac",
+      "head_sha": "28bb0be908f3be98a86620fb62ebc7a159adfbbe",
+      "bundle": "bundles/mathdiscoveries__strong-dirac.tar.gz",
+      "bundle_bytes": 121584,
+      "lean_files": 10,
+      "sha256": "b26a85d0e90f979cf3c81b3a3256d2018bf33405d10b6fe608a8b96cf173fd5d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:12Z"
+    },
+    "rkielgpt-creator/laguerre-umemura-lean": {
+      "full_name": "rkielgpt-creator/laguerre-umemura-lean",
+      "head_sha": "b8d3c3da8ee199b63fae65f2996665fcb4ad6172",
+      "bundle": "bundles/rkielgpt-creator__laguerre-umemura-lean.tar.gz",
+      "bundle_bytes": 220112,
+      "lean_files": 162,
+      "sha256": "c693744de10943880d247010171d1a367de248b3a9e24e84e30c67204cd10068",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:13Z"
+    },
+    "ad-he-nx/rivest-vuillemin-lean": {
+      "full_name": "ad-he-nx/rivest-vuillemin-lean",
+      "head_sha": "43726da44c5cd0484ca320f5496256c227cb870b",
+      "bundle": "bundles/ad-he-nx__rivest-vuillemin-lean.tar.gz",
+      "bundle_bytes": 40048,
+      "lean_files": 18,
+      "sha256": "1484d6b3eea9e8f3e60a3f26dac8516a443674877a68567bcd3bd05654dd48ce",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:13Z"
+    },
+    "alialiev78/Pyatov_Saponov_Gurevich_Quantum_Characteristic_Identities_Lean4": {
+      "full_name": "alialiev78/Pyatov_Saponov_Gurevich_Quantum_Characteristic_Identities_Lean4",
+      "head_sha": "f420b82d1778276ff67ed81b46c39a056e1e5cd4",
+      "bundle": "bundles/alialiev78__Pyatov_Saponov_Gurevich_Quantum_Characteristic_Identities_Lean4.tar.gz",
+      "bundle_bytes": 325472,
+      "lean_files": 160,
+      "sha256": "3f28ce520bafe97a1845e9ebe1ecb2f5dc756bd678ca105cb05d4d984f007ffe",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:13Z"
+    },
+    "chenle02/chen-dalang-2015-moments-lean": {
+      "full_name": "chenle02/chen-dalang-2015-moments-lean",
+      "head_sha": "a7c56dfe33caf6135f2e46870307d852d75b8597",
+      "bundle": "bundles/chenle02__chen-dalang-2015-moments-lean.tar.gz",
+      "bundle_bytes": 193185,
+      "lean_files": 61,
+      "sha256": "6ab0118b0423376bf56901bf8d260810fda7a4edfa4439c4a75a94a1e6a5c25c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:13Z"
     }
   }
 }
