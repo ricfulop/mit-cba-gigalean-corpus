@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-25T06:41:53Z",
+  "updated_at_utc": "2026-12-25T06:41:59Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -35582,6 +35582,156 @@
       "sha256": "d2b041e36e233ba809e6c06405dd3871fefa44af02737aff27d6711001010481",
       "status": "updated",
       "updated_at_utc": "2026-12-25T06:41:12Z"
+    },
+    "ValentinStrach/chess-knight-raids": {
+      "full_name": "ValentinStrach/chess-knight-raids",
+      "head_sha": "bec4c77156c2d9a64ff6328ae015037cadf22106",
+      "bundle": "bundles/ValentinStrach__chess-knight-raids.tar.gz",
+      "bundle_bytes": 27675,
+      "lean_files": 15,
+      "sha256": "11b05d8f90d9f27ab356f0c0441e0f2a73a0b48a27fd580df094a8c9a850ac7a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:12Z"
+    },
+    "jkfarland-bot/MixedMeanSquare": {
+      "full_name": "jkfarland-bot/MixedMeanSquare",
+      "head_sha": "1b48221a9a188626f72875613ac3c94ff7944443",
+      "bundle": "bundles/jkfarland-bot__MixedMeanSquare.tar.gz",
+      "bundle_bytes": 36990,
+      "lean_files": 14,
+      "sha256": "9ea0230be0e381d16d32e4f757f246f4ad8050f55c52114a453b73e0d471069b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:12Z"
+    },
+    "Gtorens/tuza-set-pair-lean": {
+      "full_name": "Gtorens/tuza-set-pair-lean",
+      "head_sha": "a18b8cc2a4fca632410e3b5d38baa046d12ca637",
+      "bundle": "bundles/Gtorens__tuza-set-pair-lean.tar.gz",
+      "bundle_bytes": 119244,
+      "lean_files": 24,
+      "sha256": "e357f078aca39b6f8271440bd5ad31fb5adbf941ef5679a7c4f23315ba457c6a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:12Z"
+    },
+    "DicksonWu654/conjecture-attempts": {
+      "full_name": "DicksonWu654/conjecture-attempts",
+      "head_sha": "5f6b982f8c753e59f96a893ae4ef71c92b427828",
+      "bundle": "bundles/DicksonWu654__conjecture-attempts.tar.gz",
+      "bundle_bytes": 83625,
+      "lean_files": 31,
+      "sha256": "45430176ef9c883178ab29262da7f674dc70ac06f9b6e050e987b6bae61a68a0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:12Z"
+    },
+    "jtraverso/serre-regular-local-lean": {
+      "full_name": "jtraverso/serre-regular-local-lean",
+      "head_sha": "8473c9781d8a5a91e8cba0b219fe46eb3429beeb",
+      "bundle": "bundles/jtraverso__serre-regular-local-lean.tar.gz",
+      "bundle_bytes": 15675,
+      "lean_files": 9,
+      "sha256": "f049c722fb221b2ca040084a82bd5a4726882145af57c72e836e0a21842a1bd2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:12Z"
+    },
+    "boraberk/wowii-refutations": {
+      "full_name": "boraberk/wowii-refutations",
+      "head_sha": "87e8a1babcc073f1cf12e05bd773f5137ac7602d",
+      "bundle": "bundles/boraberk__wowii-refutations.tar.gz",
+      "bundle_bytes": 88302,
+      "lean_files": 60,
+      "sha256": "923914260dc77b5006b01cf689de2a37a36f140795037222ab630b7f1f9de088",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:12Z"
+    },
+    "truth-mines/ear-intersecting-triangulations": {
+      "full_name": "truth-mines/ear-intersecting-triangulations",
+      "head_sha": "5bae80a8218b2efc8a67aebf4c325e53d099900e",
+      "bundle": "bundles/truth-mines__ear-intersecting-triangulations.tar.gz",
+      "bundle_bytes": 125408,
+      "lean_files": 10,
+      "sha256": "dd8cba525931929abea6606ace2316f542b324982f49e9ed77d901a543d18262",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:13Z"
+    },
+    "truth-mines/planar-opaque-set-bounds": {
+      "full_name": "truth-mines/planar-opaque-set-bounds",
+      "head_sha": "e8b63244eae652bdfc34d297c5c00a1f73c2118e",
+      "bundle": "bundles/truth-mines__planar-opaque-set-bounds.tar.gz",
+      "bundle_bytes": 146117,
+      "lean_files": 12,
+      "sha256": "f231ea97664fa6f72c94e5b40619b426a47a145b30b40195ba7e203c82fccedc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:13Z"
+    },
+    "Govindest/greedy-bh-coefficient": {
+      "full_name": "Govindest/greedy-bh-coefficient",
+      "head_sha": "3d6672d0ae5ad04c7e70cce24ab217bdca321c68",
+      "bundle": "bundles/Govindest__greedy-bh-coefficient.tar.gz",
+      "bundle_bytes": 22568,
+      "lean_files": 13,
+      "sha256": "ecd6d9a96e17c9e62f22a87ce444a8f8fa4499b0ca1405d1529dc95a78b6676f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:13Z"
+    },
+    "joangorting/ainders-dual-phosphorylation-hopf-lean4": {
+      "full_name": "joangorting/ainders-dual-phosphorylation-hopf-lean4",
+      "head_sha": "7f9cc7e09f9ec2cb80ff6810f98bace045c77965",
+      "bundle": "bundles/joangorting__ainders-dual-phosphorylation-hopf-lean4.tar.gz",
+      "bundle_bytes": 154980,
+      "lean_files": 12,
+      "sha256": "e95e5f00de4682eaa69a51035272a6801ed3024f35fd3cad9d7b8f6a35d9204b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:13Z"
+    },
+    "vltanh/lean4-complexity": {
+      "full_name": "vltanh/lean4-complexity",
+      "head_sha": "4345701da8d550cd52143696fbf515b5b77e387b",
+      "bundle": "bundles/vltanh__lean4-complexity.tar.gz",
+      "bundle_bytes": 84236,
+      "lean_files": 33,
+      "sha256": "9ef22063bc39c1aecc03a40939aa57f4fbe78b1b5de80fcf7f761a107c803018",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:13Z"
+    },
+    "rolottr/erdos-542-lcm-reciprocal-sum": {
+      "full_name": "rolottr/erdos-542-lcm-reciprocal-sum",
+      "head_sha": "d6d5c6f3c0695a8a3fd5ad0147c2895ce4347841",
+      "bundle": "bundles/rolottr__erdos-542-lcm-reciprocal-sum.tar.gz",
+      "bundle_bytes": 96433,
+      "lean_files": 16,
+      "sha256": "700a31569765b05cee1a8a0460d2e730ed986ca241bfa55237d079c6d00eb6a4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:13Z"
+    },
+    "tejasvi/surface-code-matching-threshold-theorem-1-1-lean": {
+      "full_name": "tejasvi/surface-code-matching-threshold-theorem-1-1-lean",
+      "head_sha": "0013b58060d26864f99696aa6ee1f997dd678887",
+      "bundle": "bundles/tejasvi__surface-code-matching-threshold-theorem-1-1-lean.tar.gz",
+      "bundle_bytes": 125749,
+      "lean_files": 435,
+      "sha256": "c11c178af344d72237e1d7ef0926d222d0127570d57604768672974b1a26cb4c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:13Z"
+    },
+    "jjtripodo-lgtm/oracle-ordered-counts-lean": {
+      "full_name": "jjtripodo-lgtm/oracle-ordered-counts-lean",
+      "head_sha": "7bf9b02be50bbac993e99536feaf3207fd12e96a",
+      "bundle": "bundles/jjtripodo-lgtm__oracle-ordered-counts-lean.tar.gz",
+      "bundle_bytes": 117197,
+      "lean_files": 31,
+      "sha256": "4d317ee4649f29f1b7dbd5f88a29e29f6c05c8bd4d445171d749cd25c954f051",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:13Z"
+    },
+    "truth-mines/complexity-rank-corners": {
+      "full_name": "truth-mines/complexity-rank-corners",
+      "head_sha": "d467809db991ec36dfb658b9fe9a13a8065bb918",
+      "bundle": "bundles/truth-mines__complexity-rank-corners.tar.gz",
+      "bundle_bytes": 150032,
+      "lean_files": 50,
+      "sha256": "fd7d1d15df489a2f41ef006cc322a55d7a0c4b5f77302ebedc5641cb9361a964",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:13Z"
     }
   }
 }
