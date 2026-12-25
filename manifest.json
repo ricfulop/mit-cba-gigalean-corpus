@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-25T06:42:13Z",
+  "updated_at_utc": "2026-12-25T06:42:17Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -18595,13 +18595,13 @@
     },
     "math-optimization-problems/c3a-ghr-constant": {
       "full_name": "math-optimization-problems/c3a-ghr-constant",
-      "head_sha": "968e7b3dc0107f28901fd45865b4f23006a2e84e",
+      "head_sha": "9b06e06596569918b044b2b4e4e973c5fa101d6b",
       "bundle": "bundles/math-optimization-problems__c3a-ghr-constant.tar.gz",
-      "bundle_bytes": 84974,
-      "lean_files": 24,
-      "sha256": "28c77dcbec404a362facf720aad0bc9b609a5c7e9f697b27b15da11438a8169b",
+      "bundle_bytes": 288164,
+      "lean_files": 52,
+      "sha256": "2a47d3cdc51c14a41fa7f47d03b10dc75c43e55e3bd70023d5921d7ed5bbc570",
       "status": "updated",
-      "updated_at_utc": "2026-12-16T06:39:16Z"
+      "updated_at_utc": "2026-12-25T06:41:17Z"
     },
     "QuanyuTang/planar-neumann-dirichlet-comparison-palomar": {
       "full_name": "QuanyuTang/planar-neumann-dirichlet-comparison-palomar",
@@ -23535,13 +23535,13 @@
     },
     "math-optimization-problems/c53a-davenport-constant": {
       "full_name": "math-optimization-problems/c53a-davenport-constant",
-      "head_sha": "29e86901ff0e0a9ef48710b62a486c1cd16f444f",
+      "head_sha": "272656e5ae52395386da645fb05ab6462ebaed63",
       "bundle": "bundles/math-optimization-problems__c53a-davenport-constant.tar.gz",
-      "bundle_bytes": 62332,
-      "lean_files": 11,
-      "sha256": "a277f0d87e55859d9da981fd99f9be87d86bd6fddb97fb5d25ca0e387354deed",
+      "bundle_bytes": 209884,
+      "lean_files": 23,
+      "sha256": "fdd33c338d3b19e6525543832577f96ba09a5defbbcda56404f95434e537b9d3",
       "status": "updated",
-      "updated_at_utc": "2026-12-20T06:38:15Z"
+      "updated_at_utc": "2026-12-25T06:41:17Z"
     },
     "raichll/t-tour-lean": {
       "full_name": "raichll/t-tour-lean",
@@ -24695,13 +24695,13 @@
     },
     "ymontenegro/formal-conjectures-palomar": {
       "full_name": "ymontenegro/formal-conjectures-palomar",
-      "head_sha": "2e7d692193aae0bd0a52608028b545957e219521",
+      "head_sha": "4e68b72228fc2656cf921a2b8e8f7de0dc4d349d",
       "bundle": "bundles/ymontenegro__formal-conjectures-palomar.tar.gz",
-      "bundle_bytes": 128193,
-      "lean_files": 76,
-      "sha256": "1e73550ac8feccb11f64d2501c2943151345b92aa996dd65391e4cc8c6444bd3",
+      "bundle_bytes": 230981,
+      "lean_files": 131,
+      "sha256": "2962646a1347984d8218627a8a695d6643020f3b3e743554b7a621f5a83819d2",
       "status": "updated",
-      "updated_at_utc": "2026-12-20T18:34:42Z"
+      "updated_at_utc": "2026-12-25T06:41:18Z"
     },
     "Ranbaixin/tribonacci-shift-complexity": {
       "full_name": "Ranbaixin/tribonacci-shift-complexity",
@@ -36132,6 +36132,126 @@
       "sha256": "bf5c13151e32b19a283b0acd6391f65ad5690bab5f3e7a5b5e0a7769759718db",
       "status": "updated",
       "updated_at_utc": "2026-12-25T06:41:17Z"
+    },
+    "vltanh/lean4-rissanen1978": {
+      "full_name": "vltanh/lean4-rissanen1978",
+      "head_sha": "72a2b07c102b4a4352c68f9d4b11bc398f7e1f9f",
+      "bundle": "bundles/vltanh__lean4-rissanen1978.tar.gz",
+      "bundle_bytes": 154491,
+      "lean_files": 44,
+      "sha256": "58a5515b61bf86130a31d3af86b9d5bda3bfe17121b4f3fe332e2609ae4e95e9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:17Z"
+    },
+    "QuantQJ/palomar-weil-criterion": {
+      "full_name": "QuantQJ/palomar-weil-criterion",
+      "head_sha": "1c9ff2d2b3bcb92d3faad1e36e33460b19a24930",
+      "bundle": "bundles/QuantQJ__palomar-weil-criterion.tar.gz",
+      "bundle_bytes": 230295,
+      "lean_files": 73,
+      "sha256": "ee3b7e091e6d1c5c2b2ac5a75261bb7119f0919e9f0316baf969583beb6ca606",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:17Z"
+    },
+    "hhmm-umr/erdos-1038-lower-bound": {
+      "full_name": "hhmm-umr/erdos-1038-lower-bound",
+      "head_sha": "6b3ec6fc66098e040aece38b70ea25189136d2e8",
+      "bundle": "bundles/hhmm-umr__erdos-1038-lower-bound.tar.gz",
+      "bundle_bytes": 322720,
+      "lean_files": 31,
+      "sha256": "1ee7f0a714f9d268fb8d8cdd0394314bc60fb5a719ab20bbed020fcdf93335f1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:17Z"
+    },
+    "vltanh/lean4-metropolis1953": {
+      "full_name": "vltanh/lean4-metropolis1953",
+      "head_sha": "03df4f2217a872811d2eaebeae0cd97ae8ee5e0c",
+      "bundle": "bundles/vltanh__lean4-metropolis1953.tar.gz",
+      "bundle_bytes": 162752,
+      "lean_files": 35,
+      "sha256": "696f176a384d52a32bf10f4f9d7734cef989a8fd60893b3ac8dc488a6aab1f56",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:17Z"
+    },
+    "yuiseki/LeanSphericalCovering": {
+      "full_name": "yuiseki/LeanSphericalCovering",
+      "head_sha": "ce99266794d7be9454754ca4d14bd526ae342995",
+      "bundle": "bundles/yuiseki__LeanSphericalCovering.tar.gz",
+      "bundle_bytes": 214749,
+      "lean_files": 48,
+      "sha256": "14f8323a7fc32a6eccd4e806d416db603db538bd658519cd676c5e3bfb835789",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:18Z"
+    },
+    "Bissonette-Data-Solutions-Corp/Best-and-Wanless-s-Conjecture-3.15-Proof": {
+      "full_name": "Bissonette-Data-Solutions-Corp/Best-and-Wanless-s-Conjecture-3.15-Proof",
+      "head_sha": "e235b6c9a70570b3abf39fd3468434065ff81143",
+      "bundle": "bundles/Bissonette-Data-Solutions-Corp__Best-and-Wanless-s-Conjecture-3.15-Proof.tar.gz",
+      "bundle_bytes": 24979,
+      "lean_files": 2,
+      "sha256": "8eb2e26b611deb599c057733eba63ec735e5ccbbbb116077c4f47d70907b0dad",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:18Z"
+    },
+    "mathdiscoveries/ew-tableaux-zero-columns": {
+      "full_name": "mathdiscoveries/ew-tableaux-zero-columns",
+      "head_sha": "2aef5d631e5b81196f98af9eb52d93265fe88641",
+      "bundle": "bundles/mathdiscoveries__ew-tableaux-zero-columns.tar.gz",
+      "bundle_bytes": 125063,
+      "lean_files": 10,
+      "sha256": "9f48f30cb3343e6aa9c8275f4dea1c8e4098067e24f031ab80d751a5ebe3ac91",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:18Z"
+    },
+    "ehrlich-b/euclidean-jordan": {
+      "full_name": "ehrlich-b/euclidean-jordan",
+      "head_sha": "a83407e4dbf73c77c31a2291c02f20b37a5ebbaf",
+      "bundle": "bundles/ehrlich-b__euclidean-jordan.tar.gz",
+      "bundle_bytes": 225447,
+      "lean_files": 55,
+      "sha256": "22253a61f4eeeec934681ab70dc5ba5aed46032fd7ff3d24c35f8967567473cd",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:18Z"
+    },
+    "m-ow/un-surjective-pairing": {
+      "full_name": "m-ow/un-surjective-pairing",
+      "head_sha": "e7e4ad25cb7cd390ec2e500d0f214193f24240e9",
+      "bundle": "bundles/m-ow__un-surjective-pairing.tar.gz",
+      "bundle_bytes": 129321,
+      "lean_files": 47,
+      "sha256": "41c6f7e6bab4df428928847870e31abb1f79f498c9de78b8c0cb12041ffaf7a4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:18Z"
+    },
+    "savarin/lean-malliavin": {
+      "full_name": "savarin/lean-malliavin",
+      "head_sha": "a1a6ccc6eedbdf15fc3aebf9146d1fddfa0c8272",
+      "bundle": "bundles/savarin__lean-malliavin.tar.gz",
+      "bundle_bytes": 266428,
+      "lean_files": 58,
+      "sha256": "ae1d632e48e7d0c649220b0f3ec5d1ac4ce45321be4a84dcab42bb1c87789cbf",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:18Z"
+    },
+    "burgerge/wowii255-total-domination": {
+      "full_name": "burgerge/wowii255-total-domination",
+      "head_sha": "691eb10878a6d3dca25099797b670097245ad472",
+      "bundle": "bundles/burgerge__wowii255-total-domination.tar.gz",
+      "bundle_bytes": 24590,
+      "lean_files": 12,
+      "sha256": "6365b97cad838f1d39428c68d0a726ec095e7e9f0649847bf98c5af81826aa8c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:18Z"
+    },
+    "ad-he-nx/graybill-deal-lean": {
+      "full_name": "ad-he-nx/graybill-deal-lean",
+      "head_sha": "c19eaee41dcac0522be013d9a8c65192f37aa9c4",
+      "bundle": "bundles/ad-he-nx__graybill-deal-lean.tar.gz",
+      "bundle_bytes": 78254,
+      "lean_files": 26,
+      "sha256": "60ff44f74432666107e0506a25cb4805ac489e24b2d286df5036967e5f8ff83a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:18Z"
     }
   }
 }
