@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-25T06:42:56Z",
+  "updated_at_utc": "2026-12-25T06:43:01Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -14395,13 +14395,13 @@
     },
     "ryanncode/tensor-sieve": {
       "full_name": "ryanncode/tensor-sieve",
-      "head_sha": "be2c1026f636d7d2b761987c98e8f6ce6bc063d2",
+      "head_sha": "379f8ff6556af55cdf88b3c53a8a0bf1bd5b047e",
       "bundle": "bundles/ryanncode__tensor-sieve.tar.gz",
-      "bundle_bytes": 73479,
-      "lean_files": 47,
-      "sha256": "b968f6a1f858350af12074dc4f9d2e6d9eca2a73fe61de054d09d8209c6fd2b2",
+      "bundle_bytes": 96811,
+      "lean_files": 54,
+      "sha256": "b4f6279f7669a0b9157fae21bbabed70d0fa4e96c98d8d0a73d4c342feb1c003",
       "status": "updated",
-      "updated_at_utc": "2026-12-13T06:45:42Z"
+      "updated_at_utc": "2026-12-25T06:41:34Z"
     },
     "vltanh/lean4-regular-polygon-tiling": {
       "full_name": "vltanh/lean4-regular-polygon-tiling",
@@ -25255,13 +25255,13 @@
     },
     "mathdiscoveries/sendov-critical-gap": {
       "full_name": "mathdiscoveries/sendov-critical-gap",
-      "head_sha": "439abbe90d6b8bdf941e3a1a0d6abb4694b644ca",
+      "head_sha": "76494e7e021e83ca49a642262d0797fd20edc419",
       "bundle": "bundles/mathdiscoveries__sendov-critical-gap.tar.gz",
-      "bundle_bytes": 512400,
+      "bundle_bytes": 512370,
       "lean_files": 20,
-      "sha256": "b44b7e471605fb63b077e84d4dbc873336365774eac8852b19f9f2a8237e42a0",
+      "sha256": "52f694cf5f822d581ec1611c7b451cd393fa9244a1cb07d61b121016f7560b39",
       "status": "updated",
-      "updated_at_utc": "2026-12-21T00:53:05Z"
+      "updated_at_utc": "2026-12-25T06:41:35Z"
     },
     "david44hello/paper_grh-elliptic-curves-totally-real-cm": {
       "full_name": "david44hello/paper_grh-elliptic-curves-totally-real-cm",
@@ -37232,6 +37232,136 @@
       "sha256": "ff3f0a22f053154536f40423e9f318483adf3e913b4323db119903f2044917e5",
       "status": "updated",
       "updated_at_utc": "2026-12-25T06:41:33Z"
+    },
+    "linh-math-proofs/mazowiecki-puch-smertnig-2502-07356-polyamb": {
+      "full_name": "linh-math-proofs/mazowiecki-puch-smertnig-2502-07356-polyamb",
+      "head_sha": "b69b1cbc4aec11ddad1b6567f75e38159d4f1cc6",
+      "bundle": "bundles/linh-math-proofs__mazowiecki-puch-smertnig-2502-07356-polyamb.tar.gz",
+      "bundle_bytes": 108547,
+      "lean_files": 41,
+      "sha256": "4215be948cbf07bfa48d76e9d21505c1c80b4d5085106d97af9b448190d6d4b2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:33Z"
+    },
+    "gnostrich/certified-positivity": {
+      "full_name": "gnostrich/certified-positivity",
+      "head_sha": "d7f0dff908812d6d123047714643541b18b0c76f",
+      "bundle": "bundles/gnostrich__certified-positivity.tar.gz",
+      "bundle_bytes": 106895,
+      "lean_files": 78,
+      "sha256": "3b8e3e866ee4b75f8dd63d0774b960cf312da479315eb7b6afdf6298c585949f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:33Z"
+    },
+    "VanGogh7777/c149-lean": {
+      "full_name": "VanGogh7777/c149-lean",
+      "head_sha": "950ce09b626650fdfe6dcbb2113b427958fb3ff7",
+      "bundle": "bundles/VanGogh7777__c149-lean.tar.gz",
+      "bundle_bytes": 894640,
+      "lean_files": 493,
+      "sha256": "1f6314a0e076a0f617809ce3b711aaf61c29b01a04279f1a367cc08b96356907",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:33Z"
+    },
+    "david44hello/paper_albert-cyclic-generation-prime-seven": {
+      "full_name": "david44hello/paper_albert-cyclic-generation-prime-seven",
+      "head_sha": "d25d47bb86f8f0f522cdcd9f235d891500c80674",
+      "bundle": "bundles/david44hello__paper_albert-cyclic-generation-prime-seven.tar.gz",
+      "bundle_bytes": 664337,
+      "lean_files": 235,
+      "sha256": "a482f3d8551a26f52ad009ec29507197e215a9e6c46d243ffbd4dc495151e5f8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:33Z"
+    },
+    "linh-math-proofs/silverman-1986-elliptic-curves-zero-percent-integral-points": {
+      "full_name": "linh-math-proofs/silverman-1986-elliptic-curves-zero-percent-integral-points",
+      "head_sha": "ec5935f22e0edd5a43e3bfed0c5cf13241addb41",
+      "bundle": "bundles/linh-math-proofs__silverman-1986-elliptic-curves-zero-percent-integral-points.tar.gz",
+      "bundle_bytes": 122956,
+      "lean_files": 21,
+      "sha256": "d2e9d7e964f88bd84a637bc935ebd07dd63c4bc879561ba7273b5f3086fa51d9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:34Z"
+    },
+    "lpkralv/prime-pair-natural-boundaries": {
+      "full_name": "lpkralv/prime-pair-natural-boundaries",
+      "head_sha": "0958161351a3db7eb127d980d2296058e4d41f2e",
+      "bundle": "bundles/lpkralv__prime-pair-natural-boundaries.tar.gz",
+      "bundle_bytes": 550245,
+      "lean_files": 364,
+      "sha256": "ba7b74465149ec9c4e63ba7bdb076b788f545c198a85b86339f8ce6c5c80ec9c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:34Z"
+    },
+    "muhuuh/power-sum-ratios-lean": {
+      "full_name": "muhuuh/power-sum-ratios-lean",
+      "head_sha": "a368291268e55cdb3e7ef208a2fd0e77e98e6eab",
+      "bundle": "bundles/muhuuh__power-sum-ratios-lean.tar.gz",
+      "bundle_bytes": 135912,
+      "lean_files": 4,
+      "sha256": "6f215238e9a3b73e76f7aba7a2c8e6bc949a967917ab6fd15f5de8d4ad9e60a8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:34Z"
+    },
+    "Atreides-coder/erdos827-hyperbola": {
+      "full_name": "Atreides-coder/erdos827-hyperbola",
+      "head_sha": "f8dae5ac66cf171d1511e239230d5eef4aa01fbc",
+      "bundle": "bundles/Atreides-coder__erdos827-hyperbola.tar.gz",
+      "bundle_bytes": 1663184,
+      "lean_files": 249,
+      "sha256": "c5d5ff6d1b5677d47a40790d42f0b99b1b6dec02a4132e4f5f474ef9876c3c90",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:34Z"
+    },
+    "david44hello/paper_hollenbeck-verbitsky-2010-conjecture": {
+      "full_name": "david44hello/paper_hollenbeck-verbitsky-2010-conjecture",
+      "head_sha": "3595f1e0f993c52f0741b04d9e4038d293d556b9",
+      "bundle": "bundles/david44hello__paper_hollenbeck-verbitsky-2010-conjecture.tar.gz",
+      "bundle_bytes": 284080,
+      "lean_files": 88,
+      "sha256": "1e6a5be3e7583ae8429241e67f47ae5c6a8af72addb8dca54664dc1c62536b26",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:34Z"
+    },
+    "david44hello/paper_mobius-lifts": {
+      "full_name": "david44hello/paper_mobius-lifts",
+      "head_sha": "fea4b7608134da1b988f0ca4118258dabefd14ad",
+      "bundle": "bundles/david44hello__paper_mobius-lifts.tar.gz",
+      "bundle_bytes": 210661,
+      "lean_files": 25,
+      "sha256": "a5c45ddc15a462fcb2ad8ceec88c7403aae2bbd0d3e87d46ef3ceb4766124ae3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:34Z"
+    },
+    "koolkao/left-to-solve-palomar": {
+      "full_name": "koolkao/left-to-solve-palomar",
+      "head_sha": "e8fd8a0999524717fdd3c7d9e06783f2b0261d6a",
+      "bundle": "bundles/koolkao__left-to-solve-palomar.tar.gz",
+      "bundle_bytes": 1469927,
+      "lean_files": 340,
+      "sha256": "0767e38ec575c28819c274c45a0dc78b6e7d1a70adf44207e3b5385a80ca23dc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:34Z"
+    },
+    "0thernes/octonionica": {
+      "full_name": "0thernes/octonionica",
+      "head_sha": "ca1c8d892a558f8e5d9386edf75f6e8098655285",
+      "bundle": "bundles/0thernes__octonionica.tar.gz",
+      "bundle_bytes": 115627,
+      "lean_files": 15,
+      "sha256": "d4a73f7f5019ac373a51bc9a691401fec06a460e4eadf31c7128123c20a4c444",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:35Z"
+    },
+    "laurentbartholdi/hopfamenability": {
+      "full_name": "laurentbartholdi/hopfamenability",
+      "head_sha": "93f63c3459378eb70b5f32b5d496b2cd7f736317",
+      "bundle": "bundles/laurentbartholdi__hopfamenability.tar.gz",
+      "bundle_bytes": 297335,
+      "lean_files": 114,
+      "sha256": "b48d0bb9704d3a3aab4645c7684bdd175af95f1750b1acb3d29b79646e72cee8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:35Z"
     }
   }
 }
