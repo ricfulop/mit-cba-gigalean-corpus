@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-25T06:43:13Z",
+  "updated_at_utc": "2026-12-25T06:43:17Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -4447,13 +4447,13 @@
     },
     "nakanoasaservice/uuid58": {
       "full_name": "nakanoasaservice/uuid58",
-      "head_sha": "610cff2f52fd5a9f60d339a5ad335c9577be7302",
+      "head_sha": "d9cc0df8001cc4d67285120364a672eb776bc9c3",
       "bundle": "bundles/nakanoasaservice__uuid58.tar.gz",
-      "bundle_bytes": 69072,
+      "bundle_bytes": 69073,
       "lean_files": 25,
-      "sha256": "26cc1c0087c02c82bc99f48820fdbe86266534eacd9dbf2a33658de62960fc5e",
+      "sha256": "11a135ffec1275c1ed9d4a5ed7ee3123795d05ac3b6e58b331560e2c3ead1252",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T06:41:52Z"
+      "updated_at_utc": "2026-12-25T06:41:38Z"
     },
     "scidonia/leanin": {
       "full_name": "scidonia/leanin",
@@ -6296,13 +6296,13 @@
     },
     "dg996/dvns-law": {
       "full_name": "dg996/dvns-law",
-      "head_sha": "987864bbadcf94d8801dcef23b4104410c93eb74",
+      "head_sha": "1577cd52eff2397e4fcb31771f9d80cd75c99bdc",
       "bundle": "bundles/dg996__dvns-law.tar.gz",
-      "bundle_bytes": 156184,
+      "bundle_bytes": 158102,
       "lean_files": 20,
-      "sha256": "f36b32806b1dc22b29b061d1075cd4b650e3f829ecda6e04407004914dbd9d53",
+      "sha256": "c7906d2ec2aa717b55e551f1102c83d4c54a38c30ff609e3a7bd3ff4bfd22329",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:15Z"
+      "updated_at_utc": "2026-12-25T06:41:38Z"
     },
     "SamuelSchlesinger/leanlings": {
       "full_name": "SamuelSchlesinger/leanlings",
@@ -23855,13 +23855,13 @@
     },
     "GurdjieffTrader/lean-aportes": {
       "full_name": "GurdjieffTrader/lean-aportes",
-      "head_sha": "b27d258205d0617333286b21d3c880cb7e65b753",
+      "head_sha": "96dd03d1d68c3cef8e66c02ac49c7ff6259a8838",
       "bundle": "bundles/GurdjieffTrader__lean-aportes.tar.gz",
-      "bundle_bytes": 699641,
-      "lean_files": 192,
-      "sha256": "53eb0a78eba2c3d7e5a40232dc70c502ed32937df9c9dbd7ba3986cb920a61f5",
+      "bundle_bytes": 784197,
+      "lean_files": 223,
+      "sha256": "2f46d25539d9b54004e6d6a39b4deeb556e94f4fb141dd181c875f44e4887069",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T18:34:47Z"
+      "updated_at_utc": "2026-12-25T06:41:38Z"
     },
     "bocowgill/uniform-nash-spline-certificates": {
       "full_name": "bocowgill/uniform-nash-spline-certificates",
@@ -25195,13 +25195,13 @@
     },
     "david44hello/paper_3d-critical-ising-glauber-mixing": {
       "full_name": "david44hello/paper_3d-critical-ising-glauber-mixing",
-      "head_sha": "7149c2875f54520c1f956ad7999006d0bab5af65",
+      "head_sha": "f141cba6cd40234880b6b5ab5f846c79dcd4f654",
       "bundle": "bundles/david44hello__paper_3d-critical-ising-glauber-mixing.tar.gz",
-      "bundle_bytes": 276758,
+      "bundle_bytes": 276817,
       "lean_files": 89,
-      "sha256": "20edc69018f237f29012a60c314465647497b718b9b5c5cdb2d6b2f1c135f8ff",
+      "sha256": "9bb543a9d2d7bd198b143ba84e87421ed9593324d7517444a780ca24d5e6f8a9",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T06:41:52Z"
+      "updated_at_utc": "2026-12-25T06:41:37Z"
     },
     "lukasliehr/Riesz-Bases": {
       "full_name": "lukasliehr/Riesz-Bases",
@@ -29195,13 +29195,13 @@
     },
     "david44hello/paper_landau-zero-drag-speed-limit-dilute-bose-gas": {
       "full_name": "david44hello/paper_landau-zero-drag-speed-limit-dilute-bose-gas",
-      "head_sha": "62e85cc972759f6f5aadcde6d19c4146dd2e90fe",
+      "head_sha": "4f9f8b96d16ee464de2ea5b38138e68d87e8146a",
       "bundle": "bundles/david44hello__paper_landau-zero-drag-speed-limit-dilute-bose-gas.tar.gz",
-      "bundle_bytes": 630518,
+      "bundle_bytes": 630599,
       "lean_files": 160,
-      "sha256": "df8f5adadcc272e45f408ac72ec35dc3cc4a53df22400b32b2f57006f8429400",
+      "sha256": "562b0d0d50c1c22ecb0ddac9a095e0b2787fff73137171b242e72ebe7283f5ae",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T06:41:50Z"
+      "updated_at_utc": "2026-12-25T06:41:38Z"
     },
     "Sinity/square-free-large-lists": {
       "full_name": "Sinity/square-free-large-lists",
@@ -29285,13 +29285,13 @@
     },
     "david44hello/paper_nonequilibrium-mermin-wagner-dissipation-floor": {
       "full_name": "david44hello/paper_nonequilibrium-mermin-wagner-dissipation-floor",
-      "head_sha": "5f9995f8e93a03793b1dcaab581d037fc6bfe305",
+      "head_sha": "4c1c558f7ea1cd9c3776f21585b01f755d36fcff",
       "bundle": "bundles/david44hello__paper_nonequilibrium-mermin-wagner-dissipation-floor.tar.gz",
-      "bundle_bytes": 216767,
+      "bundle_bytes": 216774,
       "lean_files": 51,
-      "sha256": "74b6f8c1925e10b220e5e123f29f5d8e18ca1ef422a768f2e3d718479e8ed011",
+      "sha256": "a84f8874c518da7e6c4d37e60d13fc78acd03e9d4a86fc98db93ce1a6d6024d5",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T06:41:53Z"
+      "updated_at_utc": "2026-12-25T06:41:38Z"
     },
     "lioristhmus/protective-withdrawal": {
       "full_name": "lioristhmus/protective-withdrawal",
@@ -37512,6 +37512,96 @@
       "sha256": "c1e9ac309dd50ede5f584ab0bcc481905878b36ef9f41a0209e818dc71427fee",
       "status": "updated",
       "updated_at_utc": "2026-12-25T06:41:37Z"
+    },
+    "david44hello/paper_five-spherical-zones": {
+      "full_name": "david44hello/paper_five-spherical-zones",
+      "head_sha": "b8178f600b2c3b8e9d5884af58d184b19231a379",
+      "bundle": "bundles/david44hello__paper_five-spherical-zones.tar.gz",
+      "bundle_bytes": 810681,
+      "lean_files": 265,
+      "sha256": "6aeed47a5a5ac89c7999c4d982295c112baae3c1676d0d6a82c2d28f211f2993",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:37Z"
+    },
+    "DavidAvezzano/erdos-657-lean": {
+      "full_name": "DavidAvezzano/erdos-657-lean",
+      "head_sha": "86686dc82bcd1b8fd0d67743334285a76080020f",
+      "bundle": "bundles/DavidAvezzano__erdos-657-lean.tar.gz",
+      "bundle_bytes": 1662206,
+      "lean_files": 1614,
+      "sha256": "5e92489a00e37e5f7ec29ba8a0b29465c773a9c2415ffdbd89758a997098dea9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:37Z"
+    },
+    "david44hello/paper_hibi-li-conjecture": {
+      "full_name": "david44hello/paper_hibi-li-conjecture",
+      "head_sha": "b90d19e671da8fe720511b96144a1b524efcba61",
+      "bundle": "bundles/david44hello__paper_hibi-li-conjecture.tar.gz",
+      "bundle_bytes": 347252,
+      "lean_files": 153,
+      "sha256": "806ed5f198a95989e1c7ac2bd9b9ff009e01a82cc3d827e0b7f02d96e9fec341",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:37Z"
+    },
+    "david44hello/paper_phase-separated-state-hubbard-doping-energy": {
+      "full_name": "david44hello/paper_phase-separated-state-hubbard-doping-energy",
+      "head_sha": "668729b92a8142c06c3b98ad67c4ea934d03087f",
+      "bundle": "bundles/david44hello__paper_phase-separated-state-hubbard-doping-energy.tar.gz",
+      "bundle_bytes": 1029150,
+      "lean_files": 286,
+      "sha256": "2be7e58adb2bcdb26509e826286cb4e283fba998e9af5c31c9f5ec68fa9b4ed9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:38Z"
+    },
+    "david44hello/paper_megathrust-slip-gauge": {
+      "full_name": "david44hello/paper_megathrust-slip-gauge",
+      "head_sha": "6b8e0022c2a0bd32cd41aa9696eac2cff71b8e23",
+      "bundle": "bundles/david44hello__paper_megathrust-slip-gauge.tar.gz",
+      "bundle_bytes": 112995,
+      "lean_files": 34,
+      "sha256": "97b80e0bc50fa5e08aa066331e9de4b221c23638feb05340829ca096fe30b1cd",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:38Z"
+    },
+    "palladin/lean-second": {
+      "full_name": "palladin/lean-second",
+      "head_sha": "3c3ab1916ec03d817ec464fa4c20b0fb6c92b071",
+      "bundle": "bundles/palladin__lean-second.tar.gz",
+      "bundle_bytes": 152275,
+      "lean_files": 81,
+      "sha256": "91af22ac977f8d6ff3285c637328f607bf8ba3003a88f227b1569b0d0300ff0b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:38Z"
+    },
+    "david44hello/paper_three-way-chromatin-cooperativity": {
+      "full_name": "david44hello/paper_three-way-chromatin-cooperativity",
+      "head_sha": "d87103d8a63eb4ca3b9edc03c31be17283e4ec59",
+      "bundle": "bundles/david44hello__paper_three-way-chromatin-cooperativity.tar.gz",
+      "bundle_bytes": 317146,
+      "lean_files": 92,
+      "sha256": "cb111aaf9c1bce9997d0fa0ce291dfaec4c93bf0abbe25a211ea8784d13580b4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:38Z"
+    },
+    "david44hello/paper_plasma-echoes-collisionless-heating-turbulence": {
+      "full_name": "david44hello/paper_plasma-echoes-collisionless-heating-turbulence",
+      "head_sha": "edcfe88be3ad8f8e5db145934a0d275ba952200a",
+      "bundle": "bundles/david44hello__paper_plasma-echoes-collisionless-heating-turbulence.tar.gz",
+      "bundle_bytes": 202456,
+      "lean_files": 59,
+      "sha256": "e0b5e18ac37dd47ad496ba76bb7672225c5abc0fee62f76f6944f846da0a82db",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:39Z"
+    },
+    "mathdiscoveries/capped-red-and-black": {
+      "full_name": "mathdiscoveries/capped-red-and-black",
+      "head_sha": "f4f37aecca5b6d43c007089e9be6741e430331a0",
+      "bundle": "bundles/mathdiscoveries__capped-red-and-black.tar.gz",
+      "bundle_bytes": 1222510,
+      "lean_files": 155,
+      "sha256": "afc37479d89c95a63cc0f95b25137ce79b22876f212d1ce2c87779a8795d4664",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:39Z"
     }
   }
 }
