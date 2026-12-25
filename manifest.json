@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-25T06:43:17Z",
+  "updated_at_utc": "2026-12-25T06:43:22Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -29265,13 +29265,13 @@
     },
     "david44hello/paper_bridson-conjecture-seifert-profinite-genus": {
       "full_name": "david44hello/paper_bridson-conjecture-seifert-profinite-genus",
-      "head_sha": "31373dbd07ed2f4815aa142b11ee17c738779d83",
+      "head_sha": "026768619a39948da6bfda4df839b2b2b275ffa4",
       "bundle": "bundles/david44hello__paper_bridson-conjecture-seifert-profinite-genus.tar.gz",
-      "bundle_bytes": 563268,
+      "bundle_bytes": 563276,
       "lean_files": 70,
-      "sha256": "61aa405d737292e013068783ef54f3a894ef70b295f3c9e5fd02dc8568761e17",
+      "sha256": "7d389189287e33b004570f472699bbb1bf00b078fe71060cab72ad7d7cf2b61b",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T06:41:55Z"
+      "updated_at_utc": "2026-12-25T06:41:40Z"
     },
     "kzhang66/witsenhausen-palomar": {
       "full_name": "kzhang66/witsenhausen-palomar",
@@ -29305,13 +29305,13 @@
     },
     "david44hello/paper_enhancer-channels-mobius-borzoi": {
       "full_name": "david44hello/paper_enhancer-channels-mobius-borzoi",
-      "head_sha": "081ddd8a28891ed6eb298250af6b541dd80f0a04",
+      "head_sha": "056c0edffcfdcebf2ec152b78aba0c408209233b",
       "bundle": "bundles/david44hello__paper_enhancer-channels-mobius-borzoi.tar.gz",
-      "bundle_bytes": 125612,
+      "bundle_bytes": 125608,
       "lean_files": 52,
-      "sha256": "285d245d45a32f89b1db86575d48cb322d780623560c3f137e17b11f6af29385",
+      "sha256": "ced3f66bc09146fa47ac24e8d4d877190e31551606c5dbf68f599a662c631cd9",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:15Z"
+      "updated_at_utc": "2026-12-25T06:41:39Z"
     },
     "xinxuxin/c3c-four-slope": {
       "full_name": "xinxuxin/c3c-four-slope",
@@ -29325,13 +29325,13 @@
     },
     "david44hello/paper_exact_law_turbulent_mixing_heat_salt": {
       "full_name": "david44hello/paper_exact_law_turbulent_mixing_heat_salt",
-      "head_sha": "1ed90ecaa43dbabeda42705517536d9cb1a54842",
+      "head_sha": "edad1d4646202cc4ec7b2a7ce7b41873c3fa22f4",
       "bundle": "bundles/david44hello__paper_exact_law_turbulent_mixing_heat_salt.tar.gz",
-      "bundle_bytes": 92439,
+      "bundle_bytes": 92448,
       "lean_files": 25,
-      "sha256": "8d3fb219d996a2b65168a5eea8d3e82d8b5003f180db47a841946aadcbbbb04b",
+      "sha256": "d85984155fe021fd6838d7186882d381c9bf8c5971a5e9660504489bcdc2142c",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T06:41:54Z"
+      "updated_at_utc": "2026-12-25T06:41:39Z"
     },
     "joangorting/ainders-cuboctahedron-translative-palomar": {
       "full_name": "joangorting/ainders-cuboctahedron-translative-palomar",
@@ -29345,13 +29345,13 @@
     },
     "david44hello/paper_laughlin-charge-anyon-braiding-closed-surfaces": {
       "full_name": "david44hello/paper_laughlin-charge-anyon-braiding-closed-surfaces",
-      "head_sha": "b9de8684a71d114a7c19e5d77cad19665bdc6f90",
+      "head_sha": "93de77786124bcf280385f038671f13a2340c8fe",
       "bundle": "bundles/david44hello__paper_laughlin-charge-anyon-braiding-closed-surfaces.tar.gz",
-      "bundle_bytes": 1351762,
+      "bundle_bytes": 1351781,
       "lean_files": 127,
-      "sha256": "f9c2873e14b1d56d34c4dc245934de71b7ba5336299079cc7cd505e411018f77",
+      "sha256": "8a410a2ed211ff6ff28508d32c8575d1cdc8be5bb33ee06ae5f1bf085a54f8cb",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T06:41:54Z"
+      "updated_at_utc": "2026-12-25T06:41:39Z"
     },
     "joangorting/ainders-tetrahedron-translative-palomar": {
       "full_name": "joangorting/ainders-tetrahedron-translative-palomar",
@@ -29385,13 +29385,13 @@
     },
     "david44hello/paper_rna-ensemble-shape-cone": {
       "full_name": "david44hello/paper_rna-ensemble-shape-cone",
-      "head_sha": "4709e73376b1cee90b33bbf425614772460d0ce7",
+      "head_sha": "ee0229fda211ac4b9607d3164142577f08cf93ac",
       "bundle": "bundles/david44hello__paper_rna-ensemble-shape-cone.tar.gz",
-      "bundle_bytes": 149694,
+      "bundle_bytes": 149693,
       "lean_files": 49,
-      "sha256": "9988d07aeecee942018219fd25901f41b4339d8ee973c17d73bea8759bf24e0f",
+      "sha256": "d25075c9f7a9d3ef84364d783b43b680c5fa0eb09bff0b55473e450165970187",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:18Z"
+      "updated_at_utc": "2026-12-25T06:41:40Z"
     },
     "david44hello/paper_entanglement_doubles_qec_dissipation_floor": {
       "full_name": "david44hello/paper_entanglement_doubles_qec_dissipation_floor",
@@ -37602,6 +37602,106 @@
       "sha256": "afc37479d89c95a63cc0f95b25137ce79b22876f212d1ce2c87779a8795d4664",
       "status": "updated",
       "updated_at_utc": "2026-12-25T06:41:39Z"
+    },
+    "ehrlich-b/sequential-products-lean": {
+      "full_name": "ehrlich-b/sequential-products-lean",
+      "head_sha": "92e4a10d70666e98ece3a13b516a4bbacccf77cb",
+      "bundle": "bundles/ehrlich-b__sequential-products-lean.tar.gz",
+      "bundle_bytes": 710793,
+      "lean_files": 183,
+      "sha256": "c3a79ebe120f9e019e3e58e095ba9e04051e2010b8c60a324693ee04a991d8ee",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:39Z"
+    },
+    "david44hello/paper_static_correlators_mazur_superfluidity": {
+      "full_name": "david44hello/paper_static_correlators_mazur_superfluidity",
+      "head_sha": "e8eb5ffa3cecb8dd0173b529ede6cfb551972261",
+      "bundle": "bundles/david44hello__paper_static_correlators_mazur_superfluidity.tar.gz",
+      "bundle_bytes": 236223,
+      "lean_files": 64,
+      "sha256": "df029da907e878f2313d29ced8044fb0c8e31989cfd3912febb1d9a86b964714",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:39Z"
+    },
+    "david44hello/paper_phantom-epistasis": {
+      "full_name": "david44hello/paper_phantom-epistasis",
+      "head_sha": "1846a8c3dd5e2496628145e8090ceec3aa5e7b80",
+      "bundle": "bundles/david44hello__paper_phantom-epistasis.tar.gz",
+      "bundle_bytes": 151014,
+      "lean_files": 42,
+      "sha256": "86f8795af895f64ffafa684b0e6eaf7b86219cda992a9606de5c7eabf1029776",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:39Z"
+    },
+    "0thernes/zero-error-torus-frontier": {
+      "full_name": "0thernes/zero-error-torus-frontier",
+      "head_sha": "4b45e52d9c60cf30a43bb4f3d1a542acb256e8cc",
+      "bundle": "bundles/0thernes__zero-error-torus-frontier.tar.gz",
+      "bundle_bytes": 115295,
+      "lean_files": 13,
+      "sha256": "7065c4b1dd34fc0ae4f2f9904e7548e3dc3c978724363b7fc8c26fe94e8de155",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:40Z"
+    },
+    "plasma-ai/erdos-1162": {
+      "full_name": "plasma-ai/erdos-1162",
+      "head_sha": "2629bad602263e57511564913b346e71f7ec9acc",
+      "bundle": "bundles/plasma-ai__erdos-1162.tar.gz",
+      "bundle_bytes": 2070649,
+      "lean_files": 1140,
+      "sha256": "f61830d2788ea78fdd63a5de0db4bd4ff12bf1e283c20365f5b5e8955d24b9e8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:40Z"
+    },
+    "balancedscorpion/meyer-fourier-pair-classification": {
+      "full_name": "balancedscorpion/meyer-fourier-pair-classification",
+      "head_sha": "7fd45c10dd33cd6d08e75139c8768321ea5ae393",
+      "bundle": "bundles/balancedscorpion__meyer-fourier-pair-classification.tar.gz",
+      "bundle_bytes": 1707723,
+      "lean_files": 854,
+      "sha256": "3ac4d7ced652a45ab153759a33e8037cf2a303a9f079d2825d6e5a0a6f6d33ba",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:40Z"
+    },
+    "igor-kortchemski/uniform-attachment-with-freezing": {
+      "full_name": "igor-kortchemski/uniform-attachment-with-freezing",
+      "head_sha": "6d812f565df90137f758a7034e616136ccd34eb1",
+      "bundle": "bundles/igor-kortchemski__uniform-attachment-with-freezing.tar.gz",
+      "bundle_bytes": 1070646,
+      "lean_files": 826,
+      "sha256": "1bc888130f68a507c49dabfa4dca90bc63681a4e2ccd487298b9b69c9188939b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:40Z"
+    },
+    "Ryan-Saklad/WhichStep": {
+      "full_name": "Ryan-Saklad/WhichStep",
+      "head_sha": "6c6597af8a22ee4eb5f8480f537f5dd656f7cdb5",
+      "bundle": "bundles/Ryan-Saklad__WhichStep.tar.gz",
+      "bundle_bytes": 2226802,
+      "lean_files": 793,
+      "sha256": "8b824a12041e6d90da6cec461e57b8c587f3f366396d76923fad2947b780b108",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:40Z"
+    },
+    "david44hello/paper_magnetic-fields-prevent-gravitational-collapse": {
+      "full_name": "david44hello/paper_magnetic-fields-prevent-gravitational-collapse",
+      "head_sha": "48c99583ac8f542388ec9df3ebb08d858cffd855",
+      "bundle": "bundles/david44hello__paper_magnetic-fields-prevent-gravitational-collapse.tar.gz",
+      "bundle_bytes": 486082,
+      "lean_files": 112,
+      "sha256": "2e492db0ee8a118b307fec8390b01c61cda6f1a53f1e2371c57267af27f7464e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:41Z"
+    },
+    "david44hello/paper_avkhadiev-wirths-2006-generalized-goodman": {
+      "full_name": "david44hello/paper_avkhadiev-wirths-2006-generalized-goodman",
+      "head_sha": "9f8e1c9dc4941782fa0f45bbcb0e3130a575031f",
+      "bundle": "bundles/david44hello__paper_avkhadiev-wirths-2006-generalized-goodman.tar.gz",
+      "bundle_bytes": 284390,
+      "lean_files": 115,
+      "sha256": "84355d2908842bede370de82c9ea69b29d0afc1fdd96f1031522ba8477372dc3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:41Z"
     }
   }
 }
