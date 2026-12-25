@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-25T18:36:00Z",
+  "updated_at_utc": "2026-12-25T18:36:05Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -35675,13 +35675,13 @@
     },
     "joangorting/ainders-dual-phosphorylation-hopf-lean4": {
       "full_name": "joangorting/ainders-dual-phosphorylation-hopf-lean4",
-      "head_sha": "7f9cc7e09f9ec2cb80ff6810f98bace045c77965",
+      "head_sha": "d641ce5b8d95bfaea1d3c23358dc2661b9bd2e15",
       "bundle": "bundles/joangorting__ainders-dual-phosphorylation-hopf-lean4.tar.gz",
-      "bundle_bytes": 154980,
+      "bundle_bytes": 155184,
       "lean_files": 12,
-      "sha256": "e95e5f00de4682eaa69a51035272a6801ed3024f35fd3cad9d7b8f6a35d9204b",
+      "sha256": "aa0274e6a1e10d1583c8009ef7cc415d0f25ae7e743fecee3e04e133137be41d",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:13Z"
+      "updated_at_utc": "2026-12-25T18:35:09Z"
     },
     "vltanh/lean4-complexity": {
       "full_name": "vltanh/lean4-complexity",
@@ -35715,13 +35715,13 @@
     },
     "jjtripodo-lgtm/oracle-ordered-counts-lean": {
       "full_name": "jjtripodo-lgtm/oracle-ordered-counts-lean",
-      "head_sha": "7bf9b02be50bbac993e99536feaf3207fd12e96a",
+      "head_sha": "b717b2abb571114dfdef0ec36de52a7b75b274d3",
       "bundle": "bundles/jjtripodo-lgtm__oracle-ordered-counts-lean.tar.gz",
-      "bundle_bytes": 117197,
+      "bundle_bytes": 117264,
       "lean_files": 31,
-      "sha256": "4d317ee4649f29f1b7dbd5f88a29e29f6c05c8bd4d445171d749cd25c954f051",
+      "sha256": "443088200ac15459c25d39dc8915156fd5342bda8e60adc2a1d6d1a8eac11796",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:13Z"
+      "updated_at_utc": "2026-12-25T18:35:09Z"
     },
     "truth-mines/complexity-rank-corners": {
       "full_name": "truth-mines/complexity-rank-corners",
@@ -40742,6 +40742,136 @@
       "sha256": "d6d647847b680655bfab180e594334b149f0b8f8bf6e6a2a2b22588d044f55ed",
       "status": "updated",
       "updated_at_utc": "2026-12-25T18:35:08Z"
+    },
+    "rolottr/erdos-167-book-lemma": {
+      "full_name": "rolottr/erdos-167-book-lemma",
+      "head_sha": "f0297536622effedf43ee59564c7ff7490236b46",
+      "bundle": "bundles/rolottr__erdos-167-book-lemma.tar.gz",
+      "bundle_bytes": 83498,
+      "lean_files": 10,
+      "sha256": "d2e48ab8f93e336e1560d5d9bf12ed930370ca7340e2f520e882b0423a06781d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:08Z"
+    },
+    "cheolminkimresearch86/ep1-lower-bound": {
+      "full_name": "cheolminkimresearch86/ep1-lower-bound",
+      "head_sha": "b8fc22f48081bdc0f6ae2c0e6ac9f29c9fabaa4f",
+      "bundle": "bundles/cheolminkimresearch86__ep1-lower-bound.tar.gz",
+      "bundle_bytes": 77688,
+      "lean_files": 82,
+      "sha256": "00f4f66e3c81d79d6468f92cb7e804326bdd76c82e69033e9c8bbe24991214cb",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:08Z"
+    },
+    "benkeene/determine-a217990-correction-dimension": {
+      "full_name": "benkeene/determine-a217990-correction-dimension",
+      "head_sha": "3511c499a6a9b3c5df2670b73f439eab17a3e10f",
+      "bundle": "bundles/benkeene__determine-a217990-correction-dimension.tar.gz",
+      "bundle_bytes": 76658,
+      "lean_files": 5,
+      "sha256": "d8656356e14eec74d51551e20e85c36daf01a2852810f648c502579ecb360e87",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:08Z"
+    },
+    "innov8ion/three-block-admm-cycle": {
+      "full_name": "innov8ion/three-block-admm-cycle",
+      "head_sha": "97114bad40b60e9227fe5ddaa220756a66bb752e",
+      "bundle": "bundles/innov8ion__three-block-admm-cycle.tar.gz",
+      "bundle_bytes": 72930,
+      "lean_files": 20,
+      "sha256": "20f72f2c5584c7c6b20ce9f5c6498979a5aa88b122ca9af636a28e4b4f4fba45",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:08Z"
+    },
+    "mathdiscoveries/fibonacci-sum-permutations": {
+      "full_name": "mathdiscoveries/fibonacci-sum-permutations",
+      "head_sha": "7606d948260055567ff9d9a3085a3bd01a4a655f",
+      "bundle": "bundles/mathdiscoveries__fibonacci-sum-permutations.tar.gz",
+      "bundle_bytes": 41817,
+      "lean_files": 10,
+      "sha256": "a3ab6cfc4a48ecf61e4c3a08bf2872f100f3d1e9cb26dc72f4cdff719a0766b4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:09Z"
+    },
+    "david44hello/paper_diameters-order-chain-polytopes": {
+      "full_name": "david44hello/paper_diameters-order-chain-polytopes",
+      "head_sha": "85a60324e0535b4786cfd52c6b0489e79bb22573",
+      "bundle": "bundles/david44hello__paper_diameters-order-chain-polytopes.tar.gz",
+      "bundle_bytes": 124472,
+      "lean_files": 39,
+      "sha256": "51d8bd7b95187394e272bf211d0023e3b18804c553a7e0ad5eb30403459d3421",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:09Z"
+    },
+    "tejasvi/essential-enhancements-lean": {
+      "full_name": "tejasvi/essential-enhancements-lean",
+      "head_sha": "876e36208ecccebca9af11deaaa12b4aa492badf",
+      "bundle": "bundles/tejasvi__essential-enhancements-lean.tar.gz",
+      "bundle_bytes": 136048,
+      "lean_files": 42,
+      "sha256": "8b311122affc9a5aec3f1cc6c8c0e9e0fc225b41a4d221ef581fc5e77f5123f9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:09Z"
+    },
+    "LckyLke/wilf-four": {
+      "full_name": "LckyLke/wilf-four",
+      "head_sha": "6e65e89c714dbd759db54e09fc6afec1ddb94e4d",
+      "bundle": "bundles/LckyLke__wilf-four.tar.gz",
+      "bundle_bytes": 126194,
+      "lean_files": 46,
+      "sha256": "0205955b636463c8ff418cf23ea9d197d38de01a66ade3ac0da8a0983ef349f8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:09Z"
+    },
+    "jjtripodo-lgtm/sparse-binary-determinant-bounds-lean": {
+      "full_name": "jjtripodo-lgtm/sparse-binary-determinant-bounds-lean",
+      "head_sha": "a78f0750a256fac62b9195c580e8d7c0916fa473",
+      "bundle": "bundles/jjtripodo-lgtm__sparse-binary-determinant-bounds-lean.tar.gz",
+      "bundle_bytes": 139878,
+      "lean_files": 101,
+      "sha256": "f1bcd8266cc0dc85300a4581be41c99ce103545a225794fd364582572261a376",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:09Z"
+    },
+    "taecoshida/lean-proofs": {
+      "full_name": "taecoshida/lean-proofs",
+      "head_sha": "007c17a184abcd8244e840ef68f268538fa683a7",
+      "bundle": "bundles/taecoshida__lean-proofs.tar.gz",
+      "bundle_bytes": 101134,
+      "lean_files": 39,
+      "sha256": "9015f0f01b15fa136eaef88a27a1139e9b5946f2e09d9bca1e6bc21464a08cfd",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:09Z"
+    },
+    "dongdimianlyu/Gonz-lez-D-Le-n-Wachs-Conjecture-4.15": {
+      "full_name": "dongdimianlyu/Gonz-lez-D-Le-n-Wachs-Conjecture-4.15",
+      "head_sha": "50c774972a42ac1deb9df0d1f77063832d506614",
+      "bundle": "bundles/dongdimianlyu__Gonz-lez-D-Le-n-Wachs-Conjecture-4.15.tar.gz",
+      "bundle_bytes": 69905,
+      "lean_files": 30,
+      "sha256": "01b837f5427f75e100cde226cd6c8a505b751e1a337b638cb3b769cbabe3eb82",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:09Z"
+    },
+    "truth-mines/hypercube-c6-turan": {
+      "full_name": "truth-mines/hypercube-c6-turan",
+      "head_sha": "0d3ceb8a3b4a3a001beb85155d19d7c20c18a2dd",
+      "bundle": "bundles/truth-mines__hypercube-c6-turan.tar.gz",
+      "bundle_bytes": 162542,
+      "lean_files": 41,
+      "sha256": "49d02a37841da788e66465d0b81a43b7f53e4de7b77440a1511bd2f6183b3038",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:10Z"
+    },
+    "tejasvi/selection-networks-three-four-lean": {
+      "full_name": "tejasvi/selection-networks-three-four-lean",
+      "head_sha": "b2f7a23a69ec7113e8b0623251ada23e6004c9bd",
+      "bundle": "bundles/tejasvi__selection-networks-three-four-lean.tar.gz",
+      "bundle_bytes": 167599,
+      "lean_files": 32,
+      "sha256": "e492ca6091940ee8da65c434329a479014b04e8d86769402ff081a053e9a389d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:10Z"
     }
   }
 }
