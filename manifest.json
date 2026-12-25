@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-25T06:44:27Z",
+  "updated_at_utc": "2026-12-25T06:44:31Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -2467,13 +2467,13 @@
     },
     "LionSR/TNLean": {
       "full_name": "LionSR/TNLean",
-      "head_sha": "d800645d667acc2756b48c259f7c67105388ec13",
+      "head_sha": "7a45aaa80bb364b90c4c15ef4427c245661aa848",
       "bundle": "bundles/LionSR__TNLean.tar.gz",
-      "bundle_bytes": 12518012,
-      "lean_files": 3430,
-      "sha256": "41def071dfee087b985520dc705d6df472a3e696e4523bec4d83acdc758f3aea",
+      "bundle_bytes": 11436495,
+      "lean_files": 3352,
+      "sha256": "6d2da487980688bcf8e219c6bfd198ce0f1c30b76cfcc13b31a4831b3d6e8392",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T18:35:42Z"
+      "updated_at_utc": "2026-12-25T06:44:08Z"
     },
     "isitsolved/journal": {
       "full_name": "isitsolved/journal",
@@ -4317,33 +4317,33 @@
     },
     "opencompl/veir": {
       "full_name": "opencompl/veir",
-      "head_sha": "efa16d412c08de33f127dcadeb2f67e4b39e28d2",
+      "head_sha": "3c0390844c6a2970949e9194725f9ea66c0d73ea",
       "bundle": "bundles/opencompl__veir.tar.gz",
-      "bundle_bytes": 960477,
-      "lean_files": 476,
-      "sha256": "f14471d04f42f0459571cb2e575bdd3deae7bec29db56430658bee8b087ff263",
+      "bundle_bytes": 961802,
+      "lean_files": 480,
+      "sha256": "5f5f9f77495c2531c263fa3487de2f5f838a817c7fd83444e19ce5c3096ba8f7",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:37:55Z"
+      "updated_at_utc": "2026-12-25T06:44:07Z"
     },
     "linglib-community/linglib": {
       "full_name": "linglib-community/linglib",
-      "head_sha": "1cc6db97979e4f38c00bee50f258cd2e413a50f5",
+      "head_sha": "9e170a72598e9be6b91b78e771a015b13a4ce068",
       "bundle": "bundles/linglib-community__linglib.tar.gz",
-      "bundle_bytes": 6281895,
-      "lean_files": 2178,
-      "sha256": "39709281ad80f77e1fec77a2f12b86aa6b50daadcbb5cc27e5693804d62ea31b",
+      "bundle_bytes": 6287942,
+      "lean_files": 2177,
+      "sha256": "8798d53b43406b8d81c66acf2a40b46922f7ca12779f99decc61b3ec9368df69",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:37:53Z"
+      "updated_at_utc": "2026-12-25T06:44:08Z"
     },
     "rwilliamspbg-ops/Sovereign-Mohawk-Proto": {
       "full_name": "rwilliamspbg-ops/Sovereign-Mohawk-Proto",
-      "head_sha": "8b4f5479117f08b243a722036964014770fe908e",
+      "head_sha": "0524778060e7236e568bf1a67f0a2b1b2e69edf8",
       "bundle": "bundles/rwilliamspbg-ops__Sovereign-Mohawk-Proto.tar.gz",
-      "bundle_bytes": 856984,
-      "lean_files": 144,
-      "sha256": "9dc3e6d69fe7542ab3ff868adae9629dba9d372791f1ace334213f8f617df3cb",
+      "bundle_bytes": 885913,
+      "lean_files": 152,
+      "sha256": "8e6ff9942ed347b107747f6859e8aa4e3ec47c58565762f8864c0587bdfed54a",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T06:44:10Z"
+      "updated_at_utc": "2026-12-25T06:44:10Z"
     },
     "CBirkbeck/resolutionOfSingularities": {
       "full_name": "CBirkbeck/resolutionOfSingularities",
@@ -11555,13 +11555,13 @@
     },
     "Deicyde/WikiLean": {
       "full_name": "Deicyde/WikiLean",
-      "head_sha": "9b551e8c79a624d75f6e12713f73f44aad223659",
+      "head_sha": "139df21c4850264a7276a88846bcd231aa408c8b",
       "bundle": "bundles/Deicyde__WikiLean.tar.gz",
       "bundle_bytes": 3762,
       "lean_files": 3,
-      "sha256": "74987a4b44308f139e19aa63f2d4d17698ac4cd4d2ae79c0bdf44a3ee980c55a",
+      "sha256": "3b229dc613c66f6c80b5d373b006bdbef137ade8b3b6382b9f486faf58b43f7f",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:37:43Z"
+      "updated_at_utc": "2026-12-25T06:44:05Z"
     },
     "Jiyuan-Tan/CausalSmith": {
       "full_name": "Jiyuan-Tan/CausalSmith",
@@ -14065,13 +14065,13 @@
     },
     "hypatiaa/FVLT": {
       "full_name": "hypatiaa/FVLT",
-      "head_sha": "7d6301294de8e5f386b4ed124a5ab2541f90b841",
+      "head_sha": "c04fb59b9425df91d29ba08ed8894b76aa16c8aa",
       "bundle": "bundles/hypatiaa__FVLT.tar.gz",
-      "bundle_bytes": 4912078,
-      "lean_files": 2465,
-      "sha256": "a355e14e46dac3eaea24d8b432a8da24c6e1c582f825cd67cd46d6eef9191ae1",
+      "bundle_bytes": 4940380,
+      "lean_files": 2493,
+      "sha256": "8a1ddbfd3dfadcc9996eb6c150fcc953774f37644300de64aca67e9645a80d59",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T18:35:30Z"
+      "updated_at_utc": "2026-12-25T06:43:52Z"
     },
     "CraigVG/erdos-831-lean": {
       "full_name": "CraigVG/erdos-831-lean",
@@ -15365,13 +15365,13 @@
     },
     "lambdaclass/libssz": {
       "full_name": "lambdaclass/libssz",
-      "head_sha": "0e9dc214be72383477e0482bbc7fef0214956862",
+      "head_sha": "70102bd65813ffa21cd33230dd579bf685275291",
       "bundle": "bundles/lambdaclass__libssz.tar.gz",
-      "bundle_bytes": 478514,
-      "lean_files": 81,
-      "sha256": "da19f8726bd1d2363d0f598089c55ffb0bc0157b0e6e7bf6ce955ce050b6e6fa",
+      "bundle_bytes": 518764,
+      "lean_files": 87,
+      "sha256": "395a0f2f238d590bc51b8bd356b82f9eecf8997d030a95f62d3f264eeb531a0b",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T06:44:11Z"
+      "updated_at_utc": "2026-12-25T06:44:11Z"
     },
     "kkkkkkdddddd/wowii394-palomar": {
       "full_name": "kkkkkkdddddd/wowii394-palomar",
@@ -16395,13 +16395,13 @@
     },
     "leobon12/lean-formalizations": {
       "full_name": "leobon12/lean-formalizations",
-      "head_sha": "65228552e18c1d817ca17aee7c7e5362c429d47c",
+      "head_sha": "d4fb739046b922d5b65f1a2ea04eed652427b0b7",
       "bundle": "bundles/leobon12__lean-formalizations.tar.gz",
-      "bundle_bytes": 67766272,
-      "lean_files": 26532,
-      "sha256": "aed86e620ce76351d03c57bd98abc5aad5355d6dd0deb3b5a4bf14bce353e9e8",
+      "bundle_bytes": 71388920,
+      "lean_files": 28032,
+      "sha256": "d5e1d1e87beca1b448c03097e25c5df375ce45fe2a044e083651712de8176b94",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T06:43:35Z"
+      "updated_at_utc": "2026-12-25T06:43:48Z"
     },
     "nickgou-nuke/info-geometry-lean": {
       "full_name": "nickgou-nuke/info-geometry-lean",
@@ -20605,13 +20605,13 @@
     },
     "JonasMoss/univariateML": {
       "full_name": "JonasMoss/univariateML",
-      "head_sha": "a28f6e7ff9746e2a249d7715eb5129daadb0a2ad",
+      "head_sha": "353fd77714f6ea8b7bc36565e25adaf211f80f11",
       "bundle": "bundles/JonasMoss__univariateML.tar.gz",
-      "bundle_bytes": 13187055,
-      "lean_files": 4396,
-      "sha256": "99eb1175fcdfcb036e065cac1bf17f835e4f5f98dc16cbb78d1c19e860542d64",
+      "bundle_bytes": 13599054,
+      "lean_files": 4643,
+      "sha256": "5911d49c0f23218e3dfc4ead457010744918ab9f23d628de53d06025d95d8930",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:37:47Z"
+      "updated_at_utc": "2026-12-25T06:44:02Z"
     },
     "mnn31/erdos-383-382-palomar": {
       "full_name": "mnn31/erdos-383-382-palomar",
@@ -29675,13 +29675,13 @@
     },
     "catid/wirehair": {
       "full_name": "catid/wirehair",
-      "head_sha": "7ab139673286f90a646cd171a4025dcf769aa59d",
+      "head_sha": "09b7e53215cfdc6adf60b36cd0684091332efddf",
       "bundle": "bundles/catid__wirehair.tar.gz",
-      "bundle_bytes": 65829,
+      "bundle_bytes": 65120,
       "lean_files": 10,
-      "sha256": "7c91b5e7e9d9b86cad25110027fe065453d89f10f396006a19d02e5d59a355e2",
+      "sha256": "3402d7afb9e2ec5f51e38f06ad4a2758e49e136b07c6660de78466626019d887",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T06:43:40Z"
+      "updated_at_utc": "2026-12-25T06:43:46Z"
     },
     "h-lu/stlc3-switching-complexity": {
       "full_name": "h-lu/stlc3-switching-complexity",
@@ -38732,6 +38732,56 @@
       "sha256": "27e4aaf72af9d8fd1fdc22b4931573a425e72c41a6cb217670e3062e509fca85",
       "status": "updated",
       "updated_at_utc": "2026-12-25T06:43:22Z"
+    },
+    "Harry-Tech-Guide/Lean-4-Four-Color-Theorem-Formalization": {
+      "full_name": "Harry-Tech-Guide/Lean-4-Four-Color-Theorem-Formalization",
+      "head_sha": "fafb83959f06de6498f97dc7a0f30a2931032ea8",
+      "bundle": "bundles/Harry-Tech-Guide__Lean-4-Four-Color-Theorem-Formalization.tar.gz",
+      "bundle_bytes": 47243679,
+      "lean_files": 326,
+      "sha256": "e28e9e1bf7d2373dc5042a50d8b134cfeb6d1d1afaf6fcaf5f92367befdf6c4d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:43:46Z"
+    },
+    "Ergentics1/Morpheus": {
+      "full_name": "Ergentics1/Morpheus",
+      "head_sha": "e8700c24949dc0f753ddb2896a1983bee198175c",
+      "bundle": "bundles/Ergentics1__Morpheus.tar.gz",
+      "bundle_bytes": 934655,
+      "lean_files": 205,
+      "sha256": "952a2f79f44270293ed74c07bc1664a7b9711f1f15367752f5ce25b079fcce9c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:43:53Z"
+    },
+    "Arthur742Ramos/Math-Formalization": {
+      "full_name": "Arthur742Ramos/Math-Formalization",
+      "head_sha": "713ee0fac73e28e0eb41c33c3cd4e6bfcb61933f",
+      "bundle": "bundles/Arthur742Ramos__Math-Formalization.tar.gz",
+      "bundle_bytes": 94593477,
+      "lean_files": 8117,
+      "sha256": "a65e9b8eca9b4b5090755aa164192e66ed0e116170d50b069c7bb6c5b9221169",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:43:56Z"
+    },
+    "n1stal/conjecture-lab": {
+      "full_name": "n1stal/conjecture-lab",
+      "head_sha": "44d34dd6faf8246ba6e22a1718453003421e9a74",
+      "bundle": "bundles/n1stal__conjecture-lab.tar.gz",
+      "bundle_bytes": 9601662,
+      "lean_files": 4910,
+      "sha256": "8380c752275abf0e479e359a53dbe289e22cad718218144e8fcde9e7f3aac504",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:44:01Z"
+    },
+    "Vulkin-prog/paper-p1-lean": {
+      "full_name": "Vulkin-prog/paper-p1-lean",
+      "head_sha": "67f875699ea5bb249823294259d81bddda0f16c8",
+      "bundle": "bundles/Vulkin-prog__paper-p1-lean.tar.gz",
+      "bundle_bytes": 4483813,
+      "lean_files": 4761,
+      "sha256": "745a0b306712af94167520ec3510a8a2ba0cb95d1be5f728d4cf38054a4c303d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:44:06Z"
     }
   }
 }
