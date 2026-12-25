@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-25T06:42:39Z",
+  "updated_at_utc": "2026-12-25T06:42:43Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -12955,13 +12955,13 @@
     },
     "pietrobogani/solved-conjectures": {
       "full_name": "pietrobogani/solved-conjectures",
-      "head_sha": "76e9d2d463272083686e1ea1362a02dfadecf4a7",
+      "head_sha": "a07458cf7bea811a0044d519763d9723bf021490",
       "bundle": "bundles/pietrobogani__solved-conjectures.tar.gz",
-      "bundle_bytes": 207475,
-      "lean_files": 80,
-      "sha256": "e9af20a1224c076b865e6d0e31e5b24fbf6ee75360a2a86ad0d3f8b9865506f2",
+      "bundle_bytes": 261412,
+      "lean_files": 98,
+      "sha256": "b155023173b6b9375dc77908dace2397ba6cdeeaf35a70834335af4e8c69a775",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:04Z"
+      "updated_at_utc": "2026-12-25T06:41:27Z"
     },
     "sascha2718/nonAnalyticDrop-lean": {
       "full_name": "sascha2718/nonAnalyticDrop-lean",
@@ -13085,13 +13085,13 @@
     },
     "mathdiscoveries/carmichael-totient": {
       "full_name": "mathdiscoveries/carmichael-totient",
-      "head_sha": "16b7548f3983b3007205b475c5f6f6d927d0f12f",
+      "head_sha": "d54922c751c2a46802347b69f6ba183bb6f4153a",
       "bundle": "bundles/mathdiscoveries__carmichael-totient.tar.gz",
-      "bundle_bytes": 375937,
+      "bundle_bytes": 376679,
       "lean_files": 83,
-      "sha256": "a7063ed87af4d02810312483cc4654c91b08dc35e8ef35c6fb5ee378e23f5faa",
+      "sha256": "d31216ebe212139d52c7c51a46464395e7d4bb1f98b338b84a15a6263849062b",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T12:33:51Z"
+      "updated_at_utc": "2026-12-25T06:41:26Z"
     },
     "kbtit25/fuglede-zp2q2r-lean": {
       "full_name": "kbtit25/fuglede-zp2q2r-lean",
@@ -24485,13 +24485,13 @@
     },
     "joelcanary/congruent-number-curves-lean": {
       "full_name": "joelcanary/congruent-number-curves-lean",
-      "head_sha": "5840b302bc013ae413ebf6195f6de7369c1e4ab7",
+      "head_sha": "da41c7109b73811b6f53d1aba98d30d262d8963a",
       "bundle": "bundles/joelcanary__congruent-number-curves-lean.tar.gz",
-      "bundle_bytes": 365108,
-      "lean_files": 80,
-      "sha256": "b42b825e51aea32bee51da275cb1e142e45494707ef31f8cdb3e964dae4016cc",
+      "bundle_bytes": 596756,
+      "lean_files": 115,
+      "sha256": "53ab079a7dcc6f94af18a9c16c9dc3c688fe328efbf38169859a5fc4bc24a43e",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T18:34:40Z"
+      "updated_at_utc": "2026-12-25T06:41:26Z"
     },
     "igor-kortchemski/predator-prey-complete-graphs": {
       "full_name": "igor-kortchemski/predator-prey-complete-graphs",
@@ -25905,13 +25905,13 @@
     },
     "mathdiscoveries/consecutive-composites-perfect-power": {
       "full_name": "mathdiscoveries/consecutive-composites-perfect-power",
-      "head_sha": "27ac5845345ee7aac4cb554c19e7c06dbbe4141e",
+      "head_sha": "6ea9d3e617f0bf8e6b646f1c925d4297496258c3",
       "bundle": "bundles/mathdiscoveries__consecutive-composites-perfect-power.tar.gz",
-      "bundle_bytes": 481801,
+      "bundle_bytes": 481958,
       "lean_files": 35,
-      "sha256": "e6391625fdd473f9a3192358269af37a508c111c959507654018c38bdad498d8",
+      "sha256": "763637b9df28314156b86c7f3313e39be3753d5186e3d4247db72af45da7625f",
       "status": "updated",
-      "updated_at_utc": "2026-12-21T12:37:48Z"
+      "updated_at_utc": "2026-12-25T06:41:26Z"
     },
     "kpcpark/audited-persuasive-calibration": {
       "full_name": "kpcpark/audited-persuasive-calibration",
@@ -36782,6 +36782,116 @@
       "sha256": "98229194954de4e69a18cfc727742d8eaced8dd27a0242f53d17713bd7f7c205",
       "status": "updated",
       "updated_at_utc": "2026-12-25T06:41:26Z"
+    },
+    "ixixi/lacunary-simultaneous-approximation": {
+      "full_name": "ixixi/lacunary-simultaneous-approximation",
+      "head_sha": "3fe7769be8d7f941116f7de50094428b8f1fac24",
+      "bundle": "bundles/ixixi__lacunary-simultaneous-approximation.tar.gz",
+      "bundle_bytes": 44501,
+      "lean_files": 26,
+      "sha256": "7aac3f3991520c6cf6f4766cf801cf77b144413f4c4a86125476d6cf5017327b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:26Z"
+    },
+    "mk1over137-source/chiral-banding": {
+      "full_name": "mk1over137-source/chiral-banding",
+      "head_sha": "9b34217d8d099e7aa79ad51c037912ba88ffe263",
+      "bundle": "bundles/mk1over137-source__chiral-banding.tar.gz",
+      "bundle_bytes": 617201,
+      "lean_files": 507,
+      "sha256": "6a5e84af21491c361b73ba7871a35ea7eb001929eea078260d99e3a36d5aca2d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:26Z"
+    },
+    "ad-he-nx/countable-universal-graphs-lean": {
+      "full_name": "ad-he-nx/countable-universal-graphs-lean",
+      "head_sha": "0ca97245f1f79d3b2595f7be571021d9767bf29b",
+      "bundle": "bundles/ad-he-nx__countable-universal-graphs-lean.tar.gz",
+      "bundle_bytes": 367226,
+      "lean_files": 34,
+      "sha256": "1c20189763ac0b5443fec9278396b6c60dbbc961be6ef21255b5aad8445e8b45",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:26Z"
+    },
+    "F-Najman/normalizer-lean": {
+      "full_name": "F-Najman/normalizer-lean",
+      "head_sha": "dfa39e3ea847e71f9868624097882afb4a7b484e",
+      "bundle": "bundles/F-Najman__normalizer-lean.tar.gz",
+      "bundle_bytes": 382943,
+      "lean_files": 148,
+      "sha256": "f279381d21ada3c4c22c2e4f61e27de7760b670477994abecde2bd02a0c0ccd9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:26Z"
+    },
+    "serggasp/subexp-forest-deletion": {
+      "full_name": "serggasp/subexp-forest-deletion",
+      "head_sha": "c46864bec1b8807544395ddf67842c07ae87c68f",
+      "bundle": "bundles/serggasp__subexp-forest-deletion.tar.gz",
+      "bundle_bytes": 424996,
+      "lean_files": 71,
+      "sha256": "0da163f57f10225381461a259c6625852fac0cc36650c85936c157c900334bd5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:26Z"
+    },
+    "DICTOR-Master/loop-equality-lean": {
+      "full_name": "DICTOR-Master/loop-equality-lean",
+      "head_sha": "61ced777a5d4a3374c142531036a595241f50281",
+      "bundle": "bundles/DICTOR-Master__loop-equality-lean.tar.gz",
+      "bundle_bytes": 496770,
+      "lean_files": 127,
+      "sha256": "32102cc9cd3d272af280179d709a994a91b5f0bb652f4bf9eb2751150eb1bf19",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:27Z"
+    },
+    "VanGogh7777/c112-lean": {
+      "full_name": "VanGogh7777/c112-lean",
+      "head_sha": "41da3e4cf436325b4195223c47da0a95375ace4c",
+      "bundle": "bundles/VanGogh7777__c112-lean.tar.gz",
+      "bundle_bytes": 397261,
+      "lean_files": 233,
+      "sha256": "cb7f1423f0d3671a8927f5d15c0f9237ea6d174dd7c6f62735bd05e44c8e944e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:27Z"
+    },
+    "ryzfsu/integer-powers-lifted-congruence": {
+      "full_name": "ryzfsu/integer-powers-lifted-congruence",
+      "head_sha": "0b9db1ec1af111122442b8406e5fed4c745c80bb",
+      "bundle": "bundles/ryzfsu__integer-powers-lifted-congruence.tar.gz",
+      "bundle_bytes": 235493,
+      "lean_files": 119,
+      "sha256": "c568d82a88e4aa5f5b8c2ec58f2931c27f72f3d482c316c58c84665d8ff2cfe5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:27Z"
+    },
+    "ixixi/rational-power-floor-rigidity": {
+      "full_name": "ixixi/rational-power-floor-rigidity",
+      "head_sha": "f5ce9d854e03480fb1bd062a72f17f07b38f77fa",
+      "bundle": "bundles/ixixi__rational-power-floor-rigidity.tar.gz",
+      "bundle_bytes": 131247,
+      "lean_files": 63,
+      "sha256": "5616c0daeddade82c2caac7d1626b34a9ddd6f84aac3bf82ecd82da54ba8d18f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:27Z"
+    },
+    "mario-ullrich/Lean-Discretization": {
+      "full_name": "mario-ullrich/Lean-Discretization",
+      "head_sha": "ccb502a905a50209577ac6e6feea0b5c5aa6152f",
+      "bundle": "bundles/mario-ullrich__Lean-Discretization.tar.gz",
+      "bundle_bytes": 139518,
+      "lean_files": 62,
+      "sha256": "32e1309ed4d3a45f10cebc848f31f392776633f94fb33fbd037507b8c883f195",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:27Z"
+    },
+    "linhle123/behague-morrison-noel-strongly-common": {
+      "full_name": "linhle123/behague-morrison-noel-strongly-common",
+      "head_sha": "94e53efa6fd8f942864cd928cdef6a43ce0f02e9",
+      "bundle": "bundles/linhle123__behague-morrison-noel-strongly-common.tar.gz",
+      "bundle_bytes": 23788,
+      "lean_files": 7,
+      "sha256": "89763137c7c2d3d55d0dcda854df439634aeb4e2d20ce515c1344ccb19cd36bd",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:27Z"
     }
   }
 }
