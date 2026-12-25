@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-25T18:34:49Z",
+  "updated_at_utc": "2026-12-25T18:34:54Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -39262,6 +39262,156 @@
       "sha256": "821654928e95ef372cc41c1bbaf0db369f76285a5646ea0ff26954406a1e1903",
       "status": "updated",
       "updated_at_utc": "2026-12-25T18:34:46Z"
+    },
+    "oluceps/restricted-triple-sumset-spectrum-over-z": {
+      "full_name": "oluceps/restricted-triple-sumset-spectrum-over-z",
+      "head_sha": "368c3a49e378bb2b37fcb74950c81641ea9808ad",
+      "bundle": "bundles/oluceps__restricted-triple-sumset-spectrum-over-z.tar.gz",
+      "bundle_bytes": 15346,
+      "lean_files": 8,
+      "sha256": "872082e0c9d85a858b99464cb17f517856e7faab0d10270d093d9a70869a6cb8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:46Z"
+    },
+    "patators-commits/drd-sgsd-polylog-approximation": {
+      "full_name": "patators-commits/drd-sgsd-polylog-approximation",
+      "head_sha": "b5c3910e4f64b901e14709eb1d4566c83f6ca07d",
+      "bundle": "bundles/patators-commits__drd-sgsd-polylog-approximation.tar.gz",
+      "bundle_bytes": 57544,
+      "lean_files": 5,
+      "sha256": "9873720dca615d0cf363ee31e8594406b99c34cae6344b224338d9bd3e428fc8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:47Z"
+    },
+    "prajaybasu/gamma-measure": {
+      "full_name": "prajaybasu/gamma-measure",
+      "head_sha": "8ffad0435afe6242861db27f26575a1fe916c532",
+      "bundle": "bundles/prajaybasu__gamma-measure.tar.gz",
+      "bundle_bytes": 1123387,
+      "lean_files": 153,
+      "sha256": "26213c45965630e3c34e05c70766dc90a8dc93ef9fe06d5ad4f9cae5cb610e74",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:47Z"
+    },
+    "prajaybasu/nikodym-higher-moments": {
+      "full_name": "prajaybasu/nikodym-higher-moments",
+      "head_sha": "cedbcd6b175399f2c52bb8301fb2686f7663c6e8",
+      "bundle": "bundles/prajaybasu__nikodym-higher-moments.tar.gz",
+      "bundle_bytes": 54596,
+      "lean_files": 18,
+      "sha256": "727becef3f320a933c17c2bf075c1a42a6e897037b36fde46ac9e30c4c16d41d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:48Z"
+    },
+    "raidwaleed/formal-conjectures-proofs-2": {
+      "full_name": "raidwaleed/formal-conjectures-proofs-2",
+      "head_sha": "1bbe9eb97ec41b709da81402cd2310175d5887ea",
+      "bundle": "bundles/raidwaleed__formal-conjectures-proofs-2.tar.gz",
+      "bundle_bytes": 43633,
+      "lean_files": 9,
+      "sha256": "22f6acf5c78b93afb7c05d9ad3b600c796c80aa9d974c1c249cabe86541b7eea",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:48Z"
+    },
+    "robertbsmith/integral-box-uniqueness": {
+      "full_name": "robertbsmith/integral-box-uniqueness",
+      "head_sha": "cd46b1f1f74798360c37f30d2eee985f9af66460",
+      "bundle": "bundles/robertbsmith__integral-box-uniqueness.tar.gz",
+      "bundle_bytes": 15825,
+      "lean_files": 7,
+      "sha256": "b24360977527d68a514afc74d382d22d59bce0154f2e1bbf12e128931ec98cea",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:49Z"
+    },
+    "innov8ion/mols-lower-bounds": {
+      "full_name": "innov8ion/mols-lower-bounds",
+      "head_sha": "bda84e9c1b695b1e03b16d3eaa57f013c093b9f5",
+      "bundle": "bundles/innov8ion__mols-lower-bounds.tar.gz",
+      "bundle_bytes": 25200164,
+      "lean_files": 38,
+      "sha256": "e87e7f62bd4228153cd8de4d108f28e85d0267ca7f31767455de6d3456ad0129",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:49Z"
+    },
+    "sarveshkapre/eight-positive-roots": {
+      "full_name": "sarveshkapre/eight-positive-roots",
+      "head_sha": "6d650fe316d1d3160f038f885e4b77d25a7e8c8a",
+      "bundle": "bundles/sarveshkapre__eight-positive-roots.tar.gz",
+      "bundle_bytes": 40068,
+      "lean_files": 3,
+      "sha256": "6317042348eb93b0fb12f2220e52e026d68ec659b72acf32738e548be8aba6c2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:49Z"
+    },
+    "sarveshkapre/colored-partition-valuations": {
+      "full_name": "sarveshkapre/colored-partition-valuations",
+      "head_sha": "92ae5fc3725cd80e9bdbdf3c37fcb40499331940",
+      "bundle": "bundles/sarveshkapre__colored-partition-valuations.tar.gz",
+      "bundle_bytes": 34923,
+      "lean_files": 23,
+      "sha256": "999682ddb5cf0a7caed32b625d1fa23d182703c78ca16916492142ecea295e21",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:50Z"
+    },
+    "sarveshkapre/initial-permutable-words": {
+      "full_name": "sarveshkapre/initial-permutable-words",
+      "head_sha": "2a576565ac98a5e8150708ca73f56da808b0159e",
+      "bundle": "bundles/sarveshkapre__initial-permutable-words.tar.gz",
+      "bundle_bytes": 11157,
+      "lean_files": 10,
+      "sha256": "841aac4ea70eeef17cbf2989fbb24978fde332e80b14b2c2d7fd412e5ae71e50",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:50Z"
+    },
+    "maradona20200204/1.44001634": {
+      "full_name": "maradona20200204/1.44001634",
+      "head_sha": "29ca16824ac600a070e1b84e9dfc199d2bb2824a",
+      "bundle": "bundles/maradona20200204__1.44001634.tar.gz",
+      "bundle_bytes": 39824267,
+      "lean_files": 878,
+      "sha256": "ca34890a5f87639ff686e7bce42e8b2fdabb5f3677fc419bb6b6158cd1129485",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:50Z"
+    },
+    "sarveshkapre/exact-dilation-valuations": {
+      "full_name": "sarveshkapre/exact-dilation-valuations",
+      "head_sha": "bdbd618b500525da6be2bd2d7caf3079908b1eb7",
+      "bundle": "bundles/sarveshkapre__exact-dilation-valuations.tar.gz",
+      "bundle_bytes": 33707,
+      "lean_files": 19,
+      "sha256": "307c96a1099d9808d371595b1ab7cbaf4e4105d4e9635785f18c28b9f4f186d5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:50Z"
+    },
+    "GregoryMorse/CryptoQUBO": {
+      "full_name": "GregoryMorse/CryptoQUBO",
+      "head_sha": "8f28ee69e07744324bff196fd17709a1bf5bea42",
+      "bundle": "bundles/GregoryMorse__CryptoQUBO.tar.gz",
+      "bundle_bytes": 3006299,
+      "lean_files": 1468,
+      "sha256": "e8a56f296656886abffb9e1c8f981836555c68e18685848d51406170bd08ecd4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:51Z"
+    },
+    "sorukumar/temporal-ncg-lifetime3-lean": {
+      "full_name": "sorukumar/temporal-ncg-lifetime3-lean",
+      "head_sha": "8fa48f1745dbbfcde9298a7c683dc76047d8f595",
+      "bundle": "bundles/sorukumar__temporal-ncg-lifetime3-lean.tar.gz",
+      "bundle_bytes": 63327,
+      "lean_files": 9,
+      "sha256": "cfd3bb5214a5cdb6a823968ea0f11d0bbb5c42e3e58507fa1f8f015a308a6877",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:51Z"
+    },
+    "shaikidris/paper-b-palomar": {
+      "full_name": "shaikidris/paper-b-palomar",
+      "head_sha": "47fe53110250a0beec2798f68ebee5b15d5bc746",
+      "bundle": "bundles/shaikidris__paper-b-palomar.tar.gz",
+      "bundle_bytes": 2152381,
+      "lean_files": 436,
+      "sha256": "90b08484cd3ebd14f9911d40294d989e77d71d4f497107737b25de40e855f921",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:51Z"
     }
   }
 }
