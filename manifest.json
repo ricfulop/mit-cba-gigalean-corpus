@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-25T06:41:59Z",
+  "updated_at_utc": "2026-12-25T06:42:04Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -35732,6 +35732,156 @@
       "sha256": "fd7d1d15df489a2f41ef006cc322a55d7a0c4b5f77302ebedc5641cb9361a964",
       "status": "updated",
       "updated_at_utc": "2026-12-25T06:41:13Z"
+    },
+    "vo-rodrigues/dowker-p-space-zfc-paper": {
+      "full_name": "vo-rodrigues/dowker-p-space-zfc-paper",
+      "head_sha": "c850c6bea8934d5dc233ead4834b59a1d2f62d2f",
+      "bundle": "bundles/vo-rodrigues__dowker-p-space-zfc-paper.tar.gz",
+      "bundle_bytes": 86188,
+      "lean_files": 50,
+      "sha256": "f7240fc93a776fcb8cb70c8bafeb0530a956ec3d5b0a442cc36430a24eb050c0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:13Z"
+    },
+    "carlok/baker-linear-forms-lean": {
+      "full_name": "carlok/baker-linear-forms-lean",
+      "head_sha": "5916ec924f9c53753718e0f38c3bd03994efd8c9",
+      "bundle": "bundles/carlok__baker-linear-forms-lean.tar.gz",
+      "bundle_bytes": 109861,
+      "lean_files": 38,
+      "sha256": "6f35347eb20c4ea8f545c980bcab4833618325f4e50e7955c534c96ac9cfd40a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:13Z"
+    },
+    "alislille/alemetria-judgment-aggregation": {
+      "full_name": "alislille/alemetria-judgment-aggregation",
+      "head_sha": "b38ee1c6180d8667df658c83de31824f15e4bc83",
+      "bundle": "bundles/alislille__alemetria-judgment-aggregation.tar.gz",
+      "bundle_bytes": 116609,
+      "lean_files": 41,
+      "sha256": "f517152b10f0991c3691cc994dd8d4afb45a269ce0f9f9bded47c726a6dcb466",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:13Z"
+    },
+    "abdulrahimiqbal/erdos338-complete": {
+      "full_name": "abdulrahimiqbal/erdos338-complete",
+      "head_sha": "07b506a8eb99095f154b56002b11b180aa406512",
+      "bundle": "bundles/abdulrahimiqbal__erdos338-complete.tar.gz",
+      "bundle_bytes": 106499,
+      "lean_files": 14,
+      "sha256": "8bde96461eed60b7ca1918ddf99ffc66f70242455f67b406f0ee63957c7da21a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:14Z"
+    },
+    "vltanh/lean4-schwarz1978": {
+      "full_name": "vltanh/lean4-schwarz1978",
+      "head_sha": "1e21c045c06860bf620ef1b8f3cc2b7086100f3c",
+      "bundle": "bundles/vltanh__lean4-schwarz1978.tar.gz",
+      "bundle_bytes": 99210,
+      "lean_files": 32,
+      "sha256": "55ba4bdae53636f597d70101426d4f1763695125890d261bc87a4ea1ccdab40e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:14Z"
+    },
+    "rolottr/erdos-149-strong-chromatic-six": {
+      "full_name": "rolottr/erdos-149-strong-chromatic-six",
+      "head_sha": "4c3aa4967bf9b19b3e84569bfae396937c446330",
+      "bundle": "bundles/rolottr__erdos-149-strong-chromatic-six.tar.gz",
+      "bundle_bytes": 84016,
+      "lean_files": 31,
+      "sha256": "7b4bb9f6cf83805214dd4e37198c96b70c6cb5bfff6fc94890858c81f0acd94f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:14Z"
+    },
+    "dwijm12/erdos-132": {
+      "full_name": "dwijm12/erdos-132",
+      "head_sha": "83ad87b6d1ca47cb606b9518ca75f7042833d17f",
+      "bundle": "bundles/dwijm12__erdos-132.tar.gz",
+      "bundle_bytes": 150069,
+      "lean_files": 58,
+      "sha256": "53b242102dc00d2bdcb99bc9674715f18afd916bb103db81b49cc80f9dd186d8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:14Z"
+    },
+    "rmorleysmith/palomar-ingham": {
+      "full_name": "rmorleysmith/palomar-ingham",
+      "head_sha": "3c9f5b40fcce089ef2474e04609b040a35170187",
+      "bundle": "bundles/rmorleysmith__palomar-ingham.tar.gz",
+      "bundle_bytes": 167227,
+      "lean_files": 36,
+      "sha256": "b4204ba31746f93bc1c533c9d9532dde35ff04fefe845ae36c4d78c1d9c8aafc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:14Z"
+    },
+    "truth-mines/gallai-path-decomposition": {
+      "full_name": "truth-mines/gallai-path-decomposition",
+      "head_sha": "1b36fbf0ad31a5e9db1d01496f8999b07c3fd400",
+      "bundle": "bundles/truth-mines__gallai-path-decomposition.tar.gz",
+      "bundle_bytes": 194270,
+      "lean_files": 11,
+      "sha256": "6e6268ec82cadb74cc46d7388766814083b1c47197476ec12fbbd95409fe6efa",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:14Z"
+    },
+    "syz51/matrix-multinomial-majorization-ncsos-palomar": {
+      "full_name": "syz51/matrix-multinomial-majorization-ncsos-palomar",
+      "head_sha": "159aa0dcef06838c9360b92851cc0cb5446f2e9e",
+      "bundle": "bundles/syz51__matrix-multinomial-majorization-ncsos-palomar.tar.gz",
+      "bundle_bytes": 148195,
+      "lean_files": 23,
+      "sha256": "ca32efd52ceaf0c6ad564069a8345fb5647d2db2783d50bb37432780c165acfb",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:14Z"
+    },
+    "LegatronX/three-player-war-n20-lean": {
+      "full_name": "LegatronX/three-player-war-n20-lean",
+      "head_sha": "48c5a66b7516d07159ebf98ea25a9999fecf5293",
+      "bundle": "bundles/LegatronX__three-player-war-n20-lean.tar.gz",
+      "bundle_bytes": 190769,
+      "lean_files": 14,
+      "sha256": "e65d61e72227b22ef36487f31062ae9a2b56c234864a2b4ffa7dbf0f00d650e8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:14Z"
+    },
+    "QuantQJ/palomar-phi7-prime-squares": {
+      "full_name": "QuantQJ/palomar-phi7-prime-squares",
+      "head_sha": "6c98166b781a6b4c663f5b76b756908dc0f74a9d",
+      "bundle": "bundles/QuantQJ__palomar-phi7-prime-squares.tar.gz",
+      "bundle_bytes": 132488,
+      "lean_files": 101,
+      "sha256": "5106990ba33f82c1d30c877d4fb414e7041f3bec4352fcf23e649a3a50a0ec50",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:14Z"
+    },
+    "mvanhorn/hypergraph-ramsey-lean4": {
+      "full_name": "mvanhorn/hypergraph-ramsey-lean4",
+      "head_sha": "001ee146be00841c93608ac16e831c35d1015c36",
+      "bundle": "bundles/mvanhorn__hypergraph-ramsey-lean4.tar.gz",
+      "bundle_bytes": 197091,
+      "lean_files": 36,
+      "sha256": "5cc11c15f82094a9328940dd11582d57b3ea9d40dfa69523e590a564be959138",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:14Z"
+    },
+    "abdulrahimiqbal/vizing-bound": {
+      "full_name": "abdulrahimiqbal/vizing-bound",
+      "head_sha": "395bf2a38705069cfdb34ef6d133c8a4fc1f06c0",
+      "bundle": "bundles/abdulrahimiqbal__vizing-bound.tar.gz",
+      "bundle_bytes": 51174,
+      "lean_files": 10,
+      "sha256": "0a7ad6b9f57ff1123b6f80aa7b259a560f2f23e763603b05f60063f0ff350fcd",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:14Z"
+    },
+    "truth-mines/bondy-longest-cycle": {
+      "full_name": "truth-mines/bondy-longest-cycle",
+      "head_sha": "678f0ecf324c0eb12c31ea89095e78c455d7752e",
+      "bundle": "bundles/truth-mines__bondy-longest-cycle.tar.gz",
+      "bundle_bytes": 199350,
+      "lean_files": 10,
+      "sha256": "7eb638b88497a172cbd73f150fdcbbd9a47bd28694b5fb5ab6cf286ab98cf464",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:14Z"
     }
   }
 }
