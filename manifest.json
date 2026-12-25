@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-25T06:43:37Z",
+  "updated_at_utc": "2026-12-25T06:43:39Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -1557,13 +1557,13 @@
     },
     "midspiral/LemmaScript": {
       "full_name": "midspiral/LemmaScript",
-      "head_sha": "7a1a44fa966cf0fd828b39c5a375573ac685a3bb",
+      "head_sha": "75f305e64d0412daa5e780dafcb2613e4b9e0db3",
       "bundle": "bundles/midspiral__LemmaScript.tar.gz",
       "bundle_bytes": 48911,
       "lean_files": 162,
-      "sha256": "29a47e6ee707f42686436a0fc128cec5d4dc57f026c0e670701310891c47e589",
+      "sha256": "c5ad605f2ea8f88be630cf7ecaa751b5c050cef8e1c3ef5f30cb7cdb01e5f776",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T06:42:03Z"
+      "updated_at_utc": "2026-12-25T06:41:52Z"
     },
     "AndrasKovacs/smalltt": {
       "full_name": "AndrasKovacs/smalltt",
@@ -9986,13 +9986,13 @@
     },
     "vjeux/lean-bench": {
       "full_name": "vjeux/lean-bench",
-      "head_sha": "1a590418a226e2181026771390b7b966d05d531c",
+      "head_sha": "ec4a17189e3fa92baf6cbf1d39f6cc8f69390b2e",
       "bundle": "bundles/vjeux__lean-bench.tar.gz",
-      "bundle_bytes": 436231,
+      "bundle_bytes": 436218,
       "lean_files": 185,
-      "sha256": "794db6f6e6b38944acdcea023fe883ef4649be95bf266c973ad901162fd62005",
+      "sha256": "47198ae2494ded79d520d1ad46d44d7924061f0f12707e46b69d2f8119065119",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T06:42:05Z"
+      "updated_at_utc": "2026-12-25T06:41:52Z"
     },
     "funexists/raylean": {
       "full_name": "funexists/raylean",
@@ -10006,13 +10006,13 @@
     },
     "lean-explore/lean-explore": {
       "full_name": "lean-explore/lean-explore",
-      "head_sha": "b845cf69f33e07c7d1359d8fb080c8c316835f0e",
+      "head_sha": "672fdfe6d46c0e6c9ded4e5345af55921e1f3f47",
       "bundle": "bundles/lean-explore__lean-explore.tar.gz",
-      "bundle_bytes": 12223,
+      "bundle_bytes": 12293,
       "lean_files": 14,
-      "sha256": "9c05e7f5b0c29c7a5d0ce0eeffd52e5d1ea06bd26a05931cb8eb0c922cbf8c93",
+      "sha256": "223152a4e2ca8602ad38bc5120435466797565063fbe34885a14b0b32210c2c3",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T06:42:08Z"
+      "updated_at_utc": "2026-12-25T06:41:52Z"
     },
     "objectionary/proof": {
       "full_name": "objectionary/proof",
@@ -13695,13 +13695,13 @@
     },
     "david44hello/paper_mps-horseshoe-conjecture": {
       "full_name": "david44hello/paper_mps-horseshoe-conjecture",
-      "head_sha": "9815d1357f89c79a9e95c7f9324a199ef3740643",
+      "head_sha": "dcaf54daf6e5cc679dc5bbae3df884e6dc3d660f",
       "bundle": "bundles/david44hello__paper_mps-horseshoe-conjecture.tar.gz",
-      "bundle_bytes": 613691,
+      "bundle_bytes": 613700,
       "lean_files": 65,
-      "sha256": "74c14332a042ffbd4819b10b2c9ec50697599b4bcf7a51fa6f4ea981b71c7e1f",
+      "sha256": "3cb87895f76567cd35c5c4f10f01dad7c81ab242c204772f83c8b92fb661549d",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T06:42:05Z"
+      "updated_at_utc": "2026-12-25T06:41:52Z"
     },
     "david44hello/paper_ding-clutter-common-apex-lehman": {
       "full_name": "david44hello/paper_ding-clutter-common-apex-lehman",
@@ -25995,13 +25995,13 @@
     },
     "david44hello/paper_boundary-insensitivity-quantum-thermalization": {
       "full_name": "david44hello/paper_boundary-insensitivity-quantum-thermalization",
-      "head_sha": "1ca77b3b37bcf581dd8344d4cd2271537b7595f9",
+      "head_sha": "63af73abb99f78a64974303238184c3a6a484f91",
       "bundle": "bundles/david44hello__paper_boundary-insensitivity-quantum-thermalization.tar.gz",
-      "bundle_bytes": 1094852,
+      "bundle_bytes": 1094896,
       "lean_files": 97,
-      "sha256": "c8e1ed5328935de341d2199aaf31bc5d52e4a67544e3110a700e2a82bdb26927",
+      "sha256": "dc4aebb7c70c14456204b3ce56d99fa6a573284330d7b5c4b174c71a94e2f41c",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:28Z"
+      "updated_at_utc": "2026-12-25T06:41:52Z"
     },
     "patators-commits/erdos-687-log-gain-10-69": {
       "full_name": "patators-commits/erdos-687-log-gain-10-69",
@@ -27735,13 +27735,13 @@
     },
     "david44hello/paper_doped-hubbard-magnetic-coexistence-hole-binding": {
       "full_name": "david44hello/paper_doped-hubbard-magnetic-coexistence-hole-binding",
-      "head_sha": "29bbb9718c275a829e5e32c1835a4234cc519f86",
+      "head_sha": "fd607122e7ad9b922eb841a0b70ec6e16c3f2d47",
       "bundle": "bundles/david44hello__paper_doped-hubbard-magnetic-coexistence-hole-binding.tar.gz",
-      "bundle_bytes": 689287,
+      "bundle_bytes": 689262,
       "lean_files": 234,
-      "sha256": "a69bef01ad590a1ae0d5b8f1bfb490a877515cd93a80b95e57fef0fa4b138ef6",
+      "sha256": "ed5b69f51aa779d12084f5d8493f54a588495717043d151c720fa0b163959c7f",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T06:42:04Z"
+      "updated_at_utc": "2026-12-25T06:41:51Z"
     },
     "tuomokuusi/SOLAareunique": {
       "full_name": "tuomokuusi/SOLAareunique",
@@ -29555,13 +29555,13 @@
     },
     "linh-math-proofs/szykula-avg-reset-o-sqrt-n-whp-expectation-and-lower-tail": {
       "full_name": "linh-math-proofs/szykula-avg-reset-o-sqrt-n-whp-expectation-and-lower-tail",
-      "head_sha": "21c6feb5f3778885afca0c205751e0096bae4bc7",
+      "head_sha": "f4c9bdaca2b098a52129717ed364e40ad19ec9cf",
       "bundle": "bundles/linh-math-proofs__szykula-avg-reset-o-sqrt-n-whp-expectation-and-lower-tail.tar.gz",
-      "bundle_bytes": 854723,
+      "bundle_bytes": 854683,
       "lean_files": 30,
-      "sha256": "750c2459f84fbf2d5331cd294b3d9f551c8ae361b5ad649dae07f685a1d76a77",
+      "sha256": "c5be1b86a5de3fd44474ee0a7e2bbb644e6765ed58dc8993188997ee8bf14bb7",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T06:42:04Z"
+      "updated_at_utc": "2026-12-25T06:41:51Z"
     },
     "nasqret/z-in-q-lean": {
       "full_name": "nasqret/z-in-q-lean",
@@ -31615,13 +31615,13 @@
     },
     "sairmath/anderson4d_lean": {
       "full_name": "sairmath/anderson4d_lean",
-      "head_sha": "c91aff04c71c10784867213313741734ab3329c7",
+      "head_sha": "d6ae47dda6da320b368106fd6723eaca6e5ebdb7",
       "bundle": "bundles/sairmath__anderson4d_lean.tar.gz",
-      "bundle_bytes": 3231535,
+      "bundle_bytes": 3231633,
       "lean_files": 1019,
-      "sha256": "db6cc207a3f83aacb284b339d74d1fcad17b93164dd94e02a5b5405cc36a6eba",
+      "sha256": "ac21f69b003fece23f2804b948e31d7fa64e1a2c23cf3c1ce6a680844ee28f00",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T06:42:06Z"
+      "updated_at_utc": "2026-12-25T06:41:52Z"
     },
     "rkirov/jordan_pick": {
       "full_name": "rkirov/jordan_pick",
@@ -38002,6 +38002,76 @@
       "sha256": "d652a7f00ea195265838531070be6f6ee2631ca47b0aa79e418e93e7be079e9b",
       "status": "updated",
       "updated_at_utc": "2026-12-25T06:41:50Z"
+    },
+    "shaikidris/priority-controller-phase1": {
+      "full_name": "shaikidris/priority-controller-phase1",
+      "head_sha": "54fce06fbe7133fc2c3b888797e8e8a40ca75b1c",
+      "bundle": "bundles/shaikidris__priority-controller-phase1.tar.gz",
+      "bundle_bytes": 3122089,
+      "lean_files": 1094,
+      "sha256": "9753074ebedfe27c381ed67ef40fed4533b2117c6c8693092da1c3a17b68af7d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:50Z"
+    },
+    "jtraverso/exact-spanning-partitions": {
+      "full_name": "jtraverso/exact-spanning-partitions",
+      "head_sha": "fdfa0eca79fffa8881f60b8570eaa165d66ba8a3",
+      "bundle": "bundles/jtraverso__exact-spanning-partitions.tar.gz",
+      "bundle_bytes": 9065,
+      "lean_files": 2,
+      "sha256": "3614aa47800e2c92ab313b8c07a202fef617fbbcad463f8705f8d4a1340d649f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:50Z"
+    },
+    "david44hello/paper_honeycomb-quantum-xy-order": {
+      "full_name": "david44hello/paper_honeycomb-quantum-xy-order",
+      "head_sha": "083814ec7b9e5805e8fe785e3b42d45ed765846d",
+      "bundle": "bundles/david44hello__paper_honeycomb-quantum-xy-order.tar.gz",
+      "bundle_bytes": 643048,
+      "lean_files": 144,
+      "sha256": "ccf7ae35f9a317e2836d881756dbec556cea1050d6c2d39a592e7d0981bad8ac",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:51Z"
+    },
+    "ChironTheCentaur/rh-lab-haberman-tataru-c1-calderon-3d": {
+      "full_name": "ChironTheCentaur/rh-lab-haberman-tataru-c1-calderon-3d",
+      "head_sha": "540ecb8029d9150de5b713d8441e09ab0da23bf1",
+      "bundle": "bundles/ChironTheCentaur__rh-lab-haberman-tataru-c1-calderon-3d.tar.gz",
+      "bundle_bytes": 4287906,
+      "lean_files": 341,
+      "sha256": "6db93a9daba691e07b81bcf837972d8761ccdf97ad4e2f10390a4df61a8603b7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:51Z"
+    },
+    "david44hello/paper_unique_ground_state_1d_spectral_gap": {
+      "full_name": "david44hello/paper_unique_ground_state_1d_spectral_gap",
+      "head_sha": "bab99877fd2f9dd5e7d93203fdd5964cc830b095",
+      "bundle": "bundles/david44hello__paper_unique_ground_state_1d_spectral_gap.tar.gz",
+      "bundle_bytes": 797530,
+      "lean_files": 105,
+      "sha256": "4b99728446d55c05db7ddd03015a7cdfa67603b2d0402d3c56a827b63eff5b33",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:51Z"
+    },
+    "lennrt/palomar-formalizations": {
+      "full_name": "lennrt/palomar-formalizations",
+      "head_sha": "6b21ef1188a67cf4a90924884f4b3711aa6062d0",
+      "bundle": "bundles/lennrt__palomar-formalizations.tar.gz",
+      "bundle_bytes": 613756,
+      "lean_files": 357,
+      "sha256": "1de9058cfef327ed1e817616cb813b0a3901024fd92f2e965b53a3b6fd7df369",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:51Z"
+    },
+    "david44hello/paper_burns-matveev-2021-lorentzian-3-sphere": {
+      "full_name": "david44hello/paper_burns-matveev-2021-lorentzian-3-sphere",
+      "head_sha": "6fbb22df0acd1689d63479cddfeaadfb3dec5a14",
+      "bundle": "bundles/david44hello__paper_burns-matveev-2021-lorentzian-3-sphere.tar.gz",
+      "bundle_bytes": 140762,
+      "lean_files": 29,
+      "sha256": "046b39e5229a2983e5e61f9793dd9652794580093437a7ed9dbd5fa17107e05c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:51Z"
     }
   }
 }
