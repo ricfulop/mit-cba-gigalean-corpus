@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-25T18:36:49Z",
+  "updated_at_utc": "2026-12-25T18:36:55Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -1847,13 +1847,13 @@
     },
     "dwrensha/compfiles": {
       "full_name": "dwrensha/compfiles",
-      "head_sha": "640d5c67cb71b9c64acb16e0802ad5dbbafe295e",
+      "head_sha": "3bea83daec5469bae39cb4db5e2b2143347548c2",
       "bundle": "bundles/dwrensha__compfiles.tar.gz",
-      "bundle_bytes": 2030292,
+      "bundle_bytes": 2027523,
       "lean_files": 683,
-      "sha256": "399f705bd11fbd3baabd14d26d93e9e2ad310361696270dbcab04f6a6249f241",
+      "sha256": "a0b7961a1288625b9e232d390b2b68fabac48fe5a71fef1dccf14f64839a0702",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:42:06Z"
+      "updated_at_utc": "2026-12-25T18:35:36Z"
     },
     "AxiomMath/ClusterAlgebras": {
       "full_name": "AxiomMath/ClusterAlgebras",
@@ -4567,13 +4567,13 @@
     },
     "matheconlib/matheconlib": {
       "full_name": "matheconlib/matheconlib",
-      "head_sha": "6ed438d27cdd52fc7c563d0a727e3d7999e6a153",
+      "head_sha": "d705c33a985da6f36d88f296252506fd83d47b7e",
       "bundle": "bundles/matheconlib__matheconlib.tar.gz",
-      "bundle_bytes": 931083,
-      "lean_files": 521,
-      "sha256": "e6d6c0ec3bff92a1e56ceb9c0909c50145ba7004dc5d82246f23482eef7120aa",
+      "bundle_bytes": 935435,
+      "lean_files": 525,
+      "sha256": "9a3563d95d5b31bf4a8d3f452ecf3b95a980dfe66de59ec627f4c84a86712a72",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:42:03Z"
+      "updated_at_utc": "2026-12-25T18:35:34Z"
     },
     "icellan/runar": {
       "full_name": "icellan/runar",
@@ -10425,13 +10425,13 @@
     },
     "mbrcic/ai-safety-formalization-atlas": {
       "full_name": "mbrcic/ai-safety-formalization-atlas",
-      "head_sha": "87edaeaa965fab04617c16abe6f71e57e72af834",
+      "head_sha": "6fad4ac7dbe8a875c11d819658030e44e322e23a",
       "bundle": "bundles/mbrcic__ai-safety-formalization-atlas.tar.gz",
-      "bundle_bytes": 2703942,
-      "lean_files": 732,
-      "sha256": "66f95aee0a46dd794afb6c08f7bcd5ef43eae74326c91f560089ffc7c8ff77b1",
+      "bundle_bytes": 3588863,
+      "lean_files": 898,
+      "sha256": "23e8735430993b4610c951b1cdfc1483c0ca2cda1b41399f2cb9ad06d0db958e",
       "status": "updated",
-      "updated_at_utc": "2026-12-17T06:39:28Z"
+      "updated_at_utc": "2026-12-25T18:35:38Z"
     },
     "Mnehmos/llm-driven-proof-search": {
       "full_name": "Mnehmos/llm-driven-proof-search",
@@ -15835,13 +15835,13 @@
     },
     "intgrah/metalean": {
       "full_name": "intgrah/metalean",
-      "head_sha": "7739a1e4edfded6f2c9fa7f6e98fe4464e694104",
+      "head_sha": "ecad0577467ac274193cb5c1f424be2d676601dc",
       "bundle": "bundles/intgrah__metalean.tar.gz",
-      "bundle_bytes": 610172,
-      "lean_files": 242,
-      "sha256": "474a4d9ab9eba17f416f906049a56f03a466cfececd8c51bfe902b3585e68571",
+      "bundle_bytes": 611506,
+      "lean_files": 243,
+      "sha256": "a783107255ae3a89ebfc091bd9f695884d137f0156a0cf5e03fbbbf73fa205f9",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:42:02Z"
+      "updated_at_utc": "2026-12-25T18:35:34Z"
     },
     "robertmartin8/AmericanPutConvexity": {
       "full_name": "robertmartin8/AmericanPutConvexity",
@@ -22305,13 +22305,13 @@
     },
     "s-sergenton-boop/Theorie": {
       "full_name": "s-sergenton-boop/Theorie",
-      "head_sha": "c9db80f042398a79f36aae1111861856986a64f5",
+      "head_sha": "813ccb4670ad56e6d3d4b630a915bb71bd49af05",
       "bundle": "bundles/s-sergenton-boop__Theorie.tar.gz",
-      "bundle_bytes": 624549,
-      "lean_files": 444,
-      "sha256": "f234e18baeacc05acfdba1574d49de0e5ce53ad9fc3598e879a3a6e711743889",
+      "bundle_bytes": 700617,
+      "lean_files": 454,
+      "sha256": "4cfe0be81deb8f291d4afceca7f7e104607a141cc46dc67185fddfa67021849f",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T18:34:56Z"
+      "updated_at_utc": "2026-12-25T18:35:36Z"
     },
     "kejace/fkn-5d-linearizability": {
       "full_name": "kejace/fkn-5d-linearizability",
@@ -24555,13 +24555,13 @@
     },
     "p-gourseaud/perfect-number": {
       "full_name": "p-gourseaud/perfect-number",
-      "head_sha": "0a31c2b5dbd7b132570e5862f5c1c3f0263d3f7d",
+      "head_sha": "b4a5efc2bdbc0ed5b9d73a5ae250ab6b984eff72",
       "bundle": "bundles/p-gourseaud__perfect-number.tar.gz",
-      "bundle_bytes": 1550537,
-      "lean_files": 112,
-      "sha256": "252fdc86de79e695c51ea18d974dc474285510e77cff140e7c582311f317d708",
+      "bundle_bytes": 3770658,
+      "lean_files": 201,
+      "sha256": "d2dfccc886bbe1fad3f06a2a548cf2526a209967ad916cd070d49401759bd470",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T18:34:53Z"
+      "updated_at_utc": "2026-12-25T18:35:35Z"
     },
     "RBarish-UTokyo/StrongClarFries-ConjugatedCircuits-WordRAM-Lean4": {
       "full_name": "RBarish-UTokyo/StrongClarFries-ConjugatedCircuits-WordRAM-Lean4",
@@ -33635,13 +33635,13 @@
     },
     "jameskurz-filecoin/math": {
       "full_name": "jameskurz-filecoin/math",
-      "head_sha": "481006380082c0b267f70f29b71fa2f006090aad",
+      "head_sha": "91c40b5070a19c675897f5576265098bd80be72a",
       "bundle": "bundles/jameskurz-filecoin__math.tar.gz",
-      "bundle_bytes": 763890,
-      "lean_files": 196,
-      "sha256": "c0e4ac786dd1cf529ebe13082b48d9662e524c99b89cf93cd488b5b6c386ada3",
+      "bundle_bytes": 961254,
+      "lean_files": 239,
+      "sha256": "a5843745a0f5b65f67d545ee09eef8008c1f20096b3b53df2a2e61cb252a56d7",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:42:04Z"
+      "updated_at_utc": "2026-12-25T18:35:37Z"
     },
     "NethermindEth/Foxglove": {
       "full_name": "NethermindEth/Foxglove",
@@ -38395,13 +38395,13 @@
     },
     "Justus42/sirs-global-stability": {
       "full_name": "Justus42/sirs-global-stability",
-      "head_sha": "2cae0745c3749340f841fe5497dbd23cec1105ea",
+      "head_sha": "65b7e2090f43b88a5406ded2c11707b8f9f374ee",
       "bundle": "bundles/Justus42__sirs-global-stability.tar.gz",
-      "bundle_bytes": 1858714,
-      "lean_files": 351,
-      "sha256": "b23a378c372c5fcb106254ec41396578e2f60b12fbaefae22271e3c3917570d6",
+      "bundle_bytes": 1928312,
+      "lean_files": 376,
+      "sha256": "ac8ad9ec993bf1ac3be0e48fb14b57d3e63a828305b2f0ad92bf8da147de2f96",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:42:09Z"
+      "updated_at_utc": "2026-12-25T18:35:37Z"
     },
     "jtraverso/cdr-palomar-kernel": {
       "full_name": "jtraverso/cdr-palomar-kernel",
@@ -41682,6 +41682,76 @@
       "sha256": "7b3b6ade635ba80fd0be0dd808b08cbe0e2f908674ea8934f5e0126c367cd1e8",
       "status": "updated",
       "updated_at_utc": "2026-12-25T18:35:32Z"
+    },
+    "kylamadrian-hub/ReactionDiffusionLib": {
+      "full_name": "kylamadrian-hub/ReactionDiffusionLib",
+      "head_sha": "8b8f6cc80f259e92e7cb5cd7b66cb179900fd04a",
+      "bundle": "bundles/kylamadrian-hub__ReactionDiffusionLib.tar.gz",
+      "bundle_bytes": 4145725,
+      "lean_files": 1074,
+      "sha256": "2eeb11edf0fd696c12560a95a6c72401644fe8489fd31cd4a1e4d08873bbcf9f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:33Z"
+    },
+    "RoryStolzenberg/sausage-conjecture-palomar": {
+      "full_name": "RoryStolzenberg/sausage-conjecture-palomar",
+      "head_sha": "f7ab38c8670c145fd5320e9caf56e94b0b49c5b4",
+      "bundle": "bundles/RoryStolzenberg__sausage-conjecture-palomar.tar.gz",
+      "bundle_bytes": 7205262,
+      "lean_files": 160,
+      "sha256": "be2adfbef4a2097e25a6b4713398a1c32ff86b818c0a2d77fdccb13b1a9a0c75",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:33Z"
+    },
+    "lowrank/3d-blaschke-lebesgue": {
+      "full_name": "lowrank/3d-blaschke-lebesgue",
+      "head_sha": "b92803823559576ecf6d487524c36a91d2e06740",
+      "bundle": "bundles/lowrank__3d-blaschke-lebesgue.tar.gz",
+      "bundle_bytes": 3728175,
+      "lean_files": 1830,
+      "sha256": "eda35efae2dad82d616b46334cfaf7eafc83863fe6b9fbfdabbdc98b1b155ec7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:35Z"
+    },
+    "david44hello/paper_proof-complexity-lower-bounds": {
+      "full_name": "david44hello/paper_proof-complexity-lower-bounds",
+      "head_sha": "04b9dd88dfc21783b8a33769352e976ff1ef65a1",
+      "bundle": "bundles/david44hello__paper_proof-complexity-lower-bounds.tar.gz",
+      "bundle_bytes": 412905,
+      "lean_files": 33,
+      "sha256": "98a67ce5e88049501deb374b47ac0d685d820aded1fc456e19852a6caa99910c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:35Z"
+    },
+    "JannisBl/cost-preserving-thin-trees": {
+      "full_name": "JannisBl/cost-preserving-thin-trees",
+      "head_sha": "7d8b450cb04aac140d34bdbec581240b34dfd74a",
+      "bundle": "bundles/JannisBl__cost-preserving-thin-trees.tar.gz",
+      "bundle_bytes": 6035020,
+      "lean_files": 3697,
+      "sha256": "95d4e5dea98d159de428eb159c6e57c4e7ac8379b8e6ff9611c73323919ec651",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:35Z"
+    },
+    "LR-UK/ClassifyingMCWD": {
+      "full_name": "LR-UK/ClassifyingMCWD",
+      "head_sha": "34acf2b0764430e83ca208bc8f5edd26975e9fd0",
+      "bundle": "bundles/LR-UK__ClassifyingMCWD.tar.gz",
+      "bundle_bytes": 5965225,
+      "lean_files": 3528,
+      "sha256": "10bcd17555de117f354776cce7fe339af090516ce6a52a90ed0bb549a5871def",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:36Z"
+    },
+    "david44hello/paper_cohomological-k-consistency-group-csps": {
+      "full_name": "david44hello/paper_cohomological-k-consistency-group-csps",
+      "head_sha": "618810681bbff3bd687b5cc19e0e7c20f6edec8d",
+      "bundle": "bundles/david44hello__paper_cohomological-k-consistency-group-csps.tar.gz",
+      "bundle_bytes": 790352,
+      "lean_files": 127,
+      "sha256": "2e2fa20c3fe48db255df30811105c03ecd4b49c5def3fbc6df3c25310ebe6f41",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:38Z"
     }
   }
 }
