@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-24T18:42:18Z",
+  "updated_at_utc": "2026-12-25T06:41:04Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -21055,13 +21055,13 @@
     },
     "alpalbayrak91-boop/erdos633-similicuttable-palomar": {
       "full_name": "alpalbayrak91-boop/erdos633-similicuttable-palomar",
-      "head_sha": "a596ee303dd061dbfe3c7edf58641880880c778b",
+      "head_sha": "bb79e62803cb5fc5a43e6d6536315aacc6a34ce6",
       "bundle": "bundles/alpalbayrak91-boop__erdos633-similicuttable-palomar.tar.gz",
-      "bundle_bytes": 13832,
+      "bundle_bytes": 13838,
       "lean_files": 2,
-      "sha256": "e5b7be373b1c3c564594118323b4954ba46985ea851e0c9dc05434101deb96dd",
+      "sha256": "c4afd56d6b36defb5fc7168053327e261348d009833158522a56031aabea07e1",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T06:36:30Z"
+      "updated_at_utc": "2026-12-25T06:41:03Z"
     },
     "saasom/erdos-367-part-i": {
       "full_name": "saasom/erdos-367-part-i",
@@ -27885,13 +27885,13 @@
     },
     "sohan-bhat/merca-divisor-conjectures-lean": {
       "full_name": "sohan-bhat/merca-divisor-conjectures-lean",
-      "head_sha": "108c735117719d8ff08cde78880b7157ffcd9658",
+      "head_sha": "1d708db9fb2372e52436bf16bbd85232a52cfe2f",
       "bundle": "bundles/sohan-bhat__merca-divisor-conjectures-lean.tar.gz",
-      "bundle_bytes": 17416,
+      "bundle_bytes": 17518,
       "lean_files": 3,
-      "sha256": "70d131a9f098aca507e6a8cba3254de4a94dd46f6fd38828f232fe35e45e1ceb",
+      "sha256": "0fe4e2ec6a248c6c5116cda7340d6e26027b502c2c5cd5b6d86a0ea18b8bf319",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T06:41:27Z"
+      "updated_at_utc": "2026-12-25T06:41:04Z"
     },
     "SeanYooo/erdos1045-even": {
       "full_name": "SeanYooo/erdos1045-even",
@@ -34352,6 +34352,136 @@
       "sha256": "e4fda358dd3abb886ec222cde507da2f6bb9806036f5b5c78acb0fa6df12ea4d",
       "status": "updated",
       "updated_at_utc": "2026-12-24T18:37:15Z"
+    },
+    "Kbuehler17/vdw-3-33-lean": {
+      "full_name": "Kbuehler17/vdw-3-33-lean",
+      "head_sha": "7bc7b765643c24a3f79a40442cbe0a194c68ba68",
+      "bundle": "bundles/Kbuehler17__vdw-3-33-lean.tar.gz",
+      "bundle_bytes": 11196,
+      "lean_files": 3,
+      "sha256": "1245b189d2985e0e69c6252730fcb3eeea50490cdc05226a5a1f54da1dfb2913",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:03Z"
+    },
+    "QuantQJ/palomar-buckley-a354672": {
+      "full_name": "QuantQJ/palomar-buckley-a354672",
+      "head_sha": "3fb9281ea4d5d8faeb23e71f5cffc355ad270027",
+      "bundle": "bundles/QuantQJ__palomar-buckley-a354672.tar.gz",
+      "bundle_bytes": 10334,
+      "lean_files": 4,
+      "sha256": "0af81a71c1664b64c7b66be82bddeb56cc8be1db2f2b9e638e8fd0e812b1347c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:03Z"
+    },
+    "Kbuehler17/erdos934-kmp-lean": {
+      "full_name": "Kbuehler17/erdos934-kmp-lean",
+      "head_sha": "28fa26968b32a605f2e889fe8f365e07d8f74b3c",
+      "bundle": "bundles/Kbuehler17__erdos934-kmp-lean.tar.gz",
+      "bundle_bytes": 11988,
+      "lean_files": 3,
+      "sha256": "98a11a3350e11a330e8758a9f4397a9277d99137090044f57da0a1a6dec8732f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:03Z"
+    },
+    "max-otc/crx-erdos-600": {
+      "full_name": "max-otc/crx-erdos-600",
+      "head_sha": "08ddbb1d3e6f3793b19ad2a69309a86f00944429",
+      "bundle": "bundles/max-otc__crx-erdos-600.tar.gz",
+      "bundle_bytes": 11886,
+      "lean_files": 4,
+      "sha256": "7b6d616be1ca340604f10dc5eb0b095cc157036c4186d6014138f6ab7c806f88",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:03Z"
+    },
+    "ukniusanqian-alt/erdos700-lean": {
+      "full_name": "ukniusanqian-alt/erdos700-lean",
+      "head_sha": "d664a291869092318f0620118a64076a312cc6ea",
+      "bundle": "bundles/ukniusanqian-alt__erdos700-lean.tar.gz",
+      "bundle_bytes": 14793,
+      "lean_files": 8,
+      "sha256": "2cf22c965b5ccfe6358778bba184eb505851491ae3e7e0c4646cba010f5f1d3e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:03Z"
+    },
+    "SimonZakaria/erdos-893-lean": {
+      "full_name": "SimonZakaria/erdos-893-lean",
+      "head_sha": "8f37235927ac21d4f5807e265a333615282ecb07",
+      "bundle": "bundles/SimonZakaria__erdos-893-lean.tar.gz",
+      "bundle_bytes": 14373,
+      "lean_files": 6,
+      "sha256": "6382bfa7d17df641637d87c0366bb2c812e566f8dd5574e11bc21575b642e7d4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:03Z"
+    },
+    "AItoBit/erdos278-palomar": {
+      "full_name": "AItoBit/erdos278-palomar",
+      "head_sha": "64243d09d74a91c470567346fb9f09afe1c8c508",
+      "bundle": "bundles/AItoBit__erdos278-palomar.tar.gz",
+      "bundle_bytes": 12765,
+      "lean_files": 3,
+      "sha256": "989ce1f348220e6b3e97daa7fb686d46303181ccaea8509901275c33ae4524ea",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:03Z"
+    },
+    "cbnnexus/near-resolvable-designs-odd-prime-powers-lean": {
+      "full_name": "cbnnexus/near-resolvable-designs-odd-prime-powers-lean",
+      "head_sha": "b2a658393be9253e257469479a93e87dc72ab48d",
+      "bundle": "bundles/cbnnexus__near-resolvable-designs-odd-prime-powers-lean.tar.gz",
+      "bundle_bytes": 16089,
+      "lean_files": 7,
+      "sha256": "0810d4a58f155502844d9affc46a0a23b5cb8782ce305354504688d422598b98",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:03Z"
+    },
+    "PhatDot1/quadratic-separation-lean": {
+      "full_name": "PhatDot1/quadratic-separation-lean",
+      "head_sha": "3e007c0f2601df0a8a1eba645ef51dbc43f3cba3",
+      "bundle": "bundles/PhatDot1__quadratic-separation-lean.tar.gz",
+      "bundle_bytes": 13467,
+      "lean_files": 2,
+      "sha256": "c7c739138ecbd3ed5865bd3ab246d89c4257e67ad1ab25ea94c3755ef7a2de24",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:03Z"
+    },
+    "Ranbaixin/lean-a160324-9f05a937": {
+      "full_name": "Ranbaixin/lean-a160324-9f05a937",
+      "head_sha": "ab724b92f98a1205df2a1164dd9feb171f428ed6",
+      "bundle": "bundles/Ranbaixin__lean-a160324-9f05a937.tar.gz",
+      "bundle_bytes": 19506,
+      "lean_files": 2,
+      "sha256": "fbfabfba0ebc9bcaf3a0a46ea4b155eb06cd80c46d5e7f91e037bf8b5bd1a3a9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:03Z"
+    },
+    "bocowgill/revised-orr-counterexample": {
+      "full_name": "bocowgill/revised-orr-counterexample",
+      "head_sha": "b0290abac240144a0ac4ef06287d960df243cbd3",
+      "bundle": "bundles/bocowgill__revised-orr-counterexample.tar.gz",
+      "bundle_bytes": 21036,
+      "lean_files": 2,
+      "sha256": "d384464c0c476f3f7854ea30edfef6597309ae96061a8c7bbf736bb74fa4371d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:03Z"
+    },
+    "mnn31/erdos-124-palomar": {
+      "full_name": "mnn31/erdos-124-palomar",
+      "head_sha": "0398a964e39e3d42b979b819f67ce02416d027ec",
+      "bundle": "bundles/mnn31__erdos-124-palomar.tar.gz",
+      "bundle_bytes": 22222,
+      "lean_files": 5,
+      "sha256": "41858bb3c8759698898dd5bc0817618f2d82423c83ecdb8b0c3c88b099d68908",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:04Z"
+    },
+    "kbuehler17/vdw-4-4-lean": {
+      "full_name": "kbuehler17/vdw-4-4-lean",
+      "head_sha": "a14ae961850a674f6f00a8517b99f50e1ad4f4eb",
+      "bundle": "bundles/kbuehler17__vdw-4-4-lean.tar.gz",
+      "bundle_bytes": 15948,
+      "lean_files": 14,
+      "sha256": "09d16cccf2c6a688c73c275adfa8d1d4a9dabcb8e380edfdee47aa60375bbd53",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:04Z"
     }
   }
 }
