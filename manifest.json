@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-25T06:43:57Z",
+  "updated_at_utc": "2026-12-25T06:44:02Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -3257,13 +3257,13 @@
     },
     "aeyakovenko/lean-svm": {
       "full_name": "aeyakovenko/lean-svm",
-      "head_sha": "1285f53cad9cba1d963c1488d36d51aeaf5eefb3",
+      "head_sha": "1bebeacab440fd11e67d8c2262aee4b786d6b0ed",
       "bundle": "bundles/aeyakovenko__lean-svm.tar.gz",
-      "bundle_bytes": 5098161,
-      "lean_files": 894,
-      "sha256": "b57559347bed3e09cce6fe2fa78b1b1968c3e643e568367a1cef0c5b8158d4f2",
+      "bundle_bytes": 4728781,
+      "lean_files": 826,
+      "sha256": "d2c21d090324b208ca5ade702fc30455fc28c0561dceac4b29936be23d92ead5",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T18:35:01Z"
+      "updated_at_utc": "2026-12-25T06:42:14Z"
     },
     "mo271/FormalBook": {
       "full_name": "mo271/FormalBook",
@@ -3577,13 +3577,13 @@
     },
     "goldbach-proofs-resources/goldbach-grh-circle-toolkit": {
       "full_name": "goldbach-proofs-resources/goldbach-grh-circle-toolkit",
-      "head_sha": "7effd27f0c581556c959ef9df771cb9b579952fc",
+      "head_sha": "b93f61a8556796f78ecc8457fe823c8c1aab58d0",
       "bundle": "bundles/goldbach-proofs-resources__goldbach-grh-circle-toolkit.tar.gz",
-      "bundle_bytes": 3817314,
-      "lean_files": 1166,
-      "sha256": "3c8657264196611bc8a167327c043967191dfa40a40154cf673bd7c34c112f64",
+      "bundle_bytes": 3830263,
+      "lean_files": 1174,
+      "sha256": "7be6b9a7fbed82a54523358609cb8afa660c7f3fd7685de5c9d48c9c2ccb40a0",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T18:34:59Z"
+      "updated_at_utc": "2026-12-25T06:42:15Z"
     },
     "marcusrossel/lean-egg": {
       "full_name": "marcusrossel/lean-egg",
@@ -6006,13 +6006,13 @@
     },
     "MichaelStollBayreuth/RatpointsLean": {
       "full_name": "MichaelStollBayreuth/RatpointsLean",
-      "head_sha": "a5a14d1b0694fb928a5683f54605a19363d71cc9",
+      "head_sha": "cbd09b307d9d49a0dd0b0c653441cc7d7304bd12",
       "bundle": "bundles/MichaelStollBayreuth__RatpointsLean.tar.gz",
-      "bundle_bytes": 854267,
-      "lean_files": 139,
-      "sha256": "b39a82c1dfa38447a9a6dc1ec053ed0d9137d82b4613bc4673eeee8a2a2899cc",
+      "bundle_bytes": 854386,
+      "lean_files": 138,
+      "sha256": "02a571b9227833e32496928df52377b7a28d707ba01ac30b9751e75d5cbf22d5",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T06:42:17Z"
+      "updated_at_utc": "2026-12-25T06:42:09Z"
     },
     "AnirudhG07/paralever": {
       "full_name": "AnirudhG07/paralever",
@@ -15885,13 +15885,13 @@
     },
     "OathTech/ACL2Lean": {
       "full_name": "OathTech/ACL2Lean",
-      "head_sha": "2d41c5e75619ee795a32860ef7bd0a9bb34e079c",
+      "head_sha": "2aeef1b7213ddfff44a0a4c72f02db5daf2af721",
       "bundle": "bundles/OathTech__ACL2Lean.tar.gz",
-      "bundle_bytes": 1179515,
+      "bundle_bytes": 1177146,
       "lean_files": 238,
-      "sha256": "b5746c9c6fb297c66b91d7e3fb254e63956a02d6e99ed1029a902d5decf74be5",
+      "sha256": "15011a1dde98d8c203caa02dcc34085dfb836b5250af21a4b4c95507d425cc4a",
       "status": "updated",
-      "updated_at_utc": "2026-12-13T01:00:09Z"
+      "updated_at_utc": "2026-12-25T06:42:14Z"
     },
     "lukstafi/invargent": {
       "full_name": "lukstafi/invargent",
@@ -17315,13 +17315,13 @@
     },
     "sthubbar/goldbach-lean": {
       "full_name": "sthubbar/goldbach-lean",
-      "head_sha": "359208f9f35697b6569cebd725b2141319261c36",
+      "head_sha": "25816a50ea99960809afa2e7854571d39806787f",
       "bundle": "bundles/sthubbar__goldbach-lean.tar.gz",
-      "bundle_bytes": 20054354,
+      "bundle_bytes": 20054905,
       "lean_files": 5841,
-      "sha256": "d801841efa738a6b22270505a949c270d7a34f464287952848eaa0a93cd69df1",
+      "sha256": "eee3018c42da194d48ec53692bdfc71ae745e7a14ff70fe2937603ce8a44bec3",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T18:35:00Z"
+      "updated_at_utc": "2026-12-25T06:42:13Z"
     },
     "OurGoldbachProofs/anon-manuscript": {
       "full_name": "OurGoldbachProofs/anon-manuscript",
@@ -21685,13 +21685,13 @@
     },
     "twinheterodox/lambert-series-and-recurrences": {
       "full_name": "twinheterodox/lambert-series-and-recurrences",
-      "head_sha": "4e1a0117ab855477acc2d3cfe8bb9c389d8e7c9d",
+      "head_sha": "e810a22ef26aeef8be0f6deba9850a6bc42669bf",
       "bundle": "bundles/twinheterodox__lambert-series-and-recurrences.tar.gz",
-      "bundle_bytes": 1972855,
+      "bundle_bytes": 1972882,
       "lean_files": 1797,
-      "sha256": "a4b69d6e1803d85b67dc78248c4a548f2f3ba71645c7f48536c7ad0473229744",
+      "sha256": "72ce724486f3134f794e70ab45fbda632c8fb2cee87d5eef290b3df78e23cc91",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T06:42:20Z"
+      "updated_at_utc": "2026-12-25T06:42:14Z"
     },
     "anoma/geb": {
       "full_name": "anoma/geb",
@@ -29605,13 +29605,13 @@
     },
     "jacopoborga/DLQG1-bipolar-triangulations-Lean": {
       "full_name": "jacopoborga/DLQG1-bipolar-triangulations-Lean",
-      "head_sha": "a170514a1bd78efecfef8c6bf2676d1910afbebd",
+      "head_sha": "93882847fc817e6920603a284a3cabc2a396e373",
       "bundle": "bundles/jacopoborga__DLQG1-bipolar-triangulations-Lean.tar.gz",
-      "bundle_bytes": 7210310,
+      "bundle_bytes": 7210296,
       "lean_files": 2786,
-      "sha256": "e46461386b0fad6d2efcb520726971458ff0322eecc5eb783f1ac8ce320acc9f",
+      "sha256": "c017926277f2079770746e09e837e2226d3b9c41b9c200dbcd46da15be9a8d3a",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:42Z"
+      "updated_at_utc": "2026-12-25T06:42:12Z"
     },
     "ricfulop/mit-cba-vbm": {
       "full_name": "ricfulop/mit-cba-vbm",
@@ -38402,6 +38402,86 @@
       "sha256": "b23a378c372c5fcb106254ec41396578e2f60b12fbaefae22271e3c3917570d6",
       "status": "updated",
       "updated_at_utc": "2026-12-25T06:42:09Z"
+    },
+    "jtraverso/cdr-palomar-kernel": {
+      "full_name": "jtraverso/cdr-palomar-kernel",
+      "head_sha": "5d1e6fe301e5fc01c92f6145aa34fddfe9c2bd10",
+      "bundle": "bundles/jtraverso__cdr-palomar-kernel.tar.gz",
+      "bundle_bytes": 6597735,
+      "lean_files": 1394,
+      "sha256": "b22791cec5b162721b44d7052d11dcd3e0e1ae175eadfda137aa0d0ae6a06460",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:42:09Z"
+    },
+    "Svyable/erdos-460": {
+      "full_name": "Svyable/erdos-460",
+      "head_sha": "d504ae424ee6147b759d68edda0cf1db3811a6a4",
+      "bundle": "bundles/Svyable__erdos-460.tar.gz",
+      "bundle_bytes": 879685,
+      "lean_files": 327,
+      "sha256": "44220995461e829b6ff31800adbb9230cbd596935d40ad6a9e535a06aec384ac",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:42:10Z"
+    },
+    "nitromannitol/FPP-Geodesics": {
+      "full_name": "nitromannitol/FPP-Geodesics",
+      "head_sha": "9e730be7ed4d18f8fbc5b5d78447c65f77e258cd",
+      "bundle": "bundles/nitromannitol__FPP-Geodesics.tar.gz",
+      "bundle_bytes": 3613415,
+      "lean_files": 2353,
+      "sha256": "ebd9d4848f50fc66bde2a2066543d824ed9d4a62eef3622c967003d8dc815a11",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:42:11Z"
+    },
+    "david44hello/paper_connectome-gain-stability": {
+      "full_name": "david44hello/paper_connectome-gain-stability",
+      "head_sha": "b3b556ecd7537e88386362e2c5096c423c767037",
+      "bundle": "bundles/david44hello__paper_connectome-gain-stability.tar.gz",
+      "bundle_bytes": 116581,
+      "lean_files": 24,
+      "sha256": "283a9a57e3c87af6dce3622134aeb9e94abf6fe7343ead1efa207e53ae19ca7c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:42:11Z"
+    },
+    "matthewrosenzweigwork-max/DGR-Singular-LSI-Lean-Public": {
+      "full_name": "matthewrosenzweigwork-max/DGR-Singular-LSI-Lean-Public",
+      "head_sha": "61f22c57f231fe22baafd8a807df45dd05dbe05f",
+      "bundle": "bundles/matthewrosenzweigwork-max__DGR-Singular-LSI-Lean-Public.tar.gz",
+      "bundle_bytes": 3861910,
+      "lean_files": 1803,
+      "sha256": "74adc4657afb0c410bc20bad35af2c51f31f497ad60a83affe12ca24900ade3a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:42:12Z"
+    },
+    "FloatingRobotHead/Intrexagon": {
+      "full_name": "FloatingRobotHead/Intrexagon",
+      "head_sha": "9e858f2896c6229cbbf8f0af605767d4d6c53f59",
+      "bundle": "bundles/FloatingRobotHead__Intrexagon.tar.gz",
+      "bundle_bytes": 1712897,
+      "lean_files": 1656,
+      "sha256": "2f8367dc16af1d10bc90572c0cd0983c58f4d38d762f251896aa5e1d6eca17b8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:42:13Z"
+    },
+    "ad-he-nx/palomar": {
+      "full_name": "ad-he-nx/palomar",
+      "head_sha": "6b37dcb3d1c0b171ec5c7fa4986822b9626923df",
+      "bundle": "bundles/ad-he-nx__palomar.tar.gz",
+      "bundle_bytes": 27084,
+      "lean_files": 12,
+      "sha256": "91567c9e1979b36cced6fa49accae383f27d7ded48222999adefdab9c74e52bb",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:42:15Z"
+    },
+    "npflueger/brill-noether-graphs": {
+      "full_name": "npflueger/brill-noether-graphs",
+      "head_sha": "1c33ef111845e18d04c2a7df39783ba8eae7ff69",
+      "bundle": "bundles/npflueger__brill-noether-graphs.tar.gz",
+      "bundle_bytes": 7629327,
+      "lean_files": 1523,
+      "sha256": "e00b34908dc9b87ef6d8d743b67fd0942921a18d1e87b2c89450224f4600afe8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:42:15Z"
     }
   }
 }
