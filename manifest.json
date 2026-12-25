@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-25T18:37:17Z",
+  "updated_at_utc": "2026-12-25T18:37:19Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -2467,13 +2467,13 @@
     },
     "LionSR/TNLean": {
       "full_name": "LionSR/TNLean",
-      "head_sha": "e4ca7ec1deaed486767b505c13870eb3f2487695",
+      "head_sha": "9eb7fb4c94dd2fec8b68e7f4cb0e353ba4d07bc6",
       "bundle": "bundles/LionSR__TNLean.tar.gz",
-      "bundle_bytes": 11276147,
-      "lean_files": 3352,
-      "sha256": "5f8580606e961395c92cbe1832e44d29ccda149657c8a4814e8ba90425d96920",
+      "bundle_bytes": 11630127,
+      "lean_files": 3465,
+      "sha256": "7c286b0e67c413ddfe943130d2d78097828fe4b61ebef1affa618f1d7dba7a3b",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T12:35:58Z"
+      "updated_at_utc": "2026-12-25T18:36:55Z"
     },
     "isitsolved/journal": {
       "full_name": "isitsolved/journal",
@@ -4257,13 +4257,13 @@
     },
     "ethereum/EthLib": {
       "full_name": "ethereum/EthLib",
-      "head_sha": "86c78413571fde15b944535e6d0a4dbc3fb7ecb7",
+      "head_sha": "14c18acb634eac5c552eaae747a7f225c9c1013c",
       "bundle": "bundles/ethereum__EthLib.tar.gz",
-      "bundle_bytes": 11458310,
-      "lean_files": 2712,
-      "sha256": "f75e0f67a01779e99a851e41a69110e0c5d46a666fb96ac9b7fa39c456ddb149",
+      "bundle_bytes": 11556269,
+      "lean_files": 2732,
+      "sha256": "6b08a9d76f2b7ca7965a0f95394eb914df86dffaca278ab0806072a2ab20a4d0",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:44:33Z"
+      "updated_at_utc": "2026-12-25T18:37:10Z"
     },
     "LuminaBench/solved-conjectures": {
       "full_name": "LuminaBench/solved-conjectures",
@@ -4317,33 +4317,33 @@
     },
     "opencompl/veir": {
       "full_name": "opencompl/veir",
-      "head_sha": "3c0390844c6a2970949e9194725f9ea66c0d73ea",
+      "head_sha": "b89c9814487a17f431aa5ae06f98ba7a3dc8af06",
       "bundle": "bundles/opencompl__veir.tar.gz",
-      "bundle_bytes": 961802,
+      "bundle_bytes": 961873,
       "lean_files": 480,
-      "sha256": "5f5f9f77495c2531c263fa3487de2f5f838a817c7fd83444e19ce5c3096ba8f7",
+      "sha256": "5c27da6802caad31cecde5c3ba08ee32caac1a2e40758780de54374ddfa8f018",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:44:07Z"
+      "updated_at_utc": "2026-12-25T18:36:45Z"
     },
     "linglib-community/linglib": {
       "full_name": "linglib-community/linglib",
-      "head_sha": "9e170a72598e9be6b91b78e771a015b13a4ce068",
+      "head_sha": "fc1e3106bd66ec8de9e6e0c71b6d2665c9ea377f",
       "bundle": "bundles/linglib-community__linglib.tar.gz",
-      "bundle_bytes": 6287942,
-      "lean_files": 2177,
-      "sha256": "8798d53b43406b8d81c66acf2a40b46922f7ca12779f99decc61b3ec9368df69",
+      "bundle_bytes": 6303947,
+      "lean_files": 2179,
+      "sha256": "c4c7302434293a43bebeb20471d5ac1448c483f6be1ed5a5ce7860fc9de36dd3",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:44:08Z"
+      "updated_at_utc": "2026-12-25T18:36:44Z"
     },
     "rwilliamspbg-ops/Sovereign-Mohawk-Proto": {
       "full_name": "rwilliamspbg-ops/Sovereign-Mohawk-Proto",
-      "head_sha": "0524778060e7236e568bf1a67f0a2b1b2e69edf8",
+      "head_sha": "d794ce0ca21e1aa44877375d5499ec77f48cbc6a",
       "bundle": "bundles/rwilliamspbg-ops__Sovereign-Mohawk-Proto.tar.gz",
-      "bundle_bytes": 885913,
+      "bundle_bytes": 885955,
       "lean_files": 152,
-      "sha256": "8e6ff9942ed347b107747f6859e8aa4e3ec47c58565762f8864c0587bdfed54a",
+      "sha256": "ad4784eb6dcf577726ce9e9f4aae32a84c7f5ab5dd2ff38d6a8baa72a76739eb",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:44:10Z"
+      "updated_at_utc": "2026-12-25T18:36:48Z"
     },
     "CBirkbeck/resolutionOfSingularities": {
       "full_name": "CBirkbeck/resolutionOfSingularities",
@@ -6266,13 +6266,13 @@
     },
     "flamingoponderado/flapjack": {
       "full_name": "flamingoponderado/flapjack",
-      "head_sha": "f06abeccd80cfd5079533d567dd1901d263e27eb",
+      "head_sha": "b743da117fd3e4939071ae38c3b6d466dc7d3cd5",
       "bundle": "bundles/flamingoponderado__flapjack.tar.gz",
-      "bundle_bytes": 13138082,
-      "lean_files": 7570,
-      "sha256": "653fdeea09adbc8aadb4cc87143e2a8ff6558cd099a3032bdf7b5ca89f0363c3",
+      "bundle_bytes": 13128128,
+      "lean_files": 7572,
+      "sha256": "00daad5aa6eb311d08077597f1db36b69b355eccc21e23f464bb123fe613da93",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T18:35:53Z"
+      "updated_at_utc": "2026-12-25T18:36:56Z"
     },
     "lean-dojo/BlowupZoo": {
       "full_name": "lean-dojo/BlowupZoo",
@@ -11575,13 +11575,13 @@
     },
     "fabio-rovai/open-ontologies": {
       "full_name": "fabio-rovai/open-ontologies",
-      "head_sha": "9e6b6b42dfc79bf53156295600de5bb44476be4e",
+      "head_sha": "df8285e27a877e10b502d5dc36e548a4c55070ef",
       "bundle": "bundles/fabio-rovai__open-ontologies.tar.gz",
-      "bundle_bytes": 394034,
+      "bundle_bytes": 394085,
       "lean_files": 86,
-      "sha256": "49aab8488ba1d5b6ab4823e6d4eea4e5981522bddf0478a3b044fc5021e35752",
+      "sha256": "902f6a25bd01386178562ef7921d1fb571ae607e18e0d82681379b81baa24f80",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:44:31Z"
+      "updated_at_utc": "2026-12-25T18:37:07Z"
     },
     "iroha1203/AlgebraicArchitectureTheoryV2": {
       "full_name": "iroha1203/AlgebraicArchitectureTheoryV2",
@@ -14615,13 +14615,13 @@
     },
     "vjeux/slean": {
       "full_name": "vjeux/slean",
-      "head_sha": "1549f8cb185f15a9e3b89eadae40f3823a1229e9",
+      "head_sha": "84054a3d1ca71b72a6c316f060f62ef620752339",
       "bundle": "bundles/vjeux__slean.tar.gz",
-      "bundle_bytes": 8073255,
-      "lean_files": 4880,
-      "sha256": "f9520fbdec4bbb452d30b82e578d216a6f1dcbee1fa5b0e04de11b866c86fb07",
+      "bundle_bytes": 8243169,
+      "lean_files": 4981,
+      "sha256": "46c008d01f277b634a35389c5b8a48971952218ddf5e64b4b0fb9f3c569bc428",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:44:23Z"
+      "updated_at_utc": "2026-12-25T18:36:59Z"
     },
     "nocompiler-dev/h5i": {
       "full_name": "nocompiler-dev/h5i",
@@ -17365,13 +17365,13 @@
     },
     "sthubbar/lean-lab-ci": {
       "full_name": "sthubbar/lean-lab-ci",
-      "head_sha": "433310636e51bb668646e6b6fc1ccc6dcc2612af",
+      "head_sha": "c435f59dee1de618f3090fe50fb8d4dd8edc9e31",
       "bundle": "bundles/sthubbar__lean-lab-ci.tar.gz",
-      "bundle_bytes": 91124008,
-      "lean_files": 13920,
-      "sha256": "7832421ababfaf4956350c8b1a57d9192ac4e0680c8c40317f3fc1448353f94b",
+      "bundle_bytes": 93102752,
+      "lean_files": 14026,
+      "sha256": "4863d12b6df44c73cca4d55bb5bac10eab85a5a5c09f6c336b995b9d3b54186e",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:44:12Z"
+      "updated_at_utc": "2026-12-25T18:36:46Z"
     },
     "FlareZ123/sniper": {
       "full_name": "FlareZ123/sniper",
@@ -17585,13 +17585,13 @@
     },
     "mr-zwets/zk-verifier-bench": {
       "full_name": "mr-zwets/zk-verifier-bench",
-      "head_sha": "11995dec769893d9541e4f66ba59705c59852b82",
+      "head_sha": "2e0d0ed65509507c21a8d5854c193c4374d3e917",
       "bundle": "bundles/mr-zwets__zk-verifier-bench.tar.gz",
-      "bundle_bytes": 1897735,
+      "bundle_bytes": 1897766,
       "lean_files": 119,
-      "sha256": "1bbe56068f2cf4a994715437581c7856f90e0bcea58d2615977ff64c5324fb41",
+      "sha256": "938358b68f4d78850b4f6a936edde6cbdae694f87e8aaf199d7404c94621fb78",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T18:35:53Z"
+      "updated_at_utc": "2026-12-25T18:36:49Z"
     },
     "vltanh/phylogenetics-open-questions": {
       "full_name": "vltanh/phylogenetics-open-questions",
@@ -20605,13 +20605,13 @@
     },
     "JonasMoss/univariateML": {
       "full_name": "JonasMoss/univariateML",
-      "head_sha": "353fd77714f6ea8b7bc36565e25adaf211f80f11",
+      "head_sha": "33ad9a17799cd819b5dd0494767da2af58853f70",
       "bundle": "bundles/JonasMoss__univariateML.tar.gz",
-      "bundle_bytes": 13599054,
+      "bundle_bytes": 13599007,
       "lean_files": 4643,
-      "sha256": "5911d49c0f23218e3dfc4ead457010744918ab9f23d628de53d06025d95d8930",
+      "sha256": "e95962ce25f0316a5a8c2737924d7d8a176811aa040b5a20039d783f0f9c8b62",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:44:02Z"
+      "updated_at_utc": "2026-12-25T18:36:45Z"
     },
     "mnn31/erdos-383-382-palomar": {
       "full_name": "mnn31/erdos-383-382-palomar",
@@ -21015,13 +21015,13 @@
     },
     "zksecurity/leap": {
       "full_name": "zksecurity/leap",
-      "head_sha": "b76c0141fe25f57267787edf688d823cd425e421",
+      "head_sha": "3d7e3ab28d3bb4ea0e11ae09c75801c17693cb3c",
       "bundle": "bundles/zksecurity__leap.tar.gz",
-      "bundle_bytes": 15467223,
-      "lean_files": 2779,
-      "sha256": "d8db1ebba6608297746f5b5ca940d6c61dc15eb9a49484c1164542ba02dbb45e",
+      "bundle_bytes": 15471075,
+      "lean_files": 2782,
+      "sha256": "818967d8033f301abb4a1739f57c92d56fa292c96d0d4a5dc4b56c7d3e59e31d",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:44:24Z"
+      "updated_at_utc": "2026-12-25T18:37:01Z"
     },
     "takkyu2/honeycomb-neel-lean": {
       "full_name": "takkyu2/honeycomb-neel-lean",
@@ -26085,13 +26085,13 @@
     },
     "justrach/firelang": {
       "full_name": "justrach/firelang",
-      "head_sha": "398bc47521a09ab5343a15ce3f8251cac6bf5ca9",
+      "head_sha": "23d0280ea9e30750996345d95c9ed2cda4dc8647",
       "bundle": "bundles/justrach__firelang.tar.gz",
-      "bundle_bytes": 215421,
-      "lean_files": 49,
-      "sha256": "fd4a0c8561d51091ac9f50616026495473ab96f288f71955e3bbcf0a0432549c",
+      "bundle_bytes": 215412,
+      "lean_files": 50,
+      "sha256": "0997624b025cc6543bdd3c3fc6e4faf82cb2ff8b7693317986724218a1664f5c",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T12:35:55Z"
+      "updated_at_utc": "2026-12-25T18:37:08Z"
     },
     "kbuehler17/ssw-four-colours-lean": {
       "full_name": "kbuehler17/ssw-four-colours-lean",
@@ -41832,6 +41832,26 @@
       "sha256": "2a816c65c2f0573ddccfe5c9a89be484d71ddc63234365515207eab322ce10a2",
       "status": "updated",
       "updated_at_utc": "2026-12-25T18:36:33Z"
+    },
+    "rathmango/erdos-1066": {
+      "full_name": "rathmango/erdos-1066",
+      "head_sha": "7c161ce6260d7ca93c78b49ea7c4638f1401d1f0",
+      "bundle": "bundles/rathmango__erdos-1066.tar.gz",
+      "bundle_bytes": 89463323,
+      "lean_files": 654,
+      "sha256": "1b6c9872130c591c3a2bcb3c9cf5d323ac6ec60e05976c6c3b2df41e53f42251",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:36:40Z"
+    },
+    "ChanTinPing/QRS": {
+      "full_name": "ChanTinPing/QRS",
+      "head_sha": "3cd7ef9420273dde3acc8369a464e9565c190d1a",
+      "bundle": "bundles/ChanTinPing__QRS.tar.gz",
+      "bundle_bytes": 14754523,
+      "lean_files": 12949,
+      "sha256": "59d825051f5df7f42a987043fffa5fc9202dbecaf8550f92b17dfd70e5a1fff3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:37:03Z"
     }
   }
 }
