@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-25T18:35:08Z",
+  "updated_at_utc": "2026-12-25T18:35:16Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -39712,6 +39712,156 @@
       "sha256": "3bd3660b73aff50b9509de247a8c5b7ce3d6b705ae7b9d10ebd76085283998a6",
       "status": "updated",
       "updated_at_utc": "2026-12-25T18:34:55Z"
+    },
+    "yooeonwoo/green-open-problem-18-bmz-lean": {
+      "full_name": "yooeonwoo/green-open-problem-18-bmz-lean",
+      "head_sha": "ce5dc73b0ab4fc0c107ee5e5e20d44e6c5e18705",
+      "bundle": "bundles/yooeonwoo__green-open-problem-18-bmz-lean.tar.gz",
+      "bundle_bytes": 10730,
+      "lean_files": 5,
+      "sha256": "fa6579bf151743581dc4caaaa16d62f9a438e3f13b62b7e1b3c722957975da43",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:55Z"
+    },
+    "yooeonwoo/gerstenhaber-commuting-matrices-lean": {
+      "full_name": "yooeonwoo/gerstenhaber-commuting-matrices-lean",
+      "head_sha": "b63a48b330b2c4935a2e154fd22651e4a1854183",
+      "bundle": "bundles/yooeonwoo__gerstenhaber-commuting-matrices-lean.tar.gz",
+      "bundle_bytes": 18922,
+      "lean_files": 3,
+      "sha256": "a54380dda07171eb7d7b6e56acf70841a997f2049db2da340d4e2696efaa2f2f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:55Z"
+    },
+    "yooeonwoo/green-open-problem-2-lean": {
+      "full_name": "yooeonwoo/green-open-problem-2-lean",
+      "head_sha": "347422082799e7da2c71b4c4442040bed458f00c",
+      "bundle": "bundles/yooeonwoo__green-open-problem-2-lean.tar.gz",
+      "bundle_bytes": 19303,
+      "lean_files": 4,
+      "sha256": "9c35c6b11696ab1eeca87e30185da4f16d3c426e6c4e0dde325e931719e40b21",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:55Z"
+    },
+    "yooeonwoo/green-open-problem-54-lean": {
+      "full_name": "yooeonwoo/green-open-problem-54-lean",
+      "head_sha": "e62de5fd889b06b1c8d7e2c93bc42fcb82722af7",
+      "bundle": "bundles/yooeonwoo__green-open-problem-54-lean.tar.gz",
+      "bundle_bytes": 83127,
+      "lean_files": 5,
+      "sha256": "3e73254587583a272d5190ac5cd7560fdcbc3a79bda1268162786150ebfdbb50",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:55Z"
+    },
+    "yooeonwoo/green-open-problem-19-lean": {
+      "full_name": "yooeonwoo/green-open-problem-19-lean",
+      "head_sha": "60c2eafb35b6b9cb9b407f54bb28d02df77b65db",
+      "bundle": "bundles/yooeonwoo__green-open-problem-19-lean.tar.gz",
+      "bundle_bytes": 59440,
+      "lean_files": 4,
+      "sha256": "377619ae2347b529ddc94143703b6358f9e2a631ebcce0f4704ba3d0124be12b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:55Z"
+    },
+    "yooeonwoo/green-open-problem-82-lean": {
+      "full_name": "yooeonwoo/green-open-problem-82-lean",
+      "head_sha": "59134ab649b89e2449c67413c921daf0ef416a7b",
+      "bundle": "bundles/yooeonwoo__green-open-problem-82-lean.tar.gz",
+      "bundle_bytes": 61186,
+      "lean_files": 4,
+      "sha256": "8463550750c0913b1082c2744ed422b1928d09f5d70bed8ba79d78887cf7ae54",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:55Z"
+    },
+    "yooeonwoo/green-open-problem-91-lean": {
+      "full_name": "yooeonwoo/green-open-problem-91-lean",
+      "head_sha": "8efe7d898b796d7f41ffa921e6914747c8cda622",
+      "bundle": "bundles/yooeonwoo__green-open-problem-91-lean.tar.gz",
+      "bundle_bytes": 34592,
+      "lean_files": 4,
+      "sha256": "dceeaa235311755ed1d2cc76f29a7866107e7deb51d2323b19edba91f54177db",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:55Z"
+    },
+    "yooeonwoo/hajos-catlin-lean": {
+      "full_name": "yooeonwoo/hajos-catlin-lean",
+      "head_sha": "0bf6a987f598e169f21f958a6060f5146b439a00",
+      "bundle": "bundles/yooeonwoo__hajos-catlin-lean.tar.gz",
+      "bundle_bytes": 13485,
+      "lean_files": 5,
+      "sha256": "97a744ed21e284291c7ce09aa97b927d69fe7ccd83154bf77d837ebe9b03537a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:55Z"
+    },
+    "yooeonwoo/hajos-conjecture-disproof-lean": {
+      "full_name": "yooeonwoo/hajos-conjecture-disproof-lean",
+      "head_sha": "8ffc6443e762670f28b97e452fc7232acfb04db1",
+      "bundle": "bundles/yooeonwoo__hajos-conjecture-disproof-lean.tar.gz",
+      "bundle_bytes": 11533,
+      "lean_files": 5,
+      "sha256": "05ea0667c5b470d607ec67a31870f5134edbb47118b28a0591a964c8d93f754d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:55Z"
+    },
+    "yooeonwoo/hajos-dirac-lean": {
+      "full_name": "yooeonwoo/hajos-dirac-lean",
+      "head_sha": "5aa6ca521f585cd74acabf83e16c773fe38aa89d",
+      "bundle": "bundles/yooeonwoo__hajos-dirac-lean.tar.gz",
+      "bundle_bytes": 16313,
+      "lean_files": 5,
+      "sha256": "d20b1eb8bd14f9fae07f485ee2519323e82854c089a9b968e012fdb484a5267b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:56Z"
+    },
+    "yooeonwoo/hedetniemi-el-zahar-sauer-lean": {
+      "full_name": "yooeonwoo/hedetniemi-el-zahar-sauer-lean",
+      "head_sha": "e925627199c659e5e2d1f5a2f95319e47c6cb89b",
+      "bundle": "bundles/yooeonwoo__hedetniemi-el-zahar-sauer-lean.tar.gz",
+      "bundle_bytes": 12709,
+      "lean_files": 5,
+      "sha256": "8398975e8d7f70d40e7cb7c896a03d3fb788d0c97eb7b4c68c01070cb267ab2e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:56Z"
+    },
+    "yooeonwoo/hedetniemi-shitov-lean": {
+      "full_name": "yooeonwoo/hedetniemi-shitov-lean",
+      "head_sha": "03f34fa327831e0ba71de6506c3c23fd4ce4e59c",
+      "bundle": "bundles/yooeonwoo__hedetniemi-shitov-lean.tar.gz",
+      "bundle_bytes": 17578,
+      "lean_files": 5,
+      "sha256": "c54ba2b4a54e271458cae6a66a4e49d78ecf975b036369449c278af0ad027c5c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:56Z"
+    },
+    "yooeonwoo/kakeya-finite-lean": {
+      "full_name": "yooeonwoo/kakeya-finite-lean",
+      "head_sha": "1b0b148084d86aff5ab911a1f808b3991dfe6ea5",
+      "bundle": "bundles/yooeonwoo__kakeya-finite-lean.tar.gz",
+      "bundle_bytes": 19039,
+      "lean_files": 5,
+      "sha256": "b14aa448179b0e6931c2f325f84c2f5d085e4ac8a19e7837bace4060d7cd97ba",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:56Z"
+    },
+    "yooeonwoo/kaplansky-unit-conjecture-disproof-lean": {
+      "full_name": "yooeonwoo/kaplansky-unit-conjecture-disproof-lean",
+      "head_sha": "00d23d94ded4e76e2310b74ae2f4c12ad5bfdd7c",
+      "bundle": "bundles/yooeonwoo__kaplansky-unit-conjecture-disproof-lean.tar.gz",
+      "bundle_bytes": 18021,
+      "lean_files": 5,
+      "sha256": "632926f855d44184b2888db6fbd4d74333934c54004273f1bec8082b7c78f474",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:56Z"
+    },
+    "yooeonwoo/kelly-tree-reconstruction-lean": {
+      "full_name": "yooeonwoo/kelly-tree-reconstruction-lean",
+      "head_sha": "690d484475b687192be042cfa1533854c576cc8d",
+      "bundle": "bundles/yooeonwoo__kelly-tree-reconstruction-lean.tar.gz",
+      "bundle_bytes": 65023,
+      "lean_files": 5,
+      "sha256": "597b43a87e011720a0846e6fb81bb828a0aefac7758c1682e22a000fd6d92de8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:56Z"
     }
   }
 }
