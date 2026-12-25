@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-25T18:36:35Z",
+  "updated_at_utc": "2026-12-25T18:36:39Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -16445,13 +16445,13 @@
     },
     "physlib-community/PhyslibFrontier_mirror": {
       "full_name": "physlib-community/PhyslibFrontier_mirror",
-      "head_sha": "c137b86e813e95fdc43891e4385a07ec2f9d5c39",
+      "head_sha": "3f85f5f37a242a3078370f054520a9965f9a4f6f",
       "bundle": "bundles/physlib-community__PhyslibFrontier_mirror.tar.gz",
-      "bundle_bytes": 658190,
-      "lean_files": 303,
-      "sha256": "e07bf394ea26c4a8ece974f2b5a2a3512f4193ad4831916582102bf1952f162b",
+      "bundle_bytes": 729489,
+      "lean_files": 363,
+      "sha256": "ca146a4bf60f114761bfd53bd7f63a99b0dd637004a03a8b195cd358f8512dd5",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T12:35:46Z"
+      "updated_at_utc": "2026-12-25T18:35:24Z"
     },
     "8xp4jtb47i5h/cube-dismantling-lean": {
       "full_name": "8xp4jtb47i5h/cube-dismantling-lean",
@@ -24035,13 +24035,13 @@
     },
     "david44hello/paper_brocard-factorial-powers": {
       "full_name": "david44hello/paper_brocard-factorial-powers",
-      "head_sha": "5d7c1ef9f58a587e5b3d48587dfd6dd40155f668",
+      "head_sha": "5cc0813b72642549ecf43f43d6601011e94bb38c",
       "bundle": "bundles/david44hello__paper_brocard-factorial-powers.tar.gz",
-      "bundle_bytes": 145510,
-      "lean_files": 36,
-      "sha256": "d0722a5d1ea2ce9cb1d12f793e481da2b12741e68bbe2ba1961838d7307c88e6",
+      "bundle_bytes": 152388,
+      "lean_files": 38,
+      "sha256": "7844932ad3cce89dd097cf8046252f621a62b7a988052e4d4c1863ab5aec1d20",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:22Z"
+      "updated_at_utc": "2026-12-25T18:35:25Z"
     },
     "math-optimization-problems/c83a-wirsing-constant": {
       "full_name": "math-optimization-problems/c83a-wirsing-constant",
@@ -24105,13 +24105,13 @@
     },
     "manthedan/lonely-runner-formal": {
       "full_name": "manthedan/lonely-runner-formal",
-      "head_sha": "873f853b558978527c716b8f0c8f9c8f1955fe0e",
+      "head_sha": "cfd06788cbc618aaee3c2bbc6b157d5565bbf74e",
       "bundle": "bundles/manthedan__lonely-runner-formal.tar.gz",
-      "bundle_bytes": 2343062,
+      "bundle_bytes": 2343051,
       "lean_files": 1079,
-      "sha256": "67f520d8da486ce4cb8db45dad50b7bdd6af4cbbd881b4f495f16c847f3f7fb5",
+      "sha256": "bca1c21a0c6b4355cf86599c14888f9e2d5b4420ecbf1bdf75c57125479cc438",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:44Z"
+      "updated_at_utc": "2026-12-25T18:35:24Z"
     },
     "david44hello/paper_constant-rate-robust-passive-quantum-memory": {
       "full_name": "david44hello/paper_constant-rate-robust-passive-quantum-memory",
@@ -29415,13 +29415,13 @@
     },
     "joangorting/ainders-octahedron-translative-palomar": {
       "full_name": "joangorting/ainders-octahedron-translative-palomar",
-      "head_sha": "00c02be3c95cd070de739cb606ba8c74fc795bd7",
+      "head_sha": "65fd61251f0882686e307724f3787fac0f2c9e08",
       "bundle": "bundles/joangorting__ainders-octahedron-translative-palomar.tar.gz",
-      "bundle_bytes": 2801245,
+      "bundle_bytes": 2801475,
       "lean_files": 41,
-      "sha256": "a760893279b8489fa063c8c3368c1eaef4fc400dc08a7e820569cb1eac044b37",
+      "sha256": "29b885c7d854defd5016704d1056b6bf9e7e35cbe53fe9c1ea5bf32746cbda4a",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:19Z"
+      "updated_at_utc": "2026-12-25T18:35:23Z"
     },
     "david44hello/paper_3d-ising-magnetic-mass-gap": {
       "full_name": "david44hello/paper_3d-ising-magnetic-mass-gap",
@@ -37775,13 +37775,13 @@
     },
     "david44hello/paper_microbiome-simplex-gauge": {
       "full_name": "david44hello/paper_microbiome-simplex-gauge",
-      "head_sha": "10c37df765f830e449018cc9796d00b989b7a9ce",
+      "head_sha": "9547a4741858fa977a10b835dc45f34bc17bf7ae",
       "bundle": "bundles/david44hello__paper_microbiome-simplex-gauge.tar.gz",
-      "bundle_bytes": 86982,
-      "lean_files": 24,
-      "sha256": "a85732455485db4b601045c623bf167095eed38fe4edd8f23bd5f0c69ba6e9ee",
+      "bundle_bytes": 94463,
+      "lean_files": 26,
+      "sha256": "d591b305214c84c275b275e60106ca60ec06c123038ad6c6c6e7e5bf048df163",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:43Z"
+      "updated_at_utc": "2026-12-25T18:35:25Z"
     },
     "mbrcic/algodesign": {
       "full_name": "mbrcic/algodesign",
@@ -37905,13 +37905,13 @@
     },
     "atodorov284/drinfeld-weak-zilber-pink": {
       "full_name": "atodorov284/drinfeld-weak-zilber-pink",
-      "head_sha": "1f262174a7e3562d37a77896f0ac94c1b30cdbab",
+      "head_sha": "1bdb8c1da18276e8afff7c432ff6d31cfca007fe",
       "bundle": "bundles/atodorov284__drinfeld-weak-zilber-pink.tar.gz",
-      "bundle_bytes": 2738138,
+      "bundle_bytes": 2738265,
       "lean_files": 262,
-      "sha256": "a58358b40b91d47a4d4161106136adb3c2f5504a26000f03cb8e128b5a8ca461",
+      "sha256": "68357965bddbe24ff9bd70d99dd4c499d5b11d7d702774acaaceabf9ce4372c8",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:47Z"
+      "updated_at_utc": "2026-12-25T18:35:26Z"
     },
     "atodorov284/unified-drinfeld-schanuel": {
       "full_name": "atodorov284/unified-drinfeld-schanuel",
@@ -37975,13 +37975,13 @@
     },
     "airwall73/brw-trace-public": {
       "full_name": "airwall73/brw-trace-public",
-      "head_sha": "7031f39d43a0186c52a89168dbbb530207ed8239",
+      "head_sha": "b3ec7be31454d97eacb09b961e2c1ee5138ee149",
       "bundle": "bundles/airwall73__brw-trace-public.tar.gz",
-      "bundle_bytes": 1706013,
+      "bundle_bytes": 1706105,
       "lean_files": 803,
-      "sha256": "deb4909545e62844fc7686e953c96f3cdc77df4f34f211ca729d36136acb56ce",
+      "sha256": "4ab64e30ccc74d373884de540ab1f544e849e42803cdd6bb06ae84e1de815271",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:49Z"
+      "updated_at_utc": "2026-12-25T18:35:25Z"
     },
     "Global-128/weak-fivefold-lean": {
       "full_name": "Global-128/weak-fivefold-lean",
@@ -41492,6 +41492,86 @@
       "sha256": "d35a31eec503531c6cd2ae64267afaf72190ce3bc8b54040aca204be1c4e7e9b",
       "status": "updated",
       "updated_at_utc": "2026-12-25T18:35:23Z"
+    },
+    "agoru/kernel": {
+      "full_name": "agoru/kernel",
+      "head_sha": "53cdf800bdb3be917e107b9f56477edf54e3fd0a",
+      "bundle": "bundles/agoru__kernel.tar.gz",
+      "bundle_bytes": 1540727,
+      "lean_files": 223,
+      "sha256": "c30a2d9ff7517837f946dd0ca27f41fb25d9546671ed19d63d5a9c549bcf7251",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:24Z"
+    },
+    "0thernes/multinomial-tv-conjecture": {
+      "full_name": "0thernes/multinomial-tv-conjecture",
+      "head_sha": "e5c248d038e58f49859d27f7ae01bd05d65c4070",
+      "bundle": "bundles/0thernes__multinomial-tv-conjecture.tar.gz",
+      "bundle_bytes": 89990,
+      "lean_files": 11,
+      "sha256": "a1dd638ad96cc8859d7c4ab9c7e1c3e2693e2aa844d97c0194d2003b7b72f8f9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:24Z"
+    },
+    "david44hello/paper_blekherman-lindberg-shu-2023-hook-shaped-hyperbolic": {
+      "full_name": "david44hello/paper_blekherman-lindberg-shu-2023-hook-shaped-hyperbolic",
+      "head_sha": "5b52a63ee260924e44cf1bbefe875c13dd6423e6",
+      "bundle": "bundles/david44hello__paper_blekherman-lindberg-shu-2023-hook-shaped-hyperbolic.tar.gz",
+      "bundle_bytes": 220676,
+      "lean_files": 13,
+      "sha256": "ac392213c3334ae9b532f79ad066058034f9273ea99b8fe2cfa2957aad013a2a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:24Z"
+    },
+    "david44hello/paper_andruskiewitsch-2023-trivial-cocycle-nichols-algebra": {
+      "full_name": "david44hello/paper_andruskiewitsch-2023-trivial-cocycle-nichols-algebra",
+      "head_sha": "b64972dad54cc689a9e110fb9d25908cb82e703a",
+      "bundle": "bundles/david44hello__paper_andruskiewitsch-2023-trivial-cocycle-nichols-algebra.tar.gz",
+      "bundle_bytes": 91069,
+      "lean_files": 13,
+      "sha256": "5bcc8b54a3bc70333f9d29460b435d9ba44fe2a1b7fc7c131a1b477fef0676f9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:24Z"
+    },
+    "0thernes/apollonian-sandpile-markov": {
+      "full_name": "0thernes/apollonian-sandpile-markov",
+      "head_sha": "0661b87477fba2e4c776034299fd27a6c215fda9",
+      "bundle": "bundles/0thernes__apollonian-sandpile-markov.tar.gz",
+      "bundle_bytes": 124314,
+      "lean_files": 13,
+      "sha256": "ecdf76f038d6f742ed6eba0c2ee964e7bd92d2c45597f1bc602d07953cf13136",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:25Z"
+    },
+    "h-lu/high-dimensional-torus-canards-public": {
+      "full_name": "h-lu/high-dimensional-torus-canards-public",
+      "head_sha": "ba2be9fe730b81c5a7ee8e1087966704170b3610",
+      "bundle": "bundles/h-lu__high-dimensional-torus-canards-public.tar.gz",
+      "bundle_bytes": 1267874,
+      "lean_files": 93,
+      "sha256": "ad95aac30c365e1ef62fa41b6ca5d13b7e7d72446b4d349b05741ad30da6206d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:25Z"
+    },
+    "david44hello/paper_group-labeled-perfect-matchings": {
+      "full_name": "david44hello/paper_group-labeled-perfect-matchings",
+      "head_sha": "0a3902e19bf021c8615ddec5f7532aba539faa50",
+      "bundle": "bundles/david44hello__paper_group-labeled-perfect-matchings.tar.gz",
+      "bundle_bytes": 216399,
+      "lean_files": 74,
+      "sha256": "d713232b970c0b89b4d94958a72033a63cf2e66ccb8eb7380003359c9ce54c0a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:25Z"
+    },
+    "ronut01/erdos1002-lean": {
+      "full_name": "ronut01/erdos1002-lean",
+      "head_sha": "60c60f2af44d6d57f8ec80889ae834064e0c7b72",
+      "bundle": "bundles/ronut01__erdos1002-lean.tar.gz",
+      "bundle_bytes": 983718,
+      "lean_files": 156,
+      "sha256": "e603691e7c792ce7274a85f9e59a39195df18502b313a4c5e6689080feccdcdd",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:25Z"
     }
   }
 }
