@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-25T06:41:42Z",
+  "updated_at_utc": "2026-12-25T06:41:48Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -12425,13 +12425,13 @@
     },
     "macgregor-sudo/quaternionic-mub-bound": {
       "full_name": "macgregor-sudo/quaternionic-mub-bound",
-      "head_sha": "12f6e508223a02fe465e4fb7f0c8e454daf720f3",
+      "head_sha": "d59bdf2de20589699e8e02d0050dd617a9e619a3",
       "bundle": "bundles/macgregor-sudo__quaternionic-mub-bound.tar.gz",
-      "bundle_bytes": 64045,
+      "bundle_bytes": 67050,
       "lean_files": 44,
-      "sha256": "289ec3a96336763a1eb0e6f44761e675da0f83c6c18e3ee7563e920d2b083c67",
+      "sha256": "57f2b4f31299fd973e1dcbb329af4a2236f4b108894c6d28430e818e51fb2ce1",
       "status": "updated",
-      "updated_at_utc": "2026-12-11T00:55:37Z"
+      "updated_at_utc": "2026-12-25T06:41:11Z"
     },
     "jtraverso/dvorak-skrekovski-light-contractible-edge": {
       "full_name": "jtraverso/dvorak-skrekovski-light-contractible-edge",
@@ -28185,13 +28185,13 @@
     },
     "rolottr/erdos-1011-five-colour-46": {
       "full_name": "rolottr/erdos-1011-five-colour-46",
-      "head_sha": "7d0e1013f03cabb39c3ef04b02da3ec339d9e277",
+      "head_sha": "4ac7a23ed566ebd568557f463fbe92104b7f13da",
       "bundle": "bundles/rolottr__erdos-1011-five-colour-46.tar.gz",
-      "bundle_bytes": 30622,
-      "lean_files": 7,
-      "sha256": "77214077b39ecd94abca877dc604bea528a88ee32af33701794b248c674c4e1b",
+      "bundle_bytes": 36956,
+      "lean_files": 9,
+      "sha256": "537ff17099b6e2dae52da02781a48f9ecf59d522c035d5385639547cc105d414",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:34:55Z"
+      "updated_at_utc": "2026-12-25T06:41:10Z"
     },
     "RoaminS/oqp35-universal-bounds-lean4": {
       "full_name": "RoaminS/oqp35-universal-bounds-lean4",
@@ -35302,6 +35302,136 @@
       "sha256": "4e2121c8639de3e05ac64423eddd77a57cad398ec3bb488d9c95a598a3873703",
       "status": "updated",
       "updated_at_utc": "2026-12-25T06:41:10Z"
+    },
+    "TWildberger/erdos-96-convex-and-erdos-designs": {
+      "full_name": "TWildberger/erdos-96-convex-and-erdos-designs",
+      "head_sha": "d11547acf61864d41874782ecf1b0348f5dc721b",
+      "bundle": "bundles/TWildberger__erdos-96-convex-and-erdos-designs.tar.gz",
+      "bundle_bytes": 65882,
+      "lean_files": 7,
+      "sha256": "685bf7fedbda67cadada8a8ca05c09912f4163458d6578d94b537b3acdf47174",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:10Z"
+    },
+    "alislille/alemetria-decision-preservation": {
+      "full_name": "alislille/alemetria-decision-preservation",
+      "head_sha": "2d0de4e2d8de3de548c575dd551162770bbd9ac8",
+      "bundle": "bundles/alislille__alemetria-decision-preservation.tar.gz",
+      "bundle_bytes": 18318,
+      "lean_files": 12,
+      "sha256": "156e96dac393efc8a936bd18d8fb932694771cee909bf4a0a4d348129840db7c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:10Z"
+    },
+    "mathdiscoveries/odd-length-rim-hook-game-the-grundy-value-is-lam": {
+      "full_name": "mathdiscoveries/odd-length-rim-hook-game-the-grundy-value-is-lam",
+      "head_sha": "9a52a5542a6e9e46abbb446ad940ceefe5264310",
+      "bundle": "bundles/mathdiscoveries__odd-length-rim-hook-game-the-grundy-value-is-lam.tar.gz",
+      "bundle_bytes": 36143,
+      "lean_files": 10,
+      "sha256": "ddac30a122c902e2d2b09d4035142c6ec33409d089d82f8491959b7238f88ca6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:10Z"
+    },
+    "rolottr/erdos-699-binomial-gcd": {
+      "full_name": "rolottr/erdos-699-binomial-gcd",
+      "head_sha": "9de4a9640b5e182bbd6dbeb21d7d9bb61b8c6b9e",
+      "bundle": "bundles/rolottr__erdos-699-binomial-gcd.tar.gz",
+      "bundle_bytes": 46516,
+      "lean_files": 10,
+      "sha256": "4696ebbd31f2d4378a10a082a03b90d6097d1534b08655cb24e8062219cbd717",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:10Z"
+    },
+    "rolottr/erdos-1183-sublattice-bounds": {
+      "full_name": "rolottr/erdos-1183-sublattice-bounds",
+      "head_sha": "dda7bac83227eb0fb37438aade797c5c6e6d58e0",
+      "bundle": "bundles/rolottr__erdos-1183-sublattice-bounds.tar.gz",
+      "bundle_bytes": 58930,
+      "lean_files": 15,
+      "sha256": "f08d92ccf64d138dff5e425ab2cb34999aa36015742e30318feb5de2c5e23be0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:10Z"
+    },
+    "haoruilee/jsp-000613-lean": {
+      "full_name": "haoruilee/jsp-000613-lean",
+      "head_sha": "2f313e1bebb2013a690a20c0f7c95de4fcade2fe",
+      "bundle": "bundles/haoruilee__jsp-000613-lean.tar.gz",
+      "bundle_bytes": 86324,
+      "lean_files": 9,
+      "sha256": "de516533b704ef0075a574cdf62a9e3ffcbafc5f8e8e851a038fea81209c5d00",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:10Z"
+    },
+    "truth-mines/kuperberg-quadrilateral-bound": {
+      "full_name": "truth-mines/kuperberg-quadrilateral-bound",
+      "head_sha": "efedbaef187eac5f86743b8cc293614285b26679",
+      "bundle": "bundles/truth-mines__kuperberg-quadrilateral-bound.tar.gz",
+      "bundle_bytes": 81900,
+      "lean_files": 10,
+      "sha256": "b2b8bab3c0fbb5a3f04a8f0d8c12f51f1626b1c7262d2c55c1b9f8b5217c93e4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:10Z"
+    },
+    "alpalbayrak91-boop/erdos210-palomar": {
+      "full_name": "alpalbayrak91-boop/erdos210-palomar",
+      "head_sha": "e6be71d341997af559f5d7d75234d99656dee29c",
+      "bundle": "bundles/alpalbayrak91-boop__erdos210-palomar.tar.gz",
+      "bundle_bytes": 63887,
+      "lean_files": 13,
+      "sha256": "eacf84484991e5f5d6264c75505b974c51864b18a70e3c9a155fb97c4034f3c6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:10Z"
+    },
+    "ezzasdf/erdos-dimh": {
+      "full_name": "ezzasdf/erdos-dimh",
+      "head_sha": "d4c905a10eaf025e9a6a918d6b25fcfe7cbe7714",
+      "bundle": "bundles/ezzasdf__erdos-dimh.tar.gz",
+      "bundle_bytes": 95311,
+      "lean_files": 9,
+      "sha256": "8dcd73c48e76ae18e58afa2a6f612fa0bb8a251b7976a35667d317d853f3e26e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:11Z"
+    },
+    "jkfarland-bot/SubgroupDedekind": {
+      "full_name": "jkfarland-bot/SubgroupDedekind",
+      "head_sha": "3b4f0f7f9b580f77b80db29cecb2a610e70b60cd",
+      "bundle": "bundles/jkfarland-bot__SubgroupDedekind.tar.gz",
+      "bundle_bytes": 32655,
+      "lean_files": 14,
+      "sha256": "8c79ffb4b59483e1e915dcbd4d1f7fc7846a1d19f443237f2f0e62cef8ad2d33",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:11Z"
+    },
+    "nyapicom/erdos61-p5": {
+      "full_name": "nyapicom/erdos61-p5",
+      "head_sha": "4ac6a4492329b251a66154581bd80c29665f6232",
+      "bundle": "bundles/nyapicom__erdos61-p5.tar.gz",
+      "bundle_bytes": 99204,
+      "lean_files": 7,
+      "sha256": "3be9e91cbcdb641b102bdbbe820f24ee1cd535de85f4e9b7d9aff3a80177b01e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:11Z"
+    },
+    "blackdromeai-labs/formal-counterexamples": {
+      "full_name": "blackdromeai-labs/formal-counterexamples",
+      "head_sha": "e4f094091894a31164bf70457e98314c8f72b70a",
+      "bundle": "bundles/blackdromeai-labs__formal-counterexamples.tar.gz",
+      "bundle_bytes": 56002,
+      "lean_files": 6,
+      "sha256": "11dbdd1ba42cde78f177197903af6a169a2fa33a43162b98d36063c2c878ba06",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:11Z"
+    },
+    "jjtripodo-lgtm/erdos-708-sharp-blocks": {
+      "full_name": "jjtripodo-lgtm/erdos-708-sharp-blocks",
+      "head_sha": "9bd6d42bc80577ccd3edebdc87960b2f7c2cfb58",
+      "bundle": "bundles/jjtripodo-lgtm__erdos-708-sharp-blocks.tar.gz",
+      "bundle_bytes": 82068,
+      "lean_files": 39,
+      "sha256": "6e55ec527fb9ce4e5cff1570f0a2323a274a2b26f15b1455ab2f5560bd0663d4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:11Z"
     }
   }
 }
