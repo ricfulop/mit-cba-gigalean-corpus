@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-25T18:36:29Z",
+  "updated_at_utc": "2026-12-25T18:36:33Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -27685,13 +27685,13 @@
     },
     "joangorting/ainders-lebesgue-cover-13b-palomar": {
       "full_name": "joangorting/ainders-lebesgue-cover-13b-palomar",
-      "head_sha": "e518b987caa4dfb437bdc72852acff91cd1103d7",
+      "head_sha": "bd1ee4dc1fc258fce80d0a51a84f8280d7ae551b",
       "bundle": "bundles/joangorting__ainders-lebesgue-cover-13b-palomar.tar.gz",
-      "bundle_bytes": 1637234,
+      "bundle_bytes": 1637467,
       "lean_files": 49,
-      "sha256": "69f82e9a3bd5aa4f7d143116845568d46aed2193002c9c148bd7aff5fcc7db28",
+      "sha256": "0b12295d42b161a63faca1e12f4b6fc5d95e9e3bc897b7e33d3bc5218ff050cf",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T18:34:38Z"
+      "updated_at_utc": "2026-12-25T18:35:19Z"
     },
     "bocowgill/gardner-defense-correction": {
       "full_name": "bocowgill/gardner-defense-correction",
@@ -33625,13 +33625,13 @@
     },
     "mk1over137-source/atemporal-math-proofs": {
       "full_name": "mk1over137-source/atemporal-math-proofs",
-      "head_sha": "042ee6fa328f2626f7bd77d4a61ac848b8c7857f",
+      "head_sha": "29c4cc45adea439527268969e12da5e3c6aeea06",
       "bundle": "bundles/mk1over137-source__atemporal-math-proofs.tar.gz",
-      "bundle_bytes": 1698194,
+      "bundle_bytes": 1698156,
       "lean_files": 769,
-      "sha256": "f541ab742109609488f356d20ffd38193f41ec5adb3211a722aaf0cf0e31ab8a",
+      "sha256": "9deb681ecc16fa9e4d5b581ecdcc380e7cf048040a733d0fe135c168c4e48aed",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T18:34:44Z"
+      "updated_at_utc": "2026-12-25T18:35:18Z"
     },
     "jameskurz-filecoin/math": {
       "full_name": "jameskurz-filecoin/math",
@@ -37265,13 +37265,13 @@
     },
     "david44hello/paper_albert-cyclic-generation-prime-seven": {
       "full_name": "david44hello/paper_albert-cyclic-generation-prime-seven",
-      "head_sha": "d25d47bb86f8f0f522cdcd9f235d891500c80674",
+      "head_sha": "162be4cc8092f9fd224b5c947f3dc292b8c985ec",
       "bundle": "bundles/david44hello__paper_albert-cyclic-generation-prime-seven.tar.gz",
-      "bundle_bytes": 664337,
+      "bundle_bytes": 664381,
       "lean_files": 235,
-      "sha256": "a482f3d8551a26f52ad009ec29507197e215a9e6c46d243ffbd4dc495151e5f8",
+      "sha256": "0ead33cf02a71b82cd6d0c1d45fdc166bfb11276b82876e9ac7996b358ae75ad",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:33Z"
+      "updated_at_utc": "2026-12-25T18:35:19Z"
     },
     "linh-math-proofs/silverman-1986-elliptic-curves-zero-percent-integral-points": {
       "full_name": "linh-math-proofs/silverman-1986-elliptic-curves-zero-percent-integral-points",
@@ -37295,13 +37295,13 @@
     },
     "muhuuh/power-sum-ratios-lean": {
       "full_name": "muhuuh/power-sum-ratios-lean",
-      "head_sha": "a368291268e55cdb3e7ef208a2fd0e77e98e6eab",
+      "head_sha": "734fe7f9bac53b3400cfca9cb4ef073989a6bf09",
       "bundle": "bundles/muhuuh__power-sum-ratios-lean.tar.gz",
-      "bundle_bytes": 135912,
+      "bundle_bytes": 136078,
       "lean_files": 4,
-      "sha256": "6f215238e9a3b73e76f7aba7a2c8e6bc949a967917ab6fd15f5de8d4ad9e60a8",
+      "sha256": "76a8319b30ceca133658bd048ce934ce2f4f8cadeb790db56d609b8df3377dcd",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:34Z"
+      "updated_at_utc": "2026-12-25T18:35:20Z"
     },
     "Atreides-coder/erdos827-hyperbola": {
       "full_name": "Atreides-coder/erdos827-hyperbola",
@@ -37375,13 +37375,13 @@
     },
     "david44hello/paper_thermoelectric-materials-exact-efficiency-limit": {
       "full_name": "david44hello/paper_thermoelectric-materials-exact-efficiency-limit",
-      "head_sha": "00e1a351aa3023bc8d17a277dde03f2798cb6ef5",
+      "head_sha": "cd1a277491f4455a90b9fb8252eb17326bd37605",
       "bundle": "bundles/david44hello__paper_thermoelectric-materials-exact-efficiency-limit.tar.gz",
-      "bundle_bytes": 364003,
+      "bundle_bytes": 364034,
       "lean_files": 92,
-      "sha256": "739a1c6b49ad312dab9cecd54b3e79f83e0169e3dcb31af944273d1e4cb6d3ef",
+      "sha256": "0d9289f89d607cda23a5ae1d969dad8f9b188e1b935f37a5615f5897f8483fd7",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:35Z"
+      "updated_at_utc": "2026-12-25T18:35:20Z"
     },
     "jtraverso/norin-sun-robust": {
       "full_name": "jtraverso/norin-sun-robust",
@@ -37475,13 +37475,13 @@
     },
     "david44hello/paper_higman-mclaughlin-1961-xia-equations": {
       "full_name": "david44hello/paper_higman-mclaughlin-1961-xia-equations",
-      "head_sha": "5fe7662d2a04774f8a5137817513f0f7dd6f434f",
+      "head_sha": "c52e761f4d586bc297a0aede2711612120fa481e",
       "bundle": "bundles/david44hello__paper_higman-mclaughlin-1961-xia-equations.tar.gz",
-      "bundle_bytes": 339069,
-      "lean_files": 52,
-      "sha256": "e60224ae1ead8ef8f6871cd64e86d18bc6772ea51e6ad11bcd3048a5a577b4cc",
+      "bundle_bytes": 348340,
+      "lean_files": 55,
+      "sha256": "78661050382001f98498c6824e88efbb7852d51bcb0e0195c5d1d40712370b13",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:37Z"
+      "updated_at_utc": "2026-12-25T18:35:20Z"
     },
     "linh-math-proofs/bhsw-conjecture-6-1-and-sokal-halfplane-k4-minor-free": {
       "full_name": "linh-math-proofs/bhsw-conjecture-6-1-and-sokal-halfplane-k4-minor-free",
@@ -41332,6 +41332,96 @@
       "sha256": "29f9ef70cd7c74a12b26efc2253033e6232d3fe2f0f8b2d6add0d10fd5533a18",
       "status": "updated",
       "updated_at_utc": "2026-12-25T18:35:18Z"
+    },
+    "raresbuhai/ai-papers-lean-turnpike": {
+      "full_name": "raresbuhai/ai-papers-lean-turnpike",
+      "head_sha": "078ff29e8059ac767db5ac0997a88d94324d6e1a",
+      "bundle": "bundles/raresbuhai__ai-papers-lean-turnpike.tar.gz",
+      "bundle_bytes": 320113,
+      "lean_files": 141,
+      "sha256": "d1a4622bf98aed15d7145a0f7517dfc9f9e6d378f389f087df37e731bbb38eee",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:19Z"
+    },
+    "innov8ion/thirteen-improved-binary": {
+      "full_name": "innov8ion/thirteen-improved-binary",
+      "head_sha": "74c0f6c9bb8c5edfb1ccf5cc8c2d95bcde4f65b9",
+      "bundle": "bundles/innov8ion__thirteen-improved-binary.tar.gz",
+      "bundle_bytes": 1638124,
+      "lean_files": 22,
+      "sha256": "a029bcb846a494d4d8d582f6bd30930bf53c37ebd4606ea65cfe4ae702888e99",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:19Z"
+    },
+    "cheolminkimresearch86/dirichlet-simple-zeros": {
+      "full_name": "cheolminkimresearch86/dirichlet-simple-zeros",
+      "head_sha": "1e8621ea3dfd6de2f103681c368395cca5504579",
+      "bundle": "bundles/cheolminkimresearch86__dirichlet-simple-zeros.tar.gz",
+      "bundle_bytes": 1064527,
+      "lean_files": 414,
+      "sha256": "ca3bcd5ef7ebd3731847cfb8a0236cda716c033a4eddfc174d6545ea1cac3a26",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:20Z"
+    },
+    "shayan1506/Discrete-Wave-Turbulence-Formalization": {
+      "full_name": "shayan1506/Discrete-Wave-Turbulence-Formalization",
+      "head_sha": "b7ba04dc3a2547b88d571789d0ab7d938a876d88",
+      "bundle": "bundles/shayan1506__Discrete-Wave-Turbulence-Formalization.tar.gz",
+      "bundle_bytes": 933282,
+      "lean_files": 235,
+      "sha256": "97df1f386d885af78ebc4d95846cb32bd1b06182e3e5d8bb5cf022213287871a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:20Z"
+    },
+    "savarin/NLA-SP-01-subspace-rotation-threshold": {
+      "full_name": "savarin/NLA-SP-01-subspace-rotation-threshold",
+      "head_sha": "9a63beb4af58fd5eb0645d7b832800c916b2d706",
+      "bundle": "bundles/savarin__NLA-SP-01-subspace-rotation-threshold.tar.gz",
+      "bundle_bytes": 116613,
+      "lean_files": 52,
+      "sha256": "5dd340320d1d67b6e114576df986cdc89487706529e1449cb7e48ee5456232b7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:20Z"
+    },
+    "LR-UK/EremenkosConjecture": {
+      "full_name": "LR-UK/EremenkosConjecture",
+      "head_sha": "b58a02f268523621b842ef306386e7b8903a9a42",
+      "bundle": "bundles/LR-UK__EremenkosConjecture.tar.gz",
+      "bundle_bytes": 1628157,
+      "lean_files": 486,
+      "sha256": "48e2381a2c53d178cee2b0366fa4e44eaa16a3bd2a63a22871c79c198bb6cc56",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:20Z"
+    },
+    "artnoage/splitting-squared-distance-lean": {
+      "full_name": "artnoage/splitting-squared-distance-lean",
+      "head_sha": "63f2644167a1410271fe819cc806c94493c3723b",
+      "bundle": "bundles/artnoage__splitting-squared-distance-lean.tar.gz",
+      "bundle_bytes": 1548896,
+      "lean_files": 557,
+      "sha256": "c47483088c840abfb64842f06913bab598bfa66ac631a914da9f16c6327f27e1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:20Z"
+    },
+    "atsukisato/algorithm-proofs": {
+      "full_name": "atsukisato/algorithm-proofs",
+      "head_sha": "64d025f126b641cbcc6c0f2af0316c251feecaf1",
+      "bundle": "bundles/atsukisato__algorithm-proofs.tar.gz",
+      "bundle_bytes": 336049,
+      "lean_files": 156,
+      "sha256": "0664c3b921b622323b6005d5bc6749451e9dee686f54c2b2eab7f3b21baa7e33",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:21Z"
+    },
+    "abdulrahimiqbal/herzog-schonheim-sun-defect": {
+      "full_name": "abdulrahimiqbal/herzog-schonheim-sun-defect",
+      "head_sha": "669ed5a26a62b106263be9b94f8b665613750fa2",
+      "bundle": "bundles/abdulrahimiqbal__herzog-schonheim-sun-defect.tar.gz",
+      "bundle_bytes": 254904,
+      "lean_files": 10,
+      "sha256": "e9e51c5110ca72fb34a4fee6da30fca7976db4450b7815fc4480916884476b57",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:21Z"
     }
   }
 }
