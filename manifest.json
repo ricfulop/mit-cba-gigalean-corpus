@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-25T18:34:54Z",
+  "updated_at_utc": "2026-12-25T18:35:00Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -39412,6 +39412,156 @@
       "sha256": "90b08484cd3ebd14f9911d40294d989e77d71d4f497107737b25de40e855f921",
       "status": "updated",
       "updated_at_utc": "2026-12-25T18:34:51Z"
+    },
+    "schulzee/erdos1194-lean": {
+      "full_name": "schulzee/erdos1194-lean",
+      "head_sha": "49d84f2f09313a32b9ef977eae1bbfb6aa04a5ba",
+      "bundle": "bundles/schulzee__erdos1194-lean.tar.gz",
+      "bundle_bytes": 261008,
+      "lean_files": 64,
+      "sha256": "e476a5a8158862e75c76e69f9f5ed1ba523f154f349f5956b9db8af50d9ab7db",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:51Z"
+    },
+    "stalex444/contraction-powers-eigenvalue-bound": {
+      "full_name": "stalex444/contraction-powers-eigenvalue-bound",
+      "head_sha": "671a2b023389b9bf7c7e0420dad561c83b83ee63",
+      "bundle": "bundles/stalex444__contraction-powers-eigenvalue-bound.tar.gz",
+      "bundle_bytes": 32571,
+      "lean_files": 4,
+      "sha256": "df2b1210b7ab220b0204320d45d46306a6c4662717686619922949f3de365e04",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:51Z"
+    },
+    "yingchen066/hitting-time-index-lean": {
+      "full_name": "yingchen066/hitting-time-index-lean",
+      "head_sha": "c23edcd1c8b51e57b123188bca4cf49fc550ebae",
+      "bundle": "bundles/yingchen066__hitting-time-index-lean.tar.gz",
+      "bundle_bytes": 62548,
+      "lean_files": 10,
+      "sha256": "49ec9561cc3a045a10f1b5c6cb3ae04c135cd72d164100adb3d109d0fe482ca6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:51Z"
+    },
+    "yohann-bearzi/kourovka-1-35c-lean": {
+      "full_name": "yohann-bearzi/kourovka-1-35c-lean",
+      "head_sha": "5f0a040e54e9768ba8f5fde6950f47b085667dc4",
+      "bundle": "bundles/yohann-bearzi__kourovka-1-35c-lean.tar.gz",
+      "bundle_bytes": 33725,
+      "lean_files": 12,
+      "sha256": "9b98b869a86f50466669ef386e67dd343164e8c4626293fe96095d5f4419aa83",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:51Z"
+    },
+    "yingchen066/interval-index-lean": {
+      "full_name": "yingchen066/interval-index-lean",
+      "head_sha": "24d21f052e441fb232435ddcfa1756cd070796d0",
+      "bundle": "bundles/yingchen066__interval-index-lean.tar.gz",
+      "bundle_bytes": 469672,
+      "lean_files": 14,
+      "sha256": "bb00585f3506a07f1229cbed2e0b3a593a6283831478d9db001dda17254eb5d3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:52Z"
+    },
+    "yooeonwoo/agoh-giuga-equivalence-lean": {
+      "full_name": "yooeonwoo/agoh-giuga-equivalence-lean",
+      "head_sha": "3a04ea1fcaf5ad465d057878498dcc5752d99015",
+      "bundle": "bundles/yooeonwoo__agoh-giuga-equivalence-lean.tar.gz",
+      "bundle_bytes": 15855,
+      "lean_files": 4,
+      "sha256": "c42368e074fc8d24aa59885bceb79de9df1605d223352de4b88f33f48a894431",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:52Z"
+    },
+    "yooeonwoo/auslander-reiten-normal-lean": {
+      "full_name": "yooeonwoo/auslander-reiten-normal-lean",
+      "head_sha": "abc3eb7c4fe06448ed85d8d1a9c5226ce10f7605",
+      "bundle": "bundles/yooeonwoo__auslander-reiten-normal-lean.tar.gz",
+      "bundle_bytes": 27811,
+      "lean_files": 4,
+      "sha256": "6c29559807ba03f6f0b56de330f8651dca7d875d319c22da64d4fdc5b31f1d61",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:52Z"
+    },
+    "yooeonwoo/borsuk-4d-nine-parts-lean": {
+      "full_name": "yooeonwoo/borsuk-4d-nine-parts-lean",
+      "head_sha": "19721d5e0e7cb89cfb674281d845ae6916c61c50",
+      "bundle": "bundles/yooeonwoo__borsuk-4d-nine-parts-lean.tar.gz",
+      "bundle_bytes": 16430,
+      "lean_files": 4,
+      "sha256": "5f3a227239a57317f10dcfa05f36d5b295af99d21e6b43b5ce5e0f5bb37fda4c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:52Z"
+    },
+    "yooeonwoo/becker-conjecture-lean": {
+      "full_name": "yooeonwoo/becker-conjecture-lean",
+      "head_sha": "eaacf04511809b9cb1794ef98c71243932cf8070",
+      "bundle": "bundles/yooeonwoo__becker-conjecture-lean.tar.gz",
+      "bundle_bytes": 31257,
+      "lean_files": 9,
+      "sha256": "a9cbac03c1a3bb813c60236a32a8e7927c3b1b0581602c401d9ebc5ca3386c97",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:52Z"
+    },
+    "yooeonwoo/bruck-ryser-lean": {
+      "full_name": "yooeonwoo/bruck-ryser-lean",
+      "head_sha": "a2b2c9a82256dc4519ebf16e0b34e3dc87242974",
+      "bundle": "bundles/yooeonwoo__bruck-ryser-lean.tar.gz",
+      "bundle_bytes": 11958,
+      "lean_files": 4,
+      "sha256": "cf06546e30869af1807def65ae8e7ae26c1a64a98168db7687055f7a08f9d0a2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:52Z"
+    },
+    "yooeonwoo/blackburn-non-overlapping-lean": {
+      "full_name": "yooeonwoo/blackburn-non-overlapping-lean",
+      "head_sha": "269493b26cf2cc22bbcb2b1b097e72b6995c3799",
+      "bundle": "bundles/yooeonwoo__blackburn-non-overlapping-lean.tar.gz",
+      "bundle_bytes": 26345,
+      "lean_files": 13,
+      "sha256": "28bd0c9184df10dbf31de918e9d3b1b8b21d880394502c2fe90138b81588fe54",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:52Z"
+    },
+    "yooeonwoo/chen-ma-equal-deg-path-lean": {
+      "full_name": "yooeonwoo/chen-ma-equal-deg-path-lean",
+      "head_sha": "9322ff9f557fb9ce0888f03ab0dc7e689bb52acf",
+      "bundle": "bundles/yooeonwoo__chen-ma-equal-deg-path-lean.tar.gz",
+      "bundle_bytes": 20983,
+      "lean_files": 10,
+      "sha256": "71b09861ab80a6aecef6a6014db23f6dc11784510c68b8d18d4fa455002c246c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:52Z"
+    },
+    "yooeonwoo/claudes-cycles-even-lean": {
+      "full_name": "yooeonwoo/claudes-cycles-even-lean",
+      "head_sha": "01df6e2b38b1bd8653e41a14b9a1a8635571c148",
+      "bundle": "bundles/yooeonwoo__claudes-cycles-even-lean.tar.gz",
+      "bundle_bytes": 33833,
+      "lean_files": 25,
+      "sha256": "6e6416b03c21ddc73f1fc722008d8e58b7bd22223e09f81954d60789b447af9d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:53Z"
+    },
+    "yooeonwoo/eff-cover-free-lean": {
+      "full_name": "yooeonwoo/eff-cover-free-lean",
+      "head_sha": "3af2085179bbb41ac438fd3bc3c8ca2f3756a86e",
+      "bundle": "bundles/yooeonwoo__eff-cover-free-lean.tar.gz",
+      "bundle_bytes": 22350,
+      "lean_files": 10,
+      "sha256": "cef85b0547b2aea75c9e5f4faaf676238907a68a3cf08145f640fb09dfa257ef",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:53Z"
+    },
+    "yooeonwoo/erdos-118-larson-lean": {
+      "full_name": "yooeonwoo/erdos-118-larson-lean",
+      "head_sha": "ea47af72eb458af7b1d851598a050f8602ba5fd3",
+      "bundle": "bundles/yooeonwoo__erdos-118-larson-lean.tar.gz",
+      "bundle_bytes": 126045,
+      "lean_files": 30,
+      "sha256": "03cae1a151ad7e579768fa3a5ffc8ecff8e7797d7eafd95214376b03b591b240",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:53Z"
     }
   }
 }
