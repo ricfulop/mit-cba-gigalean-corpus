@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-25T06:42:08Z",
+  "updated_at_utc": "2026-12-25T06:42:13Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -35982,6 +35982,156 @@
       "sha256": "3020f87b6064840fa374d568ed885a71789bf121fd11ee3e9b7de0242664c556",
       "status": "updated",
       "updated_at_utc": "2026-12-25T06:41:16Z"
+    },
+    "MaxWellApexLab/BicausalOT-palomar": {
+      "full_name": "MaxWellApexLab/BicausalOT-palomar",
+      "head_sha": "3fe500ff64a75d7ab71b474d0c656d5471f62992",
+      "bundle": "bundles/MaxWellApexLab__BicausalOT-palomar.tar.gz",
+      "bundle_bytes": 96559,
+      "lean_files": 42,
+      "sha256": "61952ab47b06fd0a6b8d572459481ec115350d8e57eef9847d7398cabbfa4acf",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:16Z"
+    },
+    "AnirudhG07/LeanBWT-Bzip2": {
+      "full_name": "AnirudhG07/LeanBWT-Bzip2",
+      "head_sha": "743f3ad18988a47b71101e2e00e021486ecbbe75",
+      "bundle": "bundles/AnirudhG07__LeanBWT-Bzip2.tar.gz",
+      "bundle_bytes": 85471,
+      "lean_files": 49,
+      "sha256": "fd97a5e7efada04f95e1b30ee8f0e3f0098fe61da466387216751f913e111629",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:16Z"
+    },
+    "mathdiscoveries/finite-dim-spaces-with-index-zero-and-second-index-one": {
+      "full_name": "mathdiscoveries/finite-dim-spaces-with-index-zero-and-second-index-one",
+      "head_sha": "b8c6c8932645a77ebbbd2e82fb3c6481c5305a30",
+      "bundle": "bundles/mathdiscoveries__finite-dim-spaces-with-index-zero-and-second-index-one.tar.gz",
+      "bundle_bytes": 77316,
+      "lean_files": 29,
+      "sha256": "eab74b232eb01e680a89981c635723b5f44a7324fb79831d38c29dc30fe88ce2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:16Z"
+    },
+    "mathdiscoveries/arxiv-2102-04957-turan-problems-for-k-geodetic-synthesis": {
+      "full_name": "mathdiscoveries/arxiv-2102-04957-turan-problems-for-k-geodetic-synthesis",
+      "head_sha": "93ec0bcafed117d9409822bc9974ebecea29f9f0",
+      "bundle": "bundles/mathdiscoveries__arxiv-2102-04957-turan-problems-for-k-geodetic-synthesis.tar.gz",
+      "bundle_bytes": 180779,
+      "lean_files": 15,
+      "sha256": "273052db4f320dda7c5c924e23ca3dd67b16c1445e029a2892c3a19ba7750f09",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:16Z"
+    },
+    "aniket-basu-roy/coloring-rectangles-lean": {
+      "full_name": "aniket-basu-roy/coloring-rectangles-lean",
+      "head_sha": "bd36a924481dc50afc0fbb19a821658514f3bddc",
+      "bundle": "bundles/aniket-basu-roy__coloring-rectangles-lean.tar.gz",
+      "bundle_bytes": 210232,
+      "lean_files": 104,
+      "sha256": "9346b5c4b8130624a4e6615e4aef70642518e68ccee5069928a95bf919c614a8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:16Z"
+    },
+    "VanGogh7777/c196-lean": {
+      "full_name": "VanGogh7777/c196-lean",
+      "head_sha": "4dfdeaf98575d58bde3620ce31a17defd5061f7b",
+      "bundle": "bundles/VanGogh7777__c196-lean.tar.gz",
+      "bundle_bytes": 79402,
+      "lean_files": 63,
+      "sha256": "668378fa49095531c0509fc1786ea044cd33577303b7ed9c49f96c57df3966b8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:16Z"
+    },
+    "truth-mines/alpern-symmetric-rendezvous": {
+      "full_name": "truth-mines/alpern-symmetric-rendezvous",
+      "head_sha": "2910f03742251102773848a771a0eacd2f283c2c",
+      "bundle": "bundles/truth-mines__alpern-symmetric-rendezvous.tar.gz",
+      "bundle_bytes": 252873,
+      "lean_files": 37,
+      "sha256": "33f777c9a56485f9ba2cac55adc71000bebabe295002ac39ba182caf89535136",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:16Z"
+    },
+    "S0ME2/wow422a": {
+      "full_name": "S0ME2/wow422a",
+      "head_sha": "7757cdf563dd96ba34f3cbaffd59bd8ad02d262c",
+      "bundle": "bundles/S0ME2__wow422a.tar.gz",
+      "bundle_bytes": 13370,
+      "lean_files": 7,
+      "sha256": "64f4c621d38432d0b9ad07ecef46e266a58efb88bfc26c22ca731a599e271d12",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:16Z"
+    },
+    "vltanh/lean4-hastings1970": {
+      "full_name": "vltanh/lean4-hastings1970",
+      "head_sha": "50403249db6c55aac15e2cc05faf3422fa6eec41",
+      "bundle": "bundles/vltanh__lean4-hastings1970.tar.gz",
+      "bundle_bytes": 150732,
+      "lean_files": 28,
+      "sha256": "67849a888cd34402ff9843af312b185947902ea855a3787fa62aa5ce9b807956",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:16Z"
+    },
+    "formal-phylogenetics/lean4-astral": {
+      "full_name": "formal-phylogenetics/lean4-astral",
+      "head_sha": "12c264a12930243c7780894083317f297a0b315e",
+      "bundle": "bundles/formal-phylogenetics__lean4-astral.tar.gz",
+      "bundle_bytes": 114463,
+      "lean_files": 28,
+      "sha256": "e64eb01c1e42fcd6247783fe059377fb04d00352d1995fc3c05a89fadb69ab8b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:17Z"
+    },
+    "mathdiscoveries/chordal-toughness-under-edge-deletions": {
+      "full_name": "mathdiscoveries/chordal-toughness-under-edge-deletions",
+      "head_sha": "3b16dab2dcb8267923f24862c7ca0381c1d8edef",
+      "bundle": "bundles/mathdiscoveries__chordal-toughness-under-edge-deletions.tar.gz",
+      "bundle_bytes": 167279,
+      "lean_files": 35,
+      "sha256": "138822347521204bbaa3905d5ddccb52436132498120876c9794d491ed906b4d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:17Z"
+    },
+    "jkfarland-bot/BandIndex": {
+      "full_name": "jkfarland-bot/BandIndex",
+      "head_sha": "2f18a84c41cf0c6e1ea9a385259ca568b17b214b",
+      "bundle": "bundles/jkfarland-bot__BandIndex.tar.gz",
+      "bundle_bytes": 22790,
+      "lean_files": 9,
+      "sha256": "35e968529257dcca3ba30bf06fac4bf0f216e2101a762352783429fa13dfcc72",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:17Z"
+    },
+    "ChironTheCentaur/rh-lab-divisor-problem": {
+      "full_name": "ChironTheCentaur/rh-lab-divisor-problem",
+      "head_sha": "cf36ab8ad40666e2798c197d383d11327b2c9295",
+      "bundle": "bundles/ChironTheCentaur__rh-lab-divisor-problem.tar.gz",
+      "bundle_bytes": 212454,
+      "lean_files": 55,
+      "sha256": "45b0df51f90f23b15324af43948a8bb865e4dbcea1bb41773f8ba3fce7253eea",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:17Z"
+    },
+    "DICTOR-Master/heptahedron-diamond-stackings-lean": {
+      "full_name": "DICTOR-Master/heptahedron-diamond-stackings-lean",
+      "head_sha": "1929fc9eecb72f622c3af3aea627012db5f8d8bd",
+      "bundle": "bundles/DICTOR-Master__heptahedron-diamond-stackings-lean.tar.gz",
+      "bundle_bytes": 155170,
+      "lean_files": 26,
+      "sha256": "ad98356db714c018db1540199027a466e1b957383d5c6eb847258cc52ca1c6f1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:17Z"
+    },
+    "VanGogh7777/c174-lean": {
+      "full_name": "VanGogh7777/c174-lean",
+      "head_sha": "395905bd6582887baa51c5a0643ed30b0f0ac943",
+      "bundle": "bundles/VanGogh7777__c174-lean.tar.gz",
+      "bundle_bytes": 47773,
+      "lean_files": 32,
+      "sha256": "bf5c13151e32b19a283b0acd6391f65ad5690bab5f3e7a5b5e0a7769759718db",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:17Z"
     }
   }
 }
