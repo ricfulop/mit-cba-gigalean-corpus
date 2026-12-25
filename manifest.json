@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-25T06:41:36Z",
+  "updated_at_utc": "2026-12-25T06:41:42Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -21245,13 +21245,13 @@
     },
     "tonerio/bmo5_infinite_accumulation": {
       "full_name": "tonerio/bmo5_infinite_accumulation",
-      "head_sha": "8ef665902aa8758c37a5c9b83141a20d03521c8a",
+      "head_sha": "7f4b82facb47291d4fa81649688e4366628a658d",
       "bundle": "bundles/tonerio__bmo5_infinite_accumulation.tar.gz",
-      "bundle_bytes": 67645,
+      "bundle_bytes": 67405,
       "lean_files": 34,
-      "sha256": "2f90a0319c1e55df9c847c97c3c7570b81183630e2151f62710f579e8eb8fdc9",
+      "sha256": "bb6c1a14b945c0ff0e2d1710fd96f41a655c4648a59ac0d4f7cb7f3196fc963a",
       "status": "updated",
-      "updated_at_utc": "2026-12-21T12:37:45Z"
+      "updated_at_utc": "2026-12-25T06:41:09Z"
     },
     "xa8zz/erdos-872-order-lean": {
       "full_name": "xa8zz/erdos-872-order-lean",
@@ -35162,6 +35162,146 @@
       "sha256": "7f7b505ad042a99e36d1abd9bcb9834f22788d90b7115170ae45b282c2cb8c4a",
       "status": "updated",
       "updated_at_utc": "2026-12-25T06:41:09Z"
+    },
+    "syz51/hardy-h6-backward-shift-norm-palomar": {
+      "full_name": "syz51/hardy-h6-backward-shift-norm-palomar",
+      "head_sha": "dc75552f089d929cd0437021c6c715b20b2bbc1f",
+      "bundle": "bundles/syz51__hardy-h6-backward-shift-norm-palomar.tar.gz",
+      "bundle_bytes": 48078,
+      "lean_files": 9,
+      "sha256": "5df3d4bb3155d65645454bfd671b3d0897cfbdee6cac91343b606004b86014a0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:09Z"
+    },
+    "h-lu/structurally-aligned-switched-dae-lean": {
+      "full_name": "h-lu/structurally-aligned-switched-dae-lean",
+      "head_sha": "52ad634b6d1ce786a0d59b8c0ae594afd9dfbb93",
+      "bundle": "bundles/h-lu__structurally-aligned-switched-dae-lean.tar.gz",
+      "bundle_bytes": 53907,
+      "lean_files": 31,
+      "sha256": "45efd0bb50a25fd6fb3c7764d695030b46d5f8626e24ccddbe97d9f7a5eb7768",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:09Z"
+    },
+    "patators-commits/shannon-dmc-finite-memory-decoder": {
+      "full_name": "patators-commits/shannon-dmc-finite-memory-decoder",
+      "head_sha": "c3c046bf103ff8d55a4486ee1540fef769498b14",
+      "bundle": "bundles/patators-commits__shannon-dmc-finite-memory-decoder.tar.gz",
+      "bundle_bytes": 31785,
+      "lean_files": 5,
+      "sha256": "fbd506d7ba32e2b1156e76eefb8eefb72f8d03606b894dc444bb909e7878906b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:09Z"
+    },
+    "bocowgill/gaussian-hypersaturation": {
+      "full_name": "bocowgill/gaussian-hypersaturation",
+      "head_sha": "8392864766668b9b767a7d62d4bbb702821a2c7e",
+      "bundle": "bundles/bocowgill__gaussian-hypersaturation.tar.gz",
+      "bundle_bytes": 79966,
+      "lean_files": 6,
+      "sha256": "ab6833b8f0c5f3622a9f9c9940c8a8bf655b07d7b7ca679b8fef100bbc69171d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:09Z"
+    },
+    "lixiviant-ai/palomar-from-chemical-heredity-to-genetic-templates": {
+      "full_name": "lixiviant-ai/palomar-from-chemical-heredity-to-genetic-templates",
+      "head_sha": "3c26f98669f0cadae319bafcaed15849d299be16",
+      "bundle": "bundles/lixiviant-ai__palomar-from-chemical-heredity-to-genetic-templates.tar.gz",
+      "bundle_bytes": 67994,
+      "lean_files": 10,
+      "sha256": "c4ec9107b69991f27e04c4c347a35ed7e4902a45ece0d255eee17b8e28ac5983",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:09Z"
+    },
+    "tejasvi/merging-networks-m-5-7-lean": {
+      "full_name": "tejasvi/merging-networks-m-5-7-lean",
+      "head_sha": "ed7527b3cdaba3d93314a4ff4c92b57a08ce9387",
+      "bundle": "bundles/tejasvi__merging-networks-m-5-7-lean.tar.gz",
+      "bundle_bytes": 79465,
+      "lean_files": 42,
+      "sha256": "ef7e8461d34d9321320692a387862e58dc39aa6371aa05f86386d2edebfeed7d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:09Z"
+    },
+    "haoruilee/jsp-000256-lean": {
+      "full_name": "haoruilee/jsp-000256-lean",
+      "head_sha": "8356ffadf4ffabe2c29c21327a4bbd13e11a0ff4",
+      "bundle": "bundles/haoruilee__jsp-000256-lean.tar.gz",
+      "bundle_bytes": 74884,
+      "lean_files": 8,
+      "sha256": "012f0224f0bc31a1241eb3fad1bae12c6a22eba428e09cb0e54a6bea79990060",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:09Z"
+    },
+    "bjoernkjoshanssen/linear-degrees": {
+      "full_name": "bjoernkjoshanssen/linear-degrees",
+      "head_sha": "b51f16d8f364d36482dbdd4483cf4ff0c12c7a3d",
+      "bundle": "bundles/bjoernkjoshanssen__linear-degrees.tar.gz",
+      "bundle_bytes": 50007,
+      "lean_files": 35,
+      "sha256": "727e9e9b8e53e7fdb2dcd05a716f42097fd0a4ed5d23b07311a8b38d4e1e72be",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:09Z"
+    },
+    "hhmm-umr/finite-sidon-upper-bound": {
+      "full_name": "hhmm-umr/finite-sidon-upper-bound",
+      "head_sha": "8289d6c12d0665bc78b89823bd8fba888d891695",
+      "bundle": "bundles/hhmm-umr__finite-sidon-upper-bound.tar.gz",
+      "bundle_bytes": 55530,
+      "lean_files": 6,
+      "sha256": "4bce52ed603fb8167f780d1cb20932a19a0b069ac8940a97278e721f736bac81",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:09Z"
+    },
+    "divij-mot/erdos1173": {
+      "full_name": "divij-mot/erdos1173",
+      "head_sha": "e473185945ca3fc44a9d1c6a1ac49e0924cec2fd",
+      "bundle": "bundles/divij-mot__erdos1173.tar.gz",
+      "bundle_bytes": 12870,
+      "lean_files": 2,
+      "sha256": "8cf2e739fee6d525f25e3d6823328ee500540825f3dba3a595506693d7c412f4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:10Z"
+    },
+    "jkfarland-bot/TwistLevelTwo": {
+      "full_name": "jkfarland-bot/TwistLevelTwo",
+      "head_sha": "cf5d4a49bdac091755a65646d593b48924f8097f",
+      "bundle": "bundles/jkfarland-bot__TwistLevelTwo.tar.gz",
+      "bundle_bytes": 21976,
+      "lean_files": 8,
+      "sha256": "6995a0756e399574a015eef88fcc7d0c4eb1de6c0f12638d5d9b808b90b42869",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:10Z"
+    },
+    "DanielP-clario/a000521-kolberg-mod25": {
+      "full_name": "DanielP-clario/a000521-kolberg-mod25",
+      "head_sha": "ae8db72dbdaf85cd9b4619c408a7ea497e89542f",
+      "bundle": "bundles/DanielP-clario__a000521-kolberg-mod25.tar.gz",
+      "bundle_bytes": 88308,
+      "lean_files": 4,
+      "sha256": "5b9d8705b2c26ed47923b56973f8eea4dd57d862a33c896b0871aa3442789866",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:10Z"
+    },
+    "jkfarland-bot/QuadraticFloorIII": {
+      "full_name": "jkfarland-bot/QuadraticFloorIII",
+      "head_sha": "9be3596217442c2a605dca0af993161993b88284",
+      "bundle": "bundles/jkfarland-bot__QuadraticFloorIII.tar.gz",
+      "bundle_bytes": 16145,
+      "lean_files": 6,
+      "sha256": "a1fd126238cce64749801328d6a9cbced22efd03f900c9237f18ffbc5b710274",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:10Z"
+    },
+    "QuantQJ/palomar-oeis-a377587": {
+      "full_name": "QuantQJ/palomar-oeis-a377587",
+      "head_sha": "4ea83cfe48ab110621d42f41f737a657141476b6",
+      "bundle": "bundles/QuantQJ__palomar-oeis-a377587.tar.gz",
+      "bundle_bytes": 10566,
+      "lean_files": 2,
+      "sha256": "4e2121c8639de3e05ac64423eddd77a57cad398ec3bb488d9c95a598a3873703",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:10Z"
     }
   }
 }
