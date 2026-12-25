@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-25T06:41:22Z",
+  "updated_at_utc": "2026-12-25T06:41:29Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -19895,13 +19895,13 @@
     },
     "tonerio/baranczuk_slusarski_q85": {
       "full_name": "tonerio/baranczuk_slusarski_q85",
-      "head_sha": "4b145385f3e32146971ccc7bf77e356ff61ff0e4",
+      "head_sha": "742b9d8fbc523b85a99fcba1bcd9ea721037590c",
       "bundle": "bundles/tonerio__baranczuk_slusarski_q85.tar.gz",
-      "bundle_bytes": 49404,
+      "bundle_bytes": 49193,
       "lean_files": 27,
-      "sha256": "97bcbc22e25b44f57d2faab17dbeda6e2ddcf0c8726149e4bb4584141ccc8bc3",
+      "sha256": "e3f58a7a4ed9edf0f8e7b2eb53106632eba6ddbaaac483434dd7b64ea82cb9d8",
       "status": "updated",
-      "updated_at_utc": "2026-12-21T12:37:45Z"
+      "updated_at_utc": "2026-12-25T06:41:07Z"
     },
     "truth-mines/toeplitz-spectral-value-jumps": {
       "full_name": "truth-mines/toeplitz-spectral-value-jumps",
@@ -32505,13 +32505,13 @@
     },
     "bocowgill/affine-decision-lists": {
       "full_name": "bocowgill/affine-decision-lists",
-      "head_sha": "b6e3e9acb8b7b9938ea6e897c73d42e52b931756",
+      "head_sha": "67864ef7b67a88c47595fa5969ec515892f214c5",
       "bundle": "bundles/bocowgill__affine-decision-lists.tar.gz",
-      "bundle_bytes": 27111,
+      "bundle_bytes": 27302,
       "lean_files": 13,
-      "sha256": "eec971f4e2f8bf2c60f1af5dd4ce85ee80607f3c93fd520e68ce8295cceca613",
+      "sha256": "e361a9203a12ad3ee6c59e67be7d38de04f1998a4565960651c5ae9f969d79c9",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T18:34:31Z"
+      "updated_at_utc": "2026-12-25T06:41:07Z"
     },
     "asnelt/flashlight": {
       "full_name": "asnelt/flashlight",
@@ -34902,6 +34902,136 @@
       "sha256": "062974f33eb41d6a5c98f4f0a0d27c53c83b03efc58ad2c32dcb51b7a1e0e7dc",
       "status": "updated",
       "updated_at_utc": "2026-12-25T06:41:07Z"
+    },
+    "alpalbayrak91-boop/mms-quadratic-palomar": {
+      "full_name": "alpalbayrak91-boop/mms-quadratic-palomar",
+      "head_sha": "e548b49359887f6d5c653df4e5008970a97cffee",
+      "bundle": "bundles/alpalbayrak91-boop__mms-quadratic-palomar.tar.gz",
+      "bundle_bytes": 28227,
+      "lean_files": 7,
+      "sha256": "6ae7a8d051cdc50c17f10ad714f9031f8988f26883d4eaea01c04b4b31120643",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:07Z"
+    },
+    "cozuya/kourovka-notebook-lean": {
+      "full_name": "cozuya/kourovka-notebook-lean",
+      "head_sha": "8ea84214487bbf3afe23c507979b3a28f9e326cc",
+      "bundle": "bundles/cozuya__kourovka-notebook-lean.tar.gz",
+      "bundle_bytes": 49807,
+      "lean_files": 3,
+      "sha256": "652a696e2bc03ab3d7f634db06e38b4616f60b85391000599526cfba02774525",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:07Z"
+    },
+    "LainsNL/oeis-a017666-coleman-equivalenc": {
+      "full_name": "LainsNL/oeis-a017666-coleman-equivalenc",
+      "head_sha": "6635571bbd214f0a505be30255e250f00dde7797",
+      "bundle": "bundles/LainsNL__oeis-a017666-coleman-equivalenc.tar.gz",
+      "bundle_bytes": 25232,
+      "lean_files": 5,
+      "sha256": "db155051d3a62e6490b0750f4a24aea40d49d116d0c7cb5b1754f61153555e7c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:07Z"
+    },
+    "haoruilee/jsp-001019-lean": {
+      "full_name": "haoruilee/jsp-001019-lean",
+      "head_sha": "487892be22d83717aeee1e4020145279945d5eb6",
+      "bundle": "bundles/haoruilee__jsp-001019-lean.tar.gz",
+      "bundle_bytes": 45343,
+      "lean_files": 8,
+      "sha256": "e5c3ac5dd612bb25cbd5ca600f1035c642a8d67ac23144a417756d5c559568c9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:07Z"
+    },
+    "hhmm-umr/artin-quintic-counterexample": {
+      "full_name": "hhmm-umr/artin-quintic-counterexample",
+      "head_sha": "46152fa8834b6701d50dfd73021fc9f21d8c1450",
+      "bundle": "bundles/hhmm-umr__artin-quintic-counterexample.tar.gz",
+      "bundle_bytes": 36919,
+      "lean_files": 7,
+      "sha256": "a5d9542a09debbe61bbb0d9896d45ec4b1eaf648a5110c88a1c601fbe85b6805",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:07Z"
+    },
+    "tenache/hoffman-singleton-plane": {
+      "full_name": "tenache/hoffman-singleton-plane",
+      "head_sha": "b66a396c92472ac13d9352355b84a573acb49d2d",
+      "bundle": "bundles/tenache__hoffman-singleton-plane.tar.gz",
+      "bundle_bytes": 21703,
+      "lean_files": 7,
+      "sha256": "13391c8d48b9b86310e90f70a649092be374f90c6204570acd5c98ca75109723",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:07Z"
+    },
+    "QuantQJ/palomar-pell-index": {
+      "full_name": "QuantQJ/palomar-pell-index",
+      "head_sha": "72404b428322147e3a30aec1fda997866295ad2a",
+      "bundle": "bundles/QuantQJ__palomar-pell-index.tar.gz",
+      "bundle_bytes": 42936,
+      "lean_files": 15,
+      "sha256": "fe184146e6221c65313831df117adacdd27b88adb3e4df21e2ec54322d4c7e30",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:07Z"
+    },
+    "haoruilee/jsp-000699-lean": {
+      "full_name": "haoruilee/jsp-000699-lean",
+      "head_sha": "353dc66f0829d743642c466618d570cf2efe1517",
+      "bundle": "bundles/haoruilee__jsp-000699-lean.tar.gz",
+      "bundle_bytes": 50254,
+      "lean_files": 6,
+      "sha256": "f7ef5d8ef9e018ee7acf5678b8774d138c0ccbd382b6e64f8484683c43d7f6a2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:07Z"
+    },
+    "zblore/quantum-macwilliams-lean": {
+      "full_name": "zblore/quantum-macwilliams-lean",
+      "head_sha": "f0c35e7287449fa888200512703c878604de0638",
+      "bundle": "bundles/zblore__quantum-macwilliams-lean.tar.gz",
+      "bundle_bytes": 23373,
+      "lean_files": 9,
+      "sha256": "0dca7aea8db3089a644bfdbda576a5fd01765e8080ccdc14627143650d3fa0b0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:07Z"
+    },
+    "joangorting/ainders-hydraulic-dh-sos-lean4": {
+      "full_name": "joangorting/ainders-hydraulic-dh-sos-lean4",
+      "head_sha": "71feca1994a15fb20c4a760bf689303abb4a8398",
+      "bundle": "bundles/joangorting__ainders-hydraulic-dh-sos-lean4.tar.gz",
+      "bundle_bytes": 58559,
+      "lean_files": 13,
+      "sha256": "ff1745added17a6f5a2a6a4e5b253b09b85ed3b02e5af1d8a2d86567d5aeb0c9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:07Z"
+    },
+    "tejasvi/merging-networks-theorems-7-1-7-3-lean": {
+      "full_name": "tejasvi/merging-networks-theorems-7-1-7-3-lean",
+      "head_sha": "fbd0be34362540a4df7b598ce699378ad569df0b",
+      "bundle": "bundles/tejasvi__merging-networks-theorems-7-1-7-3-lean.tar.gz",
+      "bundle_bytes": 54654,
+      "lean_files": 19,
+      "sha256": "7e8d1f76a7bb002da3e91e9d033371ba8c09d36755f0a7f7d6214bfcf8953505",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:08Z"
+    },
+    "joangorting/ainders-gpi-dbs-directional-lean4": {
+      "full_name": "joangorting/ainders-gpi-dbs-directional-lean4",
+      "head_sha": "62bfdd85a160aed71a15519527933d7412c5340a",
+      "bundle": "bundles/joangorting__ainders-gpi-dbs-directional-lean4.tar.gz",
+      "bundle_bytes": 66568,
+      "lean_files": 20,
+      "sha256": "1c9ce1aa0238ee033bea0566667fa400416ffa539b67fbbd9ee0a3fa1f41b117",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:08Z"
+    },
+    "nyapicom/erdos61-bnss23": {
+      "full_name": "nyapicom/erdos61-bnss23",
+      "head_sha": "b252013c5ef6c1700e0fda741830675bfcdb00f0",
+      "bundle": "bundles/nyapicom__erdos61-bnss23.tar.gz",
+      "bundle_bytes": 52156,
+      "lean_files": 6,
+      "sha256": "93ab6543ff09e40c73aa87b3de57c4f7d87e8eaad68001bd91387f1238a86fe9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:08Z"
     }
   }
 }
