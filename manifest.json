@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-25T18:35:51Z",
+  "updated_at_utc": "2026-12-25T18:35:56Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -6736,13 +6736,13 @@
     },
     "lhcnetop/lean_petri_nets": {
       "full_name": "lhcnetop/lean_petri_nets",
-      "head_sha": "072bddd4d46f36540e572daab1d657305c72d6d3",
+      "head_sha": "669bb4f32e98d8846dcc0c5da665215a85a87193",
       "bundle": "bundles/lhcnetop__lean_petri_nets.tar.gz",
-      "bundle_bytes": 13485,
+      "bundle_bytes": 13545,
       "lean_files": 11,
-      "sha256": "02e54334ab07e27ab4a7269cdf9cb724d4178acd17b7de8824fb6c7237c08b93",
+      "sha256": "0e3cf2d20afc1f49c1600bdb5ec928f0f75cfb2922f057fe0d69e257889a795d",
       "status": "updated",
-      "updated_at_utc": "2026-12-21T00:52:59Z"
+      "updated_at_utc": "2026-12-25T18:35:07Z"
     },
     "AeneasVerif/icfp-tutorial": {
       "full_name": "AeneasVerif/icfp-tutorial",
@@ -26815,13 +26815,13 @@
     },
     "Quasimondo/Quasimondo-Lean": {
       "full_name": "Quasimondo/Quasimondo-Lean",
-      "head_sha": "3d29aa54214ef4a7f62255c5b439418c0f6dc64b",
+      "head_sha": "ef8425521eef5c3e156de4c8c8189c0233567aa5",
       "bundle": "bundles/Quasimondo__Quasimondo-Lean.tar.gz",
-      "bundle_bytes": 14080,
-      "lean_files": 8,
-      "sha256": "db0c60bcfe9123cefc8f8a8ff44151d85fe0d28eee50769000584edd483a94f7",
+      "bundle_bytes": 18486,
+      "lean_files": 10,
+      "sha256": "ba88e17f6d5d6b44c9e96ab71851f8c0b7c0855a19cfd5a484d0bd6e241f8e4c",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:08Z"
+      "updated_at_utc": "2026-12-25T18:35:06Z"
     },
     "sehoon-prolly/digit-product-chains": {
       "full_name": "sehoon-prolly/digit-product-chains",
@@ -28285,13 +28285,13 @@
     },
     "joangorting/ainders-sound-ciris-ur5e-palomar": {
       "full_name": "joangorting/ainders-sound-ciris-ur5e-palomar",
-      "head_sha": "3bdd461e444e9a918fa8bdf97b84681972aa9d49",
+      "head_sha": "01acc5c75acc3f49d6a4f2a34cc69074b0abea0b",
       "bundle": "bundles/joangorting__ainders-sound-ciris-ur5e-palomar.tar.gz",
-      "bundle_bytes": 86941,
+      "bundle_bytes": 87189,
       "lean_files": 21,
-      "sha256": "20dd28b1a2eb1947ad2ef75775810badb51f4f336d8947348089436648738b23",
+      "sha256": "546550aa169e815dfaafceb5be3889d86efa6dc4ffced78b4e0374020f07f88e",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:34:55Z"
+      "updated_at_utc": "2026-12-25T18:35:06Z"
     },
     "infinityscroll/coven-meyerowitz-lean": {
       "full_name": "infinityscroll/coven-meyerowitz-lean",
@@ -40532,6 +40532,126 @@
       "sha256": "c90d6daf22c033a07d88b822bb0fdef464587d09812856bce1c329f2070062a0",
       "status": "updated",
       "updated_at_utc": "2026-12-25T18:35:05Z"
+    },
+    "jkfarland-bot/OverZ": {
+      "full_name": "jkfarland-bot/OverZ",
+      "head_sha": "fdd8ef351f6a80b67c09dcfe155d413976c2481c",
+      "bundle": "bundles/jkfarland-bot__OverZ.tar.gz",
+      "bundle_bytes": 30087,
+      "lean_files": 12,
+      "sha256": "abebc1c67326103794711089104c758d510f3757dd7c05627bc858f9995e3bfe",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:06Z"
+    },
+    "drporto-bit/erdos-problem-151": {
+      "full_name": "drporto-bit/erdos-problem-151",
+      "head_sha": "0bb57f5ab3a35a4bdade81ae7e458a65ae40be9d",
+      "bundle": "bundles/drporto-bit__erdos-problem-151.tar.gz",
+      "bundle_bytes": 32430,
+      "lean_files": 9,
+      "sha256": "7fb8af9c4557f3d18fc73417f540adb967f95c9fc3174f197f578784b4cf8827",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:06Z"
+    },
+    "sorukumar/two-nmg-poa-lean": {
+      "full_name": "sorukumar/two-nmg-poa-lean",
+      "head_sha": "7fb282c888c7f6372821b1f8f0ac4670555d40ec",
+      "bundle": "bundles/sorukumar__two-nmg-poa-lean.tar.gz",
+      "bundle_bytes": 59925,
+      "lean_files": 8,
+      "sha256": "1e4bd7ddc61f5dd881a636df8d581639b22a184be17486aeae536844c5f22b97",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:06Z"
+    },
+    "tejasvi/square-maximal-weak-type-lower-lean": {
+      "full_name": "tejasvi/square-maximal-weak-type-lower-lean",
+      "head_sha": "510ebeeaa5a27f50705defcbea7c666cd97a5e42",
+      "bundle": "bundles/tejasvi__square-maximal-weak-type-lower-lean.tar.gz",
+      "bundle_bytes": 70190,
+      "lean_files": 18,
+      "sha256": "743c540fbc1f3bfa24fabe4cfe0551e23a619dba7af68d44f00ad6a0a08284e5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:06Z"
+    },
+    "p-form/ben-green-25-lower-bound.lean": {
+      "full_name": "p-form/ben-green-25-lower-bound.lean",
+      "head_sha": "d5bc1c93a876c9dee03c0b43992f87ae2d7578a6",
+      "bundle": "bundles/p-form__ben-green-25-lower-bound.lean.tar.gz",
+      "bundle_bytes": 11186,
+      "lean_files": 2,
+      "sha256": "b5e6be953c4a487aaa4feab81efad2501475dc92bb448503b128a1fd5a8f4a42",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:06Z"
+    },
+    "nyapicom/erdos53-sums-products": {
+      "full_name": "nyapicom/erdos53-sums-products",
+      "head_sha": "6c8ffe87d809947a4fad3ed4cfd429fd051f8570",
+      "bundle": "bundles/nyapicom__erdos53-sums-products.tar.gz",
+      "bundle_bytes": 12630,
+      "lean_files": 6,
+      "sha256": "1b89c2525a5d5057496520ac0f69cef78c2f1db23884acd44e3c918e63f2030a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:06Z"
+    },
+    "Kuprel/oqm-c12": {
+      "full_name": "Kuprel/oqm-c12",
+      "head_sha": "6a847662096f0f2fdb6fd40970ba9d9dce3427c6",
+      "bundle": "bundles/Kuprel__oqm-c12.tar.gz",
+      "bundle_bytes": 71408,
+      "lean_files": 25,
+      "sha256": "180d1d5b8b99c9b1e45146d78277fd9f840d5aebdda2204a21dbc6d6acffcc8e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:06Z"
+    },
+    "8xp4jtb47i5h/orthpart-lean": {
+      "full_name": "8xp4jtb47i5h/orthpart-lean",
+      "head_sha": "3c502d3958afe1b0c30df7b839d3fef2ec41e2fb",
+      "bundle": "bundles/8xp4jtb47i5h__orthpart-lean.tar.gz",
+      "bundle_bytes": 83595,
+      "lean_files": 9,
+      "sha256": "37566249655835805a6f9c1d5cee58d624a57cdefeccc05430175f1b966ead91",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:06Z"
+    },
+    "RBarish-UTokyo/StrongClarFries-Fusenes-Lean4": {
+      "full_name": "RBarish-UTokyo/StrongClarFries-Fusenes-Lean4",
+      "head_sha": "433ed505ad9f1d62b99200627b71ab66c1750f14",
+      "bundle": "bundles/RBarish-UTokyo__StrongClarFries-Fusenes-Lean4.tar.gz",
+      "bundle_bytes": 84951,
+      "lean_files": 28,
+      "sha256": "35391b40018a4db76913a0d9cf7c592eb28f89bcb11707467d79c20032f92375",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:06Z"
+    },
+    "Jac0xb/matroid-zm-rank6-m163-lean": {
+      "full_name": "Jac0xb/matroid-zm-rank6-m163-lean",
+      "head_sha": "c42ca7a6e211a6fbd221d49038fc30c4f6b5d7ad",
+      "bundle": "bundles/Jac0xb__matroid-zm-rank6-m163-lean.tar.gz",
+      "bundle_bytes": 88416,
+      "lean_files": 15,
+      "sha256": "855640e03e26b8093ca86e4347aa24cde1bff3cbda15070e38178bfd0ee613f0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:07Z"
+    },
+    "jtraverso/dense-vertex-transitive-hamiltonicity": {
+      "full_name": "jtraverso/dense-vertex-transitive-hamiltonicity",
+      "head_sha": "ec4ba5d3c380d73889c17dfc35a397427718756b",
+      "bundle": "bundles/jtraverso__dense-vertex-transitive-hamiltonicity.tar.gz",
+      "bundle_bytes": 80813,
+      "lean_files": 36,
+      "sha256": "2f92b8802ef4faa8fe61f04b37764271346ffeb283aa27551c001b11a9d4dc5f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:07Z"
+    },
+    "tejasvi/hamming-cube-poincare-lean": {
+      "full_name": "tejasvi/hamming-cube-poincare-lean",
+      "head_sha": "a414cc1b377848c8485a7189de404dbc7b70a32f",
+      "bundle": "bundles/tejasvi__hamming-cube-poincare-lean.tar.gz",
+      "bundle_bytes": 86070,
+      "lean_files": 37,
+      "sha256": "ddd307a9c6cd39d41043762c8f9cd89ce9e0f177cbb3bda0d787e4d95cf7fd8f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:07Z"
     }
   }
 }
