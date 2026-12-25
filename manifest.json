@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-25T12:36:15Z",
+  "updated_at_utc": "2026-12-25T18:34:39Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -38812,6 +38812,156 @@
       "sha256": "cb9acec6fb4ebc47bab9261adb8d64265ed35d0017d888b63897bad7abcb2a8e",
       "status": "updated",
       "updated_at_utc": "2026-12-25T06:46:15Z"
+    },
+    "Govindest/bala-supercongruence": {
+      "full_name": "Govindest/bala-supercongruence",
+      "head_sha": "99ff2f4de79a9ebe9fa315fc612185d463c07b37",
+      "bundle": "bundles/Govindest__bala-supercongruence.tar.gz",
+      "bundle_bytes": 17648,
+      "lean_files": 2,
+      "sha256": "de7beeb9a70330e616475eb2b0680e40df7e017a03bed6ff0e2c2ee41322dde3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:37Z"
+    },
+    "Jac0xb/alm-miller-box-free-colorings-lean": {
+      "full_name": "Jac0xb/alm-miller-box-free-colorings-lean",
+      "head_sha": "fa8f0415aa544e4f5d18120215fb0f199c6bc57d",
+      "bundle": "bundles/Jac0xb__alm-miller-box-free-colorings-lean.tar.gz",
+      "bundle_bytes": 18527,
+      "lean_files": 8,
+      "sha256": "9d5c10f6c68fd592987bd3498c5a28888fdc5b268e54aea08be3fe46cd6ed15f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:37Z"
+    },
+    "ArabesE/unit-square-packing-palomar": {
+      "full_name": "ArabesE/unit-square-packing-palomar",
+      "head_sha": "67a53665dd04ffe0e9756e151dd235ce71fefb92",
+      "bundle": "bundles/ArabesE__unit-square-packing-palomar.tar.gz",
+      "bundle_bytes": 120028,
+      "lean_files": 71,
+      "sha256": "a685ef048f389220188d0eaba9b3304afce4795546fb5a7a4e11f769da3b7a39",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:37Z"
+    },
+    "Jac0xb/c85a-norm-bound-lean": {
+      "full_name": "Jac0xb/c85a-norm-bound-lean",
+      "head_sha": "7c12274da164abad86083eacdfd0a8f87063189d",
+      "bundle": "bundles/Jac0xb__c85a-norm-bound-lean.tar.gz",
+      "bundle_bytes": 74418,
+      "lean_files": 20,
+      "sha256": "152371ed0f368b7e40bb8357e30bd27e97b0c5260fae64ce98f016d2dc5a1e26",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:38Z"
+    },
+    "Jac0xb/matroid-qm-turan-disproof-lean": {
+      "full_name": "Jac0xb/matroid-qm-turan-disproof-lean",
+      "head_sha": "be03328e103b8b70e05b627d421d2c9a4324c096",
+      "bundle": "bundles/Jac0xb__matroid-qm-turan-disproof-lean.tar.gz",
+      "bundle_bytes": 53894,
+      "lean_files": 9,
+      "sha256": "2063fcd547d467b901c4e65ceb2e6c3a6ce283bdb97be07fe86c2ccb9bdc0aa6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:38Z"
+    },
+    "Jac0xb/c20c-kls-lower-bound-lean": {
+      "full_name": "Jac0xb/c20c-kls-lower-bound-lean",
+      "head_sha": "de9b8d551c6c7bfa88e4f138c0da1b1347a5406a",
+      "bundle": "bundles/Jac0xb__c20c-kls-lower-bound-lean.tar.gz",
+      "bundle_bytes": 63467,
+      "lean_files": 6,
+      "sha256": "85adf4a49adac53ee738d2ac5eb175af171becbd2a9a0931e70e1b62ca980774",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:38Z"
+    },
+    "SanskarX10/palomar-erdos151": {
+      "full_name": "SanskarX10/palomar-erdos151",
+      "head_sha": "71e8ad9a24d8239e4a28acc28155cf387be6a9dd",
+      "bundle": "bundles/SanskarX10__palomar-erdos151.tar.gz",
+      "bundle_bytes": 123752,
+      "lean_files": 11,
+      "sha256": "0f8cd509236392a698206d1f30b3691230fba258a629ad6e11c300c71d550758",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:38Z"
+    },
+    "Stalex444/arithmetic-of-time-inverse-tick-pisot": {
+      "full_name": "Stalex444/arithmetic-of-time-inverse-tick-pisot",
+      "head_sha": "8a4dee1073ead1491b8a077004de4291aac3e713",
+      "bundle": "bundles/Stalex444__arithmetic-of-time-inverse-tick-pisot.tar.gz",
+      "bundle_bytes": 50563,
+      "lean_files": 6,
+      "sha256": "d5ec857cd00983f33631c2bfe5d27b8c0ad26d922c0cd662ade025d5858bbbcf",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:38Z"
+    },
+    "Vlado-V/random-quantum-3-sat": {
+      "full_name": "Vlado-V/random-quantum-3-sat",
+      "head_sha": "05e4fe6e8e591645059c1403d7a62b35f49bcc29",
+      "bundle": "bundles/Vlado-V__random-quantum-3-sat.tar.gz",
+      "bundle_bytes": 433335,
+      "lean_files": 399,
+      "sha256": "9e06164ac80912ca99da94b20d064c0232d56231aa24ba03f513a4985724c3ac",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:38Z"
+    },
+    "ad-he-nx/grunbaum-parallelohedra-lean": {
+      "full_name": "ad-he-nx/grunbaum-parallelohedra-lean",
+      "head_sha": "c06b29e9d8350d6c75fa92147b37d06f4efe5d31",
+      "bundle": "bundles/ad-he-nx__grunbaum-parallelohedra-lean.tar.gz",
+      "bundle_bytes": 137401,
+      "lean_files": 63,
+      "sha256": "7cbfca43fed452b0475580817f21c7e2f6367eb79afc27e0204eb239ddfc698b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:39Z"
+    },
+    "Vlado-V/random-quantum-k-sat": {
+      "full_name": "Vlado-V/random-quantum-k-sat",
+      "head_sha": "5f13e78769c10463dfc8cb658e61a7f3d4bb7570",
+      "bundle": "bundles/Vlado-V__random-quantum-k-sat.tar.gz",
+      "bundle_bytes": 296540,
+      "lean_files": 250,
+      "sha256": "d94b67fd62cbbce95f8f0692a47b82261f43c913b6458120f06f5d87d00a18c3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:39Z"
+    },
+    "ad-he-nx/nonperiodic-octal-game-lean": {
+      "full_name": "ad-he-nx/nonperiodic-octal-game-lean",
+      "head_sha": "a49718c69179f53737fe1b44097839fa2f4c26f2",
+      "bundle": "bundles/ad-he-nx__nonperiodic-octal-game-lean.tar.gz",
+      "bundle_bytes": 51920,
+      "lean_files": 40,
+      "sha256": "02204b5193aacb94d0a3a2c99ebb4e6d9b102b954e546776a504d167e008f6b1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:39Z"
+    },
+    "alialiev78/Isaev_Pyatov_Rittenberg_Twarock_Diffusion_Algebras_Lean4": {
+      "full_name": "alialiev78/Isaev_Pyatov_Rittenberg_Twarock_Diffusion_Algebras_Lean4",
+      "head_sha": "2818aa3c49d1de6c4bac5e7ddb1ce85f857e6141",
+      "bundle": "bundles/alialiev78__Isaev_Pyatov_Rittenberg_Twarock_Diffusion_Algebras_Lean4.tar.gz",
+      "bundle_bytes": 129760,
+      "lean_files": 57,
+      "sha256": "0b5a9616b6edf8e6cf18d3955499af4c7b97e701643cfe337e8979f1057b26f6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:39Z"
+    },
+    "alialiev78/Klimenko_Romaskevich_Arnold_Tongues_Lean4": {
+      "full_name": "alialiev78/Klimenko_Romaskevich_Arnold_Tongues_Lean4",
+      "head_sha": "d22eeb19edcce01495feb38b7e8a049b3ca9e332",
+      "bundle": "bundles/alialiev78__Klimenko_Romaskevich_Arnold_Tongues_Lean4.tar.gz",
+      "bundle_bytes": 273937,
+      "lean_files": 133,
+      "sha256": "9b3302c8012714f4714a9bf3d67c64b726b5fde66947d8c9e9fd42ca98f3c7a2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:39Z"
+    },
+    "avivorly/erdos-189-parallelogram": {
+      "full_name": "avivorly/erdos-189-parallelogram",
+      "head_sha": "8f29e2141d27ccdb877eca1e1f7b380eb45de153",
+      "bundle": "bundles/avivorly__erdos-189-parallelogram.tar.gz",
+      "bundle_bytes": 24422,
+      "lean_files": 2,
+      "sha256": "5fd9ccd063bfbab8256bbfd1367c14d9ed0936df4e553176571c62b805886162",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:39Z"
     }
   }
 }
