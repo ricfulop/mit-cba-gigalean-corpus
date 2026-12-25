@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-25T18:35:25Z",
+  "updated_at_utc": "2026-12-25T18:35:34Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -40012,6 +40012,156 @@
       "sha256": "569d9336a879ae830d28b36daeeb3369971075bd57bae4b325c7c10c7923575a",
       "status": "updated",
       "updated_at_utc": "2026-12-25T18:34:58Z"
+    },
+    "yooeonwoo/stein-equidissection-lean": {
+      "full_name": "yooeonwoo/stein-equidissection-lean",
+      "head_sha": "a0c4d0ef5c0a93eb4d96055cb41225d4ceed7a7f",
+      "bundle": "bundles/yooeonwoo__stein-equidissection-lean.tar.gz",
+      "bundle_bytes": 61698,
+      "lean_files": 17,
+      "sha256": "23a7f563cf2029b41a94f4909c3ea74d7a1c9ff4ccd668d880badc36c78dd081",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:58Z"
+    },
+    "yooeonwoo/tensor-rank-cube-lean": {
+      "full_name": "yooeonwoo/tensor-rank-cube-lean",
+      "head_sha": "af33959b227c582d20ac7897035e9b41cd7b79d0",
+      "bundle": "bundles/yooeonwoo__tensor-rank-cube-lean.tar.gz",
+      "bundle_bytes": 50468,
+      "lean_files": 4,
+      "sha256": "372b5c5111fc333ed370a1a18a5fdc3f4c4a2e450c2ef83953356e04e266c6b2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:58Z"
+    },
+    "yooeonwoo/vcdim-convex-lean": {
+      "full_name": "yooeonwoo/vcdim-convex-lean",
+      "head_sha": "daa06022fdd6b331e686707f2175ca5e1fadae3a",
+      "bundle": "bundles/yooeonwoo__vcdim-convex-lean.tar.gz",
+      "bundle_bytes": 18920,
+      "lean_files": 4,
+      "sha256": "e46f09bc9a062d23ad7233a2b7f527e5bf18025261bd59679b8b847874d2d1fb",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:58Z"
+    },
+    "yooeonwoo/union-closed-yu-lean": {
+      "full_name": "yooeonwoo/union-closed-yu-lean",
+      "head_sha": "c660bf80ddd9eea60d89fd5eb0f7fc00a81c8b6e",
+      "bundle": "bundles/yooeonwoo__union-closed-yu-lean.tar.gz",
+      "bundle_bytes": 21767,
+      "lean_files": 5,
+      "sha256": "1f3d02bf12f77b739321b17bd87c05b40e17b9264d3cbe23c947797f07ee8887",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:58Z"
+    },
+    "yooeonwoo/tree-apices-commonality-lean": {
+      "full_name": "yooeonwoo/tree-apices-commonality-lean",
+      "head_sha": "ed7433e801fffa49a13879a4b882c97ddc5e3863",
+      "bundle": "bundles/yooeonwoo__tree-apices-commonality-lean.tar.gz",
+      "bundle_bytes": 32553,
+      "lean_files": 17,
+      "sha256": "915a810bcf12a7a168bfed55f431e64d76ab2e338902eb94f7ba44486a7130b6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:58Z"
+    },
+    "yooeonwoo/wilf-dim3-lean": {
+      "full_name": "yooeonwoo/wilf-dim3-lean",
+      "head_sha": "973ff6b0739185504dfb10fcfea53814369b6c83",
+      "bundle": "bundles/yooeonwoo__wilf-dim3-lean.tar.gz",
+      "bundle_bytes": 12362,
+      "lean_files": 5,
+      "sha256": "c24d71eca1ca5d816e06dde0d4dd9ef35c038e6bf7a6d9cf50135d81b093d722",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:58Z"
+    },
+    "yooeonwoo/wooley-beatty-lean": {
+      "full_name": "yooeonwoo/wooley-beatty-lean",
+      "head_sha": "6a9f71fd6d9da94c366f8b123c1f12e070696d2e",
+      "bundle": "bundles/yooeonwoo__wooley-beatty-lean.tar.gz",
+      "bundle_bytes": 23308,
+      "lean_files": 12,
+      "sha256": "ec986585eeca95c18e18e0579838baa20b02a7014a5599562f22737116b2a709",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:58Z"
+    },
+    "yooeonwoo/ward-griesmer-lean": {
+      "full_name": "yooeonwoo/ward-griesmer-lean",
+      "head_sha": "7eb00023856355cc9bafd39d8883a83454a45791",
+      "bundle": "bundles/yooeonwoo__ward-griesmer-lean.tar.gz",
+      "bundle_bytes": 34480,
+      "lean_files": 16,
+      "sha256": "ab28a9e86a56f70f533208e6d6e2bf5d11071b64d02ed668681f21750960d436",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:58Z"
+    },
+    "jtraverso/frankl-wilson": {
+      "full_name": "jtraverso/frankl-wilson",
+      "head_sha": "8d65d661f0fb4e3839c3969e821aae8e6c66ca71",
+      "bundle": "bundles/jtraverso__frankl-wilson.tar.gz",
+      "bundle_bytes": 11021,
+      "lean_files": 4,
+      "sha256": "fb3a31e076b5d9331ee148d2e01b974f37bc4b5a5a8b9843d362d3667a6670ed",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:59Z"
+    },
+    "yooeonwoo/inverse-galois-abelian-lean": {
+      "full_name": "yooeonwoo/inverse-galois-abelian-lean",
+      "head_sha": "17bb6ba8af08ccc59ce1d4d0b8fcdd90234fd8ae",
+      "bundle": "bundles/yooeonwoo__inverse-galois-abelian-lean.tar.gz",
+      "bundle_bytes": 9191,
+      "lean_files": 4,
+      "sha256": "8a1e5203c263a50aa31ccb31411bf5d6f54972f7e1fda7ae513709f5f561a07a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:59Z"
+    },
+    "yuiseki/LeanTammesProblem": {
+      "full_name": "yuiseki/LeanTammesProblem",
+      "head_sha": "1dd8f49c74d82f730a890fc04d494f73797b311b",
+      "bundle": "bundles/yuiseki__LeanTammesProblem.tar.gz",
+      "bundle_bytes": 410823,
+      "lean_files": 24,
+      "sha256": "fa860f2540339e995c610e2d12fa9ec39df2470066eb706caddc9fb5cbaa1dd8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:59Z"
+    },
+    "LegatronX/wowii72-n17-lean": {
+      "full_name": "LegatronX/wowii72-n17-lean",
+      "head_sha": "5275cee12c522e8041fd2fddeeae2b8bdfb3b5b6",
+      "bundle": "bundles/LegatronX__wowii72-n17-lean.tar.gz",
+      "bundle_bytes": 13578,
+      "lean_files": 2,
+      "sha256": "c9dd2aa545458f13463968a298e82a6e8ed2d64de3d5ed0bc2d8919973866d56",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:59Z"
+    },
+    "zblore/zeno-lean": {
+      "full_name": "zblore/zeno-lean",
+      "head_sha": "4f322e63688fef0597a8f5c0e4cb7118b093e704",
+      "bundle": "bundles/zblore__zeno-lean.tar.gz",
+      "bundle_bytes": 34454,
+      "lean_files": 11,
+      "sha256": "5b805b82501cd44d6ddc36a9bd641b15a7846ef5894a868ec061175331b337a1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:59Z"
+    },
+    "jtraverso/dense-hamilton-decompositions": {
+      "full_name": "jtraverso/dense-hamilton-decompositions",
+      "head_sha": "7243fec7887727e79d09ef3c87530e99556430e1",
+      "bundle": "bundles/jtraverso__dense-hamilton-decompositions.tar.gz",
+      "bundle_bytes": 12277,
+      "lean_files": 4,
+      "sha256": "cd4d9a8ae44e14f2bc8538ac574a28d8d81e013f1e25bbd3fda0616dfbd34a75",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:59Z"
+    },
+    "kbuehler17/vdw-3-7-lean": {
+      "full_name": "kbuehler17/vdw-3-7-lean",
+      "head_sha": "bd36de03fabb08afbcfc55306ec9d75588077e97",
+      "bundle": "bundles/kbuehler17__vdw-3-7-lean.tar.gz",
+      "bundle_bytes": 17681,
+      "lean_files": 12,
+      "sha256": "c9411c929524cd8eae44539c914231bb90d1e9a857a365bac448f9647f9d8bf5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:59Z"
     }
   }
 }
