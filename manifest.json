@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-25T18:36:24Z",
+  "updated_at_utc": "2026-12-25T18:36:29Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -4717,13 +4717,13 @@
     },
     "rkirov/linear-algebra-done-right-lean": {
       "full_name": "rkirov/linear-algebra-done-right-lean",
-      "head_sha": "ed1afed67e968d51779e09adf1b89622138008ed",
+      "head_sha": "14737fd0c564f5aeaabc0f92a0f229104b0f9da2",
       "bundle": "bundles/rkirov__linear-algebra-done-right-lean.tar.gz",
-      "bundle_bytes": 375446,
+      "bundle_bytes": 375458,
       "lean_files": 38,
-      "sha256": "888be82dd3bcb531fcc3754db05fd8fc45754c9e315b5c9e3338514935e78a2f",
+      "sha256": "4bb04fe67b752aae1ebfaccf0ef73641ee219e0b878789a167f6f80cd4f7f18d",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T06:41:47Z"
+      "updated_at_utc": "2026-12-25T18:35:18Z"
     },
     "Lean-MoDS/StatsMLlib": {
       "full_name": "Lean-MoDS/StatsMLlib",
@@ -13225,13 +13225,13 @@
     },
     "VictorLiwentao/ballier-stein-domino": {
       "full_name": "VictorLiwentao/ballier-stein-domino",
-      "head_sha": "6dddfdc667831a2e32f00a59ef472debecfcc8fd",
+      "head_sha": "1b2b4b89eaa83c8643a09f5b3f6ecc4a72aa21cb",
       "bundle": "bundles/VictorLiwentao__ballier-stein-domino.tar.gz",
-      "bundle_bytes": 49341,
+      "bundle_bytes": 49768,
       "lean_files": 28,
-      "sha256": "380bc7644002c75daee916d95b7e898005679e6cffd1f9c15b974732dedce785",
+      "sha256": "f7b2df8519c9dd0baf73ca0a138fd2603de7cb78d12ae3f7ad542288d2d4dc6c",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T18:34:41Z"
+      "updated_at_utc": "2026-12-25T18:35:17Z"
     },
     "CoolRmal/mazya-refined-cauchy": {
       "full_name": "CoolRmal/mazya-refined-cauchy",
@@ -15125,13 +15125,13 @@
     },
     "T-Brick/c0deine": {
       "full_name": "T-Brick/c0deine",
-      "head_sha": "3a129806ab51012cf0bb9311151261adf9dfa3c9",
+      "head_sha": "f008b7896114b71618cf23513c4a3c48d5f2e217",
       "bundle": "bundles/T-Brick__c0deine.tar.gz",
-      "bundle_bytes": 141554,
-      "lean_files": 82,
-      "sha256": "9e411313308ac567a2163bdce37c0dee30753b259339fc0680fd0532bc630758",
+      "bundle_bytes": 141404,
+      "lean_files": 83,
+      "sha256": "5b5f54a063377b991db1c8aa5c99bdae3a3a25377bb15ed47802b62194aa0247",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:28Z"
+      "updated_at_utc": "2026-12-25T18:35:17Z"
     },
     "VanGogh7777/c202-lean": {
       "full_name": "VanGogh7777/c202-lean",
@@ -16335,13 +16335,13 @@
     },
     "mathdiscoveries/ouroboros-natural-density": {
       "full_name": "mathdiscoveries/ouroboros-natural-density",
-      "head_sha": "1c5bb41f7459a809a5ad3e1d96ade077c4dab2c8",
+      "head_sha": "c00b7f76ba7abcfb354b40d2845b80409fc32178",
       "bundle": "bundles/mathdiscoveries__ouroboros-natural-density.tar.gz",
-      "bundle_bytes": 445462,
+      "bundle_bytes": 445467,
       "lean_files": 42,
-      "sha256": "b2fcc29b487cb1a85d2db694bc96906b60a23b672847ddd3b1c15aa0f61ed4cd",
+      "sha256": "48f6ee0fad7885c5d440c7ddfc699dd536334db9067e74023950afaa7794879c",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:22Z"
+      "updated_at_utc": "2026-12-25T18:35:18Z"
     },
     "odewit8/disorderLP": {
       "full_name": "odewit8/disorderLP",
@@ -22645,13 +22645,13 @@
     },
     "MBimrose/formal-results": {
       "full_name": "MBimrose/formal-results",
-      "head_sha": "0577eab82fab7e6120d87198b859469364e73a97",
+      "head_sha": "b7e66ab3fdbf13ba855396cba231be9907e431fa",
       "bundle": "bundles/MBimrose__formal-results.tar.gz",
-      "bundle_bytes": 239364,
+      "bundle_bytes": 239350,
       "lean_files": 9,
-      "sha256": "f8d9ee13f798693714cd2f0871d4e0761a7bfd0ca47ae7e016f3825b89dec923",
+      "sha256": "0df0ff1f170cd0ab375b0b49afe8360bb7a2194f21a1575a5a97c058caa6a929",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:30Z"
+      "updated_at_utc": "2026-12-25T18:35:17Z"
     },
     "RaduVintan/online-hypergraph-matching": {
       "full_name": "RaduVintan/online-hypergraph-matching",
@@ -31225,13 +31225,13 @@
     },
     "lamafab/algebra": {
       "full_name": "lamafab/algebra",
-      "head_sha": "7209452ae82651c60730e612f2c59384621de75b",
+      "head_sha": "ce3d266383b03887dab8c6038e6bcc49beec93e8",
       "bundle": "bundles/lamafab__algebra.tar.gz",
-      "bundle_bytes": 136284,
+      "bundle_bytes": 134963,
       "lean_files": 38,
-      "sha256": "cbe671a663e548d01a809ffbc6dcb3ccd06684d37181ea98cb0dd66c98794591",
+      "sha256": "31e3f202e70696694996f50059bef2010ce7fd2cf4629ab6f5d039118041e37b",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T06:41:47Z"
+      "updated_at_utc": "2026-12-25T18:35:18Z"
     },
     "large-loris-models/great-gramma-formalization": {
       "full_name": "large-loris-models/great-gramma-formalization",
@@ -33535,13 +33535,13 @@
     },
     "jjtripodo-lgtm/atlas-twelve-covariance-lean": {
       "full_name": "jjtripodo-lgtm/atlas-twelve-covariance-lean",
-      "head_sha": "9fd017d12158b8cde7e32b0ce9bf34a89ced7c03",
+      "head_sha": "9801eb3b09795cb96835d660966efc3ead21e9f8",
       "bundle": "bundles/jjtripodo-lgtm__atlas-twelve-covariance-lean.tar.gz",
-      "bundle_bytes": 782292,
+      "bundle_bytes": 782487,
       "lean_files": 159,
-      "sha256": "2577cd9cc5dfb48892fa4e26d8fd1a8c77984a03347c7b004241d4b4deb78c7a",
+      "sha256": "beb57116702a1ec9069a838aeb71778058c4e301f6c9da1acc8b0316a4ca21b4",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T18:34:42Z"
+      "updated_at_utc": "2026-12-25T18:35:17Z"
     },
     "DICTOR-Master/truncated-icosahedral-hecatodihedron-lean": {
       "full_name": "DICTOR-Master/truncated-icosahedral-hecatodihedron-lean",
@@ -36925,13 +36925,13 @@
     },
     "mathdiscoveries/chow-robbins-coin-game": {
       "full_name": "mathdiscoveries/chow-robbins-coin-game",
-      "head_sha": "b5cf2a6d4c549a804f6e51abe6d392117aeff57f",
+      "head_sha": "4777da7b324473b3963719c7d29ae97d5e7d2671",
       "bundle": "bundles/mathdiscoveries__chow-robbins-coin-game.tar.gz",
-      "bundle_bytes": 253017,
+      "bundle_bytes": 253002,
       "lean_files": 19,
-      "sha256": "5ebddffc1b5abe39af55da84f29d403db1ea55a3e12f2e1af680380c19e56920",
+      "sha256": "80429de475639b7a04446d29f1a298822d522e7e4db05d64512decbcf16214da",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:28Z"
+      "updated_at_utc": "2026-12-25T18:35:17Z"
     },
     "ad-he-nx/fifo-feedback-lean": {
       "full_name": "ad-he-nx/fifo-feedback-lean",
@@ -36995,13 +36995,13 @@
     },
     "mathdiscoveries/cerny-synchronizing-automata": {
       "full_name": "mathdiscoveries/cerny-synchronizing-automata",
-      "head_sha": "08145ff6469410abec407f5f71296e5f0a41a865",
+      "head_sha": "133436c5bdc87518821f34b6e073811b88f6aa78",
       "bundle": "bundles/mathdiscoveries__cerny-synchronizing-automata.tar.gz",
-      "bundle_bytes": 184116,
+      "bundle_bytes": 184123,
       "lean_files": 30,
-      "sha256": "8f7cdc098a84ccae081114bda293a0edd45cc57e0090ca05340107a54456d2cb",
+      "sha256": "e7a6cab29dda4295d4bcf3448b0508e4bc746d1a44a34bd560fa1e8afb597ddc",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:29Z"
+      "updated_at_utc": "2026-12-25T18:35:17Z"
     },
     "kpcpark/preorder-filter-polytopes": {
       "full_name": "kpcpark/preorder-filter-polytopes",
@@ -41272,6 +41272,66 @@
       "sha256": "85801437105f9ed2e8bc5d97b50f7ed02068ff05357294332e9441edb40899ba",
       "status": "updated",
       "updated_at_utc": "2026-12-25T18:35:16Z"
+    },
+    "formal-network-science/lean4-erdos1960": {
+      "full_name": "formal-network-science/lean4-erdos1960",
+      "head_sha": "0d5b74b3ee5146700ccdf29cd1970a5502bbcda9",
+      "bundle": "bundles/formal-network-science__lean4-erdos1960.tar.gz",
+      "bundle_bytes": 667261,
+      "lean_files": 156,
+      "sha256": "4fe661002235dd6ef2520dee84d1260cf8f43cbf3171294f2b83fc1232029ff8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:17Z"
+    },
+    "abdulrahimiqbal/additive-complements-gap": {
+      "full_name": "abdulrahimiqbal/additive-complements-gap",
+      "head_sha": "d01fd251cba80151e48523e64864f788f64652b0",
+      "bundle": "bundles/abdulrahimiqbal__additive-complements-gap.tar.gz",
+      "bundle_bytes": 171178,
+      "lean_files": 10,
+      "sha256": "6457a4fd6917470903aebb10b7cfc9ba3dfb7ef2fb9178c5b23df07caa02e49e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:17Z"
+    },
+    "ad-he-nx/planar-word-representability-lean": {
+      "full_name": "ad-he-nx/planar-word-representability-lean",
+      "head_sha": "012ef71b61f91dc0abf1dc1f20350943387b66d4",
+      "bundle": "bundles/ad-he-nx__planar-word-representability-lean.tar.gz",
+      "bundle_bytes": 220415,
+      "lean_files": 118,
+      "sha256": "2839791dc4e7bb544c348aca78ed2b2e3d8cc09249b5db2eca0da1ee4f0c27e5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:17Z"
+    },
+    "david44hello/paper_electromagnetic_energy_limit": {
+      "full_name": "david44hello/paper_electromagnetic_energy_limit",
+      "head_sha": "68821842cf3a045a93d45a192f910504647f18e0",
+      "bundle": "bundles/david44hello__paper_electromagnetic_energy_limit.tar.gz",
+      "bundle_bytes": 114869,
+      "lean_files": 41,
+      "sha256": "8ce2b31bd261e96ae8de99d7f326fc0fbc19f88c9933bb99bffa7ba87549c038",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:18Z"
+    },
+    "david44hello/paper_casimir-attraction-limit": {
+      "full_name": "david44hello/paper_casimir-attraction-limit",
+      "head_sha": "cadab7439c9e678bf0aa684d0ae08794eda1d82b",
+      "bundle": "bundles/david44hello__paper_casimir-attraction-limit.tar.gz",
+      "bundle_bytes": 131325,
+      "lean_files": 30,
+      "sha256": "79505f2a8a171417a0a13bd16736a724378c0dbad379e6f2e0c33a0044b9b286",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:18Z"
+    },
+    "nyapicom/erdos30-sidon-bounds": {
+      "full_name": "nyapicom/erdos30-sidon-bounds",
+      "head_sha": "6b66ea7f3c0855630aef6782dd02c605433600ea",
+      "bundle": "bundles/nyapicom__erdos30-sidon-bounds.tar.gz",
+      "bundle_bytes": 23279,
+      "lean_files": 5,
+      "sha256": "29f9ef70cd7c74a12b26efc2253033e6232d3fe2f0f8b2d6add0d10fd5533a18",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:18Z"
     }
   }
 }
