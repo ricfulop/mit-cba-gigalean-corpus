@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-25T18:36:05Z",
+  "updated_at_utc": "2026-12-25T18:36:09Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -19575,13 +19575,13 @@
     },
     "mathdiscoveries/burcroff-antipower-conjecture": {
       "full_name": "mathdiscoveries/burcroff-antipower-conjecture",
-      "head_sha": "47b987b85c72112634be74edff2adf800d6845c8",
+      "head_sha": "948142bf25e858ecb281fe33164ba1e48281df66",
       "bundle": "bundles/mathdiscoveries__burcroff-antipower-conjecture.tar.gz",
-      "bundle_bytes": 48421,
+      "bundle_bytes": 48410,
       "lean_files": 10,
-      "sha256": "a4f014f49ce41cbd1a87695575f2a1ac8b9082eb3032ee669bfd6046f38254e6",
+      "sha256": "58022ea7da21ff38c80c054c149fcc9ef959f62b3f1fc38477fe30d454b8c977",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T12:33:49Z"
+      "updated_at_utc": "2026-12-25T18:35:11Z"
     },
     "truth-mines/tetrahedron-packing-density": {
       "full_name": "truth-mines/tetrahedron-packing-density",
@@ -28555,13 +28555,13 @@
     },
     "joangorting/ainders-chvatal-sankoff-31b-palomar": {
       "full_name": "joangorting/ainders-chvatal-sankoff-31b-palomar",
-      "head_sha": "e5d4ec3280d1fb0016097d55584cff51653b52f3",
+      "head_sha": "ca86149530290b94f3f4c5fbb521bb2bd94dcc23",
       "bundle": "bundles/joangorting__ainders-chvatal-sankoff-31b-palomar.tar.gz",
-      "bundle_bytes": 267450,
+      "bundle_bytes": 267663,
       "lean_files": 52,
-      "sha256": "cf52b0f1d7d072f66d1e490425e6ca864f49116040d576fbb12d34c13a1859dd",
+      "sha256": "44a5772c9ab6c48453313eb8babddd174a3624bb5204672515c81f9ef1df8ff6",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:34:59Z"
+      "updated_at_utc": "2026-12-25T18:35:11Z"
     },
     "DaidipyaMathur/InvariantSubset-LP": {
       "full_name": "DaidipyaMathur/InvariantSubset-LP",
@@ -35765,13 +35765,13 @@
     },
     "abdulrahimiqbal/erdos338-complete": {
       "full_name": "abdulrahimiqbal/erdos338-complete",
-      "head_sha": "07b506a8eb99095f154b56002b11b180aa406512",
+      "head_sha": "273725271181b225c6d1444d6fb1d506866706a1",
       "bundle": "bundles/abdulrahimiqbal__erdos338-complete.tar.gz",
-      "bundle_bytes": 106499,
+      "bundle_bytes": 106534,
       "lean_files": 14,
-      "sha256": "8bde96461eed60b7ca1918ddf99ffc66f70242455f67b406f0ee63957c7da21a",
+      "sha256": "63f6690f1ae8c0c1fcc223e8760231a7b8b2f4e65d5907019b338f544e632726",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:14Z"
+      "updated_at_utc": "2026-12-25T18:35:10Z"
     },
     "vltanh/lean4-schwarz1978": {
       "full_name": "vltanh/lean4-schwarz1978",
@@ -35785,13 +35785,13 @@
     },
     "rolottr/erdos-149-strong-chromatic-six": {
       "full_name": "rolottr/erdos-149-strong-chromatic-six",
-      "head_sha": "4c3aa4967bf9b19b3e84569bfae396937c446330",
+      "head_sha": "68a49deabb34279fd381d1d7277e1a04991b02a7",
       "bundle": "bundles/rolottr__erdos-149-strong-chromatic-six.tar.gz",
-      "bundle_bytes": 84016,
+      "bundle_bytes": 86824,
       "lean_files": 31,
-      "sha256": "7b4bb9f6cf83805214dd4e37198c96b70c6cb5bfff6fc94890858c81f0acd94f",
+      "sha256": "292fca7214494c763631c551a171af4c820fb4cd165ad0345f3e075cd8b33b1e",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:14Z"
+      "updated_at_utc": "2026-12-25T18:35:10Z"
     },
     "dwijm12/erdos-132": {
       "full_name": "dwijm12/erdos-132",
@@ -35865,13 +35865,13 @@
     },
     "abdulrahimiqbal/vizing-bound": {
       "full_name": "abdulrahimiqbal/vizing-bound",
-      "head_sha": "395bf2a38705069cfdb34ef6d133c8a4fc1f06c0",
+      "head_sha": "4bc1268255d943218c12e9ed02b821b6ea7e24d0",
       "bundle": "bundles/abdulrahimiqbal__vizing-bound.tar.gz",
-      "bundle_bytes": 51174,
+      "bundle_bytes": 51287,
       "lean_files": 10,
-      "sha256": "0a7ad6b9f57ff1123b6f80aa7b259a560f2f23e763603b05f60063f0ff350fcd",
+      "sha256": "a32be14c6d31db2bb01fb455114f1b19527739ace09410a58b4daafc76376999",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:14Z"
+      "updated_at_utc": "2026-12-25T18:35:10Z"
     },
     "truth-mines/bondy-longest-cycle": {
       "full_name": "truth-mines/bondy-longest-cycle",
@@ -40872,6 +40872,106 @@
       "sha256": "e492ca6091940ee8da65c434329a479014b04e8d86769402ff081a053e9a389d",
       "status": "updated",
       "updated_at_utc": "2026-12-25T18:35:10Z"
+    },
+    "ProtocolConvergence/periodic-domino-lean": {
+      "full_name": "ProtocolConvergence/periodic-domino-lean",
+      "head_sha": "af6699cbf84ea7e57a0eddcead118c59f0e3dbe9",
+      "bundle": "bundles/ProtocolConvergence__periodic-domino-lean.tar.gz",
+      "bundle_bytes": 136146,
+      "lean_files": 93,
+      "sha256": "ef1e997c4addf014cfb5991ca955be00a9e6772beccb354369c6c555dc5c273c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:10Z"
+    },
+    "math-optimization-problems/c3e-sum-difference-constant": {
+      "full_name": "math-optimization-problems/c3e-sum-difference-constant",
+      "head_sha": "8357ec0f21837d31eb3036271195978b1a5696cd",
+      "bundle": "bundles/math-optimization-problems__c3e-sum-difference-constant.tar.gz",
+      "bundle_bytes": 199418,
+      "lean_files": 27,
+      "sha256": "5e979b534364c2f4178e0df0cd63e10544d6dd5f6410fdfc8c38c4a8873440aa",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:10Z"
+    },
+    "mathdiscoveries/arxiv-2102-04417-identifiability-of-linear-compa-prove": {
+      "full_name": "mathdiscoveries/arxiv-2102-04417-identifiability-of-linear-compa-prove",
+      "head_sha": "037428557cf41e7dd123003ea313df181c1d795d",
+      "bundle": "bundles/mathdiscoveries__arxiv-2102-04417-identifiability-of-linear-compa-prove.tar.gz",
+      "bundle_bytes": 154987,
+      "lean_files": 11,
+      "sha256": "962a210f49046b9b1d52390765059138dcef89b3f0ff8ce35efcee8edb52d780",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:10Z"
+    },
+    "mathdiscoveries/every-integer-substitution-matrix-has-p-th-power": {
+      "full_name": "mathdiscoveries/every-integer-substitution-matrix-has-p-th-power",
+      "head_sha": "51b9166a2092cc04f27cada56c5b21fc3a30eba7",
+      "bundle": "bundles/mathdiscoveries__every-integer-substitution-matrix-has-p-th-power.tar.gz",
+      "bundle_bytes": 111461,
+      "lean_files": 49,
+      "sha256": "7ed677716eeadd31669c42bd46145cdc973f883987fc2aedb90e45a2681e3599",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:10Z"
+    },
+    "mathdiscoveries/spsp-psi20": {
+      "full_name": "mathdiscoveries/spsp-psi20",
+      "head_sha": "191340275862f70344830a68b5ba07548530bb84",
+      "bundle": "bundles/mathdiscoveries__spsp-psi20.tar.gz",
+      "bundle_bytes": 55619,
+      "lean_files": 9,
+      "sha256": "e4a68f5c035efd3c6c418aa650575198b32a528b4a60fb11d80c9183aeab7c3a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:10Z"
+    },
+    "methuku-git-hub/tp3-ramsey-lean": {
+      "full_name": "methuku-git-hub/tp3-ramsey-lean",
+      "head_sha": "b0b6b612f37746dbee88733a96a36af3ee6b2bd0",
+      "bundle": "bundles/methuku-git-hub__tp3-ramsey-lean.tar.gz",
+      "bundle_bytes": 147145,
+      "lean_files": 133,
+      "sha256": "7bd6c0952e471d79eb7c650eb2e3255f8de107a5f352c43bf5d56885f3c3ecc8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:11Z"
+    },
+    "mathdiscoveries/self-banning-rows-opening-run-departure": {
+      "full_name": "mathdiscoveries/self-banning-rows-opening-run-departure",
+      "head_sha": "a4cb6409e1dca6d7a3eed21f7138d175480bd595",
+      "bundle": "bundles/mathdiscoveries__self-banning-rows-opening-run-departure.tar.gz",
+      "bundle_bytes": 125784,
+      "lean_files": 19,
+      "sha256": "cd3b7df9f8da455f6b33d727294bce5f4e38f4ae8009eda16d5eeb6a02194fa6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:11Z"
+    },
+    "Govindest/coclass-two-counterexample": {
+      "full_name": "Govindest/coclass-two-counterexample",
+      "head_sha": "de6712e9c320e361fa70a4923b8858d3e214bcb9",
+      "bundle": "bundles/Govindest__coclass-two-counterexample.tar.gz",
+      "bundle_bytes": 27845,
+      "lean_files": 11,
+      "sha256": "239f6c67a51f1f901f0bfd3fafb734f1f00d85fbd76db94d157fa5236f533d41",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:11Z"
+    },
+    "tejasvi/o3-o4-bond-correlation-lean": {
+      "full_name": "tejasvi/o3-o4-bond-correlation-lean",
+      "head_sha": "717ef85d108b76b8866ebc2f4be801cfcf65a655",
+      "bundle": "bundles/tejasvi__o3-o4-bond-correlation-lean.tar.gz",
+      "bundle_bytes": 220020,
+      "lean_files": 83,
+      "sha256": "92005a6758cf3f35a219b5c2a363670d4145a061a33501e3a2eaa716ec5cfd51",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:11Z"
+    },
+    "mathdiscoveries/relu-simplex-conjecture-with-signed-weights": {
+      "full_name": "mathdiscoveries/relu-simplex-conjecture-with-signed-weights",
+      "head_sha": "8832c2799f2f84feb3c793d9d8f39f512fb17154",
+      "bundle": "bundles/mathdiscoveries__relu-simplex-conjecture-with-signed-weights.tar.gz",
+      "bundle_bytes": 123238,
+      "lean_files": 64,
+      "sha256": "8efde6c6f196fff31cad2b7f3890c2d2fe49041e0e2b8b9bb73ba9cdc00de16c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:11Z"
     }
   }
 }
