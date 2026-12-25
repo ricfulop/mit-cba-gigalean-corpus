@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-25T18:34:44Z",
+  "updated_at_utc": "2026-12-25T18:34:49Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -39112,6 +39112,156 @@
       "sha256": "e43f7cf9b851ebe5b215e6e5bc1292a62c8f369656d499e733d0480bc9a33729",
       "status": "updated",
       "updated_at_utc": "2026-12-25T18:34:42Z"
+    },
+    "duggiephresh/palomar-ua-derivative": {
+      "full_name": "duggiephresh/palomar-ua-derivative",
+      "head_sha": "27e1930a7a6cd7037c0a9a6ce4fa5e021f7f886e",
+      "bundle": "bundles/duggiephresh__palomar-ua-derivative.tar.gz",
+      "bundle_bytes": 8889,
+      "lean_files": 2,
+      "sha256": "a701dbad620ce596135311d17960b3bded4a4287ffdaaf40369d57a6885127da",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:42Z"
+    },
+    "erenciracioglu-dotcom/erdos-302-limit-exists": {
+      "full_name": "erenciracioglu-dotcom/erdos-302-limit-exists",
+      "head_sha": "fbaab12df069b636e64edb4e641f0069f908a983",
+      "bundle": "bundles/erenciracioglu-dotcom__erdos-302-limit-exists.tar.gz",
+      "bundle_bytes": 61651,
+      "lean_files": 18,
+      "sha256": "e1e30ad497471906c69346bb55c548f3e1256d4bf125fe8e1c19e891ae2193ef",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:43Z"
+    },
+    "david44hello/paper_turan-1967-hermite-strip": {
+      "full_name": "david44hello/paper_turan-1967-hermite-strip",
+      "head_sha": "7ea00eaad1972ec9d55b43a0e2d4ddc4c625e514",
+      "bundle": "bundles/david44hello__paper_turan-1967-hermite-strip.tar.gz",
+      "bundle_bytes": 404258,
+      "lean_files": 358,
+      "sha256": "fbbea7dd10b12c1d98cc0ce93cd85b79482cd74815726c7da20f748b419d90d4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:43Z"
+    },
+    "david44hello/paper_smale-1981-mean-value-rate": {
+      "full_name": "david44hello/paper_smale-1981-mean-value-rate",
+      "head_sha": "d0069f35cd7175a839caf2168a46272baf71621b",
+      "bundle": "bundles/david44hello__paper_smale-1981-mean-value-rate.tar.gz",
+      "bundle_bytes": 2066991,
+      "lean_files": 370,
+      "sha256": "f88ccfec81f5c1d6c86830f6a25ece014e3741bbf7213eab3cfb93acb213eb4e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:43Z"
+    },
+    "innov8ion/hypergraph-ramsey-bounds": {
+      "full_name": "innov8ion/hypergraph-ramsey-bounds",
+      "head_sha": "087183b2a269d556f23b054170ec758f30dd6b37",
+      "bundle": "bundles/innov8ion__hypergraph-ramsey-bounds.tar.gz",
+      "bundle_bytes": 156531,
+      "lean_files": 23,
+      "sha256": "45f4f95a1ca24c36d23b62d61bdc4c17cbbe9a894cf4abc5c931f15c7ac09243",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:43Z"
+    },
+    "jiaqi32768/cycle-granularity": {
+      "full_name": "jiaqi32768/cycle-granularity",
+      "head_sha": "5e7b3f130f07ce22d2a70e83fb529cb95a430c75",
+      "bundle": "bundles/jiaqi32768__cycle-granularity.tar.gz",
+      "bundle_bytes": 40021,
+      "lean_files": 22,
+      "sha256": "07811f3aff4e31f2df5060ce9264cf7653589c49e1da16870037a5303fbcad53",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:43Z"
+    },
+    "jjtripodo-lgtm/erdos-708-h6": {
+      "full_name": "jjtripodo-lgtm/erdos-708-h6",
+      "head_sha": "9e3dd31fc4538797e2205c4a601d3452383a35e0",
+      "bundle": "bundles/jjtripodo-lgtm__erdos-708-h6.tar.gz",
+      "bundle_bytes": 255090,
+      "lean_files": 130,
+      "sha256": "aa0fec8bc58fd0276caad8a454bbbc14022b7afda9e37efbfd8cdf789d325dec",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:43Z"
+    },
+    "joelcanary/life-like-still-lifes-lean": {
+      "full_name": "joelcanary/life-like-still-lifes-lean",
+      "head_sha": "eeadfc5e59f252df360f9cad609d2a680959452c",
+      "bundle": "bundles/joelcanary__life-like-still-lifes-lean.tar.gz",
+      "bundle_bytes": 16060,
+      "lean_files": 6,
+      "sha256": "f024983314d6e66939d69ac504edea0ee71b6e033cff1f78af78a354cd49db32",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:44Z"
+    },
+    "jtraverso/hilton-hind-total-colouring": {
+      "full_name": "jtraverso/hilton-hind-total-colouring",
+      "head_sha": "153c4865f534bff22ad748a789f3b7d9db657648",
+      "bundle": "bundles/jtraverso__hilton-hind-total-colouring.tar.gz",
+      "bundle_bytes": 46196,
+      "lean_files": 20,
+      "sha256": "532e4fdfceed54d5761754522e0d26e47ddc90da7d7819f1fed099875451f3c2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:44Z"
+    },
+    "jtraverso/keevash-designs-ii-oct-lattice-counterexample": {
+      "full_name": "jtraverso/keevash-designs-ii-oct-lattice-counterexample",
+      "head_sha": "8e766a19c1bb9a79a2d42d31058e9b6ec72b56ed",
+      "bundle": "bundles/jtraverso__keevash-designs-ii-oct-lattice-counterexample.tar.gz",
+      "bundle_bytes": 19655,
+      "lean_files": 5,
+      "sha256": "aa0595e6fbd89689832a2eb408a70debac54f18ddae4067c667bdb6d40f65efa",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:44Z"
+    },
+    "lukasliehr/Informational-Completeness": {
+      "full_name": "lukasliehr/Informational-Completeness",
+      "head_sha": "7b7304a59932e7ff3f8dc1998934e7c0e883b24e",
+      "bundle": "bundles/lukasliehr__Informational-Completeness.tar.gz",
+      "bundle_bytes": 244387,
+      "lean_files": 88,
+      "sha256": "9210b11360dd5ffd3fd30aa2eba7385be9646008a6ba6399e31869ed9e919504",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:44Z"
+    },
+    "macgregor-sudo/cartan-cubic-planes": {
+      "full_name": "macgregor-sudo/cartan-cubic-planes",
+      "head_sha": "57e1cbb71dc89b7a9d47c0560f742620fe6dc895",
+      "bundle": "bundles/macgregor-sudo__cartan-cubic-planes.tar.gz",
+      "bundle_bytes": 1082456,
+      "lean_files": 667,
+      "sha256": "a33a839806fbb5c2eba37bb5ccc75635dd7d291c90f03850abe72bf44ad4ea49",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:45Z"
+    },
+    "mathdiscoveries/alon-korner-triangle-free-code-capacity": {
+      "full_name": "mathdiscoveries/alon-korner-triangle-free-code-capacity",
+      "head_sha": "1c31723440431a83768667d8fd5733c613ed0fae",
+      "bundle": "bundles/mathdiscoveries__alon-korner-triangle-free-code-capacity.tar.gz",
+      "bundle_bytes": 161444,
+      "lean_files": 18,
+      "sha256": "cd6c877a06f81b5c69d0433691f588ca4588d5ac6e96bc8ebb11c3b4eb93faf4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:45Z"
+    },
+    "mathdiscoveries/pattern-poset-not-sperner": {
+      "full_name": "mathdiscoveries/pattern-poset-not-sperner",
+      "head_sha": "fe227498fd44f9074e7dacf62a1c8d06e1dc951f",
+      "bundle": "bundles/mathdiscoveries__pattern-poset-not-sperner.tar.gz",
+      "bundle_bytes": 46459,
+      "lean_files": 9,
+      "sha256": "cc777d8fa3f7971575779d65699e6594afae3b90615d38eaaca7028af774675e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:46Z"
+    },
+    "mathdiscoveries/unimodular-traffic-budgets-for-exact-repair": {
+      "full_name": "mathdiscoveries/unimodular-traffic-budgets-for-exact-repair",
+      "head_sha": "88dfec2e66d4941b821b479c33ecbec921f23c15",
+      "bundle": "bundles/mathdiscoveries__unimodular-traffic-budgets-for-exact-repair.tar.gz",
+      "bundle_bytes": 52202,
+      "lean_files": 14,
+      "sha256": "821654928e95ef372cc41c1bbaf0db369f76285a5646ea0ff26954406a1e1903",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:46Z"
     }
   }
 }
