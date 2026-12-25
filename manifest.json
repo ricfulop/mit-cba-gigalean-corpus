@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-25T06:42:43Z",
+  "updated_at_utc": "2026-12-25T06:42:47Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -15125,13 +15125,13 @@
     },
     "T-Brick/c0deine": {
       "full_name": "T-Brick/c0deine",
-      "head_sha": "3fa42cdc6249377a1165e76a673904a7c8735e8c",
+      "head_sha": "3a129806ab51012cf0bb9311151261adf9dfa3c9",
       "bundle": "bundles/T-Brick__c0deine.tar.gz",
-      "bundle_bytes": 139641,
-      "lean_files": 80,
-      "sha256": "535cadbc2cfd934339b6ab2114294bb6c58ce464e5ef81fc3fafaf134b3dd7a0",
+      "bundle_bytes": 141554,
+      "lean_files": 82,
+      "sha256": "9e411313308ac567a2163bdce37c0dee30753b259339fc0680fd0532bc630758",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:06Z"
+      "updated_at_utc": "2026-12-25T06:41:28Z"
     },
     "VanGogh7777/c202-lean": {
       "full_name": "VanGogh7777/c202-lean",
@@ -33505,13 +33505,13 @@
     },
     "igor-kortchemski/biconditioned-trees-maps": {
       "full_name": "igor-kortchemski/biconditioned-trees-maps",
-      "head_sha": "d13391149c222396d88896424fe570b2d354f503",
+      "head_sha": "d8f75aa05a2e591aa2494d38d83694fa076c0f0d",
       "bundle": "bundles/igor-kortchemski__biconditioned-trees-maps.tar.gz",
-      "bundle_bytes": 714077,
-      "lean_files": 195,
-      "sha256": "e18d0d7215699f31c6983f2763a75172bbe404487baf04d59a96b0e90b651698",
+      "bundle_bytes": 767511,
+      "lean_files": 207,
+      "sha256": "db51632b1e5df73270a921008fbdef2f3dab1e22c37861d158f70c558235c45a",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T18:34:42Z"
+      "updated_at_utc": "2026-12-25T06:41:29Z"
     },
     "kim-em/supertransitivity-index-bound": {
       "full_name": "kim-em/supertransitivity-index-bound",
@@ -36892,6 +36892,136 @@
       "sha256": "89763137c7c2d3d55d0dcda854df439634aeb4e2d20ce515c1344ccb19cd36bd",
       "status": "updated",
       "updated_at_utc": "2026-12-25T06:41:27Z"
+    },
+    "stksk310/NS-P14-Palomar": {
+      "full_name": "stksk310/NS-P14-Palomar",
+      "head_sha": "3c846d63549c0b6c968f4fe3f1c19c87d164a5d3",
+      "bundle": "bundles/stksk310__NS-P14-Palomar.tar.gz",
+      "bundle_bytes": 631725,
+      "lean_files": 674,
+      "sha256": "5cf51cdc36788e08d01d384e922c7b79430b40b434a8d6e5592d84293959c7eb",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:27Z"
+    },
+    "sorukumar/ec-pairings-miller-lean": {
+      "full_name": "sorukumar/ec-pairings-miller-lean",
+      "head_sha": "0d28a18ef279da0bd8aa124425db3c8e52b45eda",
+      "bundle": "bundles/sorukumar__ec-pairings-miller-lean.tar.gz",
+      "bundle_bytes": 640771,
+      "lean_files": 34,
+      "sha256": "787ba4fae9d572eabe9cc789c0e50445e6bc0b9a56cd3f522e5978e44bfba648",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:27Z"
+    },
+    "DavidAvezzano/erdos-98-lean": {
+      "full_name": "DavidAvezzano/erdos-98-lean",
+      "head_sha": "f407e59e5f60057d67b2a003d2c538127d8e75aa",
+      "bundle": "bundles/DavidAvezzano__erdos-98-lean.tar.gz",
+      "bundle_bytes": 698182,
+      "lean_files": 609,
+      "sha256": "68ebfb425bf06e5fb0bdd77a1e536fd131eca6a092289e32c489aaa6e0181398",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:27Z"
+    },
+    "mathdiscoveries/chow-robbins-coin-game": {
+      "full_name": "mathdiscoveries/chow-robbins-coin-game",
+      "head_sha": "b5cf2a6d4c549a804f6e51abe6d392117aeff57f",
+      "bundle": "bundles/mathdiscoveries__chow-robbins-coin-game.tar.gz",
+      "bundle_bytes": 253017,
+      "lean_files": 19,
+      "sha256": "5ebddffc1b5abe39af55da84f29d403db1ea55a3e12f2e1af680380c19e56920",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:28Z"
+    },
+    "ad-he-nx/fifo-feedback-lean": {
+      "full_name": "ad-he-nx/fifo-feedback-lean",
+      "head_sha": "a8725d7eda8dbc48383f2274732706a87e3ccbb1",
+      "bundle": "bundles/ad-he-nx__fifo-feedback-lean.tar.gz",
+      "bundle_bytes": 304730,
+      "lean_files": 128,
+      "sha256": "2111a29021bccab4a8bc391a556a1108e809852c558fb746a13791bf0b090995",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:28Z"
+    },
+    "yxchen-leo/record-lattice-triangles": {
+      "full_name": "yxchen-leo/record-lattice-triangles",
+      "head_sha": "eb32235f2c5a20902144b18bc46c94df85a2ec28",
+      "bundle": "bundles/yxchen-leo__record-lattice-triangles.tar.gz",
+      "bundle_bytes": 183258,
+      "lean_files": 129,
+      "sha256": "206c699204dc2e9a1c064945a5d9c6ccd8a69da5cb71b0fbd8492e4eedf60181",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:28Z"
+    },
+    "Nicholas-Amirsoleimani/vertex-guards-polygons-holes": {
+      "full_name": "Nicholas-Amirsoleimani/vertex-guards-polygons-holes",
+      "head_sha": "f9619577534250efdbdac4a1595fa37d89769589",
+      "bundle": "bundles/Nicholas-Amirsoleimani__vertex-guards-polygons-holes.tar.gz",
+      "bundle_bytes": 444165,
+      "lean_files": 120,
+      "sha256": "4c11cd80c85c0bd729ee254817ad94d569236c284fc823b89bc9798259b7dcc1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:28Z"
+    },
+    "yingchen066/lhd-extremal-graphs-lean": {
+      "full_name": "yingchen066/lhd-extremal-graphs-lean",
+      "head_sha": "c5d87a43eda6eb11c58d9d5e4d247fdc3149e5eb",
+      "bundle": "bundles/yingchen066__lhd-extremal-graphs-lean.tar.gz",
+      "bundle_bytes": 106575,
+      "lean_files": 14,
+      "sha256": "7c1b174a22c346279ba8f12ac96cb209bd7b86736a70f86af09efb4fe9ac317a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:29Z"
+    },
+    "sneed-and-feed/lean-theorems-1": {
+      "full_name": "sneed-and-feed/lean-theorems-1",
+      "head_sha": "774fb492a47b8c7962bed282564d6bd612ba8ac4",
+      "bundle": "bundles/sneed-and-feed__lean-theorems-1.tar.gz",
+      "bundle_bytes": 296901,
+      "lean_files": 159,
+      "sha256": "7f6b55121a45fcacf325cfa9ee20c7f8ad593066857413007f60234de44759ae",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:29Z"
+    },
+    "ad-he-nx/ordinal-sums-lean": {
+      "full_name": "ad-he-nx/ordinal-sums-lean",
+      "head_sha": "b9f84616e3d33ca0fa651b05892737cfa4ba0e05",
+      "bundle": "bundles/ad-he-nx__ordinal-sums-lean.tar.gz",
+      "bundle_bytes": 385188,
+      "lean_files": 163,
+      "sha256": "06a6e1a49c1584636f201efcf4240c61ab81632f332c3060dad8d6598fd58263",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:29Z"
+    },
+    "mathdiscoveries/cerny-synchronizing-automata": {
+      "full_name": "mathdiscoveries/cerny-synchronizing-automata",
+      "head_sha": "08145ff6469410abec407f5f71296e5f0a41a865",
+      "bundle": "bundles/mathdiscoveries__cerny-synchronizing-automata.tar.gz",
+      "bundle_bytes": 184116,
+      "lean_files": 30,
+      "sha256": "8f7cdc098a84ccae081114bda293a0edd45cc57e0090ca05340107a54456d2cb",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:29Z"
+    },
+    "kpcpark/preorder-filter-polytopes": {
+      "full_name": "kpcpark/preorder-filter-polytopes",
+      "head_sha": "bf34b43871c8faf812dec363a7c2eb3292bdca39",
+      "bundle": "bundles/kpcpark__preorder-filter-polytopes.tar.gz",
+      "bundle_bytes": 200379,
+      "lean_files": 16,
+      "sha256": "f801002dfced50d86fde1fcbce381c1db33364a50ff2ba257252e74fa9e51458",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:29Z"
+    },
+    "caiusfolkerts/cubical_lower_bound": {
+      "full_name": "caiusfolkerts/cubical_lower_bound",
+      "head_sha": "00f242997c28dc5e0cc783ccff1d9ecad0c6aabb",
+      "bundle": "bundles/caiusfolkerts__cubical_lower_bound.tar.gz",
+      "bundle_bytes": 789253,
+      "lean_files": 371,
+      "sha256": "869fac4a2e41a40882a68c80abeff2dac0c6030bfbfbafdaba42f5625e683e9f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:29Z"
     }
   }
 }
