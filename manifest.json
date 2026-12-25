@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-25T18:35:00Z",
+  "updated_at_utc": "2026-12-25T18:35:08Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -39562,6 +39562,156 @@
       "sha256": "03cae1a151ad7e579768fa3a5ffc8ecff8e7797d7eafd95214376b03b591b240",
       "status": "updated",
       "updated_at_utc": "2026-12-25T18:34:53Z"
+    },
+    "yooeonwoo/erdos-148-upper-bound-lean": {
+      "full_name": "yooeonwoo/erdos-148-upper-bound-lean",
+      "head_sha": "0d01b3246482c4492b6bc99608cfdaac3e7366cb",
+      "bundle": "bundles/yooeonwoo__erdos-148-upper-bound-lean.tar.gz",
+      "bundle_bytes": 32555,
+      "lean_files": 5,
+      "sha256": "a68af583fd518e90865e5ed1f36321f0f3d44d645e3050a27b2b3f264eb9b7aa",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:53Z"
+    },
+    "yooeonwoo/erdos-148-lower-bound-lean": {
+      "full_name": "yooeonwoo/erdos-148-lower-bound-lean",
+      "head_sha": "37f6dda171aa9307bb5ea8988eae2ca9df1da6e4",
+      "bundle": "bundles/yooeonwoo__erdos-148-lower-bound-lean.tar.gz",
+      "bundle_bytes": 25163,
+      "lean_files": 5,
+      "sha256": "198fd3abdd18256e37e70431f728a2af39ed1a28c0f54761e96eb445b63da341",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:53Z"
+    },
+    "yooeonwoo/erdos-503-blokhuis-lean": {
+      "full_name": "yooeonwoo/erdos-503-blokhuis-lean",
+      "head_sha": "95f56cf01997694cebd1ed2f67d15f4c4190928f",
+      "bundle": "bundles/yooeonwoo__erdos-503-blokhuis-lean.tar.gz",
+      "bundle_bytes": 16124,
+      "lean_files": 5,
+      "sha256": "9edb9a72dd130c6cf102b3c6d4cfb5f075ad82e09c54dbba797b3b8a83f20750",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:54Z"
+    },
+    "sxlxc/dch": {
+      "full_name": "sxlxc/dch",
+      "head_sha": "5d76302261dd6f31db6a94add45b697c32ca15a0",
+      "bundle": "bundles/sxlxc__dch.tar.gz",
+      "bundle_bytes": 15648353,
+      "lean_files": 12202,
+      "sha256": "68b75a26d8d956fd7596236f49ba77aa379326f595a90cce90f153f8a47a57f3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:54Z"
+    },
+    "yooeonwoo/erdos-503-r2-lean": {
+      "full_name": "yooeonwoo/erdos-503-r2-lean",
+      "head_sha": "7b44ee2b6626a24ed597033ddc87c528718f1a55",
+      "bundle": "bundles/yooeonwoo__erdos-503-r2-lean.tar.gz",
+      "bundle_bytes": 17974,
+      "lean_files": 5,
+      "sha256": "34e8a39dad789b53aee46b803f0181ba7261de2dd083a582418a7aa3d1c32f8b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:54Z"
+    },
+    "yooeonwoo/erdos-503-r3-lean": {
+      "full_name": "yooeonwoo/erdos-503-r3-lean",
+      "head_sha": "ce2d79f4d4320d679d6198a115e4347d50d20b21",
+      "bundle": "bundles/yooeonwoo__erdos-503-r3-lean.tar.gz",
+      "bundle_bytes": 40261,
+      "lean_files": 5,
+      "sha256": "815ec03f93f60a31d07a11ecec77431c468201514ddeb13bcf58928cdd4a775d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:54Z"
+    },
+    "yooeonwoo/erdos-628-k5-lean": {
+      "full_name": "yooeonwoo/erdos-628-k5-lean",
+      "head_sha": "fef7a1b8181c24bca7595c9f695b6a8e6fc361a2",
+      "bundle": "bundles/yooeonwoo__erdos-628-k5-lean.tar.gz",
+      "bundle_bytes": 12315,
+      "lean_files": 4,
+      "sha256": "9d7713b6b919f500978403dd5f17bb9f066a5f043773a9c23ba39eabe4836393",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:54Z"
+    },
+    "yooeonwoo/erdos-628-alpha2-lean": {
+      "full_name": "yooeonwoo/erdos-628-alpha2-lean",
+      "head_sha": "5aad21d21100c320d0129796a4d7def401444565",
+      "bundle": "bundles/yooeonwoo__erdos-628-alpha2-lean.tar.gz",
+      "bundle_bytes": 17073,
+      "lean_files": 4,
+      "sha256": "53f56c23ea54efed78754a307cf1592c950e5c09e5f2050e96365d20a8ca50ac",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:54Z"
+    },
+    "yooeonwoo/erdos-box-3d-lean": {
+      "full_name": "yooeonwoo/erdos-box-3d-lean",
+      "head_sha": "b873aa1b9e9481fab8d17c8ee5397a80f11df35d",
+      "bundle": "bundles/yooeonwoo__erdos-box-3d-lean.tar.gz",
+      "bundle_bytes": 26423,
+      "lean_files": 8,
+      "sha256": "7f90aa01d74cd6ee9d9d4694fa6ca7c966cd41bdd2720c41310c59e10b3c3d71",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:54Z"
+    },
+    "yooeonwoo/erdos-box-4d-lean": {
+      "full_name": "yooeonwoo/erdos-box-4d-lean",
+      "head_sha": "9703fd57e6e798564f61f11b3f7b79ba045c8fc0",
+      "bundle": "bundles/yooeonwoo__erdos-box-4d-lean.tar.gz",
+      "bundle_bytes": 17714,
+      "lean_files": 12,
+      "sha256": "5929616ef8d0a17467544a80296644f8cf767ef8102c30628fa63658346e7b65",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:54Z"
+    },
+    "yooeonwoo/erdos-similarity-yip-lean": {
+      "full_name": "yooeonwoo/erdos-similarity-yip-lean",
+      "head_sha": "ca94f948ff0c9e459373d661a0165861870eff0c",
+      "bundle": "bundles/yooeonwoo__erdos-similarity-yip-lean.tar.gz",
+      "bundle_bytes": 20401,
+      "lean_files": 10,
+      "sha256": "1a2221f4722263153438c9a3ba1b39bc80f67bef480d21a1a6757e32cb9fb58e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:54Z"
+    },
+    "yooeonwoo/erdos-sos-digraphs-lean": {
+      "full_name": "yooeonwoo/erdos-sos-digraphs-lean",
+      "head_sha": "3ac35b54b5579b621729c990f4a84b99d835667a",
+      "bundle": "bundles/yooeonwoo__erdos-sos-digraphs-lean.tar.gz",
+      "bundle_bytes": 24729,
+      "lean_files": 17,
+      "sha256": "b96e767d75f29ae9bb0c9377f98e09614c04dcff7ded5314cc941f796f99b90f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:54Z"
+    },
+    "yooeonwoo/gao-gu-catalan-lean": {
+      "full_name": "yooeonwoo/gao-gu-catalan-lean",
+      "head_sha": "29fe81befe75a9c0beaefddd06c0cafbe2579b6c",
+      "bundle": "bundles/yooeonwoo__gao-gu-catalan-lean.tar.gz",
+      "bundle_bytes": 25333,
+      "lean_files": 8,
+      "sha256": "4e5667fb1e498e4d143ca4cefafa3f162d8c71806f505b419ce6c512c1f7dfd7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:54Z"
+    },
+    "yooeonwoo/evens-venkov-lean": {
+      "full_name": "yooeonwoo/evens-venkov-lean",
+      "head_sha": "66e90da94a6b07c72b3741b8aa45448816694ddb",
+      "bundle": "bundles/yooeonwoo__evens-venkov-lean.tar.gz",
+      "bundle_bytes": 78845,
+      "lean_files": 5,
+      "sha256": "c9b0660bbcf0a79c733f0ffa6f1427dd2fb3539a6f5496aeb1c7302f847a86bb",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:54Z"
+    },
+    "yooeonwoo/gmr-nonabelian-lean": {
+      "full_name": "yooeonwoo/gmr-nonabelian-lean",
+      "head_sha": "d90829bdc22b1ac49fbd84a3c03ee19099dfe2d7",
+      "bundle": "bundles/yooeonwoo__gmr-nonabelian-lean.tar.gz",
+      "bundle_bytes": 28187,
+      "lean_files": 17,
+      "sha256": "3bd3660b73aff50b9509de247a8c5b7ce3d6b705ae7b9d10ebd76085283998a6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:55Z"
     }
   }
 }
