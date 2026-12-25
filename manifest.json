@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-25T18:35:41Z",
+  "updated_at_utc": "2026-12-25T18:35:46Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -32305,13 +32305,13 @@
     },
     "joangorting/ainders-lego-fourfold-lean4": {
       "full_name": "joangorting/ainders-lego-fourfold-lean4",
-      "head_sha": "81565e27778ad0f4acbd71aae881aefd47aa5fdb",
+      "head_sha": "345721beaff556ce025599b14e721b241dc7a9ff",
       "bundle": "bundles/joangorting__ainders-lego-fourfold-lean4.tar.gz",
-      "bundle_bytes": 27586,
+      "bundle_bytes": 27782,
       "lean_files": 6,
-      "sha256": "2e2cc2aa77f5fd16f9503a4e6294da472b97c6c7e0fbe8671484df55a9c180c3",
+      "sha256": "f945a9cf4bd240bbc0cc2c6ee7f482a541ddce840e0fc4b70d2f2882fdbb2cf6",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T18:34:29Z"
+      "updated_at_utc": "2026-12-25T18:35:02Z"
     },
     "zblore/fc-jacobian-poisson": {
       "full_name": "zblore/fc-jacobian-poisson",
@@ -34655,13 +34655,13 @@
     },
     "jjtripodo-lgtm/planar-uniform-distance-lean": {
       "full_name": "jjtripodo-lgtm/planar-uniform-distance-lean",
-      "head_sha": "2724d59f926b2200dcb3c9797db13912c6c6ac1b",
+      "head_sha": "ab0f358301da9f2f507c111fabdd48c44c1502e7",
       "bundle": "bundles/jjtripodo-lgtm__planar-uniform-distance-lean.tar.gz",
-      "bundle_bytes": 26958,
+      "bundle_bytes": 27210,
       "lean_files": 2,
-      "sha256": "1ab529b717cd9f7abc0be12dbc889f59865d1a9742a9d73f78e01b115de4447e",
+      "sha256": "ce4f5454ba30bb05fd8340ebeb7375e0e7a028c5cc4153ed07daaa0234ced7d2",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:05Z"
+      "updated_at_utc": "2026-12-25T18:35:03Z"
     },
     "truth-mines/shortest-shadow-paths-on-cubes": {
       "full_name": "truth-mines/shortest-shadow-paths-on-cubes",
@@ -40312,6 +40312,136 @@
       "sha256": "8bb1991fa746b5e589ac37b9aa7fa8f3cf271646d2f5cac34aaa64454942bbaf",
       "status": "updated",
       "updated_at_utc": "2026-12-25T18:35:02Z"
+    },
+    "liuhua3251/erdos-1125-kemperman-monotonicity": {
+      "full_name": "liuhua3251/erdos-1125-kemperman-monotonicity",
+      "head_sha": "c31f92965220ca3a90c16edd4e05cce988295391",
+      "bundle": "bundles/liuhua3251__erdos-1125-kemperman-monotonicity.tar.gz",
+      "bundle_bytes": 24119,
+      "lean_files": 7,
+      "sha256": "f7159dfc50962a765a4d49e774b3b59aafcf0381dc4d96cb597795192324b997",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:02Z"
+    },
+    "nyapicom/erdos59-efr": {
+      "full_name": "nyapicom/erdos59-efr",
+      "head_sha": "54ba523f000e0cced6fa7f71860a6d274aa2ef64",
+      "bundle": "bundles/nyapicom__erdos59-efr.tar.gz",
+      "bundle_bytes": 22159,
+      "lean_files": 5,
+      "sha256": "9fbc667168351445f2d6d8dff7a509c7b124bad0f163daf186243794351b840a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:02Z"
+    },
+    "liuhua3251/erdos-531-folkman-lower-bound": {
+      "full_name": "liuhua3251/erdos-531-folkman-lower-bound",
+      "head_sha": "70ba8fe96adfd664f13d0ea7d7313c74162da86f",
+      "bundle": "bundles/liuhua3251__erdos-531-folkman-lower-bound.tar.gz",
+      "bundle_bytes": 23434,
+      "lean_files": 9,
+      "sha256": "9f6ce286b8e7297c2c56cb910a39ca2ddaee95031fc335b6b8f81bbaf808f9c9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:02Z"
+    },
+    "nyapicom/erdos61-erdos-hajnal": {
+      "full_name": "nyapicom/erdos61-erdos-hajnal",
+      "head_sha": "e6b277597c2a9cc115f1e97508b0c58eebe11220",
+      "bundle": "bundles/nyapicom__erdos61-erdos-hajnal.tar.gz",
+      "bundle_bytes": 22032,
+      "lean_files": 5,
+      "sha256": "f5fcf07ffb24824462464134416db02d2334adfed8cccfee5c386e7fb8f51256",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:02Z"
+    },
+    "Marisha-Sahay/tau-maximal-graphs-lean": {
+      "full_name": "Marisha-Sahay/tau-maximal-graphs-lean",
+      "head_sha": "0824eaee41477329a1be5cb06f8b43efadf8f430",
+      "bundle": "bundles/Marisha-Sahay__tau-maximal-graphs-lean.tar.gz",
+      "bundle_bytes": 34070,
+      "lean_files": 5,
+      "sha256": "d2088ea45c17eaf288d70d6f87c23c03f3ff8df3fa6dc4dae7427f27c23cbed8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:02Z"
+    },
+    "saadhij/rule115-conjecture-proof": {
+      "full_name": "saadhij/rule115-conjecture-proof",
+      "head_sha": "df1684e330fa625e9b91f75011ff9c7aed4529f1",
+      "bundle": "bundles/saadhij__rule115-conjecture-proof.tar.gz",
+      "bundle_bytes": 14764,
+      "lean_files": 9,
+      "sha256": "9662f2aed47f00f0e4b3822d558f7d35c653e4cbd2c1fbcbffe3ac805e5bbdd7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:02Z"
+    },
+    "jtraverso/johansson-molloy-list-colouring": {
+      "full_name": "jtraverso/johansson-molloy-list-colouring",
+      "head_sha": "493322d1003bc30854e23e846bff7eeb7ddc05ac",
+      "bundle": "bundles/jtraverso__johansson-molloy-list-colouring.tar.gz",
+      "bundle_bytes": 31530,
+      "lean_files": 10,
+      "sha256": "c8d97566b8b1803f038b82bb5484e718504ca741db5d5fd1b33295207b7c605c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:03Z"
+    },
+    "yooeonwoo/erdos-504-sendov-lean": {
+      "full_name": "yooeonwoo/erdos-504-sendov-lean",
+      "head_sha": "6337ae271a3150a90953e281a066e7e88f03abed",
+      "bundle": "bundles/yooeonwoo__erdos-504-sendov-lean.tar.gz",
+      "bundle_bytes": 28026,
+      "lean_files": 18,
+      "sha256": "7dea603681efb05379db89aee589de545ab7b0722ca472628ea2562d6f608183",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:03Z"
+    },
+    "mikesellitto/fence-rowmotion-homometry": {
+      "full_name": "mikesellitto/fence-rowmotion-homometry",
+      "head_sha": "60040fd6678088826a2449fdc886c4e1de06946d",
+      "bundle": "bundles/mikesellitto__fence-rowmotion-homometry.tar.gz",
+      "bundle_bytes": 16747,
+      "lean_files": 8,
+      "sha256": "1c016b7f8676452f1b346db245123b53060215a035fba3d6b34fbe8e219e9a88",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:03Z"
+    },
+    "yooeonwoo/arxiv-2604-08040-cyclic-subgroups-lean": {
+      "full_name": "yooeonwoo/arxiv-2604-08040-cyclic-subgroups-lean",
+      "head_sha": "26dc706c7ff434f6e935b6b940855f09985fc12e",
+      "bundle": "bundles/yooeonwoo__arxiv-2604-08040-cyclic-subgroups-lean.tar.gz",
+      "bundle_bytes": 38805,
+      "lean_files": 4,
+      "sha256": "1f66462e9e0825406ae31c51e4d842fc7ed629ac714acf71b1d6f7d5fccdf3d4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:03Z"
+    },
+    "YK-math/odd-union-antichains": {
+      "full_name": "YK-math/odd-union-antichains",
+      "head_sha": "3ba1c0fbaf11ac2680028417517f4a68509a70f2",
+      "bundle": "bundles/YK-math__odd-union-antichains.tar.gz",
+      "bundle_bytes": 34394,
+      "lean_files": 4,
+      "sha256": "91662c65294fb5da6c999a33342932c15a19131fca4ddd4af76dece573cfb2ac",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:03Z"
+    },
+    "yooeonwoo/txgraffiti-conjectures-lean": {
+      "full_name": "yooeonwoo/txgraffiti-conjectures-lean",
+      "head_sha": "001ec4694b8c0c701eff5557f0f723647d51d136",
+      "bundle": "bundles/yooeonwoo__txgraffiti-conjectures-lean.tar.gz",
+      "bundle_bytes": 28957,
+      "lean_files": 11,
+      "sha256": "4138bd2115a9fb891cdd9dbd6de054c48edf1bac16573fabea781c174518eff0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:04Z"
+    },
+    "tejasvi/snake-sofa-bound-lean": {
+      "full_name": "tejasvi/snake-sofa-bound-lean",
+      "head_sha": "2cf5f4aea4ef6f37a9b91d675499600269cde51e",
+      "bundle": "bundles/tejasvi__snake-sofa-bound-lean.tar.gz",
+      "bundle_bytes": 39335,
+      "lean_files": 16,
+      "sha256": "707c2ca853dabe00015803a8722a377645b0b01861b8598eb4ba8d92d6067c86",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:04Z"
     }
   }
 }
