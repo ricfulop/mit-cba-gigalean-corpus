@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-25T06:43:07Z",
+  "updated_at_utc": "2026-12-25T06:43:13Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -19235,13 +19235,13 @@
     },
     "scilean/NumLeanOpenCL": {
       "full_name": "scilean/NumLeanOpenCL",
-      "head_sha": "83f9ed2a9d12cf5705bd8f4b66a4ddf6638e762e",
+      "head_sha": "c8ada285c848bcc6c362d565a3b8af3b418c0f3f",
       "bundle": "bundles/scilean__NumLeanOpenCL.tar.gz",
-      "bundle_bytes": 466895,
-      "lean_files": 160,
-      "sha256": "12c9d3cd74bb00d2b41b7bad1610988f84ee49dc14e0e0b0642ed5bb0b52c237",
+      "bundle_bytes": 468707,
+      "lean_files": 161,
+      "sha256": "54a306b38c7c1198c20df8149e1d5e53f103b2e78d605c564e0d3e69638c48b0",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T06:41:51Z"
+      "updated_at_utc": "2026-12-25T06:41:36Z"
     },
     "scilean/NumLeanAD": {
       "full_name": "scilean/NumLeanAD",
@@ -37372,6 +37372,146 @@
       "sha256": "d370dc9ec8400afe91f5bc4a5770bbde1b49d76051dc418c8c2398a4d55d858c",
       "status": "updated",
       "updated_at_utc": "2026-12-25T06:41:35Z"
+    },
+    "david44hello/paper_thermoelectric-materials-exact-efficiency-limit": {
+      "full_name": "david44hello/paper_thermoelectric-materials-exact-efficiency-limit",
+      "head_sha": "00e1a351aa3023bc8d17a277dde03f2798cb6ef5",
+      "bundle": "bundles/david44hello__paper_thermoelectric-materials-exact-efficiency-limit.tar.gz",
+      "bundle_bytes": 364003,
+      "lean_files": 92,
+      "sha256": "739a1c6b49ad312dab9cecd54b3e79f83e0169e3dcb31af944273d1e4cb6d3ef",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:35Z"
+    },
+    "jtraverso/norin-sun-robust": {
+      "full_name": "jtraverso/norin-sun-robust",
+      "head_sha": "c9047596bb0e3ec48b3c2dd20d8291cccafe6837",
+      "bundle": "bundles/jtraverso__norin-sun-robust.tar.gz",
+      "bundle_bytes": 74876,
+      "lean_files": 43,
+      "sha256": "5dad2ac48d8e1cd7541bdd6b6dcc9c5321e45bceb56f90cb4a6ea42cc7ba6abb",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:35Z"
+    },
+    "nananito-ux/viramelis-iv-lean": {
+      "full_name": "nananito-ux/viramelis-iv-lean",
+      "head_sha": "e002e8c8a32a004d78553fbd5d47d30ff8ff3bad",
+      "bundle": "bundles/nananito-ux__viramelis-iv-lean.tar.gz",
+      "bundle_bytes": 512375,
+      "lean_files": 488,
+      "sha256": "b3206fb32144a175dc12a81273cbdb3ba54432d3feef29ff90b4be3283fc833e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:35Z"
+    },
+    "mathdiscoveries/microtransitive-banach-spaces-are-hilbert": {
+      "full_name": "mathdiscoveries/microtransitive-banach-spaces-are-hilbert",
+      "head_sha": "53e5ead82ce73f30cd1e8511218133787d07f023",
+      "bundle": "bundles/mathdiscoveries__microtransitive-banach-spaces-are-hilbert.tar.gz",
+      "bundle_bytes": 1266070,
+      "lean_files": 93,
+      "sha256": "f5b27687b951c00a8116775ec59c250b820a957c8ad512260200b6d3b7e09514",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:36Z"
+    },
+    "seabiscs/FatSingularSets": {
+      "full_name": "seabiscs/FatSingularSets",
+      "head_sha": "d23266b32a24c0637413997cc6628daa0fcbeb6c",
+      "bundle": "bundles/seabiscs__FatSingularSets.tar.gz",
+      "bundle_bytes": 633234,
+      "lean_files": 206,
+      "sha256": "fd10e9cb6f95f257f20f17b643ecb5b2bd2ab90a7b4f8d6b13662b019d916176",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:36Z"
+    },
+    "cbe90/planar-monomials-lean": {
+      "full_name": "cbe90/planar-monomials-lean",
+      "head_sha": "28821316dbed4a336fd0a54f0a6d09d402cf7799",
+      "bundle": "bundles/cbe90__planar-monomials-lean.tar.gz",
+      "bundle_bytes": 618392,
+      "lean_files": 177,
+      "sha256": "6fda023fd9d48ea95ad11ea7f6e6df6217c357531509df207511648bc3950a0b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:36Z"
+    },
+    "david44hello/paper_springer-1951-inverse-coefficients": {
+      "full_name": "david44hello/paper_springer-1951-inverse-coefficients",
+      "head_sha": "d2d7f878872c3c2de9d35d9bf944172e6f1c216b",
+      "bundle": "bundles/david44hello__paper_springer-1951-inverse-coefficients.tar.gz",
+      "bundle_bytes": 367833,
+      "lean_files": 156,
+      "sha256": "5f5ab1af3acbdba2d35c3f0dfe08a376eaa34be95135944aded99e3920359292",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:36Z"
+    },
+    "peterburton1728/bernoulli-iso-1": {
+      "full_name": "peterburton1728/bernoulli-iso-1",
+      "head_sha": "e08075136e46f63e3b0611475ea8fcb63852c6b3",
+      "bundle": "bundles/peterburton1728__bernoulli-iso-1.tar.gz",
+      "bundle_bytes": 2703514,
+      "lean_files": 103,
+      "sha256": "ec80f5f1747df0c5aa0994c8176de7c01c1febbb1addea25a6e25e7f85126845",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:36Z"
+    },
+    "takkyu2/quantum-bkt-lean": {
+      "full_name": "takkyu2/quantum-bkt-lean",
+      "head_sha": "df28ba81f88ecdfb5dec920e24060fa5fd73487a",
+      "bundle": "bundles/takkyu2__quantum-bkt-lean.tar.gz",
+      "bundle_bytes": 1770014,
+      "lean_files": 897,
+      "sha256": "ffc7aa3c2955c2546c91379d6f2c26d77026db5e02bbff4e564c76aebca7b36e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:36Z"
+    },
+    "dglasscockUML/NSF_LEAPS": {
+      "full_name": "dglasscockUML/NSF_LEAPS",
+      "head_sha": "4e04ce87e198f31cbbf6de63c4d43d26ff4d7e44",
+      "bundle": "bundles/dglasscockUML__NSF_LEAPS.tar.gz",
+      "bundle_bytes": 191070,
+      "lean_files": 21,
+      "sha256": "3bde304c90e68b994edbd60be5df0e9137897d94c35cbb00c18a15d802cd79dd",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:37Z"
+    },
+    "david44hello/paper_higman-mclaughlin-1961-xia-equations": {
+      "full_name": "david44hello/paper_higman-mclaughlin-1961-xia-equations",
+      "head_sha": "5fe7662d2a04774f8a5137817513f0f7dd6f434f",
+      "bundle": "bundles/david44hello__paper_higman-mclaughlin-1961-xia-equations.tar.gz",
+      "bundle_bytes": 339069,
+      "lean_files": 52,
+      "sha256": "e60224ae1ead8ef8f6871cd64e86d18bc6772ea51e6ad11bcd3048a5a577b4cc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:37Z"
+    },
+    "linh-math-proofs/bhsw-conjecture-6-1-and-sokal-halfplane-k4-minor-free": {
+      "full_name": "linh-math-proofs/bhsw-conjecture-6-1-and-sokal-halfplane-k4-minor-free",
+      "head_sha": "ca50eda599d85a5e5fb39805069ec69a623c187c",
+      "bundle": "bundles/linh-math-proofs__bhsw-conjecture-6-1-and-sokal-halfplane-k4-minor-free.tar.gz",
+      "bundle_bytes": 51659,
+      "lean_files": 19,
+      "sha256": "146dd2b8cdf43bb49dab569a5d7753e40de2a680bcedeefe3dce7190d3a146b7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:37Z"
+    },
+    "0thernes/quantum-latin-spectrum-frontier": {
+      "full_name": "0thernes/quantum-latin-spectrum-frontier",
+      "head_sha": "c8379972e0e1cda72f60d7c0d57fc2ce2a01609e",
+      "bundle": "bundles/0thernes__quantum-latin-spectrum-frontier.tar.gz",
+      "bundle_bytes": 90957,
+      "lean_files": 15,
+      "sha256": "491ce7f84d00b4158d8d6a8f47011ce9c6ee44edd470800fca6e325351dd4136",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:37Z"
+    },
+    "david44hello/paper_reduced_baum_connes_cat0_groups": {
+      "full_name": "david44hello/paper_reduced_baum_connes_cat0_groups",
+      "head_sha": "0a22ff3855fe323b00654ac0af414c0eea56c8fc",
+      "bundle": "bundles/david44hello__paper_reduced_baum_connes_cat0_groups.tar.gz",
+      "bundle_bytes": 312666,
+      "lean_files": 83,
+      "sha256": "c1e9ac309dd50ede5f584ab0bcc481905878b36ef9f41a0209e818dc71427fee",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:37Z"
     }
   }
 }
