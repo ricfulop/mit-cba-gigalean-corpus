@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-25T06:42:27Z",
+  "updated_at_utc": "2026-12-25T06:42:31Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -8456,13 +8456,13 @@
     },
     "TaifengYi/Bol-loops-are-not-quadratic": {
       "full_name": "TaifengYi/Bol-loops-are-not-quadratic",
-      "head_sha": "3e6866140cbd074cbb6081a96e9272343821b767",
+      "head_sha": "091a600ac744bfaa5689773073cb735c8b4fded4",
       "bundle": "bundles/TaifengYi__Bol-loops-are-not-quadratic.tar.gz",
-      "bundle_bytes": 24338,
+      "bundle_bytes": 24492,
       "lean_files": 10,
-      "sha256": "4ee91db0f2ffe86b55d3bc3c67add2972d295598af0e3a635804f3745f2bc749",
+      "sha256": "f1d866ffeebdc4638c28fef2586f84597c74b434f6d1e66549aa9e712951d0e9",
       "status": "updated",
-      "updated_at_utc": "2026-12-12T12:41:27Z"
+      "updated_at_utc": "2026-12-25T06:41:22Z"
     },
     "franck44/petri-nets-lean4": {
       "full_name": "franck44/petri-nets-lean4",
@@ -16335,13 +16335,13 @@
     },
     "mathdiscoveries/ouroboros-natural-density": {
       "full_name": "mathdiscoveries/ouroboros-natural-density",
-      "head_sha": "3515bdfd73426898f93ab67a0444f0e80517d3ca",
+      "head_sha": "1c5bb41f7459a809a5ad3e1d96ade077c4dab2c8",
       "bundle": "bundles/mathdiscoveries__ouroboros-natural-density.tar.gz",
-      "bundle_bytes": 445458,
+      "bundle_bytes": 445462,
       "lean_files": 42,
-      "sha256": "62fd3421f722baf1ea2757498f6d0e8ec7b0773dd91f334003f5b4c71c0057de",
+      "sha256": "b2fcc29b487cb1a85d2db694bc96906b60a23b672847ddd3b1c15aa0f61ed4cd",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T12:33:50Z"
+      "updated_at_utc": "2026-12-25T06:41:22Z"
     },
     "odewit8/disorderLP": {
       "full_name": "odewit8/disorderLP",
@@ -21375,23 +21375,23 @@
     },
     "0thernes/erdos142-nilpotent-slice-rank-eg": {
       "full_name": "0thernes/erdos142-nilpotent-slice-rank-eg",
-      "head_sha": "2b1c4c875017134589cb08f41730ce76a32ca8bd",
+      "head_sha": "f656d5bf219ec85b993b60470b9015d13a25f0e2",
       "bundle": "bundles/0thernes__erdos142-nilpotent-slice-rank-eg.tar.gz",
-      "bundle_bytes": 86276,
+      "bundle_bytes": 86700,
       "lean_files": 12,
-      "sha256": "3e394d6bca519ee526c22f2a5a36d8386e7c5700a5bfa06d6acc8ff8200343f6",
+      "sha256": "439f2510b5e5c9db28de4ab3423343c00ae41e7546b2d0ed3918c9ddbba19393",
       "status": "updated",
-      "updated_at_utc": "2026-12-21T00:53:02Z"
+      "updated_at_utc": "2026-12-25T06:41:22Z"
     },
     "yxchen-leo/skew-hilbert-norm": {
       "full_name": "yxchen-leo/skew-hilbert-norm",
-      "head_sha": "27e5de0507995a5d33ed21a2eb8bf8aee35db026",
+      "head_sha": "8f4a1e5c0120d9360fa077d85cd40ea6c085dce4",
       "bundle": "bundles/yxchen-leo__skew-hilbert-norm.tar.gz",
-      "bundle_bytes": 65072,
+      "bundle_bytes": 65146,
       "lean_files": 31,
-      "sha256": "619d76b8a619601ad20940aeef70c800691d352f992f6ca88271334f6770a363",
+      "sha256": "42877ea2b37e0eb81db7356c0cc98d0686be6ca1fa107c56212e41ba11b2a248",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T18:34:35Z"
+      "updated_at_utc": "2026-12-25T06:41:22Z"
     },
     "yxchen-leo/dyadic-series": {
       "full_name": "yxchen-leo/dyadic-series",
@@ -36472,6 +36472,116 @@
       "sha256": "d3c2f09d98cd4bf2578230084bad3ae6a5dda31ac01797d5743e3f2517c44666",
       "status": "updated",
       "updated_at_utc": "2026-12-25T06:41:21Z"
+    },
+    "takkyu2/cubic-bose-hubbard-bec-lean": {
+      "full_name": "takkyu2/cubic-bose-hubbard-bec-lean",
+      "head_sha": "7a1e0cbc6633c42036516b65c4211b0ca1f0aad2",
+      "bundle": "bundles/takkyu2__cubic-bose-hubbard-bec-lean.tar.gz",
+      "bundle_bytes": 500158,
+      "lean_files": 25,
+      "sha256": "0a404e470f0180e856f12ccb2b4c7ad67015a2daab727e8040470ed4aba3d918",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:21Z"
+    },
+    "ad-he-nx/pollock-octahedral-lean": {
+      "full_name": "ad-he-nx/pollock-octahedral-lean",
+      "head_sha": "d4a9160aa69c40658ab8a9f279651183e2006ae5",
+      "bundle": "bundles/ad-he-nx__pollock-octahedral-lean.tar.gz",
+      "bundle_bytes": 234330,
+      "lean_files": 29,
+      "sha256": "91aef59959562a545d393a0ce3748d90889e7817086758142468e641fd03441d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:21Z"
+    },
+    "max-otc/crx-erdos-881": {
+      "full_name": "max-otc/crx-erdos-881",
+      "head_sha": "bd6644769b5e3418aa46d217088dfafccaaa08f7",
+      "bundle": "bundles/max-otc__crx-erdos-881.tar.gz",
+      "bundle_bytes": 66967,
+      "lean_files": 24,
+      "sha256": "0789a28a5276b747002613cec726d9a9a80c28f4e9eda2b66abe9d5691bcdaea",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:21Z"
+    },
+    "scduko/Big-Line-or-Big-Clique": {
+      "full_name": "scduko/Big-Line-or-Big-Clique",
+      "head_sha": "e6aebb854c46d8960dbc08d1721d680f36a1e06e",
+      "bundle": "bundles/scduko__Big-Line-or-Big-Clique.tar.gz",
+      "bundle_bytes": 214946,
+      "lean_files": 39,
+      "sha256": "f84a40ec1e54dd253cadbc24a36b678c466e12b4bafb310727f4288b1d31265c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:21Z"
+    },
+    "Vulkin-prog/kloosterman-numerators-lean": {
+      "full_name": "Vulkin-prog/kloosterman-numerators-lean",
+      "head_sha": "10eb0438cc093ea16e70c6c03ead90046f72bcfa",
+      "bundle": "bundles/Vulkin-prog__kloosterman-numerators-lean.tar.gz",
+      "bundle_bytes": 313815,
+      "lean_files": 238,
+      "sha256": "34c247c60ee0678b99824f18cb5eb059d42464f30fa6473f0272610eccaa62bc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:22Z"
+    },
+    "Nicholas-Amirsoleimani/rectangle-covers-orthogonal": {
+      "full_name": "Nicholas-Amirsoleimani/rectangle-covers-orthogonal",
+      "head_sha": "263b12fe82e267f99a1e28e9868bd70886e45d1e",
+      "bundle": "bundles/Nicholas-Amirsoleimani__rectangle-covers-orthogonal.tar.gz",
+      "bundle_bytes": 130104,
+      "lean_files": 48,
+      "sha256": "61df7259c9bd3ffad0c429da861c5f6e50c2dfbf34bee24723dd0114af616fcf",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:22Z"
+    },
+    "formal-audit/lean4-scipy-hausdorff": {
+      "full_name": "formal-audit/lean4-scipy-hausdorff",
+      "head_sha": "6681727da137430e8f14db01414da3b98541a96b",
+      "bundle": "bundles/formal-audit__lean4-scipy-hausdorff.tar.gz",
+      "bundle_bytes": 25320,
+      "lean_files": 14,
+      "sha256": "08bb545a0789056189f273cea61fec0793da1af5956215abbca61718b00ba5a7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:22Z"
+    },
+    "mathdiscoveries/roudneff-conjecture-in-dimension-five": {
+      "full_name": "mathdiscoveries/roudneff-conjecture-in-dimension-five",
+      "head_sha": "2636b72daa34167d0609b6219e4d8582b4f44b31",
+      "bundle": "bundles/mathdiscoveries__roudneff-conjecture-in-dimension-five.tar.gz",
+      "bundle_bytes": 466843,
+      "lean_files": 68,
+      "sha256": "21cae1c3aac7b3bb1adb47479c82b924291eb1654d660fa69418ee964709897d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:22Z"
+    },
+    "VanGogh7777/c183-lean": {
+      "full_name": "VanGogh7777/c183-lean",
+      "head_sha": "e47149835e5889e89fb59ac812dbdcf1567619f6",
+      "bundle": "bundles/VanGogh7777__c183-lean.tar.gz",
+      "bundle_bytes": 496641,
+      "lean_files": 263,
+      "sha256": "9a75163b8206a3ca9132d5f37eb65252078b91c7ee57f0b77effad23d14ebc58",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:22Z"
+    },
+    "ad-he-nx/nilpotent-loops-lean": {
+      "full_name": "ad-he-nx/nilpotent-loops-lean",
+      "head_sha": "ac00b55ac6390f45ce9724450d0abdf95d5e4c29",
+      "bundle": "bundles/ad-he-nx__nilpotent-loops-lean.tar.gz",
+      "bundle_bytes": 275885,
+      "lean_files": 124,
+      "sha256": "964e8226076548fc345e9211e330329bbd326a4898de2c5e2abf3c9d276be057",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:22Z"
+    },
+    "xiewenhan228-create/gaussian-catalan-lean4": {
+      "full_name": "xiewenhan228-create/gaussian-catalan-lean4",
+      "head_sha": "592b4652986139fd73833b44d6b010a2f28a4a2f",
+      "bundle": "bundles/xiewenhan228-create__gaussian-catalan-lean4.tar.gz",
+      "bundle_bytes": 102687,
+      "lean_files": 13,
+      "sha256": "711644455ae9e97284d303a9712bd91e3df6aeb4448fd86098e8a6337175009d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:22Z"
     }
   }
 }
