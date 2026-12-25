@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-25T06:43:33Z",
+  "updated_at_utc": "2026-12-25T06:43:37Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -1587,13 +1587,13 @@
     },
     "TensorLean/TensorLean": {
       "full_name": "TensorLean/TensorLean",
-      "head_sha": "6d255d5dcb2ecf30fdbe3d6a91edb3d5ff33c6a2",
+      "head_sha": "e4b29708d037c227c58f5a4a954c2c03580095ac",
       "bundle": "bundles/TensorLean__TensorLean.tar.gz",
-      "bundle_bytes": 3634769,
+      "bundle_bytes": 3635173,
       "lean_files": 176,
-      "sha256": "482aa65827cd6a8daee617ee68c3b8fc76acd9a30823e7baece95d0b97595cfb",
+      "sha256": "06be41fb4304ba92908f01f6f39afa6b1a7659c6dcd5606090b5061442c53d77",
       "status": "updated",
-      "updated_at_utc": "2026-12-08T12:38:42Z"
+      "updated_at_utc": "2026-12-25T06:41:48Z"
     },
     "leanprover-community/flt-regular": {
       "full_name": "leanprover-community/flt-regular",
@@ -3527,13 +3527,13 @@
     },
     "leanprover/lean-kernel-arena": {
       "full_name": "leanprover/lean-kernel-arena",
-      "head_sha": "4cdd4fc1392f392e7fa78857f8c945320adaf4dd",
+      "head_sha": "933727a80eb6ea4bc733122b8e2f4f34bb61100d",
       "bundle": "bundles/leanprover__lean-kernel-arena.tar.gz",
-      "bundle_bytes": 116076,
-      "lean_files": 134,
-      "sha256": "95316b20c577d5b8008ee4e0f692fc7b626ea6310ac843ecb0cfc759ab588eb5",
+      "bundle_bytes": 117124,
+      "lean_files": 137,
+      "sha256": "ed05d9e62baf9fd943c5d8de79c722e7e3425446327ad00f942fcf3b36158306",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T18:34:52Z"
+      "updated_at_utc": "2026-12-25T06:41:49Z"
     },
     "ilyasergey/langlib": {
       "full_name": "ilyasergey/langlib",
@@ -13595,13 +13595,13 @@
     },
     "david44hello/paper_blocki_pluricomplex_green_c2": {
       "full_name": "david44hello/paper_blocki_pluricomplex_green_c2",
-      "head_sha": "352c0808c57f53da105bfe17a1e93d97896f39fe",
+      "head_sha": "8f5105177bf788b4b05fc8d65f1a850d9677885a",
       "bundle": "bundles/david44hello__paper_blocki_pluricomplex_green_c2.tar.gz",
-      "bundle_bytes": 376152,
+      "bundle_bytes": 376143,
       "lean_files": 21,
-      "sha256": "877df6ce08e31b78da3c2b1227b72bfcd4f4c6912de536c8f9af5a4151533fb8",
+      "sha256": "336d3251487bf41c2134f94bf0bcbe1b326aad124b39b6eb3b63734b5781f2ed",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T06:42:04Z"
+      "updated_at_utc": "2026-12-25T06:41:50Z"
     },
     "mathdiscoveries/the-ouroboros-conjecture": {
       "full_name": "mathdiscoveries/the-ouroboros-conjecture",
@@ -13705,13 +13705,13 @@
     },
     "david44hello/paper_ding-clutter-common-apex-lehman": {
       "full_name": "david44hello/paper_ding-clutter-common-apex-lehman",
-      "head_sha": "80bae75c8a3fffd30ac518c9daebe9459c87615f",
+      "head_sha": "5ca756bf5efe045f83fec29f03dc01cf973f9023",
       "bundle": "bundles/david44hello__paper_ding-clutter-common-apex-lehman.tar.gz",
-      "bundle_bytes": 347411,
+      "bundle_bytes": 347415,
       "lean_files": 21,
-      "sha256": "5cd0bf2833f2d1df4dafc796fda9b45d5489716252750b0ccb21eeb59c9ef7d0",
+      "sha256": "b55a29d3d500fda2b49691d22ec77d9c384cb4032547e7dcf722ea0a318d3197",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T06:42:02Z"
+      "updated_at_utc": "2026-12-25T06:41:48Z"
     },
     "0xAttrition/four-way-disjoint-tournament": {
       "full_name": "0xAttrition/four-way-disjoint-tournament",
@@ -17725,13 +17725,13 @@
     },
     "djsaunde/tilecert": {
       "full_name": "djsaunde/tilecert",
-      "head_sha": "12cb0440020b92d132a1403ebfcb724d5034bea1",
+      "head_sha": "bff6163ed86dc955f99d70a0882096d54aaa9a96",
       "bundle": "bundles/djsaunde__tilecert.tar.gz",
-      "bundle_bytes": 604002,
-      "lean_files": 75,
-      "sha256": "2bf386e4f5521345737bb5882dc133dcc18cee0413b490e4b6773f1453efae13",
+      "bundle_bytes": 637549,
+      "lean_files": 76,
+      "sha256": "107962a11e7d680b3908e997e6bf51eac17afc64f1ae15209da4cd2c10dc22f8",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T06:42:00Z"
+      "updated_at_utc": "2026-12-25T06:41:50Z"
     },
     "OurGoldbachProofs/char2-twin-primes-goldbach": {
       "full_name": "OurGoldbachProofs/char2-twin-primes-goldbach",
@@ -24115,13 +24115,13 @@
     },
     "david44hello/paper_constant-rate-robust-passive-quantum-memory": {
       "full_name": "david44hello/paper_constant-rate-robust-passive-quantum-memory",
-      "head_sha": "4f964537fcc8995376c56abc8bea3f5f819c206d",
+      "head_sha": "70c22f4eac1347db33572c81c5aba3063af358a0",
       "bundle": "bundles/david44hello__paper_constant-rate-robust-passive-quantum-memory.tar.gz",
-      "bundle_bytes": 328890,
+      "bundle_bytes": 328889,
       "lean_files": 113,
-      "sha256": "ac4d8a63061ac6409c2c8717e45604ae8aed13eff69181179ca5dd5918a47220",
+      "sha256": "19607a64ab67d9435df47cd4abb3375aee65a593a2f2fe9f85ad4e575b2db4ba",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:23Z"
+      "updated_at_utc": "2026-12-25T06:41:48Z"
     },
     "gaato/math": {
       "full_name": "gaato/math",
@@ -24135,13 +24135,13 @@
     },
     "linh-math-proofs/hypergraph-spanning-1density-universality": {
       "full_name": "linh-math-proofs/hypergraph-spanning-1density-universality",
-      "head_sha": "a47b1efac436651a108dd8f37e7a41d3dceecf47",
+      "head_sha": "1d015a7735b3b866c9d4f4eedd9c08e1fd5d817b",
       "bundle": "bundles/linh-math-proofs__hypergraph-spanning-1density-universality.tar.gz",
-      "bundle_bytes": 243189,
+      "bundle_bytes": 243193,
       "lean_files": 19,
-      "sha256": "7e93789a1b52e4928b1272434b3af3f9fc2155722a7ad15d4bea399d520ab187",
+      "sha256": "baeb606dfb6608d33e4de1c96b44b6161cea63f7722c617fe2aaed4a761520ba",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T06:42:03Z"
+      "updated_at_utc": "2026-12-25T06:41:49Z"
     },
     "markprizmic1-source/beal-palomar": {
       "full_name": "markprizmic1-source/beal-palomar",
@@ -29525,13 +29525,13 @@
     },
     "david44hello/paper_kac-spin-glass-frsb": {
       "full_name": "david44hello/paper_kac-spin-glass-frsb",
-      "head_sha": "a9a720b389583331b2de242f09f43938f68366f1",
+      "head_sha": "caa6477b5dd34a980b926e90293845f9b238bbc9",
       "bundle": "bundles/david44hello__paper_kac-spin-glass-frsb.tar.gz",
-      "bundle_bytes": 923490,
+      "bundle_bytes": 923491,
       "lean_files": 341,
-      "sha256": "98e4a61017281042cf91c9168ce73a7e10a3de67883ac2edc680b9cc3a8e9829",
+      "sha256": "294381cb008b88d503277ded87b33b51224538e126ca0d0543f95a675e78bf6b",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T06:42:01Z"
+      "updated_at_utc": "2026-12-25T06:41:48Z"
     },
     "joangorting/ainders-truncated-cube-translative-palomar": {
       "full_name": "joangorting/ainders-truncated-cube-translative-palomar",
@@ -31575,13 +31575,13 @@
     },
     "yuxuanfuego/formal-refutations": {
       "full_name": "yuxuanfuego/formal-refutations",
-      "head_sha": "29119e7c506e37f23ad56bb8340ced4669351004",
+      "head_sha": "31608401b05703d1bc6a48a7529a109dc722127a",
       "bundle": "bundles/yuxuanfuego__formal-refutations.tar.gz",
-      "bundle_bytes": 247740,
-      "lean_files": 58,
-      "sha256": "c65c01aec33e710f79ed6c898ad5769f431df2a18479b6196a4816eba6445b80",
+      "bundle_bytes": 261456,
+      "lean_files": 61,
+      "sha256": "2a1846bc5290757224a62ac709f7f80e86ffebbdd1f3aae268cc402f8ca72c7c",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T06:42:02Z"
+      "updated_at_utc": "2026-12-25T06:41:49Z"
     },
     "ValorZard/lean-sdl-test": {
       "full_name": "ValorZard/lean-sdl-test",
@@ -37942,6 +37942,66 @@
       "sha256": "c3acac89ba7c3ec345031b1aeb71914042539d13af950ff1eb81ffb207127cbb",
       "status": "updated",
       "updated_at_utc": "2026-12-25T06:41:47Z"
+    },
+    "jkfarland-bot/GeneralK": {
+      "full_name": "jkfarland-bot/GeneralK",
+      "head_sha": "09ecbfade2798611d489a8793ffd635714915d88",
+      "bundle": "bundles/jkfarland-bot__GeneralK.tar.gz",
+      "bundle_bytes": 173688,
+      "lean_files": 83,
+      "sha256": "1e004eaa244fc71ae1a499272e03a24897fb063399dc8bcb8c30d492cf46ed6b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:48Z"
+    },
+    "david44hello/paper_dark-matter-rotation-identifiability": {
+      "full_name": "david44hello/paper_dark-matter-rotation-identifiability",
+      "head_sha": "be77bce36410ad5bde2a9c9ced99a6a6d484bbee",
+      "bundle": "bundles/david44hello__paper_dark-matter-rotation-identifiability.tar.gz",
+      "bundle_bytes": 498393,
+      "lean_files": 17,
+      "sha256": "5431f428dfd2c1770010e03becb8e4d1fcb132ac189c4f276427263ebe2249e5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:48Z"
+    },
+    "daattavya98/HironakaLean-public": {
+      "full_name": "daattavya98/HironakaLean-public",
+      "head_sha": "2984ad7547b665ee0f3ae21376a6abcff2beff5c",
+      "bundle": "bundles/daattavya98__HironakaLean-public.tar.gz",
+      "bundle_bytes": 3624976,
+      "lean_files": 339,
+      "sha256": "fbf5e7df059266456ca381fecb8a68e75d4aaa7a9ce7a11ed198977774c0d0ea",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:49Z"
+    },
+    "airwall73/brw-trace-public": {
+      "full_name": "airwall73/brw-trace-public",
+      "head_sha": "7031f39d43a0186c52a89168dbbb530207ed8239",
+      "bundle": "bundles/airwall73__brw-trace-public.tar.gz",
+      "bundle_bytes": 1706013,
+      "lean_files": 803,
+      "sha256": "deb4909545e62844fc7686e953c96f3cdc77df4f34f211ca729d36136acb56ce",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:49Z"
+    },
+    "Global-128/weak-fivefold-lean": {
+      "full_name": "Global-128/weak-fivefold-lean",
+      "head_sha": "5c44dbc3c523438506b2a43ffbd24c76b5185c66",
+      "bundle": "bundles/Global-128__weak-fivefold-lean.tar.gz",
+      "bundle_bytes": 166520,
+      "lean_files": 70,
+      "sha256": "6b27fa642fee73cb80ccfb10452cbef89ce8907cf45cff54e3dec41304c8cdb2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:49Z"
+    },
+    "h-lu/quadratic-hamiltonian-double-saddle": {
+      "full_name": "h-lu/quadratic-hamiltonian-double-saddle",
+      "head_sha": "18969ad3a69659cf81b990a78ec7a8d701fa1dfd",
+      "bundle": "bundles/h-lu__quadratic-hamiltonian-double-saddle.tar.gz",
+      "bundle_bytes": 766099,
+      "lean_files": 18,
+      "sha256": "d652a7f00ea195265838531070be6f6ee2631ca47b0aa79e418e93e7be079e9b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:50Z"
     }
   }
 }
