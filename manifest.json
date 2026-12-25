@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-25T06:43:22Z",
+  "updated_at_utc": "2026-12-25T06:43:25Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -11865,13 +11865,13 @@
     },
     "google/lean-virtio": {
       "full_name": "google/lean-virtio",
-      "head_sha": "16f20a139b5a70b8887c85d4ff765e59635568da",
+      "head_sha": "c02906fb2f920fc744ea2b7b0ec0c31e272025bf",
       "bundle": "bundles/google__lean-virtio.tar.gz",
-      "bundle_bytes": 856729,
+      "bundle_bytes": 866264,
       "lean_files": 104,
-      "sha256": "f86a6ec12eb1b20dc481770bd66197834f944f7d843d72fdb213821dc0da4ee1",
+      "sha256": "239ebd302c932ab5af18cbd6c0583b7b8c22ec64d7707375cac0e5e72d09c3b4",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T18:34:50Z"
+      "updated_at_utc": "2026-12-25T06:41:42Z"
     },
     "lamm-mit/Principia": {
       "full_name": "lamm-mit/Principia",
@@ -19225,13 +19225,13 @@
     },
     "conao3/lean-ritsuryo": {
       "full_name": "conao3/lean-ritsuryo",
-      "head_sha": "aae70afdb144a1eb4e50950b5e2809d4c8d2e8f6",
+      "head_sha": "d4a84a673429071ed0142ef3591284b8376cf794",
       "bundle": "bundles/conao3__lean-ritsuryo.tar.gz",
-      "bundle_bytes": 143677,
-      "lean_files": 62,
-      "sha256": "3e84f805a3df165eed1b3a2f650b074caa280c85a80bc24ab5cd78af2f9ed26c",
+      "bundle_bytes": 158272,
+      "lean_files": 69,
+      "sha256": "477d288e65ddc979ff62f5e8d66a5c291f9b3c71395ff34c2c65fb41f4b7816c",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:18Z"
+      "updated_at_utc": "2026-12-25T06:41:41Z"
     },
     "scilean/NumLeanOpenCL": {
       "full_name": "scilean/NumLeanOpenCL",
@@ -24795,13 +24795,13 @@
     },
     "david44hello/paper_high-dimensional-spin-glass-frsb": {
       "full_name": "david44hello/paper_high-dimensional-spin-glass-frsb",
-      "head_sha": "d696c98fb421adde82bb76077ed1d5e7090de6f9",
+      "head_sha": "ed16fdd292b115f573412517353805b7b25daac7",
       "bundle": "bundles/david44hello__paper_high-dimensional-spin-glass-frsb.tar.gz",
-      "bundle_bytes": 84729,
-      "lean_files": 37,
-      "sha256": "e48e1fbf827122b318d470c34b22c0553fce0f43757d47a0d4c762b9d371f358",
+      "bundle_bytes": 229515,
+      "lean_files": 45,
+      "sha256": "bc294307cb140600a451999e90b9d9fe0e67798d53aa0f772a69905af327ceb8",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:18Z"
+      "updated_at_utc": "2026-12-25T06:41:42Z"
     },
     "volodimier/connected-sombor-turan": {
       "full_name": "volodimier/connected-sombor-turan",
@@ -26285,13 +26285,13 @@
     },
     "MnO2/cedarwood": {
       "full_name": "MnO2/cedarwood",
-      "head_sha": "a891bfe9e9736a50377a2dd919aad1ae38ed0cfc",
+      "head_sha": "b80d70d96c70db5185dbfe0baf3ee0c4fcae8fa8",
       "bundle": "bundles/MnO2__cedarwood.tar.gz",
-      "bundle_bytes": 183124,
+      "bundle_bytes": 183118,
       "lean_files": 29,
-      "sha256": "da98946ad5d009967b99739f91eaa539150fa84457900502066e96c634be013d",
+      "sha256": "5ead4dafb2daa50a9b75d588eff521cf9a17d5c84951f05a8d73f08831d50ebd",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:19Z"
+      "updated_at_utc": "2026-12-25T06:41:42Z"
     },
     "NicholasWierenga/matmul-rank-4x4-lower-40": {
       "full_name": "NicholasWierenga/matmul-rank-4x4-lower-40",
@@ -29395,23 +29395,23 @@
     },
     "david44hello/paper_entanglement_doubles_qec_dissipation_floor": {
       "full_name": "david44hello/paper_entanglement_doubles_qec_dissipation_floor",
-      "head_sha": "a807323016f9036640f5b7be696a3f0c2b9f7e44",
+      "head_sha": "b1bbb114ab9715f9d347c7fbac3da7f2ecf9e2b8",
       "bundle": "bundles/david44hello__paper_entanglement_doubles_qec_dissipation_floor.tar.gz",
-      "bundle_bytes": 152362,
+      "bundle_bytes": 152357,
       "lean_files": 52,
-      "sha256": "95ff08b00731bec5425a19602dcbc8f767769d2d4aaadd260bba1497ded28a53",
+      "sha256": "b1891553c4febb6d1ac9c43aca34e0f00712f42ede8ad592f9692cabc442f602",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T06:41:55Z"
+      "updated_at_utc": "2026-12-25T06:41:41Z"
     },
     "david44hello/paper_3d-steep-lennard-jones-crystallization": {
       "full_name": "david44hello/paper_3d-steep-lennard-jones-crystallization",
-      "head_sha": "cb1f930e0822ed2a1dd30da99131a6e331af8d78",
+      "head_sha": "c2837e1d40e6da5493cea81025fd06516a609e1a",
       "bundle": "bundles/david44hello__paper_3d-steep-lennard-jones-crystallization.tar.gz",
-      "bundle_bytes": 905863,
+      "bundle_bytes": 905873,
       "lean_files": 360,
-      "sha256": "f09a6758fc93b2824f9effb5e900fd6acff2acfb272d084ffdc68fec59641dd4",
+      "sha256": "bbd16f3ebb76f7c0f1e2c59cbf69270b18242ea2774cf0e30f3e851e67a3318f",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:19Z"
+      "updated_at_utc": "2026-12-25T06:41:41Z"
     },
     "joangorting/ainders-octahedron-translative-palomar": {
       "full_name": "joangorting/ainders-octahedron-translative-palomar",
@@ -29425,13 +29425,13 @@
     },
     "david44hello/paper_3d-ising-magnetic-mass-gap": {
       "full_name": "david44hello/paper_3d-ising-magnetic-mass-gap",
-      "head_sha": "14b1891ffa4ef98c8f511a0575a574c5c429c010",
+      "head_sha": "e8410323ff523956d44168c9e0371df807da7f2b",
       "bundle": "bundles/david44hello__paper_3d-ising-magnetic-mass-gap.tar.gz",
-      "bundle_bytes": 519677,
+      "bundle_bytes": 519682,
       "lean_files": 148,
-      "sha256": "77f727ea92a938691e7fd21cb25ddb920696ff9fcff3365efc82a10dbfdce3a3",
+      "sha256": "d68d6c3c0e01b8099bfd2f8912bc809255f2c89b868c0d249057f2c5b6a9bd0a",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:19Z"
+      "updated_at_utc": "2026-12-25T06:41:42Z"
     },
     "h-lu/i41-quadratic-cyclicity": {
       "full_name": "h-lu/i41-quadratic-cyclicity",
@@ -37702,6 +37702,86 @@
       "sha256": "84355d2908842bede370de82c9ea69b29d0afc1fdd96f1031522ba8477372dc3",
       "status": "updated",
       "updated_at_utc": "2026-12-25T06:41:41Z"
+    },
+    "ixixi/reciprocal-floor-series": {
+      "full_name": "ixixi/reciprocal-floor-series",
+      "head_sha": "5a525e449cf09216b81942b8d4c73dea6300aa28",
+      "bundle": "bundles/ixixi__reciprocal-floor-series.tar.gz",
+      "bundle_bytes": 152223,
+      "lean_files": 79,
+      "sha256": "75d0aa61538ed31a732a6fd199652f1f1608d2b06787ade54a231348ff0e3e25",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:41Z"
+    },
+    "plasma-ai/erdos-1163": {
+      "full_name": "plasma-ai/erdos-1163",
+      "head_sha": "067ad8381130f6070cadb7e16d19386eb0c138fb",
+      "bundle": "bundles/plasma-ai__erdos-1163.tar.gz",
+      "bundle_bytes": 2185167,
+      "lean_files": 1199,
+      "sha256": "d86c22aaef81bd81880f9710c3680bb3f53923d01979c7ea7dae9176520882f7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:41Z"
+    },
+    "ad-he-nx/anderson-ac-lean": {
+      "full_name": "ad-he-nx/anderson-ac-lean",
+      "head_sha": "24285cc2106d798e5b71522097d2bd07b81a8164",
+      "bundle": "bundles/ad-he-nx__anderson-ac-lean.tar.gz",
+      "bundle_bytes": 2129655,
+      "lean_files": 1182,
+      "sha256": "8220bb428b2d64121573accf2fbd9173b6795f91e706386a13f8f0d778f97085",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:41Z"
+    },
+    "david44hello/paper_single-molecule-gating-sdp": {
+      "full_name": "david44hello/paper_single-molecule-gating-sdp",
+      "head_sha": "c7abaf7f3256988d0534e0ad0ca3f85e2f34cefa",
+      "bundle": "bundles/david44hello__paper_single-molecule-gating-sdp.tar.gz",
+      "bundle_bytes": 249979,
+      "lean_files": 73,
+      "sha256": "92af34396bb281a55ac0a19bb57ab2544313850465e0d0f2b5b0c8557fd3c12c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:42Z"
+    },
+    "david44hello/paper_3d-random-field-ising-tc-shift-continuum": {
+      "full_name": "david44hello/paper_3d-random-field-ising-tc-shift-continuum",
+      "head_sha": "fa7655975a17d366f3d8aa7a5690460455e18b38",
+      "bundle": "bundles/david44hello__paper_3d-random-field-ising-tc-shift-continuum.tar.gz",
+      "bundle_bytes": 587871,
+      "lean_files": 181,
+      "sha256": "30385774f5819aacade2b41bb1749dce2a05651311e49a98ebaf64259cfa37ef",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:42Z"
+    },
+    "0thernes/quantum-latin-design-frontier": {
+      "full_name": "0thernes/quantum-latin-design-frontier",
+      "head_sha": "1a18d49c881894e3db5fa68ab3cf286294c3f089",
+      "bundle": "bundles/0thernes__quantum-latin-design-frontier.tar.gz",
+      "bundle_bytes": 139088,
+      "lean_files": 14,
+      "sha256": "71e82c6c4dd86bcf376a4ca0f3a2ac0406d76db7cb82f6c1d13490dcbdccc314",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:42Z"
+    },
+    "h-lu/invariant-tori-folded-saddle-node": {
+      "full_name": "h-lu/invariant-tori-folded-saddle-node",
+      "head_sha": "8eee9b997bc79639330907aa2e621482b7be9ae8",
+      "bundle": "bundles/h-lu__invariant-tori-folded-saddle-node.tar.gz",
+      "bundle_bytes": 548108,
+      "lean_files": 52,
+      "sha256": "367cb3b87985d160a0b1979df1d987315eae5bd9d5cf5fa0e6255d046f9a2904",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:43Z"
+    },
+    "david44hello/paper_microbiome-simplex-gauge": {
+      "full_name": "david44hello/paper_microbiome-simplex-gauge",
+      "head_sha": "10c37df765f830e449018cc9796d00b989b7a9ce",
+      "bundle": "bundles/david44hello__paper_microbiome-simplex-gauge.tar.gz",
+      "bundle_bytes": 86982,
+      "lean_files": 24,
+      "sha256": "a85732455485db4b601045c623bf167095eed38fe4edd8f23bd5f0c69ba6e9ee",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:43Z"
     }
   }
 }
