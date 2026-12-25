@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-25T18:35:46Z",
+  "updated_at_utc": "2026-12-25T18:35:51Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -23495,13 +23495,13 @@
     },
     "mathdiscoveries/arxiv-2103-17140-deeply-critical-oriented-clique": {
       "full_name": "mathdiscoveries/arxiv-2103-17140-deeply-critical-oriented-clique",
-      "head_sha": "98a0bb2e425b6f40ca56088d534387ccdc0c3fc2",
+      "head_sha": "951a6f4714eb522bd2c0dd4ae462bce0aa00a5bb",
       "bundle": "bundles/mathdiscoveries__arxiv-2103-17140-deeply-critical-oriented-clique.tar.gz",
-      "bundle_bytes": 26580,
+      "bundle_bytes": 26579,
       "lean_files": 7,
-      "sha256": "b8b631c863864e445e6d43f33860a9b92689601301d084acad46c6f1ed6e60ed",
+      "sha256": "fd62a9bd7b958ea5f995d26fe03747202fba64edf7eeb075c790ca8b2288abef",
       "status": "updated",
-      "updated_at_utc": "2026-12-20T06:38:15Z"
+      "updated_at_utc": "2026-12-25T18:35:05Z"
     },
     "syzygy1/DoroLean": {
       "full_name": "syzygy1/DoroLean",
@@ -28125,23 +28125,23 @@
     },
     "joangorting/ainders-nonsep-3d-dff-lean4": {
       "full_name": "joangorting/ainders-nonsep-3d-dff-lean4",
-      "head_sha": "5b51a1b24ab33ad0fc8afb1c1b1564865766bae7",
+      "head_sha": "69ad4533a04a87dea8422cec9b19df03dc069e9b",
       "bundle": "bundles/joangorting__ainders-nonsep-3d-dff-lean4.tar.gz",
-      "bundle_bytes": 49789,
+      "bundle_bytes": 50015,
       "lean_files": 10,
-      "sha256": "4a65488a04b1cfb91fbb858c5071000757deba9334c50975d27003288fd450b2",
+      "sha256": "acaa921324743cbfea7a079f0824fd19b0f68031b5354038d36a81d526956df6",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:34:54Z"
+      "updated_at_utc": "2026-12-25T18:35:05Z"
     },
     "joangorting/ainders-markov-clinical-epistasis-lean4": {
       "full_name": "joangorting/ainders-markov-clinical-epistasis-lean4",
-      "head_sha": "de1491be3030144ae3331a7465bbf2b90bc3d3f0",
+      "head_sha": "f1d829c8f78933678cdc80b3619a14733aa5ea4a",
       "bundle": "bundles/joangorting__ainders-markov-clinical-epistasis-lean4.tar.gz",
-      "bundle_bytes": 53466,
+      "bundle_bytes": 53679,
       "lean_files": 11,
-      "sha256": "518816e4536c15a219ad7080b451f6cb1640fd73f88c7c122c23f91a619d8a6a",
+      "sha256": "a2ae6f01218df092ca9cb970bbc3bbdd3772054ba4331643d1dddfe0fab9ff06",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:34:54Z"
+      "updated_at_utc": "2026-12-25T18:35:05Z"
     },
     "mk1over137-source/hopf-casimir": {
       "full_name": "mk1over137-source/hopf-casimir",
@@ -34885,13 +34885,13 @@
     },
     "joangorting/ainders-mir-corridors-lean4": {
       "full_name": "joangorting/ainders-mir-corridors-lean4",
-      "head_sha": "f1437369165d00f74b08c8fc21527f81622b27bf",
+      "head_sha": "377deacb30320e0e4a2201b49f8c171e3762c030",
       "bundle": "bundles/joangorting__ainders-mir-corridors-lean4.tar.gz",
-      "bundle_bytes": 43242,
+      "bundle_bytes": 43477,
       "lean_files": 14,
-      "sha256": "2ec43627ef34792a2660561f41f7fa72b345e08ad6a29ac1228d1847d9553c25",
+      "sha256": "605f9623ed27c07975c82ea37f32bfbdf96a244f0d2eb281a73caf5ebfc05a2f",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:07Z"
+      "updated_at_utc": "2026-12-25T18:35:05Z"
     },
     "acikgozibrahim032-hub/erdos688-lean4-proof": {
       "full_name": "acikgozibrahim032-hub/erdos688-lean4-proof",
@@ -34995,13 +34995,13 @@
     },
     "joangorting/ainders-hydraulic-dh-sos-lean4": {
       "full_name": "joangorting/ainders-hydraulic-dh-sos-lean4",
-      "head_sha": "71feca1994a15fb20c4a760bf689303abb4a8398",
+      "head_sha": "ddce3afa7c0620559e267a76ef9c3f38cc0c2488",
       "bundle": "bundles/joangorting__ainders-hydraulic-dh-sos-lean4.tar.gz",
-      "bundle_bytes": 58559,
+      "bundle_bytes": 58767,
       "lean_files": 13,
-      "sha256": "ff1745added17a6f5a2a6a4e5b253b09b85ed3b02e5af1d8a2d86567d5aeb0c9",
+      "sha256": "44c0b9ca42f0a19430cdcf576d3b86e681e119ee1e9ceabab74b54219f5e4eb6",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:07Z"
+      "updated_at_utc": "2026-12-25T18:35:05Z"
     },
     "tejasvi/merging-networks-theorems-7-1-7-3-lean": {
       "full_name": "tejasvi/merging-networks-theorems-7-1-7-3-lean",
@@ -35015,13 +35015,13 @@
     },
     "joangorting/ainders-gpi-dbs-directional-lean4": {
       "full_name": "joangorting/ainders-gpi-dbs-directional-lean4",
-      "head_sha": "62bfdd85a160aed71a15519527933d7412c5340a",
+      "head_sha": "d2596cac701e1e5f38b39e19411c10a76607a85b",
       "bundle": "bundles/joangorting__ainders-gpi-dbs-directional-lean4.tar.gz",
-      "bundle_bytes": 66568,
+      "bundle_bytes": 66813,
       "lean_files": 20,
-      "sha256": "1c9ce1aa0238ee033bea0566667fa400416ffa539b67fbbd9ee0a3fa1f41b117",
+      "sha256": "e69bc2bf5abe5f8c4588a64f1bfe6775d5d87d32c13800ddca69a7810c13c1ef",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:08Z"
+      "updated_at_utc": "2026-12-25T18:35:05Z"
     },
     "nyapicom/erdos61-bnss23": {
       "full_name": "nyapicom/erdos61-bnss23",
@@ -40442,6 +40442,96 @@
       "sha256": "707c2ca853dabe00015803a8722a377645b0b01861b8598eb4ba8d92d6067c86",
       "status": "updated",
       "updated_at_utc": "2026-12-25T18:35:04Z"
+    },
+    "Kuprel/oqm-e36": {
+      "full_name": "Kuprel/oqm-e36",
+      "head_sha": "21715e91cc8955c40a0bb4e71c49a7ef3a774a6a",
+      "bundle": "bundles/Kuprel__oqm-e36.tar.gz",
+      "bundle_bytes": 86643,
+      "lean_files": 21,
+      "sha256": "7d3f17a63d854162c8379e8daf9a735c7dabe05c714a34696e17070eb30f7c38",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:04Z"
+    },
+    "zblore/oqp36-lean": {
+      "full_name": "zblore/oqp36-lean",
+      "head_sha": "968c8e048dfe3e8ae7a193e83e1169ad2334d357",
+      "bundle": "bundles/zblore__oqp36-lean.tar.gz",
+      "bundle_bytes": 30694,
+      "lean_files": 10,
+      "sha256": "0735d7c5eccf67790610add9702ec9af4d3a1e5669fd84c9e9e7e679824263e7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:04Z"
+    },
+    "jtraverso/linear-arboricity-dense": {
+      "full_name": "jtraverso/linear-arboricity-dense",
+      "head_sha": "54c9a911693e1de41caf5ab8ec8fff21b8eef566",
+      "bundle": "bundles/jtraverso__linear-arboricity-dense.tar.gz",
+      "bundle_bytes": 31318,
+      "lean_files": 10,
+      "sha256": "fce6de138620d779e58742119d1e9451c30d5925dfcf8fdaa2fac7fcc9156451",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:04Z"
+    },
+    "Kuprel/oqm-n23": {
+      "full_name": "Kuprel/oqm-n23",
+      "head_sha": "f793c9c07462efe7bd50dd9518763ad3fe3a8945",
+      "bundle": "bundles/Kuprel__oqm-n23.tar.gz",
+      "bundle_bytes": 31168,
+      "lean_files": 7,
+      "sha256": "ea150cddc47b44c025552a7fd15cb79bfc3791871f4e4b3fb6539b8b8b552acb",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:04Z"
+    },
+    "Theodore-Liu/erdos-256-sqrt-two-lean": {
+      "full_name": "Theodore-Liu/erdos-256-sqrt-two-lean",
+      "head_sha": "5c7d1cdff6ef70b1c5ed1b051edae251406f2046",
+      "bundle": "bundles/Theodore-Liu__erdos-256-sqrt-two-lean.tar.gz",
+      "bundle_bytes": 16432,
+      "lean_files": 6,
+      "sha256": "96d0fe73546851b761aa0205d6435cf362c8bb6d4e1dcfeeeac0760d1992caca",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:04Z"
+    },
+    "rexhaxyz/erdos-574-lean4": {
+      "full_name": "rexhaxyz/erdos-574-lean4",
+      "head_sha": "3d44c34983b509b89719930b425b249ef9649135",
+      "bundle": "bundles/rexhaxyz__erdos-574-lean4.tar.gz",
+      "bundle_bytes": 11412,
+      "lean_files": 2,
+      "sha256": "8df81332a40c875808f61b097cabe28b75663b557f515e8da7bc380affda2fcf",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:04Z"
+    },
+    "Kuprel/oqm-e32": {
+      "full_name": "Kuprel/oqm-e32",
+      "head_sha": "42f9915771facbd82915d371811617c074f6347f",
+      "bundle": "bundles/Kuprel__oqm-e32.tar.gz",
+      "bundle_bytes": 96559,
+      "lean_files": 25,
+      "sha256": "6cfb996857293b4073bb92a540dbf49f0d4eeccb767ac98f09752bdfe638f9d8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:04Z"
+    },
+    "jkfarland-bot/FFOrthogonality": {
+      "full_name": "jkfarland-bot/FFOrthogonality",
+      "head_sha": "386a6f2c0f37fed857fbfbd06fa77cbe8278f02c",
+      "bundle": "bundles/jkfarland-bot__FFOrthogonality.tar.gz",
+      "bundle_bytes": 34028,
+      "lean_files": 15,
+      "sha256": "524961286bc3dbba17f7bc2b0100cb15da143c4e5d4e81d7e669328e62c1cdaf",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:05Z"
+    },
+    "plox-sumit/erdos-931-conditional-finiteness": {
+      "full_name": "plox-sumit/erdos-931-conditional-finiteness",
+      "head_sha": "2d88372df16e7a813fda65f0830907e5764f209d",
+      "bundle": "bundles/plox-sumit__erdos-931-conditional-finiteness.tar.gz",
+      "bundle_bytes": 7542,
+      "lean_files": 1,
+      "sha256": "c90d6daf22c033a07d88b822bb0fdef464587d09812856bce1c329f2070062a0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:05Z"
     }
   }
 }
