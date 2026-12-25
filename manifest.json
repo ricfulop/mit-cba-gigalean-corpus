@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-25T18:36:39Z",
+  "updated_at_utc": "2026-12-25T18:36:43Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -1587,13 +1587,13 @@
     },
     "TensorLean/TensorLean": {
       "full_name": "TensorLean/TensorLean",
-      "head_sha": "e4b29708d037c227c58f5a4a954c2c03580095ac",
+      "head_sha": "5843e6e4dbdc33003afea59c10a12b86baf0120d",
       "bundle": "bundles/TensorLean__TensorLean.tar.gz",
-      "bundle_bytes": 3635173,
+      "bundle_bytes": 3635639,
       "lean_files": 176,
-      "sha256": "06be41fb4304ba92908f01f6f39afa6b1a7659c6dcd5606090b5061442c53d77",
+      "sha256": "52dec2d8d8e68e4a863032d059e33101764807fa2b29f8ad23d3a193b6d9b8d8",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:48Z"
+      "updated_at_utc": "2026-12-25T18:35:26Z"
     },
     "leanprover-community/flt-regular": {
       "full_name": "leanprover-community/flt-regular",
@@ -3527,13 +3527,13 @@
     },
     "leanprover/lean-kernel-arena": {
       "full_name": "leanprover/lean-kernel-arena",
-      "head_sha": "933727a80eb6ea4bc733122b8e2f4f34bb61100d",
+      "head_sha": "8436e83de1c832dfc94094f89052cace8ca47250",
       "bundle": "bundles/leanprover__lean-kernel-arena.tar.gz",
-      "bundle_bytes": 117124,
+      "bundle_bytes": 117141,
       "lean_files": 137,
-      "sha256": "ed05d9e62baf9fd943c5d8de79c722e7e3425446327ad00f942fcf3b36158306",
+      "sha256": "5d0908afd20c9e49bddf1220f0dbe20906e98ca60fca74f86c13bd8fafaff750",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:49Z"
+      "updated_at_utc": "2026-12-25T18:35:26Z"
     },
     "ilyasergey/langlib": {
       "full_name": "ilyasergey/langlib",
@@ -9036,13 +9036,13 @@
     },
     "kitproj/go2lean": {
       "full_name": "kitproj/go2lean",
-      "head_sha": "f48e45a50e3f95b95dd57a41cfe95fb60682d754",
+      "head_sha": "fccb3dc82af9ec4c1245503c0e07453460261d91",
       "bundle": "bundles/kitproj__go2lean.tar.gz",
-      "bundle_bytes": 812065,
-      "lean_files": 440,
-      "sha256": "ad0eca9523d4834196a4a300313c33dfbfac9ec2a87bb69ffc5fcde31a509b1c",
+      "bundle_bytes": 837578,
+      "lean_files": 453,
+      "sha256": "78421b154c92e1d003aaec6094c1e4bc10b36c35403ee10b98d03070271527ef",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:42:00Z"
+      "updated_at_utc": "2026-12-25T18:35:29Z"
     },
     "z-tech/z-lean": {
       "full_name": "z-tech/z-lean",
@@ -9986,13 +9986,13 @@
     },
     "vjeux/lean-bench": {
       "full_name": "vjeux/lean-bench",
-      "head_sha": "ec4a17189e3fa92baf6cbf1d39f6cc8f69390b2e",
+      "head_sha": "78e752dd88835ca9302dec5704113676d7210544",
       "bundle": "bundles/vjeux__lean-bench.tar.gz",
-      "bundle_bytes": 436218,
+      "bundle_bytes": 436230,
       "lean_files": 185,
-      "sha256": "47198ae2494ded79d520d1ad46d44d7924061f0f12707e46b69d2f8119065119",
+      "sha256": "c232a7702335bccb9639cdbeb4ecaf752b88f45217a53435cd316bc486a86aa9",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:52Z"
+      "updated_at_utc": "2026-12-25T18:35:28Z"
     },
     "funexists/raylean": {
       "full_name": "funexists/raylean",
@@ -10006,13 +10006,13 @@
     },
     "lean-explore/lean-explore": {
       "full_name": "lean-explore/lean-explore",
-      "head_sha": "672fdfe6d46c0e6c9ded4e5345af55921e1f3f47",
+      "head_sha": "7dcd094b8f8ee122dbe03bd63dcb92064e9774e2",
       "bundle": "bundles/lean-explore__lean-explore.tar.gz",
-      "bundle_bytes": 12293,
+      "bundle_bytes": 12283,
       "lean_files": 14,
-      "sha256": "223152a4e2ca8602ad38bc5120435466797565063fbe34885a14b0b32210c2c3",
+      "sha256": "26564a35f562157b8dbca905dd97f6b2395c5010c2835bfd21a4074a057f26e3",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:52Z"
+      "updated_at_utc": "2026-12-25T18:35:28Z"
     },
     "objectionary/proof": {
       "full_name": "objectionary/proof",
@@ -17725,13 +17725,13 @@
     },
     "djsaunde/tilecert": {
       "full_name": "djsaunde/tilecert",
-      "head_sha": "bff6163ed86dc955f99d70a0882096d54aaa9a96",
+      "head_sha": "3f5ed1fdc15336873cbbbf6cbf1eb5aad0521891",
       "bundle": "bundles/djsaunde__tilecert.tar.gz",
-      "bundle_bytes": 637549,
+      "bundle_bytes": 657183,
       "lean_files": 76,
-      "sha256": "107962a11e7d680b3908e997e6bf51eac17afc64f1ae15209da4cd2c10dc22f8",
+      "sha256": "c6744e9dfd5efa043e90340e34c88839d5ec93d39f9096bb1665cddb5703852c",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:50Z"
+      "updated_at_utc": "2026-12-25T18:35:28Z"
     },
     "OurGoldbachProofs/char2-twin-primes-goldbach": {
       "full_name": "OurGoldbachProofs/char2-twin-primes-goldbach",
@@ -29535,13 +29535,13 @@
     },
     "joangorting/ainders-truncated-cube-translative-palomar": {
       "full_name": "joangorting/ainders-truncated-cube-translative-palomar",
-      "head_sha": "729799d0c89bf00cb423de5de43d1aca81af81f3",
+      "head_sha": "ab79c3c480179e41344e7015f23b1871abf74b71",
       "bundle": "bundles/joangorting__ainders-truncated-cube-translative-palomar.tar.gz",
-      "bundle_bytes": 4594331,
+      "bundle_bytes": 4594720,
       "lean_files": 38,
-      "sha256": "293d656e1b60d8cd3e7dda23d74050091e05643df8cb75bbd17a5da83effe296",
+      "sha256": "57a2389c207ead3065cc6b4a05721ec203697bdbd6f040754983bd079000a119",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:25Z"
+      "updated_at_utc": "2026-12-25T18:35:27Z"
     },
     "david44hello/paper_hard-sphere-landau-lifshitz-fluctuations": {
       "full_name": "david44hello/paper_hard-sphere-landau-lifshitz-fluctuations",
@@ -31575,13 +31575,13 @@
     },
     "yuxuanfuego/formal-refutations": {
       "full_name": "yuxuanfuego/formal-refutations",
-      "head_sha": "31608401b05703d1bc6a48a7529a109dc722127a",
+      "head_sha": "11b92f88c3f243493bec3dee7a3e552e3916a73f",
       "bundle": "bundles/yuxuanfuego__formal-refutations.tar.gz",
-      "bundle_bytes": 261456,
+      "bundle_bytes": 262717,
       "lean_files": 61,
-      "sha256": "2a1846bc5290757224a62ac709f7f80e86ffebbdd1f3aae268cc402f8ca72c7c",
+      "sha256": "d60a3f9db3a14356038be9af092c5a704b423b54916f32aed76c4a972f161153",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:49Z"
+      "updated_at_utc": "2026-12-25T18:35:26Z"
     },
     "ValorZard/lean-sdl-test": {
       "full_name": "ValorZard/lean-sdl-test",
@@ -37915,13 +37915,13 @@
     },
     "atodorov284/unified-drinfeld-schanuel": {
       "full_name": "atodorov284/unified-drinfeld-schanuel",
-      "head_sha": "2831dd971f91ea5e735f3716beca474b60cbb9c1",
+      "head_sha": "7f0c93568df7229f4227c837fa8646ce0bb3ddbb",
       "bundle": "bundles/atodorov284__unified-drinfeld-schanuel.tar.gz",
-      "bundle_bytes": 2330426,
-      "lean_files": 203,
-      "sha256": "a41b7ab47ce30e2a3e15cda4c6f3a3eb790bb73731ed4bf3ba03f91fc3407222",
+      "bundle_bytes": 2342953,
+      "lean_files": 205,
+      "sha256": "4d3c5bb6262965da73e7cf373342f9236c75158a4e37f9ad979d33e6273ed6b7",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:47Z"
+      "updated_at_utc": "2026-12-25T18:35:26Z"
     },
     "xccElephant/justin-sun-prize-lean": {
       "full_name": "xccElephant/justin-sun-prize-lean",
@@ -41572,6 +41572,66 @@
       "sha256": "e603691e7c792ce7274a85f9e59a39195df18502b313a4c5e6689080feccdcdd",
       "status": "updated",
       "updated_at_utc": "2026-12-25T18:35:25Z"
+    },
+    "david44hello/paper_dual-mean-value-conjecture": {
+      "full_name": "david44hello/paper_dual-mean-value-conjecture",
+      "head_sha": "1f8423960e471aa10ba3b1ae6bc55e39bf3e20d7",
+      "bundle": "bundles/david44hello__paper_dual-mean-value-conjecture.tar.gz",
+      "bundle_bytes": 1075739,
+      "lean_files": 47,
+      "sha256": "bc7cd5b6d75f3d18bc58615c93580652ed98480107d1d7b66631a04f400173bc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:27Z"
+    },
+    "david44hello/paper_modified-hasegawa-wakatani-transport-bounds": {
+      "full_name": "david44hello/paper_modified-hasegawa-wakatani-transport-bounds",
+      "head_sha": "818bc35a7638fcf485986b02208f0f8e41a82782",
+      "bundle": "bundles/david44hello__paper_modified-hasegawa-wakatani-transport-bounds.tar.gz",
+      "bundle_bytes": 593479,
+      "lean_files": 541,
+      "sha256": "d17b3ca30369171654cedda17d78ee9e702262d37071061fa91674a286f06427",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:27Z"
+    },
+    "david44hello/paper_phase-separated-state-hubbard-doping-energy-three-dimensions": {
+      "full_name": "david44hello/paper_phase-separated-state-hubbard-doping-energy-three-dimensions",
+      "head_sha": "dc0380fbd7e302748182840af8e2c5e4ddace57f",
+      "bundle": "bundles/david44hello__paper_phase-separated-state-hubbard-doping-energy-three-dimensions.tar.gz",
+      "bundle_bytes": 2253493,
+      "lean_files": 436,
+      "sha256": "5d539ceeaf8eb2e1437f4abd22f474450200394e39a092663a230276431a7e8d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:27Z"
+    },
+    "ChironTheCentaur/rh-lab-caro-rogers-lipschitz-lp-calderon-3d": {
+      "full_name": "ChironTheCentaur/rh-lab-caro-rogers-lipschitz-lp-calderon-3d",
+      "head_sha": "11f9222afe21af1aef25735de6987f28f7be4207",
+      "bundle": "bundles/ChironTheCentaur__rh-lab-caro-rogers-lipschitz-lp-calderon-3d.tar.gz",
+      "bundle_bytes": 4677621,
+      "lean_files": 371,
+      "sha256": "d9557ea43acb05ef047dfd27e2391ba4efdd1bd8a0e0377e375c07c591fed4c2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:28Z"
+    },
+    "david44hello/paper_genin-khesin-tabachnikov-2007-conjecture": {
+      "full_name": "david44hello/paper_genin-khesin-tabachnikov-2007-conjecture",
+      "head_sha": "0b4839724a163e996c63defd9936005f1f13af54",
+      "bundle": "bundles/david44hello__paper_genin-khesin-tabachnikov-2007-conjecture.tar.gz",
+      "bundle_bytes": 193336,
+      "lean_files": 20,
+      "sha256": "cd525c0525e75adab0803481534f9ae2127deb6fdcfb1abd9c044732ce46e945",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:28Z"
+    },
+    "ChironTheCentaur/rh-lab-haberman-w13-rough-jump-calderon-3d": {
+      "full_name": "ChironTheCentaur/rh-lab-haberman-w13-rough-jump-calderon-3d",
+      "head_sha": "c7734d2baad4f74dab702454d6d8ef577c22b24b",
+      "bundle": "bundles/ChironTheCentaur__rh-lab-haberman-w13-rough-jump-calderon-3d.tar.gz",
+      "bundle_bytes": 5015369,
+      "lean_files": 411,
+      "sha256": "d577c4ac2d614d3bf82820f8f25e74634e5bf314b969319ce4e5968a783bbe7e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:29Z"
     }
   }
 }
