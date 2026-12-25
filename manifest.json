@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-25T06:43:42Z",
+  "updated_at_utc": "2026-12-25T06:43:47Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -5956,13 +5956,13 @@
     },
     "Seasawher/mathlib4-help": {
       "full_name": "Seasawher/mathlib4-help",
-      "head_sha": "41a13c8934c3c9476ef05e427200a93f86cec13b",
+      "head_sha": "7b39de9966a4328dc40e2293be726b0e1bff7d0a",
       "bundle": "bundles/Seasawher__mathlib4-help.tar.gz",
-      "bundle_bytes": 5086,
+      "bundle_bytes": 5088,
       "lean_files": 5,
-      "sha256": "d4c382d3342e87c167ee69bc86b6a62bb923985a0fc47b0013cc8b35ff73ca3d",
+      "sha256": "e8d4b2cbfdf82ce8b62559f6633f0679d7e7f6d80ee9ea3b8cb7498eaa2fc35a",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T06:42:11Z"
+      "updated_at_utc": "2026-12-25T06:41:57Z"
     },
     "rupakm/leslie": {
       "full_name": "rupakm/leslie",
@@ -15855,13 +15855,13 @@
     },
     "HemangKumawat/bioem-rs": {
       "full_name": "HemangKumawat/bioem-rs",
-      "head_sha": "71f4e9a96a780ae817e3112d036c5f32ed3cfc72",
+      "head_sha": "db883a5fa23192e20968764ecb5d837539b15030",
       "bundle": "bundles/HemangKumawat__bioem-rs.tar.gz",
-      "bundle_bytes": 91602,
+      "bundle_bytes": 91591,
       "lean_files": 29,
-      "sha256": "324e31a7c1feeef0487798f7fba60522b9c9bbaa41b040cce704e3ee0f5efcbf",
+      "sha256": "9443afa57164dca0cfcd8342085f54cc6e22a98aa60317a1e1edd71023dfcfe1",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:32Z"
+      "updated_at_utc": "2026-12-25T06:41:57Z"
     },
     "Lean-Client/lean-Solana-client": {
       "full_name": "Lean-Client/lean-Solana-client",
@@ -19725,13 +19725,13 @@
     },
     "or4nge19/pseudo-riemannian": {
       "full_name": "or4nge19/pseudo-riemannian",
-      "head_sha": "a85566495fc181a0d091434ff11ea4ac45c1534f",
+      "head_sha": "f1a4f6f3fec10ca084a8f417ee8c572bb08e495f",
       "bundle": "bundles/or4nge19__pseudo-riemannian.tar.gz",
-      "bundle_bytes": 2965694,
-      "lean_files": 836,
-      "sha256": "58b161789df920fa34873d79ef826da64e0d04cd64516dcef2c5ab6ac93b86b0",
+      "bundle_bytes": 2981785,
+      "lean_files": 842,
+      "sha256": "a34366a89b5e29e3d548ec06dfab6edcea5399793411d5e3ae3bc9f4e0ee355e",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T06:42:11Z"
+      "updated_at_utc": "2026-12-25T06:41:58Z"
     },
     "wingsyuyi-satori/math-research": {
       "full_name": "wingsyuyi-satori/math-research",
@@ -25325,23 +25325,23 @@
     },
     "linh-math-proofs/campos-morris-2612-11595-c4ab4903e": {
       "full_name": "linh-math-proofs/campos-morris-2612-11595-c4ab4903e",
-      "head_sha": "2787e740a2c768fe33c685b2f5372a763a9d0438",
+      "head_sha": "bec104b6e470de1f9b10d6ae20442b107267c8ce",
       "bundle": "bundles/linh-math-proofs__campos-morris-2612-11595-c4ab4903e.tar.gz",
-      "bundle_bytes": 226854,
+      "bundle_bytes": 227125,
       "lean_files": 17,
-      "sha256": "bdccd8a48d75e7a66724fa16c1b826f8b793a0bd69a63b346ba58421e81824fd",
+      "sha256": "e1304cb6d648a6bd973e387823f3b84e382a7590bfd93523c635d8e42b542937",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T06:42:09Z"
+      "updated_at_utc": "2026-12-25T06:41:56Z"
     },
     "fritzo/hstar-lean": {
       "full_name": "fritzo/hstar-lean",
-      "head_sha": "8e5f71ce220edbcbb9dc2baf47d8b7ddad127188",
+      "head_sha": "6f590cb14dda8af2e093116b807106637f3719e3",
       "bundle": "bundles/fritzo__hstar-lean.tar.gz",
-      "bundle_bytes": 2382492,
-      "lean_files": 953,
-      "sha256": "08e5c0e7adf299405a40984b0ebb71c8c019d618f1322f0a3436c838a8763b8b",
+      "bundle_bytes": 2405761,
+      "lean_files": 955,
+      "sha256": "bd723f8ed7ae023f774ba91176516af40f25b6563290237ed75d18ca60922a3b",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T06:42:13Z"
+      "updated_at_utc": "2026-12-25T06:41:58Z"
     },
     "formal-js/lean262": {
       "full_name": "formal-js/lean262",
@@ -29115,13 +29115,13 @@
     },
     "lucianjasperdomeisen/beat-lieb": {
       "full_name": "lucianjasperdomeisen/beat-lieb",
-      "head_sha": "0733dc27436c72e1c9dee38920f9f807c0a58030",
+      "head_sha": "c8b19653296916cf5f0909c9fb13bb9654779d92",
       "bundle": "bundles/lucianjasperdomeisen__beat-lieb.tar.gz",
-      "bundle_bytes": 1216610,
-      "lean_files": 134,
-      "sha256": "ff8501cb12d2999c8d0419811b182386a5e952836066d8c382d8e916901c1d85",
+      "bundle_bytes": 2362421,
+      "lean_files": 259,
+      "sha256": "379721e7ffbdd9b76f043bc0f15d9354f03ffae605bca41af5d24fe71fa9a6e3",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T18:34:51Z"
+      "updated_at_utc": "2026-12-25T06:42:00Z"
     },
     "haoruilee/jsp-000711-lean": {
       "full_name": "haoruilee/jsp-000711-lean",
@@ -38122,6 +38122,96 @@
       "sha256": "ab59037b207673c73f3e46e13e2538fd8a5815d0f4977a469a39b02f264b5fd5",
       "status": "updated",
       "updated_at_utc": "2026-12-25T06:41:55Z"
+    },
+    "david44hello/paper_shannon-capacity-finite-attainment-undecidable": {
+      "full_name": "david44hello/paper_shannon-capacity-finite-attainment-undecidable",
+      "head_sha": "62993ef9a2494207bbab6a073e5d5a59b8332440",
+      "bundle": "bundles/david44hello__paper_shannon-capacity-finite-attainment-undecidable.tar.gz",
+      "bundle_bytes": 4305240,
+      "lean_files": 1380,
+      "sha256": "24b6b8156824ee06368690df6155a808d9d9fa5e7b9f0b92ca0847375b6d9f7d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:56Z"
+    },
+    "linrock/math-proofs": {
+      "full_name": "linrock/math-proofs",
+      "head_sha": "994b4c04dc4cf77c4b27364e27f179622104c681",
+      "bundle": "bundles/linrock__math-proofs.tar.gz",
+      "bundle_bytes": 5435701,
+      "lean_files": 863,
+      "sha256": "041d1ed0bcee4741d152adf06dee57eb8be420e1b2abc9218cb93494d2241501",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:57Z"
+    },
+    "troyjlee/tcs-formalizations": {
+      "full_name": "troyjlee/tcs-formalizations",
+      "head_sha": "a0ce13ed0fa264f051c1278e039596ce65557fa4",
+      "bundle": "bundles/troyjlee__tcs-formalizations.tar.gz",
+      "bundle_bytes": 4064078,
+      "lean_files": 1789,
+      "sha256": "9d04c24b9a27a0757f6c39c505ccf0bed764eeb9a658d6acfc0423883f4759c7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:57Z"
+    },
+    "david44hello/paper_bermond-1978-conjecture-cartesian-products": {
+      "full_name": "david44hello/paper_bermond-1978-conjecture-cartesian-products",
+      "head_sha": "2898b35c1d7bb0511476083d51d0d79c3021caaf",
+      "bundle": "bundles/david44hello__paper_bermond-1978-conjecture-cartesian-products.tar.gz",
+      "bundle_bytes": 625033,
+      "lean_files": 180,
+      "sha256": "c917d73ab8af395c703a5c752dd42994b8329b29c5ebe277041442524a9cb17a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:58Z"
+    },
+    "tomasztarlowski/atiyah-sutcliffe-counterexamples": {
+      "full_name": "tomasztarlowski/atiyah-sutcliffe-counterexamples",
+      "head_sha": "6240556d8c00507a36dcc2083ce8a2d22ca21701",
+      "bundle": "bundles/tomasztarlowski__atiyah-sutcliffe-counterexamples.tar.gz",
+      "bundle_bytes": 2464874,
+      "lean_files": 11,
+      "sha256": "28543046598f89d53a1ff7b00a7bb0de118422a0f52862c7059ac3da938fef48",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:58Z"
+    },
+    "vltanh/lean4-morrey": {
+      "full_name": "vltanh/lean4-morrey",
+      "head_sha": "a7a9a583ad05f36ca7b6db2ac22f9f4434e4ee6f",
+      "bundle": "bundles/vltanh__lean4-morrey.tar.gz",
+      "bundle_bytes": 621139,
+      "lean_files": 123,
+      "sha256": "498bc181ef486fd7b6d6d7196de716eb463ad65f226ba06281af503fff976442",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:58Z"
+    },
+    "nuuttikuosa/finite-dynamics-division-lean": {
+      "full_name": "nuuttikuosa/finite-dynamics-division-lean",
+      "head_sha": "3bc084deabea07df201aa032f1364bd00f619b23",
+      "bundle": "bundles/nuuttikuosa__finite-dynamics-division-lean.tar.gz",
+      "bundle_bytes": 1840783,
+      "lean_files": 658,
+      "sha256": "5619b9e83fca18ad71bb0de68cbc80c3e032be75ab75442d0e26f674d10ee9ab",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:59Z"
+    },
+    "vltanh/lean4-origami-torus": {
+      "full_name": "vltanh/lean4-origami-torus",
+      "head_sha": "781dc129184bf02e7428e35466c75030e63105a7",
+      "bundle": "bundles/vltanh__lean4-origami-torus.tar.gz",
+      "bundle_bytes": 527016,
+      "lean_files": 189,
+      "sha256": "39b2c952c3703baac2339f464c64a52e0c19d6f3a076e703f759bfbba1b34ba8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:59Z"
+    },
+    "MColbrook/forsythe-restarted-cg": {
+      "full_name": "MColbrook/forsythe-restarted-cg",
+      "head_sha": "ad74ad8021b17c5294d368a338ca7c8b1c7015eb",
+      "bundle": "bundles/MColbrook__forsythe-restarted-cg.tar.gz",
+      "bundle_bytes": 5396526,
+      "lean_files": 3008,
+      "sha256": "ca27776278cc55242a03e049e5cd167f188051a9cba79898598395a2aa3c6195",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:42:00Z"
     }
   }
 }
