@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-25T06:41:15Z",
+  "updated_at_utc": "2026-12-25T06:41:22Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -27305,13 +27305,13 @@
     },
     "mathdiscoveries/arxiv-1701-04472-fixed-points-morphisms": {
       "full_name": "mathdiscoveries/arxiv-1701-04472-fixed-points-morphisms",
-      "head_sha": "9bd17b97fd5822cd733d7be4461be8e4330254b7",
+      "head_sha": "6110d768d59a9321bef0b03f024b6cb97d247e90",
       "bundle": "bundles/mathdiscoveries__arxiv-1701-04472-fixed-points-morphisms.tar.gz",
       "bundle_bytes": 27517,
       "lean_files": 7,
-      "sha256": "0d8d80dd3a1b39e21717aace39f20af79f65b565ce33adf4b09ed114189c7b2d",
+      "sha256": "982a8caa4133bf8870f329d5f2e4660a746129b63ff28eea76921a0c0797fb98",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T18:34:32Z"
+      "updated_at_utc": "2026-12-25T06:41:07Z"
     },
     "haoruilee/jsp-000728-lean": {
       "full_name": "haoruilee/jsp-000728-lean",
@@ -34762,6 +34762,146 @@
       "sha256": "8e508fa04a24c411eb3b3e2c4dec11996b34c1c26ad5e56a0941a60fb1f7aad5",
       "status": "updated",
       "updated_at_utc": "2026-12-25T06:41:06Z"
+    },
+    "dicipler-pixel/gauge-gap-lean": {
+      "full_name": "dicipler-pixel/gauge-gap-lean",
+      "head_sha": "3ee1a388af23f8e33e503a7b1597b13c53cf936e",
+      "bundle": "bundles/dicipler-pixel__gauge-gap-lean.tar.gz",
+      "bundle_bytes": 20809,
+      "lean_files": 9,
+      "sha256": "0c73498cd3e0645621ba64e82139d1489c7b47ac3e7db51e6fe131ae2df0496b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:06Z"
+    },
+    "Ranbaixin/lean-m519876-383c1d94": {
+      "full_name": "Ranbaixin/lean-m519876-383c1d94",
+      "head_sha": "eaf925c4faaaa3f2a9ffd6085a1cde450ac8acbb",
+      "bundle": "bundles/Ranbaixin__lean-m519876-383c1d94.tar.gz",
+      "bundle_bytes": 44462,
+      "lean_files": 2,
+      "sha256": "c936ec9745ef54ba2b08200afb3c0f0b6267b8a4dc73a3058ddc22e993a292c0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:06Z"
+    },
+    "jbkjr/binary-negative-dependence": {
+      "full_name": "jbkjr/binary-negative-dependence",
+      "head_sha": "40219e4f633838fb47dccab19150836b556ca9cc",
+      "bundle": "bundles/jbkjr__binary-negative-dependence.tar.gz",
+      "bundle_bytes": 28796,
+      "lean_files": 19,
+      "sha256": "e7a9ae422b02397c8d45d6a220c5cb23065240a66bf5e878afd65860caf1d328",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:06Z"
+    },
+    "barislabs/green-13-exponent-five": {
+      "full_name": "barislabs/green-13-exponent-five",
+      "head_sha": "a90b135792e73587400533785be100037e918c78",
+      "bundle": "bundles/barislabs__green-13-exponent-five.tar.gz",
+      "bundle_bytes": 44161,
+      "lean_files": 3,
+      "sha256": "85664cc9920bf571ad0a166d7a00ff875cf1e6abc1a98fb9b83d941a811a243d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:06Z"
+    },
+    "Inaccessible-Aleph/erdos-83-ak-proofs": {
+      "full_name": "Inaccessible-Aleph/erdos-83-ak-proofs",
+      "head_sha": "d4bfab2963ec2fec0964765ab20d19925f82e154",
+      "bundle": "bundles/Inaccessible-Aleph__erdos-83-ak-proofs.tar.gz",
+      "bundle_bytes": 41437,
+      "lean_files": 6,
+      "sha256": "694b542ced7fee74093f26426461968e837e69cfc6febb7951a174f9abae9518",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:06Z"
+    },
+    "truth-mines/online-list-edge-colouring-counterexample": {
+      "full_name": "truth-mines/online-list-edge-colouring-counterexample",
+      "head_sha": "4e1f19395224249d74e876b935672eb8b06d6edd",
+      "bundle": "bundles/truth-mines__online-list-edge-colouring-counterexample.tar.gz",
+      "bundle_bytes": 35834,
+      "lean_files": 13,
+      "sha256": "d4a61c4288d0982e6b44d6edbe9285c335a6754db0bb88196d6efbd763085175",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:06Z"
+    },
+    "WenVil/odd-part-two-pow-fact": {
+      "full_name": "WenVil/odd-part-two-pow-fact",
+      "head_sha": "296153ecb4ec8b960b587d42d427cce8b2fc48be",
+      "bundle": "bundles/WenVil__odd-part-two-pow-fact.tar.gz",
+      "bundle_bytes": 38525,
+      "lean_files": 8,
+      "sha256": "a9dadd18b44b3e3b494e0c8e341a9c7ed5404afa771518a1a22d6acacd270493",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:06Z"
+    },
+    "zblore/oqp37-lean": {
+      "full_name": "zblore/oqp37-lean",
+      "head_sha": "4e39b1d778c7988dc4bbd14b90c2d6446c5a77bc",
+      "bundle": "bundles/zblore__oqp37-lean.tar.gz",
+      "bundle_bytes": 33872,
+      "lean_files": 10,
+      "sha256": "8e6bbbd29ede70f420d21409d863459e75809583b8d5e0332282fa15e0b06fd4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:06Z"
+    },
+    "Dominik-O22/erdos526-covering": {
+      "full_name": "Dominik-O22/erdos526-covering",
+      "head_sha": "9cdb11ac6e6aa9f6a108b1e92deece763c10be13",
+      "bundle": "bundles/Dominik-O22__erdos526-covering.tar.gz",
+      "bundle_bytes": 40924,
+      "lean_files": 12,
+      "sha256": "789dfec699b3e2326c420fb1a6c5dee6616335cc895ecba1c705556959e90a14",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:06Z"
+    },
+    "ZiconMiyonowiki/model-theory-lean-KZ-SPOK": {
+      "full_name": "ZiconMiyonowiki/model-theory-lean-KZ-SPOK",
+      "head_sha": "4e230f91ab6ebea061a0214313e9618898d07513",
+      "bundle": "bundles/ZiconMiyonowiki__model-theory-lean-KZ-SPOK.tar.gz",
+      "bundle_bytes": 12996,
+      "lean_files": 3,
+      "sha256": "ba55b6f6e304d67bb8cb1a8650a87ac5b28ef021020409b68ff2574fa3de6934",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:06Z"
+    },
+    "fireflyprotector/lander-conjecture-lean": {
+      "full_name": "fireflyprotector/lander-conjecture-lean",
+      "head_sha": "93c131f4ad2082bf1a164446381b73086c75a5a5",
+      "bundle": "bundles/fireflyprotector__lander-conjecture-lean.tar.gz",
+      "bundle_bytes": 37954,
+      "lean_files": 8,
+      "sha256": "58bb5e667ac5df7f99939815dbdfdd4bf7069d87ae3e783d5f79593ca6646331",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:06Z"
+    },
+    "QuantQJ/palomar-zeckendorf-game": {
+      "full_name": "QuantQJ/palomar-zeckendorf-game",
+      "head_sha": "98ecf91d576474810c638a5e976d6b00eb7055d3",
+      "bundle": "bundles/QuantQJ__palomar-zeckendorf-game.tar.gz",
+      "bundle_bytes": 33253,
+      "lean_files": 10,
+      "sha256": "f356b6d6e3846adea1d66dc3f5c6e987f2085a922bd73ef106194b7e491305df",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:07Z"
+    },
+    "joangorting/ainders-mir-corridors-lean4": {
+      "full_name": "joangorting/ainders-mir-corridors-lean4",
+      "head_sha": "f1437369165d00f74b08c8fc21527f81622b27bf",
+      "bundle": "bundles/joangorting__ainders-mir-corridors-lean4.tar.gz",
+      "bundle_bytes": 43242,
+      "lean_files": 14,
+      "sha256": "2ec43627ef34792a2660561f41f7fa72b345e08ad6a29ac1228d1847d9553c25",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:07Z"
+    },
+    "acikgozibrahim032-hub/erdos688-lean4-proof": {
+      "full_name": "acikgozibrahim032-hub/erdos688-lean4-proof",
+      "head_sha": "fd931df10117ffc629fdbb69bc970b7a485ff142",
+      "bundle": "bundles/acikgozibrahim032-hub__erdos688-lean4-proof.tar.gz",
+      "bundle_bytes": 36209,
+      "lean_files": 4,
+      "sha256": "062974f33eb41d6a5c98f4f0a0d27c53c83b03efc58ad2c32dcb51b7a1e0e7dc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:07Z"
     }
   }
 }
