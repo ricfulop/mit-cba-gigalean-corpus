@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-25T06:43:52Z",
+  "updated_at_utc": "2026-12-25T06:43:57Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -1847,13 +1847,13 @@
     },
     "dwrensha/compfiles": {
       "full_name": "dwrensha/compfiles",
-      "head_sha": "43576701e1f1256106ed327e47aa07ffd4483f42",
+      "head_sha": "640d5c67cb71b9c64acb16e0802ad5dbbafe295e",
       "bundle": "bundles/dwrensha__compfiles.tar.gz",
-      "bundle_bytes": 1990957,
-      "lean_files": 676,
-      "sha256": "e1366e8b147c46094d1d65428db8d3d2ee8d8c7eee81358e0bfe19e99e627bfd",
+      "bundle_bytes": 2030292,
+      "lean_files": 683,
+      "sha256": "399f705bd11fbd3baabd14d26d93e9e2ad310361696270dbcab04f6a6249f241",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T06:42:16Z"
+      "updated_at_utc": "2026-12-25T06:42:06Z"
     },
     "AxiomMath/ClusterAlgebras": {
       "full_name": "AxiomMath/ClusterAlgebras",
@@ -15825,13 +15825,13 @@
     },
     "dsanchezp18/leyes-ecuador-lean": {
       "full_name": "dsanchezp18/leyes-ecuador-lean",
-      "head_sha": "127f9fd648bf8e174ad5f556fa46bbd1bacecb64",
+      "head_sha": "a2c8fad0df8eaae113c7c74361177ceced79a902",
       "bundle": "bundles/dsanchezp18__leyes-ecuador-lean.tar.gz",
-      "bundle_bytes": 1155398,
-      "lean_files": 347,
-      "sha256": "0157c2375788663243e12b1871af0c9bfd27df71378714b5ad2590d64c9ffec6",
+      "bundle_bytes": 1202143,
+      "lean_files": 355,
+      "sha256": "8e249fee5479f88616e1d596939b65e215551b9aa4cdbfa0a0601a0c769039be",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T06:41:05Z"
+      "updated_at_utc": "2026-12-25T06:42:08Z"
     },
     "intgrah/metalean": {
       "full_name": "intgrah/metalean",
@@ -19495,13 +19495,13 @@
     },
     "valargroup/bonsai": {
       "full_name": "valargroup/bonsai",
-      "head_sha": "862d326fe7866782465a610176bed8784dc75123",
+      "head_sha": "e73a5238a5751795eda335c61302bc4843ee253e",
       "bundle": "bundles/valargroup__bonsai.tar.gz",
-      "bundle_bytes": 1253556,
-      "lean_files": 311,
-      "sha256": "26fbea4a5d1fd68b11dd839b0f477bdf50449152a6ac2446b2d106cb6000d9fe",
+      "bundle_bytes": 1258860,
+      "lean_files": 313,
+      "sha256": "8acbfc20d9dbfbae73434258fa6d66fd6433169ed0f4995b253a908d458789c0",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T06:42:15Z"
+      "updated_at_utc": "2026-12-25T06:42:05Z"
     },
     "mathdiscoveries/run-game-on-the-integers": {
       "full_name": "mathdiscoveries/run-game-on-the-integers",
@@ -34105,13 +34105,13 @@
     },
     "david44hello/paper_heisenberg-ferromagnet-dyson": {
       "full_name": "david44hello/paper_heisenberg-ferromagnet-dyson",
-      "head_sha": "8edd3bb776410b6cb597da63615c51e3cc926b24",
+      "head_sha": "a493274918833a7e585ea697fa2bccc5c1487d21",
       "bundle": "bundles/david44hello__paper_heisenberg-ferromagnet-dyson.tar.gz",
-      "bundle_bytes": 1736392,
+      "bundle_bytes": 1736373,
       "lean_files": 387,
-      "sha256": "4eb1fd34d6eef1ecc959e85dfcaa9b86c1fda2c794d9dee7614408d1798e79c0",
+      "sha256": "f121121c913fb1bdecf48b9a30d002272d12eb8920ad482b056af09e21adb7fb",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T18:34:56Z"
+      "updated_at_utc": "2026-12-25T06:42:07Z"
     },
     "david44hello/paper_spherical-crystallization": {
       "full_name": "david44hello/paper_spherical-crystallization",
@@ -38292,6 +38292,116 @@
       "sha256": "a253202e4afb9b923486135ea18acbd8c517c8155a9935de7a613295ccc153cd",
       "status": "updated",
       "updated_at_utc": "2026-12-25T06:42:04Z"
+    },
+    "0thernes/coded-pir-mlwe-complexity-lab": {
+      "full_name": "0thernes/coded-pir-mlwe-complexity-lab",
+      "head_sha": "87187302007b08e10eb0d7a519b0932cde95ed36",
+      "bundle": "bundles/0thernes__coded-pir-mlwe-complexity-lab.tar.gz",
+      "bundle_bytes": 388219,
+      "lean_files": 25,
+      "sha256": "5c7281496d7748d1e3049d4ecdd4a1f31588be08e23e6f0d4abc4ed0233ae49e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:42:04Z"
+    },
+    "kryptonite309/binary-edit-distance-finite-tests": {
+      "full_name": "kryptonite309/binary-edit-distance-finite-tests",
+      "head_sha": "e1b8c345f04f2f9f114f3ba553ff4d15581721df",
+      "bundle": "bundles/kryptonite309__binary-edit-distance-finite-tests.tar.gz",
+      "bundle_bytes": 287878,
+      "lean_files": 95,
+      "sha256": "922c9e8bff81bf41e3f5d49c59086fb3540a3e7770691f8461d05468ba143863",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:42:05Z"
+    },
+    "david44hello/paper_rukolaine-1986-cyclic-induction": {
+      "full_name": "david44hello/paper_rukolaine-1986-cyclic-induction",
+      "head_sha": "9609123f5b258ae217934b766a727ca20046e326",
+      "bundle": "bundles/david44hello__paper_rukolaine-1986-cyclic-induction.tar.gz",
+      "bundle_bytes": 1394392,
+      "lean_files": 53,
+      "sha256": "cb2292899cf727bfeb53d75b4012510b83722774287f11c26d2d24336d139533",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:42:05Z"
+    },
+    "mackiannii/forge-math-results": {
+      "full_name": "mackiannii/forge-math-results",
+      "head_sha": "0ccb65f0c34d54c52d99b4bb04e4ce61a47b0973",
+      "bundle": "bundles/mackiannii__forge-math-results.tar.gz",
+      "bundle_bytes": 281621,
+      "lean_files": 69,
+      "sha256": "919bf7350c237dcb9fb06da091d8fd57a6067e1f4c49e8438e0e42f013555b28",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:42:05Z"
+    },
+    "david44hello/paper_anderson-quantum-diffusion-no-time-limit": {
+      "full_name": "david44hello/paper_anderson-quantum-diffusion-no-time-limit",
+      "head_sha": "5af21e207fa115d95e46453d98d883969b76ce5d",
+      "bundle": "bundles/david44hello__paper_anderson-quantum-diffusion-no-time-limit.tar.gz",
+      "bundle_bytes": 3054933,
+      "lean_files": 1166,
+      "sha256": "7c41de76be97f3fede72c9c6aea27bb5658d7ca80ef807771ad10304b930c7f3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:42:06Z"
+    },
+    "jtraverso/tuza-norin-sun-palomar": {
+      "full_name": "jtraverso/tuza-norin-sun-palomar",
+      "head_sha": "4c56161075bf0915c94a6749fe77d40dcd54e0a4",
+      "bundle": "bundles/jtraverso__tuza-norin-sun-palomar.tar.gz",
+      "bundle_bytes": 581850,
+      "lean_files": 197,
+      "sha256": "ef367b3031f24ace4d6aa915a787f0be754cc8ec92a8575c0c941696928d0354",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:42:07Z"
+    },
+    "0thernes/cayley-dickson-terrace-frontier": {
+      "full_name": "0thernes/cayley-dickson-terrace-frontier",
+      "head_sha": "7e2a03df34c91e57e4466758fc255456bfbff4af",
+      "bundle": "bundles/0thernes__cayley-dickson-terrace-frontier.tar.gz",
+      "bundle_bytes": 146896,
+      "lean_files": 16,
+      "sha256": "7b8121558767b9caf0a6cab855f7fde96f5391c38337124f23d6f559baaaddd3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:42:07Z"
+    },
+    "stksk310/NS-P20-Lean": {
+      "full_name": "stksk310/NS-P20-Lean",
+      "head_sha": "984d6c95261f5ed4cd9b67d02273546921e1fdb0",
+      "bundle": "bundles/stksk310__NS-P20-Lean.tar.gz",
+      "bundle_bytes": 3569123,
+      "lean_files": 2663,
+      "sha256": "f77cdac69e798d77c7747dd7a52d4b51f20d1164c347fe3b2a5851d3389bb8fa",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:42:08Z"
+    },
+    "F-Najman/formalization_papers": {
+      "full_name": "F-Najman/formalization_papers",
+      "head_sha": "d545bab9ba483111ef6fcb3ef2a490ae46e157b6",
+      "bundle": "bundles/F-Najman__formalization_papers.tar.gz",
+      "bundle_bytes": 7347996,
+      "lean_files": 3166,
+      "sha256": "c8eb566e6698b5d02a33966a00fdb6f2bad7e5dfa613267613c0a3a7875a051c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:42:08Z"
+    },
+    "0thernes/kochen-specker-extremal-lab": {
+      "full_name": "0thernes/kochen-specker-extremal-lab",
+      "head_sha": "adba78c4b1e95ff1a5f473897c15aee2236932d8",
+      "bundle": "bundles/0thernes__kochen-specker-extremal-lab.tar.gz",
+      "bundle_bytes": 44795,
+      "lean_files": 9,
+      "sha256": "f2b420be31b399a5551d841ad5e472b7811860f866d20a2e63c8401e110c6b69",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:42:09Z"
+    },
+    "Justus42/sirs-global-stability": {
+      "full_name": "Justus42/sirs-global-stability",
+      "head_sha": "2cae0745c3749340f841fe5497dbd23cec1105ea",
+      "bundle": "bundles/Justus42__sirs-global-stability.tar.gz",
+      "bundle_bytes": 1858714,
+      "lean_files": 351,
+      "sha256": "b23a378c372c5fcb106254ec41396578e2f60b12fbaefae22271e3c3917570d6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:42:09Z"
     }
   }
 }
