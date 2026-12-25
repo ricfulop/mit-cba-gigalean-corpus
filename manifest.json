@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-25T18:34:39Z",
+  "updated_at_utc": "2026-12-25T18:34:44Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -38962,6 +38962,156 @@
       "sha256": "5fd9ccd063bfbab8256bbfd1367c14d9ed0936df4e553176571c62b805886162",
       "status": "updated",
       "updated_at_utc": "2026-12-25T18:34:39Z"
+    },
+    "benthecarman/erdos-389-396-hypothesis-h": {
+      "full_name": "benthecarman/erdos-389-396-hypothesis-h",
+      "head_sha": "e16ea877bb29654c3a0b05621089cc9612159905",
+      "bundle": "bundles/benthecarman__erdos-389-396-hypothesis-h.tar.gz",
+      "bundle_bytes": 295277,
+      "lean_files": 16,
+      "sha256": "5d7f3a506bda306cd3383c644b8fd619fde2ea87c37bccc9a810aa179e133e99",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:39Z"
+    },
+    "bibek-nagpal/nanofluid-formalization-lean": {
+      "full_name": "bibek-nagpal/nanofluid-formalization-lean",
+      "head_sha": "764008d1e96aa684d42809b80c985ebd785377b4",
+      "bundle": "bundles/bibek-nagpal__nanofluid-formalization-lean.tar.gz",
+      "bundle_bytes": 242616,
+      "lean_files": 47,
+      "sha256": "748131c3dad976329426b83f22a2eeee79a504508bf166e78bebb6971805b9be",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:40Z"
+    },
+    "bibek-nagpal/extremal-combinatorics-lean": {
+      "full_name": "bibek-nagpal/extremal-combinatorics-lean",
+      "head_sha": "7625bfed495600935d6e45ae0adbd4708486a1ef",
+      "bundle": "bundles/bibek-nagpal__extremal-combinatorics-lean.tar.gz",
+      "bundle_bytes": 19569,
+      "lean_files": 13,
+      "sha256": "e38940d239db7a5fdb58b1e173330ef8d51e8e647b680f5a38004db14b286a2f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:40Z"
+    },
+    "david44hello/paper_alon-tarsi-1992-congruences": {
+      "full_name": "david44hello/paper_alon-tarsi-1992-congruences",
+      "head_sha": "c856aef1b5a703523d56068987eaf369d45b04da",
+      "bundle": "bundles/david44hello__paper_alon-tarsi-1992-congruences.tar.gz",
+      "bundle_bytes": 322353,
+      "lean_files": 21,
+      "sha256": "506b72f1db070a4958dfacdee7291ca8e91c2d8c628efd73fe7bd4df718fe6cc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:40Z"
+    },
+    "catalin-carstea/anisotropic-calderon-lean": {
+      "full_name": "catalin-carstea/anisotropic-calderon-lean",
+      "head_sha": "07911e39645defb3fb296d823ead5b7623127f3f",
+      "bundle": "bundles/catalin-carstea__anisotropic-calderon-lean.tar.gz",
+      "bundle_bytes": 1873381,
+      "lean_files": 1251,
+      "sha256": "9e0a7674a0bc117ef0ac9f3a8f642e4d922509fd743b681779d211cfcff955c7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:40Z"
+    },
+    "david44hello/paper_cereceda-2007-conjecture-bipartite-2-degenerate": {
+      "full_name": "david44hello/paper_cereceda-2007-conjecture-bipartite-2-degenerate",
+      "head_sha": "3d9804cd7666de4a360d2ef685575386bcaf377d",
+      "bundle": "bundles/david44hello__paper_cereceda-2007-conjecture-bipartite-2-degenerate.tar.gz",
+      "bundle_bytes": 193382,
+      "lean_files": 75,
+      "sha256": "68dede4bd0b9c4fd0ef507db11277046dd61c80e7835ae6672311ea795d9fdda",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:40Z"
+    },
+    "david44hello/paper_cranston-li-su-wang-xu-2026-conjecture": {
+      "full_name": "david44hello/paper_cranston-li-su-wang-xu-2026-conjecture",
+      "head_sha": "ebcd50d0d33ebd215f012df1ee27966e40d3d83c",
+      "bundle": "bundles/david44hello__paper_cranston-li-su-wang-xu-2026-conjecture.tar.gz",
+      "bundle_bytes": 136495,
+      "lean_files": 59,
+      "sha256": "032cd8eb568d4ba9c9326eb49768661a1c8da68fe7c3c3e7f79872bbda8fb353",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:41Z"
+    },
+    "david44hello/paper_cerny-1969-conjecture-quasi-eulerian": {
+      "full_name": "david44hello/paper_cerny-1969-conjecture-quasi-eulerian",
+      "head_sha": "1b27dba8110af09039be805ce5d6e23ff1196053",
+      "bundle": "bundles/david44hello__paper_cerny-1969-conjecture-quasi-eulerian.tar.gz",
+      "bundle_bytes": 180179,
+      "lean_files": 55,
+      "sha256": "99b60967b75152a36973712c0d3e1efb067b2bc8cccd786b05de8e47c194b37d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:41Z"
+    },
+    "david44hello/paper_erdos-1974-distance-product": {
+      "full_name": "david44hello/paper_erdos-1974-distance-product",
+      "head_sha": "841afab9ddf40f22cf4d86aa8cabe259af78bd23",
+      "bundle": "bundles/david44hello__paper_erdos-1974-distance-product.tar.gz",
+      "bundle_bytes": 126967,
+      "lean_files": 40,
+      "sha256": "190188451495baa1a245a5684f5ade84dd5715b83e4d75fd47751a3bdd716408",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:41Z"
+    },
+    "david44hello/paper_esperet-2025-flow-reconfiguration": {
+      "full_name": "david44hello/paper_esperet-2025-flow-reconfiguration",
+      "head_sha": "c40976d98d8360942ffed78823295f854d752782",
+      "bundle": "bundles/david44hello__paper_esperet-2025-flow-reconfiguration.tar.gz",
+      "bundle_bytes": 346611,
+      "lean_files": 29,
+      "sha256": "89c224093109cb660fd14c9c6a3e452ee68a339aa6739e85433e7c91ec50687b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:41Z"
+    },
+    "david44hello/paper_fejes-toth-1979-strong-solidity-7-3": {
+      "full_name": "david44hello/paper_fejes-toth-1979-strong-solidity-7-3",
+      "head_sha": "78fb39c59dd80f005065d92ad5c0446f981be8c9",
+      "bundle": "bundles/david44hello__paper_fejes-toth-1979-strong-solidity-7-3.tar.gz",
+      "bundle_bytes": 193821,
+      "lean_files": 27,
+      "sha256": "aa67c8f1b181968fdb8a90e09bdd4f2f1874f50db5c39bd03175c05c2e3d5c4e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:41Z"
+    },
+    "david44hello/paper_holland-1977-1984-bloch-zygmund": {
+      "full_name": "david44hello/paper_holland-1977-1984-bloch-zygmund",
+      "head_sha": "eab4d984d32794b0fca9b102288d102523741b71",
+      "bundle": "bundles/david44hello__paper_holland-1977-1984-bloch-zygmund.tar.gz",
+      "bundle_bytes": 212327,
+      "lean_files": 130,
+      "sha256": "e747f0673d2064221a13ebaa87a36f79b6f47767ac6eb918c3b9a723ace82cda",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:41Z"
+    },
+    "david44hello/paper_matsaev-1971-conjecture": {
+      "full_name": "david44hello/paper_matsaev-1971-conjecture",
+      "head_sha": "dd747b330dceb330fb4c503a3f8fcf082a80e884",
+      "bundle": "bundles/david44hello__paper_matsaev-1971-conjecture.tar.gz",
+      "bundle_bytes": 156667,
+      "lean_files": 44,
+      "sha256": "28c8342f26695f0c38f6f53929efa5b245d8a35ac1f6e93c41e0fd97d9de76b3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:42Z"
+    },
+    "david44hello/paper_liu-2018-conjecture-two-pole-test": {
+      "full_name": "david44hello/paper_liu-2018-conjecture-two-pole-test",
+      "head_sha": "06ef7136e9f0dbcf160d2ab5fc1b3269683d4d07",
+      "bundle": "bundles/david44hello__paper_liu-2018-conjecture-two-pole-test.tar.gz",
+      "bundle_bytes": 430390,
+      "lean_files": 430,
+      "sha256": "c9f65ae9abfedc2b7181f6002c00495c0ab58837165aa137fffc7014702f9d6c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:42Z"
+    },
+    "david44hello/paper_papadimitriou-yannakakis-1982-exact-matching": {
+      "full_name": "david44hello/paper_papadimitriou-yannakakis-1982-exact-matching",
+      "head_sha": "804ddc22f74622fb3696e268a33aa0461c79a541",
+      "bundle": "bundles/david44hello__paper_papadimitriou-yannakakis-1982-exact-matching.tar.gz",
+      "bundle_bytes": 989603,
+      "lean_files": 327,
+      "sha256": "e43f7cf9b851ebe5b215e6e5bc1292a62c8f369656d499e733d0480bc9a33729",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:34:42Z"
     }
   }
 }
