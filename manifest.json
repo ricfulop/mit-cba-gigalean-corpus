@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-25T18:35:56Z",
+  "updated_at_utc": "2026-12-25T18:36:00Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -28335,13 +28335,13 @@
     },
     "joangorting/ainders-korenblum-68a-palomar": {
       "full_name": "joangorting/ainders-korenblum-68a-palomar",
-      "head_sha": "aab670252e15acedeefa7036daa9fdb853617a6f",
+      "head_sha": "60d79cce2179c336fcdde98471a03745063ae9d8",
       "bundle": "bundles/joangorting__ainders-korenblum-68a-palomar.tar.gz",
-      "bundle_bytes": 114215,
+      "bundle_bytes": 114428,
       "lean_files": 16,
-      "sha256": "39f1885f6af1ad2006a5201988fa5b8951561d768cb0090098639c7446766f5f",
+      "sha256": "818b28d85db2c48cda23fd9800e7aa2712b9fb18895dc236e4ba6b005298d398",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:34:56Z"
+      "updated_at_utc": "2026-12-25T18:35:07Z"
     },
     "joangorting/ainders-gfm-inverter-stability-lean4": {
       "full_name": "joangorting/ainders-gfm-inverter-stability-lean4",
@@ -32845,13 +32845,13 @@
     },
     "fgdorais/batteries-finite-streams": {
       "full_name": "fgdorais/batteries-finite-streams",
-      "head_sha": "9b2328eae676d2a3ae904ef74093114b01623fd9",
+      "head_sha": "014436a9ebe2ded9c5466e4998c4f4d15c0d571c",
       "bundle": "bundles/fgdorais__batteries-finite-streams.tar.gz",
-      "bundle_bytes": 18115,
+      "bundle_bytes": 18114,
       "lean_files": 10,
-      "sha256": "498b5f04daae820d63460e6085dd1d6694cc20d8dcd07ed2b27624c6c803d38c",
+      "sha256": "f896b9589849dbf18261f93d586ae6d7d456f60f2982611d93c2c6896d5f6bf3",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T18:34:34Z"
+      "updated_at_utc": "2026-12-25T18:35:08Z"
     },
     "tdzl2003/LeanEuclid": {
       "full_name": "tdzl2003/LeanEuclid",
@@ -32875,13 +32875,13 @@
     },
     "joangorting/ainders-binaural-head-beamforming-lean4": {
       "full_name": "joangorting/ainders-binaural-head-beamforming-lean4",
-      "head_sha": "0a0174e52a3e93fabdb908805587a2ee056226b5",
+      "head_sha": "648fb8a157c2526b849a2bb5968eb9d3e70a7752",
       "bundle": "bundles/joangorting__ainders-binaural-head-beamforming-lean4.tar.gz",
-      "bundle_bytes": 122027,
+      "bundle_bytes": 122241,
       "lean_files": 21,
-      "sha256": "c318904a26ee9aead69dfa7142bdfe8b15d135ba97384457b459a45deb441fcd",
+      "sha256": "04d19b01988787d82eae88bf4f06c8e78608e6de75d4a4a5e2f938ddbba7d6d2",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T18:34:34Z"
+      "updated_at_utc": "2026-12-25T18:35:08Z"
     },
     "truth-mines/nearly-trivial-group-actions": {
       "full_name": "truth-mines/nearly-trivial-group-actions",
@@ -35335,13 +35335,13 @@
     },
     "rolottr/erdos-699-binomial-gcd": {
       "full_name": "rolottr/erdos-699-binomial-gcd",
-      "head_sha": "9de4a9640b5e182bbd6dbeb21d7d9bb61b8c6b9e",
+      "head_sha": "dd99909def532cd5c599c5eb0aaa944234f863e1",
       "bundle": "bundles/rolottr__erdos-699-binomial-gcd.tar.gz",
-      "bundle_bytes": 46516,
-      "lean_files": 10,
-      "sha256": "4696ebbd31f2d4378a10a082a03b90d6097d1534b08655cb24e8062219cbd717",
+      "bundle_bytes": 58764,
+      "lean_files": 11,
+      "sha256": "ac349564cbca160ef74d431e63904e885596054d81abf1e38347376b94c720c8",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:10Z"
+      "updated_at_utc": "2026-12-25T18:35:08Z"
     },
     "rolottr/erdos-1183-sublattice-bounds": {
       "full_name": "rolottr/erdos-1183-sublattice-bounds",
@@ -35485,13 +35485,13 @@
     },
     "p-gourseaud/odd_perfect_top_primes": {
       "full_name": "p-gourseaud/odd_perfect_top_primes",
-      "head_sha": "502a5e825407fd36e03cd099a2b96f33a32519b8",
+      "head_sha": "00c9bdf7f6155a979f4429d359f4dd026a798f5e",
       "bundle": "bundles/p-gourseaud__odd_perfect_top_primes.tar.gz",
-      "bundle_bytes": 89101,
+      "bundle_bytes": 89343,
       "lean_files": 10,
-      "sha256": "115279a25b68ad5b15fdc3db79e43ad1c9371eee87038a7793f7fa6955a4c5c1",
+      "sha256": "5ca936336c83b23bf2330ff534216cb5499b046d6bde17289d2b1f31e1060b7e",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:11Z"
+      "updated_at_utc": "2026-12-25T18:35:07Z"
     },
     "ehrlich-b/composition-algebras": {
       "full_name": "ehrlich-b/composition-algebras",
@@ -35585,13 +35585,13 @@
     },
     "ValentinStrach/chess-knight-raids": {
       "full_name": "ValentinStrach/chess-knight-raids",
-      "head_sha": "bec4c77156c2d9a64ff6328ae015037cadf22106",
+      "head_sha": "2cba2dcb080e8f1655330079b08d281a5bd2fc44",
       "bundle": "bundles/ValentinStrach__chess-knight-raids.tar.gz",
-      "bundle_bytes": 27675,
+      "bundle_bytes": 27742,
       "lean_files": 15,
-      "sha256": "11b05d8f90d9f27ab356f0c0441e0f2a73a0b48a27fd580df094a8c9a850ac7a",
+      "sha256": "ee0a77a9bcdd583df0278e393eac84850f4fbedbd74fa929c9bbdd54e384afae",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:12Z"
+      "updated_at_utc": "2026-12-25T18:35:08Z"
     },
     "jkfarland-bot/MixedMeanSquare": {
       "full_name": "jkfarland-bot/MixedMeanSquare",
@@ -40652,6 +40652,96 @@
       "sha256": "ddd307a9c6cd39d41043762c8f9cd89ce9e0f177cbb3bda0d787e4d95cf7fd8f",
       "status": "updated",
       "updated_at_utc": "2026-12-25T18:35:07Z"
+    },
+    "Kuprel/oqm-m14": {
+      "full_name": "Kuprel/oqm-m14",
+      "head_sha": "ebb9968ecf611255464786fae9cdf7214ed09093",
+      "bundle": "bundles/Kuprel__oqm-m14.tar.gz",
+      "bundle_bytes": 83983,
+      "lean_files": 38,
+      "sha256": "e24ee1dbe9366b3fb0c75cb7bed97cc45e42b5be046fc32de7457f44cd42a9c9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:07Z"
+    },
+    "innov8ion/heavy-ball-rate": {
+      "full_name": "innov8ion/heavy-ball-rate",
+      "head_sha": "418a310441175ecb092b5d435dd1a90168f1bfa8",
+      "bundle": "bundles/innov8ion__heavy-ball-rate.tar.gz",
+      "bundle_bytes": 42415,
+      "lean_files": 11,
+      "sha256": "389288f4178f406364fd45de9f9f3e754403279ef484bafc3b5b79e33157ae6e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:07Z"
+    },
+    "mathdiscoveries/dobbins-lee-order-type-three-interior": {
+      "full_name": "mathdiscoveries/dobbins-lee-order-type-three-interior",
+      "head_sha": "8bbc3628046bc27fecc2f0a2fef1778827228cd3",
+      "bundle": "bundles/mathdiscoveries__dobbins-lee-order-type-three-interior.tar.gz",
+      "bundle_bytes": 42041,
+      "lean_files": 10,
+      "sha256": "6a3594ee4e909df3f7ae26ec92219f9cf7e9cdc0a7f7bbb8fa60c46620a1344e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:07Z"
+    },
+    "Arthur742Ramos/quantitative-individual-sufficiency-lean": {
+      "full_name": "Arthur742Ramos/quantitative-individual-sufficiency-lean",
+      "head_sha": "cd4a67a518e8558a037786c8a67b9788b398ec06",
+      "bundle": "bundles/Arthur742Ramos__quantitative-individual-sufficiency-lean.tar.gz",
+      "bundle_bytes": 74394,
+      "lean_files": 41,
+      "sha256": "18d905060b1ab7d6bb4b395030980019c7e38d9d59cee0d70d6802698c3955b2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:07Z"
+    },
+    "avp1598/c89c-ramsey-k6": {
+      "full_name": "avp1598/c89c-ramsey-k6",
+      "head_sha": "cd0b303dc2371606359651f13a026dac4ee12cb5",
+      "bundle": "bundles/avp1598__c89c-ramsey-k6.tar.gz",
+      "bundle_bytes": 105382,
+      "lean_files": 15,
+      "sha256": "5d04706b7facf6b9b96edf51a6cf91d245b6c029fd8430b47cecdffc8d5e37fb",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:07Z"
+    },
+    "LegatronX/palomar-minima-locaux": {
+      "full_name": "LegatronX/palomar-minima-locaux",
+      "head_sha": "d6c74da58a81460ef460470b9621a129d90cb52a",
+      "bundle": "bundles/LegatronX__palomar-minima-locaux.tar.gz",
+      "bundle_bytes": 89879,
+      "lean_files": 32,
+      "sha256": "73f5c5f384c31d5a5104850c58d8e90426c79df76050d84d70f4afd658806d41",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:08Z"
+    },
+    "jtraverso/kostochka-yancey-k-critical": {
+      "full_name": "jtraverso/kostochka-yancey-k-critical",
+      "head_sha": "1772998defc1045f71670f17066c4ce052aba809",
+      "bundle": "bundles/jtraverso__kostochka-yancey-k-critical.tar.gz",
+      "bundle_bytes": 65862,
+      "lean_files": 15,
+      "sha256": "cf600156062c1be2bbe157c16f9ad4da2e314513d2b3b8ac873176aa59053256",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:08Z"
+    },
+    "veljjanoski/erdos1118-palomar": {
+      "full_name": "veljjanoski/erdos1118-palomar",
+      "head_sha": "63b88e19d2d3d7d1e9fcb68058a0eaa3231dc699",
+      "bundle": "bundles/veljjanoski__erdos1118-palomar.tar.gz",
+      "bundle_bytes": 128461,
+      "lean_files": 6,
+      "sha256": "624d6d8e8d6e0cf626fce053690c607b39e2d4d1727b48a12c3dcfbc856a589b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:08Z"
+    },
+    "VjekoKovac/lean-carbery-rectangle": {
+      "full_name": "VjekoKovac/lean-carbery-rectangle",
+      "head_sha": "40c986f4ba9ff97b56cfe010af2a84de3d7d48b1",
+      "bundle": "bundles/VjekoKovac__lean-carbery-rectangle.tar.gz",
+      "bundle_bytes": 41843,
+      "lean_files": 25,
+      "sha256": "d6d647847b680655bfab180e594334b149f0b8f8bf6e6a2a2b22588d044f55ed",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T18:35:08Z"
     }
   }
 }
