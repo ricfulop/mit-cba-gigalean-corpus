@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-25T06:42:17Z",
+  "updated_at_utc": "2026-12-25T06:42:22Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -12745,13 +12745,13 @@
     },
     "mathdiscoveries/cayley-graphs-second-eigenvalue": {
       "full_name": "mathdiscoveries/cayley-graphs-second-eigenvalue",
-      "head_sha": "dcff25b9e0653aeed4de92966c98363c75ce5fce",
+      "head_sha": "4823cfef788b120772ac0f393903852d9ec74c99",
       "bundle": "bundles/mathdiscoveries__cayley-graphs-second-eigenvalue.tar.gz",
-      "bundle_bytes": 116974,
+      "bundle_bytes": 117737,
       "lean_files": 15,
-      "sha256": "2ed25ece1026d81cc332b8679b583af838111763f022ffceaf406aa9fdc9f3dc",
+      "sha256": "df27f563e8b9636445cb77f44c0b5bfdd5d8282b3cd9701128f7a02a845ed81b",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T12:33:50Z"
+      "updated_at_utc": "2026-12-25T06:41:19Z"
     },
     "Dominik-O22/open-problems": {
       "full_name": "Dominik-O22/open-problems",
@@ -20765,13 +20765,13 @@
     },
     "tonerio/brouwer_a_39_12_7": {
       "full_name": "tonerio/brouwer_a_39_12_7",
-      "head_sha": "abab370553ea475af4eb67ddf8c64c8925e3377a",
+      "head_sha": "32091becb59fa1fdb9cf865f48170dcd025d8ad9",
       "bundle": "bundles/tonerio__brouwer_a_39_12_7.tar.gz",
-      "bundle_bytes": 416936,
+      "bundle_bytes": 416858,
       "lean_files": 18,
-      "sha256": "05dda02d81f9fc7684c97655aa3d03ae417f3609572a2952b43570b619be9882",
+      "sha256": "d08cf38b9be467ff3ba30dd9daf6413ec98d06ea60c3d6a00a62b34d41926732",
       "status": "updated",
-      "updated_at_utc": "2026-12-21T12:37:47Z"
+      "updated_at_utc": "2026-12-25T06:41:19Z"
     },
     "AfonsoBitoque/LeanServer": {
       "full_name": "AfonsoBitoque/LeanServer",
@@ -25135,13 +25135,13 @@
     },
     "macgregor-sudo/cartan-cubic-rigidity": {
       "full_name": "macgregor-sudo/cartan-cubic-rigidity",
-      "head_sha": "1c921b988e92d1661df6d328449ff43a8aab879d",
+      "head_sha": "fce2f3123a0b163ea77b2ffdef16b5ba7fc977ee",
       "bundle": "bundles/macgregor-sudo__cartan-cubic-rigidity.tar.gz",
-      "bundle_bytes": 310875,
+      "bundle_bytes": 313978,
       "lean_files": 93,
-      "sha256": "213ed0bf48558bea324d916be4f73089fcad5503e6ba1ea0154687e212461088",
+      "sha256": "e0bd39a5ffea161bbafd162ef11f0f7b331a59960bd07bae1f3b868b558aa739",
       "status": "updated",
-      "updated_at_utc": "2026-12-21T00:53:01Z"
+      "updated_at_utc": "2026-12-25T06:41:19Z"
     },
     "bocowgill/subgame-perfect-equilibrium-counterexamples": {
       "full_name": "bocowgill/subgame-perfect-equilibrium-counterexamples",
@@ -26135,23 +26135,23 @@
     },
     "TomaszHoogendijk/palomar-proofs": {
       "full_name": "TomaszHoogendijk/palomar-proofs",
-      "head_sha": "690b15563519e8be907b51461c6025765134d3aa",
+      "head_sha": "898b76d8698a9e448d2ada4ca0aa257382d52847",
       "bundle": "bundles/TomaszHoogendijk__palomar-proofs.tar.gz",
-      "bundle_bytes": 113885,
-      "lean_files": 43,
-      "sha256": "9e7f55faf0198c42a0c3d9495b3c59ec9f32c9bb1737fcc5ca20c92e53d3b2a2",
+      "bundle_bytes": 251483,
+      "lean_files": 78,
+      "sha256": "7b964466cc474de57a509fe79e6f1e48a442799cd37e9b8a4662e6cdb8dfd0ce",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T06:41:36Z"
+      "updated_at_utc": "2026-12-25T06:41:19Z"
     },
     "DICTOR-Master/held-by-shape-lean": {
       "full_name": "DICTOR-Master/held-by-shape-lean",
-      "head_sha": "8d79c8e3c5d35d37d63c99fdb2a66ea9180802cd",
+      "head_sha": "02c8f177552e6f87da65ae8a6b16f092b4fdbf1b",
       "bundle": "bundles/DICTOR-Master__held-by-shape-lean.tar.gz",
-      "bundle_bytes": 195868,
+      "bundle_bytes": 196491,
       "lean_files": 38,
-      "sha256": "0cbb3a9a712a5e12dfe6457f9a985637af77986df87536d9b566a3c56ce66ace",
+      "sha256": "386c55bf71761f5978ba564efe33206977febf7df21afd6031967981391c29e8",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T06:41:40Z"
+      "updated_at_utc": "2026-12-25T06:41:18Z"
     },
     "TWildberger/jsp-000657-erdos800": {
       "full_name": "TWildberger/jsp-000657-erdos800",
@@ -36252,6 +36252,106 @@
       "sha256": "60ff44f74432666107e0506a25cb4805ac489e24b2d286df5036967e5f8ff83a",
       "status": "updated",
       "updated_at_utc": "2026-12-25T06:41:18Z"
+    },
+    "ispnp/lean-subentropy": {
+      "full_name": "ispnp/lean-subentropy",
+      "head_sha": "e8e355d3c98a5019371e1443645f95ddddc7a977",
+      "bundle": "bundles/ispnp__lean-subentropy.tar.gz",
+      "bundle_bytes": 74018,
+      "lean_files": 40,
+      "sha256": "da5f99c00e7f33600ec670015e2dda41ae8f23ce34e5f0c1616eaf83ed0de4fc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:18Z"
+    },
+    "jtraverso/multipartite-clique-decompositions": {
+      "full_name": "jtraverso/multipartite-clique-decompositions",
+      "head_sha": "9151e9d6aedda016cecd0919cba8ca103e4c724e",
+      "bundle": "bundles/jtraverso__multipartite-clique-decompositions.tar.gz",
+      "bundle_bytes": 282497,
+      "lean_files": 82,
+      "sha256": "33e35eb5c4892db47a05b10b7cb032380b458f5b114e6eb68953340f64d1c601",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:19Z"
+    },
+    "DICTOR-Master/goldberg-revisited-tetrahedra-lean": {
+      "full_name": "DICTOR-Master/goldberg-revisited-tetrahedra-lean",
+      "head_sha": "244d2540178b986636eff72337a17432c13fd097",
+      "bundle": "bundles/DICTOR-Master__goldberg-revisited-tetrahedra-lean.tar.gz",
+      "bundle_bytes": 175328,
+      "lean_files": 45,
+      "sha256": "9dc6e9fe17d3eb166da343f79977f9d2b9d40bcb326dbf80500c8dc19cf3e443",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:19Z"
+    },
+    "kyleglsn22-spec/Erdos757-palomar": {
+      "full_name": "kyleglsn22-spec/Erdos757-palomar",
+      "head_sha": "0e256b516bda5c2f4c2b18f5b81cbc39dfc8e7c8",
+      "bundle": "bundles/kyleglsn22-spec__Erdos757-palomar.tar.gz",
+      "bundle_bytes": 256358,
+      "lean_files": 125,
+      "sha256": "1b52db45080720670637ccc1ddf1a2bdb277a331ec46a9fbe7333f671e7042be",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:19Z"
+    },
+    "jkfarland-bot/FailingModel": {
+      "full_name": "jkfarland-bot/FailingModel",
+      "head_sha": "a02cad8194ad9b72214714e7c412d0af53718fe4",
+      "bundle": "bundles/jkfarland-bot__FailingModel.tar.gz",
+      "bundle_bytes": 193468,
+      "lean_files": 60,
+      "sha256": "820ed1b218b030e0f5f7ac5e0407fd4a6f5329342f46f07cfe5be9d17f83a019",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:19Z"
+    },
+    "ad-he-nx/erdos-462-lean": {
+      "full_name": "ad-he-nx/erdos-462-lean",
+      "head_sha": "ea91e9b861a35eedd2de49364dc6a8976fee3e19",
+      "bundle": "bundles/ad-he-nx__erdos-462-lean.tar.gz",
+      "bundle_bytes": 279054,
+      "lean_files": 101,
+      "sha256": "e013c46fc95f8097a5c22a6a0da5040046f10ff79fc2b4f80759b5df3a51ac06",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:19Z"
+    },
+    "Presencis-com/formal-proofs": {
+      "full_name": "Presencis-com/formal-proofs",
+      "head_sha": "4455a8e9a010bd6b72a1fcde02362abf25cc38d6",
+      "bundle": "bundles/Presencis-com__formal-proofs.tar.gz",
+      "bundle_bytes": 350887,
+      "lean_files": 54,
+      "sha256": "a5c7397967571fe43bc71b677d88c274609ac2779c8d61d7dc2ae105387d9bff",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:19Z"
+    },
+    "willk30/c94-upper-bound-lean4": {
+      "full_name": "willk30/c94-upper-bound-lean4",
+      "head_sha": "9ccd0394952091f138edb11ebf2bed83c7e87043",
+      "bundle": "bundles/willk30__c94-upper-bound-lean4.tar.gz",
+      "bundle_bytes": 376985,
+      "lean_files": 32,
+      "sha256": "e738fdf71d381fa5e03206b0648a62736c13701f9f7382847252f0198a55b6c1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:19Z"
+    },
+    "yuiseki/LeanCirclePacking": {
+      "full_name": "yuiseki/LeanCirclePacking",
+      "head_sha": "bd26ea5d9e569b260d3321903116ad6ed423a9fc",
+      "bundle": "bundles/yuiseki__LeanCirclePacking.tar.gz",
+      "bundle_bytes": 325190,
+      "lean_files": 73,
+      "sha256": "adc8d643df7cc3c817da37d6b0e660bb038d100ca4e8466efa818a4bfc679044",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:20Z"
+    },
+    "hhmm-umr/erdos-36-lower-bound": {
+      "full_name": "hhmm-umr/erdos-36-lower-bound",
+      "head_sha": "f6e6945ff01d8a3170f05c0c16c5d9737f861df8",
+      "bundle": "bundles/hhmm-umr__erdos-36-lower-bound.tar.gz",
+      "bundle_bytes": 447499,
+      "lean_files": 15,
+      "sha256": "81a105e5f6612e766642cb9bee63b232c81a37a78688784e8612fd45d2ba9ca5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:20Z"
     }
   }
 }
