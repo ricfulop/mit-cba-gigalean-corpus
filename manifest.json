@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-25T06:42:31Z",
+  "updated_at_utc": "2026-12-25T06:42:35Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -21395,13 +21395,13 @@
     },
     "yxchen-leo/dyadic-series": {
       "full_name": "yxchen-leo/dyadic-series",
-      "head_sha": "6d84a0524a741422f195ccb4a64033b326021306",
+      "head_sha": "56332c00fceec366116dbef5de02fdcb87038edc",
       "bundle": "bundles/yxchen-leo__dyadic-series.tar.gz",
-      "bundle_bytes": 77945,
+      "bundle_bytes": 78010,
       "lean_files": 44,
-      "sha256": "b7143f2920d0390c4b84d3f34e0982b3ae5df41b291b5a003471d90157083175",
+      "sha256": "08d795dc57ec16cf333f9375aacc9f10abd413e2869b0753ec8e76abd70cf034",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T06:40:52Z"
+      "updated_at_utc": "2026-12-25T06:41:23Z"
     },
     "VjekoKovac/lean-hyperbolic-corners": {
       "full_name": "VjekoKovac/lean-hyperbolic-corners",
@@ -28855,13 +28855,13 @@
     },
     "macgregor-sudo/entangled-quantum-loops": {
       "full_name": "macgregor-sudo/entangled-quantum-loops",
-      "head_sha": "81731d98337fcb01dcb1898badad871b6e1f6fcd",
+      "head_sha": "b03b1220ea0eb3029f91519637ee059da13142da",
       "bundle": "bundles/macgregor-sudo__entangled-quantum-loops.tar.gz",
-      "bundle_bytes": 474051,
+      "bundle_bytes": 479141,
       "lean_files": 168,
-      "sha256": "fe287e581df42ada3b0e61c2a28f53dbfd3777f05d842cace5b86a93f54cbf3c",
+      "sha256": "137a036165227e9be616edb5c93238070e4327a29c9c2591b956bb2659f65270",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:03Z"
+      "updated_at_utc": "2026-12-25T06:41:24Z"
     },
     "VictorLiwentao/lieb-oxford": {
       "full_name": "VictorLiwentao/lieb-oxford",
@@ -32775,13 +32775,13 @@
     },
     "rolottr/erdos-307-four-odd-side": {
       "full_name": "rolottr/erdos-307-four-odd-side",
-      "head_sha": "3bab3b91f53861ff4afe96f6d24c1b39905218ef",
+      "head_sha": "ae6c845b36e9b7c120945ca633b43d6b72211929",
       "bundle": "bundles/rolottr__erdos-307-four-odd-side.tar.gz",
-      "bundle_bytes": 278564,
-      "lean_files": 10,
-      "sha256": "08243d33856c232603b3dd2dea50d078969fe018210586889b21d3c2a24deb68",
+      "bundle_bytes": 328943,
+      "lean_files": 18,
+      "sha256": "812babbf776bb074f380db19323ac988ad8457684b7c166bd530db35bdc31d40",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T18:34:33Z"
+      "updated_at_utc": "2026-12-25T06:41:23Z"
     },
     "mathdiscoveries/finite-rank-complex-hardy-quotient": {
       "full_name": "mathdiscoveries/finite-rank-complex-hardy-quotient",
@@ -33385,13 +33385,13 @@
     },
     "luong-anh/linial-counterexamples": {
       "full_name": "luong-anh/linial-counterexamples",
-      "head_sha": "9a88064a6282daecf3de8b2aee2810a0e85ca2c7",
+      "head_sha": "8ddef0a5a71bda1ef25861e4536563acad22af55",
       "bundle": "bundles/luong-anh__linial-counterexamples.tar.gz",
-      "bundle_bytes": 79332,
+      "bundle_bytes": 79416,
       "lean_files": 16,
-      "sha256": "546429aed28c84d67bdfcd9e89e342410d2db32dc0fc1eae5f43ca7a9188f137",
+      "sha256": "847fa796916e63b24b4cc9707f5fe1179511cf0276bc48038b1297a91b53ac21",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T18:34:40Z"
+      "updated_at_utc": "2026-12-25T06:41:24Z"
     },
     "formal-audit/lean4-numpy-hypergeometric": {
       "full_name": "formal-audit/lean4-numpy-hypergeometric",
@@ -36582,6 +36582,116 @@
       "sha256": "711644455ae9e97284d303a9712bd91e3df6aeb4448fd86098e8a6337175009d",
       "status": "updated",
       "updated_at_utc": "2026-12-25T06:41:22Z"
+    },
+    "gdahia/LargeSumsetsFromMediumSizedSubsets": {
+      "full_name": "gdahia/LargeSumsetsFromMediumSizedSubsets",
+      "head_sha": "3b0640e4173cd30406ec5a0bbee703561ed3ce4b",
+      "bundle": "bundles/gdahia__LargeSumsetsFromMediumSizedSubsets.tar.gz",
+      "bundle_bytes": 90877,
+      "lean_files": 27,
+      "sha256": "f0aee0447aa543d1430ab002104776e49ca72edaa24cd78c82ff2152a70efebd",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:22Z"
+    },
+    "cruzar/trolley-retrieval-problem": {
+      "full_name": "cruzar/trolley-retrieval-problem",
+      "head_sha": "4467ab39be52ff162acc690baf119f9285c1b57c",
+      "bundle": "bundles/cruzar__trolley-retrieval-problem.tar.gz",
+      "bundle_bytes": 176720,
+      "lean_files": 13,
+      "sha256": "bffe782f09681973dfaaa29364e0056183b7f3ff4efedaa651361b35f5e548ed",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:23Z"
+    },
+    "yxchen-leo/powers-of-two-traces": {
+      "full_name": "yxchen-leo/powers-of-two-traces",
+      "head_sha": "58a1ad467b77f9c0199fa3fb954e3c9d94f95416",
+      "bundle": "bundles/yxchen-leo__powers-of-two-traces.tar.gz",
+      "bundle_bytes": 71860,
+      "lean_files": 47,
+      "sha256": "eca21be82f203db6f207bea5bbfded061d3cfd570440c6d75a30f35fad56e0f0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:23Z"
+    },
+    "mikesellitto/cd-index-boolean-lattice": {
+      "full_name": "mikesellitto/cd-index-boolean-lattice",
+      "head_sha": "6d61ec286ada9f0da1545ecc54f378b11a859a14",
+      "bundle": "bundles/mikesellitto__cd-index-boolean-lattice.tar.gz",
+      "bundle_bytes": 66411,
+      "lean_files": 12,
+      "sha256": "7dc90626c954f3a9a3e285ea367d65634c3f02b34ce93c7e633f3f35237c4d9a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:23Z"
+    },
+    "ad-he-nx/cook-borromean-lean": {
+      "full_name": "ad-he-nx/cook-borromean-lean",
+      "head_sha": "7f56922a3d85f56898378eb57f6e22b5373beb37",
+      "bundle": "bundles/ad-he-nx__cook-borromean-lean.tar.gz",
+      "bundle_bytes": 207171,
+      "lean_files": 77,
+      "sha256": "ca43a706b72de424e2ee861d744e43c2d9c0dd48e8cc6c0033d421582e9cc017",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:23Z"
+    },
+    "Svyable/erdos-1218-palomar": {
+      "full_name": "Svyable/erdos-1218-palomar",
+      "head_sha": "0e03db99fae26edbc1416eb0817199b9fd20e66f",
+      "bundle": "bundles/Svyable__erdos-1218-palomar.tar.gz",
+      "bundle_bytes": 55632,
+      "lean_files": 20,
+      "sha256": "238413da8d32bc92d9ae4f6104c7e73a726bf823af7225e5d4ce1ceb875f0577",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:23Z"
+    },
+    "QuantQJ/palomar-lfunction-gaussian": {
+      "full_name": "QuantQJ/palomar-lfunction-gaussian",
+      "head_sha": "cdbf3e1562a98d194a2e182e5809795a7e82fffd",
+      "bundle": "bundles/QuantQJ__palomar-lfunction-gaussian.tar.gz",
+      "bundle_bytes": 530148,
+      "lean_files": 127,
+      "sha256": "cd0ce4ecc8396399dc76d95acb917e79ca76625ed46e13fede0d3fc78ac58f34",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:23Z"
+    },
+    "takkyu2/mott-cycles-3d-lean": {
+      "full_name": "takkyu2/mott-cycles-3d-lean",
+      "head_sha": "6fdd5b723a6f2a2f15a1ea8d6d18314da8f6f30f",
+      "bundle": "bundles/takkyu2__mott-cycles-3d-lean.tar.gz",
+      "bundle_bytes": 454664,
+      "lean_files": 378,
+      "sha256": "f1e80f61fe2eb538081e591a0db16d9473c342d562c01bb3848a1ee820bf89a3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:23Z"
+    },
+    "RoaminS/max-diversity-lean4": {
+      "full_name": "RoaminS/max-diversity-lean4",
+      "head_sha": "a42e3bb619fb90d98d5692d05202a7b255b5ada6",
+      "bundle": "bundles/RoaminS__max-diversity-lean4.tar.gz",
+      "bundle_bytes": 304714,
+      "lean_files": 180,
+      "sha256": "4827562af01f509c11ad9ea6ab090486605eea03fb554270e47b20a18a2a5a15",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:24Z"
+    },
+    "RoaminS/oqp15-suite-v3-lean4": {
+      "full_name": "RoaminS/oqp15-suite-v3-lean4",
+      "head_sha": "ebe2f9a8551f7eb94f4b2316140f3401364ad0ec",
+      "bundle": "bundles/RoaminS__oqp15-suite-v3-lean4.tar.gz",
+      "bundle_bytes": 549951,
+      "lean_files": 131,
+      "sha256": "5f6f5b85ac69f7225819ec2beda4005223b1081e1e62329043e0428f5ff22bd0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:24Z"
+    },
+    "VanGogh7777/c143-lean": {
+      "full_name": "VanGogh7777/c143-lean",
+      "head_sha": "7024b68fb1f1643c7498f1c18c74e3124b93ea1c",
+      "bundle": "bundles/VanGogh7777__c143-lean.tar.gz",
+      "bundle_bytes": 372910,
+      "lean_files": 102,
+      "sha256": "62664354deb29c5a5fe9a218f65157331e1d83e29d4304ae1d9b2a2e32cbe91d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-25T06:41:24Z"
     }
   }
 }
