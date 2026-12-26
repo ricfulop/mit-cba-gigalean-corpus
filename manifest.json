@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T18:34:35Z",
+  "updated_at_utc": "2026-12-26T18:34:43Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -21895,13 +21895,13 @@
     },
     "mathdiscoveries/diophantine-graph-hamiltonian-obstruction": {
       "full_name": "mathdiscoveries/diophantine-graph-hamiltonian-obstruction",
-      "head_sha": "14e8719da6ead923e526081a52918f541c3c1c31",
+      "head_sha": "d0a09b9673a94b7d1b9557ff76622f8df2b7e877",
       "bundle": "bundles/mathdiscoveries__diophantine-graph-hamiltonian-obstruction.tar.gz",
       "bundle_bytes": 19898,
       "lean_files": 7,
-      "sha256": "7d630814e7ee2625452291c970635fce8b8c4a25017d1c3827b662a3886dfe33",
+      "sha256": "fff4e42c911a3297427c39eff6cba9dd3a070a0d8dba7f4058d00804d92c85f4",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T12:33:47Z"
+      "updated_at_utc": "2026-12-26T18:34:32Z"
     },
     "recurshawn/hat-guessing-hourglass": {
       "full_name": "recurshawn/hat-guessing-hourglass",
@@ -23435,13 +23435,13 @@
     },
     "mathdiscoveries/arxiv-1901-07502-palindromic-subseq-no-triple": {
       "full_name": "mathdiscoveries/arxiv-1901-07502-palindromic-subseq-no-triple",
-      "head_sha": "b2f9e6bc2868735a3ed3b826d949f896e2d6110c",
+      "head_sha": "27f3173d0230ba5e9c7d22b0041c46b6e92bab9d",
       "bundle": "bundles/mathdiscoveries__arxiv-1901-07502-palindromic-subseq-no-triple.tar.gz",
-      "bundle_bytes": 14019,
+      "bundle_bytes": 14021,
       "lean_files": 9,
-      "sha256": "7c57faebcb3ba5b2694216ac31566b90f9bdff901aa2678da7b6e6983ceb74bc",
+      "sha256": "552777b704528ff6ad6a8521bc329a1156d91f238c70e3aafa4b226b63cbd7a8",
       "status": "updated",
-      "updated_at_utc": "2026-12-20T06:38:15Z"
+      "updated_at_utc": "2026-12-26T18:34:31Z"
     },
     "liuhua3251/erdos-1127-davies": {
       "full_name": "liuhua3251/erdos-1127-davies",
@@ -50412,6 +50412,136 @@
       "sha256": "2ea661291a393c7895725ccc886c73de3f3d39f65cd48531ca7ed17f49d29a3f",
       "status": "updated",
       "updated_at_utc": "2026-12-26T18:34:31Z"
+    },
+    "Paul-Lez/hadamard-668-comparator": {
+      "full_name": "Paul-Lez/hadamard-668-comparator",
+      "head_sha": "da94bc80401b6ece36d8dd2f5c316755fd97dd65",
+      "bundle": "bundles/Paul-Lez__hadamard-668-comparator.tar.gz",
+      "bundle_bytes": 11324,
+      "lean_files": 2,
+      "sha256": "e486ab72d1ff4ca847e9aedd7cad70350d16d078590c564b55c15dccbd92ccbe",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:31Z"
+    },
+    "Arthur742Ramos/shapley-value-lean": {
+      "full_name": "Arthur742Ramos/shapley-value-lean",
+      "head_sha": "ee15891fecdf294363791c61a5ec018109fe423a",
+      "bundle": "bundles/Arthur742Ramos__shapley-value-lean.tar.gz",
+      "bundle_bytes": 12764,
+      "lean_files": 8,
+      "sha256": "60183249badda0a488f8aa1fce88013a989a22b7de7933c6bf1e9cba215c5dae",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:31Z"
+    },
+    "Arthur742Ramos/hadamard-668-lean": {
+      "full_name": "Arthur742Ramos/hadamard-668-lean",
+      "head_sha": "78fbae8d69b6fdb66705b662469692d60e346ef0",
+      "bundle": "bundles/Arthur742Ramos__hadamard-668-lean.tar.gz",
+      "bundle_bytes": 33281,
+      "lean_files": 9,
+      "sha256": "cf1c8cbd5bec8bb39aede954af6b25f85a636f973d662964572e9386eb6f9282",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:31Z"
+    },
+    "stalex444/mahler-measure-minima": {
+      "full_name": "stalex444/mahler-measure-minima",
+      "head_sha": "ca3df22ba91ce60e5199aee4a0c35a6ca8ee559d",
+      "bundle": "bundles/stalex444__mahler-measure-minima.tar.gz",
+      "bundle_bytes": 35202,
+      "lean_files": 9,
+      "sha256": "3971d36beca2ad1ea59acf2163ab34532601cc87d5b8a3f56369aa9af0b40c29",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:31Z"
+    },
+    "jbaelaw/erdos1219-lean": {
+      "full_name": "jbaelaw/erdos1219-lean",
+      "head_sha": "00e696a9cd2bbd8cad33d2cdc90ad385058c1466",
+      "bundle": "bundles/jbaelaw__erdos1219-lean.tar.gz",
+      "bundle_bytes": 25927,
+      "lean_files": 10,
+      "sha256": "0dc52af9d7e88bbcc7f4c6b47049b2c270ba09fb06b0e7dd4292c2e09b031474",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:31Z"
+    },
+    "Arthur742Ramos/equality-saturation-checker-lean": {
+      "full_name": "Arthur742Ramos/equality-saturation-checker-lean",
+      "head_sha": "e74222fe2591b15837d1bc239b58a14170d4bccc",
+      "bundle": "bundles/Arthur742Ramos__equality-saturation-checker-lean.tar.gz",
+      "bundle_bytes": 32024,
+      "lean_files": 14,
+      "sha256": "96ef647971654a16eb2a67b2f87635ac4a4e6fada13ca47bfae9085ac20cac26",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:31Z"
+    },
+    "bbj-lab/Scope-Reach-Formalized": {
+      "full_name": "bbj-lab/Scope-Reach-Formalized",
+      "head_sha": "213759b733027d2558a73187b48b143a483ba3a1",
+      "bundle": "bundles/bbj-lab__Scope-Reach-Formalized.tar.gz",
+      "bundle_bytes": 27447,
+      "lean_files": 10,
+      "sha256": "73d4cfba12e570e2d2f133c0d6ec6d39953b458a00411e47cd14ddaaab58739f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:31Z"
+    },
+    "8cheh/A131178-latest": {
+      "full_name": "8cheh/A131178-latest",
+      "head_sha": "ab423128a622e7b1487e180f11cb149e8884feec",
+      "bundle": "bundles/8cheh__A131178-latest.tar.gz",
+      "bundle_bytes": 21164,
+      "lean_files": 10,
+      "sha256": "700da9384110fad67263dbd6b09cd7653f3c0e5d9e306fe5534a65fd2505973c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:31Z"
+    },
+    "insammael/one-sided-affine-hat-guessing": {
+      "full_name": "insammael/one-sided-affine-hat-guessing",
+      "head_sha": "991721669233b41666e6f56b1471e58eb63d719e",
+      "bundle": "bundles/insammael__one-sided-affine-hat-guessing.tar.gz",
+      "bundle_bytes": 25709,
+      "lean_files": 15,
+      "sha256": "6f637cf66a2ffc100cf61111c6ad53c7e61a472d533f1a39b6480d43cbb0095e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:32Z"
+    },
+    "Arthur742Ramos/bulow-klemperer-lean": {
+      "full_name": "Arthur742Ramos/bulow-klemperer-lean",
+      "head_sha": "b6b7068f5846f63eb18baeb753fcdbd0acf3f99f",
+      "bundle": "bundles/Arthur742Ramos__bulow-klemperer-lean.tar.gz",
+      "bundle_bytes": 24275,
+      "lean_files": 7,
+      "sha256": "99f433ccde58cb229c6186a4b1f3beeecef81b9d2c8a91929aa9cc60a31e39d9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:32Z"
+    },
+    "Arthur742Ramos/correlated-equilibrium-lean": {
+      "full_name": "Arthur742Ramos/correlated-equilibrium-lean",
+      "head_sha": "67f1dc1f2fcb6e75ea62de92f9c67bd92191fd6e",
+      "bundle": "bundles/Arthur742Ramos__correlated-equilibrium-lean.tar.gz",
+      "bundle_bytes": 18246,
+      "lean_files": 15,
+      "sha256": "0b3e45d78c05c0c211c48aff926899b38a40cdd3efdda47d88db8856bbf83558",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:32Z"
+    },
+    "sterraf/chain-bounding": {
+      "full_name": "sterraf/chain-bounding",
+      "head_sha": "f3eb6e0becc13d645f0809c98ed28912ee41ee6a",
+      "bundle": "bundles/sterraf__chain-bounding.tar.gz",
+      "bundle_bytes": 15752,
+      "lean_files": 2,
+      "sha256": "0226c069fa42ff36b6a5f9bbf654edd35e60d40e6a3d4a9058b74515940842b0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:32Z"
+    },
+    "nktkt/leanx": {
+      "full_name": "nktkt/leanx",
+      "head_sha": "c34143bb228044414afe92351b51ff34d990d17e",
+      "bundle": "bundles/nktkt__leanx.tar.gz",
+      "bundle_bytes": 40395,
+      "lean_files": 28,
+      "sha256": "b86214371e7220d0412e79a972decb050de6478e6eaba4b88972a4cd5f38b294",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:32Z"
     }
   }
 }
