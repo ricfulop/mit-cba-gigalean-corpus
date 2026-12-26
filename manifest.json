@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T00:44:59Z",
+  "updated_at_utc": "2026-12-26T00:45:03Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -25475,13 +25475,13 @@
     },
     "patators-commits/erdos-64-extremal-records": {
       "full_name": "patators-commits/erdos-64-extremal-records",
-      "head_sha": "b7c77d7548e68b8979e2fb1545bf656e4dac9213",
+      "head_sha": "1a66b6f6e0c617c89d548b64c8b04855d80f3dc5",
       "bundle": "bundles/patators-commits__erdos-64-extremal-records.tar.gz",
       "bundle_bytes": 113322,
       "lean_files": 33,
-      "sha256": "b900aa7b1cd4929d215fffc65e72e8e501138bcde5f49fb8f604cd4baf10d778",
+      "sha256": "f2cdb30a14a067dd16ac8e0f7d64dca127a1153a49a0031838553f9ed20d44e7",
       "status": "updated",
-      "updated_at_utc": "2026-12-21T18:34:16Z"
+      "updated_at_utc": "2026-12-26T00:44:27Z"
     },
     "truth-mines/power-transitive-operators": {
       "full_name": "truth-mines/power-transitive-operators",
@@ -27405,13 +27405,13 @@
     },
     "patators-commits/cover-hellman-deterministic-bandit": {
       "full_name": "patators-commits/cover-hellman-deterministic-bandit",
-      "head_sha": "ed3387995e83f8bdc74fc1f011eb507a5b3c8163",
+      "head_sha": "3ad7ca3de90ee1a90fd92d9916d6a3c1107c16e5",
       "bundle": "bundles/patators-commits__cover-hellman-deterministic-bandit.tar.gz",
-      "bundle_bytes": 103896,
+      "bundle_bytes": 103902,
       "lean_files": 10,
-      "sha256": "0322d10166f005ed1a4407564e78615cb8b183cfc0805a6dcad56370d0797188",
+      "sha256": "f13dc79c124921cdf31865dfedb9ffd31eecf5adf70a80c8143e4b187010fc4e",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T18:34:32Z"
+      "updated_at_utc": "2026-12-26T00:44:27Z"
     },
     "truth-mines/three-color-diagonal-ramsey": {
       "full_name": "truth-mines/three-color-diagonal-ramsey",
@@ -28325,13 +28325,13 @@
     },
     "mathdiscoveries/arxiv-1711-04292-cyclic-deficiency-graphs": {
       "full_name": "mathdiscoveries/arxiv-1711-04292-cyclic-deficiency-graphs",
-      "head_sha": "846e98295d98fbbcc6d85776b86d2c2fd182dc62",
+      "head_sha": "93cd964271dd073aff1c32057ee2a3fe58fb4522",
       "bundle": "bundles/mathdiscoveries__arxiv-1711-04292-cyclic-deficiency-graphs.tar.gz",
-      "bundle_bytes": 67496,
+      "bundle_bytes": 67498,
       "lean_files": 11,
-      "sha256": "e86ac18ccc03cf95ccec4479b1b293dc4801e6e520af51a60f43d1f6442f190e",
+      "sha256": "549a78b4c4847775595133624b248d7274d6dd650dd1d6196d42100d6c089581",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:34:56Z"
+      "updated_at_utc": "2026-12-26T00:44:27Z"
     },
     "joangorting/ainders-korenblum-68a-palomar": {
       "full_name": "joangorting/ainders-korenblum-68a-palomar",
@@ -35425,13 +35425,13 @@
     },
     "jjtripodo-lgtm/erdos-708-sharp-blocks": {
       "full_name": "jjtripodo-lgtm/erdos-708-sharp-blocks",
-      "head_sha": "9bd6d42bc80577ccd3edebdc87960b2f7c2cfb58",
+      "head_sha": "ab6c68c8c0b55fc2f2ce238fc562b3d83d8691f3",
       "bundle": "bundles/jjtripodo-lgtm__erdos-708-sharp-blocks.tar.gz",
-      "bundle_bytes": 82068,
+      "bundle_bytes": 82585,
       "lean_files": 39,
-      "sha256": "6e55ec527fb9ce4e5cff1570f0a2323a274a2b26f15b1455ab2f5560bd0663d4",
+      "sha256": "6302a81086afcf1c04b0afc1be95deee09af887da93b525692949518ba15e6ea",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:11Z"
+      "updated_at_utc": "2026-12-26T00:44:27Z"
     },
     "jkfarland-bot/AlternatingQuadratic": {
       "full_name": "jkfarland-bot/AlternatingQuadratic",
@@ -39275,13 +39275,13 @@
     },
     "patators-commits/drd-sgsd-polylog-approximation": {
       "full_name": "patators-commits/drd-sgsd-polylog-approximation",
-      "head_sha": "b5c3910e4f64b901e14709eb1d4566c83f6ca07d",
+      "head_sha": "c353bed6ef7d54caa0b5c1b4998893b4f5fae2df",
       "bundle": "bundles/patators-commits__drd-sgsd-polylog-approximation.tar.gz",
-      "bundle_bytes": 57544,
+      "bundle_bytes": 57546,
       "lean_files": 5,
-      "sha256": "9873720dca615d0cf363ee31e8594406b99c34cae6344b224338d9bd3e428fc8",
+      "sha256": "c7043a45e47137168383690273343743002581b0d4742c506d18647805e60188",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:34:47Z"
+      "updated_at_utc": "2026-12-26T00:44:27Z"
     },
     "prajaybasu/gamma-measure": {
       "full_name": "prajaybasu/gamma-measure",
@@ -43010,6 +43010,106 @@
       "bundle_bytes": 9214,
       "lean_files": 2,
       "sha256": "522ea9ec219f00b7d9e3bcd6b49d422dd8a0f243bce800dd73bee260edf66f35",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:27Z"
+    },
+    "Ellweb3/erdos-1221-r-one": {
+      "full_name": "Ellweb3/erdos-1221-r-one",
+      "head_sha": "754525fb15f37a2a91c4650a7c3ee3214e6effce",
+      "bundle": "bundles/Ellweb3__erdos-1221-r-one.tar.gz",
+      "bundle_bytes": 20995,
+      "lean_files": 5,
+      "sha256": "ed2f89fa741964263c910e83675912911e3b82436bb974ffe7dbce875935b65f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:27Z"
+    },
+    "Attia-Ahmed/cjloss": {
+      "full_name": "Attia-Ahmed/cjloss",
+      "head_sha": "033581d5b48c77e2c7da90ee3422ea1b3d8e8f22",
+      "bundle": "bundles/Attia-Ahmed__cjloss.tar.gz",
+      "bundle_bytes": 100300,
+      "lean_files": 5,
+      "sha256": "4b2635195552d85c45ded4e49ebaf26493318df00810f503a54a65ed341085cf",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:27Z"
+    },
+    "duggiephresh/palomar-unit-fractions": {
+      "full_name": "duggiephresh/palomar-unit-fractions",
+      "head_sha": "d8766ce13e8b233be387eb63e61b6c209f6f2cf5",
+      "bundle": "bundles/duggiephresh__palomar-unit-fractions.tar.gz",
+      "bundle_bytes": 112114,
+      "lean_files": 2,
+      "sha256": "c227e62337700344dfe21db9808cad6b8f8b0fb124494d85d6df784e3408dfbf",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:27Z"
+    },
+    "Eno654/bcl-unbalanced-2partition-63-lean4": {
+      "full_name": "Eno654/bcl-unbalanced-2partition-63-lean4",
+      "head_sha": "3a373d8c25e130f3368dce0a325d64388f483514",
+      "bundle": "bundles/Eno654__bcl-unbalanced-2partition-63-lean4.tar.gz",
+      "bundle_bytes": 89415,
+      "lean_files": 16,
+      "sha256": "8039a851cf87472fb392b4a4af9be1554b0bb2f8de5325f8427c49e02182d809",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:27Z"
+    },
+    "mathdiscoveries/sharp-shrinkage-threshold-against-re-entry": {
+      "full_name": "mathdiscoveries/sharp-shrinkage-threshold-against-re-entry",
+      "head_sha": "ce3c9658d801ada5ba4e668d41e43f76caacc074",
+      "bundle": "bundles/mathdiscoveries__sharp-shrinkage-threshold-against-re-entry.tar.gz",
+      "bundle_bytes": 60798,
+      "lean_files": 19,
+      "sha256": "e1f3ca730382a7ccf5a9a05a56153b75d0f09c69f1ce59d0a366066beceb06cc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:27Z"
+    },
+    "vltanh/lean4-stable-manifold": {
+      "full_name": "vltanh/lean4-stable-manifold",
+      "head_sha": "4909ed2eb6bdc504f86ccb455e544315f11d3860",
+      "bundle": "bundles/vltanh__lean4-stable-manifold.tar.gz",
+      "bundle_bytes": 71332,
+      "lean_files": 18,
+      "sha256": "86b14653844d6d32610bdb9edf018a717abe1f14a3d6723d18ed867889ae0a44",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:27Z"
+    },
+    "josh-hurst/wowii61-lean": {
+      "full_name": "josh-hurst/wowii61-lean",
+      "head_sha": "d50b06c4b22d077654da4d9e5a71bb7dcfb736f5",
+      "bundle": "bundles/josh-hurst__wowii61-lean.tar.gz",
+      "bundle_bytes": 94326,
+      "lean_files": 17,
+      "sha256": "8208e4528b640e4b79f4bbf10122132e0e1e54e1a6e7221b8a0cb42b572dcee8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:27Z"
+    },
+    "formal-network-science/lean4-louvain": {
+      "full_name": "formal-network-science/lean4-louvain",
+      "head_sha": "c3c4e3ca54344d798532183136a172e7b161e61e",
+      "bundle": "bundles/formal-network-science__lean4-louvain.tar.gz",
+      "bundle_bytes": 60302,
+      "lean_files": 23,
+      "sha256": "9b3c451ce33ee66eefadee6ce171b8933ad2382e8af6e25a0027b002381b8900",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:27Z"
+    },
+    "ronak14p/wowii-154-lean": {
+      "full_name": "ronak14p/wowii-154-lean",
+      "head_sha": "e89def5348e6c980869bfadbf5e9f75aa68d9ebb",
+      "bundle": "bundles/ronak14p__wowii-154-lean.tar.gz",
+      "bundle_bytes": 10772,
+      "lean_files": 2,
+      "sha256": "6fddd423a475ab66a5f19a3be318a8ae05d1557be8b8b901b87c436e09cda9aa",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:27Z"
+    },
+    "DICTOR-Master/dehn-hadwiger-4d-lean": {
+      "full_name": "DICTOR-Master/dehn-hadwiger-4d-lean",
+      "head_sha": "5a2cf4ca1b3a5f14f9e2cfd5596189219bdd31e9",
+      "bundle": "bundles/DICTOR-Master__dehn-hadwiger-4d-lean.tar.gz",
+      "bundle_bytes": 121995,
+      "lean_files": 30,
+      "sha256": "b7d49474a47dc88c417bdd340512b43d6f71cfabffeb02840a84d1838f214497",
       "status": "updated",
       "updated_at_utc": "2026-12-26T00:44:27Z"
     }
