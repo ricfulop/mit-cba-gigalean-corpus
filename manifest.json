@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T12:35:44Z",
+  "updated_at_utc": "2026-12-26T12:35:49Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -26935,13 +26935,13 @@
     },
     "rolottr/erdos-201-three-ap-ratio": {
       "full_name": "rolottr/erdos-201-three-ap-ratio",
-      "head_sha": "93c81124b5518b757363fb8ff12aed23affa742f",
+      "head_sha": "108ff6d8b852d727e22f26b7e31323b4e7b48a98",
       "bundle": "bundles/rolottr__erdos-201-three-ap-ratio.tar.gz",
-      "bundle_bytes": 76463,
-      "lean_files": 23,
-      "sha256": "f64708cac6be4560dccc8f603fcc3ef3be0200b3d0e352fb07663c3d4d335fce",
+      "bundle_bytes": 95630,
+      "lean_files": 24,
+      "sha256": "fcbd935ee345a3f859bffa7370511c028fa723ea8e182d9610c70cdc5f478855",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T06:41:31Z"
+      "updated_at_utc": "2026-12-26T12:34:34Z"
     },
     "bjoernkjoshanssen/continuous-degrees": {
       "full_name": "bjoernkjoshanssen/continuous-degrees",
@@ -35745,13 +35745,13 @@
     },
     "carlok/baker-linear-forms-lean": {
       "full_name": "carlok/baker-linear-forms-lean",
-      "head_sha": "5916ec924f9c53753718e0f38c3bd03994efd8c9",
+      "head_sha": "a562a25965b096d0f21b6ff3d6b1d51875927aef",
       "bundle": "bundles/carlok__baker-linear-forms-lean.tar.gz",
-      "bundle_bytes": 109861,
+      "bundle_bytes": 109853,
       "lean_files": 38,
-      "sha256": "6f35347eb20c4ea8f545c980bcab4833618325f4e50e7955c534c96ac9cfd40a",
+      "sha256": "9785b0ff7dcde296c16db7bc6ceff97ef2f25956a49c015d7d491b59b2ed8a3c",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:13Z"
+      "updated_at_utc": "2026-12-26T12:34:33Z"
     },
     "alislille/alemetria-judgment-aggregation": {
       "full_name": "alislille/alemetria-judgment-aggregation",
@@ -46792,6 +46792,136 @@
       "sha256": "594dcdfa78f8b0c2dec3561bf9b3ad438cfebbd87ba3ae50a421195b728f0ddb",
       "status": "updated",
       "updated_at_utc": "2026-12-26T12:34:32Z"
+    },
+    "jtraverso/balanced-edge-colourings": {
+      "full_name": "jtraverso/balanced-edge-colourings",
+      "head_sha": "736c78e6addcdb77e95cd83e4e44c5c0700f13ef",
+      "bundle": "bundles/jtraverso__balanced-edge-colourings.tar.gz",
+      "bundle_bytes": 132515,
+      "lean_files": 49,
+      "sha256": "e41ddf1f707d48e29a92f0c9e2b4548d18151365f516c64d7d3a5060f1e86946",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:32Z"
+    },
+    "mrklwk/szemeredi-trotter-lean": {
+      "full_name": "mrklwk/szemeredi-trotter-lean",
+      "head_sha": "844228bc6c042e59373888d1b69f4e215d1c00e4",
+      "bundle": "bundles/mrklwk__szemeredi-trotter-lean.tar.gz",
+      "bundle_bytes": 65546,
+      "lean_files": 43,
+      "sha256": "71b223f73704b275d6cb3c8d75d44c99b1c7e9c8cc3c6b15fbd1763ce32e13aa",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:32Z"
+    },
+    "wstrinz/algebraic-plus-three-ramsey": {
+      "full_name": "wstrinz/algebraic-plus-three-ramsey",
+      "head_sha": "9d345e5f66363b965f2d75d779437fda666d55ac",
+      "bundle": "bundles/wstrinz__algebraic-plus-three-ramsey.tar.gz",
+      "bundle_bytes": 99889,
+      "lean_files": 43,
+      "sha256": "d3ff0c5ce8db9630eb90a68a6bd424a3ba1e8ca443b1af0a07e116c89add6720",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:33Z"
+    },
+    "bernalde/initialized-seven-ranking-return": {
+      "full_name": "bernalde/initialized-seven-ranking-return",
+      "head_sha": "69cf1a8633ae82b57008a7a6fa1fa37743d95b00",
+      "bundle": "bundles/bernalde__initialized-seven-ranking-return.tar.gz",
+      "bundle_bytes": 108515,
+      "lean_files": 34,
+      "sha256": "a1c253278511b05d239469a858df78da2d6823f7067d89dbc912210563432167",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:33Z"
+    },
+    "wstrinz/radian-ramsey": {
+      "full_name": "wstrinz/radian-ramsey",
+      "head_sha": "f94bedbc05dd63d08adfba83ce853ede0094fb86",
+      "bundle": "bundles/wstrinz__radian-ramsey.tar.gz",
+      "bundle_bytes": 105144,
+      "lean_files": 46,
+      "sha256": "47ff04c09b4d723dbdd0647141d51071c2f910cf93fe0a825d865662d575abdf",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:33Z"
+    },
+    "ed359/cliquefree": {
+      "full_name": "ed359/cliquefree",
+      "head_sha": "40a7ec158d5f88bb23f16ad1d13c74814082a095",
+      "bundle": "bundles/ed359__cliquefree.tar.gz",
+      "bundle_bytes": 116948,
+      "lean_files": 70,
+      "sha256": "fc6918ac5fd222a18bda41b254f7719154b47dc86bbd0b6a83acbc288cda0856",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:33Z"
+    },
+    "jasondavies/lsbgcd": {
+      "full_name": "jasondavies/lsbgcd",
+      "head_sha": "b2af2f4a2b0737e4bd048d4928b84fb2e452d2ea",
+      "bundle": "bundles/jasondavies__lsbgcd.tar.gz",
+      "bundle_bytes": 73385,
+      "lean_files": 40,
+      "sha256": "ff8dba0c526de0d68d2ae177afcc6214412f1a089e4943a39502fd072a0b3162",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:33Z"
+    },
+    "CoolRmal/bergman-weak-type": {
+      "full_name": "CoolRmal/bergman-weak-type",
+      "head_sha": "600df3646a6070299e831b565a3be0585483ee2c",
+      "bundle": "bundles/CoolRmal__bergman-weak-type.tar.gz",
+      "bundle_bytes": 103394,
+      "lean_files": 63,
+      "sha256": "2f091d34dd37594a251a2b2faa1f726ed03ee6434250c678d4c923c1f892866c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:33Z"
+    },
+    "shaikidris/kkp-localized-spectral-bound": {
+      "full_name": "shaikidris/kkp-localized-spectral-bound",
+      "head_sha": "8d74d77d24e880178c0241683a696d6c5471d936",
+      "bundle": "bundles/shaikidris__kkp-localized-spectral-bound.tar.gz",
+      "bundle_bytes": 139375,
+      "lean_files": 33,
+      "sha256": "06206e1cf992c39d5cf7e51a30a27ec80cebaaa8e2fa6e80932e35f9e30fb486",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:33Z"
+    },
+    "JD-Jones-ASES/kuhn-poker-lean": {
+      "full_name": "JD-Jones-ASES/kuhn-poker-lean",
+      "head_sha": "352a870a3702229cd6823966940dbd8a92fb281b",
+      "bundle": "bundles/JD-Jones-ASES__kuhn-poker-lean.tar.gz",
+      "bundle_bytes": 45743,
+      "lean_files": 13,
+      "sha256": "b70064be10208bbe1a6390e5d64349d2a145b0bf9c36105692274c01c1f14dd9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:33Z"
+    },
+    "Dishah3241/FKSProblem1": {
+      "full_name": "Dishah3241/FKSProblem1",
+      "head_sha": "059a15451ee1683f431d3ae2a81da2c5e5f0a784",
+      "bundle": "bundles/Dishah3241__FKSProblem1.tar.gz",
+      "bundle_bytes": 54342,
+      "lean_files": 21,
+      "sha256": "1a9df0a6bd51eac5fe985c077798c626e932bde8755df13276ed0164ed70f70c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:33Z"
+    },
+    "jtraverso/keevash-designs-ii-extension-lemma": {
+      "full_name": "jtraverso/keevash-designs-ii-extension-lemma",
+      "head_sha": "033861405884cecb052530b636e2f76e51aa21f5",
+      "bundle": "bundles/jtraverso__keevash-designs-ii-extension-lemma.tar.gz",
+      "bundle_bytes": 112648,
+      "lean_files": 48,
+      "sha256": "83178d0bdd006ac5c66f23365c445eb2b64fdb512b0a711cdd08112bd4c0bcc9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:34Z"
+    },
+    "jtraverso/pseudorandom-hypergraph-matchings": {
+      "full_name": "jtraverso/pseudorandom-hypergraph-matchings",
+      "head_sha": "3957f3c0dbc34fd310cb5fecf7941fddc9ef6c8f",
+      "bundle": "bundles/jtraverso__pseudorandom-hypergraph-matchings.tar.gz",
+      "bundle_bytes": 147439,
+      "lean_files": 54,
+      "sha256": "a35cc4bef140fda713bbc85ffba97294eb0cc68daf4ad0e444229ceb4cbecc21",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:34Z"
     }
   }
 }
