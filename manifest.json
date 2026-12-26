@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T18:35:44Z",
+  "updated_at_utc": "2026-12-26T18:35:49Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -51562,6 +51562,156 @@
       "sha256": "401ff8c6984631a22b88b937548e433e8810f8ca7fa2f4972ea1c69944291cf9",
       "status": "updated",
       "updated_at_utc": "2026-12-26T18:34:44Z"
+    },
+    "shaikidris/FirstPassageLinearTransport-Palomar": {
+      "full_name": "shaikidris/FirstPassageLinearTransport-Palomar",
+      "head_sha": "dcd32c0fa96a58e02b30cd295a1ec724777607a7",
+      "bundle": "bundles/shaikidris__FirstPassageLinearTransport-Palomar.tar.gz",
+      "bundle_bytes": 193852,
+      "lean_files": 87,
+      "sha256": "0ab19ff944e03c2a7cd4d3d7a1fab3e6f069ffb898e241051c07c61bad6adfdb",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:44Z"
+    },
+    "jeremypparker/mahler-hansen-cograph": {
+      "full_name": "jeremypparker/mahler-hansen-cograph",
+      "head_sha": "c7639c5060f40d69b613bcbd637b1750f27b7e3f",
+      "bundle": "bundles/jeremypparker__mahler-hansen-cograph.tar.gz",
+      "bundle_bytes": 229709,
+      "lean_files": 123,
+      "sha256": "87c5916e38fb0aa95a3d3798b6dc1339477af76bf405c678de340f96a4f0164e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:44Z"
+    },
+    "yuningyang19/parameter_free_gradient_p": {
+      "full_name": "yuningyang19/parameter_free_gradient_p",
+      "head_sha": "f71215fa936fe01aff8a765c62b399e131df963b",
+      "bundle": "bundles/yuningyang19__parameter_free_gradient_p.tar.gz",
+      "bundle_bytes": 319760,
+      "lean_files": 194,
+      "sha256": "80b62ce237e8cbf5cc959fadaa026d9b05953e5117a43ff4a61b8a682669048a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:44Z"
+    },
+    "langlerangle/NashEmbedding": {
+      "full_name": "langlerangle/NashEmbedding",
+      "head_sha": "f8e753f8ddd0edfb21bf5c5dd08b0c25cdb63323",
+      "bundle": "bundles/langlerangle__NashEmbedding.tar.gz",
+      "bundle_bytes": 215065,
+      "lean_files": 58,
+      "sha256": "5118f007f9687323cc668847374ec0c12664eb4ccf29929b0dcb54c33a220685",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:44Z"
+    },
+    "gmDevi/zeta-7-21-lean": {
+      "full_name": "gmDevi/zeta-7-21-lean",
+      "head_sha": "4e48690ab5f9d04cbf3cede2b657f8db91ef6878",
+      "bundle": "bundles/gmDevi__zeta-7-21-lean.tar.gz",
+      "bundle_bytes": 200988,
+      "lean_files": 38,
+      "sha256": "8c89b242a37a43c445643f7c760879f3a3e55682e29d91750f463a85cd26e380",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:44Z"
+    },
+    "rwst/Ceiling-Orbits": {
+      "full_name": "rwst/Ceiling-Orbits",
+      "head_sha": "f76e02755cf909322015890f568338273d98038f",
+      "bundle": "bundles/rwst__Ceiling-Orbits.tar.gz",
+      "bundle_bytes": 69159,
+      "lean_files": 13,
+      "sha256": "2488fe8b0f686a7f8bce5ddc138c24f16934bd5a89c6fd10838f6dd6b805cdcd",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:44Z"
+    },
+    "lcy005sp/continuous-cognition": {
+      "full_name": "lcy005sp/continuous-cognition",
+      "head_sha": "766bbb04d15c793a7e2e0a0b166b3eb5702065c8",
+      "bundle": "bundles/lcy005sp__continuous-cognition.tar.gz",
+      "bundle_bytes": 52122,
+      "lean_files": 20,
+      "sha256": "05556b306bcaf6a3ac23680adee6b75f2062e1f3ed665d54d1d6446614dd7d98",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:45Z"
+    },
+    "petergpt/lean-3d-game-axiom": {
+      "full_name": "petergpt/lean-3d-game-axiom",
+      "head_sha": "b6721039e2ccf9ed2d5e6e4864286550a6fd5c47",
+      "bundle": "bundles/petergpt__lean-3d-game-axiom.tar.gz",
+      "bundle_bytes": 23751,
+      "lean_files": 11,
+      "sha256": "bc6c9ecdcea4a31215377f1a6bcf45d01bd97773a14e9190e3b9cddbc11b3124",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:45Z"
+    },
+    "jfairfaxball-348/Pascal-Extremes": {
+      "full_name": "jfairfaxball-348/Pascal-Extremes",
+      "head_sha": "505729852d91a5728d004eeb87887d3deb484f01",
+      "bundle": "bundles/jfairfaxball-348__Pascal-Extremes.tar.gz",
+      "bundle_bytes": 28185,
+      "lean_files": 14,
+      "sha256": "955fdfb8f88d7b9395d1517202b67bf90f4f2cd0b032748e78ef43de0ed408df",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:45Z"
+    },
+    "GaloisInc/lean-llvm": {
+      "full_name": "GaloisInc/lean-llvm",
+      "head_sha": "36e2ec604ae22d8ec1b1b66eca0f8887880db6c6",
+      "bundle": "bundles/GaloisInc__lean-llvm.tar.gz",
+      "bundle_bytes": 46465,
+      "lean_files": 24,
+      "sha256": "15c0948b6ceaf8676b6efa472173ed838abdba718578212e1bb3d5b3b74c3a1d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:45Z"
+    },
+    "balancedscorpion/shifted-square-root-fourier-classification": {
+      "full_name": "balancedscorpion/shifted-square-root-fourier-classification",
+      "head_sha": "8aa99c16d2733debd1fac67353b0206802ee52bb",
+      "bundle": "bundles/balancedscorpion__shifted-square-root-fourier-classification.tar.gz",
+      "bundle_bytes": 339898,
+      "lean_files": 159,
+      "sha256": "d6b79e3a36e99448051df8df3002a21aa7a08d71d3ac29cb2fc11aedc6c7295f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:45Z"
+    },
+    "rutgers-apl/FLoPS": {
+      "full_name": "rutgers-apl/FLoPS",
+      "head_sha": "95081ac643663da507115abe23ebd5701433587f",
+      "bundle": "bundles/rutgers-apl__FLoPS.tar.gz",
+      "bundle_bytes": 110129,
+      "lean_files": 32,
+      "sha256": "c71188ed9dcbfa4d800ff8e154570a92a580615f7a614db4ea1c7ed66704d081",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:45Z"
+    },
+    "shaikidris/prime-cover-power-band-spectra-palomar": {
+      "full_name": "shaikidris/prime-cover-power-band-spectra-palomar",
+      "head_sha": "ec494278fca3b3662e85a645833224593b320b94",
+      "bundle": "bundles/shaikidris__prime-cover-power-band-spectra-palomar.tar.gz",
+      "bundle_bytes": 296834,
+      "lean_files": 10,
+      "sha256": "58cfbd1defde7e5c8c84df4e8d9a156ddc9bb0a321ef067faf25bd5ede5163ea",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:45Z"
+    },
+    "DiarHaidary/Sharp-Bounds-for-Graph-Matrices": {
+      "full_name": "DiarHaidary/Sharp-Bounds-for-Graph-Matrices",
+      "head_sha": "01994362f8543743d556e7544d2538e93c62c02b",
+      "bundle": "bundles/DiarHaidary__Sharp-Bounds-for-Graph-Matrices.tar.gz",
+      "bundle_bytes": 262589,
+      "lean_files": 162,
+      "sha256": "b2d427c34d95b5d169fec48770fd99d157d68f02920e3aeafc25a01b8c55cf5f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:45Z"
+    },
+    "novou/square-maximality-palomar": {
+      "full_name": "novou/square-maximality-palomar",
+      "head_sha": "b1d30cdb3334aa7bff7834b22b342393cdc97df8",
+      "bundle": "bundles/novou__square-maximality-palomar.tar.gz",
+      "bundle_bytes": 325919,
+      "lean_files": 102,
+      "sha256": "a65563699206955d2d9e45e0be9224209f78fbe08cfc2217f6c80a342b529914",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:45Z"
     }
   }
 }
