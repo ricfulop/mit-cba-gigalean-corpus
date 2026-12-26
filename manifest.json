@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T00:45:14Z",
+  "updated_at_utc": "2026-12-26T00:45:17Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -25495,13 +25495,13 @@
     },
     "mathdiscoveries/line-graph-perfect-matchings": {
       "full_name": "mathdiscoveries/line-graph-perfect-matchings",
-      "head_sha": "31e533ea173909e92235247e12fa6cfc85c779b5",
+      "head_sha": "998c2427bb9fedfbdb6d10d16b39287500106b88",
       "bundle": "bundles/mathdiscoveries__line-graph-perfect-matchings.tar.gz",
-      "bundle_bytes": 174848,
+      "bundle_bytes": 174842,
       "lean_files": 14,
-      "sha256": "61f2af0a7ea1c6ad551c434dcb0806ad0bbd45274e840f3dc171b907230fdcb2",
+      "sha256": "4e42dbd42b431d245204ca045235a51a2912278845b887691f65e53bb144dd41",
       "status": "updated",
-      "updated_at_utc": "2026-12-21T06:46:55Z"
+      "updated_at_utc": "2026-12-26T00:44:30Z"
     },
     "mcdoll/DynamicalSystems": {
       "full_name": "mcdoll/DynamicalSystems",
@@ -43520,6 +43520,146 @@
       "bundle_bytes": 77242,
       "lean_files": 21,
       "sha256": "f9eb3d4e06c0cb030b8083dba1085f60c828b90c5d787b22810c9421e745cc91",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:30Z"
+    },
+    "VjekoKovac/lean-mt": {
+      "full_name": "VjekoKovac/lean-mt",
+      "head_sha": "7dadf700475851376b9fab1d1dbb5f44483f70da",
+      "bundle": "bundles/VjekoKovac__lean-mt.tar.gz",
+      "bundle_bytes": 125677,
+      "lean_files": 63,
+      "sha256": "ba297260c3dfbc1eb2a4f2ca208be8268f5e9f6b2e9d7dd0ae6c1a90e72500d3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:30Z"
+    },
+    "HITESH4577/Book-Ramsey-5-9": {
+      "full_name": "HITESH4577/Book-Ramsey-5-9",
+      "head_sha": "f8614704452b9fc6e826d02916bb2d62f932ef8f",
+      "bundle": "bundles/HITESH4577__Book-Ramsey-5-9.tar.gz",
+      "bundle_bytes": 36873,
+      "lean_files": 3,
+      "sha256": "0627e8479e32221f1643ef3ce0ccc316a45691f7a3180e6991938a30fa1aaa6b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:30Z"
+    },
+    "DICTOR-Master/dehn-canon-lean": {
+      "full_name": "DICTOR-Master/dehn-canon-lean",
+      "head_sha": "5839a825f67e59e524db5bc7223d284ccb379eee",
+      "bundle": "bundles/DICTOR-Master__dehn-canon-lean.tar.gz",
+      "bundle_bytes": 188405,
+      "lean_files": 35,
+      "sha256": "ece38b1cff9b064e4c31cb38b26e058e22429624a6accafae0a805a878b70cf6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:30Z"
+    },
+    "MegasKomnenos/parking-unimodality": {
+      "full_name": "MegasKomnenos/parking-unimodality",
+      "head_sha": "e220680d9634aa822c7a8735970cb79b03a50cce",
+      "bundle": "bundles/MegasKomnenos__parking-unimodality.tar.gz",
+      "bundle_bytes": 270020,
+      "lean_files": 65,
+      "sha256": "30d8f53ca689a80e76f15269198ad3f9c1ce7fc5e92fe0eca5b2783f23a3893e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:30Z"
+    },
+    "jkfarland-bot/BLF": {
+      "full_name": "jkfarland-bot/BLF",
+      "head_sha": "d72b5b1b3f8cf78036adfa33a776eeb4a51fa481",
+      "bundle": "bundles/jkfarland-bot__BLF.tar.gz",
+      "bundle_bytes": 46490,
+      "lean_files": 31,
+      "sha256": "cbb8ae097196e998d6666da0fb453c8c4626b3259b5352362108244492517c81",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:30Z"
+    },
+    "RBarish-UTokyo/PlanarSeparator-NestedDissection-WordRAM-Lean4": {
+      "full_name": "RBarish-UTokyo/PlanarSeparator-NestedDissection-WordRAM-Lean4",
+      "head_sha": "c87cf9f615831f52ca113348a8ace96feff37a6b",
+      "bundle": "bundles/RBarish-UTokyo__PlanarSeparator-NestedDissection-WordRAM-Lean4.tar.gz",
+      "bundle_bytes": 266234,
+      "lean_files": 67,
+      "sha256": "711beb437e2d226c87c54b522b6b393206d219ef25c80520a3474a2ffff1ab0a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:30Z"
+    },
+    "vltanh/lean4-optimal-control": {
+      "full_name": "vltanh/lean4-optimal-control",
+      "head_sha": "7668df1add5113d6d20383663332307070919579",
+      "bundle": "bundles/vltanh__lean4-optimal-control.tar.gz",
+      "bundle_bytes": 162434,
+      "lean_files": 24,
+      "sha256": "ca42eb301a9135747246152a4bec393935bca43fd79d2705f02229b035ab516e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:30Z"
+    },
+    "Doooo4love/fanelli-moscardelli-threshold": {
+      "full_name": "Doooo4love/fanelli-moscardelli-threshold",
+      "head_sha": "fe3b36a11a6af234d241fa6e58de20fb9a820b03",
+      "bundle": "bundles/Doooo4love__fanelli-moscardelli-threshold.tar.gz",
+      "bundle_bytes": 324547,
+      "lean_files": 21,
+      "sha256": "5025443a706b45d781e01c7769f4e53b53c5d331e7f4fcb04cc780849c257d77",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:30Z"
+    },
+    "methuku-git-hub/vu-list-coloring": {
+      "full_name": "methuku-git-hub/vu-list-coloring",
+      "head_sha": "1433996ca424ddf24b2c2b70347ab131377308b8",
+      "bundle": "bundles/methuku-git-hub__vu-list-coloring.tar.gz",
+      "bundle_bytes": 197244,
+      "lean_files": 126,
+      "sha256": "cd2a0cfd7de9681ad415035ec98cbca892252161d4b40b4c9e1f0f11bc0e49f7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:30Z"
+    },
+    "bocowgill/worker-compromise": {
+      "full_name": "bocowgill/worker-compromise",
+      "head_sha": "2c377b62b66f79ae9bbf127af1ec5ab0b2ea5468",
+      "bundle": "bundles/bocowgill__worker-compromise.tar.gz",
+      "bundle_bytes": 72471,
+      "lean_files": 48,
+      "sha256": "f4f3ff8d618d5da45467aab69f562c03802285e4714e71fafa7f0f49175d5c1e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:30Z"
+    },
+    "jkfarland-bot/frobenius": {
+      "full_name": "jkfarland-bot/frobenius",
+      "head_sha": "50b9542f098e4e43b3f995a02a4f06b07f47b124",
+      "bundle": "bundles/jkfarland-bot__frobenius.tar.gz",
+      "bundle_bytes": 247217,
+      "lean_files": 71,
+      "sha256": "e05b4fb5dff960e124f7f8895f1880b5f2e7b984c1d1f5ed009f3049daf6d4e8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:30Z"
+    },
+    "xliu2022/intervals-turan-lean": {
+      "full_name": "xliu2022/intervals-turan-lean",
+      "head_sha": "2a3dc325147951c31ef1ed0268478c878ea296ad",
+      "bundle": "bundles/xliu2022__intervals-turan-lean.tar.gz",
+      "bundle_bytes": 206195,
+      "lean_files": 109,
+      "sha256": "61309d6159fa270fe284e819740c85f87004dea5c9470be99bd7002f396d723c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:30Z"
+    },
+    "stalex444/mahler-minimizer-compositum": {
+      "full_name": "stalex444/mahler-minimizer-compositum",
+      "head_sha": "ab5420bce3edf3182a5216c22a81d40731edd8b9",
+      "bundle": "bundles/stalex444__mahler-minimizer-compositum.tar.gz",
+      "bundle_bytes": 134268,
+      "lean_files": 22,
+      "sha256": "4234ba65a06f2cb68b4c79720cd976f773b90b26335e9dc6874e8e00bc788bfe",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:30Z"
+    },
+    "QuanyuTang/zalcman-large-n-formalization-Palomar-version": {
+      "full_name": "QuanyuTang/zalcman-large-n-formalization-Palomar-version",
+      "head_sha": "b1eb404ef9a21dd27d12d5d32a84c26fd61e3600",
+      "bundle": "bundles/QuanyuTang__zalcman-large-n-formalization-Palomar-version.tar.gz",
+      "bundle_bytes": 294738,
+      "lean_files": 137,
+      "sha256": "171f2cecd183f8232cd3d83cdb3b102147fccd640fcc2861423f0818185e0847",
       "status": "updated",
       "updated_at_utc": "2026-12-26T00:44:30Z"
     }
