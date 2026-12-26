@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T12:34:18Z",
+  "updated_at_utc": "2026-12-26T12:34:26Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -45072,6 +45072,156 @@
       "sha256": "6decec0db0b0ad5e8b9ba90a703e905ed8c982593cd3a9f7439de7ce22d4a805",
       "status": "updated",
       "updated_at_utc": "2026-12-26T12:34:14Z"
+    },
+    "Arthur742Ramos/monderer-shapley-potential-lean": {
+      "full_name": "Arthur742Ramos/monderer-shapley-potential-lean",
+      "head_sha": "bce2e989bc8243f938a34ac0f027b57063c71380",
+      "bundle": "bundles/Arthur742Ramos__monderer-shapley-potential-lean.tar.gz",
+      "bundle_bytes": 13642,
+      "lean_files": 3,
+      "sha256": "ad6713ed8921301167714a6d9326e85720593d265225e00563ea29ce2b1681f9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:14Z"
+    },
+    "jtraverso/baranyai-theorem": {
+      "full_name": "jtraverso/baranyai-theorem",
+      "head_sha": "0ff6d6f4005b0b68114e0b99e6d342742918b629",
+      "bundle": "bundles/jtraverso__baranyai-theorem.tar.gz",
+      "bundle_bytes": 19172,
+      "lean_files": 6,
+      "sha256": "217d98bbf0618234ac8883ba4c0f4179c74377c807a502e9b203b653d5b9f18e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:14Z"
+    },
+    "jtraverso/lovasz-local-lemma": {
+      "full_name": "jtraverso/lovasz-local-lemma",
+      "head_sha": "9d020fa8fb20e9426c2d6780a3cfab4a68794d89",
+      "bundle": "bundles/jtraverso__lovasz-local-lemma.tar.gz",
+      "bundle_bytes": 17328,
+      "lean_files": 4,
+      "sha256": "b35dfae3f90834fc2279eee9cdf7127c22a8cae38c97f56f6e66ceec76838589",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:14Z"
+    },
+    "jtraverso/three-squares-gauss-legendre": {
+      "full_name": "jtraverso/three-squares-gauss-legendre",
+      "head_sha": "783ec66b0db2ff2acf75cc2cd22a9e69737411b5",
+      "bundle": "bundles/jtraverso__three-squares-gauss-legendre.tar.gz",
+      "bundle_bytes": 18399,
+      "lean_files": 7,
+      "sha256": "6f3deb2b1c34c5f3546703c9899c7aa0a6dea1d582690718564a24490e9bcc27",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:14Z"
+    },
+    "Arthur742Ramos/maskin-nash-implementation-lean": {
+      "full_name": "Arthur742Ramos/maskin-nash-implementation-lean",
+      "head_sha": "9c041756dcee8e572b73f4c12b62e6c95322db09",
+      "bundle": "bundles/Arthur742Ramos__maskin-nash-implementation-lean.tar.gz",
+      "bundle_bytes": 10228,
+      "lean_files": 7,
+      "sha256": "4723c462ada65e8da565b4749dbce5ddec9eba2a1f043f8fe2ea01368b3c9e36",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:14Z"
+    },
+    "AItoBit/erdos-679-additive-refutation": {
+      "full_name": "AItoBit/erdos-679-additive-refutation",
+      "head_sha": "4a53d358d1b7ade35d6f696f501c99b4d88c9e4c",
+      "bundle": "bundles/AItoBit__erdos-679-additive-refutation.tar.gz",
+      "bundle_bytes": 14390,
+      "lean_files": 6,
+      "sha256": "447ddc2091c8da922dd54c8d9b72a93454a258726227b980c2c6f3f2af7f7f14",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:14Z"
+    },
+    "Arthur742Ramos/sierpinski-closed-partition-lean": {
+      "full_name": "Arthur742Ramos/sierpinski-closed-partition-lean",
+      "head_sha": "406069edac48c4845bbf303ecc83ee9ef000b99a",
+      "bundle": "bundles/Arthur742Ramos__sierpinski-closed-partition-lean.tar.gz",
+      "bundle_bytes": 12216,
+      "lean_files": 3,
+      "sha256": "19c1dfde572b48a77e26bb7acb1a04664f7baf920f6eaf2572a73a4838584021",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:14Z"
+    },
+    "jtraverso/edmonds-matroid-intersection": {
+      "full_name": "jtraverso/edmonds-matroid-intersection",
+      "head_sha": "824e019d4c845e8d0ebd8638fd94f19040115cbd",
+      "bundle": "bundles/jtraverso__edmonds-matroid-intersection.tar.gz",
+      "bundle_bytes": 12935,
+      "lean_files": 6,
+      "sha256": "c75b6f8991c5255e5e6bdad6f6a86e3ed262400f127ae196215bee6c1b032e3c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:14Z"
+    },
+    "jtraverso/haggkvist-janssen": {
+      "full_name": "jtraverso/haggkvist-janssen",
+      "head_sha": "807e08bd7c480d4fae80c1b78377d23989d39ab0",
+      "bundle": "bundles/jtraverso__haggkvist-janssen.tar.gz",
+      "bundle_bytes": 17630,
+      "lean_files": 8,
+      "sha256": "9e1ba391f7f83a27684eaea5c315b9a80975f045f315fe620bd84b84c079da31",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:15Z"
+    },
+    "jtraverso/hilton-milner": {
+      "full_name": "jtraverso/hilton-milner",
+      "head_sha": "6059a0d6f13378b9a92fba297f2d774598ee0f7d",
+      "bundle": "bundles/jtraverso__hilton-milner.tar.gz",
+      "bundle_bytes": 19464,
+      "lean_files": 6,
+      "sha256": "63d4dae3054f4258556f1dbed6bbd5e256b39ca59440b79f5cd299d8c00914d2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:15Z"
+    },
+    "jtraverso/kotzig-light-edges": {
+      "full_name": "jtraverso/kotzig-light-edges",
+      "head_sha": "ccf55b1b968743ee5952ef4c9d78c88520f86bc2",
+      "bundle": "bundles/jtraverso__kotzig-light-edges.tar.gz",
+      "bundle_bytes": 18530,
+      "lean_files": 5,
+      "sha256": "eab0d5f330bea8aa63624c86ee04b0bccf92d5f7e6bf8b43a9cb9a625549ccb3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:15Z"
+    },
+    "jtraverso/nash-williams-trees": {
+      "full_name": "jtraverso/nash-williams-trees",
+      "head_sha": "101e48847a929dd8102521f57723e2137989ce2e",
+      "bundle": "bundles/jtraverso__nash-williams-trees.tar.gz",
+      "bundle_bytes": 17492,
+      "lean_files": 4,
+      "sha256": "54a097952ab1c2bd9758071fad02a3ccb470388a4e3aa7169b91c547f86489f4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:15Z"
+    },
+    "jtraverso/shannon-edge-colouring": {
+      "full_name": "jtraverso/shannon-edge-colouring",
+      "head_sha": "d590cfeb50d88710b454905f896aab928fcb5156",
+      "bundle": "bundles/jtraverso__shannon-edge-colouring.tar.gz",
+      "bundle_bytes": 17985,
+      "lean_files": 8,
+      "sha256": "67f3ad2e43d6bbefb36a0889116bf7762c975e955efea3068653714a16a08ba4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:15Z"
+    },
+    "AItoBit/erdos-662-proof": {
+      "full_name": "AItoBit/erdos-662-proof",
+      "head_sha": "91f70364bf88c9ae8181aa82a703a7ba2d369901",
+      "bundle": "bundles/AItoBit__erdos-662-proof.tar.gz",
+      "bundle_bytes": 20773,
+      "lean_files": 8,
+      "sha256": "c626003a8573f586423b5a118a2edaa7840e6a47b2508a8a660b0eb794f764e1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:15Z"
+    },
+    "Arthur742Ramos/non-cut-points-lean": {
+      "full_name": "Arthur742Ramos/non-cut-points-lean",
+      "head_sha": "b1d0ed0338d098a4c84622828390cc84027df8dc",
+      "bundle": "bundles/Arthur742Ramos__non-cut-points-lean.tar.gz",
+      "bundle_bytes": 12630,
+      "lean_files": 3,
+      "sha256": "cefea2321199fd2b99b176fc144baa708adae34d6fde6f344aa40b2d36b3da04",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:15Z"
     }
   }
 }
