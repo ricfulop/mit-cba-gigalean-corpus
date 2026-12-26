@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T18:36:19Z",
+  "updated_at_utc": "2026-12-26T18:37:15Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -13085,13 +13085,13 @@
     },
     "mathdiscoveries/carmichael-totient": {
       "full_name": "mathdiscoveries/carmichael-totient",
-      "head_sha": "cd6ba9f579aca055754c3d830949f72ae4650ef8",
+      "head_sha": "446ba17833f11e762f6dd48a57695ba99fa7d978",
       "bundle": "bundles/mathdiscoveries__carmichael-totient.tar.gz",
-      "bundle_bytes": 376641,
+      "bundle_bytes": 376648,
       "lean_files": 83,
-      "sha256": "fe077511615b3f08d5ee3d902784bf73ccd17a987f0dc1462c2e8bee68016837",
+      "sha256": "ba476b16c003635f916da366d949ad2fe7802b3b05c77becbbd2ffa1ff190bf6",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T00:44:35Z"
+      "updated_at_utc": "2026-12-26T18:34:57Z"
     },
     "kbtit25/fuglede-zp2q2r-lean": {
       "full_name": "kbtit25/fuglede-zp2q2r-lean",
@@ -15205,13 +15205,13 @@
     },
     "mathdiscoveries/brocard-ramanujan-factorial": {
       "full_name": "mathdiscoveries/brocard-ramanujan-factorial",
-      "head_sha": "58495b7eca6cbee6e7a3eac0d193c56cd8c6ca84",
+      "head_sha": "7132485dae7cddba2435dcd0e7b7df50ca4850e0",
       "bundle": "bundles/mathdiscoveries__brocard-ramanujan-factorial.tar.gz",
-      "bundle_bytes": 1063106,
-      "lean_files": 39,
-      "sha256": "d049e0e6465b406ef847a9d58950504720909902afcd2850904cb6a5827daf84",
+      "bundle_bytes": 1067473,
+      "lean_files": 40,
+      "sha256": "5bb1bf3d9748941f91904d062a346464f09e8a9c847c3fd8acab40dc0555e909",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T12:33:52Z"
+      "updated_at_utc": "2026-12-26T18:34:57Z"
     },
     "madeyexz/taiwan-law-lean": {
       "full_name": "madeyexz/taiwan-law-lean",
@@ -52512,6 +52512,136 @@
       "sha256": "c744efb2169f74aac229f6395bd62dc90d9d55748eed4f7011e67919950662c5",
       "status": "updated",
       "updated_at_utc": "2026-12-26T18:34:56Z"
+    },
+    "jamesward/atif-tck": {
+      "full_name": "jamesward/atif-tck",
+      "head_sha": "bea804239ed4128dfd1d9b36ddd3f7d7974c29f5",
+      "bundle": "bundles/jamesward__atif-tck.tar.gz",
+      "bundle_bytes": 170805,
+      "lean_files": 24,
+      "sha256": "c2b8d096438545c01f8f1a1edf932c3ee6424d02c992f9d9f819f2c0401c0a45",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:56Z"
+    },
+    "andrewfiori/ZeroDensityInShortIntervals": {
+      "full_name": "andrewfiori/ZeroDensityInShortIntervals",
+      "head_sha": "188a3a48b4515aff68227aee2e8404e6940f9bf9",
+      "bundle": "bundles/andrewfiori__ZeroDensityInShortIntervals.tar.gz",
+      "bundle_bytes": 697782,
+      "lean_files": 29,
+      "sha256": "319ff92ec959614867fa6c3e4eaf632703cd49bd1220945f97f382df379c99ce",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:56Z"
+    },
+    "david44hello/paper_almost_every_metric_distinct_minimal_submanifold_areas": {
+      "full_name": "david44hello/paper_almost_every_metric_distinct_minimal_submanifold_areas",
+      "head_sha": "cf2a53342275a729d31ee4a8275e73a7def9b416",
+      "bundle": "bundles/david44hello__paper_almost_every_metric_distinct_minimal_submanifold_areas.tar.gz",
+      "bundle_bytes": 868797,
+      "lean_files": 182,
+      "sha256": "9dcbb936d7c76408f584869174f48517a4bb1889ba22a9596c84b1ec0ac939ba",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:57Z"
+    },
+    "shaikidris/gallai-bowtie-removal": {
+      "full_name": "shaikidris/gallai-bowtie-removal",
+      "head_sha": "98ea299a17852b7fe7a8271ddeb8801f4f08bc14",
+      "bundle": "bundles/shaikidris__gallai-bowtie-removal.tar.gz",
+      "bundle_bytes": 821693,
+      "lean_files": 1369,
+      "sha256": "6e16affbf4e40a587a5782d171ccbecb148aaea2e42b957472e322434942d2ff",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:57Z"
+    },
+    "elliotglazer/erdos501": {
+      "full_name": "elliotglazer/erdos501",
+      "head_sha": "218d1c1e46f77d4db80e566d1721782e85b94a17",
+      "bundle": "bundles/elliotglazer__erdos501.tar.gz",
+      "bundle_bytes": 540110,
+      "lean_files": 82,
+      "sha256": "bc87c13763b2ee48f33f53c322b3e9de786876cf65d4d34986de208c1c4aafcf",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:57Z"
+    },
+    "LeanHorn/SMTLib-to-Lean": {
+      "full_name": "LeanHorn/SMTLib-to-Lean",
+      "head_sha": "66bc29a6c34665c89c9fd83a21b1ad112367d2dc",
+      "bundle": "bundles/LeanHorn__SMTLib-to-Lean.tar.gz",
+      "bundle_bytes": 144008,
+      "lean_files": 65,
+      "sha256": "101ab277d91163ed50b54441610e093b93fed85b4440b2c03f4caea2e4fd2848",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:57Z"
+    },
+    "JD-Jones-ASES/nk-lean": {
+      "full_name": "JD-Jones-ASES/nk-lean",
+      "head_sha": "b255c9a00124bbf8c17d2c7d51450b67d43c4116",
+      "bundle": "bundles/JD-Jones-ASES__nk-lean.tar.gz",
+      "bundle_bytes": 765067,
+      "lean_files": 96,
+      "sha256": "32b94db708a95dc2dc401e197fa4d402389f7fc3f67d60cd00db5bb9427d140e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:57Z"
+    },
+    "Arthur742Ramos/NagataFactoriality": {
+      "full_name": "Arthur742Ramos/NagataFactoriality",
+      "head_sha": "2efdf7f86085972bd758449ca43c76a2e7bdf4af",
+      "bundle": "bundles/Arthur742Ramos__NagataFactoriality.tar.gz",
+      "bundle_bytes": 16645,
+      "lean_files": 20,
+      "sha256": "250054bceb29c84de4d9fcaa313e8b733a6e42c83f9c076916d3f99a07af2728",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:58Z"
+    },
+    "mmislan/palomar-p081-productive-core-np-completeness": {
+      "full_name": "mmislan/palomar-p081-productive-core-np-completeness",
+      "head_sha": "9a4508c8643310033182b18e1f348f5d786f7c28",
+      "bundle": "bundles/mmislan__palomar-p081-productive-core-np-completeness.tar.gz",
+      "bundle_bytes": 984946,
+      "lean_files": 641,
+      "sha256": "401b04debe4f804fcbcbe2bebe132be64998571521e4b2970f24fa3a7cda554a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:58Z"
+    },
+    "nrdxp/grounding-necessity": {
+      "full_name": "nrdxp/grounding-necessity",
+      "head_sha": "30fc90ba4432b22736fe7784e8ca45d2b988922f",
+      "bundle": "bundles/nrdxp__grounding-necessity.tar.gz",
+      "bundle_bytes": 36453,
+      "lean_files": 10,
+      "sha256": "76f1104773f9d88738eea0380ec355b6d1e6f2528898323a25be6f755ab6af5c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:58Z"
+    },
+    "mmislan/palomar-p064-multisite-phosphorylation-oscillations": {
+      "full_name": "mmislan/palomar-p064-multisite-phosphorylation-oscillations",
+      "head_sha": "99597afe8632cbd41f0ffec6c04f73a554ba9881",
+      "bundle": "bundles/mmislan__palomar-p064-multisite-phosphorylation-oscillations.tar.gz",
+      "bundle_bytes": 366550,
+      "lean_files": 145,
+      "sha256": "03dc657bb117719d3d0a853af4ceb920d2dcdc8a30e7c83752ca880b59d6f99d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:58Z"
+    },
+    "BlockstreamResearch/calla": {
+      "full_name": "BlockstreamResearch/calla",
+      "head_sha": "b0a47bd82327ff69850a1be3604ef70163bf859c",
+      "bundle": "bundles/BlockstreamResearch__calla.tar.gz",
+      "bundle_bytes": 593890,
+      "lean_files": 147,
+      "sha256": "6b04788b6a62b37f44dc8dea0384e7ff715c5a4630abdd213aecfcef21ddc287",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:58Z"
+    },
+    "troyjlee/quantum-query-complexity": {
+      "full_name": "troyjlee/quantum-query-complexity",
+      "head_sha": "e9c3152fbc396fb256c6aec92f3e7c43bb36797f",
+      "bundle": "bundles/troyjlee__quantum-query-complexity.tar.gz",
+      "bundle_bytes": 1096892,
+      "lean_files": 351,
+      "sha256": "eaf440cc0fa3fee6171cab93ad3c80e999e4d76e492d7abe5a46e4a98ca647e6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:59Z"
     }
   }
 }
