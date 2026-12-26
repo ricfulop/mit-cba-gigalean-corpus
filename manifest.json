@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T12:35:29Z",
+  "updated_at_utc": "2026-12-26T12:35:34Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -26455,13 +26455,13 @@
     },
     "mathdiscoveries/arxiv-1604-07035-faber-harris-isolation-extremals": {
       "full_name": "mathdiscoveries/arxiv-1604-07035-faber-harris-isolation-extremals",
-      "head_sha": "5673e821c38dfb06c18a0ef8e1158801af252022",
+      "head_sha": "94f950fe1c566906751363d805c6a190ba171571",
       "bundle": "bundles/mathdiscoveries__arxiv-1604-07035-faber-harris-isolation-extremals.tar.gz",
-      "bundle_bytes": 54454,
+      "bundle_bytes": 54453,
       "lean_files": 9,
-      "sha256": "3ffb8954373ff774e680c6ed4362ceb8f8bc1467934e19f6795a0977efb82974",
+      "sha256": "47bf8f68a46917d9f0f3e5d9e680a32e2fcecf4c8a3a681f40f63020b6775535",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T06:40:50Z"
+      "updated_at_utc": "2026-12-26T12:34:28Z"
     },
     "skyho0526/doubled-spike-representability-disproof": {
       "full_name": "skyho0526/doubled-spike-representability-disproof",
@@ -46392,6 +46392,146 @@
       "sha256": "ad968bcdbc28eaff036b2a87d137e195359f3c6de9b49f13c054add0523619df",
       "status": "updated",
       "updated_at_utc": "2026-12-26T12:34:27Z"
+    },
+    "konrad-012/no-universal-fsigma": {
+      "full_name": "konrad-012/no-universal-fsigma",
+      "head_sha": "310d90d3553ccf01c4e7276262df6d687db82bb7",
+      "bundle": "bundles/konrad-012__no-universal-fsigma.tar.gz",
+      "bundle_bytes": 70861,
+      "lean_files": 45,
+      "sha256": "fcc2914aac4fe9a0c8ce544f80e05db4cf811eb23057cd63c9b7a2cd6afa1034",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:28Z"
+    },
+    "gdahia/SzemerediWithRandomDifferences": {
+      "full_name": "gdahia/SzemerediWithRandomDifferences",
+      "head_sha": "6662cea029bf6c3da581d955ad8e3572f36ed97f",
+      "bundle": "bundles/gdahia__SzemerediWithRandomDifferences.tar.gz",
+      "bundle_bytes": 28600,
+      "lean_files": 19,
+      "sha256": "9906b203ae6424f628793df5df241a34e143d7a8ca29cacffc6fde67c6574be0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:28Z"
+    },
+    "jtraverso/four-squares-in-caps": {
+      "full_name": "jtraverso/four-squares-in-caps",
+      "head_sha": "a1fcaafb270c099ea773706912192adbfec19a83",
+      "bundle": "bundles/jtraverso__four-squares-in-caps.tar.gz",
+      "bundle_bytes": 77443,
+      "lean_files": 33,
+      "sha256": "b7f2550cd93bc2bfa477826ea710ac61abac223be3ad031d952ea18972ca1715",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:28Z"
+    },
+    "jtraverso/erdos81-complete-split-extremizers": {
+      "full_name": "jtraverso/erdos81-complete-split-extremizers",
+      "head_sha": "7961c3aba6062b03de3df28f42d339c1aec145d8",
+      "bundle": "bundles/jtraverso__erdos81-complete-split-extremizers.tar.gz",
+      "bundle_bytes": 75484,
+      "lean_files": 37,
+      "sha256": "2b48b5ce2d3bf9b7663362853d54dd5fba3ad6a41d667c26e1ac62402b66757b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:28Z"
+    },
+    "jtraverso/elementary-graphs-choosable": {
+      "full_name": "jtraverso/elementary-graphs-choosable",
+      "head_sha": "01fb4e5b5cecc9d86b577a1c6cc2c05eac6c3245",
+      "bundle": "bundles/jtraverso__elementary-graphs-choosable.tar.gz",
+      "bundle_bytes": 66884,
+      "lean_files": 24,
+      "sha256": "f5b75be492f2ce4c24ef77b6ae21f7228a2c8b47d3285bcb479defe21d49f03c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:28Z"
+    },
+    "zblore/solovay-kitaev-lean": {
+      "full_name": "zblore/solovay-kitaev-lean",
+      "head_sha": "4579418fe09fefdfee33f54e018c854e14ff86fb",
+      "bundle": "bundles/zblore__solovay-kitaev-lean.tar.gz",
+      "bundle_bytes": 82095,
+      "lean_files": 21,
+      "sha256": "7666888a375f6a1e31127eed8392a903be70668168227ebc0308baba4e7b290b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:28Z"
+    },
+    "AItoBit/erdos-656-lean": {
+      "full_name": "AItoBit/erdos-656-lean",
+      "head_sha": "5f2ab8de0634f343917b0d122153640f293b0e20",
+      "bundle": "bundles/AItoBit__erdos-656-lean.tar.gz",
+      "bundle_bytes": 96537,
+      "lean_files": 6,
+      "sha256": "94628b1fba4cd354c4f5dd5db717e1c477da0196ae1dfc9d267de7b1094cde3d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:28Z"
+    },
+    "bernalde/routing-penalty-adapters": {
+      "full_name": "bernalde/routing-penalty-adapters",
+      "head_sha": "95f2a288a6c50ea6eaabde90c2515885197796cf",
+      "bundle": "bundles/bernalde__routing-penalty-adapters.tar.gz",
+      "bundle_bytes": 54674,
+      "lean_files": 23,
+      "sha256": "b5f50d19e0ba4bc28b8f68c251e3b64d65e4de4b05c2cb4d0d6501781501ff45",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:28Z"
+    },
+    "bernalde/center-cut-discovery": {
+      "full_name": "bernalde/center-cut-discovery",
+      "head_sha": "9e758271673df45b9ea7c6205d2c36d45e6f1e5e",
+      "bundle": "bundles/bernalde__center-cut-discovery.tar.gz",
+      "bundle_bytes": 71523,
+      "lean_files": 29,
+      "sha256": "c0b02dde1ed6e629c7514402f5e64db8043f52fbe68dff41fd44bda743ae6d80",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:28Z"
+    },
+    "jtraverso/galvin-dinitz": {
+      "full_name": "jtraverso/galvin-dinitz",
+      "head_sha": "84dcda4c2a760f2b52b7e813affe7e6968f8bfce",
+      "bundle": "bundles/jtraverso__galvin-dinitz.tar.gz",
+      "bundle_bytes": 52603,
+      "lean_files": 24,
+      "sha256": "dd654a3ac909bcf2f5a3f5aba40d6ad93e6c157d0fc6ccab42818cb2d4ed1048",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:28Z"
+    },
+    "cbe90/Linearity-bounds-for-APN-functions": {
+      "full_name": "cbe90/Linearity-bounds-for-APN-functions",
+      "head_sha": "d470936098c6cb9671da7eae0dacd1871eeba262",
+      "bundle": "bundles/cbe90__Linearity-bounds-for-APN-functions.tar.gz",
+      "bundle_bytes": 76121,
+      "lean_files": 21,
+      "sha256": "c64763c74e7ac9d85cad94c7cf81d641dbf199a1577cf7e888073a96a5b9bed4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:28Z"
+    },
+    "bernalde/appa-finite-exact-cut-procedure": {
+      "full_name": "bernalde/appa-finite-exact-cut-procedure",
+      "head_sha": "dfc588cb8156acd17896eef17d5d010d2e247091",
+      "bundle": "bundles/bernalde__appa-finite-exact-cut-procedure.tar.gz",
+      "bundle_bytes": 46458,
+      "lean_files": 20,
+      "sha256": "6dd4dc4f6180a5e50ca9eb7f3f357790f1fa7e78daf4895680ed0790ba6428a0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:29Z"
+    },
+    "frederic-marbach/alcs": {
+      "full_name": "frederic-marbach/alcs",
+      "head_sha": "bda56576f8b2730b73a55f273511c80fabbe56f4",
+      "bundle": "bundles/frederic-marbach__alcs.tar.gz",
+      "bundle_bytes": 66760,
+      "lean_files": 16,
+      "sha256": "1209de1b8889db986821ca94c4cdc1276ab39e9671c429008196bfa53cff5cab",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:29Z"
+    },
+    "jtraverso/jaeger-four-flow": {
+      "full_name": "jtraverso/jaeger-four-flow",
+      "head_sha": "623dd0dd718f93de06d4dc792e116dd32ef97553",
+      "bundle": "bundles/jtraverso__jaeger-four-flow.tar.gz",
+      "bundle_bytes": 74308,
+      "lean_files": 22,
+      "sha256": "5671b7da5af5e00e7c2947b7deebd3326c07cb00472d46d445f06d92d2741628",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:29Z"
     }
   }
 }
