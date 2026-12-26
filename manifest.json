@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T18:35:49Z",
+  "updated_at_utc": "2026-12-26T18:35:55Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -51712,6 +51712,156 @@
       "sha256": "a65563699206955d2d9e45e0be9224209f78fbe08cfc2217f6c80a342b529914",
       "status": "updated",
       "updated_at_utc": "2026-12-26T18:34:45Z"
+    },
+    "mmislan/palomar-p020-raf-abundant-reactions": {
+      "full_name": "mmislan/palomar-p020-raf-abundant-reactions",
+      "head_sha": "c1ebf53f80cc4a45af67142aa1e33f1a53494b8c",
+      "bundle": "bundles/mmislan__palomar-p020-raf-abundant-reactions.tar.gz",
+      "bundle_bytes": 28883,
+      "lean_files": 18,
+      "sha256": "3e29ce15802e1101c07d5f9b977dcfe0f66debaa46319724eb3f4f29f87d4c2e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:46Z"
+    },
+    "mmislan/palomar-p005-raf-interior-realizability": {
+      "full_name": "mmislan/palomar-p005-raf-interior-realizability",
+      "head_sha": "ebc29d42debba48f8ffc90624d7bd14cdb4a281e",
+      "bundle": "bundles/mmislan__palomar-p005-raf-interior-realizability.tar.gz",
+      "bundle_bytes": 29873,
+      "lean_files": 30,
+      "sha256": "c3857f39f6783dcb58bd301c7ce4db2f743a1777afa21c2aa03041a51208b4bd",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:46Z"
+    },
+    "32805433/Adian-Rabin": {
+      "full_name": "32805433/Adian-Rabin",
+      "head_sha": "fb4a401e8fbdba36e7b35c11fde2baa15592e185",
+      "bundle": "bundles/32805433__Adian-Rabin.tar.gz",
+      "bundle_bytes": 220577,
+      "lean_files": 91,
+      "sha256": "d1b892130d08e4c09efafac8fa3dfdf5bc7c509e470fafd4ecb55573c336d10a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:46Z"
+    },
+    "mmislan/palomar-p029-digraph-support-families": {
+      "full_name": "mmislan/palomar-p029-digraph-support-families",
+      "head_sha": "579ba54f592330e8fd972d9e5af02699f7fead6c",
+      "bundle": "bundles/mmislan__palomar-p029-digraph-support-families.tar.gz",
+      "bundle_bytes": 33168,
+      "lean_files": 36,
+      "sha256": "bfa6676b1bcf0113f4b0456d9452ebd9e83ead6d18d1a3114468b49bfc74bc9f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:46Z"
+    },
+    "quantumformalism/software-verification": {
+      "full_name": "quantumformalism/software-verification",
+      "head_sha": "b9f93c808a117985fddd24868550d6d4a3da8d57",
+      "bundle": "bundles/quantumformalism__software-verification.tar.gz",
+      "bundle_bytes": 3180,
+      "lean_files": 5,
+      "sha256": "7607b70173e18bf662ed17e9472cff9b350729ac20caf838d753010736adab55",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:46Z"
+    },
+    "blawton/fried-conj-lean": {
+      "full_name": "blawton/fried-conj-lean",
+      "head_sha": "610d659ea15af869553f6e3e79c432880d9b0ab0",
+      "bundle": "bundles/blawton__fried-conj-lean.tar.gz",
+      "bundle_bytes": 80210,
+      "lean_files": 13,
+      "sha256": "7b32280b2aaf14854c89f405e0aa12d033556774f6b4ef7928a235a921d42b56",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:46Z"
+    },
+    "gdahia/DensityHalesJewett": {
+      "full_name": "gdahia/DensityHalesJewett",
+      "head_sha": "3c6da9d0aadb653d44410ead321f86ca1e2b5b57",
+      "bundle": "bundles/gdahia__DensityHalesJewett.tar.gz",
+      "bundle_bytes": 69472,
+      "lean_files": 20,
+      "sha256": "342415509cd2b5b6d079415b3c6ffc968ccf4db2c0f8ec237f172e7529c7b4f5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:46Z"
+    },
+    "AviKndr/universal-words": {
+      "full_name": "AviKndr/universal-words",
+      "head_sha": "90e3cbf743db257ecc13639f024c52fb197d6a48",
+      "bundle": "bundles/AviKndr__universal-words.tar.gz",
+      "bundle_bytes": 43137,
+      "lean_files": 16,
+      "sha256": "df8ad8d910f5d58c065e54477c592832c746891a13602f87628136007f3e43c0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:46Z"
+    },
+    "elliotglazer/solid-lean": {
+      "full_name": "elliotglazer/solid-lean",
+      "head_sha": "abb8af20f26bddf7963bc889547b6d67b2566211",
+      "bundle": "bundles/elliotglazer__solid-lean.tar.gz",
+      "bundle_bytes": 295450,
+      "lean_files": 82,
+      "sha256": "3dfb058593d1247cc187fab6cb09f6074de64f91d46a6f65a7c24bbe8f858b63",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:47Z"
+    },
+    "Inspectordaniel/metric-surgery-lean": {
+      "full_name": "Inspectordaniel/metric-surgery-lean",
+      "head_sha": "b54a00134e21fab5801024507f8b2fae9119e6aa",
+      "bundle": "bundles/Inspectordaniel__metric-surgery-lean.tar.gz",
+      "bundle_bytes": 164584,
+      "lean_files": 137,
+      "sha256": "aef8105296fa041dc45135430be722b3bbb7da1dd585156e0c8c068d62f527cc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:47Z"
+    },
+    "kiranandcode/proofcubed": {
+      "full_name": "kiranandcode/proofcubed",
+      "head_sha": "67aa3191e33c646430eea233129841228c5499ec",
+      "bundle": "bundles/kiranandcode__proofcubed.tar.gz",
+      "bundle_bytes": 310340,
+      "lean_files": 162,
+      "sha256": "fdad1809651b766499611d75b27980a22c05095165c097ed06555251d19faaaf",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:47Z"
+    },
+    "geralt-tian/MPC-secure-inference-UC-lean": {
+      "full_name": "geralt-tian/MPC-secure-inference-UC-lean",
+      "head_sha": "d4d958bdbe3c4cf818e6ffa466be6cd7904a55f3",
+      "bundle": "bundles/geralt-tian__MPC-secure-inference-UC-lean.tar.gz",
+      "bundle_bytes": 250900,
+      "lean_files": 158,
+      "sha256": "b4b17b6f4afe4e4712cb13987ec1e1d88305e04ae9769b34144525c70f8085ce",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:47Z"
+    },
+    "xiangyazi24/palomar-qseries-prime-coefficients": {
+      "full_name": "xiangyazi24/palomar-qseries-prime-coefficients",
+      "head_sha": "0df90a92002da988b4cbc439f5a1c76b2759a14c",
+      "bundle": "bundles/xiangyazi24__palomar-qseries-prime-coefficients.tar.gz",
+      "bundle_bytes": 50820,
+      "lean_files": 33,
+      "sha256": "e6e12cbe0cc7059837bda7ad3bcff76d7ac1f93c58665957c7946771b657e06b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:47Z"
+    },
+    "stalex444/pdt-lean": {
+      "full_name": "stalex444/pdt-lean",
+      "head_sha": "ab91582315ade45609e50435a7443f8ccf2ea9e2",
+      "bundle": "bundles/stalex444__pdt-lean.tar.gz",
+      "bundle_bytes": 144701,
+      "lean_files": 39,
+      "sha256": "d90f5a129b2fb93d9a0b0926577aff64a559b68353449ee3aa2a1de5dc95fb68",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:47Z"
+    },
+    "OurGoldbachProofs/oeis-a179967": {
+      "full_name": "OurGoldbachProofs/oeis-a179967",
+      "head_sha": "d07192294cfeee92d0fa4ec6abd7f9f7bccb16f5",
+      "bundle": "bundles/OurGoldbachProofs__oeis-a179967.tar.gz",
+      "bundle_bytes": 570930,
+      "lean_files": 42,
+      "sha256": "2b4ef856b793f2b9e58d0c2cd47505923adec212b197bf43e48ef38051631797",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:47Z"
     }
   }
 }
