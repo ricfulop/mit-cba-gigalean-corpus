@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T12:35:39Z",
+  "updated_at_utc": "2026-12-26T12:35:44Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -25775,13 +25775,13 @@
     },
     "mathdiscoveries/gcd-omega-graph-nested-colourings-threshold": {
       "full_name": "mathdiscoveries/gcd-omega-graph-nested-colourings-threshold",
-      "head_sha": "436148ef1b0c507afb35ea3a2cae56749eb08fa8",
+      "head_sha": "b999339225965b2bd6d877783cd676a2d8bdb20c",
       "bundle": "bundles/mathdiscoveries__gcd-omega-graph-nested-colourings-threshold.tar.gz",
-      "bundle_bytes": 32983,
+      "bundle_bytes": 32989,
       "lean_files": 11,
-      "sha256": "af129229732d7587d8ad527c7535b4586345edbc8af922ccc4804118e7edbdf9",
+      "sha256": "d8f49ce5b77f56cdfc4c153ca234ac0e13d965d48293cad69e02f395a0a58de6",
       "status": "updated",
-      "updated_at_utc": "2026-12-21T12:37:45Z"
+      "updated_at_utc": "2026-12-26T12:34:31Z"
     },
     "zblore/oqp34-lean": {
       "full_name": "zblore/oqp34-lean",
@@ -35075,13 +35075,13 @@
     },
     "n1ghtr1der365/partitions_e3": {
       "full_name": "n1ghtr1der365/partitions_e3",
-      "head_sha": "4f978aff8d9c6fc29a6e5039850aa26ddfbd5f96",
+      "head_sha": "7bc1f48bf41604544b508baf97a96b9c31b5e3ee",
       "bundle": "bundles/n1ghtr1der365__partitions_e3.tar.gz",
-      "bundle_bytes": 37986,
-      "lean_files": 8,
-      "sha256": "4c59c2c869b20a34b6da6c95f698b5ba2b941c6ececf197db5ee2d59cf1b092f",
+      "bundle_bytes": 101826,
+      "lean_files": 12,
+      "sha256": "4a84e4d61e18be63595df5a49bc74e4a50f625ba58bf600587afc6959a28560e",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:08Z"
+      "updated_at_utc": "2026-12-26T12:34:31Z"
     },
     "truth-mines/kriesell-minimally-tough": {
       "full_name": "truth-mines/kriesell-minimally-tough",
@@ -35525,13 +35525,13 @@
     },
     "mathdiscoveries/arxiv-1712-08910-walrasian-dynamics-in-multi-uni-synthesis": {
       "full_name": "mathdiscoveries/arxiv-1712-08910-walrasian-dynamics-in-multi-uni-synthesis",
-      "head_sha": "f77459e944cc4cbf54c3e4ba750cda0c5c4b2b8c",
+      "head_sha": "2c4bc1c7bbebd23d88f2bc001aef7a32ae924857",
       "bundle": "bundles/mathdiscoveries__arxiv-1712-08910-walrasian-dynamics-in-multi-uni-synthesis.tar.gz",
-      "bundle_bytes": 77956,
+      "bundle_bytes": 77820,
       "lean_files": 11,
-      "sha256": "d66c55730f6a320afcb5e02ec5f8169063460bce029a103a263f54bfd911011b",
+      "sha256": "aec34095c84e7af2b0d73608c52018084250a434aa70f1436be2bf99e2d86873",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:12Z"
+      "updated_at_utc": "2026-12-26T12:34:31Z"
     },
     "saiarung27/branch-number-separation": {
       "full_name": "saiarung27/branch-number-separation",
@@ -46672,6 +46672,126 @@
       "sha256": "fe823c90a59cc94824dced5b94973bde349becdd74f13842c68f6ed00302bf2f",
       "status": "updated",
       "updated_at_utc": "2026-12-26T12:34:31Z"
+    },
+    "mbucic4/Induced-Erdos-Sauer": {
+      "full_name": "mbucic4/Induced-Erdos-Sauer",
+      "head_sha": "6990e58d8ec5f771ac3a3a76adfdfd341702bdfe",
+      "bundle": "bundles/mbucic4__Induced-Erdos-Sauer.tar.gz",
+      "bundle_bytes": 111306,
+      "lean_files": 58,
+      "sha256": "324481962f41299eb8864c654d9ec9c79a45203676374aeb582cf587fe37598f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:31Z"
+    },
+    "zblore/darboux-lean": {
+      "full_name": "zblore/darboux-lean",
+      "head_sha": "8671f3a465e3919548280ca1516ae4ac7b1f68ec",
+      "bundle": "bundles/zblore__darboux-lean.tar.gz",
+      "bundle_bytes": 107314,
+      "lean_files": 25,
+      "sha256": "96e8b4097f05d39226224fff2b0ed45faed5ea43df14eac057ddf0f5d4ad7f64",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:31Z"
+    },
+    "gdahia/SumOfSetsInSeveralDimensions": {
+      "full_name": "gdahia/SumOfSetsInSeveralDimensions",
+      "head_sha": "24fcd0e57388a656c971fb54d47881123bc35128",
+      "bundle": "bundles/gdahia__SumOfSetsInSeveralDimensions.tar.gz",
+      "bundle_bytes": 30230,
+      "lean_files": 15,
+      "sha256": "9451eff111890c0846f793ca65daf6c5a2587fcf93801bb5ca2d074e4a78d140",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:31Z"
+    },
+    "JD-Jones-ASES/crystallographic-restriction-lean": {
+      "full_name": "JD-Jones-ASES/crystallographic-restriction-lean",
+      "head_sha": "fc03fa9a8f942031e0c3c59539705c18af5f4409",
+      "bundle": "bundles/JD-Jones-ASES__crystallographic-restriction-lean.tar.gz",
+      "bundle_bytes": 49032,
+      "lean_files": 20,
+      "sha256": "86e30b30185a3f225b4532b22f99b4bc8d3474025409bdf1cffe890ea8a9c78b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:31Z"
+    },
+    "carlostoledo1891/heptagon-ramsey-lean": {
+      "full_name": "carlostoledo1891/heptagon-ramsey-lean",
+      "head_sha": "914298f37e6f4c7096d924f22f7436cac2dff1e1",
+      "bundle": "bundles/carlostoledo1891__heptagon-ramsey-lean.tar.gz",
+      "bundle_bytes": 25847,
+      "lean_files": 13,
+      "sha256": "6059386b9ecae2f9cde91a8e2df16cb0dd5e97b53456d7e792b0d9f979647b0f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:31Z"
+    },
+    "arhancanli/quantavane-fmm-9x10x11": {
+      "full_name": "arhancanli/quantavane-fmm-9x10x11",
+      "head_sha": "0896367a1a7bbc047b66bd9b458faac24b8354a6",
+      "bundle": "bundles/arhancanli__quantavane-fmm-9x10x11.tar.gz",
+      "bundle_bytes": 75800,
+      "lean_files": 9,
+      "sha256": "f3d70bacde51f2f6b24aa9f3ee5279d17303da065221c0e3a78100da5f2fe844",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:31Z"
+    },
+    "jtraverso/erdos81-split-clique-partitions": {
+      "full_name": "jtraverso/erdos81-split-clique-partitions",
+      "head_sha": "a98dfa413428b3c532174575a39f89eb32b268b8",
+      "bundle": "bundles/jtraverso__erdos81-split-clique-partitions.tar.gz",
+      "bundle_bytes": 125522,
+      "lean_files": 33,
+      "sha256": "18e06a71bb7e94690d08ed87ec6e12dfc11a4be3229a0a6adcdaedafeaadd65d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:31Z"
+    },
+    "benkeene/erdos266": {
+      "full_name": "benkeene/erdos266",
+      "head_sha": "2ebe2b590d85c2f12b003a7a038cdfa65750e216",
+      "bundle": "bundles/benkeene__erdos266.tar.gz",
+      "bundle_bytes": 43078,
+      "lean_files": 14,
+      "sha256": "606b05cf23032232449d6c0fe3af194e852377a0c48040698d342fa988c06a98",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:32Z"
+    },
+    "vltanh/lean4-fixed-point": {
+      "full_name": "vltanh/lean4-fixed-point",
+      "head_sha": "5f650f00b1db63837a452696331a98ca886b94a8",
+      "bundle": "bundles/vltanh__lean4-fixed-point.tar.gz",
+      "bundle_bytes": 64759,
+      "lean_files": 26,
+      "sha256": "6a81257bc0e8e26da350f87f7070595afd1a2663a308a4996c9a5426cf8d6b5b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:32Z"
+    },
+    "jtraverso/kuratowski": {
+      "full_name": "jtraverso/kuratowski",
+      "head_sha": "696ec897a9b91933037767d897670aa30ba3683a",
+      "bundle": "bundles/jtraverso__kuratowski.tar.gz",
+      "bundle_bytes": 128469,
+      "lean_files": 39,
+      "sha256": "fb181ab5be28ea204791d4e97466d183801281659a2d41f5686aca53bdd95312",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:32Z"
+    },
+    "JD-Jones-ASES/ob-lean": {
+      "full_name": "JD-Jones-ASES/ob-lean",
+      "head_sha": "7826a8c0249678cfcb4c606e88d9fb978b316989",
+      "bundle": "bundles/JD-Jones-ASES__ob-lean.tar.gz",
+      "bundle_bytes": 36632,
+      "lean_files": 20,
+      "sha256": "c0439ce53763c26be2135f5cadd8eeb2acb37dfacdc53d7da683b3900e2da869",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:32Z"
+    },
+    "Arthur742Ramos/roberts-theorem-lean": {
+      "full_name": "Arthur742Ramos/roberts-theorem-lean",
+      "head_sha": "0c176c66d2afa62301297f443b1e40eda2387ca2",
+      "bundle": "bundles/Arthur742Ramos__roberts-theorem-lean.tar.gz",
+      "bundle_bytes": 43694,
+      "lean_files": 10,
+      "sha256": "594dcdfa78f8b0c2dec3561bf9b3ad438cfebbd87ba3ae50a421195b728f0ddb",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:32Z"
     }
   }
 }
