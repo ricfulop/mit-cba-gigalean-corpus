@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T18:37:37Z",
+  "updated_at_utc": "2026-12-26T18:37:40Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -3727,13 +3727,13 @@
     },
     "LeanMachineLearning/LML": {
       "full_name": "LeanMachineLearning/LML",
-      "head_sha": "579ce9988ee2081a351ecfd2e0a12e848b7d8d3f",
+      "head_sha": "9234bb23be6214f3de8d437aaf93579053c988e9",
       "bundle": "bundles/LeanMachineLearning__LML.tar.gz",
-      "bundle_bytes": 184041,
+      "bundle_bytes": 183843,
       "lean_files": 107,
-      "sha256": "ea2edc42b9850f16807548b82a1a21d7d15366b1dfa5f20f2f078996daa740e7",
+      "sha256": "d4e245741accb2d4cdafa0266564530a06e4ccd94a39aaa85b16335c3cb4a390",
       "status": "updated",
-      "updated_at_utc": "2026-12-20T18:34:48Z"
+      "updated_at_utc": "2026-12-26T18:35:10Z"
     },
     "lambdaclass/truth_research_zk": {
       "full_name": "lambdaclass/truth_research_zk",
@@ -44315,13 +44315,13 @@
     },
     "mathdiscoveries/odd-perfect-equal-exponents": {
       "full_name": "mathdiscoveries/odd-perfect-equal-exponents",
-      "head_sha": "63aad1a5db3663499cf58013bc61da614ff0d529",
+      "head_sha": "9c1743e98a57887a518c3c9bcdfb75432700da1b",
       "bundle": "bundles/mathdiscoveries__odd-perfect-equal-exponents.tar.gz",
-      "bundle_bytes": 1482133,
+      "bundle_bytes": 1482153,
       "lean_files": 241,
-      "sha256": "4e704adf96795a7f5375a4f9064bf828130393227d5ab24f1db8215ce6980a9f",
+      "sha256": "f72d87ec752a75c12ba94abca7685b54679cae4fac561dad39cd128393e73d7e",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T00:44:36Z"
+      "updated_at_utc": "2026-12-26T18:35:11Z"
     },
     "ad-he-nx/brocard-ramanujan-lean": {
       "full_name": "ad-he-nx/brocard-ramanujan-lean",
@@ -53092,6 +53092,136 @@
       "sha256": "1282642f705f3a116b093e3100de2292c9b9fa449f2b41eacb67a0ed2c20b095",
       "status": "updated",
       "updated_at_utc": "2026-12-26T18:35:09Z"
+    },
+    "shaikidris/CollatzConvergencePositiveDensity": {
+      "full_name": "shaikidris/CollatzConvergencePositiveDensity",
+      "head_sha": "f805c8c65c472f7e0761bb141e0e1d743262de55",
+      "bundle": "bundles/shaikidris__CollatzConvergencePositiveDensity.tar.gz",
+      "bundle_bytes": 4718633,
+      "lean_files": 1407,
+      "sha256": "fe432c573fdf2c9133dab09407bf8df01f3140c8208091960376038f446af3e5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:35:09Z"
+    },
+    "rainshed/Lean4QIntegrability": {
+      "full_name": "rainshed/Lean4QIntegrability",
+      "head_sha": "c7976cf8d2f2e30c76b6287476dbf60658f5a475",
+      "bundle": "bundles/rainshed__Lean4QIntegrability.tar.gz",
+      "bundle_bytes": 907464,
+      "lean_files": 503,
+      "sha256": "f12e934bc0bd1d8d1af94e33e56f91b98d91077f288223525c0f9011fd6d2804",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:35:10Z"
+    },
+    "jconorgrogan/prime-minor-arcs-2-15": {
+      "full_name": "jconorgrogan/prime-minor-arcs-2-15",
+      "head_sha": "f369f267b4dcfebf010c8e7baa2c9602e2960eba",
+      "bundle": "bundles/jconorgrogan__prime-minor-arcs-2-15.tar.gz",
+      "bundle_bytes": 3708834,
+      "lean_files": 1865,
+      "sha256": "dadadf5945aeb41007a454ef5f072b169a65f01517f187950adafdc6d5438f94",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:35:10Z"
+    },
+    "alaskahoffman/leandoom": {
+      "full_name": "alaskahoffman/leandoom",
+      "head_sha": "943ccfedd26c73acebc75a61d4322ff8e5fa08df",
+      "bundle": "bundles/alaskahoffman__leandoom.tar.gz",
+      "bundle_bytes": 1673043,
+      "lean_files": 975,
+      "sha256": "42b15d2176509b21f2b19c7560ccc326b44e0f7d25bec2002ce89a718daf5578",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:35:10Z"
+    },
+    "catskillsresearch/scott1982": {
+      "full_name": "catskillsresearch/scott1982",
+      "head_sha": "f6ac80d78c6ef98c06922a4a35789df4e7a53522",
+      "bundle": "bundles/catskillsresearch__scott1982.tar.gz",
+      "bundle_bytes": 107895,
+      "lean_files": 43,
+      "sha256": "3f965259245f6b302e24d7635835a1c4b6874382d14f4280e7cefeaeda697aa8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:35:11Z"
+    },
+    "scottnarmstrong/CaffarelliKohnNirenberg": {
+      "full_name": "scottnarmstrong/CaffarelliKohnNirenberg",
+      "head_sha": "c26903f8e38b7b5a4594c80892e51b0599e8fd82",
+      "bundle": "bundles/scottnarmstrong__CaffarelliKohnNirenberg.tar.gz",
+      "bundle_bytes": 3523986,
+      "lean_files": 1820,
+      "sha256": "a3202bc8dda0ce9a1b2cd8a25b07264f2770832335cfbc50c8bb1f171153c790",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:35:11Z"
+    },
+    "catskillsresearch/scott1976": {
+      "full_name": "catskillsresearch/scott1976",
+      "head_sha": "bfa885961e250775751e55de0c00d571ef89ae89",
+      "bundle": "bundles/catskillsresearch__scott1976.tar.gz",
+      "bundle_bytes": 153188,
+      "lean_files": 17,
+      "sha256": "dad82cafa25fb7d000e1092036eb3227ceeb6d5574ba461f37d260cd66c04c02",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:35:11Z"
+    },
+    "ProofFleet/prooffleet": {
+      "full_name": "ProofFleet/prooffleet",
+      "head_sha": "9f6f78688f83561d04616ab88e93b9cf81531e47",
+      "bundle": "bundles/ProofFleet__prooffleet.tar.gz",
+      "bundle_bytes": 2103525,
+      "lean_files": 555,
+      "sha256": "ebec04e8d78262272a8e399dd6e867bd83f2dcef9c94a3d43b7d023b3416d741",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:35:12Z"
+    },
+    "resonatehq/resonate-specification": {
+      "full_name": "resonatehq/resonate-specification",
+      "head_sha": "6b120adc47a45f5b2e796fede1ae6b245e1a6d66",
+      "bundle": "bundles/resonatehq__resonate-specification.tar.gz",
+      "bundle_bytes": 135297,
+      "lean_files": 33,
+      "sha256": "4d27356605d94062c0ebca88102041c28b70f5ffe65436b0278a5b9fa9353431",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:35:12Z"
+    },
+    "baceituno/lean-talmud": {
+      "full_name": "baceituno/lean-talmud",
+      "head_sha": "ac2b9bb64a5d21d189c2d0b8265514485ffac90d",
+      "bundle": "bundles/baceituno__lean-talmud.tar.gz",
+      "bundle_bytes": 724860,
+      "lean_files": 217,
+      "sha256": "0a5cb642309e786d0f52d731e297707339c8a2e650bb270dfed89d6e24b7991d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:35:12Z"
+    },
+    "scottnarmstrong/HighContrastHomogenization": {
+      "full_name": "scottnarmstrong/HighContrastHomogenization",
+      "head_sha": "7a13dbcd8d6609264a713373f5c69ceeac870472",
+      "bundle": "bundles/scottnarmstrong__HighContrastHomogenization.tar.gz",
+      "bundle_bytes": 3704389,
+      "lean_files": 1579,
+      "sha256": "b5eb5ad9563f3d3363505488cc67e5771c14f27e3a7ec7811ff288d62dbc1112",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:35:13Z"
+    },
+    "tch-netizen/kuramoto-critical-connectivity": {
+      "full_name": "tch-netizen/kuramoto-critical-connectivity",
+      "head_sha": "5ad5249d71eeb5bbe9ecb360f09068fef3fb0c55",
+      "bundle": "bundles/tch-netizen__kuramoto-critical-connectivity.tar.gz",
+      "bundle_bytes": 7774253,
+      "lean_files": 1501,
+      "sha256": "570cc5f9419f99b9ee19bd36f8e2ca92e659f3d0d3e15224768f84217694115b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:35:13Z"
+    },
+    "williamjblair/inflation-termination": {
+      "full_name": "williamjblair/inflation-termination",
+      "head_sha": "2aa1f05ce932fdeef3896c83d287abd77cd8befb",
+      "bundle": "bundles/williamjblair__inflation-termination.tar.gz",
+      "bundle_bytes": 246595,
+      "lean_files": 35,
+      "sha256": "ae0d05d30582a0993a6ac66482b346aeb64a99409c31692bfcf79e10072fd5f4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:35:13Z"
     }
   }
 }
