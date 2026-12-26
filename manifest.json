@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T18:36:11Z",
+  "updated_at_utc": "2026-12-26T18:36:16Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -37025,13 +37025,13 @@
     },
     "0thernes/p-vs-np-frontier-lab": {
       "full_name": "0thernes/p-vs-np-frontier-lab",
-      "head_sha": "1c61485a1a486c49a0b3f0b88f50bbef226df232",
+      "head_sha": "0101f78722621d2b23295f13b4711e7484c13377",
       "bundle": "bundles/0thernes__p-vs-np-frontier-lab.tar.gz",
-      "bundle_bytes": 98343,
+      "bundle_bytes": 98333,
       "lean_files": 17,
-      "sha256": "5d5805297ef7de71f3ebca9899dd548df2725ce4b774be0aa6c3c14e826f48a8",
+      "sha256": "ba677052e5a79df0bb3274d3d05f88f4518ca0cad1a6b27a38b73cf2eaa2062e",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:30Z"
+      "updated_at_utc": "2026-12-26T18:34:54Z"
     },
     "lpkralv/phi2-natural-boundary": {
       "full_name": "lpkralv/phi2-natural-boundary",
@@ -52232,6 +52232,146 @@
       "sha256": "5e4a8c86ee245ae45fbe4dbd26f06b2de85cf1332efd43bc0ca3364a964619c8",
       "status": "updated",
       "updated_at_utc": "2026-12-26T18:34:52Z"
+    },
+    "zakharov2k/EGZ-formal-proof": {
+      "full_name": "zakharov2k/EGZ-formal-proof",
+      "head_sha": "7c82267c43a51dd5cb3e440412780ff82aff7500",
+      "bundle": "bundles/zakharov2k__EGZ-formal-proof.tar.gz",
+      "bundle_bytes": 324360,
+      "lean_files": 185,
+      "sha256": "fd4095a2a0a150be12da401d45a9ecf7c3fc821b18e33eb2cef57620f3ad7553",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:52Z"
+    },
+    "alanoursland/zensin": {
+      "full_name": "alanoursland/zensin",
+      "head_sha": "330d15df8ac80b7e21d151da382d6c112644e7f6",
+      "bundle": "bundles/alanoursland__zensin.tar.gz",
+      "bundle_bytes": 253134,
+      "lean_files": 37,
+      "sha256": "eea6a9683c9fd07a37f049083f760b6a96fd4672e75585c25f16031e2e04c18c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:52Z"
+    },
+    "gmDevi/zeta2-7-9-11-lean": {
+      "full_name": "gmDevi/zeta2-7-9-11-lean",
+      "head_sha": "b89d29d618926ea17d4d650e21adc4d1fbc849ae",
+      "bundle": "bundles/gmDevi__zeta2-7-9-11-lean.tar.gz",
+      "bundle_bytes": 154695,
+      "lean_files": 44,
+      "sha256": "37cd5b21323da2073d50652973f011e19b6542a41e0266c2f7519a0d69f5af28",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:52Z"
+    },
+    "nihargargava/IntegralMatrices": {
+      "full_name": "nihargargava/IntegralMatrices",
+      "head_sha": "0d1c0078343ee58b49ced4c3bb2d8982e5198643",
+      "bundle": "bundles/nihargargava__IntegralMatrices.tar.gz",
+      "bundle_bytes": 357434,
+      "lean_files": 46,
+      "sha256": "04b6564c52e73db1be248151c7ec684d5064754c14454c1097d8548bcdce5433",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:52Z"
+    },
+    "DiarHaidary/Spectral-norms-of-independent-entries-with-regular-moment-growth": {
+      "full_name": "DiarHaidary/Spectral-norms-of-independent-entries-with-regular-moment-growth",
+      "head_sha": "bd00df8dca9c6128cf528591d3485f8ca9eecd88",
+      "bundle": "bundles/DiarHaidary__Spectral-norms-of-independent-entries-with-regular-moment-growth.tar.gz",
+      "bundle_bytes": 201251,
+      "lean_files": 129,
+      "sha256": "c3f2fcf23f0a9439f8f5f602cce522b4e56f383b0b3bb057c725dd4ecbe01ecb",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:53Z"
+    },
+    "trishullab/clever": {
+      "full_name": "trishullab/clever",
+      "head_sha": "8348039a7ff7730a126d761e71d0439735eeb3e2",
+      "bundle": "bundles/trishullab__clever.tar.gz",
+      "bundle_bytes": 77040,
+      "lean_files": 169,
+      "sha256": "36802274b03f25d8b94f2354a1186d636caa566a725a63ae9d9c449494e0a34d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:53Z"
+    },
+    "leodemoura/RadixExperiment": {
+      "full_name": "leodemoura/RadixExperiment",
+      "head_sha": "617b67eb09681ca98e19759b48978866dcafeb17",
+      "bundle": "bundles/leodemoura__RadixExperiment.tar.gz",
+      "bundle_bytes": 51276,
+      "lean_files": 30,
+      "sha256": "09f9aa2ac93b4942ba02dbcb4cc99c01866dbf0b81b711235705df5cdcdcf392",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:53Z"
+    },
+    "MColbrook/Kung-Traub_conjecture": {
+      "full_name": "MColbrook/Kung-Traub_conjecture",
+      "head_sha": "218c3459987250ff3eaef0840d6b364d25c5010f",
+      "bundle": "bundles/MColbrook__Kung-Traub_conjecture.tar.gz",
+      "bundle_bytes": 454156,
+      "lean_files": 383,
+      "sha256": "26e517713dc2fd70413ae9a7cd2267c22dc4261048a8cafaba85231fc21c3a3e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:53Z"
+    },
+    "ShengtongZhang-alt/lovasz-opus": {
+      "full_name": "ShengtongZhang-alt/lovasz-opus",
+      "head_sha": "ee0085ddec79996279c7b52044659032e5cf8431",
+      "bundle": "bundles/ShengtongZhang-alt__lovasz-opus.tar.gz",
+      "bundle_bytes": 453581,
+      "lean_files": 52,
+      "sha256": "1c7af3cf84d007137b62173f326bdf651e3381b8476822b12c6b305d99da0865",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:53Z"
+    },
+    "gexahedron/sabidussi-lean": {
+      "full_name": "gexahedron/sabidussi-lean",
+      "head_sha": "58307d74da99ec6e4fe28e012c30c83e369c54c3",
+      "bundle": "bundles/gexahedron__sabidussi-lean.tar.gz",
+      "bundle_bytes": 33422,
+      "lean_files": 13,
+      "sha256": "1f6408d8455840c6abfad7b7d08447fc88c94300bebea1a1bcfd0851e3ff548d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:53Z"
+    },
+    "macgregor-sudo/albert-frame-triple-invariants": {
+      "full_name": "macgregor-sudo/albert-frame-triple-invariants",
+      "head_sha": "dd06ef5d423a0e4a5d814d2c221e999b98887ee1",
+      "bundle": "bundles/macgregor-sudo__albert-frame-triple-invariants.tar.gz",
+      "bundle_bytes": 766107,
+      "lean_files": 622,
+      "sha256": "8a706e346a7fa48603227ea3cb2b6857358493c636cd8550f8cefb2d95b93a8d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:53Z"
+    },
+    "anastasiosfragkosmath/quadratic-carleson-palomar-submission": {
+      "full_name": "anastasiosfragkosmath/quadratic-carleson-palomar-submission",
+      "head_sha": "3d3cf4316acac4c23140059a78fb570b1440394b",
+      "bundle": "bundles/anastasiosfragkosmath__quadratic-carleson-palomar-submission.tar.gz",
+      "bundle_bytes": 704724,
+      "lean_files": 297,
+      "sha256": "3075e644c4c935ed75103933195da966a54860a5597a697d9682c8739249fbdf",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:54Z"
+    },
+    "ShengtongZhang-alt/Nikodym": {
+      "full_name": "ShengtongZhang-alt/Nikodym",
+      "head_sha": "38d16dcdbaef04f6f85e5dee92905b7db2eba930",
+      "bundle": "bundles/ShengtongZhang-alt__Nikodym.tar.gz",
+      "bundle_bytes": 185359,
+      "lean_files": 66,
+      "sha256": "07e54d853721d9e16df5278cc8c851eb3a1a20a01eb4a660d9a4500373bf11dc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:54Z"
+    },
+    "g-pichler/bsc-averaging": {
+      "full_name": "g-pichler/bsc-averaging",
+      "head_sha": "288a1d8787c68010534969b53dcf01ba223e085e",
+      "bundle": "bundles/g-pichler__bsc-averaging.tar.gz",
+      "bundle_bytes": 394106,
+      "lean_files": 67,
+      "sha256": "c3c0f225538a36e5175f08dbd8131ce6afea9f9450032826b0d76fa81d05a8e1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:54Z"
     }
   }
 }
