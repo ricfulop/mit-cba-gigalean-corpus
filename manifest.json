@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T18:35:39Z",
+  "updated_at_utc": "2026-12-26T18:35:44Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -12815,13 +12815,13 @@
     },
     "mathdiscoveries/gcd-omega-graph-chromatic-number": {
       "full_name": "mathdiscoveries/gcd-omega-graph-chromatic-number",
-      "head_sha": "8e3773147db4520fc6522b8cb3449aeef3e02955",
+      "head_sha": "e5422f755e0b8886896cd27f37c7eaef90a4bb61",
       "bundle": "bundles/mathdiscoveries__gcd-omega-graph-chromatic-number.tar.gz",
-      "bundle_bytes": 216501,
-      "lean_files": 21,
-      "sha256": "73fecb30b8eaf76877916808a078a3fed75f60032e85175c61877a2c32e65c41",
+      "bundle_bytes": 421795,
+      "lean_files": 42,
+      "sha256": "ac698f220b5fa9f5cc4e299cbe356551dcb2ec417e1150b3ead1fa2cbf3047e6",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T12:33:50Z"
+      "updated_at_utc": "2026-12-26T18:34:43Z"
     },
     "ankpradh/maxlat-inexpressibility": {
       "full_name": "ankpradh/maxlat-inexpressibility",
@@ -28705,13 +28705,13 @@
     },
     "mathdiscoveries/arxiv-2304-10407-adaptive-greedy-rejection-sampl-synthesis": {
       "full_name": "mathdiscoveries/arxiv-2304-10407-adaptive-greedy-rejection-sampl-synthesis",
-      "head_sha": "44cdb387e8f1bd7aa51efd999f837a50e502a634",
+      "head_sha": "af0bb7d2b1170bcfcf495c4731052fdc5f0211fc",
       "bundle": "bundles/mathdiscoveries__arxiv-2304-10407-adaptive-greedy-rejection-sampl-synthesis.tar.gz",
-      "bundle_bytes": 232234,
+      "bundle_bytes": 232246,
       "lean_files": 15,
-      "sha256": "ef2149f08364ce00eca8c9ca7abb86bd50324b49547b87b20267defaa2483557",
+      "sha256": "bf8ac0e459df3818f90b7a2cc322825d78f85e0bc01ca53d6682633f18d1035c",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:00Z"
+      "updated_at_utc": "2026-12-26T18:34:43Z"
     },
     "takkyu2/kitaev-gap-lean": {
       "full_name": "takkyu2/kitaev-gap-lean",
@@ -33265,13 +33265,13 @@
     },
     "mathdiscoveries/arxiv-1803-05904-a-generalization-of-the-chsh-in-synthesis": {
       "full_name": "mathdiscoveries/arxiv-1803-05904-a-generalization-of-the-chsh-in-synthesis",
-      "head_sha": "0a9d50d5277fd11114cd62ffd55e33515b7f44fa",
+      "head_sha": "af7a3460e658e95eb45fd6857f146a105855fbff",
       "bundle": "bundles/mathdiscoveries__arxiv-1803-05904-a-generalization-of-the-chsh-in-synthesis.tar.gz",
-      "bundle_bytes": 258649,
+      "bundle_bytes": 258620,
       "lean_files": 26,
-      "sha256": "b267b5e9b853be3a53e4d216195c20c073a6b0306a0206136d091954e5ce1cad",
+      "sha256": "b66c315ef1850b02add2d4904418439c1106a804f159a593edec9a86fade26db",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T00:44:31Z"
+      "updated_at_utc": "2026-12-26T18:34:44Z"
     },
     "israelflores8789/eig3x3-lean": {
       "full_name": "israelflores8789/eig3x3-lean",
@@ -51442,6 +51442,126 @@
       "sha256": "66c61850c22477bd60ff088e61fe5133eb28ef64dfae8b951efffe1be77fe01c",
       "status": "updated",
       "updated_at_utc": "2026-12-26T18:34:42Z"
+    },
+    "savarin/lean-operator-theory": {
+      "full_name": "savarin/lean-operator-theory",
+      "head_sha": "6f90bb7e6b056b54f56005e0416d77d6d7c2a478",
+      "bundle": "bundles/savarin__lean-operator-theory.tar.gz",
+      "bundle_bytes": 264736,
+      "lean_files": 130,
+      "sha256": "3c485f8345b44f2c9dbd461532faeeb937d500cba1713f36ee1b08c8480c78c8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:42Z"
+    },
+    "Arthur742Ramos/HowsonIntersectionTheorem": {
+      "full_name": "Arthur742Ramos/HowsonIntersectionTheorem",
+      "head_sha": "19aa5cdfb1e4c4711ab28304cd7f602b6500a3e9",
+      "bundle": "bundles/Arthur742Ramos__HowsonIntersectionTheorem.tar.gz",
+      "bundle_bytes": 149035,
+      "lean_files": 49,
+      "sha256": "12758e3fd703cbab884435ef4bdf1fa77e30c246e07c48708d7112161cd3ca6f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:43Z"
+    },
+    "stepfun-ai/mobius-disjointness": {
+      "full_name": "stepfun-ai/mobius-disjointness",
+      "head_sha": "11903a2653780e729f7d2001a82b7520cba7c755",
+      "bundle": "bundles/stepfun-ai__mobius-disjointness.tar.gz",
+      "bundle_bytes": 301960,
+      "lean_files": 150,
+      "sha256": "d074c4e4dcf43207191c267367a1c14270a688ec4750b56703b12b2b42e4bdf8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:43Z"
+    },
+    "Arthur742Ramos/MarshallHallTheorem": {
+      "full_name": "Arthur742Ramos/MarshallHallTheorem",
+      "head_sha": "99f419644cebf61a5f78eac334fcc1f19b0ccc73",
+      "bundle": "bundles/Arthur742Ramos__MarshallHallTheorem.tar.gz",
+      "bundle_bytes": 95171,
+      "lean_files": 27,
+      "sha256": "b7663ffbb40dde6e631e49de384245ed3f1fb79a5fbe263a9f1e77cdd560c3a8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:43Z"
+    },
+    "stalex444/pdt-hodge-lie-generation": {
+      "full_name": "stalex444/pdt-hodge-lie-generation",
+      "head_sha": "e2d8dde6f076b730b9a718c95ff1664c6aa88b51",
+      "bundle": "bundles/stalex444__pdt-hodge-lie-generation.tar.gz",
+      "bundle_bytes": 176300,
+      "lean_files": 94,
+      "sha256": "a43a7c552329b54510f26c0e3a185ac2b614018dbe1d511615b49f63bac4d35a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:43Z"
+    },
+    "GaloisInc/lean-protocol-support": {
+      "full_name": "GaloisInc/lean-protocol-support",
+      "head_sha": "cabfa3abedbdd6fdca6e2da6fbbf91a13ed48dda",
+      "bundle": "bundles/GaloisInc__lean-protocol-support.tar.gz",
+      "bundle_bytes": 116687,
+      "lean_files": 95,
+      "sha256": "0b9fc0f377e84320f17f2921268cf471f5bcc55cec0aca3e19e1d6926cb738a8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:43Z"
+    },
+    "dtq1997/zeta2-zeta3-linear-independence": {
+      "full_name": "dtq1997/zeta2-zeta3-linear-independence",
+      "head_sha": "669c92bf7a3728e0de9ad80c373bc29fb5ca3d58",
+      "bundle": "bundles/dtq1997__zeta2-zeta3-linear-independence.tar.gz",
+      "bundle_bytes": 274973,
+      "lean_files": 122,
+      "sha256": "ec56323c483d43256bfbe17a190ed04e3c986849f5bef7204b265e48a797b0e4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:43Z"
+    },
+    "jidodat/erdos684-lean": {
+      "full_name": "jidodat/erdos684-lean",
+      "head_sha": "9a641c72eb5d30561c7aba2933d9a4474b089216",
+      "bundle": "bundles/jidodat__erdos684-lean.tar.gz",
+      "bundle_bytes": 56467,
+      "lean_files": 18,
+      "sha256": "0b2c05abbb1d505bf9df0f869a1d08fef3e00830bd6d0241378344cfa4bb6ba1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:43Z"
+    },
+    "ykanoria/FD1d-Lean": {
+      "full_name": "ykanoria/FD1d-Lean",
+      "head_sha": "cc988edbc0c32569848cd65ebcfe8bc6db24aa2c",
+      "bundle": "bundles/ykanoria__FD1d-Lean.tar.gz",
+      "bundle_bytes": 318140,
+      "lean_files": 122,
+      "sha256": "84fd7dadea439660b3dd757551d6c8da8ba5fdd3075bcba55a35aa32c35d1d7c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:43Z"
+    },
+    "laurentbartholdi/theorem-a-fp-groups": {
+      "full_name": "laurentbartholdi/theorem-a-fp-groups",
+      "head_sha": "8970db6b7cc8ec2567dae486e48f34cf9226fe58",
+      "bundle": "bundles/laurentbartholdi__theorem-a-fp-groups.tar.gz",
+      "bundle_bytes": 306786,
+      "lean_files": 123,
+      "sha256": "37dfb4508dc872b1179c21adb3e5f7a91f5c321dc7ad835b91620ea2221b5bf9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:44Z"
+    },
+    "sloisel/MPE-Formal": {
+      "full_name": "sloisel/MPE-Formal",
+      "head_sha": "149d06281b1e5f2b2af85e03f8492e1b793ab4f9",
+      "bundle": "bundles/sloisel__MPE-Formal.tar.gz",
+      "bundle_bytes": 253597,
+      "lean_files": 54,
+      "sha256": "14036d747efdb25a4880498e162454a4c42bb23f0f88556c75232e01a5c6e932",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:44Z"
+    },
+    "CoolRmal/FavardLength": {
+      "full_name": "CoolRmal/FavardLength",
+      "head_sha": "66d2857d03e02e8b2f1488791787ba4352baa332",
+      "bundle": "bundles/CoolRmal__FavardLength.tar.gz",
+      "bundle_bytes": 228079,
+      "lean_files": 108,
+      "sha256": "401ff8c6984631a22b88b937548e433e8810f8ca7fa2f4972ea1c69944291cf9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:44Z"
     }
   }
 }
