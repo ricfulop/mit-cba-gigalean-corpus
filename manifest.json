@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T12:36:13Z",
+  "updated_at_utc": "2026-12-26T12:36:18Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -17695,13 +17695,13 @@
     },
     "timbrigham/lean-mind-map": {
       "full_name": "timbrigham/lean-mind-map",
-      "head_sha": "c9e934930324fb6aef51a26ee000a525ff7340c1",
+      "head_sha": "5a1322b4af780422d05512cc27ef74d6433fa491",
       "bundle": "bundles/timbrigham__lean-mind-map.tar.gz",
-      "bundle_bytes": 143748,
-      "lean_files": 69,
-      "sha256": "7b0b88069045b329d74f8dd92b5144492877fa502a4e521c78490f9afcc9b914",
+      "bundle_bytes": 161786,
+      "lean_files": 71,
+      "sha256": "ff7c6c4c5b54a69491d51d449072e64709a4d6808a93dbc43f1c2ce640190905",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:20Z"
+      "updated_at_utc": "2026-12-26T12:34:43Z"
     },
     "mathdiscoveries/curling-number-conjecture-partial": {
       "full_name": "mathdiscoveries/curling-number-conjecture-partial",
@@ -22845,13 +22845,13 @@
     },
     "dtarkent2-sys/gaussian-mixture-modes-universal": {
       "full_name": "dtarkent2-sys/gaussian-mixture-modes-universal",
-      "head_sha": "31d62732fb8429bc0df5b922c4df3b015c9df5f7",
+      "head_sha": "aba1dd1d447c26d809c585335c8b2488a687025e",
       "bundle": "bundles/dtarkent2-sys__gaussian-mixture-modes-universal.tar.gz",
-      "bundle_bytes": 187638,
+      "bundle_bytes": 187896,
       "lean_files": 79,
-      "sha256": "67854baa22dd736b6288265be4c1fc73016795c9a01a10c4794e4e7dbb2e3aea",
+      "sha256": "d7f43e11c69b1ffcd662b00fd156c71ca2b58f2f4d7569beda96e338d0fa1332",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T18:34:17Z"
+      "updated_at_utc": "2026-12-26T12:34:42Z"
     },
     "josh150/langton-separated-clocks": {
       "full_name": "josh150/langton-separated-clocks",
@@ -24695,13 +24695,13 @@
     },
     "ymontenegro/formal-conjectures-palomar": {
       "full_name": "ymontenegro/formal-conjectures-palomar",
-      "head_sha": "6840d5b080e7a6535d10bf8ce4760b9290ffd2ae",
+      "head_sha": "a212810cb77bf1f318834c642a364f569af80057",
       "bundle": "bundles/ymontenegro__formal-conjectures-palomar.tar.gz",
-      "bundle_bytes": 300591,
-      "lean_files": 131,
-      "sha256": "fe7a440a0af49474bf67885be9b4d2338a11806602d0ed9eea5961553868cdd6",
+      "bundle_bytes": 330448,
+      "lean_files": 171,
+      "sha256": "510a6c984e6608020be3d89f55e4bb6194dc5e480fc13ad6709f4049517c3191",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:35:12Z"
+      "updated_at_utc": "2026-12-26T12:34:41Z"
     },
     "Ranbaixin/tribonacci-shift-complexity": {
       "full_name": "Ranbaixin/tribonacci-shift-complexity",
@@ -47482,6 +47482,126 @@
       "sha256": "8b034cc70037fd73d9d8d6154a4b12df915c7044c67bd2103eeca38b14668de6",
       "status": "updated",
       "updated_at_utc": "2026-12-26T12:34:41Z"
+    },
+    "schlafly1/equivariant-embedding": {
+      "full_name": "schlafly1/equivariant-embedding",
+      "head_sha": "dff9e81a282d20fb0979ff37d71993725ebcb422",
+      "bundle": "bundles/schlafly1__equivariant-embedding.tar.gz",
+      "bundle_bytes": 53246,
+      "lean_files": 15,
+      "sha256": "68faaa0916257c52838a9047b3e06a5071287e11198fc8993e9cdd5dda826742",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:41Z"
+    },
+    "L-iet/HadamardBound": {
+      "full_name": "L-iet/HadamardBound",
+      "head_sha": "971eea9a79de3e3977f03c9c4dabea01532e83c8",
+      "bundle": "bundles/L-iet__HadamardBound.tar.gz",
+      "bundle_bytes": 134497,
+      "lean_files": 125,
+      "sha256": "ec05b61861cdf184f9994400544f9b9e66dc9ac40a1d73a24bb3f3ddcdfc6c7b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:42Z"
+    },
+    "dozenalist/ModularFormsMod": {
+      "full_name": "dozenalist/ModularFormsMod",
+      "head_sha": "bc16671d6781a26216b378773502ba5583845cbf",
+      "bundle": "bundles/dozenalist__ModularFormsMod.tar.gz",
+      "bundle_bytes": 125723,
+      "lean_files": 51,
+      "sha256": "0e79403c88aba5e968299e42011fa2f2aeea7df9faaaee8c4584213faa6937d5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:42Z"
+    },
+    "mmislan/palomar-compartment-division-threshold": {
+      "full_name": "mmislan/palomar-compartment-division-threshold",
+      "head_sha": "c5dacf41f334ccc781c4bda691c388b6214befb2",
+      "bundle": "bundles/mmislan__palomar-compartment-division-threshold.tar.gz",
+      "bundle_bytes": 80776,
+      "lean_files": 40,
+      "sha256": "afdd91223aefabc779e22c933350d79be124db72535487a76b6868438b9c2282",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:42Z"
+    },
+    "xliu2022/improved-sidorenko-lean": {
+      "full_name": "xliu2022/improved-sidorenko-lean",
+      "head_sha": "ba6f109bf01436ca15e55fdf5d35dbea85ffd9c9",
+      "bundle": "bundles/xliu2022__improved-sidorenko-lean.tar.gz",
+      "bundle_bytes": 45500,
+      "lean_files": 26,
+      "sha256": "3d595afaa8da9dee5f4e7e01aef316c8555592cd45da9a89373e89b868b9d116",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:42Z"
+    },
+    "vltanh/lean4-graham-rearrangement-conjecture": {
+      "full_name": "vltanh/lean4-graham-rearrangement-conjecture",
+      "head_sha": "e4d1034e026688b6ef3966dde89437d823a4262e",
+      "bundle": "bundles/vltanh__lean4-graham-rearrangement-conjecture.tar.gz",
+      "bundle_bytes": 155811,
+      "lean_files": 39,
+      "sha256": "25a773778abeaad0d3291dc54cd4f5403f4e51db9a589282f94d7c7bd22a1889",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:42Z"
+    },
+    "stalex444/pdt-em-source-selection": {
+      "full_name": "stalex444/pdt-em-source-selection",
+      "head_sha": "1c9ba637b5e664a88b6487d463515587616476e1",
+      "bundle": "bundles/stalex444__pdt-em-source-selection.tar.gz",
+      "bundle_bytes": 296965,
+      "lean_files": 167,
+      "sha256": "6da8491dbee609cdf32c064dbaa2bba1b5d378a3a959e5b05c51eb0d6d28cef1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:42Z"
+    },
+    "haruhisa-enomoto/pretorsion-image-closed": {
+      "full_name": "haruhisa-enomoto/pretorsion-image-closed",
+      "head_sha": "e803b5d1325bc1ce2b779efbff157b6cd3234bc8",
+      "bundle": "bundles/haruhisa-enomoto__pretorsion-image-closed.tar.gz",
+      "bundle_bytes": 149709,
+      "lean_files": 66,
+      "sha256": "d2a0efe77196eda150f634c9df6084635cdf7edb74109b3f287da94d7299d64b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:42Z"
+    },
+    "carson-olaf/c3a-two-temperature-bound": {
+      "full_name": "carson-olaf/c3a-two-temperature-bound",
+      "head_sha": "033952dc1ca04e62a7b2a341561d07c9809437b9",
+      "bundle": "bundles/carson-olaf__c3a-two-temperature-bound.tar.gz",
+      "bundle_bytes": 61031,
+      "lean_files": 22,
+      "sha256": "9528198d4711f96489cdf15a192d9e550d93a11b0139082282fc1f6106737b5c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:43Z"
+    },
+    "igor-kortchemski/total-variation-threshold-parking-functions": {
+      "full_name": "igor-kortchemski/total-variation-threshold-parking-functions",
+      "head_sha": "58dd32fb407f7784f0a0601eb11022ccbf946790",
+      "bundle": "bundles/igor-kortchemski__total-variation-threshold-parking-functions.tar.gz",
+      "bundle_bytes": 211007,
+      "lean_files": 81,
+      "sha256": "09cf7d245176daef67e1daf94877a2a1a903321f0b73c36a461e50275741971e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:43Z"
+    },
+    "ryzfsu/small-height-lacunary-irrationality-exponent": {
+      "full_name": "ryzfsu/small-height-lacunary-irrationality-exponent",
+      "head_sha": "a247216f44f2f053d7050385a7203b3c8bb6253f",
+      "bundle": "bundles/ryzfsu__small-height-lacunary-irrationality-exponent.tar.gz",
+      "bundle_bytes": 85738,
+      "lean_files": 52,
+      "sha256": "cb2d258e523dd4121fa8bb90dcebdf05af90caacc42a0622c30a6b3d61b2fc2a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:43Z"
+    },
+    "RGConj/fourth-consecutive-ratio-palomar": {
+      "full_name": "RGConj/fourth-consecutive-ratio-palomar",
+      "head_sha": "0c053bbe10a08bdb572cdbeb05359316850e3a9d",
+      "bundle": "bundles/RGConj__fourth-consecutive-ratio-palomar.tar.gz",
+      "bundle_bytes": 414728,
+      "lean_files": 191,
+      "sha256": "f6df61bc6b08b1e3f9b636c28ad14b3392cffb5c8c8b059042a0a1a63aa3b8bf",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:43Z"
     }
   }
 }
