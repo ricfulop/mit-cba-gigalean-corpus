@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T00:44:55Z",
+  "updated_at_utc": "2026-12-26T00:44:59Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -25455,13 +25455,13 @@
     },
     "patators-commits/hellman-cover-deterministic-converse": {
       "full_name": "patators-commits/hellman-cover-deterministic-converse",
-      "head_sha": "25fe2ceed712ace3709483edfe3f906624415ed8",
+      "head_sha": "a73911b0be14395fd75cfffeb8336a0870b6c8f9",
       "bundle": "bundles/patators-commits__hellman-cover-deterministic-converse.tar.gz",
-      "bundle_bytes": 73620,
+      "bundle_bytes": 73628,
       "lean_files": 9,
-      "sha256": "9d70bf95429616c202b290b630c84156f544a40ed6ac5b5400b7f36e1c8465e9",
+      "sha256": "fe6aac9b32c5227214bcab458ea7c8c53f3f5e719c56d86207d1ea29258b17bd",
       "status": "updated",
-      "updated_at_utc": "2026-12-21T06:46:54Z"
+      "updated_at_utc": "2026-12-26T00:44:26Z"
     },
     "patators-commits/erdos-64-structural": {
       "full_name": "patators-commits/erdos-64-structural",
@@ -27365,13 +27365,13 @@
     },
     "patators-commits/nikiforov-blowup-one-third": {
       "full_name": "patators-commits/nikiforov-blowup-one-third",
-      "head_sha": "892f05f539177a59db555ad98d79ac69ee96e167",
+      "head_sha": "4e18c80c7c6cadd82ed574e38d66dfec2b570589",
       "bundle": "bundles/patators-commits__nikiforov-blowup-one-third.tar.gz",
-      "bundle_bytes": 75707,
+      "bundle_bytes": 75706,
       "lean_files": 9,
-      "sha256": "7783456a671100fbf3998ffae3eb5b9d92e9b74295638ec1df2a9d7226c02943",
+      "sha256": "46130c5f4313aa84a56773960077bc0139b9b0c7566e877887929c5dbde174ff",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T18:34:32Z"
+      "updated_at_utc": "2026-12-26T00:44:27Z"
     },
     "convarianceco-create/shifted-factorials-lean": {
       "full_name": "convarianceco-create/shifted-factorials-lean",
@@ -42882,6 +42882,136 @@
       "sha256": "52d848a20b17d04ea20b47a27c2e4cc59069ac6d0b94e67c7d968443b99bf121",
       "status": "updated",
       "updated_at_utc": "2026-12-26T00:44:26Z"
+    },
+    "ronak14p/delavina-waller-theorem-three-equality-lean": {
+      "full_name": "ronak14p/delavina-waller-theorem-three-equality-lean",
+      "head_sha": "5fb132420690611c92ea80eade132f4e91d2f71d",
+      "bundle": "bundles/ronak14p__delavina-waller-theorem-three-equality-lean.tar.gz",
+      "bundle_bytes": 11359,
+      "lean_files": 4,
+      "sha256": "301addeb928a09ecfc9e3755b7ddfa2e77e28ec36adb9b1f4cef411a77de65a2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:26Z"
+    },
+    "zblore/born-volume-lean": {
+      "full_name": "zblore/born-volume-lean",
+      "head_sha": "f010a36f123a02b04c9fa52bc0a7fb1a4188ef99",
+      "bundle": "bundles/zblore__born-volume-lean.tar.gz",
+      "bundle_bytes": 64522,
+      "lean_files": 32,
+      "sha256": "0f4a86679fbe033b2ea0c60ef76bdc585ddb3e1a876370b450018ca82298b538",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:26Z"
+    },
+    "jkfarland-bot/MellinDuality": {
+      "full_name": "jkfarland-bot/MellinDuality",
+      "head_sha": "2313c20b1b5ba4f863e98e7622b2fe8fa3c6b7db",
+      "bundle": "bundles/jkfarland-bot__MellinDuality.tar.gz",
+      "bundle_bytes": 35750,
+      "lean_files": 11,
+      "sha256": "abafc79527f7a969c9db5ed8f22a483f6bb7658debae7dc14e9594c1f8151ef2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:26Z"
+    },
+    "DICTOR-Master/permutohedron-planes-lean": {
+      "full_name": "DICTOR-Master/permutohedron-planes-lean",
+      "head_sha": "cc3d5dcab91a2c9d6ff9e97bb40ba0c40e905763",
+      "bundle": "bundles/DICTOR-Master__permutohedron-planes-lean.tar.gz",
+      "bundle_bytes": 69290,
+      "lean_files": 17,
+      "sha256": "bdf86fe8500fec1a8081b3a392c5c171ac2a948e61b4da01c6a9c5876b367212",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:26Z"
+    },
+    "QuanyuTang/bruck-conjecture-formalization": {
+      "full_name": "QuanyuTang/bruck-conjecture-formalization",
+      "head_sha": "098ebb9ce3aae7c3807a045215fc1f34ce75297b",
+      "bundle": "bundles/QuanyuTang__bruck-conjecture-formalization.tar.gz",
+      "bundle_bytes": 55656,
+      "lean_files": 29,
+      "sha256": "1bd7effadeea477660a2c5a948c19c4dbac4e214220ae4f3004fd8f429836306",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:26Z"
+    },
+    "math-optimization-problems/c21b-epstein-dbn-constant": {
+      "full_name": "math-optimization-problems/c21b-epstein-dbn-constant",
+      "head_sha": "8c2ee406db37524f9ced023205abeab7c1154bc6",
+      "bundle": "bundles/math-optimization-problems__c21b-epstein-dbn-constant.tar.gz",
+      "bundle_bytes": 81973,
+      "lean_files": 19,
+      "sha256": "499f1bced3d9517a5f6a9df525fac54521a51467dcc847cdda64bd92e3889ce7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:26Z"
+    },
+    "Kuprel/oqm-c24": {
+      "full_name": "Kuprel/oqm-c24",
+      "head_sha": "d1830acbfd0310c01cd5891875596ade60c889b3",
+      "bundle": "bundles/Kuprel__oqm-c24.tar.gz",
+      "bundle_bytes": 53462,
+      "lean_files": 18,
+      "sha256": "6e3663e69dc6923f3327d2be7c4c1e53683134163c00e1576bf35a57dca0d21f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:26Z"
+    },
+    "Eno654/erdos-128-sparse-halves-lean4": {
+      "full_name": "Eno654/erdos-128-sparse-halves-lean4",
+      "head_sha": "5c2ab047bbfa43cb142fd4a991daf38353ee6e45",
+      "bundle": "bundles/Eno654__erdos-128-sparse-halves-lean4.tar.gz",
+      "bundle_bytes": 81772,
+      "lean_files": 17,
+      "sha256": "cd103954a62e8531397a357a171a891e7ed1a711ce35e45212941876f524e551",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:26Z"
+    },
+    "ronak14p/wowii-165-lean": {
+      "full_name": "ronak14p/wowii-165-lean",
+      "head_sha": "2d2a4c50417fb7d00c31d74c17b71370bab00c45",
+      "bundle": "bundles/ronak14p__wowii-165-lean.tar.gz",
+      "bundle_bytes": 18097,
+      "lean_files": 10,
+      "sha256": "fa0d43999d5d71a9b2e7d1d41d50394f07924dc423d67f2f2d1d798b2b032234",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:27Z"
+    },
+    "VjekoKovac/lean-binary-fourier": {
+      "full_name": "VjekoKovac/lean-binary-fourier",
+      "head_sha": "d7263e8cda4702b10f2eaea0099899b1b5a1a9d0",
+      "bundle": "bundles/VjekoKovac__lean-binary-fourier.tar.gz",
+      "bundle_bytes": 51490,
+      "lean_files": 27,
+      "sha256": "7557e0d364336f3766df8772e185b9d56e505913cca9092ed453e0563cb8eab6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:27Z"
+    },
+    "Kuprel/oqm-o12": {
+      "full_name": "Kuprel/oqm-o12",
+      "head_sha": "159ef72b85a033955505732594344b16b974a61c",
+      "bundle": "bundles/Kuprel__oqm-o12.tar.gz",
+      "bundle_bytes": 63870,
+      "lean_files": 17,
+      "sha256": "cdc4fab243ada4909d01459d0155e6c00d18dd5c1bb0cfcf3be26e9378ae5139",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:27Z"
+    },
+    "jkfarland-bot/QuadraticFloor": {
+      "full_name": "jkfarland-bot/QuadraticFloor",
+      "head_sha": "a233b2ca79c025bbb4dfc57cfea9c187e120d0e3",
+      "bundle": "bundles/jkfarland-bot__QuadraticFloor.tar.gz",
+      "bundle_bytes": 40559,
+      "lean_files": 11,
+      "sha256": "8824936b57cdacf4f0d026bc381e8c6386d09b100d0ef7205657a236bfb9d8db",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:27Z"
+    },
+    "ronak14p/wowii-166-lean": {
+      "full_name": "ronak14p/wowii-166-lean",
+      "head_sha": "c9ebfec9b3faf73d29936574834e476a3303b624",
+      "bundle": "bundles/ronak14p__wowii-166-lean.tar.gz",
+      "bundle_bytes": 9214,
+      "lean_files": 2,
+      "sha256": "522ea9ec219f00b7d9e3bcd6b49d422dd8a0f243bce800dd73bee260edf66f35",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:27Z"
     }
   }
 }
