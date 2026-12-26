@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T00:44:47Z",
+  "updated_at_utc": "2026-12-26T00:44:51Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -42590,6 +42590,156 @@
       "bundle_bytes": 43633,
       "lean_files": 5,
       "sha256": "3d64b444056aeb8004710d4f72cd6e4c741f8e56ce11849697a419b4cbd36a26",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:25Z"
+    },
+    "Aritra-Pramanik/eml-richardson": {
+      "full_name": "Aritra-Pramanik/eml-richardson",
+      "head_sha": "99711f4d29adb84911701788875cbd945a205529",
+      "bundle": "bundles/Aritra-Pramanik__eml-richardson.tar.gz",
+      "bundle_bytes": 27079,
+      "lean_files": 2,
+      "sha256": "3a7485785ae8ff9678fa0cbabbc04463f4f53e9c8c7f0b014c7af2fd107b6d9c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:25Z"
+    },
+    "DICTOR-Master/fair-dice-lean": {
+      "full_name": "DICTOR-Master/fair-dice-lean",
+      "head_sha": "af49befcc923fb48bfce6b62320e053a61ee9703",
+      "bundle": "bundles/DICTOR-Master__fair-dice-lean.tar.gz",
+      "bundle_bytes": 39069,
+      "lean_files": 19,
+      "sha256": "37d6366d14074311e67eaec590afd302bf648d8316075858bb2567bb91d646c5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:25Z"
+    },
+    "jkfarland-bot/MeanPowerResidue": {
+      "full_name": "jkfarland-bot/MeanPowerResidue",
+      "head_sha": "d6d3990c56c7b42591b8c910dcd398c678d7d5c8",
+      "bundle": "bundles/jkfarland-bot__MeanPowerResidue.tar.gz",
+      "bundle_bytes": 30424,
+      "lean_files": 14,
+      "sha256": "fd33b4347edecdc0aec35ee11efd478a49bd10447b3d211e0bf165f5ede2da8d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:25Z"
+    },
+    "jkfarland-bot/SmallRatios": {
+      "full_name": "jkfarland-bot/SmallRatios",
+      "head_sha": "d25388aa8a75909eff74e8daf8e8a1ff54a751f9",
+      "bundle": "bundles/jkfarland-bot__SmallRatios.tar.gz",
+      "bundle_bytes": 28007,
+      "lean_files": 10,
+      "sha256": "0f31eca47d7452984f1bec7b9cea94960924c94670dacc0f82715110292ca71f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:25Z"
+    },
+    "ronak14p/wowii-155-lean": {
+      "full_name": "ronak14p/wowii-155-lean",
+      "head_sha": "3c29bbd96265c7faa87657032051ebdee0a0ade4",
+      "bundle": "bundles/ronak14p__wowii-155-lean.tar.gz",
+      "bundle_bytes": 10078,
+      "lean_files": 2,
+      "sha256": "2bc7035f8daa0a72f4d5c8c806fef6f9eeac5f15f5687b8fa12c50760ee38010",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:25Z"
+    },
+    "ronak14p/wowii-171-lean": {
+      "full_name": "ronak14p/wowii-171-lean",
+      "head_sha": "30cf1e294876e06b1a1909a7199e415acca64b04",
+      "bundle": "bundles/ronak14p__wowii-171-lean.tar.gz",
+      "bundle_bytes": 10185,
+      "lean_files": 2,
+      "sha256": "de2a005460073653804f40a792d3fbd85a5c518f31c756fe070b21df6f2a5f06",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:25Z"
+    },
+    "josh-hurst/wowii372-additive-lean": {
+      "full_name": "josh-hurst/wowii372-additive-lean",
+      "head_sha": "d2d3c279d09e2e829dca56b8350856ea25a9f254",
+      "bundle": "bundles/josh-hurst__wowii372-additive-lean.tar.gz",
+      "bundle_bytes": 31289,
+      "lean_files": 10,
+      "sha256": "49f10c16196ec904a52b572ea922001f51ea943b3d591aab89a9cafd44f5b7ba",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:25Z"
+    },
+    "DhruRules/oeis-a389150": {
+      "full_name": "DhruRules/oeis-a389150",
+      "head_sha": "0ed7f0d96fd9d3c40f2f6afd9b94153970532ae2",
+      "bundle": "bundles/DhruRules__oeis-a389150.tar.gz",
+      "bundle_bytes": 11728,
+      "lean_files": 2,
+      "sha256": "18f430cfa934660b89d6d21461e6de0e64f9b2454f5e60f1024c8e6a7ae1b980",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:25Z"
+    },
+    "jkfarland-bot/DedekindSubgroups-lean": {
+      "full_name": "jkfarland-bot/DedekindSubgroups-lean",
+      "head_sha": "bdf73069745383e46bb0700552d645bf32d8262b",
+      "bundle": "bundles/jkfarland-bot__DedekindSubgroups-lean.tar.gz",
+      "bundle_bytes": 23482,
+      "lean_files": 10,
+      "sha256": "54162ef1172d25ef4b7eb88af081790273b6428c6ebfb1d5f8b64cb9b5093323",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:25Z"
+    },
+    "stalex444/arithmetic-of-time-four-tick-orientation": {
+      "full_name": "stalex444/arithmetic-of-time-four-tick-orientation",
+      "head_sha": "8fd86a71db7c3900ba6626f554f60c7ccf18084c",
+      "bundle": "bundles/stalex444__arithmetic-of-time-four-tick-orientation.tar.gz",
+      "bundle_bytes": 27199,
+      "lean_files": 6,
+      "sha256": "874824c32c4e4ced0edbf0059001d387944d6a16c92b1a5232bd537a3f9c49ca",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:25Z"
+    },
+    "stalex444/stalex444-star-tree-coxeter-ladders": {
+      "full_name": "stalex444/stalex444-star-tree-coxeter-ladders",
+      "head_sha": "2c5c42fc1f4d564693e1a70b41099f4ae0b4a3fb",
+      "bundle": "bundles/stalex444__stalex444-star-tree-coxeter-ladders.tar.gz",
+      "bundle_bytes": 38570,
+      "lean_files": 9,
+      "sha256": "959efd7ef57bd1cfe11eb97c7d423eb44dbdfe6a2067f43dc6a934a201fe44f9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:25Z"
+    },
+    "chhines/oeis-a260194-proof": {
+      "full_name": "chhines/oeis-a260194-proof",
+      "head_sha": "71c3e40859959d95d54e6076c4632e6b04de7985",
+      "bundle": "bundles/chhines__oeis-a260194-proof.tar.gz",
+      "bundle_bytes": 23241,
+      "lean_files": 8,
+      "sha256": "aeaae8e3e5a4900077dc9ec8e69a4d8edbae28059e09c1de0ba4bccaf089dba9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:25Z"
+    },
+    "jkfarland-bot/Quartersumladder": {
+      "full_name": "jkfarland-bot/Quartersumladder",
+      "head_sha": "401ea5db2567ac1cb7d5d84d180b618e72469e3d",
+      "bundle": "bundles/jkfarland-bot__Quartersumladder.tar.gz",
+      "bundle_bytes": 38085,
+      "lean_files": 12,
+      "sha256": "a5bfd1fa61014431b814362c31a3d9f61889d2d2968a82e18fabd9c538ff6e6c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:25Z"
+    },
+    "joelcanary/lattice-density-lean": {
+      "full_name": "joelcanary/lattice-density-lean",
+      "head_sha": "adc1d13eaa5744517a582f0ea95fdc5073bdd54b",
+      "bundle": "bundles/joelcanary__lattice-density-lean.tar.gz",
+      "bundle_bytes": 38384,
+      "lean_files": 16,
+      "sha256": "3c2223fbc7e475a04ae44f343b3d75a19ab96b729137c7b5c2295590f6ff8fa0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:25Z"
+    },
+    "jtraverso/total-colouring-high-degree": {
+      "full_name": "jtraverso/total-colouring-high-degree",
+      "head_sha": "8a8237f9101019356846900f7aab8b9f753b0209",
+      "bundle": "bundles/jtraverso__total-colouring-high-degree.tar.gz",
+      "bundle_bytes": 39214,
+      "lean_files": 11,
+      "sha256": "b01042608fcfa9fcf9891e212e8371e3584694ce6d72960877a9e737fde374b3",
       "status": "updated",
       "updated_at_utc": "2026-12-26T00:44:25Z"
     }
