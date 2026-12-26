@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T18:35:34Z",
+  "updated_at_utc": "2026-12-26T18:35:39Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -25495,13 +25495,13 @@
     },
     "mathdiscoveries/line-graph-perfect-matchings": {
       "full_name": "mathdiscoveries/line-graph-perfect-matchings",
-      "head_sha": "998c2427bb9fedfbdb6d10d16b39287500106b88",
+      "head_sha": "95c6702762894f740852b614d42c22d034359480",
       "bundle": "bundles/mathdiscoveries__line-graph-perfect-matchings.tar.gz",
-      "bundle_bytes": 174842,
+      "bundle_bytes": 174843,
       "lean_files": 14,
-      "sha256": "4e42dbd42b431d245204ca045235a51a2912278845b887691f65e53bb144dd41",
+      "sha256": "5dac324b65e36eff60d62f603cdc6a51099ac780eca66babfb25b1257f36006b",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T00:44:30Z"
+      "updated_at_utc": "2026-12-26T18:34:41Z"
     },
     "mcdoll/DynamicalSystems": {
       "full_name": "mcdoll/DynamicalSystems",
@@ -26215,13 +26215,13 @@
     },
     "mathdiscoveries/cubic-gonality-gap-4-5": {
       "full_name": "mathdiscoveries/cubic-gonality-gap-4-5",
-      "head_sha": "8ba1ac28a5fadcca2388e3f3b36816919434a176",
+      "head_sha": "e06f2d7d38905e5077de504c09996db88e42d32a",
       "bundle": "bundles/mathdiscoveries__cubic-gonality-gap-4-5.tar.gz",
-      "bundle_bytes": 144171,
+      "bundle_bytes": 144849,
       "lean_files": 13,
-      "sha256": "551c802012e3256f2270953cfa7728d4a86521cb2c5638a09f407d941e21cc8c",
+      "sha256": "538bba3d90f296eeca7e84487308720f656f51d08f64017f6402854a7bf24195",
       "status": "updated",
-      "updated_at_utc": "2026-12-21T18:34:17Z"
+      "updated_at_utc": "2026-12-26T18:34:41Z"
     },
     "TWildberger/jsp-000315-erdos381": {
       "full_name": "TWildberger/jsp-000315-erdos381",
@@ -36005,23 +36005,23 @@
     },
     "mathdiscoveries/finite-dim-spaces-with-index-zero-and-second-index-one": {
       "full_name": "mathdiscoveries/finite-dim-spaces-with-index-zero-and-second-index-one",
-      "head_sha": "b8c6c8932645a77ebbbd2e82fb3c6481c5305a30",
+      "head_sha": "92be96622fd3eeba38a010cf1f897f38198aca59",
       "bundle": "bundles/mathdiscoveries__finite-dim-spaces-with-index-zero-and-second-index-one.tar.gz",
-      "bundle_bytes": 77316,
+      "bundle_bytes": 77310,
       "lean_files": 29,
-      "sha256": "eab74b232eb01e680a89981c635723b5f44a7324fb79831d38c29dc30fe88ce2",
+      "sha256": "54ee9cb9f924469018b0ccb984330108dfd07717d23f8ae178d4801d7d3bd97e",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:16Z"
+      "updated_at_utc": "2026-12-26T18:34:41Z"
     },
     "mathdiscoveries/arxiv-2102-04957-turan-problems-for-k-geodetic-synthesis": {
       "full_name": "mathdiscoveries/arxiv-2102-04957-turan-problems-for-k-geodetic-synthesis",
-      "head_sha": "93ec0bcafed117d9409822bc9974ebecea29f9f0",
+      "head_sha": "caf0ccae9fdef0dc5058bf9a62856fc22caf1beb",
       "bundle": "bundles/mathdiscoveries__arxiv-2102-04957-turan-problems-for-k-geodetic-synthesis.tar.gz",
-      "bundle_bytes": 180779,
+      "bundle_bytes": 180788,
       "lean_files": 15,
-      "sha256": "273052db4f320dda7c5c924e23ca3dd67b16c1445e029a2892c3a19ba7750f09",
+      "sha256": "921f795836de9f372616370517b2f28efb505feff2c374465eab38b754ed1971",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:16Z"
+      "updated_at_utc": "2026-12-26T18:34:41Z"
     },
     "aniket-basu-roy/coloring-rectangles-lean": {
       "full_name": "aniket-basu-roy/coloring-rectangles-lean",
@@ -40935,13 +40935,13 @@
     },
     "mathdiscoveries/self-banning-rows-opening-run-departure": {
       "full_name": "mathdiscoveries/self-banning-rows-opening-run-departure",
-      "head_sha": "a4cb6409e1dca6d7a3eed21f7138d175480bd595",
+      "head_sha": "55867b23858b57110b3ea975361adcbcc61194f5",
       "bundle": "bundles/mathdiscoveries__self-banning-rows-opening-run-departure.tar.gz",
-      "bundle_bytes": 125784,
-      "lean_files": 19,
-      "sha256": "cd3b7df9f8da455f6b33d727294bce5f4e38f4ae8009eda16d5eeb6a02194fa6",
+      "bundle_bytes": 237743,
+      "lean_files": 36,
+      "sha256": "804c91a7f311ccd1218e2297a895a360a94eb95103e2e364c276b9131398421b",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:35:11Z"
+      "updated_at_utc": "2026-12-26T18:34:42Z"
     },
     "Govindest/coclass-two-counterexample": {
       "full_name": "Govindest/coclass-two-counterexample",
@@ -40965,13 +40965,13 @@
     },
     "mathdiscoveries/relu-simplex-conjecture-with-signed-weights": {
       "full_name": "mathdiscoveries/relu-simplex-conjecture-with-signed-weights",
-      "head_sha": "8832c2799f2f84feb3c793d9d8f39f512fb17154",
+      "head_sha": "e514647648982be21402c032616f404f4cc6ae17",
       "bundle": "bundles/mathdiscoveries__relu-simplex-conjecture-with-signed-weights.tar.gz",
-      "bundle_bytes": 123238,
+      "bundle_bytes": 123239,
       "lean_files": 64,
-      "sha256": "8efde6c6f196fff31cad2b7f3890c2d2fe49041e0e2b8b9bb73ba9cdc00de16c",
+      "sha256": "7213da5e8d57da8d369d66c2ee3829aae89a365101752a9b2b446654de9682b9",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:35:11Z"
+      "updated_at_utc": "2026-12-26T18:34:41Z"
     },
     "p-form/wowii426-lean": {
       "full_name": "p-form/wowii426-lean",
@@ -51352,6 +51352,96 @@
       "sha256": "fb105cd14ad5bef9b9f063d18c07dab3f278bdf60925f62b7a56517dea666dde",
       "status": "updated",
       "updated_at_utc": "2026-12-26T18:34:41Z"
+    },
+    "tydeu/lean4-papyrus": {
+      "full_name": "tydeu/lean4-papyrus",
+      "head_sha": "a6601d72004451d4501c5bc861ac19ca09422221",
+      "bundle": "bundles/tydeu__lean4-papyrus.tar.gz",
+      "bundle_bytes": 46584,
+      "lean_files": 65,
+      "sha256": "80a6d0003e10515ac8c6fd754768e1d7bf2e983cfd354b8cbcc0c7488f81be38",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:41Z"
+    },
+    "nicholasbulka/li-criterion-rh-equivalence-lean": {
+      "full_name": "nicholasbulka/li-criterion-rh-equivalence-lean",
+      "head_sha": "35df682f3b709ffe5fbcfdd452dfa964bd622b87",
+      "bundle": "bundles/nicholasbulka__li-criterion-rh-equivalence-lean.tar.gz",
+      "bundle_bytes": 246125,
+      "lean_files": 42,
+      "sha256": "48e9bb56ed0d6ed65d139ec10104d35f3125d67c33203f81598af861245c2691",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:42Z"
+    },
+    "shaikidris/prime-star-spectra-formalization": {
+      "full_name": "shaikidris/prime-star-spectra-formalization",
+      "head_sha": "7070946c158860bba6210a3b015c22fcac510458",
+      "bundle": "bundles/shaikidris__prime-star-spectra-formalization.tar.gz",
+      "bundle_bytes": 243560,
+      "lean_files": 77,
+      "sha256": "5a0316cacf901823aa8a24cf9d49a7225adf54590b3b0854675f669bf7fce467",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:42Z"
+    },
+    "aws-samples/sample-minimal-lean-agent": {
+      "full_name": "aws-samples/sample-minimal-lean-agent",
+      "head_sha": "642ebb3282f7edf9b2e52e40a557e1824af61006",
+      "bundle": "bundles/aws-samples__sample-minimal-lean-agent.tar.gz",
+      "bundle_bytes": 259605,
+      "lean_files": 42,
+      "sha256": "783e1c0e387da6ddcc848e2275315e7c942026bd755debd55c091448e8bc2b81",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:42Z"
+    },
+    "nihargargava/MeanValueIdealLattices": {
+      "full_name": "nihargargava/MeanValueIdealLattices",
+      "head_sha": "0aa908cda88158f082008dc5117b7e40b0ca7553",
+      "bundle": "bundles/nihargargava__MeanValueIdealLattices.tar.gz",
+      "bundle_bytes": 260998,
+      "lean_files": 11,
+      "sha256": "cd4070cb0a557bded55ee4178a880f6dbad4aeb66cf64bdb806ce098e83186e1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:42Z"
+    },
+    "avigad/qpf": {
+      "full_name": "avigad/qpf",
+      "head_sha": "debe2eacb8cf46b21aba2eaf3f2e20940da0263b",
+      "bundle": "bundles/avigad__qpf.tar.gz",
+      "bundle_bytes": 52353,
+      "lean_files": 22,
+      "sha256": "2ba1acd0d6720c1fb4700d024ac2b45b2ae59ca9cc8e276b0415feae335c839d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:42Z"
+    },
+    "ShengtongZhang-alt/BN": {
+      "full_name": "ShengtongZhang-alt/BN",
+      "head_sha": "5f4741254398424b730c9a893220a51e1cd829c5",
+      "bundle": "bundles/ShengtongZhang-alt__BN.tar.gz",
+      "bundle_bytes": 161469,
+      "lean_files": 34,
+      "sha256": "3dc68320c0223011d762f2dbd79b0813affad73df79a2de07f5146588b9b7676",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:42Z"
+    },
+    "carlok/sharp-symmetry-bounds-lean": {
+      "full_name": "carlok/sharp-symmetry-bounds-lean",
+      "head_sha": "5ca3b262fc27744128c151c6c5ab32e7b4a80460",
+      "bundle": "bundles/carlok__sharp-symmetry-bounds-lean.tar.gz",
+      "bundle_bytes": 46456,
+      "lean_files": 33,
+      "sha256": "53540e3310ccd06c70e69532f6d13cd8986a93c15cd702a4aa7d7ae4ec5ca10c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:42Z"
+    },
+    "BaDaaS/lean4-courses": {
+      "full_name": "BaDaaS/lean4-courses",
+      "head_sha": "c14e79b1fe7fc6f58805910de8319f11a378995a",
+      "bundle": "bundles/BaDaaS__lean4-courses.tar.gz",
+      "bundle_bytes": 63105,
+      "lean_files": 99,
+      "sha256": "66c61850c22477bd60ff088e61fe5133eb28ef64dfae8b951efffe1be77fe01c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:42Z"
     }
   }
 }
