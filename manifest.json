@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T12:34:26Z",
+  "updated_at_utc": "2026-12-26T12:34:34Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -45222,6 +45222,156 @@
       "sha256": "cefea2321199fd2b99b176fc144baa708adae34d6fde6f344aa40b2d36b3da04",
       "status": "updated",
       "updated_at_utc": "2026-12-26T12:34:15Z"
+    },
+    "Arthur742Ramos/vcg-mechanism-lean": {
+      "full_name": "Arthur742Ramos/vcg-mechanism-lean",
+      "head_sha": "aad0c41b99053cf4657d91f7446279557f87ae18",
+      "bundle": "bundles/Arthur742Ramos__vcg-mechanism-lean.tar.gz",
+      "bundle_bytes": 9451,
+      "lean_files": 7,
+      "sha256": "9ec52c790dc14f57d873e26bc40d599fdd953fa00a6e255a558a2ca55225d791",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:15Z"
+    },
+    "gdahia/ShelahHalesJewett": {
+      "full_name": "gdahia/ShelahHalesJewett",
+      "head_sha": "ff6a03d77a4933514d47e7dac3f5a631493508e3",
+      "bundle": "bundles/gdahia__ShelahHalesJewett.tar.gz",
+      "bundle_bytes": 13115,
+      "lean_files": 6,
+      "sha256": "c48e47fe88c69e1ef085d75f795201ea38df99a57b8e6e5ce725f2888724ea49",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:15Z"
+    },
+    "veljjanoski/oeis60841-palomar": {
+      "full_name": "veljjanoski/oeis60841-palomar",
+      "head_sha": "4a10bdd4209710683f2a25514ff5ca6269ca4af4",
+      "bundle": "bundles/veljjanoski__oeis60841-palomar.tar.gz",
+      "bundle_bytes": 13395,
+      "lean_files": 2,
+      "sha256": "b62bf116ae00e1c6ff83a6a1089d5db725c378e714dbe875f21469e3bb4f5be7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:15Z"
+    },
+    "jtraverso/madaras-light-stars": {
+      "full_name": "jtraverso/madaras-light-stars",
+      "head_sha": "4d897b00e73b0742ce0ef346a0a5dd2482ff3048",
+      "bundle": "bundles/jtraverso__madaras-light-stars.tar.gz",
+      "bundle_bytes": 20775,
+      "lean_files": 6,
+      "sha256": "a866e30724b1e7569d8acc0e537ac5a1c9c981210b70c8df6beaf963bb51e6ac",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:15Z"
+    },
+    "veljjanoski/erdos393-palomar": {
+      "full_name": "veljjanoski/erdos393-palomar",
+      "head_sha": "ec05768609980a27995453bc1701e6fa3004d675",
+      "bundle": "bundles/veljjanoski__erdos393-palomar.tar.gz",
+      "bundle_bytes": 15973,
+      "lean_files": 2,
+      "sha256": "1d95572fa0cef8d49a4e30e1fb6670018381903ea066bd0451fac3d070ee272f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:16Z"
+    },
+    "zblore/fc-anning-erdos": {
+      "full_name": "zblore/fc-anning-erdos",
+      "head_sha": "5b3e4ae17a1a7d37faf639f0ef194f1ef42af3a4",
+      "bundle": "bundles/zblore__fc-anning-erdos.tar.gz",
+      "bundle_bytes": 13751,
+      "lean_files": 7,
+      "sha256": "f5b853874980de36aed9c5ea107bca686d44be86525cd9e55921586fda1f5e6f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:16Z"
+    },
+    "jtraverso/bondy-simonovits": {
+      "full_name": "jtraverso/bondy-simonovits",
+      "head_sha": "a4ca4b28a0d82735316fd73a5a11303231109fc7",
+      "bundle": "bundles/jtraverso__bondy-simonovits.tar.gz",
+      "bundle_bytes": 21558,
+      "lean_files": 8,
+      "sha256": "39185fdf78aeb1aa8d39fb6ce777c4c8c37bec6c293bac922e302e5111996f3c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:16Z"
+    },
+    "jtraverso/erdos-wilson-class-one": {
+      "full_name": "jtraverso/erdos-wilson-class-one",
+      "head_sha": "e24f896005a8678e16ac1c7ac943184fdda6d852",
+      "bundle": "bundles/jtraverso__erdos-wilson-class-one.tar.gz",
+      "bundle_bytes": 21856,
+      "lean_files": 6,
+      "sha256": "a7c20f14c3f0e16720d8d3d9c250274deb6c73bb30d633d796d2b24f02be3645",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:16Z"
+    },
+    "jtraverso/expander-spectral": {
+      "full_name": "jtraverso/expander-spectral",
+      "head_sha": "f96a99893d4d31495af5f8d9e6181f7b4c91e0ba",
+      "bundle": "bundles/jtraverso__expander-spectral.tar.gz",
+      "bundle_bytes": 18587,
+      "lean_files": 5,
+      "sha256": "99f20fed478032a751cc1512d64d0e091dab84526011d2b7149f05fd25d3b2c8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:16Z"
+    },
+    "jtraverso/gale-hoffman-feasibility": {
+      "full_name": "jtraverso/gale-hoffman-feasibility",
+      "head_sha": "fa52c29c24edf7e9afdb487df3764affd43c51c7",
+      "bundle": "bundles/jtraverso__gale-hoffman-feasibility.tar.gz",
+      "bundle_bytes": 21879,
+      "lean_files": 5,
+      "sha256": "827ed5ddfd1b09429739d1e7baf07339c272de519284bae750e6a66805e8b2c3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:16Z"
+    },
+    "zzyzek/NaturalProof-Lean": {
+      "full_name": "zzyzek/NaturalProof-Lean",
+      "head_sha": "8c1df29730a2f34d3513b693a5bac5d33abe1520",
+      "bundle": "bundles/zzyzek__NaturalProof-Lean.tar.gz",
+      "bundle_bytes": 24010,
+      "lean_files": 10,
+      "sha256": "2321b2a97e8b75df5bf8b7f39c9b7b59c8918c004add8832e16536c217f519ce",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:16Z"
+    },
+    "Paulee314/erdos1063-lean": {
+      "full_name": "Paulee314/erdos1063-lean",
+      "head_sha": "7944b0cce600ae20a79a289546b7dde66c18ec9d",
+      "bundle": "bundles/Paulee314__erdos1063-lean.tar.gz",
+      "bundle_bytes": 17759,
+      "lean_files": 5,
+      "sha256": "949c700d8be18067c18ed95b617b91c789c49cedde946597d7e86301afd495ae",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:16Z"
+    },
+    "Arthur742Ramos/revenue-equivalence-lean": {
+      "full_name": "Arthur742Ramos/revenue-equivalence-lean",
+      "head_sha": "b07bab2482b6ff98a71d650d5b4d4ac327e240b0",
+      "bundle": "bundles/Arthur742Ramos__revenue-equivalence-lean.tar.gz",
+      "bundle_bytes": 10178,
+      "lean_files": 7,
+      "sha256": "661c9ea71631a97fbf0268792caafa2175afb29797c6507bfd9621f8c7f09d03",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:16Z"
+    },
+    "jtraverso/kneser-lovasz": {
+      "full_name": "jtraverso/kneser-lovasz",
+      "head_sha": "6699c87d87f4ddb159fc42271263fc429e63004a",
+      "bundle": "bundles/jtraverso__kneser-lovasz.tar.gz",
+      "bundle_bytes": 23316,
+      "lean_files": 8,
+      "sha256": "22d1dae1127be550c09642f33608bcfa1883eba69cc22a013d37c4d0e7133074",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:16Z"
+    },
+    "jtraverso/tutte-f-factor": {
+      "full_name": "jtraverso/tutte-f-factor",
+      "head_sha": "dc3bbce463c80c499d3e9fa072d13f9145d907d0",
+      "bundle": "bundles/jtraverso__tutte-f-factor.tar.gz",
+      "bundle_bytes": 24675,
+      "lean_files": 9,
+      "sha256": "0fa6ee5035504af61ac973971500a2a5dc474177d214ee2188122a7743ac2257",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:16Z"
     }
   }
 }
