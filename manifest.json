@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T00:45:10Z",
+  "updated_at_utc": "2026-12-26T00:45:14Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -18325,13 +18325,13 @@
     },
     "jjtripodo-lgtm/symmetric-platypus-capacity": {
       "full_name": "jjtripodo-lgtm/symmetric-platypus-capacity",
-      "head_sha": "a09bd5796ce59e889f79d4306a8bf98c6f6fa3e0",
+      "head_sha": "2ff4cc6212fa4fd0a7fbe7a837722c93cc2fa3e4",
       "bundle": "bundles/jjtripodo-lgtm__symmetric-platypus-capacity.tar.gz",
-      "bundle_bytes": 64201,
+      "bundle_bytes": 64197,
       "lean_files": 67,
-      "sha256": "6c6272b00434f5eebf31eb1b04449903b7ec4556681adc23aeebd47573bd977e",
+      "sha256": "49e8584ecd49c8d413c9f8b50b9f17391d1774cdd36fbc0220f701a4a6090033",
       "status": "updated",
-      "updated_at_utc": "2026-12-18T18:34:22Z"
+      "updated_at_utc": "2026-12-26T00:44:29Z"
     },
     "bogdan27182/lr-2n": {
       "full_name": "bogdan27182/lr-2n",
@@ -28525,13 +28525,13 @@
     },
     "mathdiscoveries/lychrel-base6": {
       "full_name": "mathdiscoveries/lychrel-base6",
-      "head_sha": "80f9b57369d50a56c554c70c24634c3afd33266c",
+      "head_sha": "eda83afed6ba459f72ccaf24b8849e5b168f9714",
       "bundle": "bundles/mathdiscoveries__lychrel-base6.tar.gz",
       "bundle_bytes": 58375,
       "lean_files": 9,
-      "sha256": "d4a7b34c0c42c63556e413fee0a5c5033f7d22e6a34248186d9355053cfd0426",
+      "sha256": "b9b1ea030ee34384cd3491f6a55017bb69e5aceb0b26938a3cb20659f86ec033",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:34:58Z"
+      "updated_at_utc": "2026-12-26T00:44:30Z"
     },
     "u5n/fon-der-flaass-palomar": {
       "full_name": "u5n/fon-der-flaass-palomar",
@@ -43392,6 +43392,136 @@
       "sha256": "a570bb2d56d3b7e64270ee77dc29e9bc08b1b970d683c61f985d770f2e51bfc6",
       "status": "updated",
       "updated_at_utc": "2026-12-26T00:44:29Z"
+    },
+    "balancedscorpion/meyer-half-ball": {
+      "full_name": "balancedscorpion/meyer-half-ball",
+      "head_sha": "e5aa82e3f879ff11f20975c34d748ce3840711a8",
+      "bundle": "bundles/balancedscorpion__meyer-half-ball.tar.gz",
+      "bundle_bytes": 48791,
+      "lean_files": 24,
+      "sha256": "95408004c233842b695bc756fea830b4541823e0aa5caf7057276be6e6ad25f6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:29Z"
+    },
+    "frankvegadelgado/sequence": {
+      "full_name": "frankvegadelgado/sequence",
+      "head_sha": "29ee4884674bad2a52e550f29131991d213750d1",
+      "bundle": "bundles/frankvegadelgado__sequence.tar.gz",
+      "bundle_bytes": 85308,
+      "lean_files": 27,
+      "sha256": "0938ffeb6a0ccc394b412b1ab37d1269282c7c5e7ce34c7d95f6e2873ac868f2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:29Z"
+    },
+    "jgeneson/weak-meyniel": {
+      "full_name": "jgeneson/weak-meyniel",
+      "head_sha": "1e9a3da2cfde870e4ab0849f6a6aa5fd6b6eb9b3",
+      "bundle": "bundles/jgeneson__weak-meyniel.tar.gz",
+      "bundle_bytes": 142534,
+      "lean_files": 85,
+      "sha256": "733d2847dd8ed80f6aac4d99e6f486fcc1d11eb6245b24312b55e85da0522ced",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:29Z"
+    },
+    "XinyuanXie-hub/Szarek-stability": {
+      "full_name": "XinyuanXie-hub/Szarek-stability",
+      "head_sha": "6fefbc6fdde87c207325a2a6fd0edb61126a5879",
+      "bundle": "bundles/XinyuanXie-hub__Szarek-stability.tar.gz",
+      "bundle_bytes": 61061,
+      "lean_files": 54,
+      "sha256": "34d01231b3b1e63b9d795c4f6e1bd42b8bf152f357fa3eefae5c64845e1d152f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:29Z"
+    },
+    "DICTOR-Master/platonic-fill-lean": {
+      "full_name": "DICTOR-Master/platonic-fill-lean",
+      "head_sha": "022957876e2da28df1634e2627f3d38f899d61c9",
+      "bundle": "bundles/DICTOR-Master__platonic-fill-lean.tar.gz",
+      "bundle_bytes": 178665,
+      "lean_files": 45,
+      "sha256": "39e900593bb63103cd47241f2f534dae27dd9c37bdd876fe343383e79a510328",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:29Z"
+    },
+    "jjtripodo-lgtm/proof-complexity-companions": {
+      "full_name": "jjtripodo-lgtm/proof-complexity-companions",
+      "head_sha": "54a92c39f32701a4d45aa2b6324afbc5ba77f3f0",
+      "bundle": "bundles/jjtripodo-lgtm__proof-complexity-companions.tar.gz",
+      "bundle_bytes": 125069,
+      "lean_files": 92,
+      "sha256": "0cdadca72669e3773678b603152c1f2baae19c510fc96a4a0f157d5332984247",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:29Z"
+    },
+    "BIOSxDELIRIUM/closed-cycles-lean": {
+      "full_name": "BIOSxDELIRIUM/closed-cycles-lean",
+      "head_sha": "6d8301d79c7e68e3d55f48084c26f30106362faa",
+      "bundle": "bundles/BIOSxDELIRIUM__closed-cycles-lean.tar.gz",
+      "bundle_bytes": 231533,
+      "lean_files": 17,
+      "sha256": "b6ca55159025fa8db8c7b75278d540b9c6f568264e4f47d7956814790273b0dc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:29Z"
+    },
+    "Arthur742Ramos/induced-degree-repetition": {
+      "full_name": "Arthur742Ramos/induced-degree-repetition",
+      "head_sha": "a43e5bdda27bc5f44ad2fd5fe435576b80b78054",
+      "bundle": "bundles/Arthur742Ramos__induced-degree-repetition.tar.gz",
+      "bundle_bytes": 160225,
+      "lean_files": 125,
+      "sha256": "01a7dc52b02e179507e1e8419766082f5393c2f0059f959f5c4df3c908bf0be0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:29Z"
+    },
+    "RBarish-UTokyo/PlanarHexagonFlipConnectivity-WordRAM-Lean4": {
+      "full_name": "RBarish-UTokyo/PlanarHexagonFlipConnectivity-WordRAM-Lean4",
+      "head_sha": "e0c5e674efbf5723eca65bf6bf21402fa35e7abf",
+      "bundle": "bundles/RBarish-UTokyo__PlanarHexagonFlipConnectivity-WordRAM-Lean4.tar.gz",
+      "bundle_bytes": 216986,
+      "lean_files": 66,
+      "sha256": "a9421f7645d71e754a14e6f2bfbbaadba7374be5d65938eb8ef1025f361dbd6b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:29Z"
+    },
+    "lowrank/noncommutative-amgm-lean": {
+      "full_name": "lowrank/noncommutative-amgm-lean",
+      "head_sha": "26ecfa508fd375e3d8fae87a4526d0be5efd8b3f",
+      "bundle": "bundles/lowrank__noncommutative-amgm-lean.tar.gz",
+      "bundle_bytes": 108390,
+      "lean_files": 102,
+      "sha256": "4616365e13a175c10f9514390ccf39aa903806786985f283abd880b80366a73b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:29Z"
+    },
+    "mathdiscoveries/hypercube-edge-bounds": {
+      "full_name": "mathdiscoveries/hypercube-edge-bounds",
+      "head_sha": "e772c32e6a307100ff518a048b42d6f47bfc982b",
+      "bundle": "bundles/mathdiscoveries__hypercube-edge-bounds.tar.gz",
+      "bundle_bytes": 100535,
+      "lean_files": 12,
+      "sha256": "42e06c94cb092e013e17cf7632deeb470a1579ad8559ed8cf2395dd25c2bcf40",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:29Z"
+    },
+    "RBarish-UTokyo/MuchaSankowski-PerfectAndMaximumMatching-WordRAM-Lean4": {
+      "full_name": "RBarish-UTokyo/MuchaSankowski-PerfectAndMaximumMatching-WordRAM-Lean4",
+      "head_sha": "42b6847a8529f51dd1ac7f2b192b889e5e3a2704",
+      "bundle": "bundles/RBarish-UTokyo__MuchaSankowski-PerfectAndMaximumMatching-WordRAM-Lean4.tar.gz",
+      "bundle_bytes": 238273,
+      "lean_files": 60,
+      "sha256": "0ec88f805323c6caab64a70dccdbe515c93abf03ffce88a4ab75229b18cd7da4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:29Z"
+    },
+    "vltanh/lean4-iwaniec": {
+      "full_name": "vltanh/lean4-iwaniec",
+      "head_sha": "f310788a42a6935fd9e24092f9df95e2682afb3b",
+      "bundle": "bundles/vltanh__lean4-iwaniec.tar.gz",
+      "bundle_bytes": 77242,
+      "lean_files": 21,
+      "sha256": "f9eb3d4e06c0cb030b8083dba1085f60c828b90c5d787b22810c9421e745cc91",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:30Z"
     }
   }
 }
