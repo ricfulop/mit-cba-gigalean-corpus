@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T00:44:32Z",
+  "updated_at_utc": "2026-12-26T00:44:40Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -42302,6 +42302,156 @@
       "sha256": "fd0b143cbebd6b74c3a1d74778e33b742d257554c680846281b455bf6a759cc1",
       "status": "updated",
       "updated_at_utc": "2026-12-26T00:44:23Z"
+    },
+    "jtraverso/keevash-designs-ii-concentration": {
+      "full_name": "jtraverso/keevash-designs-ii-concentration",
+      "head_sha": "a5d3dbf29551287854557e3e2d6828b5d815cec3",
+      "bundle": "bundles/jtraverso__keevash-designs-ii-concentration.tar.gz",
+      "bundle_bytes": 17303,
+      "lean_files": 8,
+      "sha256": "0fe5bcff4772f1e3452f2dbf1f40d618989fc252afbd0d09b2f8b398b6433e4e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:23Z"
+    },
+    "Eno654/erdos-617-lean4": {
+      "full_name": "Eno654/erdos-617-lean4",
+      "head_sha": "deaac41b65dbd124878de62a78bdfd9b275fabbb",
+      "bundle": "bundles/Eno654__erdos-617-lean4.tar.gz",
+      "bundle_bytes": 26756,
+      "lean_files": 5,
+      "sha256": "a9adb16a6c76602d181977e3383fd49a275399b52a3610be0c7b5a0dae61049e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:23Z"
+    },
+    "RoaminS/perm-avoidance-game-lean4": {
+      "full_name": "RoaminS/perm-avoidance-game-lean4",
+      "head_sha": "bde7f240be8ebb6d8c3205fa00f99b6b858329cb",
+      "bundle": "bundles/RoaminS__perm-avoidance-game-lean4.tar.gz",
+      "bundle_bytes": 18221,
+      "lean_files": 9,
+      "sha256": "ee2be6e88875e7eebea4644168cd75e15c474814a2802a1e0f2b13e17675ef1f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:24Z"
+    },
+    "innov8ion/tokareva-bent-counterexamples": {
+      "full_name": "innov8ion/tokareva-bent-counterexamples",
+      "head_sha": "91c1c36393518d695bdbba2389161bd65cea9000",
+      "bundle": "bundles/innov8ion__tokareva-bent-counterexamples.tar.gz",
+      "bundle_bytes": 21162,
+      "lean_files": 9,
+      "sha256": "fbbcabd9132a427598cafa561ffdd82328b80267174a4b9f24346d6854be94c2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:24Z"
+    },
+    "charliehcannold-ui/ruzsa-just-basis-lean": {
+      "full_name": "charliehcannold-ui/ruzsa-just-basis-lean",
+      "head_sha": "c6ca54cc254105379742cea8a8c00c2f6c4856d7",
+      "bundle": "bundles/charliehcannold-ui__ruzsa-just-basis-lean.tar.gz",
+      "bundle_bytes": 31650,
+      "lean_files": 14,
+      "sha256": "b15ff1992b491d111a30a6454cf49ab2b43c64e8085b701585608028f82f2683",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:24Z"
+    },
+    "zblore/gisin-lean": {
+      "full_name": "zblore/gisin-lean",
+      "head_sha": "1bd2e4d38109dae927af9aff626856e4b62177b7",
+      "bundle": "bundles/zblore__gisin-lean.tar.gz",
+      "bundle_bytes": 22763,
+      "lean_files": 10,
+      "sha256": "66dcc185259732b8da565b0855da66b0dd5d04e89d4f95e7e6d0eeea430a2a3e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:24Z"
+    },
+    "innov8ion/erdos64-diam3": {
+      "full_name": "innov8ion/erdos64-diam3",
+      "head_sha": "b809502c97b78ca5499b72904c350ca59b262bf0",
+      "bundle": "bundles/innov8ion__erdos64-diam3.tar.gz",
+      "bundle_bytes": 23209,
+      "lean_files": 3,
+      "sha256": "70232b0ce9dbbc66c170a41a74969d5be57c42e4be1caf542b1fafbf02e17b2c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:24Z"
+    },
+    "8xp4jtb47i5h/eventown7-lean": {
+      "full_name": "8xp4jtb47i5h/eventown7-lean",
+      "head_sha": "e78a937474a0266600ec7b654217f9bd9f5ce01a",
+      "bundle": "bundles/8xp4jtb47i5h__eventown7-lean.tar.gz",
+      "bundle_bytes": 22704,
+      "lean_files": 7,
+      "sha256": "48922cfd37925efc20c227dd9bd5c6d0575bc06e40f114d7145b4b345a19d2b7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:24Z"
+    },
+    "zblore/discrete-hudson-lean": {
+      "full_name": "zblore/discrete-hudson-lean",
+      "head_sha": "4f57f08b9ccbf907e3cde2556a053440a00c07de",
+      "bundle": "bundles/zblore__discrete-hudson-lean.tar.gz",
+      "bundle_bytes": 25636,
+      "lean_files": 11,
+      "sha256": "0bed137f2cd96b2b68c3af620d63734fab9ba860c1ce8f767cf561970678a3a0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:24Z"
+    },
+    "ronak14p/green95-lean": {
+      "full_name": "ronak14p/green95-lean",
+      "head_sha": "b9ef71d2225fc622b15757acdfed723c988d3a05",
+      "bundle": "bundles/ronak14p__green95-lean.tar.gz",
+      "bundle_bytes": 34917,
+      "lean_files": 2,
+      "sha256": "0f71a19e4a809c6936ecf91eba99a93b7a2ae7aca21b0e7d98efd4f28622e238",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:24Z"
+    },
+    "stalex444/pdt-common-ruler-gauge-inverse": {
+      "full_name": "stalex444/pdt-common-ruler-gauge-inverse",
+      "head_sha": "b971cf53f38173ad0b037a3fc9acb80f7d636e51",
+      "bundle": "bundles/stalex444__pdt-common-ruler-gauge-inverse.tar.gz",
+      "bundle_bytes": 16892,
+      "lean_files": 10,
+      "sha256": "517a6a1ba123324a580bb28d7b7181da9d60ac8a73df359c7782d231191eb798",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:24Z"
+    },
+    "alpalbayrak91-boop/erdos642-ces": {
+      "full_name": "alpalbayrak91-boop/erdos642-ces",
+      "head_sha": "a5bea2d6b8ac24548291ab5f0967ee026575c3cb",
+      "bundle": "bundles/alpalbayrak91-boop__erdos642-ces.tar.gz",
+      "bundle_bytes": 15733,
+      "lean_files": 6,
+      "sha256": "28c9e009e51fc846ad2b3a5cf30e86ef41d8d11471c50dc5e12cefa69290d65e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:24Z"
+    },
+    "zblore/eastin-knill-lean": {
+      "full_name": "zblore/eastin-knill-lean",
+      "head_sha": "bbdd876e794a6137ae2fdcc35cf4d88a15dd346a",
+      "bundle": "bundles/zblore__eastin-knill-lean.tar.gz",
+      "bundle_bytes": 27993,
+      "lean_files": 14,
+      "sha256": "22bf6661ac7f2cccba63f0f4194f32ab36f4540318e9fe6c8073a5a26c9aa1ca",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:24Z"
+    },
+    "patators-commits/rotge-tenenbaum-box-nonuniqueness": {
+      "full_name": "patators-commits/rotge-tenenbaum-box-nonuniqueness",
+      "head_sha": "9a4bfcf56ea7a775c70da5b9b58a8f718646f832",
+      "bundle": "bundles/patators-commits__rotge-tenenbaum-box-nonuniqueness.tar.gz",
+      "bundle_bytes": 19839,
+      "lean_files": 5,
+      "sha256": "18d6458e7f10ade0a9e5bfdce65ebb3b343d583afc6a8939cd6a4ccbd3c52794",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:24Z"
+    },
+    "rivkalipko/erdos-878-cofactor-asymptotic": {
+      "full_name": "rivkalipko/erdos-878-cofactor-asymptotic",
+      "head_sha": "af71bc6310141b0d6bfc74475fe9c86cf358b289",
+      "bundle": "bundles/rivkalipko__erdos-878-cofactor-asymptotic.tar.gz",
+      "bundle_bytes": 37212,
+      "lean_files": 15,
+      "sha256": "92415ff7d9aac8d4f268b889a899c336951e103606388bb39763ab3e39990358",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:24Z"
     }
   }
 }
