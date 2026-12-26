@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T12:37:13Z",
+  "updated_at_utc": "2026-12-26T12:37:20Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -8756,13 +8756,13 @@
     },
     "FromOceans/counting-unlabeled-graphs": {
       "full_name": "FromOceans/counting-unlabeled-graphs",
-      "head_sha": "86d16f9fbf4d92e64b091521e8eb4f6e861e0c1c",
+      "head_sha": "8224288fb924d471ba44e1e79392ba7bdbb246f8",
       "bundle": "bundles/FromOceans__counting-unlabeled-graphs.tar.gz",
-      "bundle_bytes": 410509,
-      "lean_files": 415,
-      "sha256": "a729225308b16b12cf86f548ff0572663836549be89757f13602aab9a02b2867",
+      "bundle_bytes": 626313,
+      "lean_files": 503,
+      "sha256": "4fd48b0471ef36e6de82e2fd5d89978b5f5d80afc73d041b0d8419b754d4d14a",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T00:44:37Z"
+      "updated_at_utc": "2026-12-26T12:35:06Z"
     },
     "Bergschaf/lean-banach-tarski": {
       "full_name": "Bergschaf/lean-banach-tarski",
@@ -25235,13 +25235,13 @@
     },
     "david44hello/paper_2d-thermal-triviality-joint-separability-barriers": {
       "full_name": "david44hello/paper_2d-thermal-triviality-joint-separability-barriers",
-      "head_sha": "daff95ab2d6bba10b2b8dda6363c602a974c852b",
+      "head_sha": "0eeeea0cab2d87cc4a8c17230616206caabd70cc",
       "bundle": "bundles/david44hello__paper_2d-thermal-triviality-joint-separability-barriers.tar.gz",
-      "bundle_bytes": 56017,
-      "lean_files": 28,
-      "sha256": "855c72bc31e011e9a80f99df9bbba0be3abbc9dea5a0c1a3a38cb80a6c674436",
+      "bundle_bytes": 466487,
+      "lean_files": 48,
+      "sha256": "5e79d78fa3adf24d6159f6f8fc360d9336ce71e08c6d3da53aa5ba4f0b53c9d8",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:13Z"
+      "updated_at_utc": "2026-12-26T12:35:07Z"
     },
     "Sobral-Aelson/EndpointFN-lean": {
       "full_name": "Sobral-Aelson/EndpointFN-lean",
@@ -33865,13 +33865,13 @@
     },
     "david44hello/paper_yau-nodal-conjecture-surfaces-boundary": {
       "full_name": "david44hello/paper_yau-nodal-conjecture-surfaces-boundary",
-      "head_sha": "d2e59bfe89de3cfe9f7289c3cd9c68d5dd3564c3",
+      "head_sha": "3c68f41125764bac2a5208e3c73771fb3f07ce8a",
       "bundle": "bundles/david44hello__paper_yau-nodal-conjecture-surfaces-boundary.tar.gz",
-      "bundle_bytes": 704622,
+      "bundle_bytes": 704744,
       "lean_files": 150,
-      "sha256": "e6fc6c04080a03e00dd3b4d292db5843c09614f90ec4ec7c88de16daa5db990d",
+      "sha256": "abf5277da987891c2b8134b1dc8804c90ff624df6694f48042b60f528e6fdbe1",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T18:34:49Z"
+      "updated_at_utc": "2026-12-26T12:35:07Z"
     },
     "cameronfreer/vaught-conjecture-palomar": {
       "full_name": "cameronfreer/vaught-conjecture-palomar",
@@ -48822,6 +48822,126 @@
       "sha256": "3e355da511c9326cb5dec32b56b6fb6832c8bf5c2cd40bd464ba72c8c96b5098",
       "status": "updated",
       "updated_at_utc": "2026-12-26T12:35:05Z"
+    },
+    "troyjlee/graph-iso-lean": {
+      "full_name": "troyjlee/graph-iso-lean",
+      "head_sha": "70d55e26b7fbf8a8725b5faf65c3372a2aa5c26a",
+      "bundle": "bundles/troyjlee__graph-iso-lean.tar.gz",
+      "bundle_bytes": 2168109,
+      "lean_files": 430,
+      "sha256": "0cc22e7f6cd9c66f38dca56ac9316988c4efdd1c49765efdad4587e60b7fd788",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:05Z"
+    },
+    "david44hello/paper_smale-mean-value-constant-equals-4": {
+      "full_name": "david44hello/paper_smale-mean-value-constant-equals-4",
+      "head_sha": "459e2bb055e97d4238efd0c6535b0d37febee941",
+      "bundle": "bundles/david44hello__paper_smale-mean-value-constant-equals-4.tar.gz",
+      "bundle_bytes": 101097,
+      "lean_files": 26,
+      "sha256": "1e6f2103ecf1693af181a70de786a70816c90cbab2977dab777a4d301ad66108",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:05Z"
+    },
+    "ispacex/group-dimension": {
+      "full_name": "ispacex/group-dimension",
+      "head_sha": "6c9d07b60712902d3712299f19f66a31f3154e39",
+      "bundle": "bundles/ispacex__group-dimension.tar.gz",
+      "bundle_bytes": 1672782,
+      "lean_files": 580,
+      "sha256": "15f4f268931d7ddf49e5853886bbb8c6f01e6840493ef8388fab9dd35578904d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:05Z"
+    },
+    "PranavaKCode/nivat-lean": {
+      "full_name": "PranavaKCode/nivat-lean",
+      "head_sha": "3cbea761cbc5cb8039ef1a5990f52be3ba2a23bd",
+      "bundle": "bundles/PranavaKCode__nivat-lean.tar.gz",
+      "bundle_bytes": 353081,
+      "lean_files": 341,
+      "sha256": "8972bb4f6311e6786e3e27390535373e3f053752ae1b694a777c6651ba11d8ce",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:05Z"
+    },
+    "scottnarmstrong/elboim-sly": {
+      "full_name": "scottnarmstrong/elboim-sly",
+      "head_sha": "3191c5f9c55c0662ee0bc92b8c79ff27f22f7d46",
+      "bundle": "bundles/scottnarmstrong__elboim-sly.tar.gz",
+      "bundle_bytes": 1949569,
+      "lean_files": 1327,
+      "sha256": "06c99558c3bd9c9abae3eff440412d4c4354931688016533a6d4b669be8c0bc6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:06Z"
+    },
+    "jtraverso/physical-typed-absorption": {
+      "full_name": "jtraverso/physical-typed-absorption",
+      "head_sha": "9d36e80d75d81d9eabbfacd370dc4394b54e3d52",
+      "bundle": "bundles/jtraverso__physical-typed-absorption.tar.gz",
+      "bundle_bytes": 2246692,
+      "lean_files": 1149,
+      "sha256": "aa0bc4215bde7306da6f5c4c44f606c62e3d9a038c05a5dcaade7887211430f3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:06Z"
+    },
+    "yuma-mizuno/markoff-modp-generalized": {
+      "full_name": "yuma-mizuno/markoff-modp-generalized",
+      "head_sha": "01ed89dd540d942ab1df6a25d88e64b6b951cab1",
+      "bundle": "bundles/yuma-mizuno__markoff-modp-generalized.tar.gz",
+      "bundle_bytes": 1367261,
+      "lean_files": 565,
+      "sha256": "8053a78f7a1448112373c6bc666795a1ada35444d87ae268a3266783ba3a37be",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:06Z"
+    },
+    "pmaronow/frsb-palomar": {
+      "full_name": "pmaronow/frsb-palomar",
+      "head_sha": "b3ff38e8bc8c057b8ee2addf0fa2428db32f106b",
+      "bundle": "bundles/pmaronow__frsb-palomar.tar.gz",
+      "bundle_bytes": 2394082,
+      "lean_files": 985,
+      "sha256": "1da558db912af66c26564281e54925dc4d875de6fc69093049d63d65c6dd43be",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:06Z"
+    },
+    "Commutator-IO/grothendieck-project-palomar": {
+      "full_name": "Commutator-IO/grothendieck-project-palomar",
+      "head_sha": "8bc3e368741f79a3fc343d99226bcff55bdd3715",
+      "bundle": "bundles/Commutator-IO__grothendieck-project-palomar.tar.gz",
+      "bundle_bytes": 2115734,
+      "lean_files": 369,
+      "sha256": "55be077f81c5c18dfd707ddfaecdd6dcc2bfc4b1e101c536f440e12f73283fc4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:06Z"
+    },
+    "CoolRmal/falconer-theta-gauge": {
+      "full_name": "CoolRmal/falconer-theta-gauge",
+      "head_sha": "6c24816aedb1063f91defaf42f8577eb452aeb54",
+      "bundle": "bundles/CoolRmal__falconer-theta-gauge.tar.gz",
+      "bundle_bytes": 559523,
+      "lean_files": 530,
+      "sha256": "ad903224bff397d9fdc98ce87a2bafc092638b540f4e5e31dd3f28388fd30842",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:07Z"
+    },
+    "lukasniebel/fast_dynamo_lean": {
+      "full_name": "lukasniebel/fast_dynamo_lean",
+      "head_sha": "3c60f6ba24bb410bfe91083fa4119e53b79763c0",
+      "bundle": "bundles/lukasniebel__fast_dynamo_lean.tar.gz",
+      "bundle_bytes": 1350962,
+      "lean_files": 416,
+      "sha256": "315ad16dc23fafbe8fa17e8c8bfe5ae44e19480e7f83ccb5e6e8ddf5c08af6b2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:07Z"
+    },
+    "igor-kortchemski/invariance-principles-galton-watson-leaves": {
+      "full_name": "igor-kortchemski/invariance-principles-galton-watson-leaves",
+      "head_sha": "0f3642f00d79fe45b87d6dae021868696f9c00f3",
+      "bundle": "bundles/igor-kortchemski__invariance-principles-galton-watson-leaves.tar.gz",
+      "bundle_bytes": 2393695,
+      "lean_files": 1015,
+      "sha256": "9d81fe5d11343b9e40d7e5b19f947130a5ce618fd3fc1fef931297d2ea9ed51b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:07Z"
     }
   }
 }
