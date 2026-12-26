@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T18:35:12Z",
+  "updated_at_utc": "2026-12-26T18:35:19Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -18795,13 +18795,13 @@
     },
     "mathdiscoveries/three-vector-rademacher-complexity-bound": {
       "full_name": "mathdiscoveries/three-vector-rademacher-complexity-bound",
-      "head_sha": "26c5e3d0bf143fe0b679a85967fa5a26e8e4bb75",
+      "head_sha": "8cc0d0dfd749c3f1a0757b953122ba279daea8cc",
       "bundle": "bundles/mathdiscoveries__three-vector-rademacher-complexity-bound.tar.gz",
-      "bundle_bytes": 25745,
+      "bundle_bytes": 25737,
       "lean_files": 7,
-      "sha256": "d0320bbab55db8a1dded791650c7820e9f731d292fcfb82cbb9054a1b6b21871",
+      "sha256": "595a774cdd7ea7d1b0fd9f8507c49740c7899d35bf9379968e935bb12b21dc34",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T12:33:48Z"
+      "updated_at_utc": "2026-12-26T18:34:36Z"
     },
     "math-optimization-problems/c49a-sunflower-capacity": {
       "full_name": "math-optimization-problems/c49a-sunflower-capacity",
@@ -23515,13 +23515,13 @@
     },
     "math-optimization-problems/c3b-kakeya-sum-difference": {
       "full_name": "math-optimization-problems/c3b-kakeya-sum-difference",
-      "head_sha": "f085c8f90ddfc68273feee05b121a921342d963b",
+      "head_sha": "06b18e54f3e1719d9027c1fd28bf83ec963200e4",
       "bundle": "bundles/math-optimization-problems__c3b-kakeya-sum-difference.tar.gz",
-      "bundle_bytes": 56085,
-      "lean_files": 8,
-      "sha256": "ae1528c9d72b2b0fd2185cfdebfa7b3fd1bb5ae3c34c6b0cdc8f91f6edc636a7",
+      "bundle_bytes": 100231,
+      "lean_files": 17,
+      "sha256": "bd458166f9da6a0bbfd998217e11b1a402a3a55e51186c735cdeb1df712455fc",
       "status": "updated",
-      "updated_at_utc": "2026-12-20T06:38:15Z"
+      "updated_at_utc": "2026-12-26T18:34:36Z"
     },
     "cpsbvbng26-dotcom/golden-window-palomar": {
       "full_name": "cpsbvbng26-dotcom/golden-window-palomar",
@@ -32785,13 +32785,13 @@
     },
     "mathdiscoveries/finite-rank-complex-hardy-quotient": {
       "full_name": "mathdiscoveries/finite-rank-complex-hardy-quotient",
-      "head_sha": "a133c9fa086b5d89859e99311e223c6fdafe41af",
+      "head_sha": "46512ab3e250195b1c9b208edce694acf9cde585",
       "bundle": "bundles/mathdiscoveries__finite-rank-complex-hardy-quotient.tar.gz",
-      "bundle_bytes": 78542,
+      "bundle_bytes": 78538,
       "lean_files": 12,
-      "sha256": "126c429d77e229e4f6f0ec07aaa99e9e0654a9a50c94aee34da18dd811a63b56",
+      "sha256": "487d81222ecc1907f1c7d11dcef2101f976d911a8f72dc37c8b9e05c74100b07",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T18:34:33Z"
+      "updated_at_utc": "2026-12-26T18:34:36Z"
     },
     "fireflyprotector/graham-pebbling-lean": {
       "full_name": "fireflyprotector/graham-pebbling-lean",
@@ -39255,13 +39255,13 @@
     },
     "mathdiscoveries/unimodular-traffic-budgets-for-exact-repair": {
       "full_name": "mathdiscoveries/unimodular-traffic-budgets-for-exact-repair",
-      "head_sha": "88dfec2e66d4941b821b479c33ecbec921f23c15",
+      "head_sha": "07d66de2febb86d5c7f27f62e01c2f40762d4fba",
       "bundle": "bundles/mathdiscoveries__unimodular-traffic-budgets-for-exact-repair.tar.gz",
-      "bundle_bytes": 52202,
+      "bundle_bytes": 52199,
       "lean_files": 14,
-      "sha256": "821654928e95ef372cc41c1bbaf0db369f76285a5646ea0ff26954406a1e1903",
+      "sha256": "23fdceb661a092f7ed9ffdd83b9d7d5a12e0739d51d9a5dfd1a8cf25b4704d28",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:34:46Z"
+      "updated_at_utc": "2026-12-26T18:34:36Z"
     },
     "oluceps/restricted-triple-sumset-spectrum-over-z": {
       "full_name": "oluceps/restricted-triple-sumset-spectrum-over-z",
@@ -43055,13 +43055,13 @@
     },
     "mathdiscoveries/sharp-shrinkage-threshold-against-re-entry": {
       "full_name": "mathdiscoveries/sharp-shrinkage-threshold-against-re-entry",
-      "head_sha": "ce3c9658d801ada5ba4e668d41e43f76caacc074",
+      "head_sha": "a5b0d76f5b291cdf3e3bdb683a61cecc531a94ea",
       "bundle": "bundles/mathdiscoveries__sharp-shrinkage-threshold-against-re-entry.tar.gz",
-      "bundle_bytes": 60798,
+      "bundle_bytes": 60806,
       "lean_files": 19,
-      "sha256": "e1f3ca730382a7ccf5a9a05a56153b75d0f09c69f1ce59d0a366066beceb06cc",
+      "sha256": "0ab4c3701c846b7630679b1fc9b72e898413d1bbcc7602ec51a8dba8c54c4b4f",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T00:44:27Z"
+      "updated_at_utc": "2026-12-26T18:34:37Z"
     },
     "vltanh/lean4-stable-manifold": {
       "full_name": "vltanh/lean4-stable-manifold",
@@ -50952,6 +50952,106 @@
       "sha256": "805c79fd952dc97a76d203a4636bd8e908ab1509b893fe6dccb3d9e6eb61e879",
       "status": "updated",
       "updated_at_utc": "2026-12-26T18:34:36Z"
+    },
+    "Arthur742Ramos/dinitz-garg-goemans-counterexample-lean": {
+      "full_name": "Arthur742Ramos/dinitz-garg-goemans-counterexample-lean",
+      "head_sha": "cc7284cf415fc2a773f00d400319ef39663c277a",
+      "bundle": "bundles/Arthur742Ramos__dinitz-garg-goemans-counterexample-lean.tar.gz",
+      "bundle_bytes": 11929,
+      "lean_files": 5,
+      "sha256": "a38a87995121965680cbdab47444de60d91e6cc4a06621f6590755efe6df0f68",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:36Z"
+    },
+    "stalex444/radial-harmonic-classification": {
+      "full_name": "stalex444/radial-harmonic-classification",
+      "head_sha": "74e9b3ea7f204fba2e84e546c80457bcca5c6268",
+      "bundle": "bundles/stalex444__radial-harmonic-classification.tar.gz",
+      "bundle_bytes": 35489,
+      "lean_files": 3,
+      "sha256": "f29d267014ed960984aed5a9b8bd037ea7600ea11005c160f097c1bb28940c0b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:36Z"
+    },
+    "Dishah3241/FKSEdgeThreshold": {
+      "full_name": "Dishah3241/FKSEdgeThreshold",
+      "head_sha": "35306e2d182006db607ade0ca9161663a8ca3ebb",
+      "bundle": "bundles/Dishah3241__FKSEdgeThreshold.tar.gz",
+      "bundle_bytes": 34371,
+      "lean_files": 19,
+      "sha256": "00898a58c39f973f343dc2229eb997103afdd198ea5392723757f5370f7af076",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:36Z"
+    },
+    "BochaoKong/classical-complex-wpt": {
+      "full_name": "BochaoKong/classical-complex-wpt",
+      "head_sha": "b4a7273fe5c9752753c52e10494097569089642d",
+      "bundle": "bundles/BochaoKong__classical-complex-wpt.tar.gz",
+      "bundle_bytes": 46562,
+      "lean_files": 23,
+      "sha256": "b464aa6bbae412bb4a8d715ff0282744fe8319a608927ca8f2d9fa3a5509785d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:36Z"
+    },
+    "stalex444/golden-family-trace-forms": {
+      "full_name": "stalex444/golden-family-trace-forms",
+      "head_sha": "9528df064df58318213b541048e05ff4c0d9cb67",
+      "bundle": "bundles/stalex444__golden-family-trace-forms.tar.gz",
+      "bundle_bytes": 41946,
+      "lean_files": 9,
+      "sha256": "8fcd83a10b11d92a352190a18767f6d3869d28cef68baacd5477406f33c3074b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:36Z"
+    },
+    "Arthur742Ramos/GrushkoNeumannTheorem": {
+      "full_name": "Arthur742Ramos/GrushkoNeumannTheorem",
+      "head_sha": "ef1f70db49792bb9bdb0c40eeec48168fca53393",
+      "bundle": "bundles/Arthur742Ramos__GrushkoNeumannTheorem.tar.gz",
+      "bundle_bytes": 92387,
+      "lean_files": 26,
+      "sha256": "783bcd7c1cdfd31e63e07e1edbc8cba824125129241eac2eacf6bdc1f3ca2bee",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:37Z"
+    },
+    "Dishah3241/FKSProblem2": {
+      "full_name": "Dishah3241/FKSProblem2",
+      "head_sha": "119781a57f9d942cb25cd893d25a158a52a6b1ca",
+      "bundle": "bundles/Dishah3241__FKSProblem2.tar.gz",
+      "bundle_bytes": 38782,
+      "lean_files": 20,
+      "sha256": "741278df5dc08398f2d7812dae491d047e830d23c28d7c96d0f6eaefef568da4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:37Z"
+    },
+    "Arthur742Ramos/nash-equilibrium-lean": {
+      "full_name": "Arthur742Ramos/nash-equilibrium-lean",
+      "head_sha": "6dd83f3b004c0318e52f4c3cb272d909efca321d",
+      "bundle": "bundles/Arthur742Ramos__nash-equilibrium-lean.tar.gz",
+      "bundle_bytes": 64577,
+      "lean_files": 13,
+      "sha256": "e954e378dc1f1e4e1a1d95d839c68df9c4baf1760850f3fc4b6bdced79cdb633",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:37Z"
+    },
+    "mrdouglasny/OSforGFF-comparator": {
+      "full_name": "mrdouglasny/OSforGFF-comparator",
+      "head_sha": "95a83fe14053983722403b3e22b50a5ea4dd7f3c",
+      "bundle": "bundles/mrdouglasny__OSforGFF-comparator.tar.gz",
+      "bundle_bytes": 26287,
+      "lean_files": 2,
+      "sha256": "304248c6b61bdb6e777a6697062cd294527469c8f19b4f018a77f69a18e9088c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:37Z"
+    },
+    "yuhangshi888/sun-cotangent-permanent-counterexample-lean": {
+      "full_name": "yuhangshi888/sun-cotangent-permanent-counterexample-lean",
+      "head_sha": "8db902a56070f0d90866bf8a44d485a20cb817af",
+      "bundle": "bundles/yuhangshi888__sun-cotangent-permanent-counterexample-lean.tar.gz",
+      "bundle_bytes": 94645,
+      "lean_files": 33,
+      "sha256": "814142295f6dcec68862383990323ab3381a23ee156b41c885a5ea736b8867bb",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:37Z"
     }
   }
 }
