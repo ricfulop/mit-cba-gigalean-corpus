@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T12:37:25Z",
+  "updated_at_utc": "2026-12-26T12:37:29Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -1557,13 +1557,13 @@
     },
     "midspiral/LemmaScript": {
       "full_name": "midspiral/LemmaScript",
-      "head_sha": "75f305e64d0412daa5e780dafcb2613e4b9e0db3",
+      "head_sha": "767a7c8410d121c1f70c3f459c4a69c4968ef158",
       "bundle": "bundles/midspiral__LemmaScript.tar.gz",
-      "bundle_bytes": 48911,
+      "bundle_bytes": 48913,
       "lean_files": 162,
-      "sha256": "c5ad605f2ea8f88be630cf7ecaa751b5c050cef8e1c3ef5f30cb7cdb01e5f776",
+      "sha256": "4d3e148c0432848c0f5c51998c01e986a42e6c86915f2dba87ea978ec36d667f",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:52Z"
+      "updated_at_utc": "2026-12-26T12:35:13Z"
     },
     "AndrasKovacs/smalltt": {
       "full_name": "AndrasKovacs/smalltt",
@@ -3527,13 +3527,13 @@
     },
     "leanprover/lean-kernel-arena": {
       "full_name": "leanprover/lean-kernel-arena",
-      "head_sha": "8436e83de1c832dfc94094f89052cace8ca47250",
+      "head_sha": "d39766b27adcae3380009247bfdb85255e876d3b",
       "bundle": "bundles/leanprover__lean-kernel-arena.tar.gz",
-      "bundle_bytes": 117141,
+      "bundle_bytes": 117144,
       "lean_files": 137,
-      "sha256": "5d0908afd20c9e49bddf1220f0dbe20906e98ca60fca74f86c13bd8fafaff750",
+      "sha256": "66e613063da0b4f645351330b04ea93ca8a2b18e68d77d6c6e441cafae80a103",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:35:26Z"
+      "updated_at_utc": "2026-12-26T12:35:13Z"
     },
     "ilyasergey/langlib": {
       "full_name": "ilyasergey/langlib",
@@ -29445,13 +29445,13 @@
     },
     "linh-math-proofs/polynomial-progression-complexity-equality-length-five": {
       "full_name": "linh-math-proofs/polynomial-progression-complexity-equality-length-five",
-      "head_sha": "23089a4da95b9ef480416b2893680b08ba463cb9",
+      "head_sha": "fec10293ff3060abde37001b682be079ef4ed178",
       "bundle": "bundles/linh-math-proofs__polynomial-progression-complexity-equality-length-five.tar.gz",
-      "bundle_bytes": 103727,
+      "bundle_bytes": 103880,
       "lean_files": 18,
-      "sha256": "45065a82347b83948587aa89df1b38e050c4df18a4b72353255583aa07b44282",
+      "sha256": "eefcca631fe6216fc0aeaf6b442958f9e3f738b9eb302eb3685d30fcb866d6ec",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:20Z"
+      "updated_at_utc": "2026-12-26T12:35:11Z"
     },
     "artnoage/brownian-transport": {
       "full_name": "artnoage/brownian-transport",
@@ -33965,13 +33965,13 @@
     },
     "david44hello/paper_3d-ising-stable-particles-scattering": {
       "full_name": "david44hello/paper_3d-ising-stable-particles-scattering",
-      "head_sha": "8f13f8ffe98b8d047202bbb9f755fccdb90bbcec",
+      "head_sha": "7f2fd7ef4c26c6d7833e18f942f0244d2fb313bd",
       "bundle": "bundles/david44hello__paper_3d-ising-stable-particles-scattering.tar.gz",
-      "bundle_bytes": 1842889,
+      "bundle_bytes": 1843038,
       "lean_files": 114,
-      "sha256": "5840e0af2615f54ac9ae907834a0c0f8d8dd5a1e422874b3b8cb9dbf3bb83f32",
+      "sha256": "97c5a73df51599d71ab474232dc9ae38f59865d0efed7f6ab1ba4847a5587236",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T18:34:51Z"
+      "updated_at_utc": "2026-12-26T12:35:12Z"
     },
     "YijunYuan/HarderNarasimhan": {
       "full_name": "YijunYuan/HarderNarasimhan",
@@ -38045,13 +38045,13 @@
     },
     "david44hello/paper_unique_ground_state_1d_spectral_gap": {
       "full_name": "david44hello/paper_unique_ground_state_1d_spectral_gap",
-      "head_sha": "bab99877fd2f9dd5e7d93203fdd5964cc830b095",
+      "head_sha": "91542ee4a86905874881dd80fdc47faf2cf7aed9",
       "bundle": "bundles/david44hello__paper_unique_ground_state_1d_spectral_gap.tar.gz",
-      "bundle_bytes": 797530,
+      "bundle_bytes": 797675,
       "lean_files": 105,
-      "sha256": "4b99728446d55c05db7ddd03015a7cdfa67603b2d0402d3c56a827b63eff5b33",
+      "sha256": "ebd667816cc1750426f8dcf3c7d7352146582e742bb1e9c1d87c3f7178da7dd1",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:51Z"
+      "updated_at_utc": "2026-12-26T12:35:14Z"
     },
     "lennrt/palomar-formalizations": {
       "full_name": "lennrt/palomar-formalizations",
@@ -49062,6 +49062,106 @@
       "sha256": "7326e74a844d7267a7c75507eeffbf349f34880e9620bac5cb664e514e4e0d7a",
       "status": "updated",
       "updated_at_utc": "2026-12-26T12:35:10Z"
+    },
+    "jfairfaxball-348/Inverse-Zero-Sum-Research": {
+      "full_name": "jfairfaxball-348/Inverse-Zero-Sum-Research",
+      "head_sha": "5cc888f4aae6adba77ae951ce80cca163a180691",
+      "bundle": "bundles/jfairfaxball-348__Inverse-Zero-Sum-Research.tar.gz",
+      "bundle_bytes": 39636,
+      "lean_files": 4,
+      "sha256": "03cf7029c354baa16ebe0a976538de892232d64aad967eac5618796765db6883",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:11Z"
+    },
+    "pmaronow/arbitrary-rsb-palomar": {
+      "full_name": "pmaronow/arbitrary-rsb-palomar",
+      "head_sha": "5162e2d15b440ce46fd322f20eb429468d601948",
+      "bundle": "bundles/pmaronow__arbitrary-rsb-palomar.tar.gz",
+      "bundle_bytes": 3461592,
+      "lean_files": 1931,
+      "sha256": "dd8b235c510439272c41b62b8a0541464f22d5d7e3416d0bb5e4814dc4f499bd",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:11Z"
+    },
+    "nihargargava/systole_bound": {
+      "full_name": "nihargargava/systole_bound",
+      "head_sha": "ddf43a10f992aee1b19f963d229cd8f55dd30645",
+      "bundle": "bundles/nihargargava__systole_bound.tar.gz",
+      "bundle_bytes": 3570329,
+      "lean_files": 1088,
+      "sha256": "c85b234382096bbbcfbc21e2f5e486853f059a59fd1058af0386315430a70286",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:12Z"
+    },
+    "sascha2718/lean-diagonal-antidiagonal": {
+      "full_name": "sascha2718/lean-diagonal-antidiagonal",
+      "head_sha": "c4133ce88b2f235b6ffcb6ef5283894f068eb4f0",
+      "bundle": "bundles/sascha2718__lean-diagonal-antidiagonal.tar.gz",
+      "bundle_bytes": 1805650,
+      "lean_files": 865,
+      "sha256": "818ed4eec0773e740ac5a9c97bae8909a52420b4204194556c1ca3b0c3a44416",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:12Z"
+    },
+    "scottnarmstrong/Frohlich-Spencer": {
+      "full_name": "scottnarmstrong/Frohlich-Spencer",
+      "head_sha": "e01623b7347c272eac9480f04743f38b8d0df223",
+      "bundle": "bundles/scottnarmstrong__Frohlich-Spencer.tar.gz",
+      "bundle_bytes": 3448046,
+      "lean_files": 1668,
+      "sha256": "7bbf810b74ded536bb47e9ba9ecf1a11f17298fb137b89fcdfb14c0debafd7a8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:12Z"
+    },
+    "amelieloher/hypoelliptic-aleksandrov": {
+      "full_name": "amelieloher/hypoelliptic-aleksandrov",
+      "head_sha": "d7e0125892d7bbd013c86c9c5d6a04e39e0168a6",
+      "bundle": "bundles/amelieloher__hypoelliptic-aleksandrov.tar.gz",
+      "bundle_bytes": 3229987,
+      "lean_files": 2542,
+      "sha256": "19cd9ab41bfaf843fdcf6a9adb64fc288188b19e25d497045e15e9d0b6482bf1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:13Z"
+    },
+    "GregoryMorse/smcTuring": {
+      "full_name": "GregoryMorse/smcTuring",
+      "head_sha": "a514ef4dbfdd85c0c91242722887177100c84a7f",
+      "bundle": "bundles/GregoryMorse__smcTuring.tar.gz",
+      "bundle_bytes": 1400461,
+      "lean_files": 1180,
+      "sha256": "97f5140752cbb0bb79e85ca00273b43259b9f7ab032f5a43aad5c27fb4bf9e4e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:13Z"
+    },
+    "scottnarmstrong/Critical2DKPZ": {
+      "full_name": "scottnarmstrong/Critical2DKPZ",
+      "head_sha": "f1c98dacb2a83737096bd976019dfa2c5986ee5a",
+      "bundle": "bundles/scottnarmstrong__Critical2DKPZ.tar.gz",
+      "bundle_bytes": 4112574,
+      "lean_files": 2310,
+      "sha256": "3d08d89d4e4b9224d3682a79ae20d02900d158869fa68aa388005cb535db6d88",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:14Z"
+    },
+    "scottnarmstrong/DOZZ": {
+      "full_name": "scottnarmstrong/DOZZ",
+      "head_sha": "5d770d1a6d69fac6dbb63060e8a89861bf3ee330",
+      "bundle": "bundles/scottnarmstrong__DOZZ.tar.gz",
+      "bundle_bytes": 3291585,
+      "lean_files": 2225,
+      "sha256": "b0d669a3f6d7c38efab6cad42213902ca0336e90a71b7e8300cf346b204d02f7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:14Z"
+    },
+    "todd866/dimensional-unification": {
+      "full_name": "todd866/dimensional-unification",
+      "head_sha": "1fef1424a502c1cf667b154dde56a313e6859d15",
+      "bundle": "bundles/todd866__dimensional-unification.tar.gz",
+      "bundle_bytes": 19268,
+      "lean_files": 4,
+      "sha256": "2776e614e3d355041ab06f83046a1687ace0258d47e949c3d22b944f198ff78b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:14Z"
     }
   }
 }
