@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T00:45:43Z",
+  "updated_at_utc": "2026-12-26T00:45:46Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -10425,13 +10425,13 @@
     },
     "mbrcic/ai-safety-formalization-atlas": {
       "full_name": "mbrcic/ai-safety-formalization-atlas",
-      "head_sha": "6fad4ac7dbe8a875c11d819658030e44e322e23a",
+      "head_sha": "143fda519081a618a0edba50b51b8e31b65a4f86",
       "bundle": "bundles/mbrcic__ai-safety-formalization-atlas.tar.gz",
-      "bundle_bytes": 3588863,
+      "bundle_bytes": 3588942,
       "lean_files": 898,
-      "sha256": "23e8735430993b4610c951b1cdfc1483c0ca2cda1b41399f2cb9ad06d0db958e",
+      "sha256": "4abb426d73483590aa143d5db576c92518a0f4ea5b81f28bd3c5032ea3aeacd5",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:35:38Z"
+      "updated_at_utc": "2026-12-26T00:44:44Z"
     },
     "Mnehmos/llm-driven-proof-search": {
       "full_name": "Mnehmos/llm-driven-proof-search",
@@ -10685,13 +10685,13 @@
     },
     "LeanMachineLearning/LMLExplore": {
       "full_name": "LeanMachineLearning/LMLExplore",
-      "head_sha": "eaa23fe5abbcd13b205b4733993fa23cc33c314e",
+      "head_sha": "f75f684fa84cb5fcf896d9dbd206bf85c3b4700d",
       "bundle": "bundles/LeanMachineLearning__LMLExplore.tar.gz",
-      "bundle_bytes": 4764465,
-      "lean_files": 1215,
-      "sha256": "2b90b251c391a29f184d90f220036e8662fd3c2f9187cf391ac1b46d11625d98",
+      "bundle_bytes": 4852470,
+      "lean_files": 1228,
+      "sha256": "6d8ea026beb8639ac0b04cc5260aa18e5c1506d63c897b5d4b352b2d5d6e7a91",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:35:42Z"
+      "updated_at_utc": "2026-12-26T00:44:48Z"
     },
     "Robertboy18/TorchLean-Verified-Examples": {
       "full_name": "Robertboy18/TorchLean-Verified-Examples",
@@ -21685,13 +21685,13 @@
     },
     "twinheterodox/lambert-series-and-recurrences": {
       "full_name": "twinheterodox/lambert-series-and-recurrences",
-      "head_sha": "c15167b52d8b1b62773d47c3672494a14798ee7e",
+      "head_sha": "0c14fb990e888a99e66c6de2493f3aca5e810d45",
       "bundle": "bundles/twinheterodox__lambert-series-and-recurrences.tar.gz",
-      "bundle_bytes": 1972874,
+      "bundle_bytes": 1972927,
       "lean_files": 1797,
-      "sha256": "3d61f8c17907f44e07a88f4d89314f923edc55fbf542a15c218afe3e7ba4efae",
+      "sha256": "a4f5138ac17a4f5711a09357a8765f11aa128d555d71c0c831fc70f2c87d6583",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:35:41Z"
+      "updated_at_utc": "2026-12-26T00:44:46Z"
     },
     "anoma/geb": {
       "full_name": "anoma/geb",
@@ -38395,13 +38395,13 @@
     },
     "Justus42/sirs-global-stability": {
       "full_name": "Justus42/sirs-global-stability",
-      "head_sha": "65b7e2090f43b88a5406ded2c11707b8f9f374ee",
+      "head_sha": "f1c76bb145c3411a47e898132e3c24c77960b1cb",
       "bundle": "bundles/Justus42__sirs-global-stability.tar.gz",
-      "bundle_bytes": 1928312,
-      "lean_files": 376,
-      "sha256": "ac8ad9ec993bf1ac3be0e48fb14b57d3e63a828305b2f0ad92bf8da147de2f96",
+      "bundle_bytes": 2039338,
+      "lean_files": 383,
+      "sha256": "15a587593b707dc5f54bf37b9412aff78436fac804c99607d5fd55eb88052b96",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:35:37Z"
+      "updated_at_utc": "2026-12-26T00:44:45Z"
     },
     "jtraverso/cdr-palomar-kernel": {
       "full_name": "jtraverso/cdr-palomar-kernel",
@@ -38485,13 +38485,13 @@
     },
     "Sinity/tilings": {
       "full_name": "Sinity/tilings",
-      "head_sha": "6dff6392ad8125087418fd3eff74e7ce732d63e6",
+      "head_sha": "71e79401408b01af95056da318a104cb1392c579",
       "bundle": "bundles/Sinity__tilings.tar.gz",
-      "bundle_bytes": 612957,
-      "lean_files": 182,
-      "sha256": "e90043eed1ec98f93c30626a6a75ea7d4c9feb8c807207e54222ab08dec2bf89",
+      "bundle_bytes": 613684,
+      "lean_files": 184,
+      "sha256": "3c7d555bd0514e28210f064b5b506ccf56a676ed910144196bf70afb3e3567d7",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:42:15Z"
+      "updated_at_utc": "2026-12-26T00:44:46Z"
     },
     "catskillsresearch/goubault-larrecq-2-1": {
       "full_name": "catskillsresearch/goubault-larrecq-2-1",
@@ -41765,13 +41765,13 @@
     },
     "lfglabs-dev/lean-native": {
       "full_name": "lfglabs-dev/lean-native",
-      "head_sha": "d123405212b8afde96980dd10e7a5f62164868bc",
+      "head_sha": "403187364882dece8f04b48c63cd0c307f8de7ba",
       "bundle": "bundles/lfglabs-dev__lean-native.tar.gz",
-      "bundle_bytes": 2635954,
-      "lean_files": 818,
-      "sha256": "04c8bc1e5c4c7ef729c7aee483bc53caf3c547b457fcafc5409997b957ef607d",
+      "bundle_bytes": 2933513,
+      "lean_files": 858,
+      "sha256": "2d32e49fa6cd43c03ad5d71ed0f7627977f12b6579b263804ea6d60b1619031a",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:35:43Z"
+      "updated_at_utc": "2026-12-26T00:44:48Z"
     },
     "lfglabs-dev/ethereum-verification-benchmark": {
       "full_name": "lfglabs-dev/ethereum-verification-benchmark",
@@ -44612,6 +44612,96 @@
       "sha256": "73bc08fbaca3db97668327337e032466245e4632f6c378c71b2dd0d56a6e18a9",
       "status": "updated",
       "updated_at_utc": "2026-12-26T00:44:42Z"
+    },
+    "zzyzek/ExpectedLinearTimeRNG3D-Paper": {
+      "full_name": "zzyzek/ExpectedLinearTimeRNG3D-Paper",
+      "head_sha": "27327ee65966414753a88383473346f77cde8534",
+      "bundle": "bundles/zzyzek__ExpectedLinearTimeRNG3D-Paper.tar.gz",
+      "bundle_bytes": 30408,
+      "lean_files": 16,
+      "sha256": "2c86ca0f0c94804e3400fd23fba24fb0fff13a882581ed7cbd0fa67e172b6c2d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:43Z"
+    },
+    "MColbrook/NLA-formal-verification-20-problems": {
+      "full_name": "MColbrook/NLA-formal-verification-20-problems",
+      "head_sha": "d46c1b54e85af6790d3ac0df59a9bbe8d2faaf4d",
+      "bundle": "bundles/MColbrook__NLA-formal-verification-20-problems.tar.gz",
+      "bundle_bytes": 4195965,
+      "lean_files": 4498,
+      "sha256": "48e974a61e6905038deea3bd4ef1e1496e3557135eba38fc55a2616877deeff9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:43Z"
+    },
+    "KaarelKurik/mandelbrot-mlc": {
+      "full_name": "KaarelKurik/mandelbrot-mlc",
+      "head_sha": "1927e00ddc59c199d6968d699b3ab8f20c5e8296",
+      "bundle": "bundles/KaarelKurik__mandelbrot-mlc.tar.gz",
+      "bundle_bytes": 8270751,
+      "lean_files": 1212,
+      "sha256": "8e7de395ca2f1dac0868d680b9017dea134a34867aca7d8d350fbe03d55207d6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:44Z"
+    },
+    "JYin80/Lean-Band3d_arXiv-2507.20274": {
+      "full_name": "JYin80/Lean-Band3d_arXiv-2507.20274",
+      "head_sha": "60b62dcff7db02e7f3fa4f19479de736c1c2cccf",
+      "bundle": "bundles/JYin80__Lean-Band3d_arXiv-2507.20274.tar.gz",
+      "bundle_bytes": 6555280,
+      "lean_files": 658,
+      "sha256": "714109e9cbdf026a9abf332edb6c40c13298862d318772d7b8519212ad73dc34",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:45Z"
+    },
+    "JYin80/Lean-Band8d_arXiv-2104.12048": {
+      "full_name": "JYin80/Lean-Band8d_arXiv-2104.12048",
+      "head_sha": "ef6925da94375be7dea700833b390c36feb9ae5c",
+      "bundle": "bundles/JYin80__Lean-Band8d_arXiv-2104.12048.tar.gz",
+      "bundle_bytes": 3098975,
+      "lean_files": 218,
+      "sha256": "ded80ff539bd5aac6e14330769523e3f51314724acbedddd9b6a7250de3bfe14",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:45Z"
+    },
+    "Heman10x-NGU/solved-conjectures-H": {
+      "full_name": "Heman10x-NGU/solved-conjectures-H",
+      "head_sha": "359f52bd3dd57079a58b304327bd84b1e4aa8812",
+      "bundle": "bundles/Heman10x-NGU__solved-conjectures-H.tar.gz",
+      "bundle_bytes": 504780,
+      "lean_files": 73,
+      "sha256": "05d100abaca70e1a83802261735d9ab731607fef4f5ef554b84e775c8b5070a2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:45Z"
+    },
+    "catskillsresearch/lyasoff2016": {
+      "full_name": "catskillsresearch/lyasoff2016",
+      "head_sha": "2038571902565fd17caff9074fa8c5a8ffd5b84e",
+      "bundle": "bundles/catskillsresearch__lyasoff2016.tar.gz",
+      "bundle_bytes": 612065,
+      "lean_files": 189,
+      "sha256": "f4bd9bb2fc705fea81478f05a2e196a3d7e3394101c290affc7020e111f8cd27",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:45Z"
+    },
+    "L-iet/HadamardPhaseGeometry": {
+      "full_name": "L-iet/HadamardPhaseGeometry",
+      "head_sha": "4e9f7ebd7c0fcbea4d939f19091cbb3875acc76c",
+      "bundle": "bundles/L-iet__HadamardPhaseGeometry.tar.gz",
+      "bundle_bytes": 108547,
+      "lean_files": 47,
+      "sha256": "2c6fa7b386c4573047ae75088cf1e3aff28c81379ba32e958b0e92d5ea2c04cd",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:46Z"
+    },
+    "L-iet/HadamardTensorStability": {
+      "full_name": "L-iet/HadamardTensorStability",
+      "head_sha": "847ccb97f60d099ae05215df7ff8c003f482783a",
+      "bundle": "bundles/L-iet__HadamardTensorStability.tar.gz",
+      "bundle_bytes": 259956,
+      "lean_files": 196,
+      "sha256": "156f2c6856d623c85e7c24acfeaa20009ac40c8017c629a5f77410314340fafa",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:46Z"
     }
   }
 }
