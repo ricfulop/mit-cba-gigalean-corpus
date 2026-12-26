@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T12:34:53Z",
+  "updated_at_utc": "2026-12-26T12:35:02Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -27305,13 +27305,13 @@
     },
     "mathdiscoveries/arxiv-1701-04472-fixed-points-morphisms": {
       "full_name": "mathdiscoveries/arxiv-1701-04472-fixed-points-morphisms",
-      "head_sha": "6110d768d59a9321bef0b03f024b6cb97d247e90",
+      "head_sha": "5fd0cb46229797550920f7525c238cc5d787823b",
       "bundle": "bundles/mathdiscoveries__arxiv-1701-04472-fixed-points-morphisms.tar.gz",
-      "bundle_bytes": 27517,
+      "bundle_bytes": 27520,
       "lean_files": 7,
-      "sha256": "982a8caa4133bf8870f329d5f2e4660a746129b63ff28eea76921a0c0797fb98",
+      "sha256": "e576ceeb758930be6072f6b0e8724d01b6a40c066ab73245f7ed4d869847cc58",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:07Z"
+      "updated_at_utc": "2026-12-26T12:34:20Z"
     },
     "haoruilee/jsp-000728-lean": {
       "full_name": "haoruilee/jsp-000728-lean",
@@ -45672,6 +45672,146 @@
       "sha256": "855747f1e27d2a2d5ce105fdadfff203632774ec02d42cb8dac8df9f65e715bb",
       "status": "updated",
       "updated_at_utc": "2026-12-26T12:34:19Z"
+    },
+    "veljjanoski/oeis100475-palomar": {
+      "full_name": "veljjanoski/oeis100475-palomar",
+      "head_sha": "0968200356e449a24a023264821d4ea966091cf0",
+      "bundle": "bundles/veljjanoski__oeis100475-palomar.tar.gz",
+      "bundle_bytes": 32725,
+      "lean_files": 6,
+      "sha256": "eeb63bb869151cbbfac39b76c6587f9af5d0044d15a0e90cd57c09b0a5445c65",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:19Z"
+    },
+    "AItoBit/erdos415-lean": {
+      "full_name": "AItoBit/erdos415-lean",
+      "head_sha": "9a4f222785f486a2ba60cb3fafda5ea3d05d01fd",
+      "bundle": "bundles/AItoBit__erdos415-lean.tar.gz",
+      "bundle_bytes": 30872,
+      "lean_files": 6,
+      "sha256": "ce6a13392e7a1beffa491222c3df0aeec25b8aad6754dd4ebb3956c22b257164",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:19Z"
+    },
+    "jtraverso/turan-stability": {
+      "full_name": "jtraverso/turan-stability",
+      "head_sha": "3eb99033cc931add291781f77b7446dcba8f5f9d",
+      "bundle": "bundles/jtraverso__turan-stability.tar.gz",
+      "bundle_bytes": 28071,
+      "lean_files": 7,
+      "sha256": "3363313ee5baf3458968fc1b896be8e17d16ea57ba5f4fc7a1516d49d70a5052",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:19Z"
+    },
+    "AItoBit/erdos-684-elementary-bounds": {
+      "full_name": "AItoBit/erdos-684-elementary-bounds",
+      "head_sha": "a59cf65171b19dc7785b767d3b88ad8ef754f3eb",
+      "bundle": "bundles/AItoBit__erdos-684-elementary-bounds.tar.gz",
+      "bundle_bytes": 15999,
+      "lean_files": 7,
+      "sha256": "c8cfb88335a13bca1cdd31178627f8f1330dc812a850afa207047dbf04772b10",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:19Z"
+    },
+    "jtraverso/corradi-hajnal": {
+      "full_name": "jtraverso/corradi-hajnal",
+      "head_sha": "2b85adcc37a9a057fb0cb72bc08774027f9ea077",
+      "bundle": "bundles/jtraverso__corradi-hajnal.tar.gz",
+      "bundle_bytes": 34022,
+      "lean_files": 16,
+      "sha256": "7ff86bfe214719c3fe83b8149feea32e94d320fedfe92189a8bd2dc86967cb2c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:20Z"
+    },
+    "ProblemHunter/wowii84-lean": {
+      "full_name": "ProblemHunter/wowii84-lean",
+      "head_sha": "2138266fcbf00450418914aa94c52126879a622f",
+      "bundle": "bundles/ProblemHunter__wowii84-lean.tar.gz",
+      "bundle_bytes": 37130,
+      "lean_files": 5,
+      "sha256": "7a51e1c7c618fe99979fa826a798a9f966b1ab21ca0550c45f3851ad3eef01d0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:20Z"
+    },
+    "Arthur742Ramos/border-auction-feasibility-lean": {
+      "full_name": "Arthur742Ramos/border-auction-feasibility-lean",
+      "head_sha": "690e62ec02d68f1e993fd53e46963d79b7993a2b",
+      "bundle": "bundles/Arthur742Ramos__border-auction-feasibility-lean.tar.gz",
+      "bundle_bytes": 13623,
+      "lean_files": 11,
+      "sha256": "d190086d13a0046bfd13caf37a054962f39bfa037c897762295fa0debfcdf63b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:20Z"
+    },
+    "jtraverso/hajnal-szemeredi": {
+      "full_name": "jtraverso/hajnal-szemeredi",
+      "head_sha": "2a71de73134d10cdfecfe52cec652a386f1aa356",
+      "bundle": "bundles/jtraverso__hajnal-szemeredi.tar.gz",
+      "bundle_bytes": 32758,
+      "lean_files": 11,
+      "sha256": "1cfde78e666af6d45737c7b66d9529c6f102afd5a284cf806f9805da81b70815",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:20Z"
+    },
+    "jtraverso/erdos-girth-chromatic": {
+      "full_name": "jtraverso/erdos-girth-chromatic",
+      "head_sha": "05407c110b29ebb412667c688b2758d23bc744dd",
+      "bundle": "bundles/jtraverso__erdos-girth-chromatic.tar.gz",
+      "bundle_bytes": 36068,
+      "lean_files": 10,
+      "sha256": "b07c69d11c944261f30e8514967905d48a02a17c7b2c0f3d3bcfac810862fd70",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:20Z"
+    },
+    "v3ai/openmath": {
+      "full_name": "v3ai/openmath",
+      "head_sha": "63ae290e80aa2c2634353886913c0dcc375d0379",
+      "bundle": "bundles/v3ai__openmath.tar.gz",
+      "bundle_bytes": 15986,
+      "lean_files": 5,
+      "sha256": "f958a777140c7122ddd285f0afc7dc7596c9c6fcc2c9ea5208498051439b1bd4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:21Z"
+    },
+    "jtraverso/alon-tarsi-choosability": {
+      "full_name": "jtraverso/alon-tarsi-choosability",
+      "head_sha": "4ab98b11f340ea2160b34d0b57ef7102452b98cc",
+      "bundle": "bundles/jtraverso__alon-tarsi-choosability.tar.gz",
+      "bundle_bytes": 39851,
+      "lean_files": 13,
+      "sha256": "aab4ad284eedad997d1ca829a8c7ca09015b6036f7a3b1582fb32c2e06860ab7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:21Z"
+    },
+    "arhancanli/quantavane-cage-8-7": {
+      "full_name": "arhancanli/quantavane-cage-8-7",
+      "head_sha": "a9d1a4f375aaadcade79a9b40bb53abd50fab526",
+      "bundle": "bundles/arhancanli__quantavane-cage-8-7.tar.gz",
+      "bundle_bytes": 30394,
+      "lean_files": 8,
+      "sha256": "c56d18a60447c6e0b7d9496d97f835ad948d0e39396ef3e240f6dd2ed70638e5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:21Z"
+    },
+    "veljjanoski/erdos338-palomar": {
+      "full_name": "veljjanoski/erdos338-palomar",
+      "head_sha": "a699263d0f7cdce0e5b3026bce86eab30973d0f8",
+      "bundle": "bundles/veljjanoski__erdos338-palomar.tar.gz",
+      "bundle_bytes": 34944,
+      "lean_files": 11,
+      "sha256": "f88a8ff84461e38f8b26bdd227534d3bb9b957f9a0f39648630de6c231b4a0b2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:21Z"
+    },
+    "jtraverso/cdr-bicolouring-sts": {
+      "full_name": "jtraverso/cdr-bicolouring-sts",
+      "head_sha": "a768a98a648e94ad38d0d84501867c999927c546",
+      "bundle": "bundles/jtraverso__cdr-bicolouring-sts.tar.gz",
+      "bundle_bytes": 42555,
+      "lean_files": 15,
+      "sha256": "3992d65b94b84b405ddc5884744d1c14438c5449824dbe6556cce9b7fffdc03f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:21Z"
     }
   }
 }
