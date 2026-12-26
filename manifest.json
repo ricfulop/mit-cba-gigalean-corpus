@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T12:35:49Z",
+  "updated_at_utc": "2026-12-26T12:35:54Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -2897,13 +2897,13 @@
     },
     "leanprover-community/add-combi": {
       "full_name": "leanprover-community/add-combi",
-      "head_sha": "1bd1c793ba9db9c557d86912daceda9c02b97215",
+      "head_sha": "ffdde0b21e69775397d23916f1d95c8d7f83bc13",
       "bundle": "bundles/leanprover-community__add-combi.tar.gz",
-      "bundle_bytes": 46298,
+      "bundle_bytes": 46297,
       "lean_files": 25,
-      "sha256": "b8e2e3d9fb96e0a2393560364e9d45f75e6cecc150ce15ce0991569eee41307c",
+      "sha256": "d5d18496681712104363e423f25ad2a4e2e4d4f409903fc09ba3c5f4602cf254",
       "status": "updated",
-      "updated_at_utc": "2026-12-18T18:34:22Z"
+      "updated_at_utc": "2026-12-26T12:34:34Z"
     },
     "mirefek/lean-tactic-programming-guide": {
       "full_name": "mirefek/lean-tactic-programming-guide",
@@ -27425,13 +27425,13 @@
     },
     "mathdiscoveries/arxiv-1612-09045-krishnapur-sarkar-anticoncentration": {
       "full_name": "mathdiscoveries/arxiv-1612-09045-krishnapur-sarkar-anticoncentration",
-      "head_sha": "f08559942003f44732647e8779cb2ec68f977e3b",
+      "head_sha": "007598cd7cacaca25eb8d6b0a14fe47faab764a3",
       "bundle": "bundles/mathdiscoveries__arxiv-1612-09045-krishnapur-sarkar-anticoncentration.tar.gz",
-      "bundle_bytes": 62821,
+      "bundle_bytes": 62725,
       "lean_files": 11,
-      "sha256": "7e7f1d6ef0de63b34543cad9ae18d59c6bf289a6843aa276c5b33cb22e63f090",
+      "sha256": "e3af5f4ce47cbedff29e9d61172c47c1c653ff909db6a83d1e715f67a1b78d91",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T18:34:33Z"
+      "updated_at_utc": "2026-12-26T12:34:34Z"
     },
     "kenatiod/PellPrimeCoverage": {
       "full_name": "kenatiod/PellPrimeCoverage",
@@ -35335,13 +35335,13 @@
     },
     "rolottr/erdos-699-binomial-gcd": {
       "full_name": "rolottr/erdos-699-binomial-gcd",
-      "head_sha": "dd99909def532cd5c599c5eb0aaa944234f863e1",
+      "head_sha": "255cacfac9b689398ca11098fa3a5b2fd1861937",
       "bundle": "bundles/rolottr__erdos-699-binomial-gcd.tar.gz",
-      "bundle_bytes": 58764,
-      "lean_files": 11,
-      "sha256": "ac349564cbca160ef74d431e63904e885596054d81abf1e38347376b94c720c8",
+      "bundle_bytes": 105738,
+      "lean_files": 13,
+      "sha256": "fa05b00d0bedf6c167acd8e71c61210ed1cc0973202e9e422c2201112e887608",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:35:08Z"
+      "updated_at_utc": "2026-12-26T12:34:34Z"
     },
     "rolottr/erdos-1183-sublattice-bounds": {
       "full_name": "rolottr/erdos-1183-sublattice-bounds",
@@ -46922,6 +46922,126 @@
       "sha256": "a35cc4bef140fda713bbc85ffba97294eb0cc68daf4ad0e444229ceb4cbecc21",
       "status": "updated",
       "updated_at_utc": "2026-12-26T12:34:34Z"
+    },
+    "jtraverso/overfull-critical-graphs": {
+      "full_name": "jtraverso/overfull-critical-graphs",
+      "head_sha": "b85da9ac66e0fb8b9873a8bea0c057f78c9d186c",
+      "bundle": "bundles/jtraverso__overfull-critical-graphs.tar.gz",
+      "bundle_bytes": 141186,
+      "lean_files": 61,
+      "sha256": "60f516dd9664835b70ecaa09b4d5f7ef8cf24cf597225654273f682b1fe9cac6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:34Z"
+    },
+    "roos-j/lean-triangular": {
+      "full_name": "roos-j/lean-triangular",
+      "head_sha": "9edcdf82f32466c0275ba6d67f5b37876c23ed0c",
+      "bundle": "bundles/roos-j__lean-triangular.tar.gz",
+      "bundle_bytes": 119236,
+      "lean_files": 5,
+      "sha256": "c4a24b7928730d92b81a25ef298388419a781068ca590ebc79a07b25f2bdbee8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:34Z"
+    },
+    "jtraverso/erdos81-optimal-clique-partitions": {
+      "full_name": "jtraverso/erdos81-optimal-clique-partitions",
+      "head_sha": "719e39baf9d0e356a13f6bfe36b60b4ad5e910d6",
+      "bundle": "bundles/jtraverso__erdos81-optimal-clique-partitions.tar.gz",
+      "bundle_bytes": 158134,
+      "lean_files": 76,
+      "sha256": "784c004bc6972e6f0700aa1cf858ff8142bd1045ec3fabb17e19f5f9a941b631",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:34Z"
+    },
+    "wstrinz/mobius-ramsey": {
+      "full_name": "wstrinz/mobius-ramsey",
+      "head_sha": "e03b716ef2cc1cc542a06486135c01f1c4406e08",
+      "bundle": "bundles/wstrinz__mobius-ramsey.tar.gz",
+      "bundle_bytes": 97802,
+      "lean_files": 42,
+      "sha256": "5015bf3399f68c5542cb9bd662583c52ec6fc30cb3f00107fffb654418977a0d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:34Z"
+    },
+    "JD-Jones-ASES/augmented-descartes-lean": {
+      "full_name": "JD-Jones-ASES/augmented-descartes-lean",
+      "head_sha": "44bdbf1dec3ffab07c97da8544aca6255826ded2",
+      "bundle": "bundles/JD-Jones-ASES__augmented-descartes-lean.tar.gz",
+      "bundle_bytes": 71696,
+      "lean_files": 19,
+      "sha256": "7bbafc785640c7f3312c8d57dc0ce8adc27a28cbdf0e355a90bbb7d7042e003e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:34Z"
+    },
+    "stalex444/minkowski-lorentz-algebra": {
+      "full_name": "stalex444/minkowski-lorentz-algebra",
+      "head_sha": "91aee70f9daddadda2f97f4694b9b4352430ecba",
+      "bundle": "bundles/stalex444__minkowski-lorentz-algebra.tar.gz",
+      "bundle_bytes": 171136,
+      "lean_files": 25,
+      "sha256": "c90382a3babaaeca0d7d3c4704b9441f2bb5f5079dcce0bc0bc62438f0f9946f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:35Z"
+    },
+    "bernalde/ch05-initialized-mixed-psc-return": {
+      "full_name": "bernalde/ch05-initialized-mixed-psc-return",
+      "head_sha": "c77ce6cf002b6b96c84e640c61a5a44f9cdb6c28",
+      "bundle": "bundles/bernalde__ch05-initialized-mixed-psc-return.tar.gz",
+      "bundle_bytes": 148392,
+      "lean_files": 50,
+      "sha256": "257a382844e5f20cc8e43b259b736027692697d7ebfe3db9fa96d01653ee399c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:35Z"
+    },
+    "stalex444/pdt-hermite-signature-compositum": {
+      "full_name": "stalex444/pdt-hermite-signature-compositum",
+      "head_sha": "5aa870e98236ba240561b798265c629df8c2d031",
+      "bundle": "bundles/stalex444__pdt-hermite-signature-compositum.tar.gz",
+      "bundle_bytes": 124525,
+      "lean_files": 14,
+      "sha256": "6f7e2245981ff18df22410c36caf35103273f1e2452db5d6079d9402515d12f9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:35Z"
+    },
+    "Vlado-V/expected-syzygies-froberg": {
+      "full_name": "Vlado-V/expected-syzygies-froberg",
+      "head_sha": "9ec827c013a06e04623314cb1893d3dde52fcbbc",
+      "bundle": "bundles/Vlado-V__expected-syzygies-froberg.tar.gz",
+      "bundle_bytes": 98301,
+      "lean_files": 62,
+      "sha256": "c6cc3af52bcf95164b9a971f3fd9c938490d1076b89ec4b24f1d28d08fcede49",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:35Z"
+    },
+    "JD-Jones-ASES/qubit-cloning-lean": {
+      "full_name": "JD-Jones-ASES/qubit-cloning-lean",
+      "head_sha": "f619a52e67849f80205127e3ba7877f7f7658e50",
+      "bundle": "bundles/JD-Jones-ASES__qubit-cloning-lean.tar.gz",
+      "bundle_bytes": 60448,
+      "lean_files": 20,
+      "sha256": "5835a02f76f6f7dd1d545aff233d765fd68ef4561bee8b758950b2692340b1d1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:35Z"
+    },
+    "jtraverso/grotzsch-ore": {
+      "full_name": "jtraverso/grotzsch-ore",
+      "head_sha": "ff6d5123c06e4c99bb6074e0a72e8be8d595eefa",
+      "bundle": "bundles/jtraverso__grotzsch-ore.tar.gz",
+      "bundle_bytes": 178197,
+      "lean_files": 35,
+      "sha256": "240bb15c6a454c41f69e80b9ab1bb8e7c5bedc934596a9673b9d79437f7cd52b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:35Z"
+    },
+    "Arthur742Ramos/monotone-light-factorization-lean": {
+      "full_name": "Arthur742Ramos/monotone-light-factorization-lean",
+      "head_sha": "759906c53ae14a660ab0e473dcf075d859c5a5a9",
+      "bundle": "bundles/Arthur742Ramos__monotone-light-factorization-lean.tar.gz",
+      "bundle_bytes": 13365,
+      "lean_files": 4,
+      "sha256": "2e6e6c43f0f8eece8039adb82416e7e22d172e554bf5c0f327d540e0d9c8a525",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:35Z"
     }
   }
 }
