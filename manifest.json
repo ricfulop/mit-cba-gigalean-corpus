@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T12:37:00Z",
+  "updated_at_utc": "2026-12-26T12:37:04Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -3317,13 +3317,13 @@
     },
     "Halley-Lab/hee": {
       "full_name": "Halley-Lab/hee",
-      "head_sha": "996b587213981736de825d0d10918fa2aa464099",
+      "head_sha": "3e2e3d4625786c6db9b6983c181e2e7c075315b5",
       "bundle": "bundles/Halley-Lab__hee.tar.gz",
-      "bundle_bytes": 16562,
+      "bundle_bytes": 16563,
       "lean_files": 22,
-      "sha256": "47426fbbd974cc04340c7feb907293ff438300554b87a57e4ffad84968821baa",
+      "sha256": "0cb4c1ea3ea12580ce67b70bd24d2c718c64ca07bcd83510e4d68fa085ace905",
       "status": "updated",
-      "updated_at_utc": "2026-12-21T06:46:58Z"
+      "updated_at_utc": "2026-12-26T12:34:59Z"
     },
     "leanprover/lean-eval-leaderboard": {
       "full_name": "leanprover/lean-eval-leaderboard",
@@ -33675,13 +33675,13 @@
     },
     "jcobosmeta/lean-matveev-theorem": {
       "full_name": "jcobosmeta/lean-matveev-theorem",
-      "head_sha": "f3956c0651400d26540ef6f2cdf6476ffa2ef850",
+      "head_sha": "47f36108d49316f6ce40dfba30c5f4eb4fed4c4b",
       "bundle": "bundles/jcobosmeta__lean-matveev-theorem.tar.gz",
-      "bundle_bytes": 647668,
+      "bundle_bytes": 647776,
       "lean_files": 217,
-      "sha256": "a7de4c8e44fa89df2238526e331ef948dbc60b8ef663e9e327b821cde36132b4",
+      "sha256": "7eee7376e62ecf9946a1af74a21183484a1a9ce9509b381f0e07b703e32b493b",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T18:34:45Z"
+      "updated_at_utc": "2026-12-26T12:34:58Z"
     },
     "h-lu/drr-degenerate-graphic-periods": {
       "full_name": "h-lu/drr-degenerate-graphic-periods",
@@ -37295,13 +37295,13 @@
     },
     "muhuuh/power-sum-ratios-lean": {
       "full_name": "muhuuh/power-sum-ratios-lean",
-      "head_sha": "734fe7f9bac53b3400cfca9cb4ef073989a6bf09",
+      "head_sha": "82cb9ba075a414f6c75ad7a73cc350aec7874770",
       "bundle": "bundles/muhuuh__power-sum-ratios-lean.tar.gz",
-      "bundle_bytes": 136078,
+      "bundle_bytes": 136030,
       "lean_files": 4,
-      "sha256": "76a8319b30ceca133658bd048ce934ce2f4f8cadeb790db56d609b8df3377dcd",
+      "sha256": "6712623a161d127968b30c0c26193eb8a5b44f6a1790a1fe3e9a581269510cd0",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:35:20Z"
+      "updated_at_utc": "2026-12-26T12:34:58Z"
     },
     "Atreides-coder/erdos827-hyperbola": {
       "full_name": "Atreides-coder/erdos827-hyperbola",
@@ -37325,13 +37325,13 @@
     },
     "david44hello/paper_mobius-lifts": {
       "full_name": "david44hello/paper_mobius-lifts",
-      "head_sha": "fea4b7608134da1b988f0ca4118258dabefd14ad",
+      "head_sha": "a76ee1f5b0eeb8cb3b35381312384bcf418d7bd0",
       "bundle": "bundles/david44hello__paper_mobius-lifts.tar.gz",
-      "bundle_bytes": 210661,
+      "bundle_bytes": 210634,
       "lean_files": 25,
-      "sha256": "a5c45ddc15a462fcb2ad8ceec88c7403aae2bbd0d3e87d46ef3ceb4766124ae3",
+      "sha256": "49ebb01db588bedd95d98ca94a603fa03f11ccacf2d03441b7783638d38ba82f",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:34Z"
+      "updated_at_utc": "2026-12-26T12:34:58Z"
     },
     "koolkao/left-to-solve-palomar": {
       "full_name": "koolkao/left-to-solve-palomar",
@@ -37375,13 +37375,13 @@
     },
     "david44hello/paper_thermoelectric-materials-exact-efficiency-limit": {
       "full_name": "david44hello/paper_thermoelectric-materials-exact-efficiency-limit",
-      "head_sha": "cd1a277491f4455a90b9fb8252eb17326bd37605",
+      "head_sha": "07dd0332b66df597072f4507df96ba0546c4602c",
       "bundle": "bundles/david44hello__paper_thermoelectric-materials-exact-efficiency-limit.tar.gz",
-      "bundle_bytes": 364034,
+      "bundle_bytes": 364247,
       "lean_files": 92,
-      "sha256": "0d9289f89d607cda23a5ae1d969dad8f9b188e1b935f37a5615f5897f8483fd7",
+      "sha256": "a2d8a4ecaa7cf147816ab3900120c3d2e09b474ae7df01150f0f14d4fb734d99",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:35:20Z"
+      "updated_at_utc": "2026-12-26T12:34:59Z"
     },
     "jtraverso/norin-sun-robust": {
       "full_name": "jtraverso/norin-sun-robust",
@@ -48482,6 +48482,106 @@
       "sha256": "49824088d125d7b6e272376cc8d4fdbc3c4efb7a290d6dca8123fbe7a1327987",
       "status": "updated",
       "updated_at_utc": "2026-12-26T12:34:57Z"
+    },
+    "Flaman55/NumericalSemigroups": {
+      "full_name": "Flaman55/NumericalSemigroups",
+      "head_sha": "065da5921db2e11f76b3007df9aed0af5a00b267",
+      "bundle": "bundles/Flaman55__NumericalSemigroups.tar.gz",
+      "bundle_bytes": 60604,
+      "lean_files": 14,
+      "sha256": "dd4fab5af891d7d2ca9e301cf38c7604f2e903bb76b23c1e87be5e2f4acab9d0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:57Z"
+    },
+    "stalex444/arithmetic-of-time": {
+      "full_name": "stalex444/arithmetic-of-time",
+      "head_sha": "dff259119db097947f946f44620b42d0bd242b7d",
+      "bundle": "bundles/stalex444__arithmetic-of-time.tar.gz",
+      "bundle_bytes": 167936,
+      "lean_files": 44,
+      "sha256": "e471babeeb9a8aa69d00fa0410aa111b27362962ac6461d40e7d6d4c78acb579",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:58Z"
+    },
+    "RBarish-UTokyo/ArtGalleryProblem-ExistsR-Lean4": {
+      "full_name": "RBarish-UTokyo/ArtGalleryProblem-ExistsR-Lean4",
+      "head_sha": "7bfe29cbdad3b057fc5e83397973d554773282e6",
+      "bundle": "bundles/RBarish-UTokyo__ArtGalleryProblem-ExistsR-Lean4.tar.gz",
+      "bundle_bytes": 1519933,
+      "lean_files": 413,
+      "sha256": "f8f60fbc50a5cfb2080c1bae6a987dd69414c766b4da0d502993b7aa0be2edf0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:58Z"
+    },
+    "Naveen18888/Erdos-99-Partial": {
+      "full_name": "Naveen18888/Erdos-99-Partial",
+      "head_sha": "d2bab08b0fbd5537310ec2e859107bbc042dd64d",
+      "bundle": "bundles/Naveen18888__Erdos-99-Partial.tar.gz",
+      "bundle_bytes": 604063,
+      "lean_files": 7,
+      "sha256": "fd669e85ba3a48361492046bad7f79ee609c56ba381ea0cd8054662f3d723409",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:58Z"
+    },
+    "jfairfaxball-348/ellipse-theorem": {
+      "full_name": "jfairfaxball-348/ellipse-theorem",
+      "head_sha": "4022e1cc3f9d20efe397e095d965d9782f44eb7a",
+      "bundle": "bundles/jfairfaxball-348__ellipse-theorem.tar.gz",
+      "bundle_bytes": 103099,
+      "lean_files": 80,
+      "sha256": "43ca3ed933599b5a08d67b53b2d7f49614feeed18b0b1b61fae1e9663ae7b1fc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:58Z"
+    },
+    "masakioshikawa/rp2-rp3-lean": {
+      "full_name": "masakioshikawa/rp2-rp3-lean",
+      "head_sha": "e8ebad84b92e4fdfd99aff2fa7619c1deb36016d",
+      "bundle": "bundles/masakioshikawa__rp2-rp3-lean.tar.gz",
+      "bundle_bytes": 639304,
+      "lean_files": 185,
+      "sha256": "1d63354c65992db7830c70c3a185f20f9598e3620d41d00b9ca22f1e7d940038",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:59Z"
+    },
+    "lowrank/LorentzLean": {
+      "full_name": "lowrank/LorentzLean",
+      "head_sha": "5a9b54a2c8daa1a0d653d43aea648196680f59d8",
+      "bundle": "bundles/lowrank__LorentzLean.tar.gz",
+      "bundle_bytes": 223300,
+      "lean_files": 82,
+      "sha256": "e5d4c3f18c8d761aafb5fb3a5429eef8dfe39693bbe55dab317346ac33ade4d0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:59Z"
+    },
+    "jfairfaxball-348/Pan-Disciplinary-Invariance-Conjecture": {
+      "full_name": "jfairfaxball-348/Pan-Disciplinary-Invariance-Conjecture",
+      "head_sha": "b19e465ee85927771147156504e8a88842d7750a",
+      "bundle": "bundles/jfairfaxball-348__Pan-Disciplinary-Invariance-Conjecture.tar.gz",
+      "bundle_bytes": 30419,
+      "lean_files": 1,
+      "sha256": "8349600ee935520da26b6178bde38bd25e45fc3f6467a9c11316c655f8da901e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:59Z"
+    },
+    "itpplasma/symplectic-stafford-formal": {
+      "full_name": "itpplasma/symplectic-stafford-formal",
+      "head_sha": "a9e3bdd7528a4957d3f8e69b7f8eab3326d3c774",
+      "bundle": "bundles/itpplasma__symplectic-stafford-formal.tar.gz",
+      "bundle_bytes": 452041,
+      "lean_files": 392,
+      "sha256": "8736b4555fe411c4927a9144271a1d8b3a179414a73e8ffbea31b2d94f18e479",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:59Z"
+    },
+    "TomasOrtega/Sidon": {
+      "full_name": "TomasOrtega/Sidon",
+      "head_sha": "735de6d7c67b81a28b1e07e3f2661dbc17bb89d6",
+      "bundle": "bundles/TomasOrtega__Sidon.tar.gz",
+      "bundle_bytes": 537756,
+      "lean_files": 433,
+      "sha256": "8b4a5baee500ead131a8019f14e51081bbc4ed2f6d05f54517486d354eaa6998",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:59Z"
     }
   }
 }
