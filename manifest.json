@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T12:35:54Z",
+  "updated_at_utc": "2026-12-26T12:35:58Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -40475,13 +40475,13 @@
     },
     "Kuprel/oqm-n23": {
       "full_name": "Kuprel/oqm-n23",
-      "head_sha": "f793c9c07462efe7bd50dd9518763ad3fe3a8945",
+      "head_sha": "8afda7aab96b4b56b974c49845e38ffeff469715",
       "bundle": "bundles/Kuprel__oqm-n23.tar.gz",
-      "bundle_bytes": 31168,
-      "lean_files": 7,
-      "sha256": "ea150cddc47b44c025552a7fd15cb79bfc3791871f4e4b3fb6539b8b8b552acb",
+      "bundle_bytes": 188696,
+      "lean_files": 64,
+      "sha256": "1098307433c069f769b8ef6c541775bd4e3ddf6deb0417b02d236168a084fde2",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:35:04Z"
+      "updated_at_utc": "2026-12-26T12:34:36Z"
     },
     "Theodore-Liu/erdos-256-sqrt-two-lean": {
       "full_name": "Theodore-Liu/erdos-256-sqrt-two-lean",
@@ -40835,13 +40835,13 @@
     },
     "taecoshida/lean-proofs": {
       "full_name": "taecoshida/lean-proofs",
-      "head_sha": "007c17a184abcd8244e840ef68f268538fa683a7",
+      "head_sha": "025cf4d2377ce0e3eec67bed4712708d8632bd79",
       "bundle": "bundles/taecoshida__lean-proofs.tar.gz",
-      "bundle_bytes": 101134,
-      "lean_files": 39,
-      "sha256": "9015f0f01b15fa136eaef88a27a1139e9b5946f2e09d9bca1e6bc21464a08cfd",
+      "bundle_bytes": 138919,
+      "lean_files": 47,
+      "sha256": "eb7121038cdb6680bdae6e52b49a6617468188757d2361161e8166096a29e6a9",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:35:09Z"
+      "updated_at_utc": "2026-12-26T12:34:36Z"
     },
     "dongdimianlyu/Gonz-lez-D-Le-n-Wachs-Conjecture-4.15": {
       "full_name": "dongdimianlyu/Gonz-lez-D-Le-n-Wachs-Conjecture-4.15",
@@ -40885,13 +40885,13 @@
     },
     "math-optimization-problems/c3e-sum-difference-constant": {
       "full_name": "math-optimization-problems/c3e-sum-difference-constant",
-      "head_sha": "8357ec0f21837d31eb3036271195978b1a5696cd",
+      "head_sha": "5ccede33ccc3e34ef02c561088fb8e238bc9c548",
       "bundle": "bundles/math-optimization-problems__c3e-sum-difference-constant.tar.gz",
-      "bundle_bytes": 199418,
-      "lean_files": 27,
-      "sha256": "5e979b534364c2f4178e0df0cd63e10544d6dd5f6410fdfc8c38c4a8873440aa",
+      "bundle_bytes": 221235,
+      "lean_files": 35,
+      "sha256": "e7f7479818a0f6a120b6c683b814fa7b45465739ad288521db9d88fab526239b",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:35:10Z"
+      "updated_at_utc": "2026-12-26T12:34:36Z"
     },
     "mathdiscoveries/arxiv-2102-04417-identifiability-of-linear-compa-prove": {
       "full_name": "mathdiscoveries/arxiv-2102-04417-identifiability-of-linear-compa-prove",
@@ -47042,6 +47042,126 @@
       "sha256": "2e6e6c43f0f8eece8039adb82416e7e22d172e554bf5c0f327d540e0d9c8a525",
       "status": "updated",
       "updated_at_utc": "2026-12-26T12:34:35Z"
+    },
+    "mbucic4/erdos-szemeredi-sunflowers": {
+      "full_name": "mbucic4/erdos-szemeredi-sunflowers",
+      "head_sha": "8b5dc7ba9fa9e64faad39a0ab5badf74cc89f8b7",
+      "bundle": "bundles/mbucic4__erdos-szemeredi-sunflowers.tar.gz",
+      "bundle_bytes": 46177,
+      "lean_files": 19,
+      "sha256": "ebbc4db11fc30a3662050de551690b90357b7d423043d2fc39f76c816316d169",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:35Z"
+    },
+    "MColbrook/Proof_of_Kroos_Conjecture": {
+      "full_name": "MColbrook/Proof_of_Kroos_Conjecture",
+      "head_sha": "0d8f5b2fdfe0cc647ae770217d96497eaa046e5d",
+      "bundle": "bundles/MColbrook__Proof_of_Kroos_Conjecture.tar.gz",
+      "bundle_bytes": 130781,
+      "lean_files": 69,
+      "sha256": "125c6bb4264c3dd22c2fcfc9a92414866b269d4ce5220642e670b2585e111f14",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:35Z"
+    },
+    "mrklwk/uniformly-bounded-holomorphic-bases": {
+      "full_name": "mrklwk/uniformly-bounded-holomorphic-bases",
+      "head_sha": "a91b7a0f08c5771f1c66435eac4a456a918ff384",
+      "bundle": "bundles/mrklwk__uniformly-bounded-holomorphic-bases.tar.gz",
+      "bundle_bytes": 99819,
+      "lean_files": 67,
+      "sha256": "41ffb60dbd46847614effd7a13cc2c3b4cde0f2441a95af87eff5046d3386279",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:35Z"
+    },
+    "JD-Jones-ASES/support-criterion": {
+      "full_name": "JD-Jones-ASES/support-criterion",
+      "head_sha": "f6185744e26f5862fd704ef637ebef3fd068cef5",
+      "bundle": "bundles/JD-Jones-ASES__support-criterion.tar.gz",
+      "bundle_bytes": 101722,
+      "lean_files": 51,
+      "sha256": "a35acb9b62a47c76f94bfd9ae23aa48522f976992b1fa706c1ee6a57f6ab9166",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:36Z"
+    },
+    "shaikidris/kkp-asymptotic-spectral-bound": {
+      "full_name": "shaikidris/kkp-asymptotic-spectral-bound",
+      "head_sha": "bb6c6219d72a349162f17bf15388bdcd3bac6c73",
+      "bundle": "bundles/shaikidris__kkp-asymptotic-spectral-bound.tar.gz",
+      "bundle_bytes": 194880,
+      "lean_files": 62,
+      "sha256": "c840b6a08e740df4958173271b869579efefe854a3d22f238135ca4ca9fcbc74",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:36Z"
+    },
+    "benjamin-dozier/birthday-nonbacktracking": {
+      "full_name": "benjamin-dozier/birthday-nonbacktracking",
+      "head_sha": "7f4be1aae157cadcbb9511bd6b9ee187d60fb662",
+      "bundle": "bundles/benjamin-dozier__birthday-nonbacktracking.tar.gz",
+      "bundle_bytes": 38820,
+      "lean_files": 2,
+      "sha256": "2ad98a2351682587bbcd819789b32c9f87c74e8864f00c0a313b22cf3c863f80",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:36Z"
+    },
+    "charliedorsey/shiu-toolkit-palomar-release": {
+      "full_name": "charliedorsey/shiu-toolkit-palomar-release",
+      "head_sha": "e95766703ddf14b6b0d920bc17f6199e5797834c",
+      "bundle": "bundles/charliedorsey__shiu-toolkit-palomar-release.tar.gz",
+      "bundle_bytes": 166971,
+      "lean_files": 175,
+      "sha256": "3a7840b6cd34f2f8affd94666c849cafc428878f92ea111d616dc5a40c3177d2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:36Z"
+    },
+    "Arthur742Ramos/higher-cell-attachment-lean": {
+      "full_name": "Arthur742Ramos/higher-cell-attachment-lean",
+      "head_sha": "bcf788e349b4969f4d8379ee9cb4df7a28352af1",
+      "bundle": "bundles/Arthur742Ramos__higher-cell-attachment-lean.tar.gz",
+      "bundle_bytes": 200191,
+      "lean_files": 64,
+      "sha256": "e0790e165a3a8f4df118506948685f887681d2491b8bcab6602a90d339f0cfeb",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:36Z"
+    },
+    "jtraverso/counting-steiner-triple-systems": {
+      "full_name": "jtraverso/counting-steiner-triple-systems",
+      "head_sha": "52fda83038df7442c576e17edffba591db703cb8",
+      "bundle": "bundles/jtraverso__counting-steiner-triple-systems.tar.gz",
+      "bundle_bytes": 241161,
+      "lean_files": 65,
+      "sha256": "b2be2bf50aa4bb11e4c29cd67fad6955d4bcf27c35bc45484c5e6434a78082af",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:36Z"
+    },
+    "gdahia/ArithmeticTriangleRemovalInVectorSpaces": {
+      "full_name": "gdahia/ArithmeticTriangleRemovalInVectorSpaces",
+      "head_sha": "42daa9f3939343c14a1b8d0e0f410b71460f0360",
+      "bundle": "bundles/gdahia__ArithmeticTriangleRemovalInVectorSpaces.tar.gz",
+      "bundle_bytes": 74525,
+      "lean_files": 30,
+      "sha256": "6810a100d7919f0c6508569cea0a0ad598b9c21e0bb6d7f1937f797c89a16c90",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:36Z"
+    },
+    "jtraverso/erdos81-colorability-realizability-defects": {
+      "full_name": "jtraverso/erdos81-colorability-realizability-defects",
+      "head_sha": "0c2f7dff52e5c578f39191c4905dd12248e7bb9a",
+      "bundle": "bundles/jtraverso__erdos81-colorability-realizability-defects.tar.gz",
+      "bundle_bytes": 174599,
+      "lean_files": 66,
+      "sha256": "ea3fcdb790d4f4d5f654812bdd0f5025b3adefd5fdba9a4b9025dec59a39b5da",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:36Z"
+    },
+    "stalex444/pdt-integral-generator-heights": {
+      "full_name": "stalex444/pdt-integral-generator-heights",
+      "head_sha": "c00797c899a74f6ecaaa1305112dd51bf1df0e40",
+      "bundle": "bundles/stalex444__pdt-integral-generator-heights.tar.gz",
+      "bundle_bytes": 212979,
+      "lean_files": 59,
+      "sha256": "3e9d6fe48646fd1daa20cbfd6ca8600d1d48dafbec4041e8b9ac6a9165a0fde1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:36Z"
     }
   }
 }
