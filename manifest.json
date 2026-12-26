@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T12:37:09Z",
+  "updated_at_utc": "2026-12-26T12:37:13Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -23855,13 +23855,13 @@
     },
     "GurdjieffTrader/lean-aportes": {
       "full_name": "GurdjieffTrader/lean-aportes",
-      "head_sha": "ab2d00d2e347c82f440999c04723fde984565638",
+      "head_sha": "86681be67a676a8d4b46d121d554410f0003146c",
       "bundle": "bundles/GurdjieffTrader__lean-aportes.tar.gz",
-      "bundle_bytes": 920927,
-      "lean_files": 225,
-      "sha256": "52ec22ca2c5daa01a6fdc4333868e5d156f542e4ab70a9828609df36bdd14dca",
+      "bundle_bytes": 1025205,
+      "lean_files": 321,
+      "sha256": "0fceba0bd551a0f045ccd981a0d0705887247efa8f7f6c336a3e04f059649c73",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T06:39:43Z"
+      "updated_at_utc": "2026-12-26T12:35:03Z"
     },
     "bocowgill/uniform-nash-spline-certificates": {
       "full_name": "bocowgill/uniform-nash-spline-certificates",
@@ -29265,13 +29265,13 @@
     },
     "david44hello/paper_bridson-conjecture-seifert-profinite-genus": {
       "full_name": "david44hello/paper_bridson-conjecture-seifert-profinite-genus",
-      "head_sha": "026768619a39948da6bfda4df839b2b2b275ffa4",
+      "head_sha": "8220c2852b3d96e0d4564bf665a9329aa51ce896",
       "bundle": "bundles/david44hello__paper_bridson-conjecture-seifert-profinite-genus.tar.gz",
-      "bundle_bytes": 563276,
+      "bundle_bytes": 563368,
       "lean_files": 70,
-      "sha256": "7d389189287e33b004570f472699bbb1bf00b078fe71060cab72ad7d7cf2b61b",
+      "sha256": "433700919f21beba518e09e86ab3691dfb286eac7812886bf978ee1571cceb4b",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:40Z"
+      "updated_at_utc": "2026-12-26T12:35:03Z"
     },
     "kzhang66/witsenhausen-palomar": {
       "full_name": "kzhang66/witsenhausen-palomar",
@@ -29385,23 +29385,23 @@
     },
     "david44hello/paper_rna-ensemble-shape-cone": {
       "full_name": "david44hello/paper_rna-ensemble-shape-cone",
-      "head_sha": "ee0229fda211ac4b9607d3164142577f08cf93ac",
+      "head_sha": "5b750d370b1a70173c2ba13bc2abf772fbaee853",
       "bundle": "bundles/david44hello__paper_rna-ensemble-shape-cone.tar.gz",
-      "bundle_bytes": 149693,
+      "bundle_bytes": 149939,
       "lean_files": 49,
-      "sha256": "d25075c9f7a9d3ef84364d783b43b680c5fa0eb09bff0b55473e450165970187",
+      "sha256": "7650f503f165681ffb3d4cbe312bce2750108fe5402947be62d00b70c5e70139",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:40Z"
+      "updated_at_utc": "2026-12-26T12:35:03Z"
     },
     "david44hello/paper_entanglement_doubles_qec_dissipation_floor": {
       "full_name": "david44hello/paper_entanglement_doubles_qec_dissipation_floor",
-      "head_sha": "b1bbb114ab9715f9d347c7fbac3da7f2ecf9e2b8",
+      "head_sha": "31bc2c52dd9f10a5dee7c7bec8622d527cdfc93a",
       "bundle": "bundles/david44hello__paper_entanglement_doubles_qec_dissipation_floor.tar.gz",
-      "bundle_bytes": 152357,
+      "bundle_bytes": 156666,
       "lean_files": 52,
-      "sha256": "b1891553c4febb6d1ac9c43aca34e0f00712f42ede8ad592f9692cabc442f602",
+      "sha256": "bf30e13557e23ae3a304044897c3d6a30f8ebc1a3656fe291ff6b72eba996eb9",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:41Z"
+      "updated_at_utc": "2026-12-26T12:35:05Z"
     },
     "david44hello/paper_3d-steep-lennard-jones-crystallization": {
       "full_name": "david44hello/paper_3d-steep-lennard-jones-crystallization",
@@ -44255,13 +44255,13 @@
     },
     "lukasliehr/Structured-Coordinate-Systems": {
       "full_name": "lukasliehr/Structured-Coordinate-Systems",
-      "head_sha": "f16eea92f0c77734bfab11ca8f9f7df7a411e185",
+      "head_sha": "4a7071c7fd7839d41afd7d6e14416a89308ee56b",
       "bundle": "bundles/lukasliehr__Structured-Coordinate-Systems.tar.gz",
-      "bundle_bytes": 616759,
-      "lean_files": 432,
-      "sha256": "86d3bfa8fa96da937285edb80f6fb5fc46d48b66e2feb5b55098120425761c38",
+      "bundle_bytes": 1455177,
+      "lean_files": 946,
+      "sha256": "6f1cd2037710df7979b0007f061fd4ec461b1414dd5e8460da760c8ebb2cca22",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T00:44:35Z"
+      "updated_at_utc": "2026-12-26T12:35:04Z"
     },
     "JYin80/Lean-LHYUpper_arXiv-0903.5347": {
       "full_name": "JYin80/Lean-LHYUpper_arXiv-0903.5347",
@@ -48722,6 +48722,106 @@
       "sha256": "81ff3e0a53f9672134aba627d9816404a191ddc4bd646f65284919703fb03db1",
       "status": "updated",
       "updated_at_utc": "2026-12-26T12:35:01Z"
+    },
+    "methuku-git-hub/Independent-sets-in-hypergraphs-with-no-loose-triangle": {
+      "full_name": "methuku-git-hub/Independent-sets-in-hypergraphs-with-no-loose-triangle",
+      "head_sha": "f353480ec0d9ef9e1c675ccc0ad9e43747ad2c62",
+      "bundle": "bundles/methuku-git-hub__Independent-sets-in-hypergraphs-with-no-loose-triangle.tar.gz",
+      "bundle_bytes": 68143,
+      "lean_files": 55,
+      "sha256": "aa247c3bf6147abd54b9f010c6c683f03108326c90f874e7a50347d7dbb8a510",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:02Z"
+    },
+    "nitromannitol/Dynamic-Dimensional-Reduction": {
+      "full_name": "nitromannitol/Dynamic-Dimensional-Reduction",
+      "head_sha": "93f9348ce6392ae733918b754f41c5dce1f90acb",
+      "bundle": "bundles/nitromannitol__Dynamic-Dimensional-Reduction.tar.gz",
+      "bundle_bytes": 215509,
+      "lean_files": 130,
+      "sha256": "23e8d2b17851f260a436e7488131f17b36a8ff53e8abad17256b7512fbb201ad",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:02Z"
+    },
+    "pmaronow/at-palomar": {
+      "full_name": "pmaronow/at-palomar",
+      "head_sha": "915bca99f46bad65629ef35c8be4bf8fc962af9a",
+      "bundle": "bundles/pmaronow__at-palomar.tar.gz",
+      "bundle_bytes": 2028542,
+      "lean_files": 665,
+      "sha256": "ea889230b2c9273fbcec9c467146e5cddadc5b6829b7de10db73f396284442a9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:02Z"
+    },
+    "dlcvag/StationaryMFG-Palomar": {
+      "full_name": "dlcvag/StationaryMFG-Palomar",
+      "head_sha": "6e3c3e37ef268705a20a76beab407e6353d1cb11",
+      "bundle": "bundles/dlcvag__StationaryMFG-Palomar.tar.gz",
+      "bundle_bytes": 2187797,
+      "lean_files": 152,
+      "sha256": "5df3d2d7dcd058d617d6b45413e62b842754e6d21d855fd2a63f252d5278aa03",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:02Z"
+    },
+    "jasondavies/macmahon-min-universal-sets": {
+      "full_name": "jasondavies/macmahon-min-universal-sets",
+      "head_sha": "7561f6d63b64f705824d05443050d0b8f532f2e3",
+      "bundle": "bundles/jasondavies__macmahon-min-universal-sets.tar.gz",
+      "bundle_bytes": 26950,
+      "lean_files": 20,
+      "sha256": "3549bdb742baf4b132abea4057e0104944a6c215a2e15ca04435100763c6ffc5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:02Z"
+    },
+    "qawbecrdtey/ImprovedExponents": {
+      "full_name": "qawbecrdtey/ImprovedExponents",
+      "head_sha": "0725f2477587d67212936777b8a264c9793ac7bb",
+      "bundle": "bundles/qawbecrdtey__ImprovedExponents.tar.gz",
+      "bundle_bytes": 1493770,
+      "lean_files": 522,
+      "sha256": "57aee264968aa837e17622b29ac320dfcaf121d9ad30ac88e7ccc8f0b1356302",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:03Z"
+    },
+    "GregoryMorse/unrestricted-boolean-mul": {
+      "full_name": "GregoryMorse/unrestricted-boolean-mul",
+      "head_sha": "68dede67a4fdc23325bb0a6ecafb084777d4cefe",
+      "bundle": "bundles/GregoryMorse__unrestricted-boolean-mul.tar.gz",
+      "bundle_bytes": 843291,
+      "lean_files": 326,
+      "sha256": "018ab588e159a48c0918b2dfff91c295f1a03c2038afc77d71cd5dc66abe6b32",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:04Z"
+    },
+    "macgregor-sudo/tight-39-code": {
+      "full_name": "macgregor-sudo/tight-39-code",
+      "head_sha": "1eb37ec106b7522963bbfb0222baf537b9c62d1d",
+      "bundle": "bundles/macgregor-sudo__tight-39-code.tar.gz",
+      "bundle_bytes": 1992176,
+      "lean_files": 959,
+      "sha256": "526471e0f13ecc6b9f91b30477bad920b12ff9075e80088463365d26b892051a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:04Z"
+    },
+    "plasma-ai/erdos-1017": {
+      "full_name": "plasma-ai/erdos-1017",
+      "head_sha": "e234d16cf17e2dbde4485c607c8c5c5eebf5f843",
+      "bundle": "bundles/plasma-ai__erdos-1017.tar.gz",
+      "bundle_bytes": 3594342,
+      "lean_files": 1467,
+      "sha256": "2cc7f8af8534e50e1190cd485ab4640cae84c41f08a94e2f686725fd51b38bd3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:04Z"
+    },
+    "GregoryMorse/SelfModTamper": {
+      "full_name": "GregoryMorse/SelfModTamper",
+      "head_sha": "7ef5d1cf9e955c34d012de8ea6c84f12659eca61",
+      "bundle": "bundles/GregoryMorse__SelfModTamper.tar.gz",
+      "bundle_bytes": 152917,
+      "lean_files": 100,
+      "sha256": "3e355da511c9326cb5dec32b56b6fb6832c8bf5c2cd40bd464ba72c8c96b5098",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:05Z"
     }
   }
 }
