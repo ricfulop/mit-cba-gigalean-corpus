@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T18:37:15Z",
+  "updated_at_utc": "2026-12-26T18:37:24Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -9516,13 +9516,13 @@
     },
     "or4nge19/MCMC": {
       "full_name": "or4nge19/MCMC",
-      "head_sha": "581afc0b974c78d53eb2ac671cf6d28be2c35c69",
+      "head_sha": "1bd7ed7d11c6d11bd0ee869ba93066248c22a162",
       "bundle": "bundles/or4nge19__MCMC.tar.gz",
-      "bundle_bytes": 309038,
-      "lean_files": 97,
-      "sha256": "b3d398bc4aab86628643245c67837d384ecdca14169ac4cacc800dc81064b7de",
+      "bundle_bytes": 385852,
+      "lean_files": 114,
+      "sha256": "c1a0be67442805dd66fcd23d4e13b758efd0d99152ba700c51d92f345d6bc021",
       "status": "updated",
-      "updated_at_utc": "2026-12-10T06:49:40Z"
+      "updated_at_utc": "2026-12-26T18:35:00Z"
     },
     "oOo0oOo/lean-lsp-mcp": {
       "full_name": "oOo0oOo/lean-lsp-mcp",
@@ -24815,13 +24815,13 @@
     },
     "mathdiscoveries/moore-graph-57": {
       "full_name": "mathdiscoveries/moore-graph-57",
-      "head_sha": "8ebb1540e4f0500508f577857ecd4eb91dc28d0f",
+      "head_sha": "e76e52736f6667014c6059b42a3674417615c46f",
       "bundle": "bundles/mathdiscoveries__moore-graph-57.tar.gz",
-      "bundle_bytes": 208463,
+      "bundle_bytes": 208473,
       "lean_files": 18,
-      "sha256": "f5f440b9fbd2edabd67f9c6ea5b85066de16991c51cec3d0bc2bae747c615b90",
+      "sha256": "6f7632b487f7c898d3cd34076e3e5f3dbaf8f6811ccf9318b9fad7358a984821",
       "status": "updated",
-      "updated_at_utc": "2026-12-20T18:34:44Z"
+      "updated_at_utc": "2026-12-26T18:34:59Z"
     },
     "parasxos/2-coloring-1-round-optimum": {
       "full_name": "parasxos/2-coloring-1-round-optimum",
@@ -52642,6 +52642,136 @@
       "sha256": "eaf440cc0fa3fee6171cab93ad3c80e999e4d76e492d7abe5a46e4a98ca647e6",
       "status": "updated",
       "updated_at_utc": "2026-12-26T18:34:59Z"
+    },
+    "bhgomes/lean-riemann-hypothesis": {
+      "full_name": "bhgomes/lean-riemann-hypothesis",
+      "head_sha": "c36b744a2dc4a7a50c7de770096bd9a051f42ab9",
+      "bundle": "bundles/bhgomes__lean-riemann-hypothesis.tar.gz",
+      "bundle_bytes": 19008,
+      "lean_files": 8,
+      "sha256": "7f094d0304aa3ac7307313350fa8f6a276ff8284ab7b307f4e46c3763fd0186e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:59Z"
+    },
+    "boonsuan/nivat": {
+      "full_name": "boonsuan/nivat",
+      "head_sha": "4e3614024227acd273c3e8ab41df92c2709e5ab0",
+      "bundle": "bundles/boonsuan__nivat.tar.gz",
+      "bundle_bytes": 81622,
+      "lean_files": 33,
+      "sha256": "500e1c0b4085a9f848fac5747a9dc9d15480fbb2cdc168b3b869c00ccefbb891",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:59Z"
+    },
+    "dtq1997/li2-half-irrationality": {
+      "full_name": "dtq1997/li2-half-irrationality",
+      "head_sha": "950ee9d53914e1afb89c8f835a8bca6ccfaa0108",
+      "bundle": "bundles/dtq1997__li2-half-irrationality.tar.gz",
+      "bundle_bytes": 1184825,
+      "lean_files": 505,
+      "sha256": "431b715275cfcf605361f9b7aeefaafc43d91d502700edade9084a47c2884df6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:59Z"
+    },
+    "yuma-mizuno/markoff-modp": {
+      "full_name": "yuma-mizuno/markoff-modp",
+      "head_sha": "ac1099fc96b0f1cf6e6099c74a24b783691c21aa",
+      "bundle": "bundles/yuma-mizuno__markoff-modp.tar.gz",
+      "bundle_bytes": 1456412,
+      "lean_files": 659,
+      "sha256": "1caf696742ebfbe3360320dd2570e4cfc434135cf7552e623e08dea652f99bf1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:59Z"
+    },
+    "ImperialCollegeLondon/xena-UROP-2018": {
+      "full_name": "ImperialCollegeLondon/xena-UROP-2018",
+      "head_sha": "b111fb87f343cf79eca3b886f99ee15c1dd9884b",
+      "bundle": "bundles/ImperialCollegeLondon__xena-UROP-2018.tar.gz",
+      "bundle_bytes": 325576,
+      "lean_files": 264,
+      "sha256": "2c88e0d3758b0597b1353b2107ab12948b3f9d85622d58871672bad78f141201",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:59Z"
+    },
+    "GrgAakash/factorial-hypergraph-auxiliary-erdos": {
+      "full_name": "GrgAakash/factorial-hypergraph-auxiliary-erdos",
+      "head_sha": "3ccba6ac4ae0f362ea188bdf5991734e48eebb15",
+      "bundle": "bundles/GrgAakash__factorial-hypergraph-auxiliary-erdos.tar.gz",
+      "bundle_bytes": 120736,
+      "lean_files": 32,
+      "sha256": "271fc50aea1d5f72b89c956635e5c43449a17194b5e4d385dc6a3c38f27b5a8d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:59Z"
+    },
+    "worldcoin/semaphore-mtb": {
+      "full_name": "worldcoin/semaphore-mtb",
+      "head_sha": "ebd8b723e01440662ac05ce38aa529cc91337720",
+      "bundle": "bundles/worldcoin__semaphore-mtb.tar.gz",
+      "bundle_bytes": 56419,
+      "lean_files": 12,
+      "sha256": "1e7d356394ce26bb94f24c15ce8622c66f20ad1bd70e27ee1f818b24bb8190b4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:35:00Z"
+    },
+    "aimathpapers/Jensen-Two-Thirds-Palomar-T5": {
+      "full_name": "aimathpapers/Jensen-Two-Thirds-Palomar-T5",
+      "head_sha": "6c4ac2b98f4479c37b3479d9daafa1d679479614",
+      "bundle": "bundles/aimathpapers__Jensen-Two-Thirds-Palomar-T5.tar.gz",
+      "bundle_bytes": 1611792,
+      "lean_files": 486,
+      "sha256": "646e97c44bf2992ef53f114573980020d103283cddf3c0a4c70d09dd69ce5793",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:35:00Z"
+    },
+    "sebastienpalcoux/sharp-intermediate-subgroup-bounds": {
+      "full_name": "sebastienpalcoux/sharp-intermediate-subgroup-bounds",
+      "head_sha": "c123c090302b21441673bd8664ce91b4cf416937",
+      "bundle": "bundles/sebastienpalcoux__sharp-intermediate-subgroup-bounds.tar.gz",
+      "bundle_bytes": 70837,
+      "lean_files": 17,
+      "sha256": "b963e70ad45daa066e32ddba12b313c73b0ded6d4dce638e18f6ffa36096c684",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:35:00Z"
+    },
+    "OurGoldbachProofs/fq-char3-exp-two-point-chowla": {
+      "full_name": "OurGoldbachProofs/fq-char3-exp-two-point-chowla",
+      "head_sha": "adf51b6e13482bd782b31da81193d9cbaf045104",
+      "bundle": "bundles/OurGoldbachProofs__fq-char3-exp-two-point-chowla.tar.gz",
+      "bundle_bytes": 34475,
+      "lean_files": 12,
+      "sha256": "4664415371c4d56b80d44c2ea647c9ef2833f7dfe26281c5eae915e24700c006",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:35:00Z"
+    },
+    "savarin/lean-stochastic-calculus": {
+      "full_name": "savarin/lean-stochastic-calculus",
+      "head_sha": "bde839683ba3cf1bf149355a40e9de9522babe92",
+      "bundle": "bundles/savarin__lean-stochastic-calculus.tar.gz",
+      "bundle_bytes": 432732,
+      "lean_files": 69,
+      "sha256": "0badc9f081a8e2e5740590ecd2615393cb80fe8792f22ad182706b23729e5e4f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:35:00Z"
+    },
+    "sebastienpalcoux/sqrt6-kissing-bound": {
+      "full_name": "sebastienpalcoux/sqrt6-kissing-bound",
+      "head_sha": "c82c02ccbf0833365f6510ac69e2fa4412c87a99",
+      "bundle": "bundles/sebastienpalcoux__sqrt6-kissing-bound.tar.gz",
+      "bundle_bytes": 29656,
+      "lean_files": 26,
+      "sha256": "f3a33b134fa682c41db853fceb43e5159f3d953ebb767767fb626bf266c3bec4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:35:01Z"
+    },
+    "hassanmunif/GameTheoryLib": {
+      "full_name": "hassanmunif/GameTheoryLib",
+      "head_sha": "2555af9c9b273b500802d46d3d69257c02c0f938",
+      "bundle": "bundles/hassanmunif__GameTheoryLib.tar.gz",
+      "bundle_bytes": 407997,
+      "lean_files": 189,
+      "sha256": "c54adf5b4dfb98654006a672cb907a1c2e6ac4440e7a89704b419d36d809dedc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:35:01Z"
     }
   }
 }
