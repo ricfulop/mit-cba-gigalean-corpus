@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T12:36:08Z",
+  "updated_at_utc": "2026-12-26T12:36:13Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -18805,13 +18805,13 @@
     },
     "math-optimization-problems/c49a-sunflower-capacity": {
       "full_name": "math-optimization-problems/c49a-sunflower-capacity",
-      "head_sha": "a7563fdafec40418d496b1ec5aed1db43f855763",
+      "head_sha": "7a56719d4b01bf3f66cd10d726589691bc4496fe",
       "bundle": "bundles/math-optimization-problems__c49a-sunflower-capacity.tar.gz",
-      "bundle_bytes": 31582,
-      "lean_files": 16,
-      "sha256": "3e04da16d78d202f734a820a62a185719140a7bc29fceba4e0dc1d43c044046b",
+      "bundle_bytes": 329200,
+      "lean_files": 140,
+      "sha256": "8e68cf2565658379e77864a34da23ef2af8a24f62d5d69a4d59c30012509c16c",
       "status": "updated",
-      "updated_at_utc": "2026-12-16T18:34:48Z"
+      "updated_at_utc": "2026-12-26T12:34:40Z"
     },
     "max-otc/crx-erdos-802": {
       "full_name": "max-otc/crx-erdos-802",
@@ -36315,13 +36315,13 @@
     },
     "Presencis-com/formal-proofs": {
       "full_name": "Presencis-com/formal-proofs",
-      "head_sha": "3a6cc7b0c0726efc1941506122fa76ff173d93aa",
+      "head_sha": "a3634c6829bc5b5c2398ad12ffe9fc1ca0daf980",
       "bundle": "bundles/Presencis-com__formal-proofs.tar.gz",
-      "bundle_bytes": 354066,
-      "lean_files": 57,
-      "sha256": "39828220916ac971f558769ace0d3b2a086792e11d25afc10635185ff5cfb423",
+      "bundle_bytes": 379992,
+      "lean_files": 60,
+      "sha256": "c26ddcbfb3c421d10e0d9ff998182052253da0db8a14cbf74122a23bd8640124",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:35:13Z"
+      "updated_at_utc": "2026-12-26T12:34:41Z"
     },
     "willk30/c94-upper-bound-lean4": {
       "full_name": "willk30/c94-upper-bound-lean4",
@@ -47352,6 +47352,136 @@
       "sha256": "7700951dc3333e29add8231cf34732d38d419a9f3827723b3193a1ad8796bfca",
       "status": "updated",
       "updated_at_utc": "2026-12-26T12:34:39Z"
+    },
+    "stalex444/pdt-inflation-model-set-dimension": {
+      "full_name": "stalex444/pdt-inflation-model-set-dimension",
+      "head_sha": "c41d9d29f9c86fb0f849df79b03e713d3405a5eb",
+      "bundle": "bundles/stalex444__pdt-inflation-model-set-dimension.tar.gz",
+      "bundle_bytes": 235553,
+      "lean_files": 18,
+      "sha256": "6704f35ff8c0efa9883c1629b77189bffc6be0397ff43df5354aae847cf0fa90",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:40Z"
+    },
+    "gdahia/CountingSetsWithSmallSumset": {
+      "full_name": "gdahia/CountingSetsWithSmallSumset",
+      "head_sha": "e67ff6557b48a9cc516d811f1dba6f38ea455187",
+      "bundle": "bundles/gdahia__CountingSetsWithSmallSumset.tar.gz",
+      "bundle_bytes": 80633,
+      "lean_files": 51,
+      "sha256": "f8dd5a2a414ae432ebeda0a90f5bb9e32cd65f8b9ae1e5d9d81ea30b486229c1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:40Z"
+    },
+    "Vlado-V/chopped-plane-point-ideals": {
+      "full_name": "Vlado-V/chopped-plane-point-ideals",
+      "head_sha": "4200d41342404e66f177d067763c0d1c1dd2d768",
+      "bundle": "bundles/Vlado-V__chopped-plane-point-ideals.tar.gz",
+      "bundle_bytes": 267667,
+      "lean_files": 159,
+      "sha256": "a21331b91c87f21a31668402b9c1576f2e2f5fb5fc3afe516c18ab9d44b5e37d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:40Z"
+    },
+    "JD-Jones-ASES/renyi-monotonicity": {
+      "full_name": "JD-Jones-ASES/renyi-monotonicity",
+      "head_sha": "f990878ac03c85b08e80f8b169cbec5941d34e6a",
+      "bundle": "bundles/JD-Jones-ASES__renyi-monotonicity.tar.gz",
+      "bundle_bytes": 194457,
+      "lean_files": 131,
+      "sha256": "2976130183006de68953fdd3410d15986c1cefebdfcf39981fca037004e52e86",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:40Z"
+    },
+    "alialiev78/Polytope_Trees_Lean_Formalization": {
+      "full_name": "alialiev78/Polytope_Trees_Lean_Formalization",
+      "head_sha": "523f4f928843b4e867a91702d2aea5599a1d126b",
+      "bundle": "bundles/alialiev78__Polytope_Trees_Lean_Formalization.tar.gz",
+      "bundle_bytes": 372531,
+      "lean_files": 189,
+      "sha256": "b4fc37fa5621ca9133d0be1006a6b2607575d5adfd02a84a25c07bb3a62905a9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:40Z"
+    },
+    "jamesyc/covering": {
+      "full_name": "jamesyc/covering",
+      "head_sha": "e28962cff844f155ca5a5cfb22563083369b490e",
+      "bundle": "bundles/jamesyc__covering.tar.gz",
+      "bundle_bytes": 78619,
+      "lean_files": 72,
+      "sha256": "8fe2411d278b583ccb258886b86ed1082893aea7eb5c4f70ec159dd5aa559f86",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:40Z"
+    },
+    "PranavaKCode/EvenOrderMDS": {
+      "full_name": "PranavaKCode/EvenOrderMDS",
+      "head_sha": "e333be2f407d27de97dd8792b5c2c48b371992eb",
+      "bundle": "bundles/PranavaKCode__EvenOrderMDS.tar.gz",
+      "bundle_bytes": 117395,
+      "lean_files": 119,
+      "sha256": "d6910cc12c42b002d5a956073d85649093208a58072c75aa15b55a7d69521a93",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:40Z"
+    },
+    "benkeene/size-ramsey": {
+      "full_name": "benkeene/size-ramsey",
+      "head_sha": "bd0aaee035fae939b381af9c0044e7ee6f1f81ec",
+      "bundle": "bundles/benkeene__size-ramsey.tar.gz",
+      "bundle_bytes": 53857,
+      "lean_files": 26,
+      "sha256": "96fef933236f976088266b7b67e9b9fb8e909979044c575b3f7be64a4695dbd7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:41Z"
+    },
+    "homeowmorphism/finitely-generated-positive-cones-in-fnz": {
+      "full_name": "homeowmorphism/finitely-generated-positive-cones-in-fnz",
+      "head_sha": "20bfd7cb2abb773f2426af11cd0217b415f7497b",
+      "bundle": "bundles/homeowmorphism__finitely-generated-positive-cones-in-fnz.tar.gz",
+      "bundle_bytes": 300998,
+      "lean_files": 170,
+      "sha256": "e0c77ce950af65b8ccc5af8a2e58e9a18feb0d2de668309b6fef8827e4fdda77",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:41Z"
+    },
+    "johnrudge/periodic_difference": {
+      "full_name": "johnrudge/periodic_difference",
+      "head_sha": "9e7745dce58d1c6f967d0582b2f0771033f57168",
+      "bundle": "bundles/johnrudge__periodic_difference.tar.gz",
+      "bundle_bytes": 305600,
+      "lean_files": 160,
+      "sha256": "3ae14708f2a017bed9232e2c2adeb1efc2c3c8ee5874fd3ad18135c8b89b149c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:41Z"
+    },
+    "chinmayhegde/fourier-tree-rip-palomar": {
+      "full_name": "chinmayhegde/fourier-tree-rip-palomar",
+      "head_sha": "d35425b021e53164165e9916fc26f80cec6303a1",
+      "bundle": "bundles/chinmayhegde__fourier-tree-rip-palomar.tar.gz",
+      "bundle_bytes": 22221,
+      "lean_files": 11,
+      "sha256": "86c06c655b8267cc1f9c653e5977f3706e90d4b757e837d1080243d4b537d828",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:41Z"
+    },
+    "marek-elias/generalized-k-server-lean": {
+      "full_name": "marek-elias/generalized-k-server-lean",
+      "head_sha": "a0ef235a4cc8e1f1e695f0440f0a9dc369e3c804",
+      "bundle": "bundles/marek-elias__generalized-k-server-lean.tar.gz",
+      "bundle_bytes": 250825,
+      "lean_files": 194,
+      "sha256": "1916ea3b9c01e58744c311222e64a27045701d0c40566a1025f3da18be111b7b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:41Z"
+    },
+    "mrklwk/zeta-zero-density-lean": {
+      "full_name": "mrklwk/zeta-zero-density-lean",
+      "head_sha": "5dd0dd391c117ef4d8fd04a6b16b4b1ad5735d88",
+      "bundle": "bundles/mrklwk__zeta-zero-density-lean.tar.gz",
+      "bundle_bytes": 291316,
+      "lean_files": 148,
+      "sha256": "8b034cc70037fd73d9d8d6154a4b12df915c7044c67bd2103eeca38b14668de6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:41Z"
     }
   }
 }
