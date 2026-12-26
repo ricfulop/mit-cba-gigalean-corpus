@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T12:37:29Z",
+  "updated_at_utc": "2026-12-26T12:37:32Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -1687,13 +1687,13 @@
     },
     "lean-ja/lean-by-example": {
       "full_name": "lean-ja/lean-by-example",
-      "head_sha": "f465856f0d34e133ad12176c59aec7d504a80621",
+      "head_sha": "16f558ddb8ffa79345b119a6506b8b0255978228",
       "bundle": "bundles/lean-ja__lean-by-example.tar.gz",
-      "bundle_bytes": 352345,
+      "bundle_bytes": 352330,
       "lean_files": 411,
-      "sha256": "a06cdace4fbb8082e8f32465d502d1cdeb82b5a9820557fe0f4d45dd952de68f",
+      "sha256": "4dd39bfedc180e2a8477348ecf1c35ac717ab859b61f969119569cec7d849f5e",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T06:42:04Z"
+      "updated_at_utc": "2026-12-26T12:35:15Z"
     },
     "leanprover-community/aesop": {
       "full_name": "leanprover-community/aesop",
@@ -13695,13 +13695,13 @@
     },
     "david44hello/paper_mps-horseshoe-conjecture": {
       "full_name": "david44hello/paper_mps-horseshoe-conjecture",
-      "head_sha": "dcaf54daf6e5cc679dc5bbae3df884e6dc3d660f",
+      "head_sha": "9d606e0aa6761663d7274b5c58e4d12d8177a2b1",
       "bundle": "bundles/david44hello__paper_mps-horseshoe-conjecture.tar.gz",
-      "bundle_bytes": 613700,
+      "bundle_bytes": 622398,
       "lean_files": 65,
-      "sha256": "3cb87895f76567cd35c5c4f10f01dad7c81ab242c204772f83c8b92fb661549d",
+      "sha256": "7b24a400d06aec01261152d077b923136063efcd3350d208a45ae2a049307101",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:52Z"
+      "updated_at_utc": "2026-12-26T12:35:15Z"
     },
     "david44hello/paper_ding-clutter-common-apex-lehman": {
       "full_name": "david44hello/paper_ding-clutter-common-apex-lehman",
@@ -49162,6 +49162,136 @@
       "sha256": "2776e614e3d355041ab06f83046a1687ace0258d47e949c3d22b944f198ff78b",
       "status": "updated",
       "updated_at_utc": "2026-12-26T12:35:14Z"
+    },
+    "adbrw/HS_proof": {
+      "full_name": "adbrw/HS_proof",
+      "head_sha": "5dee3407a627f35a2cdeb0a34ac9e0f1ee98f862",
+      "bundle": "bundles/adbrw__HS_proof.tar.gz",
+      "bundle_bytes": 1192793,
+      "lean_files": 244,
+      "sha256": "7a1ee325e89e088fc49a410d90261ef11cb1e39e24738338f5f13a1f319c7062",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:15Z"
+    },
+    "scottnarmstrong/AVAnomalousDiffusion": {
+      "full_name": "scottnarmstrong/AVAnomalousDiffusion",
+      "head_sha": "3c8e279e8aac793a1e22a3a9ab3eeeed2de79837",
+      "bundle": "bundles/scottnarmstrong__AVAnomalousDiffusion.tar.gz",
+      "bundle_bytes": 2487429,
+      "lean_files": 1708,
+      "sha256": "51fdcbbf7bbc9f5744102df79ddbf9ee07376d6d8217196430890500caee0175",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:15Z"
+    },
+    "mahdi-jfri/StrongPerfectGraphTheorem": {
+      "full_name": "mahdi-jfri/StrongPerfectGraphTheorem",
+      "head_sha": "dc7b3dab5263ab0c25b7cc4968601f45bb94218f",
+      "bundle": "bundles/mahdi-jfri__StrongPerfectGraphTheorem.tar.gz",
+      "bundle_bytes": 3759461,
+      "lean_files": 1210,
+      "sha256": "97fd17df74e5bfa97d6726a3a55453b1ecea1e79ad20a7793e86311918e0c440",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:15Z"
+    },
+    "lgruen/separated-nets-lean": {
+      "full_name": "lgruen/separated-nets-lean",
+      "head_sha": "921e305b422b6a725d66193bead879195d0ffc1a",
+      "bundle": "bundles/lgruen__separated-nets-lean.tar.gz",
+      "bundle_bytes": 1479663,
+      "lean_files": 496,
+      "sha256": "e92228383dedaca5639b624fb4ea541d0bf6d47fdfd60b8acc5429a580e4a1ff",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:15Z"
+    },
+    "mysticflounder/modular-schur": {
+      "full_name": "mysticflounder/modular-schur",
+      "head_sha": "7c91cf3c5ca9b50354a74344dce71a28c9fefa01",
+      "bundle": "bundles/mysticflounder__modular-schur.tar.gz",
+      "bundle_bytes": 125930,
+      "lean_files": 38,
+      "sha256": "f5a8211dfd921e08cf779d06703d727f8573942a2edaf50f05464fc6c2b544ee",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:16Z"
+    },
+    "jfairfaxball-348/Homology-Homotopy-and-Applications": {
+      "full_name": "jfairfaxball-348/Homology-Homotopy-and-Applications",
+      "head_sha": "4c4d71b440981958929c8f5572587928187a94f5",
+      "bundle": "bundles/jfairfaxball-348__Homology-Homotopy-and-Applications.tar.gz",
+      "bundle_bytes": 152417,
+      "lean_files": 89,
+      "sha256": "c5752212eeffa784d6e54597892c51707ab4a87bc81065ef740f39537a04f2ca",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:16Z"
+    },
+    "BehroozMoosavi/tugofwar_formalization": {
+      "full_name": "BehroozMoosavi/tugofwar_formalization",
+      "head_sha": "6884ed06c32788e0e27f48ccf4eb9a63616d7ecb",
+      "bundle": "bundles/BehroozMoosavi__tugofwar_formalization.tar.gz",
+      "bundle_bytes": 317526,
+      "lean_files": 231,
+      "sha256": "8fcb529fb68d2aaa7bab2e16c77ea6242ee54012059c024abc86e40e17f32cf5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:16Z"
+    },
+    "MrGodfrey/LeanForCriteriaForLinearStochastic": {
+      "full_name": "MrGodfrey/LeanForCriteriaForLinearStochastic",
+      "head_sha": "c95197f5db1f76970dd89f9a90b15e964214b2d3",
+      "bundle": "bundles/MrGodfrey__LeanForCriteriaForLinearStochastic.tar.gz",
+      "bundle_bytes": 885468,
+      "lean_files": 499,
+      "sha256": "66c06819f00ced2ea32d3eece37412dacccd3429bab5b65ef7d15c6163c62ab7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:16Z"
+    },
+    "zzyzek/SolidGridGraphHamPath": {
+      "full_name": "zzyzek/SolidGridGraphHamPath",
+      "head_sha": "cd43a75d96ec0f1d66c46861b9b9d27c94f63156",
+      "bundle": "bundles/zzyzek__SolidGridGraphHamPath.tar.gz",
+      "bundle_bytes": 503799,
+      "lean_files": 160,
+      "sha256": "f5cab183139095793a2a14c11ed0dc706da684babf69b14d3cd2631e4395a770",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:16Z"
+    },
+    "scottnarmstrong/LiebThirring": {
+      "full_name": "scottnarmstrong/LiebThirring",
+      "head_sha": "8bf4656f07f5aaa227b0b850d77b16976915bbd4",
+      "bundle": "bundles/scottnarmstrong__LiebThirring.tar.gz",
+      "bundle_bytes": 831792,
+      "lean_files": 870,
+      "sha256": "7e38c5e0102c30d117b8165912f9e97fdc9fc099182fc8f15f0e143069d3ddcb",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:17Z"
+    },
+    "zijie123123/PottsContinuity-lean": {
+      "full_name": "zijie123123/PottsContinuity-lean",
+      "head_sha": "f458b1980a1a41ef5d7febc670fd16bdaadb48bf",
+      "bundle": "bundles/zijie123123__PottsContinuity-lean.tar.gz",
+      "bundle_bytes": 3891698,
+      "lean_files": 3144,
+      "sha256": "6fdfb0924667064887980f43620e1f6d753430dc257e40fff5e011511dbe05d5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:17Z"
+    },
+    "anastasiosfragkosmath/Variation-Norm-Carleson-Along-the-Primes-Palomar-Submission": {
+      "full_name": "anastasiosfragkosmath/Variation-Norm-Carleson-Along-the-Primes-Palomar-Submission",
+      "head_sha": "6753794fbfa2895b77eba3039b4ea8783a84be4c",
+      "bundle": "bundles/anastasiosfragkosmath__Variation-Norm-Carleson-Along-the-Primes-Palomar-Submission.tar.gz",
+      "bundle_bytes": 3639432,
+      "lean_files": 1796,
+      "sha256": "6d96d48e30caf28e6382b2bf44dd9ebef8b44f6ce6586cc82633d9439181fd08",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:17Z"
+    },
+    "david44hello/paper_weak-local-disorder-amoeba-ronkin-spectral-law": {
+      "full_name": "david44hello/paper_weak-local-disorder-amoeba-ronkin-spectral-law",
+      "head_sha": "13a1d00721859e334dbb6a8e7fede88db472a08e",
+      "bundle": "bundles/david44hello__paper_weak-local-disorder-amoeba-ronkin-spectral-law.tar.gz",
+      "bundle_bytes": 610571,
+      "lean_files": 34,
+      "sha256": "da3ec0c8e8085bb4e4c3edb5c431b78bd97f10a61f2978bd4e602c0e9077b0f8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:17Z"
     }
   }
 }
