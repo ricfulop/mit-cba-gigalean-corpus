@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T18:36:16Z",
+  "updated_at_utc": "2026-12-26T18:36:19Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -34915,13 +34915,13 @@
     },
     "cozuya/kourovka-notebook-lean": {
       "full_name": "cozuya/kourovka-notebook-lean",
-      "head_sha": "8ea84214487bbf3afe23c507979b3a28f9e326cc",
+      "head_sha": "a70025bc16f86de919df78cf5038226f7338e469",
       "bundle": "bundles/cozuya__kourovka-notebook-lean.tar.gz",
-      "bundle_bytes": 49807,
-      "lean_files": 3,
-      "sha256": "652a696e2bc03ab3d7f634db06e38b4616f60b85391000599526cfba02774525",
+      "bundle_bytes": 980898,
+      "lean_files": 234,
+      "sha256": "ba2e44c4a4f63929fb8a6bb44eb54f69d0d6e6cc4ab7eecd5d5b2b929773a7f8",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:07Z"
+      "updated_at_utc": "2026-12-26T18:34:56Z"
     },
     "LainsNL/oeis-a017666-coleman-equivalenc": {
       "full_name": "LainsNL/oeis-a017666-coleman-equivalenc",
@@ -52372,6 +52372,146 @@
       "sha256": "c3c0f225538a36e5175f08dbd8131ce6afea9f9450032826b0d76fa81d05a8e1",
       "status": "updated",
       "updated_at_utc": "2026-12-26T18:34:54Z"
+    },
+    "TaifengYi/zeta7-irrationality": {
+      "full_name": "TaifengYi/zeta7-irrationality",
+      "head_sha": "8af843a0536a8f1fc3945ef302d16fb2f6622b2a",
+      "bundle": "bundles/TaifengYi__zeta7-irrationality.tar.gz",
+      "bundle_bytes": 696222,
+      "lean_files": 389,
+      "sha256": "6f27841efddb3b64b72c7fe960e5c283ad59c2a3100dd114c3aa988128251b8f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:54Z"
+    },
+    "gmDevi/zeta2-7-9-lean": {
+      "full_name": "gmDevi/zeta2-7-9-lean",
+      "head_sha": "1aea35a2772985d02640eb5e511d64da451b30d3",
+      "bundle": "bundles/gmDevi__zeta2-7-9-lean.tar.gz",
+      "bundle_bytes": 215259,
+      "lean_files": 33,
+      "sha256": "ec86bb4bf47a7558a4c5d7f9f9c0a8be4ae3b859e7e201208415ff46bc9d9d59",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:54Z"
+    },
+    "gmDevi/zeta2-7-lean": {
+      "full_name": "gmDevi/zeta2-7-lean",
+      "head_sha": "6914431e13dce5c0ffb71053346eed1684132c9b",
+      "bundle": "bundles/gmDevi__zeta2-7-lean.tar.gz",
+      "bundle_bytes": 408069,
+      "lean_files": 73,
+      "sha256": "1418b730a9100de54ee920402a6954f0827a5ce6c47426055db8d86c5cf612ca",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:54Z"
+    },
+    "yuhangshi888/zeta-simple-zeros-673316977": {
+      "full_name": "yuhangshi888/zeta-simple-zeros-673316977",
+      "head_sha": "856db84c14389ee9600ca55d0064e9b68109049a",
+      "bundle": "bundles/yuhangshi888__zeta-simple-zeros-673316977.tar.gz",
+      "bundle_bytes": 963299,
+      "lean_files": 9,
+      "sha256": "8984409acac8cd7e2fc69f0e5bb6fd6a8b5e4a862154e156991c30203881dab2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:55Z"
+    },
+    "balancedscorpion/countably-infinite-dimension-meyer-spaces": {
+      "full_name": "balancedscorpion/countably-infinite-dimension-meyer-spaces",
+      "head_sha": "0de61962a757b5e930dfe59dd94d191ae1f87922",
+      "bundle": "bundles/balancedscorpion__countably-infinite-dimension-meyer-spaces.tar.gz",
+      "bundle_bytes": 949456,
+      "lean_files": 411,
+      "sha256": "e2c63b7b1276cb81b65be23bbbbd9b3c1bfeee500b0d85004145460dc6b2bc50",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:55Z"
+    },
+    "yoshito-ishiki-math/lean-gh-space-hilbert": {
+      "full_name": "yoshito-ishiki-math/lean-gh-space-hilbert",
+      "head_sha": "bf815965e683d29de725badca00b18b13e840238",
+      "bundle": "bundles/yoshito-ishiki-math__lean-gh-space-hilbert.tar.gz",
+      "bundle_bytes": 324393,
+      "lean_files": 440,
+      "sha256": "ead1a01e00a3e0cb1704bee34ba20570fb03a4e25d655465153c91ec69cb181c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:55Z"
+    },
+    "feixukeji/bqs-two-limit-cycles": {
+      "full_name": "feixukeji/bqs-two-limit-cycles",
+      "head_sha": "dc202e620a9c43300f90af8085615c0cddec6a59",
+      "bundle": "bundles/feixukeji__bqs-two-limit-cycles.tar.gz",
+      "bundle_bytes": 554789,
+      "lean_files": 234,
+      "sha256": "226f893553f033ef527c81e22bf567d3227c0099bac31c2e34f9e7f50a41b635",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:55Z"
+    },
+    "carlok/magma-1518-obstruction-lean": {
+      "full_name": "carlok/magma-1518-obstruction-lean",
+      "head_sha": "7186040b8bf52679ea9c48e3e2bb0aca9eca1c4b",
+      "bundle": "bundles/carlok__magma-1518-obstruction-lean.tar.gz",
+      "bundle_bytes": 135170,
+      "lean_files": 16,
+      "sha256": "f01969f8ffb3dba8d8104df0a15bafdc316357c4a78da67cd11efcf3c1163835",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:55Z"
+    },
+    "mario-ullrich/Lean-SNumbers": {
+      "full_name": "mario-ullrich/Lean-SNumbers",
+      "head_sha": "f82baa1cebdb1ca53055328313363ae2264ed4d5",
+      "bundle": "bundles/mario-ullrich__Lean-SNumbers.tar.gz",
+      "bundle_bytes": 240320,
+      "lean_files": 46,
+      "sha256": "260c68467ae0f077a353cdc13d1334e2f0e67db2c1c5d29e7a55af2d831f6225",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:55Z"
+    },
+    "jfairfaxball-348/TreeStack-Structural-Certificates-for-Stacking-on-Trees": {
+      "full_name": "jfairfaxball-348/TreeStack-Structural-Certificates-for-Stacking-on-Trees",
+      "head_sha": "e1e437b8d02552b7c7ee0c4c74041b6ac956f063",
+      "bundle": "bundles/jfairfaxball-348__TreeStack-Structural-Certificates-for-Stacking-on-Trees.tar.gz",
+      "bundle_bytes": 88372,
+      "lean_files": 27,
+      "sha256": "53a9018d4e06cfceb0b919e096cd0e7125d98a0a399dc115bca670e1b5d2a85c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:55Z"
+    },
+    "kleinwaks/sum-difference": {
+      "full_name": "kleinwaks/sum-difference",
+      "head_sha": "3664fd11b28ee7a4ac398e951156525bc05b08fa",
+      "bundle": "bundles/kleinwaks__sum-difference.tar.gz",
+      "bundle_bytes": 72905,
+      "lean_files": 20,
+      "sha256": "afe41ddd73c2c083ca678dac5565f4a2c1b9004959ebeaff6b70e30756eb3e98",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:55Z"
+    },
+    "scottnarmstrong/MarkovProcess": {
+      "full_name": "scottnarmstrong/MarkovProcess",
+      "head_sha": "2486404169c10c774164626503aba4ed7c1f0da5",
+      "bundle": "bundles/scottnarmstrong__MarkovProcess.tar.gz",
+      "bundle_bytes": 491188,
+      "lean_files": 260,
+      "sha256": "674a82faedcb8bc9f0678b90f4d78d24951d0e728cf383db89db29628def5533",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:55Z"
+    },
+    "GrgAakash/moh-p3-set-theoretic-complete-intersection": {
+      "full_name": "GrgAakash/moh-p3-set-theoretic-complete-intersection",
+      "head_sha": "abbdac729c91a6c7784a3dd15ff6828f2ce6e7fc",
+      "bundle": "bundles/GrgAakash__moh-p3-set-theoretic-complete-intersection.tar.gz",
+      "bundle_bytes": 54753,
+      "lean_files": 22,
+      "sha256": "1443d7250e1c450334064d73a7bb97250faa5727648b577112697ff9b00e67e5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:56Z"
+    },
+    "RBarish-UTokyo/FourColorTheorem-Lean4": {
+      "full_name": "RBarish-UTokyo/FourColorTheorem-Lean4",
+      "head_sha": "20fa34599f5189dd569d96dd22f306c94ab1c446",
+      "bundle": "bundles/RBarish-UTokyo__FourColorTheorem-Lean4.tar.gz",
+      "bundle_bytes": 1205378,
+      "lean_files": 816,
+      "sha256": "c744efb2169f74aac229f6395bd62dc90d9d55748eed4f7011e67919950662c5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:56Z"
     }
   }
 }
