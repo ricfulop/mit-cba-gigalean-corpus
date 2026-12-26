@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T00:45:06Z",
+  "updated_at_utc": "2026-12-26T00:45:10Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -25815,13 +25815,13 @@
     },
     "mathdiscoveries/k-player-war-smallest-cycle-and-period": {
       "full_name": "mathdiscoveries/k-player-war-smallest-cycle-and-period",
-      "head_sha": "fe3dcd3585c513596ec78b8b4328914a68fcd05a",
+      "head_sha": "6adb3bd23802675d6d3265fde064ab71a9ee007a",
       "bundle": "bundles/mathdiscoveries__k-player-war-smallest-cycle-and-period.tar.gz",
-      "bundle_bytes": 71301,
+      "bundle_bytes": 71305,
       "lean_files": 16,
-      "sha256": "efad333555cd0ea517481835f17ff6dfa6f492f76ec8179fb67780ae32fa6d96",
+      "sha256": "5c4d5a4ded2eb971c603ba1465ab19c884b6cdde6922b83b30be8b884ef4e369",
       "status": "updated",
-      "updated_at_utc": "2026-12-21T12:37:46Z"
+      "updated_at_utc": "2026-12-26T00:44:29Z"
     },
     "rolottr/erdos-151-clique-transversals-cap16": {
       "full_name": "rolottr/erdos-151-clique-transversals-cap16",
@@ -28425,13 +28425,13 @@
     },
     "jjtripodo-lgtm/clockwork-qubit-memory-lean": {
       "full_name": "jjtripodo-lgtm/clockwork-qubit-memory-lean",
-      "head_sha": "24be8b80ca7d7429cffa9b9f5d40c5e132951bcd",
+      "head_sha": "1de39c74e4c3414259856fa9d071a081087dca3e",
       "bundle": "bundles/jjtripodo-lgtm__clockwork-qubit-memory-lean.tar.gz",
-      "bundle_bytes": 102543,
+      "bundle_bytes": 102535,
       "lean_files": 61,
-      "sha256": "efb46ee144ccee93b136474eb20d57d83b127116da69e2b0742b5bf4cf570be8",
+      "sha256": "4074d47dc9ef987b996fb5cc7185b2fa55a87b377a97e22013ebbc16ddf13cf0",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:34:57Z"
+      "updated_at_utc": "2026-12-26T00:44:28Z"
     },
     "nananito-ux/viramelis-iii-lean": {
       "full_name": "nananito-ux/viramelis-iii-lean",
@@ -43262,6 +43262,136 @@
       "sha256": "0e5cd0ea0d6c7e74cf38d7bf6cb91b9f5e2183bec65938b669ec5edf17a2f1e8",
       "status": "updated",
       "updated_at_utc": "2026-12-26T00:44:28Z"
+    },
+    "Kuprel/oqm-f17": {
+      "full_name": "Kuprel/oqm-f17",
+      "head_sha": "907e12dd67613e6b8870f5d15fe4cb883dc07109",
+      "bundle": "bundles/Kuprel__oqm-f17.tar.gz",
+      "bundle_bytes": 111678,
+      "lean_files": 36,
+      "sha256": "a9787976be134d13b68b3925e50a2db98dfdcf463e0bb686dd44577b7b5c3095",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:28Z"
+    },
+    "Flaman55/RHShortIntervals": {
+      "full_name": "Flaman55/RHShortIntervals",
+      "head_sha": "f9269d3276960b69147c7fd9ca6753e5d47d4661",
+      "bundle": "bundles/Flaman55__RHShortIntervals.tar.gz",
+      "bundle_bytes": 158462,
+      "lean_files": 21,
+      "sha256": "b96d47322f6ade71ef56d75a7f88299bae11fd27ee85445c31379f2497913f26",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:28Z"
+    },
+    "yooeonwoo/maxwell-three-equal-charges-lean": {
+      "full_name": "yooeonwoo/maxwell-three-equal-charges-lean",
+      "head_sha": "2285396e0a9754d453896d84dda8f88407788be4",
+      "bundle": "bundles/yooeonwoo__maxwell-three-equal-charges-lean.tar.gz",
+      "bundle_bytes": 157956,
+      "lean_files": 7,
+      "sha256": "9c3d452f45678ad8d5efc0b4d9fb38b7f843fd0726704537e50c43779d035b0d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:28Z"
+    },
+    "balancedscorpion/lev-olevskii-lattice-cover": {
+      "full_name": "balancedscorpion/lev-olevskii-lattice-cover",
+      "head_sha": "f78b7d12876f95be3bce8b37ee57684d51b21d9c",
+      "bundle": "bundles/balancedscorpion__lev-olevskii-lattice-cover.tar.gz",
+      "bundle_bytes": 96869,
+      "lean_files": 51,
+      "sha256": "eb2c4df9934bc2593e412af758695d6b1b320ae1e6efd4169a6e9c7e8520f4db",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:28Z"
+    },
+    "jjtripodo-lgtm/erdos-708-g4-g5": {
+      "full_name": "jjtripodo-lgtm/erdos-708-g4-g5",
+      "head_sha": "af658b33f0e94f0d11088fd5d07b12af41e1e760",
+      "bundle": "bundles/jjtripodo-lgtm__erdos-708-g4-g5.tar.gz",
+      "bundle_bytes": 139277,
+      "lean_files": 76,
+      "sha256": "fe5f9da91f8100963318619138e2eb9328c83b0a802438ebe2d0240e2f541672",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:28Z"
+    },
+    "jkfarland-bot/Bandparitytower": {
+      "full_name": "jkfarland-bot/Bandparitytower",
+      "head_sha": "7f54871d41e394f7fd1dd6edb3bed01809ce8398",
+      "bundle": "bundles/jkfarland-bot__Bandparitytower.tar.gz",
+      "bundle_bytes": 84894,
+      "lean_files": 28,
+      "sha256": "2958c8ea19aea25a7465a100bc87a7f73d79cdec7e6ea63b00fdfb78e8b2c2f0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:28Z"
+    },
+    "wstrinz/hamiltonicity-oracle-reduction": {
+      "full_name": "wstrinz/hamiltonicity-oracle-reduction",
+      "head_sha": "18fee0e66fdaa4705eae0b2d1494e7abaf31de9c",
+      "bundle": "bundles/wstrinz__hamiltonicity-oracle-reduction.tar.gz",
+      "bundle_bytes": 79220,
+      "lean_files": 103,
+      "sha256": "c7b83a599f2ae05300f51d6f453d1f855c02fb8fc41eba128f245a32cb2ced42",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:28Z"
+    },
+    "JoseClaudioSJr/wolstenholme-lean": {
+      "full_name": "JoseClaudioSJr/wolstenholme-lean",
+      "head_sha": "108ddeb03454b50ab098603d5026e2d033ddee1c",
+      "bundle": "bundles/JoseClaudioSJr__wolstenholme-lean.tar.gz",
+      "bundle_bytes": 41185,
+      "lean_files": 7,
+      "sha256": "4c8addffb8ed39ea537c66fe216ea0738110a979aadfe985a620e127437806c1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:29Z"
+    },
+    "stalex444/salem-theorem": {
+      "full_name": "stalex444/salem-theorem",
+      "head_sha": "01e5b110859cfc64cc8de998797b1d4722bfe14d",
+      "bundle": "bundles/stalex444__salem-theorem.tar.gz",
+      "bundle_bytes": 115418,
+      "lean_files": 14,
+      "sha256": "5feb4eb3b06dde76a6c413ba585148bdfa5fea61edccdcf66bec349e1386bd69",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:29Z"
+    },
+    "jjtripodo-lgtm/symconf59-checker": {
+      "full_name": "jjtripodo-lgtm/symconf59-checker",
+      "head_sha": "584f6394b70afca8ba8e441416eae7b18c9cde5a",
+      "bundle": "bundles/jjtripodo-lgtm__symconf59-checker.tar.gz",
+      "bundle_bytes": 50941,
+      "lean_files": 102,
+      "sha256": "4d8c7b3878a5cbd5ff343a30c879135f4e9b48eae3ead65ee523348e383d1620",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:29Z"
+    },
+    "Attia-Ahmed/lagarias-odlyzko": {
+      "full_name": "Attia-Ahmed/lagarias-odlyzko",
+      "head_sha": "42f19da5722759c40356096f55eb6d5bcc33094e",
+      "bundle": "bundles/Attia-Ahmed__lagarias-odlyzko.tar.gz",
+      "bundle_bytes": 81832,
+      "lean_files": 2,
+      "sha256": "83460d73fedc664282b6f36a7dfcdf85010a96cdaec81a1ff359a8ef27b08f47",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:29Z"
+    },
+    "mathdiscoveries/sweep-acycloids-not-oriented-matroids": {
+      "full_name": "mathdiscoveries/sweep-acycloids-not-oriented-matroids",
+      "head_sha": "193f67d2de94aeb02b8fa64360bceaffa7f28b0d",
+      "bundle": "bundles/mathdiscoveries__sweep-acycloids-not-oriented-matroids.tar.gz",
+      "bundle_bytes": 111730,
+      "lean_files": 16,
+      "sha256": "3cccceb17f5cbd7efbb21db21c7796286599ced812d896cea6f141a31ee2d4d1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:29Z"
+    },
+    "carlok/four-exponentials-trdeg-one-lean": {
+      "full_name": "carlok/four-exponentials-trdeg-one-lean",
+      "head_sha": "25b5e1532b01dc2e91ae0010efb9129340c4a020",
+      "bundle": "bundles/carlok__four-exponentials-trdeg-one-lean.tar.gz",
+      "bundle_bytes": 138880,
+      "lean_files": 58,
+      "sha256": "a570bb2d56d3b7e64270ee77dc29e9bc08b1b970d683c61f985d770f2e51bfc6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:29Z"
     }
   }
 }
