@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T12:37:36Z",
+  "updated_at_utc": "2026-12-26T12:37:41Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -3347,13 +3347,13 @@
     },
     "kongtou20070406/proofline": {
       "full_name": "kongtou20070406/proofline",
-      "head_sha": "5fc3eafedce82d09c3f2e311e1b0f4557f37f3cb",
+      "head_sha": "fd836771b2e58c60f36e495a8b5c494c7f2bb1fb",
       "bundle": "bundles/kongtou20070406__proofline.tar.gz",
-      "bundle_bytes": 48200,
+      "bundle_bytes": 48366,
       "lean_files": 8,
-      "sha256": "cc25093344b9ab17aaeea96bf1e3948c6cd00721c22a71581eb4a892261c443b",
+      "sha256": "7d46c4ae6e8fb2d1681daf17c67155a2a91f7cb144ea0a6a524984cfcdf5a361",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:35:33Z"
+      "updated_at_utc": "2026-12-26T12:35:23Z"
     },
     "leanprover/KLR": {
       "full_name": "leanprover/KLR",
@@ -15545,13 +15545,13 @@
     },
     "fru1tworld/cs-study": {
       "full_name": "fru1tworld/cs-study",
-      "head_sha": "ab8e90ad6a2bc34bd5c15de590239be2ac4eeba0",
+      "head_sha": "c7936790eb0140cc7c2b458bc9fbd748ebf3271c",
       "bundle": "bundles/fru1tworld__cs-study.tar.gz",
       "bundle_bytes": 1235255,
       "lean_files": 139,
-      "sha256": "880257a7170f00c86ddcfcc0b77daa53b279589651cbc24c9567f06cec42086c",
+      "sha256": "bc7f7b2176a18d8ea470db3a62de7ab1f547e98e7b421c3b5503f0d9598fab71",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:42:04Z"
+      "updated_at_utc": "2026-12-26T12:35:25Z"
     },
     "ricfulop/gigalean-lean4": {
       "full_name": "ricfulop/gigalean-lean4",
@@ -15835,13 +15835,13 @@
     },
     "intgrah/metalean": {
       "full_name": "intgrah/metalean",
-      "head_sha": "ecad0577467ac274193cb5c1f424be2d676601dc",
+      "head_sha": "e6fc0031fa048198641d0c998d431a87aa6a0d5a",
       "bundle": "bundles/intgrah__metalean.tar.gz",
-      "bundle_bytes": 611506,
+      "bundle_bytes": 609172,
       "lean_files": 243,
-      "sha256": "a783107255ae3a89ebfc091bd9f695884d137f0156a0cf5e03fbbbf73fa205f9",
+      "sha256": "decc52eb0f0d2ee1be634ab28b082b16306e8a2f25a030989198d776e069e880",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:35:34Z"
+      "updated_at_utc": "2026-12-26T12:35:26Z"
     },
     "robertmartin8/AmericanPutConvexity": {
       "full_name": "robertmartin8/AmericanPutConvexity",
@@ -49402,6 +49402,126 @@
       "sha256": "5efffc3d5e478404bb8de45e6d736f9c64d60e521d09a605891e7e374fe3f772",
       "status": "updated",
       "updated_at_utc": "2026-12-26T12:35:21Z"
+    },
+    "amelieloher/hoermander-rothschild-stein": {
+      "full_name": "amelieloher/hoermander-rothschild-stein",
+      "head_sha": "f589d78f15df6f0ee8776390eeb5b29a868421d9",
+      "bundle": "bundles/amelieloher__hoermander-rothschild-stein.tar.gz",
+      "bundle_bytes": 3911949,
+      "lean_files": 4775,
+      "sha256": "d2770b7dee4d67cb4b675105e09a8f47210dd2c8d76c804825fc32cd9edb98ca",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:21Z"
+    },
+    "burkh4rt/Cayley-Erdos-Gyarfas-Formalized": {
+      "full_name": "burkh4rt/Cayley-Erdos-Gyarfas-Formalized",
+      "head_sha": "111aa033acfab934208ce6b2e0cebecacfd6bd24",
+      "bundle": "bundles/burkh4rt__Cayley-Erdos-Gyarfas-Formalized.tar.gz",
+      "bundle_bytes": 6172468,
+      "lean_files": 735,
+      "sha256": "9b089bbf24db2c14a9b0e92b01a8fcd26be573f6625ffd01a97ebd7fb6133f88",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:21Z"
+    },
+    "sgouezel/IETFree": {
+      "full_name": "sgouezel/IETFree",
+      "head_sha": "48a23a630f39ae7c439b9efcbd03e729c18406fd",
+      "bundle": "bundles/sgouezel__IETFree.tar.gz",
+      "bundle_bytes": 585056,
+      "lean_files": 124,
+      "sha256": "9a13d72a06817f5f4b2c6884c1fcb0c92c201247aa8e4d41bc45dc40d334b413",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:22Z"
+    },
+    "RBarish-UTokyo/LinearTimeTriangulation-ChazelleAlgorithm-Lean4": {
+      "full_name": "RBarish-UTokyo/LinearTimeTriangulation-ChazelleAlgorithm-Lean4",
+      "head_sha": "92cc7745aa026aad3e80e7a72fe88cfbd909614a",
+      "bundle": "bundles/RBarish-UTokyo__LinearTimeTriangulation-ChazelleAlgorithm-Lean4.tar.gz",
+      "bundle_bytes": 5120648,
+      "lean_files": 1493,
+      "sha256": "0da3646be28695d999bdd2818a579694a6388aafb8f5a562bf2c09b4a8d5fe4b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:22Z"
+    },
+    "scottnarmstrong/SuperdiffusionCLT": {
+      "full_name": "scottnarmstrong/SuperdiffusionCLT",
+      "head_sha": "d8420ebc9b031205952253276a1df76d1ee4dc5d",
+      "bundle": "bundles/scottnarmstrong__SuperdiffusionCLT.tar.gz",
+      "bundle_bytes": 5677428,
+      "lean_files": 1984,
+      "sha256": "f60476e0cbc36306da808a8db9d0965a21706911cab1f0e4ca81982bcc7a2a8a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:23Z"
+    },
+    "lgruen/quasi-uniform-sequences-lean": {
+      "full_name": "lgruen/quasi-uniform-sequences-lean",
+      "head_sha": "41cc143bcc9a94a18ff227f4b6951a8828106f7c",
+      "bundle": "bundles/lgruen__quasi-uniform-sequences-lean.tar.gz",
+      "bundle_bytes": 1550018,
+      "lean_files": 560,
+      "sha256": "3ab1a82b79a2214aeaf66965f4d97592621e145af7edce010c435b71b3c39f9a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:23Z"
+    },
+    "pmaronow/superfluidity-palomar": {
+      "full_name": "pmaronow/superfluidity-palomar",
+      "head_sha": "5baea1d13edcb17ec0d7746c8c7ad23ae7ddcd35",
+      "bundle": "bundles/pmaronow__superfluidity-palomar.tar.gz",
+      "bundle_bytes": 5292027,
+      "lean_files": 5084,
+      "sha256": "fd78c631473124ae88fc6213fde756f03fb80b4be93d5e7cc6c81a795ad43ef9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:24Z"
+    },
+    "pmaronow/ec567-palomar": {
+      "full_name": "pmaronow/ec567-palomar",
+      "head_sha": "b1f2ded85275d67b78fada55212fefff54d7c35e",
+      "bundle": "bundles/pmaronow__ec567-palomar.tar.gz",
+      "bundle_bytes": 246412,
+      "lean_files": 110,
+      "sha256": "1105e79220087a07c6620100a9bd5de4fb2d0e2f24a57d88417407073b12ddeb",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:24Z"
+    },
+    "daviddhilbert/special-transformations": {
+      "full_name": "daviddhilbert/special-transformations",
+      "head_sha": "9a6d4faa3c5e7a36b09b9bc2b423187437166827",
+      "bundle": "bundles/daviddhilbert__special-transformations.tar.gz",
+      "bundle_bytes": 1999673,
+      "lean_files": 1085,
+      "sha256": "ab4f8392593960bad0d18fb7033f6448c464f577ece9897da8b49ee7dd47c617",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:24Z"
+    },
+    "roos-j/lean-dfr": {
+      "full_name": "roos-j/lean-dfr",
+      "head_sha": "9c908eccf750ca62f91e569bca707b4c1ed43f05",
+      "bundle": "bundles/roos-j__lean-dfr.tar.gz",
+      "bundle_bytes": 2638751,
+      "lean_files": 66,
+      "sha256": "05e66ef1b5e8504b87ef220e1d79474cfcde8c72025d48e7d6effe31cad7e0d8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:26Z"
+    },
+    "Vlado-V/ideal-generation-projective-points": {
+      "full_name": "Vlado-V/ideal-generation-projective-points",
+      "head_sha": "9782452b468ef34b82717cbb3fb729a19b29646d",
+      "bundle": "bundles/Vlado-V__ideal-generation-projective-points.tar.gz",
+      "bundle_bytes": 7689683,
+      "lean_files": 613,
+      "sha256": "578596a94d39dbd56bfdf061163c8702f1f5fbbe31c229877750987e3a1d1f32",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:26Z"
+    },
+    "jtraverso/refined-absorption-lean": {
+      "full_name": "jtraverso/refined-absorption-lean",
+      "head_sha": "eceb8ee216e11e56e85f2b5db337b10e541b8672",
+      "bundle": "bundles/jtraverso__refined-absorption-lean.tar.gz",
+      "bundle_bytes": 905943,
+      "lean_files": 319,
+      "sha256": "36cb810839b96e28614bcd7db0a26c381ff77b4633e50e6ce9883c6bcce4fe49",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:26Z"
     }
   }
 }
