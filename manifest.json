@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T18:35:55Z",
+  "updated_at_utc": "2026-12-26T18:36:01Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -12575,13 +12575,13 @@
     },
     "0thernes/erdos-142-ten-frontiers": {
       "full_name": "0thernes/erdos-142-ten-frontiers",
-      "head_sha": "cd6e06f2d6a15bbae6663cf277593d45576e866c",
+      "head_sha": "2735d098d6af19b0463a7bc1f6f560bf477255b8",
       "bundle": "bundles/0thernes__erdos-142-ten-frontiers.tar.gz",
-      "bundle_bytes": 123970,
+      "bundle_bytes": 123969,
       "lean_files": 31,
-      "sha256": "9e11e16e79d77853828b140a99fcec876f7943a916e0be02a8d0c75824832f9d",
+      "sha256": "a58986e82a641bfd79f9a0603e38d66d0d26a6444fc468cffa6295125c55ccae",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T12:36:29Z"
+      "updated_at_utc": "2026-12-26T18:34:48Z"
     },
     "gdahia/HypergraphRemovalLemma": {
       "full_name": "gdahia/HypergraphRemovalLemma",
@@ -15055,13 +15055,13 @@
     },
     "mathdiscoveries/optimal-frustration-free-gap-thresholds": {
       "full_name": "mathdiscoveries/optimal-frustration-free-gap-thresholds",
-      "head_sha": "25a1dc30f902e18022e1f4c1acb4e5ab5d41a844",
+      "head_sha": "0bd0c75dfb3976755ce254dde6b03a1e6b32a4d6",
       "bundle": "bundles/mathdiscoveries__optimal-frustration-free-gap-thresholds.tar.gz",
-      "bundle_bytes": 94768,
+      "bundle_bytes": 94765,
       "lean_files": 11,
-      "sha256": "1d0f22f58bc1db50260f4ed2f69c217311420d5a621e46f8b5e571aae1196849",
+      "sha256": "72891e63865c70323f6810e81183328d8499dca23afac43330e9e3b22d9c2007",
       "status": "updated",
-      "updated_at_utc": "2026-12-20T12:36:07Z"
+      "updated_at_utc": "2026-12-26T18:34:48Z"
     },
     "bjoernkjoshanssen/martin": {
       "full_name": "bjoernkjoshanssen/martin",
@@ -36545,13 +36545,13 @@
     },
     "mathdiscoveries/roudneff-conjecture-in-dimension-five": {
       "full_name": "mathdiscoveries/roudneff-conjecture-in-dimension-five",
-      "head_sha": "2636b72daa34167d0609b6219e4d8582b4f44b31",
+      "head_sha": "7326ce386aea1169a4768cff37c9f38d92ae9c8f",
       "bundle": "bundles/mathdiscoveries__roudneff-conjecture-in-dimension-five.tar.gz",
-      "bundle_bytes": 466843,
+      "bundle_bytes": 466874,
       "lean_files": 68,
-      "sha256": "21cae1c3aac7b3bb1adb47479c82b924291eb1654d660fa69418ee964709897d",
+      "sha256": "f21b914171a76d885820ed872260bee462916d3d8078bd5763107b574c25fa42",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:22Z"
+      "updated_at_utc": "2026-12-26T18:34:48Z"
     },
     "VanGogh7777/c183-lean": {
       "full_name": "VanGogh7777/c183-lean",
@@ -43965,13 +43965,13 @@
     },
     "mathdiscoveries/badkobeh-ochem-word-b5": {
       "full_name": "mathdiscoveries/badkobeh-ochem-word-b5",
-      "head_sha": "0ae2d069c899eb6cf855bbff76db591450808285",
+      "head_sha": "7ada6fb5732274920a1c5ddfa7c10699243f397d",
       "bundle": "bundles/mathdiscoveries__badkobeh-ochem-word-b5.tar.gz",
-      "bundle_bytes": 174498,
+      "bundle_bytes": 174504,
       "lean_files": 13,
-      "sha256": "9d7d803e3c9ffac85686ed7257cd51b787d1b1893c2628b4b1723fd83af08c99",
+      "sha256": "91d8efabda5af6f3f2b2443d1d7b9cb1c1a9a8b27ad9522a7fb162288c19552c",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T00:44:33Z"
+      "updated_at_utc": "2026-12-26T18:34:48Z"
     },
     "ixixi/rational-floor-seven-fifths-lean": {
       "full_name": "ixixi/rational-floor-seven-fifths-lean",
@@ -51862,6 +51862,116 @@
       "sha256": "2b4ef856b793f2b9e58d0c2cd47505923adec212b197bf43e48ef38051631797",
       "status": "updated",
       "updated_at_utc": "2026-12-26T18:34:47Z"
+    },
+    "ramonfmir/lean-scheme": {
+      "full_name": "ramonfmir/lean-scheme",
+      "head_sha": "6d3ec18fecfd174b79d0ce5c85a783f326dd50f6",
+      "bundle": "bundles/ramonfmir__lean-scheme.tar.gz",
+      "bundle_bytes": 100748,
+      "lean_files": 65,
+      "sha256": "f556a4fb50de86224a2a5179a0e4643a9ae43c737079c199670610ea9e69aa61",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:47Z"
+    },
+    "mmislan/palomar-p080-phosphorylation-attainment": {
+      "full_name": "mmislan/palomar-p080-phosphorylation-attainment",
+      "head_sha": "44cb5b18313448ede0f9e0df869c538602ffc66d",
+      "bundle": "bundles/mmislan__palomar-p080-phosphorylation-attainment.tar.gz",
+      "bundle_bytes": 12298,
+      "lean_files": 8,
+      "sha256": "5743ef173639401f7b1e2a526d0181e1fb30e0dc8067ee1190c1a8bb6906427c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:47Z"
+    },
+    "rwst/Square-Roots": {
+      "full_name": "rwst/Square-Roots",
+      "head_sha": "e3184902f13967b9f20f37244b3d1c30610ca846",
+      "bundle": "bundles/rwst__Square-Roots.tar.gz",
+      "bundle_bytes": 70137,
+      "lean_files": 14,
+      "sha256": "c595ed833b35c9f5f0d829dcf8c4e06b2bbe37d42f3489313806c015a1a75727",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:47Z"
+    },
+    "mbucic4/Nearly-spanning-Lovasz": {
+      "full_name": "mbucic4/Nearly-spanning-Lovasz",
+      "head_sha": "7f2728d07ce648ed74cae08bbfa7084b9ec13f4b",
+      "bundle": "bundles/mbucic4__Nearly-spanning-Lovasz.tar.gz",
+      "bundle_bytes": 523773,
+      "lean_files": 154,
+      "sha256": "35eb81ec04ed7f6a0cc31948a2177f973d72351fca1b59b1a80b7be5079eae13",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:47Z"
+    },
+    "mmislan/palomar-p003-d-unstable-cores": {
+      "full_name": "mmislan/palomar-p003-d-unstable-cores",
+      "head_sha": "95798cfde0bf77c95f63d211b18c19cb63c9cad8",
+      "bundle": "bundles/mmislan__palomar-p003-d-unstable-cores.tar.gz",
+      "bundle_bytes": 45696,
+      "lean_files": 26,
+      "sha256": "b9358eb076820df7becf0db113c1ed5ca33efd8dc010b8d92f6fbe5359a0f4fc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:47Z"
+    },
+    "mmislan/palomar-p004-optimal-affinity-counterexample": {
+      "full_name": "mmislan/palomar-p004-optimal-affinity-counterexample",
+      "head_sha": "50199f4bc2999fb43a0486dcb7571f9dfd333ff2",
+      "bundle": "bundles/mmislan__palomar-p004-optimal-affinity-counterexample.tar.gz",
+      "bundle_bytes": 10171,
+      "lean_files": 9,
+      "sha256": "9f447cc848c5f0ea1ccb699d81dfb0e9bb4ed500e3c2a38a56df3f4b76aac48e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:48Z"
+    },
+    "mmislan/palomar-p012-sparse-raf-exclusion": {
+      "full_name": "mmislan/palomar-p012-sparse-raf-exclusion",
+      "head_sha": "324c7903021c54c3ee140637a98aef8766ec348b",
+      "bundle": "bundles/mmislan__palomar-p012-sparse-raf-exclusion.tar.gz",
+      "bundle_bytes": 43035,
+      "lean_files": 54,
+      "sha256": "84cd5528e7fb21ff376b0a4efec11117c7ac9f76bfaadc080c3b8f19a5717282",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:48Z"
+    },
+    "CoolRmal/NKBesicovitch": {
+      "full_name": "CoolRmal/NKBesicovitch",
+      "head_sha": "e12e5981d840eb5ebdc25403691b3c63a9c7aff8",
+      "bundle": "bundles/CoolRmal__NKBesicovitch.tar.gz",
+      "bundle_bytes": 277413,
+      "lean_files": 330,
+      "sha256": "f4ad1582e7e55aae32fc2600ca78ccbcd4cf9f65b874b3b24c96817f6294be2c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:48Z"
+    },
+    "romac/moonglow": {
+      "full_name": "romac/moonglow",
+      "head_sha": "8d3d2e9e9e1bc93b47b249b3951ff00b3e8f9ac2",
+      "bundle": "bundles/romac__moonglow.tar.gz",
+      "bundle_bytes": 76386,
+      "lean_files": 37,
+      "sha256": "4887fc2f91005a555180c459c20473b088f17f88f04127ac9cd5da3364640ce5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:48Z"
+    },
+    "jfairfaxball-348/ProbStack-Random-Stacking-on-Trees": {
+      "full_name": "jfairfaxball-348/ProbStack-Random-Stacking-on-Trees",
+      "head_sha": "ced67339f9289364a8c131bf2036af0502e2c08c",
+      "bundle": "bundles/jfairfaxball-348__ProbStack-Random-Stacking-on-Trees.tar.gz",
+      "bundle_bytes": 33345,
+      "lean_files": 16,
+      "sha256": "581adfc8d0e876e60d33c9ecd007abaec59ed2b393799f4067a8b70162b366d0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:48Z"
+    },
+    "jfairfaxball-348/Greedy-Uniformity-on-Trees": {
+      "full_name": "jfairfaxball-348/Greedy-Uniformity-on-Trees",
+      "head_sha": "a4c4493a5fff82dfb085f59de41393b862af63a3",
+      "bundle": "bundles/jfairfaxball-348__Greedy-Uniformity-on-Trees.tar.gz",
+      "bundle_bytes": 54563,
+      "lean_files": 33,
+      "sha256": "6d59a6a989807b2aa8022ff04b08723bbfe562847309fbd2f08295c4a317a9e0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:48Z"
     }
   }
 }
