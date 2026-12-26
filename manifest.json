@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T06:42:25Z",
+  "updated_at_utc": "2026-12-26T12:34:12Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -44772,6 +44772,156 @@
       "sha256": "05550799734cf2c23c214044f262dbf11bddb3a696d3249f2ed49efbb97a8ea1",
       "status": "updated",
       "updated_at_utc": "2026-12-26T00:50:29Z"
+    },
+    "jtraverso/rudasova-sotak-equitable-strong": {
+      "full_name": "jtraverso/rudasova-sotak-equitable-strong",
+      "head_sha": "57535a7c821a3186349a815482b5e3a4b987d9d6",
+      "bundle": "bundles/jtraverso__rudasova-sotak-equitable-strong.tar.gz",
+      "bundle_bytes": 8141,
+      "lean_files": 2,
+      "sha256": "903a061098ca4d09af2add6bc38b9d995fa68cbedd5ebfd8e5de03b43d9c8c42",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:10Z"
+    },
+    "AItoBit/restricted-sumsets-counterexamples": {
+      "full_name": "AItoBit/restricted-sumsets-counterexamples",
+      "head_sha": "f2fec945b6c156edec290e15a7ab54bd3db2ba7c",
+      "bundle": "bundles/AItoBit__restricted-sumsets-counterexamples.tar.gz",
+      "bundle_bytes": 5134,
+      "lean_files": 4,
+      "sha256": "1fb0a9df13cecdb1725de15beeb4779875ca2cbf3cf79743a56c9d31650e90ca",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:10Z"
+    },
+    "jtraverso/vizing-adjacency-lemmas": {
+      "full_name": "jtraverso/vizing-adjacency-lemmas",
+      "head_sha": "ef2c05cff377f965f9274b578b96133bf42b52af",
+      "bundle": "bundles/jtraverso__vizing-adjacency-lemmas.tar.gz",
+      "bundle_bytes": 10468,
+      "lean_files": 2,
+      "sha256": "41b2618fe9a8ab870b2eddc2b2f80854e87f69deec7210d407efe0e9b2bf8823",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:10Z"
+    },
+    "Arth-Singh/ramsey-r55-lower-bound": {
+      "full_name": "Arth-Singh/ramsey-r55-lower-bound",
+      "head_sha": "9128e900ed3de9429e1dab817d93b308a054e104",
+      "bundle": "bundles/Arth-Singh__ramsey-r55-lower-bound.tar.gz",
+      "bundle_bytes": 11594,
+      "lean_files": 4,
+      "sha256": "f75910aa64055a4ed1a9aed13325059077b44cf80817ff649b71ee5b49577e3e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:10Z"
+    },
+    "jtraverso/fournier-class-one": {
+      "full_name": "jtraverso/fournier-class-one",
+      "head_sha": "b7baf7b17023d2a2a6dd9650c0706fcabb3bc227",
+      "bundle": "bundles/jtraverso__fournier-class-one.tar.gz",
+      "bundle_bytes": 10092,
+      "lean_files": 3,
+      "sha256": "5ca334a2a47cea53366c5c42fb88a990656d22370b7c70b6cc3c989349e9a7d2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:11Z"
+    },
+    "AItoBit/erdos374-palomar": {
+      "full_name": "AItoBit/erdos374-palomar",
+      "head_sha": "40857297956c031d92b1bc30b007a46575c60c5d",
+      "bundle": "bundles/AItoBit__erdos374-palomar.tar.gz",
+      "bundle_bytes": 8400,
+      "lean_files": 3,
+      "sha256": "b95c6062cbe21771d6e490e54bc99028eb53b4da13c103ca7704d912ef93601b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:11Z"
+    },
+    "jtraverso/gallai-roy": {
+      "full_name": "jtraverso/gallai-roy",
+      "head_sha": "e737218bf80c3d3684d670f5f8aa9a8257e1a52f",
+      "bundle": "bundles/jtraverso__gallai-roy.tar.gz",
+      "bundle_bytes": 10505,
+      "lean_files": 3,
+      "sha256": "374369bc62a535ba54c3bb5e79d33ef7ee5d0203c7d959da6de1258b42c673b8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:11Z"
+    },
+    "jtraverso/regular-subgraphs": {
+      "full_name": "jtraverso/regular-subgraphs",
+      "head_sha": "daea9b30d10bfae6c75ba7be5904080119bbbdba",
+      "bundle": "bundles/jtraverso__regular-subgraphs.tar.gz",
+      "bundle_bytes": 10384,
+      "lean_files": 3,
+      "sha256": "191d5057c6d7b64f8e51e7301e63cca5afc99cd296ec9c1b746d3cecb5caf8ab",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:11Z"
+    },
+    "jtraverso/graham-pollak": {
+      "full_name": "jtraverso/graham-pollak",
+      "head_sha": "68d32f0faf102fc1716ac89ffc861eefe897e749",
+      "bundle": "bundles/jtraverso__graham-pollak.tar.gz",
+      "bundle_bytes": 9826,
+      "lean_files": 3,
+      "sha256": "5fe0dcc64febf6538bca54803e404747980b6ea13259a3d6d7c89e2498229111",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:11Z"
+    },
+    "jtraverso/ramsey-graph-bounds": {
+      "full_name": "jtraverso/ramsey-graph-bounds",
+      "head_sha": "562986a7ce9edf086c20b3a2b8c7d5ace2ffd843",
+      "bundle": "bundles/jtraverso__ramsey-graph-bounds.tar.gz",
+      "bundle_bytes": 11766,
+      "lean_files": 3,
+      "sha256": "3ef7133e1551b6f63bd0caf0e832ceb251376c8f3bad5b8780a1db66d827a394",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:11Z"
+    },
+    "karlesmarin/johnson-bound-palomar": {
+      "full_name": "karlesmarin/johnson-bound-palomar",
+      "head_sha": "6eb8dad56bc31d0e5b0b64ad0931281bcbd71703",
+      "bundle": "bundles/karlesmarin__johnson-bound-palomar.tar.gz",
+      "bundle_bytes": 9719,
+      "lean_files": 2,
+      "sha256": "4bb2148610744e4f5c85018f74a4cd49a526df0802f896ea375e3a6aa18eea12",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:11Z"
+    },
+    "jtraverso/walecki-decompositions": {
+      "full_name": "jtraverso/walecki-decompositions",
+      "head_sha": "5e8a6eab7b0c8dacc4eb41b5c480bb90ed449a0e",
+      "bundle": "bundles/jtraverso__walecki-decompositions.tar.gz",
+      "bundle_bytes": 13161,
+      "lean_files": 4,
+      "sha256": "438631927823826ddcb3dbb213bd890dc108d3d762c203d17e6a56dc33353006",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:11Z"
+    },
+    "jtraverso/robbins-strong-orientation": {
+      "full_name": "jtraverso/robbins-strong-orientation",
+      "head_sha": "076e734e9949720d3e4fcc2cc3cad4284871442c",
+      "bundle": "bundles/jtraverso__robbins-strong-orientation.tar.gz",
+      "bundle_bytes": 11186,
+      "lean_files": 4,
+      "sha256": "69e9a4539a56a0ffaacdf6cdb4928862f5acbbfebc3165dafcac05d3dfa3fc09",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:12Z"
+    },
+    "jtraverso/komlos-szemeredi-hamiltonicity": {
+      "full_name": "jtraverso/komlos-szemeredi-hamiltonicity",
+      "head_sha": "9a69e6d92eb29200d50580b9a54d07a4b37c28b8",
+      "bundle": "bundles/jtraverso__komlos-szemeredi-hamiltonicity.tar.gz",
+      "bundle_bytes": 10994,
+      "lean_files": 2,
+      "sha256": "f954e02071c26e720c0abf29a102cfa5739dd5a1596110b149427ecec803ffc3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:12Z"
+    },
+    "stokes/erdos835-palomar": {
+      "full_name": "stokes/erdos835-palomar",
+      "head_sha": "3a8d4cb348203b172c050917eaf1fa03679f002f",
+      "bundle": "bundles/stokes__erdos835-palomar.tar.gz",
+      "bundle_bytes": 12615,
+      "lean_files": 3,
+      "sha256": "ec602549a6c0e3db9bec4ea5a64653ad3dada13aa5b675ff3035c80be49e49b3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:12Z"
     }
   }
 }
