@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T12:36:29Z",
+  "updated_at_utc": "2026-12-26T12:36:35Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -14305,13 +14305,13 @@
     },
     "pae-labs/Diffo": {
       "full_name": "pae-labs/Diffo",
-      "head_sha": "4dcbcbe86367ace8f575f39401f8c4570bd5d693",
+      "head_sha": "61790c6a2c8bbafec586601c7db180fe6f3feaac",
       "bundle": "bundles/pae-labs__Diffo.tar.gz",
-      "bundle_bytes": 30221,
+      "bundle_bytes": 30217,
       "lean_files": 25,
-      "sha256": "24d5e78280c0bd958e193e2edcfb4198c142335e429d561107856671a99ba2fe",
+      "sha256": "4686b0be3b5932c32993f5fed3c5432536de84d6d8e33dc66574decf06fdfb1d",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T00:42:22Z"
+      "updated_at_utc": "2026-12-26T12:34:47Z"
     },
     "NitheeshWorks/lean-multipart": {
       "full_name": "NitheeshWorks/lean-multipart",
@@ -33325,13 +33325,13 @@
     },
     "ysf/lean-proofs": {
       "full_name": "ysf/lean-proofs",
-      "head_sha": "316a9b9140cf37e4632a1c3345be1fe8921f0f6c",
+      "head_sha": "b4155f58ace98e41e29aabeb6b7e5512ac2e8a17",
       "bundle": "bundles/ysf__lean-proofs.tar.gz",
-      "bundle_bytes": 303709,
+      "bundle_bytes": 303715,
       "lean_files": 26,
-      "sha256": "0eb8fd89950165d73c5058d5ff3482c0b16ac8e6e58819a222cf079b63369911",
+      "sha256": "77c55dc8621546045c1098945701a896663e13b97ccd0bf20ff3d6e97ec71f4a",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T06:39:43Z"
+      "updated_at_utc": "2026-12-26T12:34:47Z"
     },
     "hyperpolymath/marches": {
       "full_name": "hyperpolymath/marches",
@@ -47822,6 +47822,136 @@
       "sha256": "97e4a07b97d58d038b3ea00dd2fcc9837db65773a55d1b1e0de770bfdd7a7417",
       "status": "updated",
       "updated_at_utc": "2026-12-26T12:34:46Z"
+    },
+    "daviddhilbert/ACVF-QE": {
+      "full_name": "daviddhilbert/ACVF-QE",
+      "head_sha": "3e4c4e63ad72344b0bfb589d61cc2d2d5d25c74f",
+      "bundle": "bundles/daviddhilbert__ACVF-QE.tar.gz",
+      "bundle_bytes": 219924,
+      "lean_files": 99,
+      "sha256": "1e421cd9ce50adbe637d93684bb2bea78191d294c122669b64196f623985c742",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:46Z"
+    },
+    "pragyaangaur/Real-Power-Cauchy-Schwarz": {
+      "full_name": "pragyaangaur/Real-Power-Cauchy-Schwarz",
+      "head_sha": "77dc3b5ad804ef3956ae0809167ad38e4e28c37a",
+      "bundle": "bundles/pragyaangaur__Real-Power-Cauchy-Schwarz.tar.gz",
+      "bundle_bytes": 28100,
+      "lean_files": 7,
+      "sha256": "86b8ae03cfd8dd1196118b7122850e78acba5af26283b1b34e49dd781f3be1ff",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:47Z"
+    },
+    "mmislan/palomar-p036-quotient-channel-raf-limit": {
+      "full_name": "mmislan/palomar-p036-quotient-channel-raf-limit",
+      "head_sha": "12b505dcc1ccc5ee2d06b32692af201d452a2a7c",
+      "bundle": "bundles/mmislan__palomar-p036-quotient-channel-raf-limit.tar.gz",
+      "bundle_bytes": 177020,
+      "lean_files": 203,
+      "sha256": "05c80d00f8d43e7028e4af6dd416c07df1edb503ff591e91420c69800c26b210",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:47Z"
+    },
+    "AIV5/mmrank21": {
+      "full_name": "AIV5/mmrank21",
+      "head_sha": "bcb9b1d3cfb03a7286d5494b4a1fdafe027d2777",
+      "bundle": "bundles/AIV5__mmrank21.tar.gz",
+      "bundle_bytes": 231398,
+      "lean_files": 197,
+      "sha256": "8d53ca7be9a37e3f6c6a2eb58a4b5c86aa10b15ad8e9cf80b3325d6c4a6e9d02",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:47Z"
+    },
+    "IsaacRudich/SubexponentialDeterministicFactoring": {
+      "full_name": "IsaacRudich/SubexponentialDeterministicFactoring",
+      "head_sha": "c91cc3f4947caca8977e81a5d14244f73b5ae2b1",
+      "bundle": "bundles/IsaacRudich__SubexponentialDeterministicFactoring.tar.gz",
+      "bundle_bytes": 434855,
+      "lean_files": 146,
+      "sha256": "57f9dde8d9e9ed6e5f99d60e3b45f7d77e6c65e3f996edc1534e93c6829d2a28",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:47Z"
+    },
+    "MColbrook/Proof-of-the-spectral-isometry-conjecture-for-C-star-algebras": {
+      "full_name": "MColbrook/Proof-of-the-spectral-isometry-conjecture-for-C-star-algebras",
+      "head_sha": "223af31af2ac47c1a956c9271b52a9257ac219d0",
+      "bundle": "bundles/MColbrook__Proof-of-the-spectral-isometry-conjecture-for-C-star-algebras.tar.gz",
+      "bundle_bytes": 661198,
+      "lean_files": 360,
+      "sha256": "caff4d3a7d87feae0b29b36a65086140f6147218587ec1a6dc52bc8c6658824e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:47Z"
+    },
+    "david44hello/paper_strong-exchange-phase-separation-t-j-model": {
+      "full_name": "david44hello/paper_strong-exchange-phase-separation-t-j-model",
+      "head_sha": "e23f1bd0af66b95506c8a41862fd01765b0c6633",
+      "bundle": "bundles/david44hello__paper_strong-exchange-phase-separation-t-j-model.tar.gz",
+      "bundle_bytes": 100195,
+      "lean_files": 15,
+      "sha256": "74bdba0990da7e6345a4801b6c5076a1189f3d7a3246fd54adf50a937617c273",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:47Z"
+    },
+    "igor-kortchemski/freezing-growth-rrt": {
+      "full_name": "igor-kortchemski/freezing-growth-rrt",
+      "head_sha": "65364b9d46657db8ec72a8a212911568ce5a7e4a",
+      "bundle": "bundles/igor-kortchemski__freezing-growth-rrt.tar.gz",
+      "bundle_bytes": 502872,
+      "lean_files": 361,
+      "sha256": "ec6705490a0dd40ed0b7e8596f269fa0ba058fac4c658f4cfe6d0bc4f60a660e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:48Z"
+    },
+    "nitromannitol/Unique-Continuation-Planar": {
+      "full_name": "nitromannitol/Unique-Continuation-Planar",
+      "head_sha": "cb574a457415012b5f700122c7b9ddd6709c96f2",
+      "bundle": "bundles/nitromannitol__Unique-Continuation-Planar.tar.gz",
+      "bundle_bytes": 406880,
+      "lean_files": 256,
+      "sha256": "3249944ee26d0b8f1ef22fb6bd93440e09674a9ed82f5602af646941562d73b4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:48Z"
+    },
+    "sangiloum/t-perfect-graph-50": {
+      "full_name": "sangiloum/t-perfect-graph-50",
+      "head_sha": "6301e85869f500458f9ca8cbf76391aab238fea5",
+      "bundle": "bundles/sangiloum__t-perfect-graph-50.tar.gz",
+      "bundle_bytes": 159322,
+      "lean_files": 231,
+      "sha256": "cdd82a5bdafeccf683f1bcbad3a6690ad9c06dbc94b81424a70c2bade577b268",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:48Z"
+    },
+    "geogleswift-glitch/fixed-force-anomalous-dissipation-lean": {
+      "full_name": "geogleswift-glitch/fixed-force-anomalous-dissipation-lean",
+      "head_sha": "04fc7a6528fb8111ccb36bbe64111c299a700f88",
+      "bundle": "bundles/geogleswift-glitch__fixed-force-anomalous-dissipation-lean.tar.gz",
+      "bundle_bytes": 586821,
+      "lean_files": 238,
+      "sha256": "f4b5d1fbc18d95fa8c1831e87ac4d5ace99b022cd480be5fbe19197f42e3dbab",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:48Z"
+    },
+    "Manzatto/conditional-stable-laws": {
+      "full_name": "Manzatto/conditional-stable-laws",
+      "head_sha": "aa1361dd32ddc3383c9c0440318b3a40293d478e",
+      "bundle": "bundles/Manzatto__conditional-stable-laws.tar.gz",
+      "bundle_bytes": 604665,
+      "lean_files": 238,
+      "sha256": "f43e92fcabd28be0dfb63fb567a487cf02c1169556c4cb4dfa322d46769c230c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:48Z"
+    },
+    "jtraverso/edmonds-matching-polytope": {
+      "full_name": "jtraverso/edmonds-matching-polytope",
+      "head_sha": "6198b8314ac88a5638120fcf15d5b58c024caaab",
+      "bundle": "bundles/jtraverso__edmonds-matching-polytope.tar.gz",
+      "bundle_bytes": 29542,
+      "lean_files": 9,
+      "sha256": "01207fc1bb641b0b247b468539a4d75576832dde3514e966033aefc71bc6ccff",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:48Z"
     }
   }
 }
