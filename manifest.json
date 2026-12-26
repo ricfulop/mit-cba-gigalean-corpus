@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T18:36:06Z",
+  "updated_at_utc": "2026-12-26T18:36:11Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -16835,13 +16835,13 @@
     },
     "mathdiscoveries/lehmer-mahler-measure": {
       "full_name": "mathdiscoveries/lehmer-mahler-measure",
-      "head_sha": "97964c8336db006d1fa79e8df988f39c7515d073",
+      "head_sha": "e4440cc5f08d8b82a2e1f8adcd32a093249e9d03",
       "bundle": "bundles/mathdiscoveries__lehmer-mahler-measure.tar.gz",
-      "bundle_bytes": 135367,
+      "bundle_bytes": 135362,
       "lean_files": 12,
-      "sha256": "2828c098ea919ea0cc93d479f8ce8e610947f67c76ed8ff36937e4410ab134a4",
+      "sha256": "fa36f44ee78c223066d258a4ca52b4aaeecd30fb67aae21d5eb867e3c49e2821",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:35:16Z"
+      "updated_at_utc": "2026-12-26T18:34:50Z"
     },
     "jjtripodo-lgtm/erdos-708-unrestricted": {
       "full_name": "jjtripodo-lgtm/erdos-708-unrestricted",
@@ -44035,13 +44035,13 @@
     },
     "mathdiscoveries/syt-hook-conjecture-refutation": {
       "full_name": "mathdiscoveries/syt-hook-conjecture-refutation",
-      "head_sha": "c2906010331d9822532e03e184772ee12c91334c",
+      "head_sha": "31eed1c2828f321d54cf133466a3ac7300e5235f",
       "bundle": "bundles/mathdiscoveries__syt-hook-conjecture-refutation.tar.gz",
-      "bundle_bytes": 386542,
+      "bundle_bytes": 386818,
       "lean_files": 66,
-      "sha256": "8f5956ce4eaa429ce286a042c5893551e8902362fc92ed2ef6cf71be4f8bfb20",
+      "sha256": "8410d8b0225fdbe470f9fa6390878289468a14323a9d5ac85a7d91f098641e04",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T06:39:43Z"
+      "updated_at_utc": "2026-12-26T18:34:52Z"
     },
     "dracoanguis/temporal-graphs": {
       "full_name": "dracoanguis/temporal-graphs",
@@ -52102,6 +52102,136 @@
       "sha256": "c515eebfc33802e76b22ad758221162ad02864873e208216268ab940b16e8b44",
       "status": "updated",
       "updated_at_utc": "2026-12-26T18:34:50Z"
+    },
+    "mmislan/palomar-p082-acr-zero-divisors": {
+      "full_name": "mmislan/palomar-p082-acr-zero-divisors",
+      "head_sha": "a2bcfab8f3015df957bc20da1db66cbf1ae98bd0",
+      "bundle": "bundles/mmislan__palomar-p082-acr-zero-divisors.tar.gz",
+      "bundle_bytes": 29036,
+      "lean_files": 30,
+      "sha256": "53628136f1af02d23e25c988fb1b1c7e2336fc37f50a375ba3bf4319dcaa58ff",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:50Z"
+    },
+    "nimaanari/formalization-beyond-bethe": {
+      "full_name": "nimaanari/formalization-beyond-bethe",
+      "head_sha": "325cda6d2118870f7f121a9a986b7ea9ffdd7a26",
+      "bundle": "bundles/nimaanari__formalization-beyond-bethe.tar.gz",
+      "bundle_bytes": 746637,
+      "lean_files": 271,
+      "sha256": "d56dac74bffe740932a8aa1003165a9473d6d599ae5c44fbf71dc729c0f47e3f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:50Z"
+    },
+    "insammael/stable-marriage-f6": {
+      "full_name": "insammael/stable-marriage-f6",
+      "head_sha": "2bbce71bd8dedafd31539ed6a7a5cd71b12f50d6",
+      "bundle": "bundles/insammael__stable-marriage-f6.tar.gz",
+      "bundle_bytes": 36389,
+      "lean_files": 10,
+      "sha256": "b79b86f32690790e9488aa24b5560abbbb781bd51d88be530f75c4a48232ccb3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:50Z"
+    },
+    "philipp-svinger/Math_Lean_Palomar_Vanishing-Horizon-Boundary-Reg": {
+      "full_name": "philipp-svinger/Math_Lean_Palomar_Vanishing-Horizon-Boundary-Reg",
+      "head_sha": "b90e5cc8ac0d36dfedd84cbfe517acc58cbc1a4a",
+      "bundle": "bundles/philipp-svinger__Math_Lean_Palomar_Vanishing-Horizon-Boundary-Reg.tar.gz",
+      "bundle_bytes": 812549,
+      "lean_files": 113,
+      "sha256": "3c9f9b1a28ae76c4dc0a5f00b45122b02200d76cd4fa5f437d12cfd434f0c3c4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:51Z"
+    },
+    "xiangyazi24/palomar-qseries-row-factorization": {
+      "full_name": "xiangyazi24/palomar-qseries-row-factorization",
+      "head_sha": "702c524cd8bc70867c918c23039680e7adf48bf8",
+      "bundle": "bundles/xiangyazi24__palomar-qseries-row-factorization.tar.gz",
+      "bundle_bytes": 394620,
+      "lean_files": 44,
+      "sha256": "1e1d28eaddf9531b3716f9fffdb48814f3047cc2ba83e6d80740cefe48123a4a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:51Z"
+    },
+    "srush/lean-transformer": {
+      "full_name": "srush/lean-transformer",
+      "head_sha": "e60e7f13c86ef7f64677de6893fd9066fe85fc72",
+      "bundle": "bundles/srush__lean-transformer.tar.gz",
+      "bundle_bytes": 14517,
+      "lean_files": 1,
+      "sha256": "5564c41dde34dc0f579b1ca0ba7407a31557bc3234f059b35e57d481c3ac3de6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:51Z"
+    },
+    "bjbraams/lean-LCS": {
+      "full_name": "bjbraams/lean-LCS",
+      "head_sha": "393ca8e9f4b35927bb8530968ecff449201b3d7f",
+      "bundle": "bundles/bjbraams__lean-LCS.tar.gz",
+      "bundle_bytes": 248575,
+      "lean_files": 113,
+      "sha256": "c1a0ad500eab4a13fb9c786b41c41a64934f410252efbe32d1daf0ec41bb45c8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:51Z"
+    },
+    "lengyijun/goldbach_tm": {
+      "full_name": "lengyijun/goldbach_tm",
+      "head_sha": "6cd292062516a0a14ea1b34f2ab75154cae7ab1e",
+      "bundle": "bundles/lengyijun__goldbach_tm.tar.gz",
+      "bundle_bytes": 22272,
+      "lean_files": 21,
+      "sha256": "7db59fa2cbd4bc7362c59fbafaf46e7c7c21dc7a7e9fc66bb610a9d52c195bfa",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:51Z"
+    },
+    "mmislan/palomar-p026-nonnegative-degradation-unistationarity": {
+      "full_name": "mmislan/palomar-p026-nonnegative-degradation-unistationarity",
+      "head_sha": "f8d9da22ab2743054412b71177e4dbc5fb6ac993",
+      "bundle": "bundles/mmislan__palomar-p026-nonnegative-degradation-unistationarity.tar.gz",
+      "bundle_bytes": 208070,
+      "lean_files": 93,
+      "sha256": "e2f4dac38bce747577396277b860c6dc4538498148423c87bf213ded70b962c5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:51Z"
+    },
+    "xiangyazi24/palomar-hahn-hecke-appell": {
+      "full_name": "xiangyazi24/palomar-hahn-hecke-appell",
+      "head_sha": "b9d84fd9f905605b3956f974f50ed41ee59d54e2",
+      "bundle": "bundles/xiangyazi24__palomar-hahn-hecke-appell.tar.gz",
+      "bundle_bytes": 207010,
+      "lean_files": 23,
+      "sha256": "653059f8231729371fec77f788be539bd496d097c5aba1f32ce27aad4b98d19a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:51Z"
+    },
+    "schildep/verified-polygon-intersection": {
+      "full_name": "schildep/verified-polygon-intersection",
+      "head_sha": "26f5110a5b22cd1493d6a0ec5ce106f1e10cac1e",
+      "bundle": "bundles/schildep__verified-polygon-intersection.tar.gz",
+      "bundle_bytes": 409987,
+      "lean_files": 47,
+      "sha256": "9e62e3b778d48d8581286b1f07612b6ed41ec3f63a0308d8305161102c999ed1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:52Z"
+    },
+    "plasma-ai/erdos-809": {
+      "full_name": "plasma-ai/erdos-809",
+      "head_sha": "bc0cc9f49a8e251f7468f0304c051832e635e791",
+      "bundle": "bundles/plasma-ai__erdos-809.tar.gz",
+      "bundle_bytes": 257849,
+      "lean_files": 196,
+      "sha256": "c98e77e40107acdb3f05919b543139bd44cd74daeb5da70a751410647f5c5c84",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:52Z"
+    },
+    "shhyang/n4code_lean": {
+      "full_name": "shhyang/n4code_lean",
+      "head_sha": "1a501146e430d46c355aa937689f88f24e5ea822",
+      "bundle": "bundles/shhyang__n4code_lean.tar.gz",
+      "bundle_bytes": 291413,
+      "lean_files": 17,
+      "sha256": "5e4a8c86ee245ae45fbe4dbd26f06b2de85cf1332efd43bc0ca3364a964619c8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:52Z"
     }
   }
 }
