@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T12:36:35Z",
+  "updated_at_utc": "2026-12-26T12:36:40Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -31125,13 +31125,13 @@
     },
     "EgoFakeFantasy/PCFAlephOmega4": {
       "full_name": "EgoFakeFantasy/PCFAlephOmega4",
-      "head_sha": "c9632115a553dcb3b6120b2946d894421f83d7d3",
+      "head_sha": "eb10f944904e5418bbd89d148010d0d81b9c7215",
       "bundle": "bundles/EgoFakeFantasy__PCFAlephOmega4.tar.gz",
-      "bundle_bytes": 200168,
-      "lean_files": 30,
-      "sha256": "80f5a0ce4962a4659c00402ba805870438d2706aced775f481abc8d0cf85cb83",
+      "bundle_bytes": 201211,
+      "lean_files": 31,
+      "sha256": "f974a236409f23dc3c5a9913555b38aa7522a5ec02ffb9dc66bd5f7e4d6511c9",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T06:41:45Z"
+      "updated_at_utc": "2026-12-26T12:34:50Z"
     },
     "Polarnova/ProbabilityApproximation": {
       "full_name": "Polarnova/ProbabilityApproximation",
@@ -47952,6 +47952,146 @@
       "sha256": "01207fc1bb641b0b247b468539a4d75576832dde3514e966033aefc71bc6ccff",
       "status": "updated",
       "updated_at_utc": "2026-12-26T12:34:48Z"
+    },
+    "bocowgill/tiered-matching-concentration": {
+      "full_name": "bocowgill/tiered-matching-concentration",
+      "head_sha": "db88f8cf58bd0fda9685c031d8ea7dbf5bb216c7",
+      "bundle": "bundles/bocowgill__tiered-matching-concentration.tar.gz",
+      "bundle_bytes": 410290,
+      "lean_files": 100,
+      "sha256": "0c8c7041d9036a3f04d5228217d702368f8fb4e21d3d9d114d20872543532686",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:48Z"
+    },
+    "jtraverso/latinon-entropy-ldp-lean": {
+      "full_name": "jtraverso/latinon-entropy-ldp-lean",
+      "head_sha": "86429c6fafc19f783f05ae0c5f9b90e2a6d87c0e",
+      "bundle": "bundles/jtraverso__latinon-entropy-ldp-lean.tar.gz",
+      "bundle_bytes": 501289,
+      "lean_files": 338,
+      "sha256": "db1f5af187fc0d61e4963006b3f6338b6a77919a99f52d49741a4ef398d52a2f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:48Z"
+    },
+    "igor-kortchemski/rare-subtree-patterns": {
+      "full_name": "igor-kortchemski/rare-subtree-patterns",
+      "head_sha": "44f020f8d491e07999a0f234a721705e14345f4e",
+      "bundle": "bundles/igor-kortchemski__rare-subtree-patterns.tar.gz",
+      "bundle_bytes": 382258,
+      "lean_files": 112,
+      "sha256": "755316c3bfc6689609778276d2b127f17bf53af25586d7a03392c53e89430e20",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:48Z"
+    },
+    "gdahia/ChangFreimanRuzsa": {
+      "full_name": "gdahia/ChangFreimanRuzsa",
+      "head_sha": "da628e51daae8e69d9b9801f6fac2e7d82350d18",
+      "bundle": "bundles/gdahia__ChangFreimanRuzsa.tar.gz",
+      "bundle_bytes": 93618,
+      "lean_files": 32,
+      "sha256": "ac002d221c9cbcf44e85c1ee4458c509a8274c1b901d174af5a48cfb95297ab4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:49Z"
+    },
+    "tejasvi/lean4body-optimal-bound": {
+      "full_name": "tejasvi/lean4body-optimal-bound",
+      "head_sha": "4967a62ec6f41d075d1808bbfd091927bcfe9c7b",
+      "bundle": "bundles/tejasvi__lean4body-optimal-bound.tar.gz",
+      "bundle_bytes": 920135,
+      "lean_files": 260,
+      "sha256": "8456b3130773e9dab88bab8feca32bf69e89d283b8ce5667bfeddb2b356d893d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:49Z"
+    },
+    "shaikidris/gallai-two-exception": {
+      "full_name": "shaikidris/gallai-two-exception",
+      "head_sha": "5f4130a2e14b836cfaa86cad6ae59beb9768b9ea",
+      "bundle": "bundles/shaikidris__gallai-two-exception.tar.gz",
+      "bundle_bytes": 662480,
+      "lean_files": 488,
+      "sha256": "d30a65e85c3b4cdccfb03b80e765deee783ede8f81efd0826e6302d2e1c08a7b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:49Z"
+    },
+    "jtraverso/duke-schulze-pillot-ternary": {
+      "full_name": "jtraverso/duke-schulze-pillot-ternary",
+      "head_sha": "4b684f4624fcd9ca4f7fb1e281d6e92024979465",
+      "bundle": "bundles/jtraverso__duke-schulze-pillot-ternary.tar.gz",
+      "bundle_bytes": 27494,
+      "lean_files": 7,
+      "sha256": "f5c1036bb6f79d722a8ad5b15e6786c8f04b1c659295de6943b5cd7f119044ef",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:49Z"
+    },
+    "mmislan/palomar-shared-resource-realizations": {
+      "full_name": "mmislan/palomar-shared-resource-realizations",
+      "head_sha": "d985d04a6cee575f8ac6dc32db98a390393d9b39",
+      "bundle": "bundles/mmislan__palomar-shared-resource-realizations.tar.gz",
+      "bundle_bytes": 190303,
+      "lean_files": 173,
+      "sha256": "0558b9ad86ad2cd345ead9d9810c857b087ce985e36bbf454ed543135d3aaa40",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:49Z"
+    },
+    "CoolRmal/FluidSingularSets": {
+      "full_name": "CoolRmal/FluidSingularSets",
+      "head_sha": "daa3af5a5e1b18242b119ef90354415175a7bd0b",
+      "bundle": "bundles/CoolRmal__FluidSingularSets.tar.gz",
+      "bundle_bytes": 755293,
+      "lean_files": 339,
+      "sha256": "b46e83a15a14cc061851ce32f9581f3ad839f93827b5a0b11e7c69c59f29a615",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:49Z"
+    },
+    "mkwn/triangle-free-probability": {
+      "full_name": "mkwn/triangle-free-probability",
+      "head_sha": "2d3c19f579dc366a3cbe2083df58a51909a23af0",
+      "bundle": "bundles/mkwn__triangle-free-probability.tar.gz",
+      "bundle_bytes": 835874,
+      "lean_files": 63,
+      "sha256": "afa4ba39c17a7e258fe6291c3016957c9b619400c00b7bf9cd75377f0fecf052",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:49Z"
+    },
+    "mmislan/palomar-quantitative-permanence": {
+      "full_name": "mmislan/palomar-quantitative-permanence",
+      "head_sha": "e542422946035f4509e92c963b494e586105d09d",
+      "bundle": "bundles/mmislan__palomar-quantitative-permanence.tar.gz",
+      "bundle_bytes": 120745,
+      "lean_files": 89,
+      "sha256": "c7485afe02b53eb11ed1c8289b7a27624181be0f1604328bc65139cf80c9bcc5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:50Z"
+    },
+    "mmislan/palomar-p046-critical-window-shape-law": {
+      "full_name": "mmislan/palomar-p046-critical-window-shape-law",
+      "head_sha": "b46f8d0747b6dfb4c00a50d386f3df4f330e861e",
+      "bundle": "bundles/mmislan__palomar-p046-critical-window-shape-law.tar.gz",
+      "bundle_bytes": 213663,
+      "lean_files": 248,
+      "sha256": "36a97c8ca76234fb15db36940b5b630eaf71b8e3bd0d5247fe316e0e3eb40808",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:50Z"
+    },
+    "mmislan/palomar-endotactic-permanence": {
+      "full_name": "mmislan/palomar-endotactic-permanence",
+      "head_sha": "c72c945264565397ecc3eee779e6bd5f3f3a061d",
+      "bundle": "bundles/mmislan__palomar-endotactic-permanence.tar.gz",
+      "bundle_bytes": 105673,
+      "lean_files": 93,
+      "sha256": "e8d588c67e4a3c77790b95cdf114ff7fdadf32dfe7259f3bf08fd7ed1ebcf579",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:50Z"
+    },
+    "tokengr1nder/Erdos252": {
+      "full_name": "tokengr1nder/Erdos252",
+      "head_sha": "46b9fd26361faf669bcd7e4495e63678bfa6a735",
+      "bundle": "bundles/tokengr1nder__Erdos252.tar.gz",
+      "bundle_bytes": 46390,
+      "lean_files": 15,
+      "sha256": "36f9b7cc999ca57d7e3dd030ff0021d215c977edc44539436df1e8f62ab840c6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:50Z"
     }
   }
 }
