@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T12:34:34Z",
+  "updated_at_utc": "2026-12-26T12:34:43Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -45372,6 +45372,156 @@
       "sha256": "0fa6ee5035504af61ac973971500a2a5dc474177d214ee2188122a7743ac2257",
       "status": "updated",
       "updated_at_utc": "2026-12-26T12:34:16Z"
+    },
+    "jtraverso/nash-williams-orientation": {
+      "full_name": "jtraverso/nash-williams-orientation",
+      "head_sha": "3412d885cf3ba6680770cb8014df96af8fa3d042",
+      "bundle": "bundles/jtraverso__nash-williams-orientation.tar.gz",
+      "bundle_bytes": 22934,
+      "lean_files": 7,
+      "sha256": "24e456917ce75618998657f664aa080f8288a295c7e6da6c0ce783e2479b9091",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:16Z"
+    },
+    "veljjanoski/erdos657-palomar": {
+      "full_name": "veljjanoski/erdos657-palomar",
+      "head_sha": "e44e1eb1d4a525f66a7a297235c956a29f56a535",
+      "bundle": "bundles/veljjanoski__erdos657-palomar.tar.gz",
+      "bundle_bytes": 9722,
+      "lean_files": 2,
+      "sha256": "f6138f19e1066b68816d135dc88ce3f3a4964e3db27b1a8ece6ab5c1a276ff01",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:17Z"
+    },
+    "zblore/lie-trotter-lean": {
+      "full_name": "zblore/lie-trotter-lean",
+      "head_sha": "24e7c036dbef3b6cfd33cff4ed05be7339519fde",
+      "bundle": "bundles/zblore__lie-trotter-lean.tar.gz",
+      "bundle_bytes": 17566,
+      "lean_files": 6,
+      "sha256": "963f6640a465c618445b7c20420c1b1f14ab2708dbe537bd4d1786e3acc06c36",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:17Z"
+    },
+    "zblore/kac-lean": {
+      "full_name": "zblore/kac-lean",
+      "head_sha": "bfeb867d5a9b469cb11139c296e9bd41706e0992",
+      "bundle": "bundles/zblore__kac-lean.tar.gz",
+      "bundle_bytes": 16756,
+      "lean_files": 6,
+      "sha256": "b5f5060df2c07427048881948e8ac7b5c3c253f46b3de9ae249c61f94b011eca",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:17Z"
+    },
+    "jtraverso/jin-triangle-free": {
+      "full_name": "jtraverso/jin-triangle-free",
+      "head_sha": "ae47df0ddb29c58a71afed658f9bf74aef1b6e90",
+      "bundle": "bundles/jtraverso__jin-triangle-free.tar.gz",
+      "bundle_bytes": 24754,
+      "lean_files": 11,
+      "sha256": "774b6930c2be6a4044f1a37244d1ec115b112f0f40a52c47681afa7fee19b300",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:17Z"
+    },
+    "zblore/fc-banach-mazur": {
+      "full_name": "zblore/fc-banach-mazur",
+      "head_sha": "b72450ef02de7b022d8d21b80884da581ac21daf",
+      "bundle": "bundles/zblore__fc-banach-mazur.tar.gz",
+      "bundle_bytes": 14878,
+      "lean_files": 10,
+      "sha256": "9ed1fc4015ecfd064cbb3ed72aabba4baff17a2699f890da3629c6c0d44e647f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:17Z"
+    },
+    "jtraverso/kostochka-thomason-minors": {
+      "full_name": "jtraverso/kostochka-thomason-minors",
+      "head_sha": "c7ddf34b1e4f9ba71932003c91176e2e6bb92d9f",
+      "bundle": "bundles/jtraverso__kostochka-thomason-minors.tar.gz",
+      "bundle_bytes": 26439,
+      "lean_files": 9,
+      "sha256": "c18fe79d5ffbd14dd25cfde56e9af035e25fe6f49e4c331ec92f123a0cba45f5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:17Z"
+    },
+    "Arthur742Ramos/cremer-mclean-lean": {
+      "full_name": "Arthur742Ramos/cremer-mclean-lean",
+      "head_sha": "e0578ad905149bb579a2b4fe7930720055497c50",
+      "bundle": "bundles/Arthur742Ramos__cremer-mclean-lean.tar.gz",
+      "bundle_bytes": 10036,
+      "lean_files": 4,
+      "sha256": "a94eddae15f3e7e265168944887dfa6f26f956bc3a0e3079aed0729bcc230b5c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:17Z"
+    },
+    "veljjanoski/erdos654-palomar": {
+      "full_name": "veljjanoski/erdos654-palomar",
+      "head_sha": "fd7a8dc3cf52f6dcadcf5c6bcd05a2dc387dc64f",
+      "bundle": "bundles/veljjanoski__erdos654-palomar.tar.gz",
+      "bundle_bytes": 12757,
+      "lean_files": 2,
+      "sha256": "58168c7ef8fccdc62e9a93229f05d4e3f363f6b4d7c7215f3efa3bb1a0640f05",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:17Z"
+    },
+    "dracoanguis/soumission-linear-spanners": {
+      "full_name": "dracoanguis/soumission-linear-spanners",
+      "head_sha": "f569fc7a084845d58491cc3752544149109212ff",
+      "bundle": "bundles/dracoanguis__soumission-linear-spanners.tar.gz",
+      "bundle_bytes": 13659,
+      "lean_files": 2,
+      "sha256": "a3df2c60bded53da264397eed444b5860425ddd867045d71d3fd77b4c1e1eb80",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:17Z"
+    },
+    "jtraverso/murty-simon-conjecture": {
+      "full_name": "jtraverso/murty-simon-conjecture",
+      "head_sha": "adadd2fbd0ba9e9c71faadd105f357f7b12a814f",
+      "bundle": "bundles/jtraverso__murty-simon-conjecture.tar.gz",
+      "bundle_bytes": 29055,
+      "lean_files": 9,
+      "sha256": "9b1e2badffc7e20a186be4096dde6267026ee2c541108ad72997f36da4e6bf3d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:17Z"
+    },
+    "bernalde/bounded-conic-hulls": {
+      "full_name": "bernalde/bounded-conic-hulls",
+      "head_sha": "83eab15081781a8316a57b561b02a705e822adf9",
+      "bundle": "bundles/bernalde__bounded-conic-hulls.tar.gz",
+      "bundle_bytes": 21614,
+      "lean_files": 8,
+      "sha256": "7fff8591cd985b0b808980c5c0e08175412240d1dba9ce0240cdf939ff39abf6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:17Z"
+    },
+    "jtraverso/lovasz-gf-factor": {
+      "full_name": "jtraverso/lovasz-gf-factor",
+      "head_sha": "87f7fef730446522d4f1eb27bc90d50b370e1574",
+      "bundle": "bundles/jtraverso__lovasz-gf-factor.tar.gz",
+      "bundle_bytes": 21250,
+      "lean_files": 7,
+      "sha256": "7580b3aedb77ee918f9b14d60856fde5d647817abf6fff528cee03e61c10be27",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:17Z"
+    },
+    "arhancanli/quantavane-gw-residue": {
+      "full_name": "arhancanli/quantavane-gw-residue",
+      "head_sha": "3ad96031728dcca1290547a0b4b18a135149325d",
+      "bundle": "bundles/arhancanli__quantavane-gw-residue.tar.gz",
+      "bundle_bytes": 20016,
+      "lean_files": 6,
+      "sha256": "4d858b22985d4e3bb3884080fec3f9f5ff39fef54b2a33a381f97174f4069041",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:17Z"
+    },
+    "AItoBit/erdos-627-palomar": {
+      "full_name": "AItoBit/erdos-627-palomar",
+      "head_sha": "4a98648f631e1be44b8fcd61f3f7bb48e7388e99",
+      "bundle": "bundles/AItoBit__erdos-627-palomar.tar.gz",
+      "bundle_bytes": 11583,
+      "lean_files": 5,
+      "sha256": "a020c43632d8159806c1b203380aa009833c291b53effd8c1a5a83b9f77a807b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:17Z"
     }
   }
 }
