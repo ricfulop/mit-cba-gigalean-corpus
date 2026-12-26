@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T12:36:40Z",
+  "updated_at_utc": "2026-12-26T12:36:45Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -31195,13 +31195,13 @@
     },
     "conao3/lean-leanassay": {
       "full_name": "conao3/lean-leanassay",
-      "head_sha": "543a423ab1d340afc26d91c5cdd0f027c76744cf",
+      "head_sha": "d6810894c400844efeb04a411a700bb3f5b3a17c",
       "bundle": "bundles/conao3__lean-leanassay.tar.gz",
-      "bundle_bytes": 69434,
-      "lean_files": 67,
-      "sha256": "28ce74ced01f8808121a3a4740c5557d25ab160a9b64336c1de1cc224ece4d87",
+      "bundle_bytes": 71370,
+      "lean_files": 70,
+      "sha256": "cf86bbc05b87b7739a0ecffa5ddae62bdff02fc5a5d8cfe62a1a3a2dafe26f77",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:29Z"
+      "updated_at_utc": "2026-12-26T12:34:51Z"
     },
     "kkaunda/spgf": {
       "full_name": "kkaunda/spgf",
@@ -48092,6 +48092,146 @@
       "sha256": "36f9b7cc999ca57d7e3dd030ff0021d215c977edc44539436df1e8f62ab840c6",
       "status": "updated",
       "updated_at_utc": "2026-12-26T12:34:50Z"
+    },
+    "jelincovil/tws-palomar": {
+      "full_name": "jelincovil/tws-palomar",
+      "head_sha": "44f4bb79abddf1a4d0a8a3da9a07068c633ed2ab",
+      "bundle": "bundles/jelincovil__tws-palomar.tar.gz",
+      "bundle_bytes": 47627,
+      "lean_files": 3,
+      "sha256": "a088727ed005ec2d1cf6a9acceb87c2ef09c15f0ced99ef51b81b07b768a79ed",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:50Z"
+    },
+    "lacey-gatech/restricted-polynomials-lean": {
+      "full_name": "lacey-gatech/restricted-polynomials-lean",
+      "head_sha": "3ec5e22b0bc08843a356104029f88730aaac961f",
+      "bundle": "bundles/lacey-gatech__restricted-polynomials-lean.tar.gz",
+      "bundle_bytes": 933632,
+      "lean_files": 181,
+      "sha256": "253bc37ad40f7cf219f950c88a2fe2557c71b2f934f18513cacb7107a5ceeae3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:50Z"
+    },
+    "igor-kortchemski/condensation-subcritical-cauchy-bienayme-trees": {
+      "full_name": "igor-kortchemski/condensation-subcritical-cauchy-bienayme-trees",
+      "head_sha": "7657e83e15c74bd92ba1bd068c7c4bf36ca22178",
+      "bundle": "bundles/igor-kortchemski__condensation-subcritical-cauchy-bienayme-trees.tar.gz",
+      "bundle_bytes": 462887,
+      "lean_files": 201,
+      "sha256": "21dfd6fcf3fbf05f4c1da4ed484c91ffced47af823d40b432ddf433fa85c115e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:50Z"
+    },
+    "jasondavies/iwaniec-linear-sieve": {
+      "full_name": "jasondavies/iwaniec-linear-sieve",
+      "head_sha": "84dfeff69393f31bbdcd126531f0ad8976069dad",
+      "bundle": "bundles/jasondavies__iwaniec-linear-sieve.tar.gz",
+      "bundle_bytes": 403112,
+      "lean_files": 83,
+      "sha256": "aedca4909816830698b6eb6397db1e19fa56312bdb93efe3e7b5bdf34f526461",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:50Z"
+    },
+    "Manzatto/finite-order-mixing-does-not-imply-clt": {
+      "full_name": "Manzatto/finite-order-mixing-does-not-imply-clt",
+      "head_sha": "7e3e00b06a78c76ea7208d6e327fb022d6a39ba7",
+      "bundle": "bundles/Manzatto__finite-order-mixing-does-not-imply-clt.tar.gz",
+      "bundle_bytes": 198786,
+      "lean_files": 65,
+      "sha256": "47719c6ef4cbaeb8d6adbda9ca6c7064a804376b4e947a93cd02443547b7aa20",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:51Z"
+    },
+    "CoolRmal/centered-maximal-constant": {
+      "full_name": "CoolRmal/centered-maximal-constant",
+      "head_sha": "72c022ba09032b522c878cca2f9b6c68217d77ea",
+      "bundle": "bundles/CoolRmal__centered-maximal-constant.tar.gz",
+      "bundle_bytes": 370878,
+      "lean_files": 124,
+      "sha256": "da71f1ab8ec58f3de374316586ba3c2b5002c56622927d4f540d3b155444cd7c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:51Z"
+    },
+    "Flaman55/RamanujanNestedRadicals": {
+      "full_name": "Flaman55/RamanujanNestedRadicals",
+      "head_sha": "3d142f799d9c7a02bbba6b05b50a11f8cb7ac58a",
+      "bundle": "bundles/Flaman55__RamanujanNestedRadicals.tar.gz",
+      "bundle_bytes": 69122,
+      "lean_files": 27,
+      "sha256": "a030cd659dbd96570f2044dff7660d7ea41e286c86bfbcd9098807b15358c3e4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:51Z"
+    },
+    "tejasvi/lean4body-uniqueness": {
+      "full_name": "tejasvi/lean4body-uniqueness",
+      "head_sha": "353653eceec402c993183f240beacaa20e6f39ad",
+      "bundle": "bundles/tejasvi__lean4body-uniqueness.tar.gz",
+      "bundle_bytes": 699534,
+      "lean_files": 237,
+      "sha256": "ad812319b594de43c70eb812759a2bf0494ed6d70ad62ed0cb5e64c6ba4f29b5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:51Z"
+    },
+    "balancedscorpion/countably-infinite-dimension-strong-meyer-spaces": {
+      "full_name": "balancedscorpion/countably-infinite-dimension-strong-meyer-spaces",
+      "head_sha": "4d3163a0ce1dd93fa48b7d4677fe78db15c0af9c",
+      "bundle": "bundles/balancedscorpion__countably-infinite-dimension-strong-meyer-spaces.tar.gz",
+      "bundle_bytes": 915836,
+      "lean_files": 581,
+      "sha256": "fe3ad87028350ae1bdc0d7bfadb44c2557779ba6150305e0cecb3aa64e1e2e63",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:51Z"
+    },
+    "igor-kortchemski/height-infection-tree": {
+      "full_name": "igor-kortchemski/height-infection-tree",
+      "head_sha": "c9b6670bc469aec5bd7efeaeba5a4ccc8e1bf956",
+      "bundle": "bundles/igor-kortchemski__height-infection-tree.tar.gz",
+      "bundle_bytes": 801230,
+      "lean_files": 473,
+      "sha256": "f0085887838d7f9bee53b5563404a69cadf1251283b804f818f36fe85e05e261",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:51Z"
+    },
+    "32805433/Small-Groups": {
+      "full_name": "32805433/Small-Groups",
+      "head_sha": "4a302a9ce13b5aa39f1db413df511be39df4ef31",
+      "bundle": "bundles/32805433__Small-Groups.tar.gz",
+      "bundle_bytes": 855970,
+      "lean_files": 602,
+      "sha256": "c73c504fae4b4f1d0c6b951b70f1a9dbf46bfa74862b3926fe29627b697e0a5f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:51Z"
+    },
+    "GregoryMorse/selfspectre": {
+      "full_name": "GregoryMorse/selfspectre",
+      "head_sha": "0a59532e8bfdefc0b132aaebf8f609d6474b7cc9",
+      "bundle": "bundles/GregoryMorse__selfspectre.tar.gz",
+      "bundle_bytes": 127778,
+      "lean_files": 56,
+      "sha256": "85f6642cbd7000b8f2efd7f02b0eab8783ee2b280a904843d917cb9f7b269246",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:52Z"
+    },
+    "willmfeldman/bernoulli-perron-variational": {
+      "full_name": "willmfeldman/bernoulli-perron-variational",
+      "head_sha": "ae2303c0ba5ab67249f0ab05efa94f0e7c065686",
+      "bundle": "bundles/willmfeldman__bernoulli-perron-variational.tar.gz",
+      "bundle_bytes": 805618,
+      "lean_files": 173,
+      "sha256": "970547596114f0655f61b4ae51ad110a3e9282454e2b66dfa89963712d4119b8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:52Z"
+    },
+    "RBarish-UTokyo/MaxWeightIS-XP-EulerGenusOddFaces-Lean4": {
+      "full_name": "RBarish-UTokyo/MaxWeightIS-XP-EulerGenusOddFaces-Lean4",
+      "head_sha": "00f581e7401feedce30699ae94763d4afbfb2f6f",
+      "bundle": "bundles/RBarish-UTokyo__MaxWeightIS-XP-EulerGenusOddFaces-Lean4.tar.gz",
+      "bundle_bytes": 968333,
+      "lean_files": 471,
+      "sha256": "7a98336ad79c6ec9ba6a5f263c5aa3372e53fc378baa7f49fc3fb024754c8858",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:52Z"
     }
   }
 }
