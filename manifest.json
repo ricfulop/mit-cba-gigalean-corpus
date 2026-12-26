@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T12:36:23Z",
+  "updated_at_utc": "2026-12-26T12:36:29Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -20785,13 +20785,13 @@
     },
     "dtarkent2-sys/gaussian-mixture-modes": {
       "full_name": "dtarkent2-sys/gaussian-mixture-modes",
-      "head_sha": "ea465f2afc24a2c124c185fe21e89e72f9362dfb",
+      "head_sha": "ec39035cc3406b5c9dfd18c4ab7d7f66e21989dc",
       "bundle": "bundles/dtarkent2-sys__gaussian-mixture-modes.tar.gz",
-      "bundle_bytes": 112492,
+      "bundle_bytes": 112664,
       "lean_files": 40,
-      "sha256": "a59d754f34858c648d42d545bf99c822747fce719ce6b32870b629f00b809f92",
+      "sha256": "09856ba1620498f69d4077e99abde44a9d58d737d351366ce4089233a3437c4d",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T00:42:22Z"
+      "updated_at_utc": "2026-12-26T12:34:45Z"
     },
     "paulbutcher/lean-todomvc-max": {
       "full_name": "paulbutcher/lean-todomvc-max",
@@ -27605,13 +27605,13 @@
     },
     "muhuuh/erdos-122-lean": {
       "full_name": "muhuuh/erdos-122-lean",
-      "head_sha": "2a67233726971f8d62f568773e8770eb9d667445",
+      "head_sha": "a1f1266de5fe0e38bb1b80d2590e9a893e000ba5",
       "bundle": "bundles/muhuuh__erdos-122-lean.tar.gz",
-      "bundle_bytes": 110937,
+      "bundle_bytes": 110871,
       "lean_files": 2,
-      "sha256": "d93a8b9288017b4b7e26d0c12d0b65d31a4de8d21312267b49e86730ab62249e",
+      "sha256": "6ad491231e01371cd35171d17f9588a655287e55b653cfe484c024b56022db32",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:35:15Z"
+      "updated_at_utc": "2026-12-26T12:34:46Z"
     },
     "xiaruizhan/Bellissard": {
       "full_name": "xiaruizhan/Bellissard",
@@ -33385,13 +33385,13 @@
     },
     "luong-anh/linial-counterexamples": {
       "full_name": "luong-anh/linial-counterexamples",
-      "head_sha": "8ddef0a5a71bda1ef25861e4536563acad22af55",
+      "head_sha": "650101d13cc71bfb87aef98a823154ac667c1a13",
       "bundle": "bundles/luong-anh__linial-counterexamples.tar.gz",
-      "bundle_bytes": 79416,
+      "bundle_bytes": 79414,
       "lean_files": 16,
-      "sha256": "847fa796916e63b24b4cc9707f5fe1179511cf0276bc48038b1297a91b53ac21",
+      "sha256": "77fbb17dd0bd721787588b3bb02e3b7087c7a4acfce3dfb3c9ac4bb936f2232f",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:24Z"
+      "updated_at_utc": "2026-12-26T12:34:46Z"
     },
     "formal-audit/lean4-numpy-hypergeometric": {
       "full_name": "formal-audit/lean4-numpy-hypergeometric",
@@ -40795,13 +40795,13 @@
     },
     "david44hello/paper_diameters-order-chain-polytopes": {
       "full_name": "david44hello/paper_diameters-order-chain-polytopes",
-      "head_sha": "85a60324e0535b4786cfd52c6b0489e79bb22573",
+      "head_sha": "01640e1fa388cb6cc5cd05d1732a93c0b98dcfac",
       "bundle": "bundles/david44hello__paper_diameters-order-chain-polytopes.tar.gz",
-      "bundle_bytes": 124472,
+      "bundle_bytes": 122279,
       "lean_files": 39,
-      "sha256": "51d8bd7b95187394e272bf211d0023e3b18804c553a7e0ad5eb30403459d3421",
+      "sha256": "50bd6eb99eb63a8a87a70fd1a7ca2b629fa4f46fb898926b0f038767adb06e7a",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:35:09Z"
+      "updated_at_utc": "2026-12-26T12:34:45Z"
     },
     "tejasvi/essential-enhancements-lean": {
       "full_name": "tejasvi/essential-enhancements-lean",
@@ -47712,6 +47712,116 @@
       "sha256": "ad1ba4d5911b154922dc9b3c252829a237279d18e22dcbb808ea411d10973975",
       "status": "updated",
       "updated_at_utc": "2026-12-26T12:34:45Z"
+    },
+    "LucasAlves8Sp/On-the-Structure-of-Countable-Hyperspaces-of-Regular-Subcontinua": {
+      "full_name": "LucasAlves8Sp/On-the-Structure-of-Countable-Hyperspaces-of-Regular-Subcontinua",
+      "head_sha": "48a29c33f399d7959a4724ab275e41ffe2927391",
+      "bundle": "bundles/LucasAlves8Sp__On-the-Structure-of-Countable-Hyperspaces-of-Regular-Subcontinua.tar.gz",
+      "bundle_bytes": 41087,
+      "lean_files": 13,
+      "sha256": "a06152f231b580b8bd920d165834c6235c04f32cee11adb09eda591b22faf8b7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:45Z"
+    },
+    "lopatto/ginoe-clt-public": {
+      "full_name": "lopatto/ginoe-clt-public",
+      "head_sha": "1a366f8c390b57b15af88bf5d12b320785c866f5",
+      "bundle": "bundles/lopatto__ginoe-clt-public.tar.gz",
+      "bundle_bytes": 414348,
+      "lean_files": 303,
+      "sha256": "ab14459dc9c30baaf0fb4a66b4b00c91181c67afdab275cc161342788947a658",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:45Z"
+    },
+    "mmislan/palomar-p002-binary-polymer-critical-window": {
+      "full_name": "mmislan/palomar-p002-binary-polymer-critical-window",
+      "head_sha": "f90984f2b107aad62c6efcceb0d8cb9da0fe62a4",
+      "bundle": "bundles/mmislan__palomar-p002-binary-polymer-critical-window.tar.gz",
+      "bundle_bytes": 125621,
+      "lean_files": 155,
+      "sha256": "3458fc805c73c1c3f015bc610c6b2dd8d44b248b0a1c3e230c778193a38ff0c4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:45Z"
+    },
+    "QuanyuTang-alt/c3-perfect-field-palomar": {
+      "full_name": "QuanyuTang-alt/c3-perfect-field-palomar",
+      "head_sha": "26f6b51626baa0aa1040e1acf5b214219e06a176",
+      "bundle": "bundles/QuanyuTang-alt__c3-perfect-field-palomar.tar.gz",
+      "bundle_bytes": 413140,
+      "lean_files": 210,
+      "sha256": "5e244c90cc50f02a4d6075e98548ab91c437d12ce5b22b7cccafd0ddc1124b91",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:45Z"
+    },
+    "vltanh/lean4-adr11": {
+      "full_name": "vltanh/lean4-adr11",
+      "head_sha": "25923a6679b662daaa22d7b297768c75f171b1e1",
+      "bundle": "bundles/vltanh__lean4-adr11.tar.gz",
+      "bundle_bytes": 155450,
+      "lean_files": 53,
+      "sha256": "e0133017f67f2e28e3f5a3a313bdf13b31d155ed9e6a8028b468a04b3e8b4834",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:45Z"
+    },
+    "JD-Jones-ASES/six-concyclic-lean": {
+      "full_name": "JD-Jones-ASES/six-concyclic-lean",
+      "head_sha": "5a67631e0f524ac80f199b9294b444c631fc0c3a",
+      "bundle": "bundles/JD-Jones-ASES__six-concyclic-lean.tar.gz",
+      "bundle_bytes": 59691,
+      "lean_files": 26,
+      "sha256": "9d9483d7bbb161986fbd5274813de3f80a9c309b68e416c4c07b6a29e45367a4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:45Z"
+    },
+    "daizisheng/erdos-824": {
+      "full_name": "daizisheng/erdos-824",
+      "head_sha": "b4b7099bb8ab9c1c7fc61dae18a73cdbe503fe5a",
+      "bundle": "bundles/daizisheng__erdos-824.tar.gz",
+      "bundle_bytes": 16876,
+      "lean_files": 8,
+      "sha256": "62568d9c53dd7037da2058fafeda57f744bc1ebf936f3e7b70dff84c59ee205c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:46Z"
+    },
+    "jtraverso/triangle-decompositions-tripartite": {
+      "full_name": "jtraverso/triangle-decompositions-tripartite",
+      "head_sha": "fd5c713e00cc03454878cdfc3acd8a7c9b0c19de",
+      "bundle": "bundles/jtraverso__triangle-decompositions-tripartite.tar.gz",
+      "bundle_bytes": 598164,
+      "lean_files": 153,
+      "sha256": "5e9e8f8ae68a40388de815888e1a60276de9385eddef95a2a11134449bc787d0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:46Z"
+    },
+    "jjtripodo-lgtm/erdos-670-verification": {
+      "full_name": "jjtripodo-lgtm/erdos-670-verification",
+      "head_sha": "30ee4dc47d4ebe4aef530c844b5532c0e5c354c7",
+      "bundle": "bundles/jjtripodo-lgtm__erdos-670-verification.tar.gz",
+      "bundle_bytes": 92274,
+      "lean_files": 57,
+      "sha256": "30890b60ed8ae3b188ad1628e0cdd6cd4dbbfa3103619f056983e813b190bfd5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:46Z"
+    },
+    "alialiev78/gs_Lean_formalization": {
+      "full_name": "alialiev78/gs_Lean_formalization",
+      "head_sha": "1270ba6cf3050f53a4beb98f0d65ab7459d4494b",
+      "bundle": "bundles/alialiev78__gs_Lean_formalization.tar.gz",
+      "bundle_bytes": 600465,
+      "lean_files": 409,
+      "sha256": "0d6a58a92db1f6d215ce177a8f3bcd5f8d877cbb74397319aa1e231acde4185e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:46Z"
+    },
+    "LucasAlves8Sp/A-CONTINUUM-WHOSE-HYPERSPACE-OF-REGULAR-SUBCONTINUA-IS-HOMEOMORPHIC-TO-THE-IRRATIONALS": {
+      "full_name": "LucasAlves8Sp/A-CONTINUUM-WHOSE-HYPERSPACE-OF-REGULAR-SUBCONTINUA-IS-HOMEOMORPHIC-TO-THE-IRRATIONALS",
+      "head_sha": "9f7c73ea0a14ba43987d8c776a078bac48c8d830",
+      "bundle": "bundles/LucasAlves8Sp__A-CONTINUUM-WHOSE-HYPERSPACE-OF-REGULAR-SUBCONTINUA-IS-HOMEOMORPHIC-TO-THE-IRRATIONALS.tar.gz",
+      "bundle_bytes": 62225,
+      "lean_files": 22,
+      "sha256": "97e4a07b97d58d038b3ea00dd2fcc9837db65773a55d1b1e0de770bfdd7a7417",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:46Z"
     }
   }
 }
