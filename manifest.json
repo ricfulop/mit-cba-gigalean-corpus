@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T12:37:45Z",
+  "updated_at_utc": "2026-12-26T12:37:48Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -1947,13 +1947,13 @@
     },
     "FormalizedFormalLogic/Foundation": {
       "full_name": "FormalizedFormalLogic/Foundation",
-      "head_sha": "551b8952f7be7e6abb31ff3bcde462cd7fef871f",
+      "head_sha": "f4a03bd8da536173a26c94313041a1a438f6bc71",
       "bundle": "bundles/FormalizedFormalLogic__Foundation.tar.gz",
-      "bundle_bytes": 719045,
+      "bundle_bytes": 711875,
       "lean_files": 337,
-      "sha256": "69f468dbfe56b274537422558948ce2c5a3fa926e932b3dfb9a42e77b5cbbbbd",
+      "sha256": "5ac6816a4e81d86f52ef0ca9e205e16fdee3b37471719354ba13a220777c1e8e",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T06:42:18Z"
+      "updated_at_utc": "2026-12-26T12:35:34Z"
     },
     "leanprover-community/lean-perfectoid-spaces": {
       "full_name": "leanprover-community/lean-perfectoid-spaces",
@@ -3577,13 +3577,13 @@
     },
     "goldbach-proofs-resources/goldbach-grh-circle-toolkit": {
       "full_name": "goldbach-proofs-resources/goldbach-grh-circle-toolkit",
-      "head_sha": "b93f61a8556796f78ecc8457fe823c8c1aab58d0",
+      "head_sha": "02169d1a4e8b835aa763f41694bb70f3e819f56d",
       "bundle": "bundles/goldbach-proofs-resources__goldbach-grh-circle-toolkit.tar.gz",
-      "bundle_bytes": 3830263,
-      "lean_files": 1174,
-      "sha256": "7be6b9a7fbed82a54523358609cb8afa660c7f3fd7685de5c9d48c9c2ccb40a0",
+      "bundle_bytes": 3836039,
+      "lean_files": 1178,
+      "sha256": "acb27d06ba6081f3d6d86613c27a100c5836593d448399b0b3ee10a25f547b20",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:42:15Z"
+      "updated_at_utc": "2026-12-26T12:35:36Z"
     },
     "marcusrossel/lean-egg": {
       "full_name": "marcusrossel/lean-egg",
@@ -17315,13 +17315,13 @@
     },
     "sthubbar/goldbach-lean": {
       "full_name": "sthubbar/goldbach-lean",
-      "head_sha": "8b3d5a500d66b08756004135551f588150960a24",
+      "head_sha": "83bb5296e476aad600da1c79c523145caf54ac92",
       "bundle": "bundles/sthubbar__goldbach-lean.tar.gz",
-      "bundle_bytes": 20055071,
+      "bundle_bytes": 20054753,
       "lean_files": 5841,
-      "sha256": "544cc4a1cd624a8547e7da946a8293b5c2a3576084078b57a082d13cd93097b6",
+      "sha256": "adb686f836b1a2c68f698f958211fd55b2b7856b950be2f490bebc781b07507f",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:35:40Z"
+      "updated_at_utc": "2026-12-26T12:35:34Z"
     },
     "OurGoldbachProofs/anon-manuscript": {
       "full_name": "OurGoldbachProofs/anon-manuscript",
@@ -18035,13 +18035,13 @@
     },
     "TheHugoHypothesis/sabrina-reasoner": {
       "full_name": "TheHugoHypothesis/sabrina-reasoner",
-      "head_sha": "a717aff31d6bee1c19eb9402ac269b213b0678b7",
+      "head_sha": "584eb79494cb7281b5ad600ee4842f053c389e62",
       "bundle": "bundles/TheHugoHypothesis__sabrina-reasoner.tar.gz",
-      "bundle_bytes": 2675975,
-      "lean_files": 656,
-      "sha256": "6358655dddbcc8f72f0dd5e5a3f9364dab056bb9fead485388e66422f4f51d03",
+      "bundle_bytes": 2687508,
+      "lean_files": 657,
+      "sha256": "83bcaa22f0d88f17d26518fcf14334a7f547485c9a78214036f30c6fea58a324",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:35:42Z"
+      "updated_at_utc": "2026-12-26T12:35:39Z"
     },
     "leanEthereum/leanPCS": {
       "full_name": "leanEthereum/leanPCS",
@@ -24775,13 +24775,13 @@
     },
     "obinnaokechukwu/math-results": {
       "full_name": "obinnaokechukwu/math-results",
-      "head_sha": "de1b21128d266082c6f6175c02f619e2150707d6",
+      "head_sha": "e802812f1ec96c13f8b8b03f0516d25471c4c65a",
       "bundle": "bundles/obinnaokechukwu__math-results.tar.gz",
-      "bundle_bytes": 4187776,
-      "lean_files": 3192,
-      "sha256": "11c630efb985656625cbf96c92a455cb06876bf1d9412da2c728fb6e433ed976",
+      "bundle_bytes": 7723377,
+      "lean_files": 6167,
+      "sha256": "dc33ebdeb76ff05ce44d5d7ad61b477f94b59bd3d42205dcafc2fe22bbc176ee",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:35:30Z"
+      "updated_at_utc": "2026-12-26T12:35:34Z"
     },
     "dotcsv/ErdosProblems": {
       "full_name": "dotcsv/ErdosProblems",
@@ -33635,13 +33635,13 @@
     },
     "jameskurz-filecoin/math": {
       "full_name": "jameskurz-filecoin/math",
-      "head_sha": "91c40b5070a19c675897f5576265098bd80be72a",
+      "head_sha": "99054eca7ae95d662850e075335c01ff841774e5",
       "bundle": "bundles/jameskurz-filecoin__math.tar.gz",
-      "bundle_bytes": 961254,
-      "lean_files": 239,
-      "sha256": "a5843745a0f5b65f67d545ee09eef8008c1f20096b3b53df2a2e61cb252a56d7",
+      "bundle_bytes": 1363272,
+      "lean_files": 276,
+      "sha256": "a394e117d194e6d818f0160f02a37d7bbf97d520bc7874f1432129534365d93f",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:35:37Z"
+      "updated_at_utc": "2026-12-26T12:35:36Z"
     },
     "NethermindEth/Foxglove": {
       "full_name": "NethermindEth/Foxglove",
@@ -49642,6 +49642,96 @@
       "sha256": "c3ac7e128591d4f0c3b70232b7002388afbca740ddd4af9aa89c8ec417cefdf5",
       "status": "updated",
       "updated_at_utc": "2026-12-26T12:35:31Z"
+    },
+    "roos-j/lean-trilinearht": {
+      "full_name": "roos-j/lean-trilinearht",
+      "head_sha": "7b4209609e6a7fb9d9935973ee8541495f943660",
+      "bundle": "bundles/roos-j__lean-trilinearht.tar.gz",
+      "bundle_bytes": 2364871,
+      "lean_files": 59,
+      "sha256": "bbb74f477d1065b65ff55d9b08f6dd1998792d77d56a40e450329440d6b2d476",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:31Z"
+    },
+    "inozemtsev/formal-math": {
+      "full_name": "inozemtsev/formal-math",
+      "head_sha": "43f0988e15c2e1b9fb28b931e6fbb0cf9f7a70cc",
+      "bundle": "bundles/inozemtsev__formal-math.tar.gz",
+      "bundle_bytes": 9577833,
+      "lean_files": 974,
+      "sha256": "1c6f4fd1fb8bf91c19a81dc1f92206d06895acc0beae3bc1b0e941125f7bca4b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:33Z"
+    },
+    "anastasiosfragkosmath/Pointwise-Ergodic-Theorems-Along-floor-p-c-Palomar-Submission": {
+      "full_name": "anastasiosfragkosmath/Pointwise-Ergodic-Theorems-Along-floor-p-c-Palomar-Submission",
+      "head_sha": "87f3fd829cde98edbc5eaa3deee462c598b920b0",
+      "bundle": "bundles/anastasiosfragkosmath__Pointwise-Ergodic-Theorems-Along-floor-p-c-Palomar-Submission.tar.gz",
+      "bundle_bytes": 7630630,
+      "lean_files": 3933,
+      "sha256": "ba5dace3938a05b4d8109ef5b58780e21a273793c2eb5e2d1b0a9adcc8849c77",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:34Z"
+    },
+    "pmaronow/sk-mean-bias-palomar": {
+      "full_name": "pmaronow/sk-mean-bias-palomar",
+      "head_sha": "7601a9d5ade08066632bc68b9a615e163f2dd02c",
+      "bundle": "bundles/pmaronow__sk-mean-bias-palomar.tar.gz",
+      "bundle_bytes": 5980982,
+      "lean_files": 4634,
+      "sha256": "e8b0828b8ecd50b9f91f9c0c6e5d690540151a4c57c8ee7ade6bef6f738e9844",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:35Z"
+    },
+    "what-social-construct/jacobian-collision-geometry": {
+      "full_name": "what-social-construct/jacobian-collision-geometry",
+      "head_sha": "8ae3b3b806236086a647de4490b158485a0cf017",
+      "bundle": "bundles/what-social-construct__jacobian-collision-geometry.tar.gz",
+      "bundle_bytes": 389557,
+      "lean_files": 345,
+      "sha256": "1b8b0b59c839971d8128c61e2170582c06e294fed1ce4dc7f5e6ee4cafa357a9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:35Z"
+    },
+    "pmaronow/slowequilibration-palomar": {
+      "full_name": "pmaronow/slowequilibration-palomar",
+      "head_sha": "a28aaa336343c4caf43791ababd8ed0ee5c7b58e",
+      "bundle": "bundles/pmaronow__slowequilibration-palomar.tar.gz",
+      "bundle_bytes": 6921272,
+      "lean_files": 3940,
+      "sha256": "81afcb5306bff8d17bd4a5e67385b3899ac0d53a5604d04ef5c308e4b55829c9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:36Z"
+    },
+    "Dengnifer/MIPStarRE-QPBT": {
+      "full_name": "Dengnifer/MIPStarRE-QPBT",
+      "head_sha": "cd2509945687ecb2e708222df3e4281c6e0f5138",
+      "bundle": "bundles/Dengnifer__MIPStarRE-QPBT.tar.gz",
+      "bundle_bytes": 1023159,
+      "lean_files": 354,
+      "sha256": "01652cbaa926cc5714587c10f3d5388e96960d42e3705811042b7b9ba5ae4021",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:36Z"
+    },
+    "mrklwk/kakeya-sharp": {
+      "full_name": "mrklwk/kakeya-sharp",
+      "head_sha": "35867137a614119f4f5a1c85683a72518a91b332",
+      "bundle": "bundles/mrklwk__kakeya-sharp.tar.gz",
+      "bundle_bytes": 1792863,
+      "lean_files": 1895,
+      "sha256": "ea0a921acb983f80ac9550ccf0bce4e44caf5a0ca68577fc34e166f3b95cdbd8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:37Z"
+    },
+    "haruhisa-enomoto/third-brauer-thrall-conjecture": {
+      "full_name": "haruhisa-enomoto/third-brauer-thrall-conjecture",
+      "head_sha": "5aa8d0c033014aa2d73fe5d6306d6e6d4edbb14f",
+      "bundle": "bundles/haruhisa-enomoto__third-brauer-thrall-conjecture.tar.gz",
+      "bundle_bytes": 3240937,
+      "lean_files": 1201,
+      "sha256": "05a51961c29cb3fa4b4d308252b9c0c152a2ed44b4d5c660f9412e07a2038d36",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:38Z"
     }
   }
 }
