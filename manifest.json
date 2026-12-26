@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T18:34:29Z",
+  "updated_at_utc": "2026-12-26T18:34:35Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -50262,6 +50262,156 @@
       "sha256": "f0e9d9d03b7c27babb5417733f46571f9275918c664c9561195ef2c003a87b37",
       "status": "updated",
       "updated_at_utc": "2026-12-26T18:34:29Z"
+    },
+    "boogie-org/lean-itrees": {
+      "full_name": "boogie-org/lean-itrees",
+      "head_sha": "f409016314182f4ac90eefdec8a41a6ae189799b",
+      "bundle": "bundles/boogie-org__lean-itrees.tar.gz",
+      "bundle_bytes": 17424,
+      "lean_files": 18,
+      "sha256": "9f499efdf7b43fc5a1e944759e95e947e7a763c0e910fd83e2b1cfdec1de7804",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:29Z"
+    },
+    "digama0/mm-lean4": {
+      "full_name": "digama0/mm-lean4",
+      "head_sha": "58123caf246f4d7afc903d8a749512449bef75c1",
+      "bundle": "bundles/digama0__mm-lean4.tar.gz",
+      "bundle_bytes": 13592,
+      "lean_files": 4,
+      "sha256": "4824bcdc3a8de9aef03b76f5eb41dd7761feef28f56301b73c8163f1b5ff0b6c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:29Z"
+    },
+    "Arthur742Ramos/arrow-impossibility-lean": {
+      "full_name": "Arthur742Ramos/arrow-impossibility-lean",
+      "head_sha": "4f405d27d0b244574bbee5d3d79bae0c66bda16e",
+      "bundle": "bundles/Arthur742Ramos__arrow-impossibility-lean.tar.gz",
+      "bundle_bytes": 10298,
+      "lean_files": 9,
+      "sha256": "2f6dcde8585e340e684aff33077a2647030c54f168455c2d963b5afaf3d74e3c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:29Z"
+    },
+    "zhangir-azerbayev/lean-chat": {
+      "full_name": "zhangir-azerbayev/lean-chat",
+      "head_sha": "cc2832852e1858b879234b0a0f3ac7017df4a195",
+      "bundle": "bundles/zhangir-azerbayev__lean-chat.tar.gz",
+      "bundle_bytes": 6403,
+      "lean_files": 5,
+      "sha256": "b5314a04bea90f3a10391b70a4d8c7a01bb0b2c09da1e351a00748e894f7b2df",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:29Z"
+    },
+    "rwbarton/advent-of-lean-4": {
+      "full_name": "rwbarton/advent-of-lean-4",
+      "head_sha": "417c7e2718253ba7148c0279fcb251b6fc291477",
+      "bundle": "bundles/rwbarton__advent-of-lean-4.tar.gz",
+      "bundle_bytes": 13791,
+      "lean_files": 49,
+      "sha256": "8e0c6f323ac4efda4d56e3d1a04f92eb178c605e449ec6f79a8e40623368aab8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:30Z"
+    },
+    "Arthur742Ramos/myerson-satterthwaite-lean": {
+      "full_name": "Arthur742Ramos/myerson-satterthwaite-lean",
+      "head_sha": "f4dae9744e26a499679e4b8a7aeb9d82dd3f11ee",
+      "bundle": "bundles/Arthur742Ramos__myerson-satterthwaite-lean.tar.gz",
+      "bundle_bytes": 18248,
+      "lean_files": 10,
+      "sha256": "ebd317adb24a442aa6729403f119fea29bb1a661a6fcfba96c955362ee712938",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:30Z"
+    },
+    "stalex444/only-two-morphic-numbers": {
+      "full_name": "stalex444/only-two-morphic-numbers",
+      "head_sha": "d7485198b75165568c78544d212fb684815edc5c",
+      "bundle": "bundles/stalex444__only-two-morphic-numbers.tar.gz",
+      "bundle_bytes": 18208,
+      "lean_files": 3,
+      "sha256": "6a0ffa035f2c1b2a77e172b6d93e962463f3cc3101737507f8dc33a234f013f9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:30Z"
+    },
+    "roos-j/lean-stein-bourgain-palomar": {
+      "full_name": "roos-j/lean-stein-bourgain-palomar",
+      "head_sha": "3c29098b6660e97ca52fdf71856be8eecb32e122",
+      "bundle": "bundles/roos-j__lean-stein-bourgain-palomar.tar.gz",
+      "bundle_bytes": 11431,
+      "lean_files": 2,
+      "sha256": "af28d6cdb5730a7fdfd79190b3f790c631b5b6c99bcbea5b9c452956812d2d03",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:30Z"
+    },
+    "Arthur742Ramos/stallings-folding": {
+      "full_name": "Arthur742Ramos/stallings-folding",
+      "head_sha": "117dde0a8415d3da1787e15ad22a6223a744432d",
+      "bundle": "bundles/Arthur742Ramos__stallings-folding.tar.gz",
+      "bundle_bytes": 21528,
+      "lean_files": 8,
+      "sha256": "fd6efd388afea12ad68df6135c8fc2a082f45a9be006b68a3e0c574636cdf019",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:30Z"
+    },
+    "Arthur742Ramos/nash-bargaining-lean": {
+      "full_name": "Arthur742Ramos/nash-bargaining-lean",
+      "head_sha": "0ddaa4bb858fa6fdf78074459eafada5e7938727",
+      "bundle": "bundles/Arthur742Ramos__nash-bargaining-lean.tar.gz",
+      "bundle_bytes": 12322,
+      "lean_files": 9,
+      "sha256": "3714a6b5694d50f31d1b0fe100f80ca717418899d5b748b1dd11b6c040b8460f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:30Z"
+    },
+    "Arthur742Ramos/minimax-theorem-lean": {
+      "full_name": "Arthur742Ramos/minimax-theorem-lean",
+      "head_sha": "0d5e3fd6ec3d56f5cafa34886019c46668fcf9ff",
+      "bundle": "bundles/Arthur742Ramos__minimax-theorem-lean.tar.gz",
+      "bundle_bytes": 10516,
+      "lean_files": 6,
+      "sha256": "c7eb1214daa062fd3dc3274d77822ba6a7164d9e6f3803b21d67ece3f38a4771",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:30Z"
+    },
+    "Arthur742Ramos/gibbard-satterthwaite-lean": {
+      "full_name": "Arthur742Ramos/gibbard-satterthwaite-lean",
+      "head_sha": "8398e65a99cd3d5e973c64963c4bab8c0491947c",
+      "bundle": "bundles/Arthur742Ramos__gibbard-satterthwaite-lean.tar.gz",
+      "bundle_bytes": 17535,
+      "lean_files": 13,
+      "sha256": "3aec6b3917a7111875efe1396174eeaaa7a666c90b91a6d7095436843c078eb4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:30Z"
+    },
+    "pro20541/dimitrov-conjectures-lean": {
+      "full_name": "pro20541/dimitrov-conjectures-lean",
+      "head_sha": "95809b59deefd8dfad81e398250aedd7e1aea3b3",
+      "bundle": "bundles/pro20541__dimitrov-conjectures-lean.tar.gz",
+      "bundle_bytes": 16723,
+      "lean_files": 10,
+      "sha256": "97bb1f5d8ff6ad259c4534faa6b8d362f536b43c7668c8bd376a632fc9a0a22e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:30Z"
+    },
+    "squawai/lean4-proof-exercises-ja": {
+      "full_name": "squawai/lean4-proof-exercises-ja",
+      "head_sha": "fa783bb2f5e55c4f9bcb0a59aa8ce950150c08f4",
+      "bundle": "bundles/squawai__lean4-proof-exercises-ja.tar.gz",
+      "bundle_bytes": 16506,
+      "lean_files": 23,
+      "sha256": "4a76b03863fa878becbc3e930f07fb991cec187621671002a7afc5ad9d9b575b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:31Z"
+    },
+    "jesse-michael-han/lean-step-public": {
+      "full_name": "jesse-michael-han/lean-step-public",
+      "head_sha": "1abd55d25fe01e581a040a815aceb379d8e1bee1",
+      "bundle": "bundles/jesse-michael-han__lean-step-public.tar.gz",
+      "bundle_bytes": 14835,
+      "lean_files": 9,
+      "sha256": "2ea661291a393c7895725ccc886c73de3f3d39f65cd48531ca7ed17f49d29a3f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:31Z"
     }
   }
 }
