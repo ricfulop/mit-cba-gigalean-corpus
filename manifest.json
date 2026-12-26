@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T06:39:46Z",
+  "updated_at_utc": "2026-12-26T06:40:04Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -519,13 +519,13 @@
     },
     "google-deepmind/formal-conjectures": {
       "full_name": "google-deepmind/formal-conjectures",
-      "head_sha": "573f52e92af7af89f2d5edb40592f00a0f971517",
+      "head_sha": "685248b9d6c7d694d8f07fa39723ebd7d4c32768",
       "bundle": "bundles/google-deepmind__formal-conjectures.tar.gz",
-      "bundle_bytes": 2948144,
+      "bundle_bytes": 2986207,
       "lean_files": 2810,
-      "sha256": "0e464e4adc7266083d53898adbf6db21b178707930b6531b987a32dfaab7e001",
+      "sha256": "7ce4f772afad48ac07ca60d123d367e5ba00727e8c1a0c384d4a4025f5765b24",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T00:44:49Z"
+      "updated_at_utc": "2026-12-26T06:39:47Z"
     },
     "teorth/erdosproblems": {
       "full_name": "teorth/erdosproblems",
@@ -2273,7 +2273,7 @@
       "lean_files": 2290,
       "sha256": "4c9d471e088ee2f437ab1fd53a31bd5efd344c1cd1290fff4fec6e12136a8f5a",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T00:45:05Z"
+      "updated_at_utc": "2026-12-26T06:40:03Z"
     },
     "Verified-zkEVM/clean": {
       "full_name": "Verified-zkEVM/clean",
@@ -3257,13 +3257,13 @@
     },
     "aeyakovenko/lean-svm": {
       "full_name": "aeyakovenko/lean-svm",
-      "head_sha": "37aea5c2c5776a35b669671de4851525137461e5",
+      "head_sha": "4c2aa4bf9ee4de4551a28acbf72da02263275773",
       "bundle": "bundles/aeyakovenko__lean-svm.tar.gz",
-      "bundle_bytes": 4767892,
+      "bundle_bytes": 4806199,
       "lean_files": 856,
-      "sha256": "2c2cde5c13f4631805a9eb3739f0c5e2886bbbcd99ae4507a330dcabd85453c1",
+      "sha256": "87cc7195fbe23b4dbdf8b686fbcc3139827ff379d9ea12fd97118f5be280ffd1",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T00:44:48Z"
+      "updated_at_utc": "2026-12-26T06:39:48Z"
     },
     "mo271/FormalBook": {
       "full_name": "mo271/FormalBook",
@@ -11091,7 +11091,7 @@
       "lean_files": 1518,
       "sha256": "64885b8dcd730fcd78d2f743eb29d2db5652dd598f0149f0947eb3189bc0cc4c",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T00:45:05Z"
+      "updated_at_utc": "2026-12-26T06:40:03Z"
     },
     "n-yamaguchi-0729/ClassFieldTheory": {
       "full_name": "n-yamaguchi-0729/ClassFieldTheory",
@@ -11225,13 +11225,13 @@
     },
     "thomasnormal/proglib": {
       "full_name": "thomasnormal/proglib",
-      "head_sha": "a155a64560f4f8d23fe552c1837fe4f2f979a3aa",
+      "head_sha": "4a3480758511f656cd1e32af994f50c1cf959a82",
       "bundle": "bundles/thomasnormal__proglib.tar.gz",
-      "bundle_bytes": 4884292,
+      "bundle_bytes": 4885530,
       "lean_files": 2217,
-      "sha256": "4a51b7055144f694304fd13c6e03ca9326c8e210c42785f17357e3c80484c4d9",
+      "sha256": "7efcf067374c332f90f7ed37c57a27de5507e0b58b6b6c7967665b6463453664",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T00:44:58Z"
+      "updated_at_utc": "2026-12-26T06:39:55Z"
     },
     "CloK-Lab/OpenGA": {
       "full_name": "CloK-Lab/OpenGA",
@@ -13941,7 +13941,7 @@
       "lean_files": 657,
       "sha256": "419159d522202fcb870e86afa3c54b10a0570775b714b927f8c57589496bab0f",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T00:45:02Z"
+      "updated_at_utc": "2026-12-26T06:39:59Z"
     },
     "roed-math/gq2-lean": {
       "full_name": "roed-math/gq2-lean",
@@ -15265,13 +15265,13 @@
     },
     "lana-agents/iut": {
       "full_name": "lana-agents/iut",
-      "head_sha": "c9fc5abdc178b80d2e781b53525997ad342ad2fb",
+      "head_sha": "d7f951eec41d745ec09f96fd8b7cc18996fa97c8",
       "bundle": "bundles/lana-agents__iut.tar.gz",
-      "bundle_bytes": 3447272,
+      "bundle_bytes": 3480895,
       "lean_files": 925,
-      "sha256": "5d8b304a954529c40087fdf582d7ed2d5044ecb15a831e8921ea6f25ef28dca2",
+      "sha256": "2c8fb286ceaf626414e49c092ac5a8a78d2bffddf7b811f58495741a02d8a7c6",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T00:44:50Z"
+      "updated_at_utc": "2026-12-26T06:39:49Z"
     },
     "maebli/m-bus-parser": {
       "full_name": "maebli/m-bus-parser",
@@ -17325,13 +17325,13 @@
     },
     "OurGoldbachProofs/anon-manuscript": {
       "full_name": "OurGoldbachProofs/anon-manuscript",
-      "head_sha": "9e77cbd934b047b62040849911d70b2fc75d1ad2",
+      "head_sha": "ace7b78135a252d43cfc931b1a57f0865dfa4082",
       "bundle": "bundles/OurGoldbachProofs__anon-manuscript.tar.gz",
-      "bundle_bytes": 20426355,
+      "bundle_bytes": 64178937,
       "lean_files": 1643,
-      "sha256": "93e266b036a681ce16fd095ece0126cfae92cce15972d92f30416d3a7a005339",
+      "sha256": "c9681a5a964eb5a346b743a6d8d154223147a78f885cc7ec7f91b95ef942f231",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T00:44:55Z"
+      "updated_at_utc": "2026-12-26T06:40:04Z"
     },
     "OurGoldbachProofs/Our-Proof-Nero": {
       "full_name": "OurGoldbachProofs/Our-Proof-Nero",
@@ -18691,7 +18691,7 @@
       "lean_files": 9104,
       "sha256": "9fb0db8169a727bc19718ebe8805b8b59acba7380b7ff5ce3b9138c43d1bd6a9",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T00:45:03Z"
+      "updated_at_utc": "2026-12-26T06:39:58Z"
     },
     "builtin-pb/Lachesis": {
       "full_name": "builtin-pb/Lachesis",
@@ -20545,13 +20545,13 @@
     },
     "Svyable/500": {
       "full_name": "Svyable/500",
-      "head_sha": "4891ec734cb07aebc9e202f3819b69e7845e6dd3",
+      "head_sha": "12b308992b3126ada4ea2b3635d0d77888781bdd",
       "bundle": "bundles/Svyable__500.tar.gz",
-      "bundle_bytes": 9783085,
+      "bundle_bytes": 9833700,
       "lean_files": 1381,
-      "sha256": "6fd67455ca5bb95fdfa5c52153f88770cfb35551fa6765d4b6d6364471938951",
+      "sha256": "866b7580de7c2182b6f3e8be0f514e7cd80e2fb4444fb9e139002afab5c525b3",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T00:44:54Z"
+      "updated_at_utc": "2026-12-26T06:39:51Z"
     },
     "catid/serval": {
       "full_name": "catid/serval",
@@ -24895,13 +24895,13 @@
     },
     "egilburg/aimath": {
       "full_name": "egilburg/aimath",
-      "head_sha": "1378c9d39046bc468ae0366974e472a07ff98ca0",
+      "head_sha": "6051350feba02c0a2a91b1dccac71431d7454ae3",
       "bundle": "bundles/egilburg__aimath.tar.gz",
-      "bundle_bytes": 9395197,
+      "bundle_bytes": 8189840,
       "lean_files": 621,
-      "sha256": "5873ee063e3a98ae1ea4b3c3ece109a3b7ecd2522bf7c137e34e6f6ba2d3a21c",
+      "sha256": "0b6af82f9eaf86ccd6cb803693764f2dcffb452b96ad7518067647a00ff24ea8",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T00:44:52Z"
+      "updated_at_utc": "2026-12-26T06:39:50Z"
     },
     "kejace/c4-classification": {
       "full_name": "kejace/c4-classification",
@@ -26781,7 +26781,7 @@
       "lean_files": 248,
       "sha256": "333e78dde2740a86af4af163eddd9031e9bee33ca5bffb6c2224cceeeca388a8",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T00:44:56Z"
+      "updated_at_utc": "2026-12-26T06:39:52Z"
     },
     "xqyww123/NTP4VC": {
       "full_name": "xqyww123/NTP4VC",
@@ -29621,7 +29621,7 @@
       "lean_files": 96,
       "sha256": "bda8f7a0db3c7111d71f683e6fde4d2623ae88b10dba23a61aaca0077a111e59",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T00:44:49Z"
+      "updated_at_utc": "2026-12-26T06:39:47Z"
     },
     "kim-em/five-minus-epsilon": {
       "full_name": "kim-em/five-minus-epsilon",
@@ -31881,7 +31881,7 @@
       "lean_files": 2091,
       "sha256": "becd559fe46af8acb21dae74e1d9634a56609ceb93910fe0b44446bc46f119c2",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T00:44:49Z"
+      "updated_at_utc": "2026-12-26T06:39:47Z"
     },
     "JonRademacher/standing-algebra": {
       "full_name": "JonRademacher/standing-algebra",
@@ -31945,13 +31945,13 @@
     },
     "strata-org/Strata-Python": {
       "full_name": "strata-org/Strata-Python",
-      "head_sha": "58703cfe1616081dd44e25b3159c9c5bc7b0c694",
+      "head_sha": "aa90e1581d043af60cddc43d0d6f7149a23fa1ee",
       "bundle": "bundles/strata-org__Strata-Python.tar.gz",
-      "bundle_bytes": 3578418,
+      "bundle_bytes": 3578275,
       "lean_files": 3740,
-      "sha256": "1d44dc44fcb092e701ce2b7cfeb26871f4b18b61b1d4c8a7169c374982ea71cb",
+      "sha256": "9fad84b32362b9debb06bc7a77a711a21d3d2fbe97d8d6ab93f2a0f518efc2d4",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T00:44:54Z"
+      "updated_at_utc": "2026-12-26T06:39:52Z"
     },
     "lindy-labs/corelib_verification": {
       "full_name": "lindy-labs/corelib_verification",
