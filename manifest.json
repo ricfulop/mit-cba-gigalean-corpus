@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T12:35:34Z",
+  "updated_at_utc": "2026-12-26T12:35:39Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -26965,13 +26965,13 @@
     },
     "mathdiscoveries/arxiv-1504-06239-corrales-valencia-conj-4-11": {
       "full_name": "mathdiscoveries/arxiv-1504-06239-corrales-valencia-conj-4-11",
-      "head_sha": "998866dfe9ddbf54b223e2875772ca59c07a2d80",
+      "head_sha": "90181321de87b704a43c5de95b37219ef4cf18d7",
       "bundle": "bundles/mathdiscoveries__arxiv-1504-06239-corrales-valencia-conj-4-11.tar.gz",
-      "bundle_bytes": 67642,
+      "bundle_bytes": 67643,
       "lean_files": 10,
-      "sha256": "44ec29fdb1d109ae54f0c6b68778a8263eb92585e34838187b2887bb4f12b428",
+      "sha256": "0de3de74fccc288008bfab07604c4284d4b0767237741d70a97530f15dd912c3",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T12:36:26Z"
+      "updated_at_utc": "2026-12-26T12:34:31Z"
     },
     "math-optimization-problems/c106a-cerny-reset-threshold": {
       "full_name": "math-optimization-problems/c106a-cerny-reset-threshold",
@@ -46532,6 +46532,146 @@
       "sha256": "5671b7da5af5e00e7c2947b7deebd3326c07cb00472d46d445f06d92d2741628",
       "status": "updated",
       "updated_at_utc": "2026-12-26T12:34:29Z"
+    },
+    "JD-Jones-ASES/thg-gradient-curve": {
+      "full_name": "JD-Jones-ASES/thg-gradient-curve",
+      "head_sha": "b7d95ef94b21f9433b76382ef02df76ec754040a",
+      "bundle": "bundles/JD-Jones-ASES__thg-gradient-curve.tar.gz",
+      "bundle_bytes": 48373,
+      "lean_files": 31,
+      "sha256": "b022842e579126b69572303a9de66ae267c203568edc380569cff80cbb002f6c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:29Z"
+    },
+    "zblore/fc-ame-7": {
+      "full_name": "zblore/fc-ame-7",
+      "head_sha": "974bf30aa49e4bf4b1d8f0be2eb22b9ce02cde42",
+      "bundle": "bundles/zblore__fc-ame-7.tar.gz",
+      "bundle_bytes": 67146,
+      "lean_files": 27,
+      "sha256": "52e4f9db3422ae3e45c885dcb1bd2e007c83dd599bd2e2945f196d558bcffc6a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:29Z"
+    },
+    "jtraverso/plantholt-overfull-criterion": {
+      "full_name": "jtraverso/plantholt-overfull-criterion",
+      "head_sha": "f8900944da7743b1facd771139c9ebdbfd8aaa28",
+      "bundle": "bundles/jtraverso__plantholt-overfull-criterion.tar.gz",
+      "bundle_bytes": 81082,
+      "lean_files": 34,
+      "sha256": "0387ce5498e244033ac9db9abb10fb6304d9c9b0da1e4825cfc2f03176dacc9a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:29Z"
+    },
+    "Arthur742Ramos/gershkov-bic-dic-lean": {
+      "full_name": "Arthur742Ramos/gershkov-bic-dic-lean",
+      "head_sha": "0e1bed171ab66b194d5ee28ac02818b9a7bc5073",
+      "bundle": "bundles/Arthur742Ramos__gershkov-bic-dic-lean.tar.gz",
+      "bundle_bytes": 23561,
+      "lean_files": 15,
+      "sha256": "1f8dae29aaea2c7742d28f2555af63c8b3fa8b1e864028cdff5f5eac55058b38",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:29Z"
+    },
+    "jjtripodo-lgtm/erdos-670-r29": {
+      "full_name": "jjtripodo-lgtm/erdos-670-r29",
+      "head_sha": "eeed1e5066a1828904806303b4a54a7583e19cc3",
+      "bundle": "bundles/jjtripodo-lgtm__erdos-670-r29.tar.gz",
+      "bundle_bytes": 73254,
+      "lean_files": 61,
+      "sha256": "0e0b475a816cfe5c4ac7df8ba80114ca93bedc51f66197fbe3e459ba025ce7fc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:30Z"
+    },
+    "plasma-ai/erdos-111": {
+      "full_name": "plasma-ai/erdos-111",
+      "head_sha": "830596615137e4e33c1d0ff592e97d1ec65730ef",
+      "bundle": "bundles/plasma-ai__erdos-111.tar.gz",
+      "bundle_bytes": 55695,
+      "lean_files": 21,
+      "sha256": "8f2a93a1885075c9862e20d03c9edc1fa535e0849293ee472a0b62a755a8ee57",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:30Z"
+    },
+    "stalex444/conformal-killing-flat": {
+      "full_name": "stalex444/conformal-killing-flat",
+      "head_sha": "8869b23e96d737ef9424dbb8796d91c6256b7acd",
+      "bundle": "bundles/stalex444__conformal-killing-flat.tar.gz",
+      "bundle_bytes": 56210,
+      "lean_files": 14,
+      "sha256": "be2c8b14775e7bc76d63836b9bcc430309ff39b87e05652a40d99321dc95bbc3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:30Z"
+    },
+    "LucDuponcheelAtGitHub/incremental-nc-coins": {
+      "full_name": "LucDuponcheelAtGitHub/incremental-nc-coins",
+      "head_sha": "f115fd40818af99fe0052777620885faf3cf07d6",
+      "bundle": "bundles/LucDuponcheelAtGitHub__incremental-nc-coins.tar.gz",
+      "bundle_bytes": 15855,
+      "lean_files": 4,
+      "sha256": "27379afcddea48ae309c7bb9686d5240017452d15b9c080a9fa257f771695c32",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:30Z"
+    },
+    "charliedorsey/weil-bounds-toolkit": {
+      "full_name": "charliedorsey/weil-bounds-toolkit",
+      "head_sha": "7adcd23667b063ae54cc0e8707c89ce259e8fd31",
+      "bundle": "bundles/charliedorsey__weil-bounds-toolkit.tar.gz",
+      "bundle_bytes": 69261,
+      "lean_files": 41,
+      "sha256": "8c5ff7f00816120f9b56262c2e20d49c7cd376e2aa142c7db2215107476a7061",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:30Z"
+    },
+    "arhancanli/quantavane-gw-exact": {
+      "full_name": "arhancanli/quantavane-gw-exact",
+      "head_sha": "05e28055a295098da81dc0c263ab5376f9d6eb2a",
+      "bundle": "bundles/arhancanli__quantavane-gw-exact.tar.gz",
+      "bundle_bytes": 104605,
+      "lean_files": 11,
+      "sha256": "8f5d968ea5e2923c85d79e74a9faffe0aadad53032861b8e1f39c6db888b4aa3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:30Z"
+    },
+    "jtraverso/chordal-split-threshold-graphs": {
+      "full_name": "jtraverso/chordal-split-threshold-graphs",
+      "head_sha": "ed65dcdc7339767d3e8e412420abbf54eae65ddb",
+      "bundle": "bundles/jtraverso__chordal-split-threshold-graphs.tar.gz",
+      "bundle_bytes": 88981,
+      "lean_files": 48,
+      "sha256": "9cf3d3eb96be383b60c1cdd805b9f3538e459bdd51b38b036a0d97fd16a4d57e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:30Z"
+    },
+    "jtraverso/plantholt-shan-overfull": {
+      "full_name": "jtraverso/plantholt-shan-overfull",
+      "head_sha": "39cf759850c7911f75fbf32d8e003a04578f9866",
+      "bundle": "bundles/jtraverso__plantholt-shan-overfull.tar.gz",
+      "bundle_bytes": 90604,
+      "lean_files": 34,
+      "sha256": "ddc8d223e99582ebc39f693f5d7bc9d52206d45ce37c7ca54acfae819b4e175c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:30Z"
+    },
+    "jtraverso/pippenger-spencer": {
+      "full_name": "jtraverso/pippenger-spencer",
+      "head_sha": "4cca4e3c641619b1622ea60f58c57dc0c28ffdbb",
+      "bundle": "bundles/jtraverso__pippenger-spencer.tar.gz",
+      "bundle_bytes": 109720,
+      "lean_files": 38,
+      "sha256": "30a1e818603a5d7710709d91e45a9546430920e16d6d849521b600f63a9d9e02",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:31Z"
+    },
+    "JD-Jones-ASES/rr-exact": {
+      "full_name": "JD-Jones-ASES/rr-exact",
+      "head_sha": "141bddb9f263aa99c0c6a8be4af469389d2afca2",
+      "bundle": "bundles/JD-Jones-ASES__rr-exact.tar.gz",
+      "bundle_bytes": 51290,
+      "lean_files": 24,
+      "sha256": "fe823c90a59cc94824dced5b94973bde349becdd74f13842c68f6ed00302bf2f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:31Z"
     }
   }
 }
