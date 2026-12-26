@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T18:35:03Z",
+  "updated_at_utc": "2026-12-26T18:35:12Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -26175,13 +26175,13 @@
     },
     "mathdiscoveries/diameter-of-the-two-color-necklace-swap-graph": {
       "full_name": "mathdiscoveries/diameter-of-the-two-color-necklace-swap-graph",
-      "head_sha": "4404bdabfd928a9253501f2d3ee559609dffebcf",
+      "head_sha": "1210420eea9f74ae89e97e6f283f8beedf02ae51",
       "bundle": "bundles/mathdiscoveries__diameter-of-the-two-color-necklace-swap-graph.tar.gz",
-      "bundle_bytes": 32429,
+      "bundle_bytes": 32430,
       "lean_files": 21,
-      "sha256": "2858a96970f30469bf39be97c185e5e3558b73a2239bdb7e4617df34e7c8d597",
+      "sha256": "b05fc0e41ea5b42791b50299e09cd05229c3cb30d4575df6cc519b1a5078d114",
       "status": "updated",
-      "updated_at_utc": "2026-12-21T18:34:16Z"
+      "updated_at_utc": "2026-12-26T18:34:35Z"
     },
     "patators-commits/erdos-30-sidon-5a-all-n": {
       "full_name": "patators-commits/erdos-30-sidon-5a-all-n",
@@ -50812,6 +50812,146 @@
       "sha256": "5cbac2f4b612f3ad34af75ae4feb502816a41402d34e855c5bcdb30074961c4f",
       "status": "updated",
       "updated_at_utc": "2026-12-26T18:34:34Z"
+    },
+    "JD-Jones-ASES/md-lean": {
+      "full_name": "JD-Jones-ASES/md-lean",
+      "head_sha": "b7f9f9deb5f5e520c99fd0d48893808d6ad082d6",
+      "bundle": "bundles/JD-Jones-ASES__md-lean.tar.gz",
+      "bundle_bytes": 26957,
+      "lean_files": 11,
+      "sha256": "0362c3911ca7229feb5d343c60fd2c5173b95dbfdaccbf4621ef8182e641aad3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:34Z"
+    },
+    "dsm054/kasami_cyclic_additive": {
+      "full_name": "dsm054/kasami_cyclic_additive",
+      "head_sha": "c8ab49ebd8e9e53f5aa7585f1d43acf1ff68d10f",
+      "bundle": "bundles/dsm054__kasami_cyclic_additive.tar.gz",
+      "bundle_bytes": 108009,
+      "lean_files": 56,
+      "sha256": "d4af1bfa7f853f1eee508b2e20be08f5c1c9854faee15823df53f60f5763acf3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:34Z"
+    },
+    "burkh4rt/Discriminative-Kalman-Filter-Formalized": {
+      "full_name": "burkh4rt/Discriminative-Kalman-Filter-Formalized",
+      "head_sha": "6b91b7f967bc4523a3de9024bcb49be1aca42918",
+      "bundle": "bundles/burkh4rt__Discriminative-Kalman-Filter-Formalized.tar.gz",
+      "bundle_bytes": 42738,
+      "lean_files": 42,
+      "sha256": "a6c3d663d5c90e641442ffc5ed88d48c1236de2ee8b7da507cfe754e79dd2ad6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:35Z"
+    },
+    "Arthur742Ramos/two-dimensional-lambda-calculus-lean": {
+      "full_name": "Arthur742Ramos/two-dimensional-lambda-calculus-lean",
+      "head_sha": "7aa1f961347b19deab3718521627b98f14357bc7",
+      "bundle": "bundles/Arthur742Ramos__two-dimensional-lambda-calculus-lean.tar.gz",
+      "bundle_bytes": 35502,
+      "lean_files": 13,
+      "sha256": "5f73510dff989bd2bbef55175748aa6d5ccf55406074123356cb5bb39777dcd0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:35Z"
+    },
+    "jenkins-byu/nonnegativity-cutoffs-lean": {
+      "full_name": "jenkins-byu/nonnegativity-cutoffs-lean",
+      "head_sha": "8b5a351fd4c5aaa88a9a9c591a6d7c1da2e87c47",
+      "bundle": "bundles/jenkins-byu__nonnegativity-cutoffs-lean.tar.gz",
+      "bundle_bytes": 34621,
+      "lean_files": 15,
+      "sha256": "28fbc881a332d8c27950a50306f6ec2056c7b33bc0ebd43dbc91bd7fcd64fbaf",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:35Z"
+    },
+    "LR-UK/exp-chaotic": {
+      "full_name": "LR-UK/exp-chaotic",
+      "head_sha": "303b2d3d1121ebc3a86399de8f1e71c17a8b6dd8",
+      "bundle": "bundles/LR-UK__exp-chaotic.tar.gz",
+      "bundle_bytes": 59456,
+      "lean_files": 18,
+      "sha256": "b39efe8bda0a83309517cce6ce4ffc8ab5217a0abb8587e92de6cdb9415a76cd",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:35Z"
+    },
+    "boonsuan/chvatal": {
+      "full_name": "boonsuan/chvatal",
+      "head_sha": "c19ed3aaac9e42d446f963a862d39d8a09eddbf9",
+      "bundle": "bundles/boonsuan__chvatal.tar.gz",
+      "bundle_bytes": 46697,
+      "lean_files": 19,
+      "sha256": "0e42f87f7a704301bb2cf35438cc79e5a55aa343c172fbfdd0852908c98b2524",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:35Z"
+    },
+    "yoshito-ishiki-math/lean-scottish-book-155": {
+      "full_name": "yoshito-ishiki-math/lean-scottish-book-155",
+      "head_sha": "233eff4af7901eadee7927a1eb1f814ad0f3c118",
+      "bundle": "bundles/yoshito-ishiki-math__lean-scottish-book-155.tar.gz",
+      "bundle_bytes": 79730,
+      "lean_files": 52,
+      "sha256": "93362c567d78ef275c8e89ada19b9dcef998512b20f8761d049161ecb446f11c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:35Z"
+    },
+    "Pendzoncymisio/kissing-number-lean": {
+      "full_name": "Pendzoncymisio/kissing-number-lean",
+      "head_sha": "2e403b0d1afe84f41a90cb77d926bc31666a8972",
+      "bundle": "bundles/Pendzoncymisio__kissing-number-lean.tar.gz",
+      "bundle_bytes": 67645,
+      "lean_files": 8,
+      "sha256": "51f1aa81b37b2f93d20c6941da88d13f0f5d2e9afb99e956eac0f4516bbe1e99",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:35Z"
+    },
+    "Arthur742Ramos/jacobian-conjecture-lean": {
+      "full_name": "Arthur742Ramos/jacobian-conjecture-lean",
+      "head_sha": "8db55ea3ffa8ba90094d6ef78ee3351ddfce01ca",
+      "bundle": "bundles/Arthur742Ramos__jacobian-conjecture-lean.tar.gz",
+      "bundle_bytes": 9436,
+      "lean_files": 5,
+      "sha256": "0990a661144c32aaa99a6947c9cd51a9be4857fb528e99d5487f59067aeb3c3d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:35Z"
+    },
+    "vo-rodrigues/rr-equals-nonmeager-paper": {
+      "full_name": "vo-rodrigues/rr-equals-nonmeager-paper",
+      "head_sha": "a8e74a91fe0b9f3534194910172349c9926e3b3b",
+      "bundle": "bundles/vo-rodrigues__rr-equals-nonmeager-paper.tar.gz",
+      "bundle_bytes": 42691,
+      "lean_files": 32,
+      "sha256": "0499a3657bc58a83f5df01d940ddac907cc5fb59b7604b0ca8069f2c3c560343",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:35Z"
+    },
+    "savarin/lean-spectral-theory": {
+      "full_name": "savarin/lean-spectral-theory",
+      "head_sha": "d19e279f0ab244657f02ce678e8d67fa69e2f407",
+      "bundle": "bundles/savarin__lean-spectral-theory.tar.gz",
+      "bundle_bytes": 73227,
+      "lean_files": 21,
+      "sha256": "d363851950e11bec5ee8559bfb9a6e8820a87a12354c02cd492ae5166e18af7b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:36Z"
+    },
+    "adii800/krohn-rhodes-lean": {
+      "full_name": "adii800/krohn-rhodes-lean",
+      "head_sha": "e1e724a213ae6edccc0b3b23c6d40ca847c886b0",
+      "bundle": "bundles/adii800__krohn-rhodes-lean.tar.gz",
+      "bundle_bytes": 50796,
+      "lean_files": 14,
+      "sha256": "633139766d3d85aea36fefd199e591d576bec024085ede1c5b4da8d2f2890826",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:36Z"
+    },
+    "ashebson/kinin-lean": {
+      "full_name": "ashebson/kinin-lean",
+      "head_sha": "0a57b7bd7cde1a02f69579c64cb1a939c8e268e2",
+      "bundle": "bundles/ashebson__kinin-lean.tar.gz",
+      "bundle_bytes": 24699,
+      "lean_files": 10,
+      "sha256": "805c79fd952dc97a76d203a4636bd8e908ab1509b893fe6dccb3d9e6eb61e879",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:36Z"
     }
   }
 }
