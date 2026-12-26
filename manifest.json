@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T18:34:53Z",
+  "updated_at_utc": "2026-12-26T18:35:03Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -19835,13 +19835,13 @@
     },
     "mathdiscoveries/holbrook-quadratic-commuting-product-counterexample": {
       "full_name": "mathdiscoveries/holbrook-quadratic-commuting-product-counterexample",
-      "head_sha": "b49c930cb5365726f7adaefdd8082f98f572d9ca",
+      "head_sha": "f0bcce50205b26be97fa286e3053c9ca6bba5284",
       "bundle": "bundles/mathdiscoveries__holbrook-quadratic-commuting-product-counterexample.tar.gz",
-      "bundle_bytes": 20601,
+      "bundle_bytes": 20604,
       "lean_files": 7,
-      "sha256": "03b724040b03b92d418fd5c6ec5687c2fa70c68fe22f49b4c866c351903728f6",
+      "sha256": "72f0ba41e552f963a345eb74c60b910371d90fdc464a76966a35af93b2670c6c",
       "status": "updated",
-      "updated_at_utc": "2026-12-20T12:36:05Z"
+      "updated_at_utc": "2026-12-26T18:34:33Z"
     },
     "tunaovul/erdos41-even-palomar": {
       "full_name": "tunaovul/erdos41-even-palomar",
@@ -23495,13 +23495,13 @@
     },
     "mathdiscoveries/arxiv-2103-17140-deeply-critical-oriented-clique": {
       "full_name": "mathdiscoveries/arxiv-2103-17140-deeply-critical-oriented-clique",
-      "head_sha": "951a6f4714eb522bd2c0dd4ae462bce0aa00a5bb",
+      "head_sha": "2d3974c65b4c3551e18f20539cb6cde76f40414a",
       "bundle": "bundles/mathdiscoveries__arxiv-2103-17140-deeply-critical-oriented-clique.tar.gz",
-      "bundle_bytes": 26579,
+      "bundle_bytes": 26585,
       "lean_files": 7,
-      "sha256": "fd62a9bd7b958ea5f995d26fe03747202fba64edf7eeb075c790ca8b2288abef",
+      "sha256": "46654540fdb3062de5ed4b2b35e8d2952e5a5e722863cbbede7e44b44d095baf",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:35:05Z"
+      "updated_at_utc": "2026-12-26T18:34:33Z"
     },
     "syzygy1/DoroLean": {
       "full_name": "syzygy1/DoroLean",
@@ -24375,13 +24375,13 @@
     },
     "mathdiscoveries/arxiv-1905-03283-konieczny-conj-1-1-disproof": {
       "full_name": "mathdiscoveries/arxiv-1905-03283-konieczny-conj-1-1-disproof",
-      "head_sha": "92510a820be779e30fcaf8a8421c8e5119538be5",
+      "head_sha": "58dfdb2524a4553f886b33c55b63bf4e4edafa6a",
       "bundle": "bundles/mathdiscoveries__arxiv-1905-03283-konieczny-conj-1-1-disproof.tar.gz",
-      "bundle_bytes": 25334,
+      "bundle_bytes": 25335,
       "lean_files": 7,
-      "sha256": "df7e7275d3ad498cdd03e352a9d6814d2198b1d43db387f3d45dd6e614e5d5ff",
+      "sha256": "935e5f380241afb8480bd588a1e00b9a2d69b1886be049a5c7f4cedf9763a32a",
       "status": "updated",
-      "updated_at_utc": "2026-12-20T12:36:05Z"
+      "updated_at_utc": "2026-12-26T18:34:34Z"
     },
     "ExtremeRay/bkt-318": {
       "full_name": "ExtremeRay/bkt-318",
@@ -50692,6 +50692,126 @@
       "sha256": "8e931a988d7c2e44c0acd3f5630d6376797338caeba2f71cb1ce0201d2d33ee5",
       "status": "updated",
       "updated_at_utc": "2026-12-26T18:34:33Z"
+    },
+    "fpaxos/fpaxos-tlaplus": {
+      "full_name": "fpaxos/fpaxos-tlaplus",
+      "head_sha": "ca5e524b7942c8d5db2cb713e8c9b68ddd049e47",
+      "bundle": "bundles/fpaxos__fpaxos-tlaplus.tar.gz",
+      "bundle_bytes": 7603,
+      "lean_files": 3,
+      "sha256": "aea60188866a802132608e803d43e34f0f6063500761b3b0c42a155435a6ca6f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:33Z"
+    },
+    "Arthur742Ramos/dependent-nash-equilibrium-lean": {
+      "full_name": "Arthur742Ramos/dependent-nash-equilibrium-lean",
+      "head_sha": "2f65710af26a24a26660dd1e92d09adf1697a527",
+      "bundle": "bundles/Arthur742Ramos__dependent-nash-equilibrium-lean.tar.gz",
+      "bundle_bytes": 54960,
+      "lean_files": 14,
+      "sha256": "6d1e2a63cce4e2b69c74c94e5b8de510312964564ea3177453a2b3dc34ae9eee",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:33Z"
+    },
+    "JoeyLupo/cryptolib": {
+      "full_name": "JoeyLupo/cryptolib",
+      "head_sha": "70cb8e5d9dfeb77acc5c0697ad696cae31500c95",
+      "bundle": "bundles/JoeyLupo__cryptolib.tar.gz",
+      "bundle_bytes": 8417,
+      "lean_files": 7,
+      "sha256": "9ce7ec2475c1b38d688e932f35e47fee18ccf710225d007924aabdb27b7a589f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:33Z"
+    },
+    "gdahia/komlos": {
+      "full_name": "gdahia/komlos",
+      "head_sha": "6a70b2b0ebef38d8363e5b2bf14c51159aae7d07",
+      "bundle": "bundles/gdahia__komlos.tar.gz",
+      "bundle_bytes": 26503,
+      "lean_files": 20,
+      "sha256": "7dc69e0cf22e1054ee3e4850336d734ab1742c16ad4804447ecce86ee2a31880",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:33Z"
+    },
+    "stalex444/pdt-metric-pfaffian-hodge-stabilizers": {
+      "full_name": "stalex444/pdt-metric-pfaffian-hodge-stabilizers",
+      "head_sha": "0e436b9e3468e0393641d42fd37dfc9e3520ffbf",
+      "bundle": "bundles/stalex444__pdt-metric-pfaffian-hodge-stabilizers.tar.gz",
+      "bundle_bytes": 59874,
+      "lean_files": 21,
+      "sha256": "4d72fede9ac00d062ef7f1cee81fad77b0a05a08f67e097cba2d2d857b90c86e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:34Z"
+    },
+    "rwst/Even-Integral": {
+      "full_name": "rwst/Even-Integral",
+      "head_sha": "b26ca4e4c4c36b4054e604456af86c2c924d742e",
+      "bundle": "bundles/rwst__Even-Integral.tar.gz",
+      "bundle_bytes": 35285,
+      "lean_files": 12,
+      "sha256": "5c2e2bd6ccea8dbdfaabfa7665c66cedb39eb5d217e485e213f6e318c604139b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:34Z"
+    },
+    "keithadler/poincare-em-lean": {
+      "full_name": "keithadler/poincare-em-lean",
+      "head_sha": "53965ff5483bed5f16985d066755cad02d27ca31",
+      "bundle": "bundles/keithadler__poincare-em-lean.tar.gz",
+      "bundle_bytes": 76591,
+      "lean_files": 12,
+      "sha256": "359b88de9cc39aad4cbc076d6385029edd08c6029d57f0e543308de44630dbca",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:34Z"
+    },
+    "LionSR/LDT-comparator": {
+      "full_name": "LionSR/LDT-comparator",
+      "head_sha": "2c339e7461f29ccecb96d0ecb1255d3bc1a7e50e",
+      "bundle": "bundles/LionSR__LDT-comparator.tar.gz",
+      "bundle_bytes": 16575,
+      "lean_files": 3,
+      "sha256": "1ac986b4b4cb37fe164cdd6d533538aca05579d4cfb8aecb8b792b0080b019ae",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:34Z"
+    },
+    "ImperialCollegeLondon/complex-number-game": {
+      "full_name": "ImperialCollegeLondon/complex-number-game",
+      "head_sha": "49d6ca66ded53a56dcd8a3f6dc87dbd755fcd0ac",
+      "bundle": "bundles/ImperialCollegeLondon__complex-number-game.tar.gz",
+      "bundle_bytes": 19003,
+      "lean_files": 27,
+      "sha256": "e59af85ab8b52daf141801889c822af3e7fde7fdd6245ac62cf9e8f2aa7380ef",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:34Z"
+    },
+    "yuanchenyang/lean_low_rank_univariate_sos": {
+      "full_name": "yuanchenyang/lean_low_rank_univariate_sos",
+      "head_sha": "1fccd921a4530a088ab6e230f832041ab3c5c7f3",
+      "bundle": "bundles/yuanchenyang__lean_low_rank_univariate_sos.tar.gz",
+      "bundle_bytes": 30752,
+      "lean_files": 13,
+      "sha256": "9ca46609d852cb6985680694c25f5e81b5f521d6d9f2bf966b400892258baf69",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:34Z"
+    },
+    "JD-Jones-ASES/ry-lean": {
+      "full_name": "JD-Jones-ASES/ry-lean",
+      "head_sha": "a4edb0ea61422813cfd23b319cb28c62f09129bf",
+      "bundle": "bundles/JD-Jones-ASES__ry-lean.tar.gz",
+      "bundle_bytes": 29989,
+      "lean_files": 13,
+      "sha256": "f1197f09d3cdde785f71c0a0fe15988d613258d29b9fa6c096019c5ed879f73c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:34Z"
+    },
+    "stalex444/chiral-padovan-histories": {
+      "full_name": "stalex444/chiral-padovan-histories",
+      "head_sha": "14711e6cffdc74669d15f808d4aec8cbb373d71f",
+      "bundle": "bundles/stalex444__chiral-padovan-histories.tar.gz",
+      "bundle_bytes": 62087,
+      "lean_files": 20,
+      "sha256": "5cbac2f4b612f3ad34af75ae4feb502816a41402d34e855c5bcdb30074961c4f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:34Z"
     }
   }
 }
