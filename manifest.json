@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T12:43:13Z",
+  "updated_at_utc": "2026-12-26T18:34:29Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -50112,6 +50112,156 @@
       "sha256": "49ab7aee29278a3bd11977c5e8949b46fc32f2c05c3db7a14fc4002156d5b436",
       "status": "updated",
       "updated_at_utc": "2026-12-26T12:38:46Z"
+    },
+    "nianchen1231-netizen/jsp-000301-powerful-numbers": {
+      "full_name": "nianchen1231-netizen/jsp-000301-powerful-numbers",
+      "head_sha": "b541c26f77cb4dbea771a7b550af432c200a3555",
+      "bundle": "bundles/nianchen1231-netizen__jsp-000301-powerful-numbers.tar.gz",
+      "bundle_bytes": 2602,
+      "lean_files": 4,
+      "sha256": "b9b905f63f8e0a4d31bfcf4fd6080aaecb5c5df9556639d1327f4b17598dae9f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:28Z"
+    },
+    "endrazine/lean-cve-poc": {
+      "full_name": "endrazine/lean-cve-poc",
+      "head_sha": "db52dfdaa6a6d1d88c7796ccd37f1434fd3e0115",
+      "bundle": "bundles/endrazine__lean-cve-poc.tar.gz",
+      "bundle_bytes": 4187,
+      "lean_files": 2,
+      "sha256": "3d5462c3eb2618d05a93078b82af139500396a5632438fea7b92194cf8b43ea7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:28Z"
+    },
+    "yuvalmo-jfrog/graphpaths": {
+      "full_name": "yuvalmo-jfrog/graphpaths",
+      "head_sha": "b97ee8a65f11229d5cdd22bcf117c25d03fcb1a2",
+      "bundle": "bundles/yuvalmo-jfrog__graphpaths.tar.gz",
+      "bundle_bytes": 3928,
+      "lean_files": 4,
+      "sha256": "c1973e9825f3689dc47c920bb98b3a46c6da0c60b46b87ccaab5232c18c53bb0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:28Z"
+    },
+    "nnfrog/sumbasics": {
+      "full_name": "nnfrog/sumbasics",
+      "head_sha": "c53dbd3110c14361e845a7c2a80c11a41323ef18",
+      "bundle": "bundles/nnfrog__sumbasics.tar.gz",
+      "bundle_bytes": 1635,
+      "lean_files": 2,
+      "sha256": "c8ee61277616f37bc5934b11ffe9a22b3ff46d376d70c68cd6c405273e14bc10",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:28Z"
+    },
+    "ibrahimmian36/palomar-decanus": {
+      "full_name": "ibrahimmian36/palomar-decanus",
+      "head_sha": "776a5817bffcd9c30dd96259ccb7cfc822ec8ec4",
+      "bundle": "bundles/ibrahimmian36__palomar-decanus.tar.gz",
+      "bundle_bytes": 9302,
+      "lean_files": 2,
+      "sha256": "e52ed7b373029edd0f3b23ceaff47314c6ba258e7cc6d73df968a57bb2fdf539",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:28Z"
+    },
+    "kendfrey/rubiks-cube-group": {
+      "full_name": "kendfrey/rubiks-cube-group",
+      "head_sha": "3baebd73972384294931c75d584a491eb0fbc15c",
+      "bundle": "bundles/kendfrey__rubiks-cube-group.tar.gz",
+      "bundle_bytes": 6420,
+      "lean_files": 4,
+      "sha256": "8900d2c7e311978f172814b0a057cc0606afe24ffa44df0bb920d18931bc21e2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:28Z"
+    },
+    "BrandonMYates/allones-comparator": {
+      "full_name": "BrandonMYates/allones-comparator",
+      "head_sha": "76f3a65407c45de21228824f7a41430acec473a4",
+      "bundle": "bundles/BrandonMYates__allones-comparator.tar.gz",
+      "bundle_bytes": 14490,
+      "lean_files": 8,
+      "sha256": "f8df506a1f072c187726843a5c6758a7088524daf7f8b75caef4750792013012",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:28Z"
+    },
+    "Paul-Lez/jacobian-conjecture": {
+      "full_name": "Paul-Lez/jacobian-conjecture",
+      "head_sha": "21cf1f76544feadd8dbc9790855303c3c1c23d9c",
+      "bundle": "bundles/Paul-Lez__jacobian-conjecture.tar.gz",
+      "bundle_bytes": 8086,
+      "lean_files": 3,
+      "sha256": "dd0580c29e8b30b1a6b3446573e97abad32b67f2c4f77acb9680aaed781718e4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:28Z"
+    },
+    "math-inc/KakeyaFiniteFields": {
+      "full_name": "math-inc/KakeyaFiniteFields",
+      "head_sha": "3f514e300d49578bee607917e7214988bd8d71b4",
+      "bundle": "bundles/math-inc__KakeyaFiniteFields.tar.gz",
+      "bundle_bytes": 6272,
+      "lean_files": 2,
+      "sha256": "18fbfa4bac4f8861b98f61953e218f7f84151a36c7b497b4a139bb16b72c8a2b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:29Z"
+    },
+    "vo-rodrigues/wallace-problem-palomar": {
+      "full_name": "vo-rodrigues/wallace-problem-palomar",
+      "head_sha": "1ab2fb7ed1fb106e14af45312c2a7ab5d568048b",
+      "bundle": "bundles/vo-rodrigues__wallace-problem-palomar.tar.gz",
+      "bundle_bytes": 9363,
+      "lean_files": 2,
+      "sha256": "ac7f8d36edb8cefc397c44d5431707d7843b7b40535e5f09dd4b10a5be766843",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:29Z"
+    },
+    "BrandonMYates/tempered-xi-comparator": {
+      "full_name": "BrandonMYates/tempered-xi-comparator",
+      "head_sha": "10d9fcd36000c48baaa5e28fe44a9c81db963bac",
+      "bundle": "bundles/BrandonMYates__tempered-xi-comparator.tar.gz",
+      "bundle_bytes": 11911,
+      "lean_files": 2,
+      "sha256": "8ce04d4fcd97f228a6b10165d0c877435a7cb460bd652d98b96295307ee1b35c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:29Z"
+    },
+    "BrandonMYates/yz-cubic-comparator": {
+      "full_name": "BrandonMYates/yz-cubic-comparator",
+      "head_sha": "e119d320473238607475e29039608b4623286b63",
+      "bundle": "bundles/BrandonMYates__yz-cubic-comparator.tar.gz",
+      "bundle_bytes": 10676,
+      "lean_files": 2,
+      "sha256": "4f8b4046a307e51ae43462ae31ebb89360fa41c39d5db36ed0845fa6fcb1802b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:29Z"
+    },
+    "BrandonMYates/csordas-comparator": {
+      "full_name": "BrandonMYates/csordas-comparator",
+      "head_sha": "9fe2e986c56497e3beb5dbd05bb85d2102b2bead",
+      "bundle": "bundles/BrandonMYates__csordas-comparator.tar.gz",
+      "bundle_bytes": 9818,
+      "lean_files": 2,
+      "sha256": "af08af4d641a4e419fdb42b2bd3a981856aeb9440521bb6f8d8522b5f50eb657",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:29Z"
+    },
+    "adas1236/KaltonPeckPalomar": {
+      "full_name": "adas1236/KaltonPeckPalomar",
+      "head_sha": "6830235450adb5f7da6bc683f7ac6b1767320cc0",
+      "bundle": "bundles/adas1236__KaltonPeckPalomar.tar.gz",
+      "bundle_bytes": 7700,
+      "lean_files": 2,
+      "sha256": "bb753f83c58f0bd90d7980d4273737ddb2353492063c6f64c6d3eb932d242a15",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:29Z"
+    },
+    "stalex444/Busch-theorem": {
+      "full_name": "stalex444/Busch-theorem",
+      "head_sha": "b6801977b666320c38b7027bc130a49583578902",
+      "bundle": "bundles/stalex444__Busch-theorem.tar.gz",
+      "bundle_bytes": 17264,
+      "lean_files": 3,
+      "sha256": "f0e9d9d03b7c27babb5417733f46571f9275918c664c9561195ef2c003a87b37",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:29Z"
     }
   }
 }
