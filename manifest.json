@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T12:35:17Z",
+  "updated_at_utc": "2026-12-26T12:35:23Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -46102,6 +46102,156 @@
       "sha256": "3eabc28a74ae782bbd7882bd86091925fdbc3eca2625f4175dd2ce39d0cda6a2",
       "status": "updated",
       "updated_at_utc": "2026-12-26T12:34:24Z"
+    },
+    "Arthur742Ramos/jehiel-moldovanu-lean": {
+      "full_name": "Arthur742Ramos/jehiel-moldovanu-lean",
+      "head_sha": "4ab48f369106f8e7304ea62d6d9264a736ebf7b6",
+      "bundle": "bundles/Arthur742Ramos__jehiel-moldovanu-lean.tar.gz",
+      "bundle_bytes": 25960,
+      "lean_files": 11,
+      "sha256": "d730bd65750eb50a02a377d4229f208ebe75369a7e706f48dd64d61250f796cb",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:24Z"
+    },
+    "jtraverso/erdos81-fractional-split-profiles": {
+      "full_name": "jtraverso/erdos81-fractional-split-profiles",
+      "head_sha": "f8690bcba57bddc5deefd8626f5b07e0d63e6086",
+      "bundle": "bundles/jtraverso__erdos81-fractional-split-profiles.tar.gz",
+      "bundle_bytes": 57311,
+      "lean_files": 10,
+      "sha256": "eb18402dd81b209724fed1c44ff124e04ce47d97c74b962a9080d096f7456701",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:24Z"
+    },
+    "jtraverso/menger-hamiltonian": {
+      "full_name": "jtraverso/menger-hamiltonian",
+      "head_sha": "35c5f684f9bfbd244bd0999ce725623ab571adb6",
+      "bundle": "bundles/jtraverso__menger-hamiltonian.tar.gz",
+      "bundle_bytes": 59915,
+      "lean_files": 17,
+      "sha256": "49c8ea9e50154e60147e1173991f94622351373e23878c28c41c782134a566ce",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:24Z"
+    },
+    "raphaeldelors-code/palomar-erdos607": {
+      "full_name": "raphaeldelors-code/palomar-erdos607",
+      "head_sha": "29153a9b254515ec10ee5dbc7bae6139bb3bb063",
+      "bundle": "bundles/raphaeldelors-code__palomar-erdos607.tar.gz",
+      "bundle_bytes": 20962,
+      "lean_files": 5,
+      "sha256": "648e9eb0591af2564b98e5b47a47ff873bd444bcb6e830463bab185907b091df",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:25Z"
+    },
+    "BenKeene/semigroup-betti": {
+      "full_name": "BenKeene/semigroup-betti",
+      "head_sha": "aa266b8a7db2794e49a0053978852ade100d23da",
+      "bundle": "bundles/BenKeene__semigroup-betti.tar.gz",
+      "bundle_bytes": 39348,
+      "lean_files": 14,
+      "sha256": "d942143a5728aaec4a58e1356587ab523323590156881c61cb596402c31b2a5e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:25Z"
+    },
+    "XinyuanXie-hub/Konig-constant": {
+      "full_name": "XinyuanXie-hub/Konig-constant",
+      "head_sha": "a3202c4fe8feb722613e3bcc69c5f33e5d672280",
+      "bundle": "bundles/XinyuanXie-hub__Konig-constant.tar.gz",
+      "bundle_bytes": 44809,
+      "lean_files": 39,
+      "sha256": "30dab86957592e847c9b679aac172d9ac00ddacc66d9f5cb2de2893607d1080a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:25Z"
+    },
+    "jtraverso/hilton-zhao-cariolaro": {
+      "full_name": "jtraverso/hilton-zhao-cariolaro",
+      "head_sha": "9cc9a2c48913f6a8feeb266416ea6517f52eed51",
+      "bundle": "bundles/jtraverso__hilton-zhao-cariolaro.tar.gz",
+      "bundle_bytes": 53485,
+      "lean_files": 20,
+      "sha256": "b9daf04f6c36123688edff965175f5cf51c42d386d05608b333de3301f725e9e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:25Z"
+    },
+    "JD-Jones-ASES/chiral-gap": {
+      "full_name": "JD-Jones-ASES/chiral-gap",
+      "head_sha": "3414bf564e0afd92d713ced8ba51c28db96834b2",
+      "bundle": "bundles/JD-Jones-ASES__chiral-gap.tar.gz",
+      "bundle_bytes": 35825,
+      "lean_files": 23,
+      "sha256": "e4048d53ec2155ad031c7a471de7087ec7d74c04b39a943f294a889d2133f6e2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:25Z"
+    },
+    "JD-Jones-ASES/modal-depth": {
+      "full_name": "JD-Jones-ASES/modal-depth",
+      "head_sha": "8c5fc2afd424a0fc593c97031ada788befdc5b10",
+      "bundle": "bundles/JD-Jones-ASES__modal-depth.tar.gz",
+      "bundle_bytes": 28351,
+      "lean_files": 17,
+      "sha256": "442e717c3429a7269b037f13c4cc1e500c4860ca1095de8b35323817bfb71e00",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:25Z"
+    },
+    "hamsade-google/collatz-mcycles-lean": {
+      "full_name": "hamsade-google/collatz-mcycles-lean",
+      "head_sha": "7938ce2ba880e376d163e0a984bb865c38af2d3a",
+      "bundle": "bundles/hamsade-google__collatz-mcycles-lean.tar.gz",
+      "bundle_bytes": 69734,
+      "lean_files": 20,
+      "sha256": "51e642fcf8cf03434fa845d3931405eac29e709ea2d8bb23674cdc8a6bd3e4f1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:25Z"
+    },
+    "jtraverso/three-flows": {
+      "full_name": "jtraverso/three-flows",
+      "head_sha": "2e0bc7c111b2e6d05d81ce9bd1c2dc58a4184f4c",
+      "bundle": "bundles/jtraverso__three-flows.tar.gz",
+      "bundle_bytes": 66517,
+      "lean_files": 24,
+      "sha256": "97138ded927e3f2c9535fdb53337270ae3446a65e7115bafb7fa500fa22cd5b3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:25Z"
+    },
+    "egor-bakaev/planks-lean": {
+      "full_name": "egor-bakaev/planks-lean",
+      "head_sha": "b2fab1d9af2fe6ca3ef93a167fea9ba6a83b671a",
+      "bundle": "bundles/egor-bakaev__planks-lean.tar.gz",
+      "bundle_bytes": 62204,
+      "lean_files": 22,
+      "sha256": "70f5989c7e9134135a87e73e448a492612803c36269415a5eb71b874351a45ba",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:25Z"
+    },
+    "jtraverso/fractional-triangle-decompositions-tripartite": {
+      "full_name": "jtraverso/fractional-triangle-decompositions-tripartite",
+      "head_sha": "d2331132eac8b9c9c1891ba14162745d567ebfdb",
+      "bundle": "bundles/jtraverso__fractional-triangle-decompositions-tripartite.tar.gz",
+      "bundle_bytes": 66821,
+      "lean_files": 14,
+      "sha256": "3cf28d700d80f8041505ceaf2756dc0682a2eb389d9e7e69b1e9bae4d0e5e053",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:26Z"
+    },
+    "bernalde/sequence-routing-formulations": {
+      "full_name": "bernalde/sequence-routing-formulations",
+      "head_sha": "6272abea8b3e45a60a9a37a29413722c94929613",
+      "bundle": "bundles/bernalde__sequence-routing-formulations.tar.gz",
+      "bundle_bytes": 37737,
+      "lean_files": 13,
+      "sha256": "1e56f78d8f3cfd60c9cceb770651ef2f0bb474a73443da396cc613cc7a5bdd27",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:26Z"
+    },
+    "stalex444/triangle-group-growth": {
+      "full_name": "stalex444/triangle-group-growth",
+      "head_sha": "874b6a264e1eb8adf06141686eabab8a7afbe583",
+      "bundle": "bundles/stalex444__triangle-group-growth.tar.gz",
+      "bundle_bytes": 51981,
+      "lean_files": 10,
+      "sha256": "b8fe2c3b4624f3f552df92c1bc84ecc16943c5db05475adf275488c7e239bac8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:26Z"
     }
   }
 }
