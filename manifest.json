@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T18:37:46Z",
+  "updated_at_utc": "2026-12-26T18:37:49Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -24895,13 +24895,13 @@
     },
     "egilburg/aimath": {
       "full_name": "egilburg/aimath",
-      "head_sha": "6051350feba02c0a2a91b1dccac71431d7454ae3",
+      "head_sha": "5853e6ce4d041794c9773b3a45b3ff6b7aa3f375",
       "bundle": "bundles/egilburg__aimath.tar.gz",
-      "bundle_bytes": 8189840,
-      "lean_files": 621,
-      "sha256": "0b6af82f9eaf86ccd6cb803693764f2dcffb452b96ad7518067647a00ff24ea8",
+      "bundle_bytes": 6074133,
+      "lean_files": 241,
+      "sha256": "a708e23853dcf234b1b089c09ba0e625e27f169983c6b752eea4bd75116a8ecd",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T06:39:50Z"
+      "updated_at_utc": "2026-12-26T18:35:27Z"
     },
     "kejace/c4-classification": {
       "full_name": "kejace/c4-classification",
@@ -31875,13 +31875,13 @@
     },
     "englib-community/Englib": {
       "full_name": "englib-community/Englib",
-      "head_sha": "ecfab9c6ab36b5a5f8525a9a2fec04618f66dd1b",
+      "head_sha": "50892075a85ebd99f9053d93f4d1e76d2b84d976",
       "bundle": "bundles/englib-community__Englib.tar.gz",
-      "bundle_bytes": 2505054,
-      "lean_files": 2091,
-      "sha256": "becd559fe46af8acb21dae74e1d9634a56609ceb93910fe0b44446bc46f119c2",
+      "bundle_bytes": 2534046,
+      "lean_files": 2102,
+      "sha256": "0baf071e1e762d809991fbb730699de0090ece1d8ede7f88cec3dced97cb4237",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T06:39:47Z"
+      "updated_at_utc": "2026-12-26T18:35:24Z"
     },
     "JonRademacher/standing-algebra": {
       "full_name": "JonRademacher/standing-algebra",
@@ -53342,6 +53342,136 @@
       "sha256": "26a1e8180260c5542c5ec72d6eb88422079bc214a801a55358c9ce50533c1417",
       "status": "updated",
       "updated_at_utc": "2026-12-26T18:35:21Z"
+    },
+    "qwopqwop200/AIRLean": {
+      "full_name": "qwopqwop200/AIRLean",
+      "head_sha": "f08689c2754889570a2c30bf09e24fcf5c07b11a",
+      "bundle": "bundles/qwopqwop200__AIRLean.tar.gz",
+      "bundle_bytes": 3003560,
+      "lean_files": 539,
+      "sha256": "c262c44c455170d06fc17572512b8246ab25fe45ad26e57620a709558f251fdd",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:35:21Z"
+    },
+    "realazthat/zeta5-lean2": {
+      "full_name": "realazthat/zeta5-lean2",
+      "head_sha": "89d0d4e7162ede57b47ba700889b0e1d03484ccb",
+      "bundle": "bundles/realazthat__zeta5-lean2.tar.gz",
+      "bundle_bytes": 7864039,
+      "lean_files": 411,
+      "sha256": "9244efc3ae8cbc6a05126cef9a51879a65d02c9bb5fcab500f9e036f9b60429c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:35:21Z"
+    },
+    "Lizn-zn/NeqLIPS": {
+      "full_name": "Lizn-zn/NeqLIPS",
+      "head_sha": "ad657df6532811c765a4dfbef38694fcb12f2efd",
+      "bundle": "bundles/Lizn-zn__NeqLIPS.tar.gz",
+      "bundle_bytes": 83163,
+      "lean_files": 51,
+      "sha256": "f077293b18a79989733ca91decdb8a75fef0e068f0a490dde3ab45d1cc3cd29c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:35:22Z"
+    },
+    "scottnarmstrong/Superdiffusion": {
+      "full_name": "scottnarmstrong/Superdiffusion",
+      "head_sha": "8d289446358de2d5a3269a647cc3a63b31f22ac5",
+      "bundle": "bundles/scottnarmstrong__Superdiffusion.tar.gz",
+      "bundle_bytes": 6286336,
+      "lean_files": 2168,
+      "sha256": "f3538a9d8e6419ed7499dbb5dab63a154883822c8b7fa85d403950e425f39107",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:35:22Z"
+    },
+    "Lossfunk/automath": {
+      "full_name": "Lossfunk/automath",
+      "head_sha": "eee81b2507e9d96b1bac3faf200e109d4a182aed",
+      "bundle": "bundles/Lossfunk__automath.tar.gz",
+      "bundle_bytes": 1538329,
+      "lean_files": 1196,
+      "sha256": "38df909c823ab94b6a2e90f858c1d6afa3de32c2ce53dfd2872b9ff7173fcc17",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:35:22Z"
+    },
+    "JaTaSn/lattice-line-covers": {
+      "full_name": "JaTaSn/lattice-line-covers",
+      "head_sha": "6a0702e1f26029da7f8b67de9eda2dc0fa424902",
+      "bundle": "bundles/JaTaSn__lattice-line-covers.tar.gz",
+      "bundle_bytes": 38291,
+      "lean_files": 10,
+      "sha256": "723e17bd8be9de65f4c2579da899d323b0d9874180aae134ef683c5b0b6572f7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:35:23Z"
+    },
+    "catskillsresearch/scott2026": {
+      "full_name": "catskillsresearch/scott2026",
+      "head_sha": "59f6caea97beb70fab8e3ddb033f6935cb9e2cbb",
+      "bundle": "bundles/catskillsresearch__scott2026.tar.gz",
+      "bundle_bytes": 405482,
+      "lean_files": 475,
+      "sha256": "a0c30b878116c88be899753e487e4cb1d9b2d30ff14f22f27065369f0b31dd5c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:35:23Z"
+    },
+    "BartoszPiotrowski/lean-premise-selection": {
+      "full_name": "BartoszPiotrowski/lean-premise-selection",
+      "head_sha": "db1b03c1dc7a953526104f1effa2c7b2a380b7fd",
+      "bundle": "bundles/BartoszPiotrowski__lean-premise-selection.tar.gz",
+      "bundle_bytes": 22114,
+      "lean_files": 21,
+      "sha256": "bf2994bd5c0b13aa1851d9880035149708e2d911b7d460f8c6303345b6ba5364",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:35:24Z"
+    },
+    "kr1staps237/Automorphism-Towers": {
+      "full_name": "kr1staps237/Automorphism-Towers",
+      "head_sha": "7f48258cd79945a597e418e6383d8ed2a837362b",
+      "bundle": "bundles/kr1staps237__Automorphism-Towers.tar.gz",
+      "bundle_bytes": 279423,
+      "lean_files": 71,
+      "sha256": "64f832ea1d71d81b19cbd55a2ecddcbbd32c7bc9cf0c9ef855301d1c81afc808",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:35:24Z"
+    },
+    "nisbenz/goldbach-grh-lean": {
+      "full_name": "nisbenz/goldbach-grh-lean",
+      "head_sha": "06abbc6bee89b90a5b76ee52a9ce27caf7d64153",
+      "bundle": "bundles/nisbenz__goldbach-grh-lean.tar.gz",
+      "bundle_bytes": 504651,
+      "lean_files": 106,
+      "sha256": "af7da83e7b4e25a3006ef04c3e06a94c886daf2c621489b3dfc3eb520f44bf90",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:35:25Z"
+    },
+    "QuAIR/Lean-QIT": {
+      "full_name": "QuAIR/Lean-QIT",
+      "head_sha": "8a931d4bda61ba503cfc0728704cfef5dedf2cff",
+      "bundle": "bundles/QuAIR__Lean-QIT.tar.gz",
+      "bundle_bytes": 2225100,
+      "lean_files": 415,
+      "sha256": "8021d765ec79bcf3495052d7ea3fb6aff285ca96985bf2230ab38d522ff700a6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:35:25Z"
+    },
+    "himkt/cafleet": {
+      "full_name": "himkt/cafleet",
+      "head_sha": "1751a53750235119419ce356e433198fbef511b2",
+      "bundle": "bundles/himkt__cafleet.tar.gz",
+      "bundle_bytes": 746922,
+      "lean_files": 161,
+      "sha256": "fe0d0ba8bcb897f8e6ae433185cd53570d03aa948db51c6e4d2a18bd46a4998f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:35:26Z"
+    },
+    "kbuzzard/lean-stacks-project": {
+      "full_name": "kbuzzard/lean-stacks-project",
+      "head_sha": "b57be17aa917f1c3a23c59db5ee37b1aa21112c2",
+      "bundle": "bundles/kbuzzard__lean-stacks-project.tar.gz",
+      "bundle_bytes": 101078,
+      "lean_files": 55,
+      "sha256": "e11f8265445f3c517a5fe8916fa42e151552d2253ac0625458db77011cf46fbe",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:35:27Z"
     }
   }
 }
