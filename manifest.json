@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T00:45:23Z",
+  "updated_at_utc": "2026-12-26T00:45:27Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -24755,13 +24755,13 @@
     },
     "jjtripodo-lgtm/platypus-v2-lean": {
       "full_name": "jjtripodo-lgtm/platypus-v2-lean",
-      "head_sha": "1d2f1981c2c08e043387622824f384065a5c944f",
+      "head_sha": "5ec8e492cc68a29ba09f9a264ae03551ec1d6b77",
       "bundle": "bundles/jjtripodo-lgtm__platypus-v2-lean.tar.gz",
-      "bundle_bytes": 365563,
+      "bundle_bytes": 365575,
       "lean_files": 331,
-      "sha256": "6a9d99f9081f17fe3bc0a0d0fbe9f2c4f6e1cf628a19178510c8432963794f2d",
+      "sha256": "b89c229f85b4d23aebaa9c8b8e3ad43091041a5854e5c9eb4065cc93776f557d",
       "status": "updated",
-      "updated_at_utc": "2026-12-20T18:34:43Z"
+      "updated_at_utc": "2026-12-26T00:44:33Z"
     },
     "kejace/waring-rank-esymm4": {
       "full_name": "kejace/waring-rank-esymm4",
@@ -33325,13 +33325,13 @@
     },
     "ysf/lean-proofs": {
       "full_name": "ysf/lean-proofs",
-      "head_sha": "a8e3f8656d9e9232fd116ce85b7691f23b4f508e",
+      "head_sha": "aaac4b2d96e52a53d256fbaeb33a772a11499b8f",
       "bundle": "bundles/ysf__lean-proofs.tar.gz",
-      "bundle_bytes": 303382,
+      "bundle_bytes": 303697,
       "lean_files": 26,
-      "sha256": "a800d94be6477e553e5e3e238da57960960634f0dad5f93c940d168fb839dc52",
+      "sha256": "8d3c91b318e46d9442b1bf0b8ba23208bf3a94cf91a29cdbeccd34312f513e18",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:35:14Z"
+      "updated_at_utc": "2026-12-26T00:44:33Z"
     },
     "hyperpolymath/marches": {
       "full_name": "hyperpolymath/marches",
@@ -43932,6 +43932,136 @@
       "sha256": "22d501599239187270e334d45e15c3e3460cc0794e75b9753c3c8ca872265b85",
       "status": "updated",
       "updated_at_utc": "2026-12-26T00:44:32Z"
+    },
+    "igor-kortchemski/BKT-hierarchical-pinning": {
+      "full_name": "igor-kortchemski/BKT-hierarchical-pinning",
+      "head_sha": "f6c13a4134d8b0a1246f9ba7760a3c5a73db50bb",
+      "bundle": "bundles/igor-kortchemski__BKT-hierarchical-pinning.tar.gz",
+      "bundle_bytes": 504866,
+      "lean_files": 77,
+      "sha256": "4289634acce0fe10a7f6b27ad0340f4bfc5d4427ee5f07f89060c36727b38b5c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:32Z"
+    },
+    "galyavin/ramsey-r3-18-lean": {
+      "full_name": "galyavin/ramsey-r3-18-lean",
+      "head_sha": "eaaf56f7e886c6f84e28f4e5c60bb72a1bcb4718",
+      "bundle": "bundles/galyavin__ramsey-r3-18-lean.tar.gz",
+      "bundle_bytes": 649694,
+      "lean_files": 93,
+      "sha256": "dca88d33cfc4f7a6679b6d2a1898fa29fae401f9b99fc2e458bcb82bb1de2a0f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:33Z"
+    },
+    "Naveen18888/SwanepoelConjecture": {
+      "full_name": "Naveen18888/SwanepoelConjecture",
+      "head_sha": "d8d5c130e4ba2e5b2c0a3f3778e7feadd03ff5e0",
+      "bundle": "bundles/Naveen18888__SwanepoelConjecture.tar.gz",
+      "bundle_bytes": 375070,
+      "lean_files": 326,
+      "sha256": "7dbb8599f34ad0cc4e6a0481f3f36fa1fa22bafb9c9a1188c06bd38025bc0207",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:33Z"
+    },
+    "mathdiscoveries/badkobeh-ochem-word-b5": {
+      "full_name": "mathdiscoveries/badkobeh-ochem-word-b5",
+      "head_sha": "0ae2d069c899eb6cf855bbff76db591450808285",
+      "bundle": "bundles/mathdiscoveries__badkobeh-ochem-word-b5.tar.gz",
+      "bundle_bytes": 174498,
+      "lean_files": 13,
+      "sha256": "9d7d803e3c9ffac85686ed7257cd51b787d1b1893c2628b4b1723fd83af08c99",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:33Z"
+    },
+    "ixixi/rational-floor-seven-fifths-lean": {
+      "full_name": "ixixi/rational-floor-seven-fifths-lean",
+      "head_sha": "f4ce1c5867fd05b841a9045748ad1fb0fc40fe80",
+      "bundle": "bundles/ixixi__rational-floor-seven-fifths-lean.tar.gz",
+      "bundle_bytes": 751264,
+      "lean_files": 78,
+      "sha256": "e6cbba9634591a4b800b5abbfcdf8deb925044a3a59d5e1be51183c2b79dcafc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:33Z"
+    },
+    "LucasAlves8Sp/Mosaic-spaces": {
+      "full_name": "LucasAlves8Sp/Mosaic-spaces",
+      "head_sha": "f99184b722ee17145525d44b5aef701dc8e3a5ce",
+      "bundle": "bundles/LucasAlves8Sp__Mosaic-spaces.tar.gz",
+      "bundle_bytes": 112281,
+      "lean_files": 31,
+      "sha256": "336eafd688f58ef5e049a879a492c2c82b3cd979baf79f05e5cf1c56107ec176",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:33Z"
+    },
+    "mathdiscoveries/polyomino-odd-order": {
+      "full_name": "mathdiscoveries/polyomino-odd-order",
+      "head_sha": "4fc01b854235b6df7ef20ad4b7d72ce297f7af20",
+      "bundle": "bundles/mathdiscoveries__polyomino-odd-order.tar.gz",
+      "bundle_bytes": 378063,
+      "lean_files": 48,
+      "sha256": "089424679e972bdce671e2798f862a70ab217560ccff47760e2addee2fdb17ef",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:33Z"
+    },
+    "haruhisa-enomoto/extriangulated-triangulated-embedding": {
+      "full_name": "haruhisa-enomoto/extriangulated-triangulated-embedding",
+      "head_sha": "42686953e1b3611d96ec4020a60622dca25a6d3e",
+      "bundle": "bundles/haruhisa-enomoto__extriangulated-triangulated-embedding.tar.gz",
+      "bundle_bytes": 144565,
+      "lean_files": 63,
+      "sha256": "e170fcce255516fde4387bfb2c61b156340838a42b47924532e303e4c1765bdc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:33Z"
+    },
+    "JosiahPark/entropy-palomar-v2": {
+      "full_name": "JosiahPark/entropy-palomar-v2",
+      "head_sha": "996bdf6912fbdc6283e02ef74e9c2fa13f8518ef",
+      "bundle": "bundles/JosiahPark__entropy-palomar-v2.tar.gz",
+      "bundle_bytes": 196570,
+      "lean_files": 82,
+      "sha256": "9bdc40ce89cd6c77fc2ab9404154a75d1be54c47825cce0aeaf35142273f7000",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:33Z"
+    },
+    "innov8ion/erdos19-efl-le-ten": {
+      "full_name": "innov8ion/erdos19-efl-le-ten",
+      "head_sha": "a1c3dfd2c88fe64cdf8e2b2296a55518d529ca84",
+      "bundle": "bundles/innov8ion__erdos19-efl-le-ten.tar.gz",
+      "bundle_bytes": 396379,
+      "lean_files": 80,
+      "sha256": "9fda4ae0a866043f1ab4478948d3f4b370c42db16b4115e5e5889c2c06ba80ce",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:33Z"
+    },
+    "mathdiscoveries/syt-hook-conjecture-refutation": {
+      "full_name": "mathdiscoveries/syt-hook-conjecture-refutation",
+      "head_sha": "c2906010331d9822532e03e184772ee12c91334c",
+      "bundle": "bundles/mathdiscoveries__syt-hook-conjecture-refutation.tar.gz",
+      "bundle_bytes": 386542,
+      "lean_files": 66,
+      "sha256": "8f5956ce4eaa429ce286a042c5893551e8902362fc92ed2ef6cf71be4f8bfb20",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:33Z"
+    },
+    "dracoanguis/temporal-graphs": {
+      "full_name": "dracoanguis/temporal-graphs",
+      "head_sha": "695c4a96f09640b357f2460cf1d4d970c0549dfe",
+      "bundle": "bundles/dracoanguis__temporal-graphs.tar.gz",
+      "bundle_bytes": 133670,
+      "lean_files": 35,
+      "sha256": "c7b4a1a9711a61c89e9ca02a9c6e2c5439555908f50260bd34203393aa27fd52",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:33Z"
+    },
+    "xliu2022/single-spectrum-lean": {
+      "full_name": "xliu2022/single-spectrum-lean",
+      "head_sha": "68997ced8b6e2171f912c215b0ff391767796a1a",
+      "bundle": "bundles/xliu2022__single-spectrum-lean.tar.gz",
+      "bundle_bytes": 536190,
+      "lean_files": 333,
+      "sha256": "c2f38b7aaae43e28018000859587d9e8c2964368c95a382bcbda71699c0ca72b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:33Z"
     }
   }
 }
