@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T18:37:35Z",
+  "updated_at_utc": "2026-12-26T18:37:37Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -1747,13 +1747,13 @@
     },
     "teorth/pfr": {
       "full_name": "teorth/pfr",
-      "head_sha": "eccd919605d9dd25c99bd6c7115b1f0f4c9b5531",
+      "head_sha": "79bcbdfb44809fefe22a9f9487793d5e588838ba",
       "bundle": "bundles/teorth__pfr.tar.gz",
-      "bundle_bytes": 259546,
+      "bundle_bytes": 259528,
       "lean_files": 74,
-      "sha256": "71a643d1c4a39b8559bc7b0882fe7196205c2d415d243387430e1ed509d905a1",
+      "sha256": "1d5dc8fa1175d4cfd99eac1f58454766f53324a48a700a57752e8c070958447d",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:30Z"
+      "updated_at_utc": "2026-12-26T18:35:08Z"
     },
     "uwdb/Cosette": {
       "full_name": "uwdb/Cosette",
@@ -3617,13 +3617,13 @@
     },
     "leanprover/lean-eval": {
       "full_name": "leanprover/lean-eval",
-      "head_sha": "f5593c4cd205f13137c977037708e8f87f338f3f",
+      "head_sha": "fb5ae9b40f05864e7370c01a98b8d2cdc3ac8122",
       "bundle": "bundles/leanprover__lean-eval.tar.gz",
-      "bundle_bytes": 851909,
-      "lean_files": 2618,
-      "sha256": "1842495cc7381bf58934bcf90c59e7f4edb950edf3e47d8f049c1833f048f488",
+      "bundle_bytes": 853595,
+      "lean_files": 2624,
+      "sha256": "9f3c1d97b9066ad0b3f9e659cde6e8514079c0483eefe4aab1fa62d2bc71a329",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T06:42:09Z"
+      "updated_at_utc": "2026-12-26T18:35:09Z"
     },
     "nasqret/readback": {
       "full_name": "nasqret/readback",
@@ -9986,13 +9986,13 @@
     },
     "vjeux/lean-bench": {
       "full_name": "vjeux/lean-bench",
-      "head_sha": "89133b33ac946f6f0cd9134c0fb32878b5ede3d8",
+      "head_sha": "0d2171503149c92a596eacbc82334d420783a50b",
       "bundle": "bundles/vjeux__lean-bench.tar.gz",
-      "bundle_bytes": 436210,
+      "bundle_bytes": 436228,
       "lean_files": 185,
-      "sha256": "57d08d13cd4dd2d9edb196c035574c048d425345586963568bed31e6014efa3c",
+      "sha256": "d272a098f999772fcaf42def4ce3d187465015195534b48a08cef4c86509086b",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T06:39:44Z"
+      "updated_at_utc": "2026-12-26T18:35:07Z"
     },
     "funexists/raylean": {
       "full_name": "funexists/raylean",
@@ -15865,13 +15865,13 @@
     },
     "Lean-Client/lean-Solana-client": {
       "full_name": "Lean-Client/lean-Solana-client",
-      "head_sha": "c38d26da6e159b698d7b7499417bf03058130321",
+      "head_sha": "6a7f8dcd9315d31750b101ce14bcf9276a86c604",
       "bundle": "bundles/Lean-Client__lean-Solana-client.tar.gz",
-      "bundle_bytes": 775799,
+      "bundle_bytes": 775794,
       "lean_files": 342,
-      "sha256": "a5b4edd7f977b280b9e9955f7a922f808be121e62e0820f013592a322df52c10",
+      "sha256": "9d2aa2ce45c0ec984b89896cd15926f31333c8e0efe61c107d5af9228e3c1430",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:35:30Z"
+      "updated_at_utc": "2026-12-26T18:35:08Z"
     },
     "TanmayPatil-1/math-research-records": {
       "full_name": "TanmayPatil-1/math-research-records",
@@ -24855,13 +24855,13 @@
     },
     "eaden0438-coder/pnp_lean": {
       "full_name": "eaden0438-coder/pnp_lean",
-      "head_sha": "bedfe8b292a211644434d936d2bf56c2050f1a2c",
+      "head_sha": "c19e8dd95734f3d7b7187e1d0ffd319bd1e86b4a",
       "bundle": "bundles/eaden0438-coder__pnp_lean.tar.gz",
-      "bundle_bytes": 1522856,
-      "lean_files": 547,
-      "sha256": "b3420fe24e62531a6b2d6ceb4b360018a91cc3f54431fee121198c722c48aa5b",
+      "bundle_bytes": 1523377,
+      "lean_files": 548,
+      "sha256": "cf0943861fa1c04eaa673f8a7b6bbce101abd10992587357ee3e75b4b74fce2a",
       "status": "updated",
-      "updated_at_utc": "2026-12-20T18:34:48Z"
+      "updated_at_utc": "2026-12-26T18:35:07Z"
     },
     "vltanh/lean4-tape-merge": {
       "full_name": "vltanh/lean4-tape-merge",
@@ -52992,6 +52992,106 @@
       "sha256": "81297573c238bbd3cf1bfcd0e6593392e4a1ebc9a6856e6c81f56c603515e4b9",
       "status": "updated",
       "updated_at_utc": "2026-12-26T18:35:06Z"
+    },
+    "OpenVASS/Reachability-in-Fixed-Dimensions": {
+      "full_name": "OpenVASS/Reachability-in-Fixed-Dimensions",
+      "head_sha": "4a68ab14d502b8d25a4e7cfe5d7d2b468c470cca",
+      "bundle": "bundles/OpenVASS__Reachability-in-Fixed-Dimensions.tar.gz",
+      "bundle_bytes": 2189907,
+      "lean_files": 3071,
+      "sha256": "1d8c038318b618fec4eabf1e9b00935c558f64d39c2761e67d70f2129b502ff1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:35:06Z"
+    },
+    "archie-mckenzie/subexponential-sudoku": {
+      "full_name": "archie-mckenzie/subexponential-sudoku",
+      "head_sha": "36addf7584e654d578f808130934340404299cbe",
+      "bundle": "bundles/archie-mckenzie__subexponential-sudoku.tar.gz",
+      "bundle_bytes": 1136853,
+      "lean_files": 867,
+      "sha256": "375e9cbb48f5407d5b59b82d46c80d2af3c9d46e9c8c2e36772c77abb8cdbb51",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:35:06Z"
+    },
+    "catskillsresearch/scott1972": {
+      "full_name": "catskillsresearch/scott1972",
+      "head_sha": "f5b09fb0d0eaf433582a5adabe2715973a50e97b",
+      "bundle": "bundles/catskillsresearch__scott1972.tar.gz",
+      "bundle_bytes": 73901,
+      "lean_files": 13,
+      "sha256": "05aa70153323b6ff3ee95659a93af31ef4dd89b9a8d1ecd2aff2b8ee5ac390be",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:35:07Z"
+    },
+    "LaifsV1/YUP": {
+      "full_name": "LaifsV1/YUP",
+      "head_sha": "fef753e96c70180d3ae16f484fb7b6e2bfb200af",
+      "bundle": "bundles/LaifsV1__YUP.tar.gz",
+      "bundle_bytes": 102011,
+      "lean_files": 24,
+      "sha256": "77d4a37facdc5e302fbaefc82de660caf2546f154c3195f3d367e0d0ea0753e9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:35:07Z"
+    },
+    "AIQ-Kitware/aiq-davis-kahan-1970-rotation-eigenvectgors-perturbation-formalization": {
+      "full_name": "AIQ-Kitware/aiq-davis-kahan-1970-rotation-eigenvectgors-perturbation-formalization",
+      "head_sha": "38e37da6e147cd0016da1eb05987c3edf7d95b39",
+      "bundle": "bundles/AIQ-Kitware__aiq-davis-kahan-1970-rotation-eigenvectgors-perturbation-formalization.tar.gz",
+      "bundle_bytes": 2976495,
+      "lean_files": 948,
+      "sha256": "0401ca5fcf5f217fa5e48ac5c613304d22298aee9d76ca032ef2db158770931e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:35:07Z"
+    },
+    "Arthur742Ramos/TopologicalComputationalPaths": {
+      "full_name": "Arthur742Ramos/TopologicalComputationalPaths",
+      "head_sha": "ea1367d99c7d2f3794f1299cce5b18379e9093a7",
+      "bundle": "bundles/Arthur742Ramos__TopologicalComputationalPaths.tar.gz",
+      "bundle_bytes": 347274,
+      "lean_files": 122,
+      "sha256": "1bf75a03d7828b5f7a065f9c7cfa7e21b54e10b4bacdc7119664dba34bf32626",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:35:08Z"
+    },
+    "kanicoro0/regular-polygon-four-translations": {
+      "full_name": "kanicoro0/regular-polygon-four-translations",
+      "head_sha": "78c2bb806cd3a7f0906d1ee198c0c29d89ad4eb8",
+      "bundle": "bundles/kanicoro0__regular-polygon-four-translations.tar.gz",
+      "bundle_bytes": 59650,
+      "lean_files": 39,
+      "sha256": "64bb946a201de8dc8d18de86e0db15e43659c2135b613c2d374cf7ad13514e39",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:35:08Z"
+    },
+    "sascha2718/qi-trees-and-matching-lean": {
+      "full_name": "sascha2718/qi-trees-and-matching-lean",
+      "head_sha": "35e78969d036b4f663fc9a96d8c22750834a6ac4",
+      "bundle": "bundles/sascha2718__qi-trees-and-matching-lean.tar.gz",
+      "bundle_bytes": 1060969,
+      "lean_files": 210,
+      "sha256": "78f6235829b59e05e139ff89b71f3c3ed2682492b62414f9716fe68afbfaf324",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:35:08Z"
+    },
+    "DiarHaidary/Improved-SparseStack-Constants": {
+      "full_name": "DiarHaidary/Improved-SparseStack-Constants",
+      "head_sha": "4160b577917d226e864bfa898140fc0a81a10e3d",
+      "bundle": "bundles/DiarHaidary__Improved-SparseStack-Constants.tar.gz",
+      "bundle_bytes": 210631,
+      "lean_files": 102,
+      "sha256": "e66771a508171f5c0b3356ccf4813d9ea2d3f204f71a92f9e5c7694fc0968cb3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:35:08Z"
+    },
+    "QEDGen/qedsvm": {
+      "full_name": "QEDGen/qedsvm",
+      "head_sha": "898859599c83c436365c10ae1b0802ede014ca5b",
+      "bundle": "bundles/QEDGen__qedsvm.tar.gz",
+      "bundle_bytes": 1197622,
+      "lean_files": 367,
+      "sha256": "1282642f705f3a116b093e3100de2292c9b9fa449f2b41eacb67a0ed2c20b095",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:35:09Z"
     }
   }
 }
