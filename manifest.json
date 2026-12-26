@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T18:35:30Z",
+  "updated_at_utc": "2026-12-26T18:35:34Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -15765,13 +15765,13 @@
     },
     "mathdiscoveries/disjoint-golomb-rulers-refutation": {
       "full_name": "mathdiscoveries/disjoint-golomb-rulers-refutation",
-      "head_sha": "81aca251f1565b8f14d278031ca46970a0d6de3b",
+      "head_sha": "bfd52f8af33c3ff3c68dc952983f03e5d69e8651",
       "bundle": "bundles/mathdiscoveries__disjoint-golomb-rulers-refutation.tar.gz",
-      "bundle_bytes": 54429,
+      "bundle_bytes": 54430,
       "lean_files": 95,
-      "sha256": "435474b31c50ac592f3c37da3d0cf8cbf06163c996e0cd83efe48d25bd114bf1",
+      "sha256": "268943cb72c164ba867a70b47c88ecceeecd9ccee86eed28e65655b52685a43a",
       "status": "updated",
-      "updated_at_utc": "2026-12-18T06:40:44Z"
+      "updated_at_utc": "2026-12-26T18:34:41Z"
     },
     "truth-mines/unit-distance-density-7d-11d": {
       "full_name": "truth-mines/unit-distance-density-7d-11d",
@@ -17705,13 +17705,13 @@
     },
     "mathdiscoveries/curling-number-conjecture-partial": {
       "full_name": "mathdiscoveries/curling-number-conjecture-partial",
-      "head_sha": "327b36a409ae7ab49e290b8d24e1aab7981241a5",
+      "head_sha": "cf924bed52716161b75d77b366ae90a9d9ae1a19",
       "bundle": "bundles/mathdiscoveries__curling-number-conjecture-partial.tar.gz",
-      "bundle_bytes": 108839,
+      "bundle_bytes": 108835,
       "lean_files": 69,
-      "sha256": "1f4a26b611e5974fd590b346aac1914d39faa8c6324240e75a6dcd61ab63e2d8",
+      "sha256": "e34ab1f9bd32131c2ce71e06b60bc6aba49d8d232f21331d0f7fd9aaea8076f4",
       "status": "updated",
-      "updated_at_utc": "2026-12-15T06:49:38Z"
+      "updated_at_utc": "2026-12-26T18:34:41Z"
     },
     "ben-cresswell4-crypto/erdos-1110": {
       "full_name": "ben-cresswell4-crypto/erdos-1110",
@@ -19575,13 +19575,13 @@
     },
     "mathdiscoveries/burcroff-antipower-conjecture": {
       "full_name": "mathdiscoveries/burcroff-antipower-conjecture",
-      "head_sha": "948142bf25e858ecb281fe33164ba1e48281df66",
+      "head_sha": "e3ee30971b7bae1826815a94c1938c6e690fcf56",
       "bundle": "bundles/mathdiscoveries__burcroff-antipower-conjecture.tar.gz",
-      "bundle_bytes": 48410,
+      "bundle_bytes": 48419,
       "lean_files": 10,
-      "sha256": "58022ea7da21ff38c80c054c149fcc9ef959f62b3f1fc38477fe30d454b8c977",
+      "sha256": "ba41ce87e71d29547e18160e375b855356d4c92857f3b06f3cf4fea8abed1d9b",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:35:11Z"
+      "updated_at_utc": "2026-12-26T18:34:40Z"
     },
     "truth-mines/tetrahedron-packing-density": {
       "full_name": "truth-mines/tetrahedron-packing-density",
@@ -43495,13 +43495,13 @@
     },
     "mathdiscoveries/hypercube-edge-bounds": {
       "full_name": "mathdiscoveries/hypercube-edge-bounds",
-      "head_sha": "e772c32e6a307100ff518a048b42d6f47bfc982b",
+      "head_sha": "616f69828d1045031dfa5d23130fda5ede957e14",
       "bundle": "bundles/mathdiscoveries__hypercube-edge-bounds.tar.gz",
-      "bundle_bytes": 100535,
+      "bundle_bytes": 100533,
       "lean_files": 12,
-      "sha256": "42e06c94cb092e013e17cf7632deeb470a1579ad8559ed8cf2395dd25c2bcf40",
+      "sha256": "575fc618e48e0fa49d024381591e55eb275bf7984a668edeea499a84dc992266",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T00:44:29Z"
+      "updated_at_utc": "2026-12-26T18:34:41Z"
     },
     "RBarish-UTokyo/MuchaSankowski-PerfectAndMaximumMatching-WordRAM-Lean4": {
       "full_name": "RBarish-UTokyo/MuchaSankowski-PerfectAndMaximumMatching-WordRAM-Lean4",
@@ -51242,6 +51242,116 @@
       "sha256": "31faabfd8c2157b215b2c87ded455a97def82e5574698fab0694283c3d372ff9",
       "status": "updated",
       "updated_at_utc": "2026-12-26T18:34:40Z"
+    },
+    "JD-Jones-ASES/gnm-lean": {
+      "full_name": "JD-Jones-ASES/gnm-lean",
+      "head_sha": "c9a75e1c81e5b7231a5a720ab544dd33f6a52ca1",
+      "bundle": "bundles/JD-Jones-ASES__gnm-lean.tar.gz",
+      "bundle_bytes": 145510,
+      "lean_files": 46,
+      "sha256": "19fc792054fd1a9a17eb2e5e6f9ba746dedf67521acd2b52b36deb99ec2d0924",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:40Z"
+    },
+    "hkjtsgmc79-boop/colombo-odd-lean": {
+      "full_name": "hkjtsgmc79-boop/colombo-odd-lean",
+      "head_sha": "9f57b40c7ce9837966c701193bbfec71ed38ae2e",
+      "bundle": "bundles/hkjtsgmc79-boop__colombo-odd-lean.tar.gz",
+      "bundle_bytes": 173883,
+      "lean_files": 51,
+      "sha256": "c701a60a68382d73c775634aee3ff5b08e6ad4bec3df54508a2133d1c040c3a6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:40Z"
+    },
+    "JD-Jones-ASES/Hadamard-B-Formal": {
+      "full_name": "JD-Jones-ASES/Hadamard-B-Formal",
+      "head_sha": "0cccf918d7828c56cbb82c533523306c325e0e28",
+      "bundle": "bundles/JD-Jones-ASES__Hadamard-B-Formal.tar.gz",
+      "bundle_bytes": 90891,
+      "lean_files": 18,
+      "sha256": "385adae34371ed27001c2ce8bd368a0e0b647c2ae5a2e4ab978b2cceb14f3fd7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:40Z"
+    },
+    "jfairfaxball-348/Fischer-Zero-Forcing-Counterexample": {
+      "full_name": "jfairfaxball-348/Fischer-Zero-Forcing-Counterexample",
+      "head_sha": "68976a248d04e9633900ad53083b3d8da605d726",
+      "bundle": "bundles/jfairfaxball-348__Fischer-Zero-Forcing-Counterexample.tar.gz",
+      "bundle_bytes": 36810,
+      "lean_files": 16,
+      "sha256": "b6f35d0a43e1b88005ec9d3eb1bf1aec828ebc594d85ba8078dad85e398824f9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:40Z"
+    },
+    "Arthur742Ramos/GraphCoveringTheory": {
+      "full_name": "Arthur742Ramos/GraphCoveringTheory",
+      "head_sha": "c918a72c5170503c98fd66a0f3116b7bfcd1250c",
+      "bundle": "bundles/Arthur742Ramos__GraphCoveringTheory.tar.gz",
+      "bundle_bytes": 105645,
+      "lean_files": 35,
+      "sha256": "47fdc89aa77b907dd84a5a00696eef85a9739999763bab0d59fbc47c0dbf796f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:40Z"
+    },
+    "pengzhang91/Feige": {
+      "full_name": "pengzhang91/Feige",
+      "head_sha": "19c61d6cb556d1e967dbb0ada9f293c290837867",
+      "bundle": "bundles/pengzhang91__Feige.tar.gz",
+      "bundle_bytes": 156221,
+      "lean_files": 100,
+      "sha256": "db3e7db5d591564c277e2ff1bdd11ea1d06061bc114719ca79d5e6935eab3ed1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:40Z"
+    },
+    "burkh4rt/Local-Conjugacy-Formalized": {
+      "full_name": "burkh4rt/Local-Conjugacy-Formalized",
+      "head_sha": "a6ccde0b11cbef7dfd8344cbd21f5c6fd8edc887",
+      "bundle": "bundles/burkh4rt__Local-Conjugacy-Formalized.tar.gz",
+      "bundle_bytes": 117540,
+      "lean_files": 91,
+      "sha256": "28123c719c4aa4829b9b97c1749d6e1d9ebf7f5cbfef065b6719ef6146995aea",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:40Z"
+    },
+    "Arthur742Ramos/KuroshSubgroupTheorem": {
+      "full_name": "Arthur742Ramos/KuroshSubgroupTheorem",
+      "head_sha": "911707126c8b9bb0c764bf853008fe1053c0aad9",
+      "bundle": "bundles/Arthur742Ramos__KuroshSubgroupTheorem.tar.gz",
+      "bundle_bytes": 107711,
+      "lean_files": 35,
+      "sha256": "e8e8c50ce927cf5efabce3f81bbad09c45a0447592ae027bb44ea5ee262c20cb",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:40Z"
+    },
+    "janmasrovira/prim-parser": {
+      "full_name": "janmasrovira/prim-parser",
+      "head_sha": "00848dd5b9263d8eb988d8dbd8cb8fa70b221cd5",
+      "bundle": "bundles/janmasrovira__prim-parser.tar.gz",
+      "bundle_bytes": 37766,
+      "lean_files": 37,
+      "sha256": "8def96cd2a1d03a3b6545a6e2bb2c4bae81533535efcf57306d79b4a5acf162b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:40Z"
+    },
+    "DiarHaidary/Nelson-Nguyen-conjecture-upper-bound-palomar": {
+      "full_name": "DiarHaidary/Nelson-Nguyen-conjecture-upper-bound-palomar",
+      "head_sha": "3fdbf2cbb26c10c18bc799fa63fbd3a768f6f0e2",
+      "bundle": "bundles/DiarHaidary__Nelson-Nguyen-conjecture-upper-bound-palomar.tar.gz",
+      "bundle_bytes": 203698,
+      "lean_files": 73,
+      "sha256": "63e974e843cf83e64d72706b3691c36d95be3424f8f2c7a54dfac6ccca27a0eb",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:41Z"
+    },
+    "ImperialCollegeLondon/formalising-mathematics-2023": {
+      "full_name": "ImperialCollegeLondon/formalising-mathematics-2023",
+      "head_sha": "3e5638bc32dde9570be7f2bd44bcafec8520f411",
+      "bundle": "bundles/ImperialCollegeLondon__formalising-mathematics-2023.tar.gz",
+      "bundle_bytes": 182852,
+      "lean_files": 174,
+      "sha256": "fb105cd14ad5bef9b9f063d18c07dab3f278bdf60925f62b7a56517dea666dde",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:41Z"
     }
   }
 }
