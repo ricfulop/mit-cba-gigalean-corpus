@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T12:36:18Z",
+  "updated_at_utc": "2026-12-26T12:36:23Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -1247,13 +1247,13 @@
     },
     "leanprover-community/lean4-metaprogramming-book": {
       "full_name": "leanprover-community/lean4-metaprogramming-book",
-      "head_sha": "00398dd3782fb7612ab91851476c2b981ed22830",
+      "head_sha": "18a66e4be88057e930dc7c0cc65da9d0a1d99fb2",
       "bundle": "bundles/leanprover-community__lean4-metaprogramming-book.tar.gz",
-      "bundle_bytes": 87533,
+      "bundle_bytes": 87530,
       "lean_files": 23,
-      "sha256": "cda7cde0113c02b4fa3da94121cde469226e538fa4ed9ce3cde303f253ce6753",
+      "sha256": "4241fe89e0cff6476b9db74a2c159dd5f941054e5051e6a8deb308389b292e43",
       "status": "updated",
-      "updated_at_utc": "2026-12-16T06:39:16Z"
+      "updated_at_utc": "2026-12-26T12:34:44Z"
     },
     "AxiomMath/Putnam2025": {
       "full_name": "AxiomMath/Putnam2025",
@@ -19015,13 +19015,13 @@
     },
     "carlok/moebius-symmetry-curves-lean": {
       "full_name": "carlok/moebius-symmetry-curves-lean",
-      "head_sha": "b33f4cbecffbc96981f18572852a5758a5064b23",
+      "head_sha": "c61906d7f2381c7ea604e1fcb0f8db8485297cf1",
       "bundle": "bundles/carlok__moebius-symmetry-curves-lean.tar.gz",
-      "bundle_bytes": 58562,
+      "bundle_bytes": 58561,
       "lean_files": 19,
-      "sha256": "f0c9e1a97ac3a1e3387d0e7c3fec909e146911f3406a41019ba6e60d1e8d754c",
+      "sha256": "d49910b3114a56932e385b9565afa1d426676d9e925d7dc2836a60a695284bba",
       "status": "updated",
-      "updated_at_utc": "2026-12-17T18:34:43Z"
+      "updated_at_utc": "2026-12-26T12:34:44Z"
     },
     "AxiomMath/lean-openssl": {
       "full_name": "AxiomMath/lean-openssl",
@@ -26645,13 +26645,13 @@
     },
     "dtarkent2-sys/adaptive-dyadic-gamma-flips": {
       "full_name": "dtarkent2-sys/adaptive-dyadic-gamma-flips",
-      "head_sha": "4114c429697cd74dc6b9b1dd276ddf42e2cbac12",
+      "head_sha": "a90d2b2e373d1ac28c2e6fd8b2cce1b3e86f29f7",
       "bundle": "bundles/dtarkent2-sys__adaptive-dyadic-gamma-flips.tar.gz",
-      "bundle_bytes": 74553,
+      "bundle_bytes": 74654,
       "lean_files": 39,
-      "sha256": "e6ea7c4c453707af741f724e6e9526b917221c924acf2b73401f310b83b55a35",
+      "sha256": "120b6fa9eb76431036c99618d4ce8cdd2128561dc07c146cb239c34b3aee3089",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T06:40:53Z"
+      "updated_at_utc": "2026-12-26T12:34:43Z"
     },
     "AmiyaRabbit123/bloch-constant-4528": {
       "full_name": "AmiyaRabbit123/bloch-constant-4528",
@@ -39245,13 +39245,13 @@
     },
     "mathdiscoveries/pattern-poset-not-sperner": {
       "full_name": "mathdiscoveries/pattern-poset-not-sperner",
-      "head_sha": "fe227498fd44f9074e7dacf62a1c8d06e1dc951f",
+      "head_sha": "2e87d7fe83d73bb12f616706602a899ef1248283",
       "bundle": "bundles/mathdiscoveries__pattern-poset-not-sperner.tar.gz",
-      "bundle_bytes": 46459,
+      "bundle_bytes": 46462,
       "lean_files": 9,
-      "sha256": "cc777d8fa3f7971575779d65699e6594afae3b90615d38eaaca7028af774675e",
+      "sha256": "caee811230bbcb181b4c40476ca35782b0fac14923f2cb386d888c69c271b0bc",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:34:46Z"
+      "updated_at_utc": "2026-12-26T12:34:44Z"
     },
     "mathdiscoveries/unimodular-traffic-budgets-for-exact-repair": {
       "full_name": "mathdiscoveries/unimodular-traffic-budgets-for-exact-repair",
@@ -47602,6 +47602,116 @@
       "sha256": "f6df61bc6b08b1e3f9b636c28ad14b3392cffb5c8c8b059042a0a1a63aa3b8bf",
       "status": "updated",
       "updated_at_utc": "2026-12-26T12:34:43Z"
+    },
+    "ziqingxiang/dgs": {
+      "full_name": "ziqingxiang/dgs",
+      "head_sha": "7499bbb80a966cb3abef8856a8cec183cb3c1d99",
+      "bundle": "bundles/ziqingxiang__dgs.tar.gz",
+      "bundle_bytes": 497013,
+      "lean_files": 147,
+      "sha256": "881759a780e5460c6b6f8ff53ae1a64a1e8674f6971e09ea00d0cfb711946b7f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:43Z"
+    },
+    "jtraverso/keevash-triangle-decompositions": {
+      "full_name": "jtraverso/keevash-triangle-decompositions",
+      "head_sha": "274272da83ddb513437e4394bb79995c215954ee",
+      "bundle": "bundles/jtraverso__keevash-triangle-decompositions.tar.gz",
+      "bundle_bytes": 419678,
+      "lean_files": 148,
+      "sha256": "c2bb426eebb8e5baf51e8d37d4c88d0aea30d075ce731da257c80c68c2dbd256",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:43Z"
+    },
+    "Jostamon/erdos274-hs-solvable": {
+      "full_name": "Jostamon/erdos274-hs-solvable",
+      "head_sha": "d701decf37c225a3e5326fade4bd92121b1f93d4",
+      "bundle": "bundles/Jostamon__erdos274-hs-solvable.tar.gz",
+      "bundle_bytes": 111760,
+      "lean_files": 42,
+      "sha256": "99f9d69e7dd520ccab05ae30f4d8e52e06697bb11008bb3414f1f508c6f27def",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:43Z"
+    },
+    "manvirjaswal/generalized-fermat-257-lean": {
+      "full_name": "manvirjaswal/generalized-fermat-257-lean",
+      "head_sha": "df2e8baa55cd043c43923be91fc4933ebe014e7f",
+      "bundle": "bundles/manvirjaswal__generalized-fermat-257-lean.tar.gz",
+      "bundle_bytes": 504409,
+      "lean_files": 136,
+      "sha256": "67744b904f079d330029ba2bab29268918f7db6a6afe01401ba27421a62c8749",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:43Z"
+    },
+    "na0b/superposition-lean": {
+      "full_name": "na0b/superposition-lean",
+      "head_sha": "ac529d14d5a91f24d2c23e45fa4432b80025e5e8",
+      "bundle": "bundles/na0b__superposition-lean.tar.gz",
+      "bundle_bytes": 54192,
+      "lean_files": 54,
+      "sha256": "a26bc8a4ef56cd2676cc82b0f4c76b55078000adcafe7371e894541705165ac7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:43Z"
+    },
+    "macgregor-sudo/compact-albert-recognition": {
+      "full_name": "macgregor-sudo/compact-albert-recognition",
+      "head_sha": "40d3b344180d9ddb78aaa2876873377c1e631515",
+      "bundle": "bundles/macgregor-sudo__compact-albert-recognition.tar.gz",
+      "bundle_bytes": 481066,
+      "lean_files": 316,
+      "sha256": "91eef5bb743c299e1a2e4f434a220a86cc1d06713da1c371d2cdfb8c1199b0e2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:44Z"
+    },
+    "roos-j/lean-lt-carleson": {
+      "full_name": "roos-j/lean-lt-carleson",
+      "head_sha": "b4b2b89b402c32a4ae5975a970cecc40741b2721",
+      "bundle": "bundles/roos-j__lean-lt-carleson.tar.gz",
+      "bundle_bytes": 249543,
+      "lean_files": 9,
+      "sha256": "3c84d37c3f01eaf614f691ed8578a3c5b5c1795100cd4d51f90dc75af33bc5c4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:44Z"
+    },
+    "JD-Jones-ASES/quartic-lyapunov": {
+      "full_name": "JD-Jones-ASES/quartic-lyapunov",
+      "head_sha": "6b9b50561cf076e003ecfe1b442594c31a613f9e",
+      "bundle": "bundles/JD-Jones-ASES__quartic-lyapunov.tar.gz",
+      "bundle_bytes": 77011,
+      "lean_files": 25,
+      "sha256": "8bcc8e8ed7a418fc020f0de27ace8fe759f3230d0d131dcf62cf9a60cbb1c241",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:44Z"
+    },
+    "slappas94/Mirek-Thiele-local-tb": {
+      "full_name": "slappas94/Mirek-Thiele-local-tb",
+      "head_sha": "939d7c25149c80219fddfe356eb043fff4504dbd",
+      "bundle": "bundles/slappas94__Mirek-Thiele-local-tb.tar.gz",
+      "bundle_bytes": 305833,
+      "lean_files": 7,
+      "sha256": "bbd5eb55692a611999e093b2de3383bf68baeb58c496348e7802af2ccc61ece0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:44Z"
+    },
+    "Nosdormas/melete-math": {
+      "full_name": "Nosdormas/melete-math",
+      "head_sha": "2f8f7e5ffcb7b4176b230ec6b1b7a68f8f2250de",
+      "bundle": "bundles/Nosdormas__melete-math.tar.gz",
+      "bundle_bytes": 134286,
+      "lean_files": 43,
+      "sha256": "db9d0c1738f560ad065b267810624fb3de84102924bb191136c30e2da0be39b8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:44Z"
+    },
+    "QuanyuTang/three-omitted-values-palomar": {
+      "full_name": "QuanyuTang/three-omitted-values-palomar",
+      "head_sha": "f0ca65d5c3e23af54633d6be69365b04d957d23d",
+      "bundle": "bundles/QuanyuTang__three-omitted-values-palomar.tar.gz",
+      "bundle_bytes": 599043,
+      "lean_files": 168,
+      "sha256": "ad1ba4d5911b154922dc9b3c252829a237279d18e22dcbb808ea411d10973975",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:45Z"
     }
   }
 }
