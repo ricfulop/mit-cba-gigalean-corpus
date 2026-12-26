@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T18:35:19Z",
+  "updated_at_utc": "2026-12-26T18:35:25Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -15435,13 +15435,13 @@
     },
     "mathdiscoveries/integral-box-uniqueness-refutation": {
       "full_name": "mathdiscoveries/integral-box-uniqueness-refutation",
-      "head_sha": "d0998c79b83b647d0b427180da76ca6489923170",
+      "head_sha": "68a21b6606ef2a53a967d6f82b2cb4ff5ba0d067",
       "bundle": "bundles/mathdiscoveries__integral-box-uniqueness-refutation.tar.gz",
-      "bundle_bytes": 47760,
+      "bundle_bytes": 47763,
       "lean_files": 9,
-      "sha256": "57481a25c1b6b64582167773179bf9ad8549736f45ea5f2a20bc87f9e6944efb",
+      "sha256": "b5757a268fd7be4aa704b0d2f3854dfabb3a7ace03a423a88a30adf29c910992",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T12:33:48Z"
+      "updated_at_utc": "2026-12-26T18:34:38Z"
     },
     "truth-mines/number-field-subexponential-abc": {
       "full_name": "truth-mines/number-field-subexponential-abc",
@@ -19135,13 +19135,13 @@
     },
     "mathdiscoveries/exact-one-carry-pascal-cliques": {
       "full_name": "mathdiscoveries/exact-one-carry-pascal-cliques",
-      "head_sha": "efaeeae34782d11052cbaeeee0319e124e1727df",
+      "head_sha": "457d16268e0e774a057f0cffaaeb862f59c1731b",
       "bundle": "bundles/mathdiscoveries__exact-one-carry-pascal-cliques.tar.gz",
-      "bundle_bytes": 40916,
+      "bundle_bytes": 40928,
       "lean_files": 18,
-      "sha256": "836e474d3c527c4b39b77bd75c4f6f733212bde27fffed69ab1c7698b237a6ab",
+      "sha256": "2b116eadc7b749661ca655e8c1ff5fe7e625fd7db1452b6d2c65a1ef1a807df9",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T12:33:49Z"
+      "updated_at_utc": "2026-12-26T18:34:38Z"
     },
     "lowrank/square-root-boundary-lean": {
       "full_name": "lowrank/square-root-boundary-lean",
@@ -22005,13 +22005,13 @@
     },
     "mathdiscoveries/calibrated-pvg-refinement-paradox": {
       "full_name": "mathdiscoveries/calibrated-pvg-refinement-paradox",
-      "head_sha": "dd4eaa44376cb8572a0a2c50d8bb78d9093330f4",
+      "head_sha": "3eaa1f93a1b017871192c9d6abf57e7ec861d5bf",
       "bundle": "bundles/mathdiscoveries__calibrated-pvg-refinement-paradox.tar.gz",
-      "bundle_bytes": 66422,
+      "bundle_bytes": 66416,
       "lean_files": 10,
-      "sha256": "5ff5455ef0ff6162c857346040811cea159b6fc12e3e8d42c45ae0a969650588",
+      "sha256": "8fa4c68998cacf211b7dc809c135efb622c3a59e58ce022de26a85799a5eea22",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T12:33:48Z"
+      "updated_at_utc": "2026-12-26T18:34:37Z"
     },
     "silverdavi/lonely-runner-beyond2k-palomar": {
       "full_name": "silverdavi/lonely-runner-beyond2k-palomar",
@@ -32845,13 +32845,13 @@
     },
     "fgdorais/batteries-finite-streams": {
       "full_name": "fgdorais/batteries-finite-streams",
-      "head_sha": "014436a9ebe2ded9c5466e4998c4f4d15c0d571c",
+      "head_sha": "7873f3525addbb934f776881a35a74ba26153af3",
       "bundle": "bundles/fgdorais__batteries-finite-streams.tar.gz",
-      "bundle_bytes": 18114,
+      "bundle_bytes": 18115,
       "lean_files": 10,
-      "sha256": "f896b9589849dbf18261f93d586ae6d7d456f60f2982611d93c2c6896d5f6bf3",
+      "sha256": "4eaaf308342d6467617d94d6a68b46155448b22b86523c74cba530faf1f6d86d",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:35:08Z"
+      "updated_at_utc": "2026-12-26T18:34:37Z"
     },
     "tdzl2003/LeanEuclid": {
       "full_name": "tdzl2003/LeanEuclid",
@@ -51052,6 +51052,116 @@
       "sha256": "814142295f6dcec68862383990323ab3381a23ee156b41c885a5ea736b8867bb",
       "status": "updated",
       "updated_at_utc": "2026-12-26T18:34:37Z"
+    },
+    "AGPatriota/Birnbaum_Theorem_VennDiagrams": {
+      "full_name": "AGPatriota/Birnbaum_Theorem_VennDiagrams",
+      "head_sha": "03bd70414f15ae7abbbd840a032022ef7337e9c2",
+      "bundle": "bundles/AGPatriota__Birnbaum_Theorem_VennDiagrams.tar.gz",
+      "bundle_bytes": 85468,
+      "lean_files": 10,
+      "sha256": "7783146a62ec1162910eb75587669791052817c9a6137eef88e75c8e2628971f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:37Z"
+    },
+    "Arthur742Ramos/finite-graph-fundamental-group": {
+      "full_name": "Arthur742Ramos/finite-graph-fundamental-group",
+      "head_sha": "dd57e3ab8bc5a7042fcc5498e778b008d87ac032",
+      "bundle": "bundles/Arthur742Ramos__finite-graph-fundamental-group.tar.gz",
+      "bundle_bytes": 45267,
+      "lean_files": 10,
+      "sha256": "def52bd29ae77c1633e690092d59cc84a66ac2153b2b1ed4bf770326135170af",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:37Z"
+    },
+    "Dishah3241/Erdos1007Dim5": {
+      "full_name": "Dishah3241/Erdos1007Dim5",
+      "head_sha": "a3c526ef2bdfdbd8e14ebc997677e7adaef59814",
+      "bundle": "bundles/Dishah3241__Erdos1007Dim5.tar.gz",
+      "bundle_bytes": 35112,
+      "lean_files": 14,
+      "sha256": "a3a0c71ad4d9b091741b4ad30e82735e3c3bc3cda565e5b68736ad39d53fe2c9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:37Z"
+    },
+    "ukiyois/hs-virial-nbc-identity": {
+      "full_name": "ukiyois/hs-virial-nbc-identity",
+      "head_sha": "15aa4f40471643bdebfde5a266d91a33b61ec4dd",
+      "bundle": "bundles/ukiyois__hs-virial-nbc-identity.tar.gz",
+      "bundle_bytes": 66751,
+      "lean_files": 17,
+      "sha256": "d23143207ad75415a60d2ab3de35f1a5f40e241482d211eab9043d935b0bf059",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:37Z"
+    },
+    "xinjiegit/ben_27_formalization": {
+      "full_name": "xinjiegit/ben_27_formalization",
+      "head_sha": "f70352964007662e97a810c880abbfea1e2ea262",
+      "bundle": "bundles/xinjiegit__ben_27_formalization.tar.gz",
+      "bundle_bytes": 101653,
+      "lean_files": 12,
+      "sha256": "de6ee97686fce95a5ea73519ccdb0bbae2eb353f2e72892f7a894bee45d5d8bc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:38Z"
+    },
+    "theoriclabs/leanhttp": {
+      "full_name": "theoriclabs/leanhttp",
+      "head_sha": "0adc6e29beab198ae010e99b7317fcd7625792cc",
+      "bundle": "bundles/theoriclabs__leanhttp.tar.gz",
+      "bundle_bytes": 39767,
+      "lean_files": 21,
+      "sha256": "c419dd978e54093ef6081f743d6a40798440bec0e29b1823cfbe54802f44a2b1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:38Z"
+    },
+    "Solizardking/crust-svm": {
+      "full_name": "Solizardking/crust-svm",
+      "head_sha": "aee567edc8ec128a1bda0f46ed5de93c28bb94d1",
+      "bundle": "bundles/Solizardking__crust-svm.tar.gz",
+      "bundle_bytes": 73375,
+      "lean_files": 21,
+      "sha256": "b2768a1543b1027d28b1528bf295e81bef244c6aab94805ea8a0c7d7fdc6e739",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:38Z"
+    },
+    "JD-Jones-ASES/rk-lean": {
+      "full_name": "JD-Jones-ASES/rk-lean",
+      "head_sha": "e8a9ff1130b69a858db600c6536b56052ecf65a6",
+      "bundle": "bundles/JD-Jones-ASES__rk-lean.tar.gz",
+      "bundle_bytes": 73588,
+      "lean_files": 16,
+      "sha256": "0556b781faf8701296c74b737246a2d23c9ecb1523fbaf46b69816c801c0a19d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:38Z"
+    },
+    "ravst/SymbolicCryptographyLean": {
+      "full_name": "ravst/SymbolicCryptographyLean",
+      "head_sha": "607cf34d3c85268c8ed2e923424078fce138399d",
+      "bundle": "bundles/ravst__SymbolicCryptographyLean.tar.gz",
+      "bundle_bytes": 134783,
+      "lean_files": 78,
+      "sha256": "8fd7791096be8109e56c876252a8c8e7875b9c669ae69b3bfa0be8730ab48e17",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:38Z"
+    },
+    "Dishah3241/Erdos1007": {
+      "full_name": "Dishah3241/Erdos1007",
+      "head_sha": "ff394b40ba1ec7ad5f16ab97e2071df9a140b8bc",
+      "bundle": "bundles/Dishah3241__Erdos1007.tar.gz",
+      "bundle_bytes": 67068,
+      "lean_files": 27,
+      "sha256": "cd537c21c05b5705a8aab0df436d4cd48df24c5ff3978c01534eb463c40c6a11",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:38Z"
+    },
+    "b-mehta/combinatorics": {
+      "full_name": "b-mehta/combinatorics",
+      "head_sha": "7f39c2dd4e489bd10279c72bb9fcf0ee3024e78e",
+      "bundle": "bundles/b-mehta__combinatorics.tar.gz",
+      "bundle_bytes": 31799,
+      "lean_files": 7,
+      "sha256": "0472971a01527f5cd206fdc95746aaad668a921eb6683bd7c9deaa8e2078ed89",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:38Z"
     }
   }
 }
