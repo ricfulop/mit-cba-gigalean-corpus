@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T12:38:00Z",
+  "updated_at_utc": "2026-12-26T12:38:04Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -10485,13 +10485,13 @@
     },
     "aeyakovenko/percolator-lean": {
       "full_name": "aeyakovenko/percolator-lean",
-      "head_sha": "be0d1cf19944400a5a65f2b4c35a42710aba029c",
+      "head_sha": "8504f03c9fceba94c1f2bf6dcb0d2b74b3236329",
       "bundle": "bundles/aeyakovenko__percolator-lean.tar.gz",
-      "bundle_bytes": 2553075,
-      "lean_files": 899,
-      "sha256": "0779c707258691fd206aa653172065bbe7916bb4ef733244083eeb5cad1ed9f1",
+      "bundle_bytes": 2540259,
+      "lean_files": 886,
+      "sha256": "2cb2d5a23e979ee6afb355bc9737f4bc3502ce41c14e30aaa04552403a76d13f",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:36:08Z"
+      "updated_at_utc": "2026-12-26T12:36:17Z"
     },
     "nomeata/lean-inductive-models": {
       "full_name": "nomeata/lean-inductive-models",
@@ -13985,33 +13985,33 @@
     },
     "troytsv/project-lemma": {
       "full_name": "troytsv/project-lemma",
-      "head_sha": "2b3ce2c9e1e57538ede32fc92525a414415cb4e8",
+      "head_sha": "340e64508e804256e6389b1518d4f35691f22edf",
       "bundle": "bundles/troytsv__project-lemma.tar.gz",
-      "bundle_bytes": 8263084,
+      "bundle_bytes": 8263153,
       "lean_files": 2020,
-      "sha256": "abb171ea0262602e30f48bc3aee116e664bee053128ef09019b04c80ab54cb5c",
+      "sha256": "156cfbf5ee5151ed5e58cbf5847b2509994ed550e625b80e755d6ac853827cef",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:42:58Z"
+      "updated_at_utc": "2026-12-26T12:36:20Z"
     },
     "Mattie/math": {
       "full_name": "Mattie/math",
-      "head_sha": "b930fa3433d91c6297649f6a34ed9b886a5b1fb8",
+      "head_sha": "76dfe65970533a224cf4b0bfcabacd305dc3cd3c",
       "bundle": "bundles/Mattie__math.tar.gz",
-      "bundle_bytes": 7344705,
-      "lean_files": 7159,
-      "sha256": "e2750f8266bfa3b5f3e9d58067612f2cbe0479eda5a36dc6279806afa62fe10f",
+      "bundle_bytes": 11584972,
+      "lean_files": 9235,
+      "sha256": "3452752e3cffa38d3dbedded9ab87e420d6355032d7c807b691f02f150640685",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T06:41:30Z"
+      "updated_at_utc": "2026-12-26T12:36:15Z"
     },
     "sulmone/ai-research": {
       "full_name": "sulmone/ai-research",
-      "head_sha": "a3ecec7c734fbf6ce8b8e6c4d3d30bf8c84073e6",
+      "head_sha": "432edf448809929154732448c9b02797c0a64391",
       "bundle": "bundles/sulmone__ai-research.tar.gz",
-      "bundle_bytes": 2019687,
-      "lean_files": 387,
-      "sha256": "c891de3c2c60c52aedd00cc6a9fc88be4aeed4884a6fdc4f34c174e1116704e6",
+      "bundle_bytes": 7003676,
+      "lean_files": 2393,
+      "sha256": "96b5ce84e586aea305b4fdf2593c22202b974370d24f41b151eba87036890918",
       "status": "updated",
-      "updated_at_utc": "2026-12-18T00:43:47Z"
+      "updated_at_utc": "2026-12-26T12:36:21Z"
     },
     "chenle02/walsh-integral-lean": {
       "full_name": "chenle02/walsh-integral-lean",
@@ -14795,13 +14795,13 @@
     },
     "lanxinge/YesMetaZFC": {
       "full_name": "lanxinge/YesMetaZFC",
-      "head_sha": "9888711a84ac03fcbe77abef55266ea4032007c0",
+      "head_sha": "7c3c00a3e12d30cc6026a53c7613f764ed708cc8",
       "bundle": "bundles/lanxinge__YesMetaZFC.tar.gz",
-      "bundle_bytes": 12172880,
-      "lean_files": 5843,
-      "sha256": "6ce75be400b0363f40e3d955a33dc49c83b0bfc689f4d0589bc539140b48792a",
+      "bundle_bytes": 12659722,
+      "lean_files": 5930,
+      "sha256": "392417f54351cb74e0b4b5f9c9a5da5d176c637535bed4c509c9742bee044bb2",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:36:13Z"
+      "updated_at_utc": "2026-12-26T12:36:15Z"
     },
     "mkualquiera/lean-sigil": {
       "full_name": "mkualquiera/lean-sigil",
@@ -17555,13 +17555,13 @@
     },
     "LeanEconomics/LeanMicroeconomics": {
       "full_name": "LeanEconomics/LeanMicroeconomics",
-      "head_sha": "aa8964c5e0b1260cbbd53dd958331cb2aa50ec83",
+      "head_sha": "8b7adbcb0ef5db3aa32d851fafe58a8507c187a8",
       "bundle": "bundles/LeanEconomics__LeanMicroeconomics.tar.gz",
-      "bundle_bytes": 17184309,
-      "lean_files": 2167,
-      "sha256": "38580c18241adeb8ceb3492ddfb01c8e82af9d6b04a88b47045164c891ff8b11",
+      "bundle_bytes": 29675043,
+      "lean_files": 3649,
+      "sha256": "6158ef85ba49d3dc0fbc13a3cd4e24768589d21c96f25d4d6e4026ee7689b2fb",
       "status": "updated",
-      "updated_at_utc": "2026-12-15T00:55:43Z"
+      "updated_at_utc": "2026-12-26T12:36:15Z"
     },
     "Lean-zh/fp-lean-zh": {
       "full_name": "Lean-zh/fp-lean-zh",
@@ -49902,6 +49902,96 @@
       "sha256": "bc5d63e604e733fda75b998f569675a45074688c104bfed730cca9d95d644d21",
       "status": "updated",
       "updated_at_utc": "2026-12-26T12:36:07Z"
+    },
+    "Vlado-V/unconditional-artin-matthews": {
+      "full_name": "Vlado-V/unconditional-artin-matthews",
+      "head_sha": "04f62f04d704c1e2cedbe291b48417812c2911ac",
+      "bundle": "bundles/Vlado-V__unconditional-artin-matthews.tar.gz",
+      "bundle_bytes": 16949258,
+      "lean_files": 12832,
+      "sha256": "db45e211d912a8652b6c9193bc9a55aace76f763ba527543803c47f32906aab3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:36:07Z"
+    },
+    "samlavery/Beurling": {
+      "full_name": "samlavery/Beurling",
+      "head_sha": "c5dcd1dda76ddf95119d1fc6a0470786e8f0d3e8",
+      "bundle": "bundles/samlavery__Beurling.tar.gz",
+      "bundle_bytes": 2980449,
+      "lean_files": 1104,
+      "sha256": "e62490098e7dca0f08a7b78ea22e69b2e1dac1434f7cc3182ee27357bcaf41a9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:36:09Z"
+    },
+    "vidick/MIPRE-formalization": {
+      "full_name": "vidick/MIPRE-formalization",
+      "head_sha": "5926bdff5db621f44682a101007ef2fe3ae8d970",
+      "bundle": "bundles/vidick__MIPRE-formalization.tar.gz",
+      "bundle_bytes": 5016289,
+      "lean_files": 1608,
+      "sha256": "75eace7faf9fab7ecf2e77f63593e0a7e59848cce50af48f34bad48e087f83f3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:36:09Z"
+    },
+    "vltanh/lean4-smoothed-octagon": {
+      "full_name": "vltanh/lean4-smoothed-octagon",
+      "head_sha": "af448b5312461133ff60bb3e1c2834e09fda7161",
+      "bundle": "bundles/vltanh__lean4-smoothed-octagon.tar.gz",
+      "bundle_bytes": 1377665,
+      "lean_files": 459,
+      "sha256": "b792111e5c47ce22b1b00a566a18a195b7427442e6b86529212db5745a08116b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:36:10Z"
+    },
+    "nitromannitol/subdiffusive-process": {
+      "full_name": "nitromannitol/subdiffusive-process",
+      "head_sha": "d3d7268cd8e72793c896f4981c89420e8d31dea8",
+      "bundle": "bundles/nitromannitol__subdiffusive-process.tar.gz",
+      "bundle_bytes": 15877127,
+      "lean_files": 5930,
+      "sha256": "e98b5deae9e35c59d60626c668a21a6222974fade378321cbc01337c37e2df9a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:36:11Z"
+    },
+    "jconorgrogan/palomar-chair-verification": {
+      "full_name": "jconorgrogan/palomar-chair-verification",
+      "head_sha": "d5190dab22f7ed481398ff7ef9babea141b79153",
+      "bundle": "bundles/jconorgrogan__palomar-chair-verification.tar.gz",
+      "bundle_bytes": 37496,
+      "lean_files": 27,
+      "sha256": "f84a29ced2203607eb1d20aeefe949e40818a40685db2457e912d91ea3ce93f8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:36:11Z"
+    },
+    "methuku-git-hub/Nearly-linear-directed-cycles-in-vertex-transitive-digraphs": {
+      "full_name": "methuku-git-hub/Nearly-linear-directed-cycles-in-vertex-transitive-digraphs",
+      "head_sha": "fbda4c1f54d04b003f841efbf845187482a2d34b",
+      "bundle": "bundles/methuku-git-hub__Nearly-linear-directed-cycles-in-vertex-transitive-digraphs.tar.gz",
+      "bundle_bytes": 1009238,
+      "lean_files": 1225,
+      "sha256": "2f96f8d029e2edd7db7d08fe90850d29b665b17b614daca958746982fef5f9cf",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:36:13Z"
+    },
+    "jaypantone/2026-10-superpermutation-upper-palomar": {
+      "full_name": "jaypantone/2026-10-superpermutation-upper-palomar",
+      "head_sha": "b24e151fdf30ccdbae0e6fe5ab56fa325771722d",
+      "bundle": "bundles/jaypantone__2026-10-superpermutation-upper-palomar.tar.gz",
+      "bundle_bytes": 1348539,
+      "lean_files": 681,
+      "sha256": "02d03bb1a0be2f9bf1654ba241bc03afd62b6ba3dcf38f3a4b57981a9d4b1da5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:36:17Z"
+    },
+    "dvgyl/oeis-proofs": {
+      "full_name": "dvgyl/oeis-proofs",
+      "head_sha": "931b76616e14f77e0221034c18552fe9ce130502",
+      "bundle": "bundles/dvgyl__oeis-proofs.tar.gz",
+      "bundle_bytes": 119439,
+      "lean_files": 102,
+      "sha256": "2fc102e4e88d3e599ff4694077d5f873fb467666c1e89916d2bae4570b8cee60",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:36:18Z"
     }
   }
 }
