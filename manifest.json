@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T18:37:49Z",
+  "updated_at_utc": "2026-12-26T18:37:53Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -10585,13 +10585,13 @@
     },
     "CoyStan/lean-mexican-law": {
       "full_name": "CoyStan/lean-mexican-law",
-      "head_sha": "33a6c39321f35ccf272ace9409bf991e1ccb7c47",
+      "head_sha": "9b2b84c2b3af659fa2e50fe6a4c7dd6af5c57846",
       "bundle": "bundles/CoyStan__lean-mexican-law.tar.gz",
-      "bundle_bytes": 4292921,
+      "bundle_bytes": 4292732,
       "lean_files": 883,
-      "sha256": "f8db02d06f99c5a6fd7914d9700e243ff34cd83986f180e040eb0b0d74e0d0d1",
+      "sha256": "fab2994b2e752bd41e60b000606838dabdb2a96a4e182e4d85da7671f7b8bf35",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:42:37Z"
+      "updated_at_utc": "2026-12-26T18:35:31Z"
     },
     "madvorak/duality": {
       "full_name": "madvorak/duality",
@@ -10835,13 +10835,13 @@
     },
     "spitters/CatCrypt-core": {
       "full_name": "spitters/CatCrypt-core",
-      "head_sha": "91b06756fd264ddf6918884ea6e04d6a4315285a",
+      "head_sha": "85af9502ef5f7c15354f884ee4337f0040901562",
       "bundle": "bundles/spitters__CatCrypt-core.tar.gz",
-      "bundle_bytes": 13163027,
-      "lean_files": 3115,
-      "sha256": "ad693de233ac896c4f0d7d5bcd1c4012d87d495f00e1349092f982a79eca8ea4",
+      "bundle_bytes": 13254458,
+      "lean_files": 3149,
+      "sha256": "cb20175aaeca4163952162ef3334f287c96947b23494860880db1c204ebb2a4b",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:35:54Z"
+      "updated_at_utc": "2026-12-26T18:35:29Z"
     },
     "pangenome/povu": {
       "full_name": "pangenome/povu",
@@ -11085,13 +11085,13 @@
     },
     "zblore/csd-lean4": {
       "full_name": "zblore/csd-lean4",
-      "head_sha": "42689c81faaad91b2959c4e0bbcb4780b7ec0cef",
+      "head_sha": "d5026bf23abb0a55708dcd2a28a9571d9d329e91",
       "bundle": "bundles/zblore__csd-lean4.tar.gz",
-      "bundle_bytes": 7348513,
-      "lean_files": 1518,
-      "sha256": "64885b8dcd730fcd78d2f743eb29d2db5652dd598f0149f0947eb3189bc0cc4c",
+      "bundle_bytes": 7534021,
+      "lean_files": 1554,
+      "sha256": "5f51e57e73e196594a8fe9900310a3ae7ac6553a480322220bfdc21347a2b976",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T06:40:03Z"
+      "updated_at_utc": "2026-12-26T18:35:35Z"
     },
     "n-yamaguchi-0729/ClassFieldTheory": {
       "full_name": "n-yamaguchi-0729/ClassFieldTheory",
@@ -15895,13 +15895,13 @@
     },
     "lukstafi/invargent": {
       "full_name": "lukstafi/invargent",
-      "head_sha": "68f1b9588f496b88d1f1edfba1a9dd64c8b4b2f3",
+      "head_sha": "55165a55dd1aa1c368bde883f4e61557d3519528",
       "bundle": "bundles/lukstafi__invargent.tar.gz",
-      "bundle_bytes": 2140001,
+      "bundle_bytes": 2142358,
       "lean_files": 2219,
-      "sha256": "1984b6bd6ead27fd1b787afb7a291f021946f552ef73a5fa047ad57a969a294c",
+      "sha256": "2db209517d9a5b82e3debf25ba75ec5800db27ba9936cb5f7d99d7064788863f",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:43:08Z"
+      "updated_at_utc": "2026-12-26T18:35:40Z"
     },
     "vltanh/lean4-tic-tac-toe": {
       "full_name": "vltanh/lean4-tic-tac-toe",
@@ -20555,13 +20555,13 @@
     },
     "catid/serval": {
       "full_name": "catid/serval",
-      "head_sha": "6028305848af578587c56b4f6225b53c218693b1",
+      "head_sha": "081923ff227f8cee9d86c6fb3896eb135a3743cf",
       "bundle": "bundles/catid__serval.tar.gz",
-      "bundle_bytes": 63218,
-      "lean_files": 8,
-      "sha256": "ac156210fd77fb63e0a32653815702902977cca4c94405cf87ca8026ffd2bf7c",
+      "bundle_bytes": 75737,
+      "lean_files": 9,
+      "sha256": "3bc0f84a4a7639c67de906fe93ad4ffa653e51dae12dc99b069d7f544ba03e24",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T06:42:49Z"
+      "updated_at_utc": "2026-12-26T18:35:36Z"
     },
     "QuanyuTang-alt/hilbert-irreducibility-grh-lean": {
       "full_name": "QuanyuTang-alt/hilbert-irreducibility-grh-lean",
@@ -26775,13 +26775,13 @@
     },
     "stave-lang/stave": {
       "full_name": "stave-lang/stave",
-      "head_sha": "75e9c795aee097238eadea6697e26d87a3deb811",
+      "head_sha": "2c5321493229fcdde2f8dac63b0a55b5eade9ea7",
       "bundle": "bundles/stave-lang__stave.tar.gz",
-      "bundle_bytes": 1293273,
-      "lean_files": 248,
-      "sha256": "333e78dde2740a86af4af163eddd9031e9bee33ca5bffb6c2224cceeeca388a8",
+      "bundle_bytes": 1303144,
+      "lean_files": 445,
+      "sha256": "7b19518453234b8152567000993e9f4e31e8686faf079f5518e775d6623557d1",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T06:39:52Z"
+      "updated_at_utc": "2026-12-26T18:35:31Z"
     },
     "xqyww123/NTP4VC": {
       "full_name": "xqyww123/NTP4VC",
@@ -53472,6 +53472,96 @@
       "sha256": "e11f8265445f3c517a5fe8916fa42e151552d2253ac0625458db77011cf46fbe",
       "status": "updated",
       "updated_at_utc": "2026-12-26T18:35:27Z"
+    },
+    "tejstead/heilbronn-site": {
+      "full_name": "tejstead/heilbronn-site",
+      "head_sha": "498c58b436342e2b525a49d6d7a167fc75a9aa61",
+      "bundle": "bundles/tejstead__heilbronn-site.tar.gz",
+      "bundle_bytes": 1041671,
+      "lean_files": 437,
+      "sha256": "2b92c57f791cf33f95208fe134e7e743fe69754e71dfb48777722c42a0d19d4e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:35:28Z"
+    },
+    "palladin/lean-gen": {
+      "full_name": "palladin/lean-gen",
+      "head_sha": "482a9907df030a25c2436f2656a872a1a19dc1d0",
+      "bundle": "bundles/palladin__lean-gen.tar.gz",
+      "bundle_bytes": 445887,
+      "lean_files": 292,
+      "sha256": "9fee40698d0864a55b075bedd847c56f02d5bf33aa45ac1cdcdea6e46d3b758d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:35:28Z"
+    },
+    "yuningyang19/rerandSRHT_prob_5_6_simons_workshop": {
+      "full_name": "yuningyang19/rerandSRHT_prob_5_6_simons_workshop",
+      "head_sha": "5fb87c321a65baeaac09c79458a7356944647116",
+      "bundle": "bundles/yuningyang19__rerandSRHT_prob_5_6_simons_workshop.tar.gz",
+      "bundle_bytes": 458322,
+      "lean_files": 170,
+      "sha256": "e1fb4eb0bfe0f03b588b86eed01e764175b2e43cbf7c86ff57554f334511d5af",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:35:29Z"
+    },
+    "rwst/Pisot-Cantor-61": {
+      "full_name": "rwst/Pisot-Cantor-61",
+      "head_sha": "a464f1cd3c8d14229a2f1d7881773987446d0df0",
+      "bundle": "bundles/rwst__Pisot-Cantor-61.tar.gz",
+      "bundle_bytes": 574353,
+      "lean_files": 162,
+      "sha256": "8e1f4fa5e70e374a9728f7cc34f59f7b2fa66deb731bfcd952108919547e58e2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:35:29Z"
+    },
+    "ATOMSLab/LeanChemicalTheories": {
+      "full_name": "ATOMSLab/LeanChemicalTheories",
+      "head_sha": "00841fedb86c0af282f515eda7e83a525a42e048",
+      "bundle": "bundles/ATOMSLab__LeanChemicalTheories.tar.gz",
+      "bundle_bytes": 22609,
+      "lean_files": 13,
+      "sha256": "3c0cddd0819362b749e7e5d5b0ac6976ef559d555e45ced46babd9d6ea2cc6db",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:35:32Z"
+    },
+    "mccorvie/arithmetic-deformations-masullo": {
+      "full_name": "mccorvie/arithmetic-deformations-masullo",
+      "head_sha": "050ca722cf0f9c0cef585c2eda3d5abc51ff5d55",
+      "bundle": "bundles/mccorvie__arithmetic-deformations-masullo.tar.gz",
+      "bundle_bytes": 21644211,
+      "lean_files": 5964,
+      "sha256": "fe9d2731ebb5a6d849408bfa38f6604fb84d335c54cf5141ff32402833e6d95a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:35:35Z"
+    },
+    "imxiaoker/gomoku-15x15-proof": {
+      "full_name": "imxiaoker/gomoku-15x15-proof",
+      "head_sha": "e5c1216c559f7db8bcb8df565b829e6a0eec6c0b",
+      "bundle": "bundles/imxiaoker__gomoku-15x15-proof.tar.gz",
+      "bundle_bytes": 124302,
+      "lean_files": 140,
+      "sha256": "bbc0b1110213b9db10f50565700495c407a789ed0fcb691da31945af1ee6ed74",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:35:35Z"
+    },
+    "Sigh-Mod9/UCM": {
+      "full_name": "Sigh-Mod9/UCM",
+      "head_sha": "4cacb538870bba839c07f3f32df88e7e18d04064",
+      "bundle": "bundles/Sigh-Mod9__UCM.tar.gz",
+      "bundle_bytes": 32040,
+      "lean_files": 7,
+      "sha256": "901e088fc8cc90897c541b503888d30150b3e9083cd5bb44f6f063c7b2b0b998",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:35:36Z"
+    },
+    "AshishBora/csgm": {
+      "full_name": "AshishBora/csgm",
+      "head_sha": "7dc3e586668bad3acdf302cff49a41f26472babf",
+      "bundle": "bundles/AshishBora__csgm.tar.gz",
+      "bundle_bytes": 70810,
+      "lean_files": 12,
+      "sha256": "0a82649424a7b8806aa4bad7e813ab48efe8cefd383b8a2e9731a6daa38e4f29",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:35:37Z"
     }
   }
 }
