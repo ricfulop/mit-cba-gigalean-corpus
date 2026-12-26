@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T12:35:58Z",
+  "updated_at_utc": "2026-12-26T12:36:03Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -5407,13 +5407,13 @@
     },
     "dwrensha/Rupert.lean": {
       "full_name": "dwrensha/Rupert.lean",
-      "head_sha": "01454fd2b5a63f33340d5136575d4e05ea6e3e60",
+      "head_sha": "cbf35fb664f105b2923239024cdcaec98c0e13f6",
       "bundle": "bundles/dwrensha__Rupert.lean.tar.gz",
-      "bundle_bytes": 30785,
+      "bundle_bytes": 20159,
       "lean_files": 20,
-      "sha256": "101e6e1803346e0a2557ad9d59af007162cffb9da5ad3eb4b592339031030402",
+      "sha256": "06503b7ff4b0ac5d90d0694e2fff8276ab921b95d2afa6ae803f4a479237dd84",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T18:34:14Z"
+      "updated_at_utc": "2026-12-26T12:34:37Z"
     },
     "leanprover-cookbook/lean-metaprogramming-recipes": {
       "full_name": "leanprover-cookbook/lean-metaprogramming-recipes",
@@ -28545,13 +28545,13 @@
     },
     "mathdiscoveries/indefinite-symmetric-rlct": {
       "full_name": "mathdiscoveries/indefinite-symmetric-rlct",
-      "head_sha": "61cc124df86a1e39e40337c79a1f600778e29636",
+      "head_sha": "2e2dcb325f3b0b48cd6131afbd0a98f7965a961e",
       "bundle": "bundles/mathdiscoveries__indefinite-symmetric-rlct.tar.gz",
-      "bundle_bytes": 170491,
+      "bundle_bytes": 170496,
       "lean_files": 14,
-      "sha256": "10ed156941afd5120a2a24e3011c7ea9f58fdf5a32ea9d7982ae25f8ede03b92",
+      "sha256": "92aa876ea676cc0ef7ac8f2b233ee70f328820e3f26b437824cf44fff650668c",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:34:58Z"
+      "updated_at_utc": "2026-12-26T12:34:38Z"
     },
     "joangorting/ainders-chvatal-sankoff-31b-palomar": {
       "full_name": "joangorting/ainders-chvatal-sankoff-31b-palomar",
@@ -39235,13 +39235,13 @@
     },
     "mathdiscoveries/alon-korner-triangle-free-code-capacity": {
       "full_name": "mathdiscoveries/alon-korner-triangle-free-code-capacity",
-      "head_sha": "1c31723440431a83768667d8fd5733c613ed0fae",
+      "head_sha": "fd4c766adda7aa8d08db5143db2f6d5793780081",
       "bundle": "bundles/mathdiscoveries__alon-korner-triangle-free-code-capacity.tar.gz",
-      "bundle_bytes": 161444,
+      "bundle_bytes": 161438,
       "lean_files": 18,
-      "sha256": "cd6c877a06f81b5c69d0433691f588ca4588d5ac6e96bc8ebb11c3b4eb93faf4",
+      "sha256": "2ff04f9f379dae543444eebc01d4038423baed34e1735de00d4f6711c98e03fe",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:34:45Z"
+      "updated_at_utc": "2026-12-26T12:34:37Z"
     },
     "mathdiscoveries/pattern-poset-not-sperner": {
       "full_name": "mathdiscoveries/pattern-poset-not-sperner",
@@ -40745,13 +40745,13 @@
     },
     "rolottr/erdos-167-book-lemma": {
       "full_name": "rolottr/erdos-167-book-lemma",
-      "head_sha": "f0297536622effedf43ee59564c7ff7490236b46",
+      "head_sha": "4f13cf2edf7461087ce18126429e5e2c5e691c32",
       "bundle": "bundles/rolottr__erdos-167-book-lemma.tar.gz",
-      "bundle_bytes": 83498,
-      "lean_files": 10,
-      "sha256": "d2e48ab8f93e336e1560d5d9bf12ed930370ca7340e2f520e882b0423a06781d",
+      "bundle_bytes": 155953,
+      "lean_files": 12,
+      "sha256": "b1d0bdc273b2dc1d850b087ade718a7cc83c1ebc5645142a40ae4bb89d9367aa",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:35:08Z"
+      "updated_at_utc": "2026-12-26T12:34:38Z"
     },
     "cheolminkimresearch86/ep1-lower-bound": {
       "full_name": "cheolminkimresearch86/ep1-lower-bound",
@@ -47162,6 +47162,116 @@
       "sha256": "3e9d6fe48646fd1daa20cbfd6ca8600d1d48dafbec4041e8b9ac6a9165a0fde1",
       "status": "updated",
       "updated_at_utc": "2026-12-26T12:34:36Z"
+    },
+    "jtraverso/planar-list-colouring": {
+      "full_name": "jtraverso/planar-list-colouring",
+      "head_sha": "5b262124ae6c99661cf1e75bd0351cc7faab80c5",
+      "bundle": "bundles/jtraverso__planar-list-colouring.tar.gz",
+      "bundle_bytes": 235985,
+      "lean_files": 71,
+      "sha256": "a332ab6fe8aafcc84ef845241346e055532c3335b9ac1d6734c4b689f6c145dc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:37Z"
+    },
+    "JD-Jones-ASES/graham-lpt-lean": {
+      "full_name": "JD-Jones-ASES/graham-lpt-lean",
+      "head_sha": "c8ed035b407cc554faf4b68df0cf3edc70058977",
+      "bundle": "bundles/JD-Jones-ASES__graham-lpt-lean.tar.gz",
+      "bundle_bytes": 68089,
+      "lean_files": 23,
+      "sha256": "93eaceec4b140b7f2854da8043091f06b0ee792c7894e1265b5e0fe046f20331",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:37Z"
+    },
+    "thonmay/thesis-lean": {
+      "full_name": "thonmay/thesis-lean",
+      "head_sha": "544721b684ccd9c3fda31a6d9003ffed4b39da70",
+      "bundle": "bundles/thonmay__thesis-lean.tar.gz",
+      "bundle_bytes": 94639,
+      "lean_files": 22,
+      "sha256": "419951bd3b204d6c2ccd8a34d47400ae2ec84ba9a06638c7959aa2fb3c1ab822",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:37Z"
+    },
+    "Arthur742Ramos/cell-attachment-lean": {
+      "full_name": "Arthur742Ramos/cell-attachment-lean",
+      "head_sha": "1c671038e320cecc58ca1d81dca11bbe2e2a507c",
+      "bundle": "bundles/Arthur742Ramos__cell-attachment-lean.tar.gz",
+      "bundle_bytes": 206149,
+      "lean_files": 62,
+      "sha256": "79888c19c13734cd455f9c3689473ff2f2e4ee95e4ce50806599697f98af16d3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:37Z"
+    },
+    "AItoBit/ma-tang-sidon-lean": {
+      "full_name": "AItoBit/ma-tang-sidon-lean",
+      "head_sha": "11f0c8e0fa3f12ceec87b069f8da7d7506c570c3",
+      "bundle": "bundles/AItoBit__ma-tang-sidon-lean.tar.gz",
+      "bundle_bytes": 147004,
+      "lean_files": 98,
+      "sha256": "19adc2ffaae3720ecdf7f9c22131784ee239ddb2a31ae071c0b9b1fa250d7f21",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:37Z"
+    },
+    "roos-j/lean-twocommuting": {
+      "full_name": "roos-j/lean-twocommuting",
+      "head_sha": "2c01a4079a79bf59dd7c32906d2544c63aef011e",
+      "bundle": "bundles/roos-j__lean-twocommuting.tar.gz",
+      "bundle_bytes": 221885,
+      "lean_files": 11,
+      "sha256": "1782a2417cd5069b817d3922ba740502a6b13cb3bc3df7fcd13b995584ec039c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:37Z"
+    },
+    "benkeene/five-generator-betti": {
+      "full_name": "benkeene/five-generator-betti",
+      "head_sha": "20bd197475c8a83ecad4f113416383f4f9bbf54f",
+      "bundle": "bundles/benkeene__five-generator-betti.tar.gz",
+      "bundle_bytes": 40592,
+      "lean_files": 26,
+      "sha256": "98cd5df434b36720902600d943118e6b3b0adff0a1b3303079371bcfe6722313",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:37Z"
+    },
+    "JD-Jones-ASES/finite-quantum-designs-lean": {
+      "full_name": "JD-Jones-ASES/finite-quantum-designs-lean",
+      "head_sha": "5938504ecc632f9101d5ef17603879a08dad3866",
+      "bundle": "bundles/JD-Jones-ASES__finite-quantum-designs-lean.tar.gz",
+      "bundle_bytes": 102851,
+      "lean_files": 33,
+      "sha256": "b6e1624908fa47b91f02f00cf06aa51655db7bbf13e9127e2edd5c9852911e9d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:37Z"
+    },
+    "JD-Jones-ASES/hk-heterogeneous-lean": {
+      "full_name": "JD-Jones-ASES/hk-heterogeneous-lean",
+      "head_sha": "c2d4c0b790210870f2818fc52a1c572937644a4b",
+      "bundle": "bundles/JD-Jones-ASES__hk-heterogeneous-lean.tar.gz",
+      "bundle_bytes": 53866,
+      "lean_files": 20,
+      "sha256": "f15a6f1048fae053d705457303a8b59b83d8a53c5a59ccdc45eeb262564e8955",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:37Z"
+    },
+    "formal-network-science/lean4-nagamochi1992": {
+      "full_name": "formal-network-science/lean4-nagamochi1992",
+      "head_sha": "8b0d817a1ef2a510cde1fa489c44a80cf36e13da",
+      "bundle": "bundles/formal-network-science__lean4-nagamochi1992.tar.gz",
+      "bundle_bytes": 205612,
+      "lean_files": 59,
+      "sha256": "9d29766831b6a54ed770e9a8962a00a848336d56d2564cea404b037d90778bbb",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:37Z"
+    },
+    "jtraverso/thomassen-many-list-colourings": {
+      "full_name": "jtraverso/thomassen-many-list-colourings",
+      "head_sha": "109f88ec9084d00e523bbc7fc558faa86428da52",
+      "bundle": "bundles/jtraverso__thomassen-many-list-colourings.tar.gz",
+      "bundle_bytes": 267975,
+      "lean_files": 74,
+      "sha256": "5a757167f7a64ab356a495b088c32d228d73b71c62a5bec1cc174e9af40d8156",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:38Z"
     }
   }
 }
