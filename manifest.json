@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T12:37:20Z",
+  "updated_at_utc": "2026-12-26T12:37:25Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -16445,13 +16445,13 @@
     },
     "physlib-community/PhyslibFrontier_mirror": {
       "full_name": "physlib-community/PhyslibFrontier_mirror",
-      "head_sha": "a89ccd23b6188162b4552a214c96262f104ad073",
+      "head_sha": "8d473fc7d859e1ad445d68a27934298442826ba6",
       "bundle": "bundles/physlib-community__PhyslibFrontier_mirror.tar.gz",
-      "bundle_bytes": 832878,
-      "lean_files": 378,
-      "sha256": "4f5ded4bea96b1e75931387729e1667fe8385b045620afc57feb38b18dd36372",
+      "bundle_bytes": 873669,
+      "lean_files": 453,
+      "sha256": "f55ad1ae1ffa70cf85f28eec450df85b187d9c64382d75d528ab6e2dd395b617",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T06:39:43Z"
+      "updated_at_utc": "2026-12-26T12:35:09Z"
     },
     "8xp4jtb47i5h/cube-dismantling-lean": {
       "full_name": "8xp4jtb47i5h/cube-dismantling-lean",
@@ -20465,13 +20465,13 @@
     },
     "yizhezhu093/spectral-edge-directed-er-lean": {
       "full_name": "yizhezhu093/spectral-edge-directed-er-lean",
-      "head_sha": "7a83b7ac6050b3cf2632d9db629c59f1fd6de9c9",
+      "head_sha": "cdc94813dbf65f82730ec89b96d30baf9a5d04cc",
       "bundle": "bundles/yizhezhu093__spectral-edge-directed-er-lean.tar.gz",
-      "bundle_bytes": 374290,
+      "bundle_bytes": 374288,
       "lean_files": 253,
-      "sha256": "8fba6725657e5f460224ab3f5049ce4393a126d248df69e09504f4d1ac8ad13b",
+      "sha256": "51fb5a90394001b8827d1cd5fae7515c73877dff9023ed85cffbb892459095db",
       "status": "updated",
-      "updated_at_utc": "2026-12-18T18:34:29Z"
+      "updated_at_utc": "2026-12-26T12:35:08Z"
     },
     "xishan2024/lean-formalizations-5": {
       "full_name": "xishan2024/lean-formalizations-5",
@@ -37775,13 +37775,13 @@
     },
     "david44hello/paper_microbiome-simplex-gauge": {
       "full_name": "david44hello/paper_microbiome-simplex-gauge",
-      "head_sha": "9547a4741858fa977a10b835dc45f34bc17bf7ae",
+      "head_sha": "37b49bb9f4965e2671c340d75d8df7df1b95455a",
       "bundle": "bundles/david44hello__paper_microbiome-simplex-gauge.tar.gz",
-      "bundle_bytes": 94463,
+      "bundle_bytes": 94527,
       "lean_files": 26,
-      "sha256": "d591b305214c84c275b275e60106ca60ec06c123038ad6c6c6e7e5bf048df163",
+      "sha256": "6b79f1caa27bfc0d56351562bce2797a87bed82636a8b50ce5f304de061422a9",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:35:25Z"
+      "updated_at_utc": "2026-12-26T12:35:09Z"
     },
     "mbrcic/algodesign": {
       "full_name": "mbrcic/algodesign",
@@ -48942,6 +48942,126 @@
       "sha256": "9d81fe5d11343b9e40d7e5b19f947130a5ce618fd3fc1fef931297d2ea9ed51b",
       "status": "updated",
       "updated_at_utc": "2026-12-26T12:35:07Z"
+    },
+    "nitromannitol/ORRW-Lower-Bound": {
+      "full_name": "nitromannitol/ORRW-Lower-Bound",
+      "head_sha": "0cb0b6f0c79a8f3c81c7a7b9360b3acb1bd0a18c",
+      "bundle": "bundles/nitromannitol__ORRW-Lower-Bound.tar.gz",
+      "bundle_bytes": 130468,
+      "lean_files": 79,
+      "sha256": "1186384470b0c3a8173ac108927da122513f5c75e54434b49938b61e014ed89f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:08Z"
+    },
+    "sascha2718/lean-brownian-images": {
+      "full_name": "sascha2718/lean-brownian-images",
+      "head_sha": "daa44d7ea3c3ece10b5cdc7001eadddb0937a9c9",
+      "bundle": "bundles/sascha2718__lean-brownian-images.tar.gz",
+      "bundle_bytes": 631414,
+      "lean_files": 145,
+      "sha256": "b598554bff90aa86a37fb0f8fa513b903dcc7bd176d950beb1125d9c7e83a2e2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:08Z"
+    },
+    "scottnarmstrong/CoarseDeGiorgi": {
+      "full_name": "scottnarmstrong/CoarseDeGiorgi",
+      "head_sha": "200c40c9c55a5e19188739d27466ddffcb2660c4",
+      "bundle": "bundles/scottnarmstrong__CoarseDeGiorgi.tar.gz",
+      "bundle_bytes": 1175759,
+      "lean_files": 1092,
+      "sha256": "db73b9b9d327a59d844fc60e9334f88198794f0fb5930f36f9f9b65e31eb943b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:08Z"
+    },
+    "flengyel/FailureOfComposition": {
+      "full_name": "flengyel/FailureOfComposition",
+      "head_sha": "58579d2e0a94f8a3dee1435c6e0a1908f264f33a",
+      "bundle": "bundles/flengyel__FailureOfComposition.tar.gz",
+      "bundle_bytes": 286770,
+      "lean_files": 124,
+      "sha256": "a5d1ec61c90d94d57595fbe537693a70078ed04214477c1268df2f68303d2bf0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:08Z"
+    },
+    "laurentbartholdi/whitehead": {
+      "full_name": "laurentbartholdi/whitehead",
+      "head_sha": "e0683c947a3120af725ac7a29fc95a059798b64e",
+      "bundle": "bundles/laurentbartholdi__whitehead.tar.gz",
+      "bundle_bytes": 1755534,
+      "lean_files": 1341,
+      "sha256": "fafdc90fd92984d544ffb854e8841249f8000101a7d3aba1fb472d108df180f1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:08Z"
+    },
+    "nitromannitol/FPP-variance": {
+      "full_name": "nitromannitol/FPP-variance",
+      "head_sha": "95ee324efc21343ba0149ef092418dffaf728ace",
+      "bundle": "bundles/nitromannitol__FPP-variance.tar.gz",
+      "bundle_bytes": 1813411,
+      "lean_files": 1007,
+      "sha256": "708727ab94d1e35df818247d2bafb973fd440c79daa2ac4f837148ea4ed095f6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:08Z"
+    },
+    "MColbrook/Affine-reverse-Faber-Krahn-problem": {
+      "full_name": "MColbrook/Affine-reverse-Faber-Krahn-problem",
+      "head_sha": "8da3a495c1e4ca178ae216c01ae44826fbe1a7cc",
+      "bundle": "bundles/MColbrook__Affine-reverse-Faber-Krahn-problem.tar.gz",
+      "bundle_bytes": 1151394,
+      "lean_files": 998,
+      "sha256": "3ebd132d9888fd811edc07756d4c2bbc99d929c09b18c3b90d19f265e048fd31",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:09Z"
+    },
+    "CoolRmal/partial-balayage-lean": {
+      "full_name": "CoolRmal/partial-balayage-lean",
+      "head_sha": "f0777f541fd38a1be42a87e6c69806c8ac488015",
+      "bundle": "bundles/CoolRmal__partial-balayage-lean.tar.gz",
+      "bundle_bytes": 459153,
+      "lean_files": 308,
+      "sha256": "2b5c89810b9de249535b2aea0bb87064b3f9277e06e1f5bbb5e463149e9da377",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:09Z"
+    },
+    "na0b/infharmonic-lean": {
+      "full_name": "na0b/infharmonic-lean",
+      "head_sha": "e8710101271a529a8bd84fe0e610c3ab10de85b3",
+      "bundle": "bundles/na0b__infharmonic-lean.tar.gz",
+      "bundle_bytes": 601753,
+      "lean_files": 253,
+      "sha256": "473e9dbc2f09b5b22a5b80ffb7848617c1d39a6054be738243eaadfd3e64d4f6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:10Z"
+    },
+    "pmaronow/q-colorability-palomar": {
+      "full_name": "pmaronow/q-colorability-palomar",
+      "head_sha": "f31c25fbba9ecf72305de746ec1b64c8be327f26",
+      "bundle": "bundles/pmaronow__q-colorability-palomar.tar.gz",
+      "bundle_bytes": 554204,
+      "lean_files": 444,
+      "sha256": "fc42a1e073c073f755e1aa1b1a1d4a38ce5654f06cf44637d149ff924d890fab",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:10Z"
+    },
+    "jtraverso/nash-williams-lean": {
+      "full_name": "jtraverso/nash-williams-lean",
+      "head_sha": "2603197abdbf0a600ec663f6f046f70fbd209d4a",
+      "bundle": "bundles/jtraverso__nash-williams-lean.tar.gz",
+      "bundle_bytes": 2260831,
+      "lean_files": 1071,
+      "sha256": "79eb6fdfd05a991b64945ec67ec059e720d791f4857fa577a007a0a909f60070",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:10Z"
+    },
+    "alejandro-soto-franco/EllipticPDE": {
+      "full_name": "alejandro-soto-franco/EllipticPDE",
+      "head_sha": "43ba7950b76c08fbfe1803773fe89d9be0a2702e",
+      "bundle": "bundles/alejandro-soto-franco__EllipticPDE.tar.gz",
+      "bundle_bytes": 924986,
+      "lean_files": 321,
+      "sha256": "7326e74a844d7267a7c75507eeffbf349f34880e9620bac5cb664e514e4e0d7a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:10Z"
     }
   }
 }
