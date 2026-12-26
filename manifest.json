@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T18:36:01Z",
+  "updated_at_utc": "2026-12-26T18:36:06Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -5617,13 +5617,13 @@
     },
     "stat-lib/statlib": {
       "full_name": "stat-lib/statlib",
-      "head_sha": "8c95743db43600d829d675bf3f8675be65e1ef10",
+      "head_sha": "2f95b5d2b171874fe9bf89cf9c003a7c09289fee",
       "bundle": "bundles/stat-lib__statlib.tar.gz",
-      "bundle_bytes": 381649,
+      "bundle_bytes": 381613,
       "lean_files": 161,
-      "sha256": "65c4feb544c2a9acfddc93b4a431262acb658dc33e3fabb40db0d896681a626f",
+      "sha256": "dde7c1f4f5b8c8097693a3677e88724f12077bc4d5f1b62da1ccd781b8ebea10",
       "status": "updated",
-      "updated_at_utc": "2026-12-09T18:36:50Z"
+      "updated_at_utc": "2026-12-26T18:34:49Z"
     },
     "KislyjKisel/Raylib.lean": {
       "full_name": "KislyjKisel/Raylib.lean",
@@ -17935,13 +17935,13 @@
     },
     "BobDyLean/dylean": {
       "full_name": "BobDyLean/dylean",
-      "head_sha": "b4dde8696cbb1f1bd56d2154628ff8780b06a5dd",
+      "head_sha": "14b8969c23a770b6b2f2c4a7f5313b21a7a3c111",
       "bundle": "bundles/BobDyLean__dylean.tar.gz",
-      "bundle_bytes": 148300,
+      "bundle_bytes": 147350,
       "lean_files": 103,
-      "sha256": "30200e16aae9f2addf3c05e55a500b22f16390ef96761117cd3b3aca5f41d1bb",
+      "sha256": "178cf3fc4d0609163c62994a4b0629dcb0e93ab3cab81d62cb431b2f3a1c0e6d",
       "status": "updated",
-      "updated_at_utc": "2026-12-21T18:34:17Z"
+      "updated_at_utc": "2026-12-26T18:34:49Z"
     },
     "GitDrippin/Erdos773": {
       "full_name": "GitDrippin/Erdos773",
@@ -51972,6 +51972,136 @@
       "sha256": "6d59a6a989807b2aa8022ff04b08723bbfe562847309fbd2f08295c4a317a9e0",
       "status": "updated",
       "updated_at_utc": "2026-12-26T18:34:48Z"
+    },
+    "abhisaha-git/fourier-jacobi-core-evaluation": {
+      "full_name": "abhisaha-git/fourier-jacobi-core-evaluation",
+      "head_sha": "fb2b788d6271dd6228044b2c4e9e47c891a16762",
+      "bundle": "bundles/abhisaha-git__fourier-jacobi-core-evaluation.tar.gz",
+      "bundle_bytes": 134305,
+      "lean_files": 75,
+      "sha256": "30050948ffdcd158f8818a639e2d6940c3670feb487a4afb2cfd562dbdf2c701",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:49Z"
+    },
+    "mmislan/palomar-p038-futile-cycle-child-selections": {
+      "full_name": "mmislan/palomar-p038-futile-cycle-child-selections",
+      "head_sha": "87366c2f6997480f4127b634c813e8daf8199abf",
+      "bundle": "bundles/mmislan__palomar-p038-futile-cycle-child-selections.tar.gz",
+      "bundle_bytes": 26167,
+      "lean_files": 34,
+      "sha256": "f6f1278f79fd0caa5cafced8f0a82bb88210c122109192349dcc704834e3795a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:49Z"
+    },
+    "tomo61098/c-separated-np-complete-lean": {
+      "full_name": "tomo61098/c-separated-np-complete-lean",
+      "head_sha": "d70de3f969dd580506e0835f7d7773890b0a6eaa",
+      "bundle": "bundles/tomo61098__c-separated-np-complete-lean.tar.gz",
+      "bundle_bytes": 40091,
+      "lean_files": 22,
+      "sha256": "b03ce8ee2a428f237d07ebf804f8980f900c8e862edcf7257cda2395d79ee10e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:49Z"
+    },
+    "nouar-nour-eddine/fourth-moment-lean4": {
+      "full_name": "nouar-nour-eddine/fourth-moment-lean4",
+      "head_sha": "98e1be19106dd8b1c0604b7e16c8eba3c9e119b9",
+      "bundle": "bundles/nouar-nour-eddine__fourth-moment-lean4.tar.gz",
+      "bundle_bytes": 270511,
+      "lean_files": 13,
+      "sha256": "e7e8f5f18e76b390f2a80ea329b6dfd43edeaaffee6dcaa130560e154fec22a4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:49Z"
+    },
+    "vlad902/left-pci-v-domain-not-right-pci-v-domain": {
+      "full_name": "vlad902/left-pci-v-domain-not-right-pci-v-domain",
+      "head_sha": "75fbbb0b35a65cbcc4289d12b0e138a38e680b32",
+      "bundle": "bundles/vlad902__left-pci-v-domain-not-right-pci-v-domain.tar.gz",
+      "bundle_bytes": 102891,
+      "lean_files": 27,
+      "sha256": "6f0c43660a1762b31f1fbcf3663a7844c0a1ba534e9138441863752e4a38b4ee",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:49Z"
+    },
+    "mmislan/palomar-p086-d-stability-conp-hard": {
+      "full_name": "mmislan/palomar-p086-d-stability-conp-hard",
+      "head_sha": "4bca0dc5b1d87d12e789cfc817b91db5a84dec37",
+      "bundle": "bundles/mmislan__palomar-p086-d-stability-conp-hard.tar.gz",
+      "bundle_bytes": 97136,
+      "lean_files": 55,
+      "sha256": "093cf03a3af39dc79365317ff1f6c4e14ca1bb6331dca4625e76f7826ddf70d6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:49Z"
+    },
+    "cmu-l3/reuF2F": {
+      "full_name": "cmu-l3/reuF2F",
+      "head_sha": "230023d821dff5f58d18446ce6dab0b588205c9f",
+      "bundle": "bundles/cmu-l3__reuF2F.tar.gz",
+      "bundle_bytes": 279535,
+      "lean_files": 248,
+      "sha256": "22b36b6ed097f2feeb987460d766709b51054c80dbf1c2037598a16e3bfe8352",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:49Z"
+    },
+    "mmislan/palomar-p087-d-stability-critical-points": {
+      "full_name": "mmislan/palomar-p087-d-stability-critical-points",
+      "head_sha": "e0e376f5df0a639c619259a1e4a0a09648d25f93",
+      "bundle": "bundles/mmislan__palomar-p087-d-stability-critical-points.tar.gz",
+      "bundle_bytes": 67239,
+      "lean_files": 42,
+      "sha256": "4fdfdc4ac9ed8f207c13cac6f7522bf4d6ca8a3aa8de5d03b93dd0f28b835222",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:50Z"
+    },
+    "itpplasma/global-stafford-formal": {
+      "full_name": "itpplasma/global-stafford-formal",
+      "head_sha": "71fc7dc778aaec054a3315b078baf4c901131e05",
+      "bundle": "bundles/itpplasma__global-stafford-formal.tar.gz",
+      "bundle_bytes": 120163,
+      "lean_files": 56,
+      "sha256": "eff5045bf16f674477f5236d3119e92c960b942dbf8c13a5e66392bb5be121d9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:50Z"
+    },
+    "mmislan/palomar-p006-type-ii-unistationarity": {
+      "full_name": "mmislan/palomar-p006-type-ii-unistationarity",
+      "head_sha": "29ef2baabd1c8e1d0ed659b5900e2cf4633ed541",
+      "bundle": "bundles/mmislan__palomar-p006-type-ii-unistationarity.tar.gz",
+      "bundle_bytes": 181832,
+      "lean_files": 73,
+      "sha256": "68cb3efbf0c8eefd7e7b69f010c2c3ca5607412f19c74dbcd4c346ea8a5c7978",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:50Z"
+    },
+    "yuma-mizuno/KR-mod9-lean": {
+      "full_name": "yuma-mizuno/KR-mod9-lean",
+      "head_sha": "f8612fcd96454690967ad04daf4fd9a1c2acbe77",
+      "bundle": "bundles/yuma-mizuno__KR-mod9-lean.tar.gz",
+      "bundle_bytes": 462100,
+      "lean_files": 462,
+      "sha256": "1bcf6e59dbe5c1eb4e9a7857011bebce33c1313ceaea947650c01c9edae11376",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:50Z"
+    },
+    "mmislan/palomar-p011-modular-autocatalytic-interfaces": {
+      "full_name": "mmislan/palomar-p011-modular-autocatalytic-interfaces",
+      "head_sha": "1a6347f281c134c9561eb883ca726876b4a88c07",
+      "bundle": "bundles/mmislan__palomar-p011-modular-autocatalytic-interfaces.tar.gz",
+      "bundle_bytes": 81242,
+      "lean_files": 49,
+      "sha256": "f8eb4843ea0d25aba65bda4441f79a301065ea32e610d4b0fdff2ed99c0a49ef",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:50Z"
+    },
+    "jfairfaxball-348/pascal-minus-one": {
+      "full_name": "jfairfaxball-348/pascal-minus-one",
+      "head_sha": "5c0363d43044be94430dff489bd5c64cd153b8d5",
+      "bundle": "bundles/jfairfaxball-348__pascal-minus-one.tar.gz",
+      "bundle_bytes": 36390,
+      "lean_files": 11,
+      "sha256": "c515eebfc33802e76b22ad758221162ad02864873e208216268ab940b16e8b44",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T18:34:50Z"
     }
   }
 }
