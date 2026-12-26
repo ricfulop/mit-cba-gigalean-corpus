@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T00:45:20Z",
+  "updated_at_utc": "2026-12-26T00:45:23Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -43782,6 +43782,156 @@
       "sha256": "3410f19b01e2770c4744c1f8faac46b361456b8030fae8a6285e457dae9113ec",
       "status": "updated",
       "updated_at_utc": "2026-12-26T00:44:31Z"
+    },
+    "lukasliehr/TotallyPositive": {
+      "full_name": "lukasliehr/TotallyPositive",
+      "head_sha": "a35a44b6c1e462c91dc9e1e919ad59d2f74a41b2",
+      "bundle": "bundles/lukasliehr__TotallyPositive.tar.gz",
+      "bundle_bytes": 365210,
+      "lean_files": 191,
+      "sha256": "328c379d69a79c2f9e923e1d003b283da13790fc6a7127678b28486538eb9e6f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:31Z"
+    },
+    "tomasztarlowski/erdos-132-rare-distances": {
+      "full_name": "tomasztarlowski/erdos-132-rare-distances",
+      "head_sha": "02b416b5bbc2e55a66db722bdabc8ae50c541133",
+      "bundle": "bundles/tomasztarlowski__erdos-132-rare-distances.tar.gz",
+      "bundle_bytes": 47101,
+      "lean_files": 3,
+      "sha256": "a507bddbfd5ed4da7f3c3f1b96ee2fed62ff2fe1aae588f590904f86c5938f96",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:31Z"
+    },
+    "lin522026298/three-commuting-matrices": {
+      "full_name": "lin522026298/three-commuting-matrices",
+      "head_sha": "64cb0a2237474d3384984da983d164b28da10a20",
+      "bundle": "bundles/lin522026298__three-commuting-matrices.tar.gz",
+      "bundle_bytes": 150986,
+      "lean_files": 140,
+      "sha256": "1d3c13c9bf80169a902ed7d2db9397fd31cbf7dd62b114d4a1f47c305de4e8e0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:31Z"
+    },
+    "mathdiscoveries/giuga-conjecture-counterexample": {
+      "full_name": "mathdiscoveries/giuga-conjecture-counterexample",
+      "head_sha": "160c8e63c2c8faee4322ad1d2d713eb43137dbd6",
+      "bundle": "bundles/mathdiscoveries__giuga-conjecture-counterexample.tar.gz",
+      "bundle_bytes": 418598,
+      "lean_files": 20,
+      "sha256": "1d021ca93d90a4d61f14eb3452341c554b091132107f4a8965ccdf510ba1e5b4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:32Z"
+    },
+    "mario-ullrich/Lean-ContMeasurements": {
+      "full_name": "mario-ullrich/Lean-ContMeasurements",
+      "head_sha": "d56282b3a994a2564cb509203e277fba822cfd89",
+      "bundle": "bundles/mario-ullrich__Lean-ContMeasurements.tar.gz",
+      "bundle_bytes": 75911,
+      "lean_files": 19,
+      "sha256": "f689789b76452e806aaf95de0d2261d183eab8b790cf7862f2ed6662e2e6a9c8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:32Z"
+    },
+    "lukasliehr/h1_frames": {
+      "full_name": "lukasliehr/h1_frames",
+      "head_sha": "b1d73aa414d8a107da900e0c2597899e79326591",
+      "bundle": "bundles/lukasliehr__h1_frames.tar.gz",
+      "bundle_bytes": 288407,
+      "lean_files": 60,
+      "sha256": "698b075e330ea75132ae2afc60807ddac49a2dca82c82ffe6f8dfb154719945b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:32Z"
+    },
+    "lleit/affine-hulls-and-np-query-compression": {
+      "full_name": "lleit/affine-hulls-and-np-query-compression",
+      "head_sha": "cf105d8e0c4817793b3d2dc6347ffbbfd50e21b6",
+      "bundle": "bundles/lleit__affine-hulls-and-np-query-compression.tar.gz",
+      "bundle_bytes": 206277,
+      "lean_files": 60,
+      "sha256": "04adcddc6e2ac65babd5b999ede80e6f52a20f8ba53a6324f8133f93aeec6618",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:32Z"
+    },
+    "alexodas/NewtonianLipschitzOptimality": {
+      "full_name": "alexodas/NewtonianLipschitzOptimality",
+      "head_sha": "74f12a8510a4b0087b56f2b309e6ad99fbd26420",
+      "bundle": "bundles/alexodas__NewtonianLipschitzOptimality.tar.gz",
+      "bundle_bytes": 73911,
+      "lean_files": 46,
+      "sha256": "066b03825bead02c28f10a829a52c08989e128ade0d31a9745fce90d72a3e716",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:32Z"
+    },
+    "roos-j/lean-parabolic-carleson": {
+      "full_name": "roos-j/lean-parabolic-carleson",
+      "head_sha": "558e885c8bdd6d91749d0accd690062cc6b9eb41",
+      "bundle": "bundles/roos-j__lean-parabolic-carleson.tar.gz",
+      "bundle_bytes": 554119,
+      "lean_files": 24,
+      "sha256": "cd95c0b2d44bb17d264598d2cdf90c59f7d12a0faad7a7545a3abf766879c53b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:32Z"
+    },
+    "xliu2022/uniform-turan-zero-density-lean": {
+      "full_name": "xliu2022/uniform-turan-zero-density-lean",
+      "head_sha": "8d5cee317e7b805956f8c64131c1c38ebb0ad344",
+      "bundle": "bundles/xliu2022__uniform-turan-zero-density-lean.tar.gz",
+      "bundle_bytes": 396345,
+      "lean_files": 219,
+      "sha256": "e52bc0cd2c2d8bf276d4bb782682b260dbb05da4b148129902c36d7e851292b6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:32Z"
+    },
+    "tomasztarlowski/malkoun-conjectures-counterexamples": {
+      "full_name": "tomasztarlowski/malkoun-conjectures-counterexamples",
+      "head_sha": "31dc0837e853d3c31521307bbe44ca32147c333a",
+      "bundle": "bundles/tomasztarlowski__malkoun-conjectures-counterexamples.tar.gz",
+      "bundle_bytes": 145726,
+      "lean_files": 11,
+      "sha256": "6b89bfcdd954c36f2b8a74050f5396729e75a76a06954f36ae04d2abf13d520e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:32Z"
+    },
+    "XinyuanXie-hub/BooleanThreshold": {
+      "full_name": "XinyuanXie-hub/BooleanThreshold",
+      "head_sha": "c9a7b6da42ab9ed711530831add1cac2e5467627",
+      "bundle": "bundles/XinyuanXie-hub__BooleanThreshold.tar.gz",
+      "bundle_bytes": 387723,
+      "lean_files": 174,
+      "sha256": "66d80e77fd2d014559d42f963a325be10a42aa2470f08905bff1bfe6a874a9c6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:32Z"
+    },
+    "lukasniebel/lions_C12_lean": {
+      "full_name": "lukasniebel/lions_C12_lean",
+      "head_sha": "78a8823cf8fd58b7e5b8b9e0eb2dbc5e8f3014c4",
+      "bundle": "bundles/lukasniebel__lions_C12_lean.tar.gz",
+      "bundle_bytes": 286005,
+      "lean_files": 75,
+      "sha256": "367f06de2a62fbc3680b9c13363fda5fb190790d1a2cd9139df694eb4c2ba117",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:32Z"
+    },
+    "mathdiscoveries/minimal-prolific-permutations": {
+      "full_name": "mathdiscoveries/minimal-prolific-permutations",
+      "head_sha": "41301e7f14348fa23d106cad969cc80cde19a325",
+      "bundle": "bundles/mathdiscoveries__minimal-prolific-permutations.tar.gz",
+      "bundle_bytes": 225164,
+      "lean_files": 19,
+      "sha256": "b85255e37d0580fb0f453da954a103d4a2b12390cf05d9251ee3c8991bd7960c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:32Z"
+    },
+    "igor-kortchemski/monotonicity-speed-biased-random-walk-palomar": {
+      "full_name": "igor-kortchemski/monotonicity-speed-biased-random-walk-palomar",
+      "head_sha": "71148d0db9d1fe1df6a1f43b04387255dfa5cea6",
+      "bundle": "bundles/igor-kortchemski__monotonicity-speed-biased-random-walk-palomar.tar.gz",
+      "bundle_bytes": 490715,
+      "lean_files": 175,
+      "sha256": "22d501599239187270e334d45e15c3e3460cc0794e75b9753c3c8ca872265b85",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:32Z"
     }
   }
 }
