@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T00:45:27Z",
+  "updated_at_utc": "2026-12-26T00:45:29Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -23985,13 +23985,13 @@
     },
     "jjtripodo-lgtm/heterogeneous-platypus-capacity": {
       "full_name": "jjtripodo-lgtm/heterogeneous-platypus-capacity",
-      "head_sha": "5043147beea571e7839947584fd59ca8641de175",
+      "head_sha": "b3addbcd524110bc444db55996b36768d56d7fc4",
       "bundle": "bundles/jjtripodo-lgtm__heterogeneous-platypus-capacity.tar.gz",
-      "bundle_bytes": 235447,
+      "bundle_bytes": 235442,
       "lean_files": 168,
-      "sha256": "0a79425e5169325c094553cdd951a4f1a5e9c67630e43a4eac476df659344189",
+      "sha256": "1536d8165ccb347d2191ab076201f6d0a18c33e209f5ef32fe5623c0fc061398",
       "status": "updated",
-      "updated_at_utc": "2026-12-20T06:38:19Z"
+      "updated_at_utc": "2026-12-26T00:44:34Z"
     },
     "math-optimization-problems/c22b-tight-alternating-knot-constant": {
       "full_name": "math-optimization-problems/c22b-tight-alternating-knot-constant",
@@ -44062,6 +44062,146 @@
       "sha256": "c2f38b7aaae43e28018000859587d9e8c2964368c95a382bcbda71699c0ca72b",
       "status": "updated",
       "updated_at_utc": "2026-12-26T00:44:33Z"
+    },
+    "gdahia/DenseSetsWithoutLargeSumsets": {
+      "full_name": "gdahia/DenseSetsWithoutLargeSumsets",
+      "head_sha": "0ebefbacb0dea370c4a73ead2a0b7145942b13ff",
+      "bundle": "bundles/gdahia__DenseSetsWithoutLargeSumsets.tar.gz",
+      "bundle_bytes": 94224,
+      "lean_files": 37,
+      "sha256": "141a233daaeef9fe4b50c820ca8c646c12a79a89c3de326c704f16f9a90b1915",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:34Z"
+    },
+    "peterburton1728/hyperlinear-not-sofic": {
+      "full_name": "peterburton1728/hyperlinear-not-sofic",
+      "head_sha": "b722f3e01d2d75e4d2d81be250b41d72929f83e4",
+      "bundle": "bundles/peterburton1728__hyperlinear-not-sofic.tar.gz",
+      "bundle_bytes": 613571,
+      "lean_files": 172,
+      "sha256": "bb66583ad79a71e1ba83958c1e8c371612ffce05baa300c1798285e73f670c73",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:34Z"
+    },
+    "LucasAlves8Sp/Double-midset-conjecture-for-metric-continua": {
+      "full_name": "LucasAlves8Sp/Double-midset-conjecture-for-metric-continua",
+      "head_sha": "b675cf4ad3986e7ae48e7bebefa9d78e93b98d39",
+      "bundle": "bundles/LucasAlves8Sp__Double-midset-conjecture-for-metric-continua.tar.gz",
+      "bundle_bytes": 173059,
+      "lean_files": 35,
+      "sha256": "cbe67692d92ddeddb923413432120653b23f449d37e38ac55853cb8881447c16",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:34Z"
+    },
+    "xiewenhan228-create/terai-conjecture-lean4": {
+      "full_name": "xiewenhan228-create/terai-conjecture-lean4",
+      "head_sha": "778ed0ac6eee49b8754a7c2e6c33ff30717b506d",
+      "bundle": "bundles/xiewenhan228-create__terai-conjecture-lean4.tar.gz",
+      "bundle_bytes": 74147,
+      "lean_files": 10,
+      "sha256": "4af185c6207e11f5d14012156417dfd880d3fda9940ba71519d7c3ac46f29ca6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:34Z"
+    },
+    "LingyeNBird/two-qubit-maximal-magic": {
+      "full_name": "LingyeNBird/two-qubit-maximal-magic",
+      "head_sha": "ad2bb496ef21379b6f3819b4e7b74345c653e8b8",
+      "bundle": "bundles/LingyeNBird__two-qubit-maximal-magic.tar.gz",
+      "bundle_bytes": 146696,
+      "lean_files": 12,
+      "sha256": "cb4e69f1e27c1f3e277bbe562f732edbaca2fb7e19ba6a52b391b921074974d8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:34Z"
+    },
+    "QuanyuTang/three-im-one-cm-formalization": {
+      "full_name": "QuanyuTang/three-im-one-cm-formalization",
+      "head_sha": "be1db0490fb346c70ddccb835b16636c18395476",
+      "bundle": "bundles/QuanyuTang__three-im-one-cm-formalization.tar.gz",
+      "bundle_bytes": 750998,
+      "lean_files": 411,
+      "sha256": "e5a7d63136ae05797e79108697b7c81f9e49adc7e9981458440699edc667756f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:34Z"
+    },
+    "xliu2022/density-hajnal-szemeredi-lean": {
+      "full_name": "xliu2022/density-hajnal-szemeredi-lean",
+      "head_sha": "a823810a2c93fcc6c125ad9e31bd9b522076a572",
+      "bundle": "bundles/xliu2022__density-hajnal-szemeredi-lean.tar.gz",
+      "bundle_bytes": 682165,
+      "lean_files": 298,
+      "sha256": "13799aec24e29118ce4ba86fe936737b5dde84b4924988cf0b853688b933153a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:34Z"
+    },
+    "xliu2022/sharp-tail-matching-lean": {
+      "full_name": "xliu2022/sharp-tail-matching-lean",
+      "head_sha": "c9903fa4df457a1075ef2fc8f6b98afeb4734308",
+      "bundle": "bundles/xliu2022__sharp-tail-matching-lean.tar.gz",
+      "bundle_bytes": 286232,
+      "lean_files": 155,
+      "sha256": "0fdad620b85157dd6b9b6156a1e439578fc755a059ef4fa6ee6e2a09eb52ccf0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:34Z"
+    },
+    "david44hello/paper_free-fermion-entanglement-two-balls": {
+      "full_name": "david44hello/paper_free-fermion-entanglement-two-balls",
+      "head_sha": "4968c089e652b91fa5c1b335d55f49b07a23bff1",
+      "bundle": "bundles/david44hello__paper_free-fermion-entanglement-two-balls.tar.gz",
+      "bundle_bytes": 143943,
+      "lean_files": 26,
+      "sha256": "6dacb2804f39c60ef724b068361839b0045d0bb5e6f5dbbd0a467258637deec9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:34Z"
+    },
+    "LucDuponcheelAtGitHub/coendoyoneda-and-purity": {
+      "full_name": "LucDuponcheelAtGitHub/coendoyoneda-and-purity",
+      "head_sha": "f1dc299de367d64c59ab05f4af608580c55ab415",
+      "bundle": "bundles/LucDuponcheelAtGitHub__coendoyoneda-and-purity.tar.gz",
+      "bundle_bytes": 16089,
+      "lean_files": 4,
+      "sha256": "d0a2d3b93ad7721a17a8c5102147ec631a7a45693306bae37bc9965e9cfcdcfc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:34Z"
+    },
+    "ryzfsu/abc-log-bound-two-ninths": {
+      "full_name": "ryzfsu/abc-log-bound-two-ninths",
+      "head_sha": "d8986fe178d427ed4efe01ff7887ffb5fd2793a6",
+      "bundle": "bundles/ryzfsu__abc-log-bound-two-ninths.tar.gz",
+      "bundle_bytes": 391774,
+      "lean_files": 365,
+      "sha256": "7f45ff832f2d02565e2ed1d451b2bce717610ce2be5a118a601738941bec2a1a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:34Z"
+    },
+    "djalilchafai/cutoff-fastdiff": {
+      "full_name": "djalilchafai/cutoff-fastdiff",
+      "head_sha": "f5eabb300e29a0861553598b55c73a9bdb14cbe1",
+      "bundle": "bundles/djalilchafai__cutoff-fastdiff.tar.gz",
+      "bundle_bytes": 119123,
+      "lean_files": 20,
+      "sha256": "166159e33a38d2618e1409536033fb25d0ac8aa42a6f9d69144bb722ae06c2a7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:34Z"
+    },
+    "xliu2022/single-turan-closure-lean": {
+      "full_name": "xliu2022/single-turan-closure-lean",
+      "head_sha": "eca36b3fbd51b53e1eb0dba13ed2515748b63593",
+      "bundle": "bundles/xliu2022__single-turan-closure-lean.tar.gz",
+      "bundle_bytes": 274501,
+      "lean_files": 189,
+      "sha256": "4b491a790803f92e2e2c061c0258b35778ab0dfe76d1d03ea611d3530d268d08",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:34Z"
+    },
+    "xliu2022/transcendental-turan-lean": {
+      "full_name": "xliu2022/transcendental-turan-lean",
+      "head_sha": "4edf80b2ff9b308644a52d97dee3194326d21180",
+      "bundle": "bundles/xliu2022__transcendental-turan-lean.tar.gz",
+      "bundle_bytes": 449810,
+      "lean_files": 322,
+      "sha256": "7ce130b6f3461255746f5b36cba1d007fb9d623899561e3a7073108e5bd79f3f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:34Z"
     }
   }
 }
