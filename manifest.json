@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T12:34:43Z",
+  "updated_at_utc": "2026-12-26T12:34:53Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -45522,6 +45522,156 @@
       "sha256": "a020c43632d8159806c1b203380aa009833c291b53effd8c1a5a83b9f77a807b",
       "status": "updated",
       "updated_at_utc": "2026-12-26T12:34:17Z"
+    },
+    "jtraverso/erdos-posa-cycles": {
+      "full_name": "jtraverso/erdos-posa-cycles",
+      "head_sha": "67bfea6b3893ffdf57e76cd83c9c3538647bdec8",
+      "bundle": "bundles/jtraverso__erdos-posa-cycles.tar.gz",
+      "bundle_bytes": 29293,
+      "lean_files": 10,
+      "sha256": "6576cae46966c9a79fd70e3e4c60e44f73ba742f30e10df86df6f38f85db06dd",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:18Z"
+    },
+    "jtraverso/euler-petersen": {
+      "full_name": "jtraverso/euler-petersen",
+      "head_sha": "02c3f1a5327c5f066938860bb07e9fce226b36ca",
+      "bundle": "bundles/jtraverso__euler-petersen.tar.gz",
+      "bundle_bytes": 23154,
+      "lean_files": 8,
+      "sha256": "6f0cee2754ccd8a2ecc247de594a66e614ae3086beca0d67a8127b63d9d9bb00",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:18Z"
+    },
+    "jtraverso/graph-removal-lemma": {
+      "full_name": "jtraverso/graph-removal-lemma",
+      "head_sha": "589cf03ef1e4c80ea8cdd6be77778232c62dd37c",
+      "bundle": "bundles/jtraverso__graph-removal-lemma.tar.gz",
+      "bundle_bytes": 30180,
+      "lean_files": 8,
+      "sha256": "155ee494a78b729a744867ca57fed4f55f38334f09b2f44dca91027b561c12be",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:18Z"
+    },
+    "jtraverso/moser-tardos": {
+      "full_name": "jtraverso/moser-tardos",
+      "head_sha": "5a3024a6d3eb442ac6925f9b3660b93c36cfb8b4",
+      "bundle": "bundles/jtraverso__moser-tardos.tar.gz",
+      "bundle_bytes": 30824,
+      "lean_files": 10,
+      "sha256": "01af2561064c2f0eb42f3d963fab2f43b35d2f6cd9a80027de2e9f3ea90331ee",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:18Z"
+    },
+    "zblore/knill-laflamme-lean": {
+      "full_name": "zblore/knill-laflamme-lean",
+      "head_sha": "f680e2d5f616bb423fb814f1471b07387729fffd",
+      "bundle": "bundles/zblore__knill-laflamme-lean.tar.gz",
+      "bundle_bytes": 25849,
+      "lean_files": 8,
+      "sha256": "b2d8a0c9c56201c2e1cc568d55943eb1d03c300d5281d78d3e9ae2d15b7fa5ca",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:18Z"
+    },
+    "jtraverso/stanley": {
+      "full_name": "jtraverso/stanley",
+      "head_sha": "48d36cbaa54d14443f99b57776ce65f1f31c8331",
+      "bundle": "bundles/jtraverso__stanley.tar.gz",
+      "bundle_bytes": 22868,
+      "lean_files": 14,
+      "sha256": "fe0b1134fdd6e640fe97f387c4ded2f2e4b78465cc667fb29ecc56727b5a6ff4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:18Z"
+    },
+    "jtraverso/latinon-ghhs-bridge-lean": {
+      "full_name": "jtraverso/latinon-ghhs-bridge-lean",
+      "head_sha": "7ebcc4b46c78fc900e8d6a9f0881dbb918940fdb",
+      "bundle": "bundles/jtraverso__latinon-ghhs-bridge-lean.tar.gz",
+      "bundle_bytes": 26118,
+      "lean_files": 10,
+      "sha256": "3130ad0870fabc9abb0d59b6bb16b9b7bab7ffff57b6435b8c3a529f19676740",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:18Z"
+    },
+    "jtraverso/chvatal-posa-hamiltonian": {
+      "full_name": "jtraverso/chvatal-posa-hamiltonian",
+      "head_sha": "6be0ebda7b457b85ad400f6d7f92ad156d6e7712",
+      "bundle": "bundles/jtraverso__chvatal-posa-hamiltonian.tar.gz",
+      "bundle_bytes": 32312,
+      "lean_files": 10,
+      "sha256": "e431d16c1c4d93c5a385eb76df4cbd6c9829a9e8af148b41a7aa7cefe9cfaee2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:18Z"
+    },
+    "arhancanli/quantavane-gw-residue-power": {
+      "full_name": "arhancanli/quantavane-gw-residue-power",
+      "head_sha": "de8cf3ec081493c46fd8ac068014e739e63ea4fd",
+      "bundle": "bundles/arhancanli__quantavane-gw-residue-power.tar.gz",
+      "bundle_bytes": 25712,
+      "lean_files": 6,
+      "sha256": "89ddb69f111937e1688b6fbabea07f241d85a3ff654e2ce20bcfa3a3463459d3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:18Z"
+    },
+    "Eyali1001/scc-group-barrier": {
+      "full_name": "Eyali1001/scc-group-barrier",
+      "head_sha": "6e572ed4367b37cfd89830f2fa99f4705d300c93",
+      "bundle": "bundles/Eyali1001__scc-group-barrier.tar.gz",
+      "bundle_bytes": 28801,
+      "lean_files": 9,
+      "sha256": "0707a6048bd407237afdf66e1f8a9a1a188886db13843b64093530e982dd4d28",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:18Z"
+    },
+    "jtraverso/lebesgue-light-stars": {
+      "full_name": "jtraverso/lebesgue-light-stars",
+      "head_sha": "76c43b645dc6dbf14dbf6d5151fac448a1c34835",
+      "bundle": "bundles/jtraverso__lebesgue-light-stars.tar.gz",
+      "bundle_bytes": 28960,
+      "lean_files": 9,
+      "sha256": "0f3659f05b504e0a51b98bb870478c1cc503915292afbeab37bfc24e2272da69",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:19Z"
+    },
+    "jtraverso/restricted-intersections": {
+      "full_name": "jtraverso/restricted-intersections",
+      "head_sha": "ebb90800eda4ec83cc18c6da2135b8718757f6e2",
+      "bundle": "bundles/jtraverso__restricted-intersections.tar.gz",
+      "bundle_bytes": 13329,
+      "lean_files": 8,
+      "sha256": "79ecc2b3a0c4010cada5464bd8008bda223c4b0b48473e1d22cfb99089b672eb",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:19Z"
+    },
+    "jtraverso/dirac-common-cycle": {
+      "full_name": "jtraverso/dirac-common-cycle",
+      "head_sha": "3c9e9966662cb99c0e4f11d771011bc904dc627f",
+      "bundle": "bundles/jtraverso__dirac-common-cycle.tar.gz",
+      "bundle_bytes": 34550,
+      "lean_files": 10,
+      "sha256": "b5637b93f0feaf2ebae4f2a478f62ea2de784863662feaa8fe386227617de49c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:19Z"
+    },
+    "jtraverso/berge-matching": {
+      "full_name": "jtraverso/berge-matching",
+      "head_sha": "f01d042c071c778fb3f432312356136a92369076",
+      "bundle": "bundles/jtraverso__berge-matching.tar.gz",
+      "bundle_bytes": 31843,
+      "lean_files": 8,
+      "sha256": "7b31902e19a2215a6df022b261678ab4f96fe838167371d34e2c1f825988ac66",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:19Z"
+    },
+    "jtraverso/konig-edge-colouring": {
+      "full_name": "jtraverso/konig-edge-colouring",
+      "head_sha": "7c60f7efb69c1747aaf39e5dfa7a89d907cd84ef",
+      "bundle": "bundles/jtraverso__konig-edge-colouring.tar.gz",
+      "bundle_bytes": 30348,
+      "lean_files": 11,
+      "sha256": "855747f1e27d2a2d5ce105fdadfff203632774ec02d42cb8dac8df9f65e715bb",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:19Z"
     }
   }
 }
