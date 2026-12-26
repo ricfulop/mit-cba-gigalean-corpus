@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T00:45:29Z",
+  "updated_at_utc": "2026-12-26T00:45:33Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -4647,13 +4647,13 @@
     },
     "stefanpenner/git-mq": {
       "full_name": "stefanpenner/git-mq",
-      "head_sha": "14a6ae2bc498c64795259d0dc48419678fdba6bb",
+      "head_sha": "c2029e811da89d1615f7de2ebc7670b2de6e53cd",
       "bundle": "bundles/stefanpenner__git-mq.tar.gz",
-      "bundle_bytes": 7141,
+      "bundle_bytes": 7143,
       "lean_files": 1,
-      "sha256": "30d1a4189185be1bd95abd8850ee99b70e03779fed70fc07133d4310901302ce",
+      "sha256": "8ac0c8aba1d689bf27e026dc68c6918191adcb10bc645e8c6d9e556a16a5c6b9",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T06:41:49Z"
+      "updated_at_utc": "2026-12-26T00:44:35Z"
     },
     "SamuelSchlesinger/shannon-1948-formalization": {
       "full_name": "SamuelSchlesinger/shannon-1948-formalization",
@@ -13085,13 +13085,13 @@
     },
     "mathdiscoveries/carmichael-totient": {
       "full_name": "mathdiscoveries/carmichael-totient",
-      "head_sha": "d54922c751c2a46802347b69f6ba183bb6f4153a",
+      "head_sha": "cd6ba9f579aca055754c3d830949f72ae4650ef8",
       "bundle": "bundles/mathdiscoveries__carmichael-totient.tar.gz",
-      "bundle_bytes": 376679,
+      "bundle_bytes": 376641,
       "lean_files": 83,
-      "sha256": "d31216ebe212139d52c7c51a46464395e7d4bb1f98b338b84a15a6263849062b",
+      "sha256": "fe077511615b3f08d5ee3d902784bf73ccd17a987f0dc1462c2e8bee68016837",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:26Z"
+      "updated_at_utc": "2026-12-26T00:44:35Z"
     },
     "kbtit25/fuglede-zp2q2r-lean": {
       "full_name": "kbtit25/fuglede-zp2q2r-lean",
@@ -20825,13 +20825,13 @@
     },
     "macgregor-sudo/projective-face-lattices": {
       "full_name": "macgregor-sudo/projective-face-lattices",
-      "head_sha": "e42500d9c1f969e8d0b2b45da30dc99b06188826",
+      "head_sha": "f1840d81872f8f2265936174e303edc58c5a2b1c",
       "bundle": "bundles/macgregor-sudo__projective-face-lattices.tar.gz",
-      "bundle_bytes": 1024191,
+      "bundle_bytes": 1024209,
       "lean_files": 505,
-      "sha256": "bb5519820b8e7289740fabbc0b69247a05c5bfdf391c0280142d13578118b5c2",
+      "sha256": "646d3edf5bd7120ec74f5b4eabbef30ddf8f6efc8a759fad8f52e847ad992f96",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:32Z"
+      "updated_at_utc": "2026-12-26T00:44:35Z"
     },
     "linh-math-proofs/kawarabayashi-kreutzer-2007-12257-q15d342fb": {
       "full_name": "linh-math-proofs/kawarabayashi-kreutzer-2007-12257-q15d342fb",
@@ -41405,13 +41405,13 @@
     },
     "atsukisato/algorithm-proofs": {
       "full_name": "atsukisato/algorithm-proofs",
-      "head_sha": "64d025f126b641cbcc6c0f2af0316c251feecaf1",
+      "head_sha": "c434f209bde916ddbbd147cd5c4433bf26e3c9fe",
       "bundle": "bundles/atsukisato__algorithm-proofs.tar.gz",
-      "bundle_bytes": 336049,
+      "bundle_bytes": 336094,
       "lean_files": 156,
-      "sha256": "0664c3b921b622323b6005d5bc6749451e9dee686f54c2b2eab7f3b21baa7e33",
+      "sha256": "ab7cc0d5ebefcae123a4dafd6a813e5c4044bc38a19cdadc30721bf5a28159ba",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:35:21Z"
+      "updated_at_utc": "2026-12-26T00:44:36Z"
     },
     "abdulrahimiqbal/herzog-schonheim-sun-defect": {
       "full_name": "abdulrahimiqbal/herzog-schonheim-sun-defect",
@@ -44202,6 +44202,116 @@
       "sha256": "7ce130b6f3461255746f5b36cba1d007fb9d623899561e3a7073108e5bd79f3f",
       "status": "updated",
       "updated_at_utc": "2026-12-26T00:44:34Z"
+    },
+    "ryzfsu/abc-log-bound-subexponential": {
+      "full_name": "ryzfsu/abc-log-bound-subexponential",
+      "head_sha": "c352801e3e2f6ed37aed745cdb88d1aef50564d0",
+      "bundle": "bundles/ryzfsu__abc-log-bound-subexponential.tar.gz",
+      "bundle_bytes": 559723,
+      "lean_files": 474,
+      "sha256": "fc04f3a304072ee6bf2e59cfd3c7d254f7a819414bcfe92ec0b9d908a393604a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:34Z"
+    },
+    "DICTOR-Master/kulaichev-yantra-lean": {
+      "full_name": "DICTOR-Master/kulaichev-yantra-lean",
+      "head_sha": "802bc7818ac0e75ff9bcaabc806ca07604e78d08",
+      "bundle": "bundles/DICTOR-Master__kulaichev-yantra-lean.tar.gz",
+      "bundle_bytes": 797668,
+      "lean_files": 1446,
+      "sha256": "e1748d59bcdbe11c342479f909d5b6756c0bb2734da220bcd0eda45217e6be12",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:35Z"
+    },
+    "bjoernkjoshanssen/klr": {
+      "full_name": "bjoernkjoshanssen/klr",
+      "head_sha": "24cb44d7239f908a614b148692ad4a7d433e0694",
+      "bundle": "bundles/bjoernkjoshanssen__klr.tar.gz",
+      "bundle_bytes": 516111,
+      "lean_files": 276,
+      "sha256": "39917256ae76a08f00e9217e2c3f59aecb393681d3351f416bc3440a3f197cc8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:35Z"
+    },
+    "lukasliehr/Schauder-Basis-Orbits": {
+      "full_name": "lukasliehr/Schauder-Basis-Orbits",
+      "head_sha": "170be264fbaaeadf9fe046a84e8092d21cd6314d",
+      "bundle": "bundles/lukasliehr__Schauder-Basis-Orbits.tar.gz",
+      "bundle_bytes": 524764,
+      "lean_files": 216,
+      "sha256": "96b7a005d68a96c48b617c93bdff092b273cf5dd159e9c74c6c2942881dbf489",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:35Z"
+    },
+    "jfairfaxball-348/Inverse-Greedy": {
+      "full_name": "jfairfaxball-348/Inverse-Greedy",
+      "head_sha": "3f2953680a144ca3e470cb9416fadbe4f468b239",
+      "bundle": "bundles/jfairfaxball-348__Inverse-Greedy.tar.gz",
+      "bundle_bytes": 161102,
+      "lean_files": 97,
+      "sha256": "ecbc80036e29e5d42e382e636422dc682a72af57dbab066926de2439342c5862",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:35Z"
+    },
+    "lukasliehr/Structured-Coordinate-Systems": {
+      "full_name": "lukasliehr/Structured-Coordinate-Systems",
+      "head_sha": "f16eea92f0c77734bfab11ca8f9f7df7a411e185",
+      "bundle": "bundles/lukasliehr__Structured-Coordinate-Systems.tar.gz",
+      "bundle_bytes": 616759,
+      "lean_files": 432,
+      "sha256": "86d3bfa8fa96da937285edb80f6fb5fc46d48b66e2feb5b55098120425761c38",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:35Z"
+    },
+    "JYin80/Lean-LHYUpper_arXiv-0903.5347": {
+      "full_name": "JYin80/Lean-LHYUpper_arXiv-0903.5347",
+      "head_sha": "8ebcec657b7bfa157668a33e6265fa4ac5f8b199",
+      "bundle": "bundles/JYin80__Lean-LHYUpper_arXiv-0903.5347.tar.gz",
+      "bundle_bytes": 661916,
+      "lean_files": 101,
+      "sha256": "8dbb04705b44acc9633b549b00fe2ddf8119a1c9fa283e04e0c8ac5ec053e1e5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:35Z"
+    },
+    "david44hello/paper_stiffness_limit_of_matter": {
+      "full_name": "david44hello/paper_stiffness_limit_of_matter",
+      "head_sha": "698c98219fbce252b24fdf84b128c3a7178070a8",
+      "bundle": "bundles/david44hello__paper_stiffness_limit_of_matter.tar.gz",
+      "bundle_bytes": 216923,
+      "lean_files": 48,
+      "sha256": "30b8b6d9058c2de3d195170c32838d3399987e39c54ad57fd973bf7519860e16",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:35Z"
+    },
+    "jjtripodo-lgtm/symconf93-lean": {
+      "full_name": "jjtripodo-lgtm/symconf93-lean",
+      "head_sha": "7a67043171a145e39545f583fe9956c546ee6d37",
+      "bundle": "bundles/jjtripodo-lgtm__symconf93-lean.tar.gz",
+      "bundle_bytes": 246312,
+      "lean_files": 251,
+      "sha256": "0ca8fba1772086274943a7714db096118cb072955df6fb06d2a2b9b6b4c86279",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:35Z"
+    },
+    "david44hello/paper_heat_transfer_limit": {
+      "full_name": "david44hello/paper_heat_transfer_limit",
+      "head_sha": "42726c0120846694a524d6e774b736cee6ff6a09",
+      "bundle": "bundles/david44hello__paper_heat_transfer_limit.tar.gz",
+      "bundle_bytes": 251487,
+      "lean_files": 44,
+      "sha256": "8d5100d36a0ce928d65d324632eedd036669c9b3e4765b6b49ab9e6161783f4c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:35Z"
+    },
+    "catskillsresearch/yaacov-pedersen-2010": {
+      "full_name": "catskillsresearch/yaacov-pedersen-2010",
+      "head_sha": "122eb0829ae49f9fa07588680b06ee643034ef70",
+      "bundle": "bundles/catskillsresearch__yaacov-pedersen-2010.tar.gz",
+      "bundle_bytes": 175182,
+      "lean_files": 131,
+      "sha256": "af62def4f4478773bdd47ef7de41e14fa0106d136ae5be71578e3026be987ddc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:36Z"
     }
   }
 }
