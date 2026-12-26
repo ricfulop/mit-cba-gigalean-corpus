@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T00:44:40Z",
+  "updated_at_utc": "2026-12-26T00:44:47Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -25465,13 +25465,13 @@
     },
     "patators-commits/erdos-64-structural": {
       "full_name": "patators-commits/erdos-64-structural",
-      "head_sha": "208721902dd1623f06567d55d9cecab25bc298dd",
+      "head_sha": "5443455d87cd42661b4bdc5cafab33bfc4748441",
       "bundle": "bundles/patators-commits__erdos-64-structural.tar.gz",
-      "bundle_bytes": 45921,
+      "bundle_bytes": 45916,
       "lean_files": 8,
-      "sha256": "808441534e9c58ba10f2849d8c2120fdc972c243e7d8a041dbedc5efc6ffa5b2",
+      "sha256": "4a1a430f31095306dc6cc11fe0a73bde9d0eff61f96ef5349ca8261a5454abc8",
       "status": "updated",
-      "updated_at_utc": "2026-12-21T18:34:15Z"
+      "updated_at_utc": "2026-12-26T00:44:24Z"
     },
     "patators-commits/erdos-64-extremal-records": {
       "full_name": "patators-commits/erdos-64-extremal-records",
@@ -42452,6 +42452,146 @@
       "sha256": "92415ff7d9aac8d4f268b889a899c336951e103606388bb39763ab3e39990358",
       "status": "updated",
       "updated_at_utc": "2026-12-26T00:44:24Z"
+    },
+    "8xp4jtb47i5h/wowii372-lean": {
+      "full_name": "8xp4jtb47i5h/wowii372-lean",
+      "head_sha": "0c7ee2a9229fb48d78bbd4535043a25ca743d782",
+      "bundle": "bundles/8xp4jtb47i5h__wowii372-lean.tar.gz",
+      "bundle_bytes": 19826,
+      "lean_files": 5,
+      "sha256": "33c84b6bce2926e01b55ebdda1534e917f34c2f69f8a98e120eb217fe0216092",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:24Z"
+    },
+    "yooeonwoo/pierce-birkhoff-dim2-lean": {
+      "full_name": "yooeonwoo/pierce-birkhoff-dim2-lean",
+      "head_sha": "a5260217654ba323030b585457cd5a2bd0e22ce8",
+      "bundle": "bundles/yooeonwoo__pierce-birkhoff-dim2-lean.tar.gz",
+      "bundle_bytes": 36248,
+      "lean_files": 5,
+      "sha256": "325f0b0e3ef6bee6fcf351a38a8db4906ddd8de5c94e8fcc400e22af5a132eb7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:24Z"
+    },
+    "ehudt/wowii-conjecture-208": {
+      "full_name": "ehudt/wowii-conjecture-208",
+      "head_sha": "d269e9db16b50ca24c86591fa92fd9b36b049c53",
+      "bundle": "bundles/ehudt__wowii-conjecture-208.tar.gz",
+      "bundle_bytes": 38831,
+      "lean_files": 5,
+      "sha256": "f7c12b65b18b37fc327a0c3e6d54af89829e0c6cdc2e355b59d1acd926d0cb8c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:24Z"
+    },
+    "DhruRules/a249609-pascal-patterns": {
+      "full_name": "DhruRules/a249609-pascal-patterns",
+      "head_sha": "c82d16508d14345376e4f7107406276806c045ed",
+      "bundle": "bundles/DhruRules__a249609-pascal-patterns.tar.gz",
+      "bundle_bytes": 35832,
+      "lean_files": 22,
+      "sha256": "8640a1d2e5d573f847eeebcb23d2497cf210c1c010656610fca67167e88f90db",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:24Z"
+    },
+    "liamkinnally/math": {
+      "full_name": "liamkinnally/math",
+      "head_sha": "8de38f480116dff7d155faca4e5875c6f1a2e435",
+      "bundle": "bundles/liamkinnally__math.tar.gz",
+      "bundle_bytes": 15044,
+      "lean_files": 8,
+      "sha256": "7b9ea8253177e053d2ba66f6450a4c1f487957b54ad690a59444b20063271df9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:24Z"
+    },
+    "Varshavia/erdos947-1190-mirsky-newman": {
+      "full_name": "Varshavia/erdos947-1190-mirsky-newman",
+      "head_sha": "6bd83c2069c20b41c6fde5a3c51f7f7ce41dba20",
+      "bundle": "bundles/Varshavia__erdos947-1190-mirsky-newman.tar.gz",
+      "bundle_bytes": 19337,
+      "lean_files": 7,
+      "sha256": "7d84c2035b4d1346ce1e053669ed23c9161c679f55a3ee4d3a19593befdd5c0d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:24Z"
+    },
+    "jtraverso/keevash-designs-ii-thinning": {
+      "full_name": "jtraverso/keevash-designs-ii-thinning",
+      "head_sha": "0e5be71f8ffb34ad3edd4fc170cb5d7441738bd7",
+      "bundle": "bundles/jtraverso__keevash-designs-ii-thinning.tar.gz",
+      "bundle_bytes": 40838,
+      "lean_files": 26,
+      "sha256": "b1281217062de6191c3b689541abca7422efac2c5d256291124d904017b89e83",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:24Z"
+    },
+    "HeRunming/erdos-kac-lean": {
+      "full_name": "HeRunming/erdos-kac-lean",
+      "head_sha": "60a2004452b6610ea69302b31bf66bd8365ff60e",
+      "bundle": "bundles/HeRunming__erdos-kac-lean.tar.gz",
+      "bundle_bytes": 31930,
+      "lean_files": 4,
+      "sha256": "c76b332f1e72f5b3b7cba9fac84001e619293cc619632bfd07fee43b12bf7f54",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:24Z"
+    },
+    "carlok/six-exponentials-lean": {
+      "full_name": "carlok/six-exponentials-lean",
+      "head_sha": "fee4188f7c6c22150a1ba01deab18f038b14c317",
+      "bundle": "bundles/carlok__six-exponentials-lean.tar.gz",
+      "bundle_bytes": 29620,
+      "lean_files": 14,
+      "sha256": "ac686cc38e342e278bd7529f1eaa3036520a1adff3318fd484213fe0197e4561",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:24Z"
+    },
+    "Sann2810/wowii61-lean": {
+      "full_name": "Sann2810/wowii61-lean",
+      "head_sha": "594ca9419e2b4293c2ce54ca7093e12550666527",
+      "bundle": "bundles/Sann2810__wowii61-lean.tar.gz",
+      "bundle_bytes": 26632,
+      "lean_files": 5,
+      "sha256": "b204f76555b7f69c8ddffa7b3e29ad38b7a41e1b5f6e8eda709c6c78037a859d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:24Z"
+    },
+    "yooeonwoo/green-open-problem-16-lean": {
+      "full_name": "yooeonwoo/green-open-problem-16-lean",
+      "head_sha": "9a94043f219f7da7cd56f016ac0ccad04fc3d958",
+      "bundle": "bundles/yooeonwoo__green-open-problem-16-lean.tar.gz",
+      "bundle_bytes": 48892,
+      "lean_files": 5,
+      "sha256": "d86037ed775b43925f2ab1d7047c06d49a53e21eb77d620f03fe8f119afa1acf",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:25Z"
+    },
+    "jkfarland-bot/QuarticPairing": {
+      "full_name": "jkfarland-bot/QuarticPairing",
+      "head_sha": "c61b2c720baff3cffc49e945b6ac5113b0cfd08b",
+      "bundle": "bundles/jkfarland-bot__QuarticPairing.tar.gz",
+      "bundle_bytes": 18261,
+      "lean_files": 7,
+      "sha256": "e410e9640d2f9ab34b3d6001b00a8adeed09a2f3d698a885be2ebdb92c6eb4cf",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:25Z"
+    },
+    "yooeonwoo/inscribed-square-c2-lean": {
+      "full_name": "yooeonwoo/inscribed-square-c2-lean",
+      "head_sha": "f3639794ee7530a0ed18a2f91520eb759850aa0a",
+      "bundle": "bundles/yooeonwoo__inscribed-square-c2-lean.tar.gz",
+      "bundle_bytes": 53950,
+      "lean_files": 5,
+      "sha256": "f1a643f25d0a064b5b5e675cb81096a81e072c50c962a3787e6c26f3a63feba6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:25Z"
+    },
+    "yooeonwoo/zariski-cancellation-dim2-lean": {
+      "full_name": "yooeonwoo/zariski-cancellation-dim2-lean",
+      "head_sha": "413b37689a4292da01ad771be076190743d542e4",
+      "bundle": "bundles/yooeonwoo__zariski-cancellation-dim2-lean.tar.gz",
+      "bundle_bytes": 43633,
+      "lean_files": 5,
+      "sha256": "3d64b444056aeb8004710d4f72cd6e4c741f8e56ce11849697a419b4cbd36a26",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T00:44:25Z"
     }
   }
 }
