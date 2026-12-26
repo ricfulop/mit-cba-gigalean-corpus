@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T12:35:10Z",
+  "updated_at_utc": "2026-12-26T12:35:17Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -20645,13 +20645,13 @@
     },
     "mathdiscoveries/additive-carry-kleitman-popcount-three": {
       "full_name": "mathdiscoveries/additive-carry-kleitman-popcount-three",
-      "head_sha": "d933ac648662e284159246ec0011349a2ba9a32e",
+      "head_sha": "e966a2c0da2a898ae09ec2e25e4904ace1d9904b",
       "bundle": "bundles/mathdiscoveries__additive-carry-kleitman-popcount-three.tar.gz",
-      "bundle_bytes": 19631,
+      "bundle_bytes": 19629,
       "lean_files": 7,
-      "sha256": "af6168d50bce16dce247fbdaa967dc3150a80617e356865c40302f7051eb8dbe",
+      "sha256": "f7e0403dc1b6f1c8732c5d0f0fac2b9ce785be955fcbd6a74751ea2301152e07",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T12:33:48Z"
+      "updated_at_utc": "2026-12-26T12:34:23Z"
     },
     "PalomarRegistry/PalomarTemplate": {
       "full_name": "PalomarRegistry/PalomarTemplate",
@@ -45962,6 +45962,146 @@
       "sha256": "a0b38576a6ac3d82d05b5bffe2eaccd7c733ccb489718f7a9336a99652358230",
       "status": "updated",
       "updated_at_utc": "2026-12-26T12:34:22Z"
+    },
+    "zblore/fc-poisson-2": {
+      "full_name": "zblore/fc-poisson-2",
+      "head_sha": "aa723b8e6d5d5fcc8b87ea7116816c0f29ed6312",
+      "bundle": "bundles/zblore__fc-poisson-2.tar.gz",
+      "bundle_bytes": 20458,
+      "lean_files": 13,
+      "sha256": "eb403f56cd3a5807237189a389db6dbf8c0ef3771743954e31b7484c30f55d76",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:22Z"
+    },
+    "jtraverso/brooks": {
+      "full_name": "jtraverso/brooks",
+      "head_sha": "b99e6f500256586626396de9c2d6fd4d96119d60",
+      "bundle": "bundles/jtraverso__brooks.tar.gz",
+      "bundle_bytes": 44780,
+      "lean_files": 12,
+      "sha256": "94cdd360f49fc5f1bc8af6c9e3d08f8f8dd0a8ba8b2cb5d15bc6b130f956d975",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:22Z"
+    },
+    "shaikidris/kkp-connected-spectral-counterexamples": {
+      "full_name": "shaikidris/kkp-connected-spectral-counterexamples",
+      "head_sha": "79d22c592972472c9982d185d1a28328523a2d1b",
+      "bundle": "bundles/shaikidris__kkp-connected-spectral-counterexamples.tar.gz",
+      "bundle_bytes": 28998,
+      "lean_files": 13,
+      "sha256": "c54fd5478a831b8ec0a57a49ed53d01c481790685eabb9980804e9b6a698b429",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:23Z"
+    },
+    "jtraverso/hadwiger-mader": {
+      "full_name": "jtraverso/hadwiger-mader",
+      "head_sha": "a1ffd32233475c21ad474b2f80d57614911df9b0",
+      "bundle": "bundles/jtraverso__hadwiger-mader.tar.gz",
+      "bundle_bytes": 23504,
+      "lean_files": 5,
+      "sha256": "b911e352bf52fc92ac6c040350cfb2f0f76d644aec9082430a12a806d3732289",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:23Z"
+    },
+    "Arthur742Ramos/milgrom-shannon-monotonicity-lean": {
+      "full_name": "Arthur742Ramos/milgrom-shannon-monotonicity-lean",
+      "head_sha": "50a69ed78003a84ea849ed72dd24e0146829c4a6",
+      "bundle": "bundles/Arthur742Ramos__milgrom-shannon-monotonicity-lean.tar.gz",
+      "bundle_bytes": 12835,
+      "lean_files": 11,
+      "sha256": "866b7a0b770570ff8144bcd8baad74631deb421864370335991b1be4371074ee",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:23Z"
+    },
+    "stalex444/tsirelson-contractions": {
+      "full_name": "stalex444/tsirelson-contractions",
+      "head_sha": "ef7bd3b81c4cda7030329bc1057df7b00e9efb9b",
+      "bundle": "bundles/stalex444__tsirelson-contractions.tar.gz",
+      "bundle_bytes": 43707,
+      "lean_files": 11,
+      "sha256": "bd4180034dff5205455b36b0327dff686dc56b210f09adb4a515c3fea0e91b7c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:23Z"
+    },
+    "AItoBit/DARPA-s-23-Mathematical-Challenges": {
+      "full_name": "AItoBit/DARPA-s-23-Mathematical-Challenges",
+      "head_sha": "42b1d19b3d53ff5333725ef4410c1e0de84b22d2",
+      "bundle": "bundles/AItoBit__DARPA-s-23-Mathematical-Challenges.tar.gz",
+      "bundle_bytes": 17502,
+      "lean_files": 3,
+      "sha256": "40911e24cc2f1378114b4815f610ccd5cac8037c5e226db0f073b4b74644e165",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:23Z"
+    },
+    "Arthur742Ramos/myerson-optimal-auction-lean": {
+      "full_name": "Arthur742Ramos/myerson-optimal-auction-lean",
+      "head_sha": "f78aa142d4c34ed70262f44250fa66eb1f95ffb4",
+      "bundle": "bundles/Arthur742Ramos__myerson-optimal-auction-lean.tar.gz",
+      "bundle_bytes": 29085,
+      "lean_files": 11,
+      "sha256": "e040c085179f62d65ee46e661a77961fdf56e71353be9432c545efad6535d7d4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:23Z"
+    },
+    "Arthur742Ramos/rochet-cyclic-monotonicity-lean": {
+      "full_name": "Arthur742Ramos/rochet-cyclic-monotonicity-lean",
+      "head_sha": "88171ba4b232466c510d45863a91626a1c546a87",
+      "bundle": "bundles/Arthur742Ramos__rochet-cyclic-monotonicity-lean.tar.gz",
+      "bundle_bytes": 10826,
+      "lean_files": 7,
+      "sha256": "611bf12f10b93e209a5c8a65f3bf26d89920251ec003e53e9996b3bbe2a46209",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:24Z"
+    },
+    "stalex444/arithmetic-of-time-settling-sum": {
+      "full_name": "stalex444/arithmetic-of-time-settling-sum",
+      "head_sha": "a0f3d9903e91e4e99f80b70d1eeade39b82d7d3e",
+      "bundle": "bundles/stalex444__arithmetic-of-time-settling-sum.tar.gz",
+      "bundle_bytes": 23598,
+      "lean_files": 5,
+      "sha256": "0d2d226052dccc23724435411574ee59f8625084acdd3c0d4d5eb50bd8f7762c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:24Z"
+    },
+    "jtraverso/dross-fractional-triangle-decomposition": {
+      "full_name": "jtraverso/dross-fractional-triangle-decomposition",
+      "head_sha": "7720b7b591e606d5a56f1d935d8be650dcbf6c6f",
+      "bundle": "bundles/jtraverso__dross-fractional-triangle-decomposition.tar.gz",
+      "bundle_bytes": 50202,
+      "lean_files": 33,
+      "sha256": "8cede61bbbba13ebe7d7427887c740b3e4e4d8ebf69f451b33488c948bc89c8f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:24Z"
+    },
+    "mrdouglasny/OSreconstruction-comparator": {
+      "full_name": "mrdouglasny/OSreconstruction-comparator",
+      "head_sha": "93cdb40e728ba27b7b1b55efc30d57f7b43de9aa",
+      "bundle": "bundles/mrdouglasny__OSreconstruction-comparator.tar.gz",
+      "bundle_bytes": 21457,
+      "lean_files": 2,
+      "sha256": "602128e2d5f9197381f1da87b61b31c9f0eb6877add3c918a63c6fa5ee37c750",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:24Z"
+    },
+    "jtraverso/montgomery-fractional-clique-decompositions": {
+      "full_name": "jtraverso/montgomery-fractional-clique-decompositions",
+      "head_sha": "c638d93a5dd3fc3758c1c09c44672e2c3d6e3ba9",
+      "bundle": "bundles/jtraverso__montgomery-fractional-clique-decompositions.tar.gz",
+      "bundle_bytes": 63478,
+      "lean_files": 11,
+      "sha256": "fd3bbf83908eae2926dab95fd5e04366b4a6d1d765d71b4d72989030f0f3d7d4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:24Z"
+    },
+    "stalex444/bds-dixon-additive-relations": {
+      "full_name": "stalex444/bds-dixon-additive-relations",
+      "head_sha": "2d422c1b10e3823105ae6f3b68a439dee6f8d4a7",
+      "bundle": "bundles/stalex444__bds-dixon-additive-relations.tar.gz",
+      "bundle_bytes": 52333,
+      "lean_files": 9,
+      "sha256": "3eabc28a74ae782bbd7882bd86091925fdbc3eca2625f4175dd2ce39d0cda6a2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:24Z"
     }
   }
 }
