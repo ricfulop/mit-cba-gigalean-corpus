@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T12:36:55Z",
+  "updated_at_utc": "2026-12-26T12:37:00Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -33625,13 +33625,13 @@
     },
     "mk1over137-source/atemporal-math-proofs": {
       "full_name": "mk1over137-source/atemporal-math-proofs",
-      "head_sha": "29c4cc45adea439527268969e12da5e3c6aeea06",
+      "head_sha": "f06602c8d680eaf4b7f5bb174e3d79e2853063be",
       "bundle": "bundles/mk1over137-source__atemporal-math-proofs.tar.gz",
-      "bundle_bytes": 1698156,
-      "lean_files": 769,
-      "sha256": "9deb681ecc16fa9e4d5b581ecdcc380e7cf048040a733d0fe135c168c4e48aed",
+      "bundle_bytes": 1818420,
+      "lean_files": 812,
+      "sha256": "422f95b5d04da2a431b04be1f73bada0f51b906cd3adca28a265919fd77b5829",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:35:18Z"
+      "updated_at_utc": "2026-12-26T12:34:56Z"
     },
     "jameskurz-filecoin/math": {
       "full_name": "jameskurz-filecoin/math",
@@ -35345,13 +35345,13 @@
     },
     "rolottr/erdos-1183-sublattice-bounds": {
       "full_name": "rolottr/erdos-1183-sublattice-bounds",
-      "head_sha": "dda7bac83227eb0fb37438aade797c5c6e6d58e0",
+      "head_sha": "c4c8660e307d4d3daa5d0241494a41388e237435",
       "bundle": "bundles/rolottr__erdos-1183-sublattice-bounds.tar.gz",
-      "bundle_bytes": 58930,
-      "lean_files": 15,
-      "sha256": "f08d92ccf64d138dff5e425ab2cb34999aa36015742e30318feb5de2c5e23be0",
+      "bundle_bytes": 1215259,
+      "lean_files": 596,
+      "sha256": "895931873f5747dd05c3f9f3105e35c591e26cf5c08f5a5dd67230cfe84bc68a",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:10Z"
+      "updated_at_utc": "2026-12-26T12:34:56Z"
     },
     "haoruilee/jsp-000613-lean": {
       "full_name": "haoruilee/jsp-000613-lean",
@@ -37195,13 +37195,13 @@
     },
     "rkielgpt-creator/erdos-421-lean": {
       "full_name": "rkielgpt-creator/erdos-421-lean",
-      "head_sha": "05e47cee3399db734f2f18018630574ffa9508db",
+      "head_sha": "a345c320efa66da9a67986d409980bda6a96480f",
       "bundle": "bundles/rkielgpt-creator__erdos-421-lean.tar.gz",
-      "bundle_bytes": 193424,
+      "bundle_bytes": 193613,
       "lean_files": 148,
-      "sha256": "6f3a5a86c2c960a51af8733bef268c0618ccb7bc17429e07e97bff8b8b956173",
+      "sha256": "de44ba426b58bfd3cf29f6c93644258a9a98a3f1c71ab66d18547cb057188bd3",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:33Z"
+      "updated_at_utc": "2026-12-26T12:34:57Z"
     },
     "savarin/NLA-RA-01-rpcholesky-pivot-count": {
       "full_name": "savarin/NLA-RA-01-rpcholesky-pivot-count",
@@ -48362,6 +48362,126 @@
       "sha256": "9ae09a1f644274be5c8bd3089569a2af2094bda61bfbf98ba96dd1179fadcfa0",
       "status": "updated",
       "updated_at_utc": "2026-12-26T12:34:54Z"
+    },
+    "cadamcat/max-modulus-points-lean4": {
+      "full_name": "cadamcat/max-modulus-points-lean4",
+      "head_sha": "f3365322dc7267fdb50bf7d9d2d755c1f45ed693",
+      "bundle": "bundles/cadamcat__max-modulus-points-lean4.tar.gz",
+      "bundle_bytes": 981253,
+      "lean_files": 453,
+      "sha256": "04aa170095885e663f74003a7469628dca9d2c79620c35855952b9a889f702f5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:55Z"
+    },
+    "jtraverso/erdos81-chordal-quantitative-stability": {
+      "full_name": "jtraverso/erdos81-chordal-quantitative-stability",
+      "head_sha": "39104cffdbc26ee96eeb9091d9f75bfecf6d540e",
+      "bundle": "bundles/jtraverso__erdos81-chordal-quantitative-stability.tar.gz",
+      "bundle_bytes": 1173573,
+      "lean_files": 505,
+      "sha256": "0b803d7fe584e9268b218fa5309c02b853b4b9a5df29daa21ac73a6d26b640a2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:55Z"
+    },
+    "drjanosch42/rational_quivers": {
+      "full_name": "drjanosch42/rational_quivers",
+      "head_sha": "23dabdf6f900d12f9ed926ef4602ff637c68dcf5",
+      "bundle": "bundles/drjanosch42__rational_quivers.tar.gz",
+      "bundle_bytes": 1052584,
+      "lean_files": 124,
+      "sha256": "2c5c734a42e61dfc78a5b3d3dbc16abc1f8eaa82adde5c928218542c33da47dc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:55Z"
+    },
+    "SamPetkov/Erdos593-formalization": {
+      "full_name": "SamPetkov/Erdos593-formalization",
+      "head_sha": "f4b4f91128d1ba8d65daf3f92fc3a03e5355cad5",
+      "bundle": "bundles/SamPetkov__Erdos593-formalization.tar.gz",
+      "bundle_bytes": 213795,
+      "lean_files": 173,
+      "sha256": "16adf41a11676792a9fb124feb357631807843d3d2706b4f19c372af48c02167",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:55Z"
+    },
+    "shaikidris/DixmierMassSix-Palomar": {
+      "full_name": "shaikidris/DixmierMassSix-Palomar",
+      "head_sha": "f13e4a4b1db6a597191272d8da420d425ce8d355",
+      "bundle": "bundles/shaikidris__DixmierMassSix-Palomar.tar.gz",
+      "bundle_bytes": 578623,
+      "lean_files": 447,
+      "sha256": "b25c68bf0bdc48def3eb4e7d4a392785d36ec095b5aa78cda55fbee85ba37f73",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:56Z"
+    },
+    "novou/spanning-tree-isoperimetry-lean": {
+      "full_name": "novou/spanning-tree-isoperimetry-lean",
+      "head_sha": "fb72842cca48e8df55ced4081be6df0a49c43ab2",
+      "bundle": "bundles/novou__spanning-tree-isoperimetry-lean.tar.gz",
+      "bundle_bytes": 1019209,
+      "lean_files": 568,
+      "sha256": "c0b10b70d264d49e699de0cdaca74e55a2cf72dfb9c6e71781eaec9cd2eaab05",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:56Z"
+    },
+    "pmaronow/roughregime-palomar": {
+      "full_name": "pmaronow/roughregime-palomar",
+      "head_sha": "ec97825d7539266fd3ebd9d0527c34b0ba5d0f65",
+      "bundle": "bundles/pmaronow__roughregime-palomar.tar.gz",
+      "bundle_bytes": 971471,
+      "lean_files": 669,
+      "sha256": "9a45c9bb78a0b595b868fd0b02906ce80d5483cd4ed7ff40db99fd32481e298b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:57Z"
+    },
+    "QuanyuTang/steklov-isospectral-formalization": {
+      "full_name": "QuanyuTang/steklov-isospectral-formalization",
+      "head_sha": "3549e42b6c7219e35c96ac271244b46f1e13fd64",
+      "bundle": "bundles/QuanyuTang__steklov-isospectral-formalization.tar.gz",
+      "bundle_bytes": 584432,
+      "lean_files": 178,
+      "sha256": "6380770a90b586cc6303073e9af00609d3a98d0d83e4e5a256cc7f2011b27502",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:57Z"
+    },
+    "zijie123123/PottsDiscontinuity-lean": {
+      "full_name": "zijie123123/PottsDiscontinuity-lean",
+      "head_sha": "435fb57856860eda7a65c8fec9e5fb29eff2b46b",
+      "bundle": "bundles/zijie123123__PottsDiscontinuity-lean.tar.gz",
+      "bundle_bytes": 1168923,
+      "lean_files": 882,
+      "sha256": "b4c5a0f6dfb98c18c33ded697d86a6cb0b84e2b82366db384d7f910eb0e0e228",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:57Z"
+    },
+    "RBarish-UTokyo/MaxWeightIS-FPT-EulerGenusOddFaces-Lean4": {
+      "full_name": "RBarish-UTokyo/MaxWeightIS-FPT-EulerGenusOddFaces-Lean4",
+      "head_sha": "9d427d31eec04c5762495c296c846a5992bdb724",
+      "bundle": "bundles/RBarish-UTokyo__MaxWeightIS-FPT-EulerGenusOddFaces-Lean4.tar.gz",
+      "bundle_bytes": 1269590,
+      "lean_files": 601,
+      "sha256": "cd9e243e01561af74619aaa7732507cd81e5455fa4085d55ae8b9f7aa47035e8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:57Z"
+    },
+    "QuanyuTang/polya-szego-planar-unconditional-palomar": {
+      "full_name": "QuanyuTang/polya-szego-planar-unconditional-palomar",
+      "head_sha": "3b3417486b092363b411ed25ee2edb5e6f87f0ed",
+      "bundle": "bundles/QuanyuTang__polya-szego-planar-unconditional-palomar.tar.gz",
+      "bundle_bytes": 672260,
+      "lean_files": 185,
+      "sha256": "87422b05f8a2ffafbcb45828967197fe6beecb9c71a920cfe952abe349fd294a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:57Z"
+    },
+    "igor-kortchemski/critical-trees-height-width": {
+      "full_name": "igor-kortchemski/critical-trees-height-width",
+      "head_sha": "bb096b06a9416da8dc4783e2ec1cea33381f0b2d",
+      "bundle": "bundles/igor-kortchemski__critical-trees-height-width.tar.gz",
+      "bundle_bytes": 640691,
+      "lean_files": 552,
+      "sha256": "49824088d125d7b6e272376cc8d4fdbc3c4efb7a290d6dca8123fbe7a1327987",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:57Z"
     }
   }
 }
