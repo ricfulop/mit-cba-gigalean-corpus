@@ -2,10 +2,10 @@
 
 Full Lean 4 source archive (`.lean` files + `lean-toolchain` / `lakefile.*` / `formalization.yaml`) for the repositories indexed by **[MIT CBA GigaLean](https://github.com/ricfulop/mit-cba-gigalean)**.
 
-- **Updated UTC:** `2026-12-26T12:37:32Z`
-- **Mirrored Lean 4 Archives:** `4922` active bundles across `4930` Lean 4 repositories
-- **Indexed `.lean` Files:** `8,160,618`
-- **Total Compressed LFS Bundle Size:** `33709.59 MiB` (`32.92 GiB`)
+- **Updated UTC:** `2026-12-26T12:37:36Z`
+- **Mirrored Lean 4 Archives:** `4933` active bundles across `4941` Lean 4 repositories
+- **Indexed `.lean` Files:** `8,173,715`
+- **Total Compressed LFS Bundle Size:** `33729.09 MiB` (`32.94 GiB`)
 - **CBA Forgejo Pull-Mirror:** `https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus`
 
 ## Quick Usage
@@ -282,6 +282,7 @@ git clone https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus.git
 | `spitters/CatCrypt-core` | 3,115 | 12.55 MiB | `91b06756` | `bundles/spitters__CatCrypt-core.tar.gz` |
 | `NousResearch/math-and-science` | 3,105 | 1.70 MiB | `02a6933f` | `bundles/NousResearch__math-and-science.tar.gz` |
 | `spiderduckpig/real-sum-product-1898969` | 3,105 | 9.97 MiB | `eb2089e0` | `bundles/spiderduckpig__real-sum-product-1898969.tar.gz` |
+| `scottnarmstrong/RegularityStructures` | 3,072 | 3.27 MiB | `280380b2` | `bundles/scottnarmstrong__RegularityStructures.tar.gz` |
 | `mit-pdos/xv6iris` | 3,035 | 9.28 MiB | `5cb9df99` | `bundles/mit-pdos__xv6iris.tar.gz` |
 | `QuantQJ/palomar-powerful-numbers` | 3,016 | 5.15 MiB | `a3afe533` | `bundles/QuantQJ__palomar-powerful-numbers.tar.gz` |
 | `futurepaul/bitcoinmath` | 3,010 | 105.41 MiB | `39e29133` | `bundles/futurepaul__bitcoinmath.tar.gz` |
@@ -315,6 +316,7 @@ git clone https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus.git
 | `amelieloher/hypoelliptic-aleksandrov` | 2,542 | 3.08 MiB | `d7e01258` | `bundles/amelieloher__hypoelliptic-aleksandrov.tar.gz` |
 | `xliu2022/LPS1988Ramanujan-Lean` | 2,532 | 4.34 MiB | `6221bfc6` | `bundles/xliu2022__LPS1988Ramanujan-Lean.tar.gz` |
 | `lsernau/abc-lean` | 2,515 | 9.58 MiB | `6b1a33c1` | `bundles/lsernau__abc-lean.tar.gz` |
+| `Vlado-V/natural-cohomology-steiner` | 2,495 | 2.30 MiB | `d557f602` | `bundles/Vlado-V__natural-cohomology-steiner.tar.gz` |
 | `hypatiaa/FVLT` | 2,493 | 4.74 MiB | `5599bc3b` | `bundles/hypatiaa__FVLT.tar.gz` |
 | `lukaskawerau/lean4germanlaw` | 2,466 | 10.90 MiB | `fbbdd77d` | `bundles/lukaskawerau__lean4germanlaw.tar.gz` |
 | `zinan-huang/Ripple` | 2,418 | 10.89 MiB | `494d0bf6` | `bundles/zinan-huang__Ripple.tar.gz` |
@@ -367,10 +369,12 @@ git clone https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus.git
 | `VerifiedQC/ForShor` | 1,963 | 5.33 MiB | `1c34d96e` | `bundles/VerifiedQC__ForShor.tar.gz` |
 | `khanukov/p-np2` | 1,960 | 5.46 MiB | `88f8c84e` | `bundles/khanukov__p-np2.tar.gz` |
 | `iQua/days` | 1,937 | 5.20 MiB | `6d45d981` | `bundles/iQua__days.tar.gz` |
+| `anastasiosfragkosmath/Prime_BHT_Palomar_Submission` | 1,934 | 4.02 MiB | `37e79d9b` | `bundles/anastasiosfragkosmath__Prime_BHT_Palomar_Submission.tar.gz` |
 | `gilbertalexandre/null-penrose-lean` | 1,933 | 3.46 MiB | `37a78746` | `bundles/gilbertalexandre__null-penrose-lean.tar.gz` |
 | `pmaronow/arbitrary-rsb-palomar` | 1,931 | 3.30 MiB | `5162e2d1` | `bundles/pmaronow__arbitrary-rsb-palomar.tar.gz` |
 | `alialiev78/CV1997_Lean_Formalization` | 1,923 | 4.69 MiB | `aae0d522` | `bundles/alialiev78__CV1997_Lean_Formalization.tar.gz` |
 | `kejace/c4-classification` | 1,921 | 60.35 MiB | `affb6d61` | `bundles/kejace__c4-classification.tar.gz` |
+| `pmaronow/aging-palomar` | 1,921 | 2.74 MiB | `d3f09f56` | `bundles/pmaronow__aging-palomar.tar.gz` |
 | `Lixiaoyiao/learning-theory-lean` | 1,901 | 3.15 MiB | `b8fa6981` | `bundles/Lixiaoyiao__learning-theory-lean.tar.gz` |
 | `awjreynolds/noctium` | 1,893 | 3.42 MiB | `e8bf5b5a` | `bundles/awjreynolds__noctium.tar.gz` |
 | `TaifengYi/Finite-Simple-Automorphic-Loops` | 1,866 | 4.32 MiB | `10519ecd` | `bundles/TaifengYi__Finite-Simple-Automorphic-Loops.tar.gz` |
@@ -466,6 +470,7 @@ git clone https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus.git
 | `solana-foundation/leanprover-solanalib` | 1,280 | 2.26 MiB | `06f9e500` | `bundles/solana-foundation__leanprover-solanalib.tar.gz` |
 | `artnoage/lean_for_optimal_transport` | 1,278 | 3.95 MiB | `cb0ff45b` | `bundles/artnoage__lean_for_optimal_transport.tar.gz` |
 | `AxiomMath/RamanujanPetersson` | 1,260 | 2.56 MiB | `a5392344` | `bundles/AxiomMath__RamanujanPetersson.tar.gz` |
+| `geogleswift-glitch/-euler2d-finite-lp-nonuniqueness-palomar` | 1,257 | 1.62 MiB | `66b7b375` | `bundles/geogleswift-glitch__-euler2d-finite-lp-nonuniqueness-palomar.tar.gz` |
 | `catalin-carstea/anisotropic-calderon-lean` | 1,251 | 1.79 MiB | `07911e39` | `bundles/catalin-carstea__anisotropic-calderon-lean.tar.gz` |
 | `MColbrook/cantor-spectrum-lean` | 1,247 | 1.20 MiB | `8f59c011` | `bundles/MColbrook__cantor-spectrum-lean.tar.gz` |
 | `elazarg/GameTheory` | 1,247 | 2.28 MiB | `a17db707` | `bundles/elazarg__GameTheory.tar.gz` |
@@ -519,6 +524,7 @@ git clone https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus.git
 | `kejace/c5-nonexistence` | 1,067 | 25.27 MiB | `72f53655` | `bundles/kejace__c5-nonexistence.tar.gz` |
 | `lambek-lang/lambek` | 1,061 | 4.42 MiB | `833c1d58` | `bundles/lambek-lang__lambek.tar.gz` |
 | `mrklwk/kakeya-two-scale-lean` | 1,057 | 1.30 MiB | `1eba4ec1` | `bundles/mrklwk__kakeya-two-scale-lean.tar.gz` |
+| `tdupu/pcfawd-formalization` | 1,053 | 2.14 MiB | `92d22a96` | `bundles/tdupu__pcfawd-formalization.tar.gz` |
 | `LFDT-Nightstream/SuperNeo-deprecated` | 1,052 | 2.08 MiB | `96fddfbc` | `bundles/LFDT-Nightstream__SuperNeo-deprecated.tar.gz` |
 | `AxiomMath/CollatzPositiveDensity` | 1,050 | 4.27 MiB | `c2e1f71e` | `bundles/AxiomMath__CollatzPositiveDensity.tar.gz` |
 | `felixpernegger/pibase-lean` | 1,034 | 0.16 MiB | `fc84891c` | `bundles/felixpernegger__pibase-lean.tar.gz` |
@@ -728,6 +734,7 @@ git clone https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus.git
 | `schlafly1/sphere-packing` | 564 | 14.65 MiB | `d164ffbe` | `bundles/schlafly1__sphere-packing.tar.gz` |
 | `CiprianRad/Davenport_Project_Palomar` | 561 | 1.39 MiB | `cf5f90fc` | `bundles/CiprianRad__Davenport_Project_Palomar.tar.gz` |
 | `dalek-cryptography/curve25519-dalek` | 560 | 0.84 MiB | `0040d7b0` | `bundles/dalek-cryptography__curve25519-dalek.tar.gz` |
+| `haruhisa-enomoto/multiplicative-bases-deformations` | 558 | 1.66 MiB | `7b9f39f2` | `bundles/haruhisa-enomoto__multiplicative-bases-deformations.tar.gz` |
 | `jzalev/OperatorAlgebraicQuantumFrames` | 558 | 1.29 MiB | `cc7a3c76` | `bundles/jzalev__OperatorAlgebraicQuantumFrames.tar.gz` |
 | `artnoage/splitting-squared-distance-lean` | 557 | 1.48 MiB | `63f26441` | `bundles/artnoage__splitting-squared-distance-lean.tar.gz` |
 | `leanprover/con-ron` | 555 | 3.91 MiB | `3b74be90` | `bundles/leanprover__con-ron.tar.gz` |
@@ -740,6 +747,7 @@ git clone https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus.git
 | `eaden0438-coder/pnp_lean` | 547 | 1.45 MiB | `bedfe8b2` | `bundles/eaden0438-coder__pnp_lean.tar.gz` |
 | `google-research/symmetric-q-stability-lean` | 546 | 3.37 MiB | `d891d0d7` | `bundles/google-research__symmetric-q-stability-lean.tar.gz` |
 | `david44hello/paper_modified-hasegawa-wakatani-transport-bounds` | 541 | 0.57 MiB | `818bc35a` | `bundles/david44hello__paper_modified-hasegawa-wakatani-transport-bounds.tar.gz` |
+| `nitromannitol/Random-Walk-On-Sphere-Packings` | 541 | 0.70 MiB | `7d8ab2b5` | `bundles/nitromannitol__Random-Walk-On-Sphere-Packings.tar.gz` |
 | `Alimi-Moemke-Research/map-lean` | 540 | 0.83 MiB | `d1fac5a0` | `bundles/Alimi-Moemke-Research__map-lean.tar.gz` |
 | `leanprover/verso-blueprint` | 538 | 1.15 MiB | `b1cc5443` | `bundles/leanprover__verso-blueprint.tar.gz` |
 | `Sounio-lang/sounio` | 534 | 12.66 MiB | `1ede9e73` | `bundles/Sounio-lang__sounio.tar.gz` |
@@ -1038,7 +1046,7 @@ git clone https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus.git
 | `MrMineev/erdos725` | 300 | 0.62 MiB | `0f1d00c1` | `bundles/MrMineev__erdos725.tar.gz` |
 | `agerko1729/hilbert-16-sextic` | 300 | 0.49 MiB | `18650d01` | `bundles/agerko1729__hilbert-16-sextic.tar.gz` |
 | `ufmg-smite/lean-smt` | 300 | 0.27 MiB | `412049cb` | `bundles/ufmg-smite__lean-smt.tar.gz` |
-| `FormalizedFormalLogic/AlphaCentauri` | 299 | 1.05 MiB | `096bc940` | `bundles/FormalizedFormalLogic__AlphaCentauri.tar.gz` |
+| `FormalizedFormalLogic/AlphaCentauri` | 299 | 1.05 MiB | `69eab0b9` | `bundles/FormalizedFormalLogic__AlphaCentauri.tar.gz` |
 | `VanGogh7777/c201-lean` | 298 | 0.47 MiB | `5ec70377` | `bundles/VanGogh7777__c201-lean.tar.gz` |
 | `leanprover-community/batteries` | 298 | 0.35 MiB | `de243493` | `bundles/leanprover-community__batteries.tar.gz` |
 | `xliu2022/density-hajnal-szemeredi-lean` | 298 | 0.65 MiB | `a823810a` | `bundles/xliu2022__density-hajnal-szemeredi-lean.tar.gz` |
@@ -1164,8 +1172,8 @@ git clone https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus.git
 | `project-numina/LeanGeo` | 232 | 0.10 MiB | `9212b89e` | `bundles/project-numina__LeanGeo.tar.gz` |
 | `BehroozMoosavi/tugofwar_formalization` | 231 | 0.30 MiB | `6884ed06` | `bundles/BehroozMoosavi__tugofwar_formalization.tar.gz` |
 | `JamieLittle16/HessianConjecture4` | 231 | 0.40 MiB | `41d00c40` | `bundles/JamieLittle16__HessianConjecture4.tar.gz` |
+| `chrisflav/orchestra` | 231 | 1.24 MiB | `fc607f37` | `bundles/chrisflav__orchestra.tar.gz` |
 | `sangiloum/t-perfect-graph-50` | 231 | 0.15 MiB | `6301e858` | `bundles/sangiloum__t-perfect-graph-50.tar.gz` |
-| `chrisflav/orchestra` | 230 | 1.24 MiB | `48e3a336` | `bundles/chrisflav__orchestra.tar.gz` |
 | `mortarsanjaya/IMOSLLean4` | 230 | 0.45 MiB | `883b0326` | `bundles/mortarsanjaya__IMOSLLean4.tar.gz` |
 | `peigongdsd/gate` | 229 | 0.45 MiB | `f064f1e6` | `bundles/peigongdsd__gate.tar.gz` |
 | `kumagi/tinylamb` | 228 | 1.15 MiB | `539194fc` | `bundles/kumagi__tinylamb.tar.gz` |
@@ -1238,6 +1246,7 @@ git clone https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus.git
 | `jtraverso/cklot-two-cliques-hamilton-decompositions` | 195 | 0.65 MiB | `9abc84c7` | `bundles/jtraverso__cklot-two-cliques-hamilton-decompositions.tar.gz` |
 | `marcusrossel/lean-egg` | 195 | 0.12 MiB | `2605a63b` | `bundles/marcusrossel__lean-egg.tar.gz` |
 | `marek-elias/generalized-k-server-lean` | 194 | 0.24 MiB | `a0ef235a` | `bundles/marek-elias__generalized-k-server-lean.tar.gz` |
+| `kejace/cd4vt` | 193 | 0.78 MiB | `bcb75044` | `bundles/kejace__cd4vt.tar.gz` |
 | `archernikov/compact-lascar` | 192 | 0.20 MiB | `7bc83ebe` | `bundles/archernikov__compact-lascar.tar.gz` |
 | `sunblaze-ucb/verina` | 192 | 0.07 MiB | `66b3ce50` | `bundles/sunblaze-ucb__verina.tar.gz` |
 | `RGConj/fourth-consecutive-ratio-palomar` | 191 | 0.40 MiB | `0c053bbe` | `bundles/RGConj__fourth-consecutive-ratio-palomar.tar.gz` |
@@ -1437,7 +1446,7 @@ git clone https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus.git
 | `mahdi-jfri/WordRam` | 142 | 0.54 MiB | `9807ba83` | `bundles/mahdi-jfri__WordRam.tar.gz` |
 | `odewit8/disorderLP` | 142 | 0.53 MiB | `3b72dca2` | `bundles/odewit8__disorderLP.tar.gz` |
 | `thriller1982/holroyd-talbot-strict-general-spiders` | 142 | 0.32 MiB | `379cb342` | `bundles/thriller1982__holroyd-talbot-strict-general-spiders.tar.gz` |
-| `david44hello/paper_inversive-distance-maxwell-capacity` | 141 | 0.74 MiB | `48fa1367` | `bundles/david44hello__paper_inversive-distance-maxwell-capacity.tar.gz` |
+| `david44hello/paper_inversive-distance-maxwell-capacity` | 141 | 0.75 MiB | `5fedf087` | `bundles/david44hello__paper_inversive-distance-maxwell-capacity.tar.gz` |
 | `raresbuhai/ai-papers-lean-turnpike` | 141 | 0.31 MiB | `078ff29e` | `bundles/raresbuhai__ai-papers-lean-turnpike.tar.gz` |
 | `skoba/sanri` | 141 | 0.57 MiB | `1e938515` | `bundles/skoba__sanri.tar.gz` |
 | `lin522026298/three-commuting-matrices` | 140 | 0.14 MiB | `64cb0a22` | `bundles/lin522026298__three-commuting-matrices.tar.gz` |
@@ -1952,7 +1961,7 @@ git clone https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus.git
 | `RBarish-UTokyo/PlanarSeparator-NestedDissection-WordRAM-Lean4` | 67 | 0.25 MiB | `c87cf9f6` | `bundles/RBarish-UTokyo__PlanarSeparator-NestedDissection-WordRAM-Lean4.tar.gz` |
 | `VjekoKovac/lean-hyperbolic-corners` | 67 | 0.15 MiB | `ea0a2cd1` | `bundles/VjekoKovac__lean-hyperbolic-corners.tar.gz` |
 | `blanchette/interactive_theorem_proving_2024` | 67 | 0.09 MiB | `0f8dda14` | `bundles/blanchette__interactive_theorem_proving_2024.tar.gz` |
-| `david44hello/paper_optical-cavity-chemistry-paradox` | 67 | 0.33 MiB | `364d1e50` | `bundles/david44hello__paper_optical-cavity-chemistry-paradox.tar.gz` |
+| `david44hello/paper_optical-cavity-chemistry-paradox` | 67 | 0.33 MiB | `8154ed97` | `bundles/david44hello__paper_optical-cavity-chemistry-paradox.tar.gz` |
 | `google-deepmind/formal-quantum-computation` | 67 | 0.19 MiB | `489edc70` | `bundles/google-deepmind__formal-quantum-computation.tar.gz` |
 | `jjtripodo-lgtm/symmetric-platypus-capacity` | 67 | 0.06 MiB | `2ff4cc62` | `bundles/jjtripodo-lgtm__symmetric-platypus-capacity.tar.gz` |
 | `mrklwk/uniformly-bounded-holomorphic-bases` | 67 | 0.10 MiB | `a91b7a0f` | `bundles/mrklwk__uniformly-bounded-holomorphic-bases.tar.gz` |
@@ -2446,6 +2455,7 @@ git clone https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus.git
 | `ImperialCollegeLondon/group-theory-game` | 37 | 0.08 MiB | `152ec4a9` | `bundles/ImperialCollegeLondon__group-theory-game.tar.gz` |
 | `Ranbaixin/tribonacci-shift-complexity` | 37 | 0.03 MiB | `5bd53a7a` | `bundles/Ranbaixin__tribonacci-shift-complexity.tar.gz` |
 | `bence-muk/emc-three-disjoint` | 37 | 0.34 MiB | `bd5892b4` | `bundles/bence-muk__emc-three-disjoint.tar.gz` |
+| `bishara74/lowhalf-mul3` | 37 | 0.10 MiB | `88afc511` | `bundles/bishara74__lowhalf-mul3.tar.gz` |
 | `bjoernkjoshanssen/arithmetical-degrees` | 37 | 0.06 MiB | `168466aa` | `bundles/bjoernkjoshanssen__arithmetical-degrees.tar.gz` |
 | `bocowgill/capture-game-classes` | 37 | 0.06 MiB | `9cf37561` | `bundles/bocowgill__capture-game-classes.tar.gz` |
 | `fortunto2/romanoff-profile-lean` | 37 | 0.06 MiB | `6347d8e8` | `bundles/fortunto2__romanoff-profile-lean.tar.gz` |
@@ -2506,6 +2516,7 @@ git clone https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus.git
 | `saasom/effective-rational-szpiro` | 35 | 0.05 MiB | `1e71d9d0` | `bundles/saasom__effective-rational-szpiro.tar.gz` |
 | `thriller1982/holroyd-talbot-depth5` | 35 | 0.06 MiB | `192977ce` | `bundles/thriller1982__holroyd-talbot-depth5.tar.gz` |
 | `thriller1982/holroyd-talbot-general-spiders` | 35 | 0.10 MiB | `12322c27` | `bundles/thriller1982__holroyd-talbot-general-spiders.tar.gz` |
+| `ulfarsson/public-12453` | 35 | 0.14 MiB | `fd264ebc` | `bundles/ulfarsson__public-12453.tar.gz` |
 | `vltanh/lean4-metropolis1953` | 35 | 0.16 MiB | `03df4f22` | `bundles/vltanh__lean4-metropolis1953.tar.gz` |
 | `volodimier/rms-diameter` | 35 | 0.04 MiB | `de55067f` | `bundles/volodimier__rms-diameter.tar.gz` |
 | `ExtremeRay/kummer-2413` | 34 | 0.05 MiB | `71e708c9` | `bundles/ExtremeRay__kummer-2413.tar.gz` |

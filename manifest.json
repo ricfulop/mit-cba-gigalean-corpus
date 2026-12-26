@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T12:37:32Z",
+  "updated_at_utc": "2026-12-26T12:37:36Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -29515,13 +29515,13 @@
     },
     "david44hello/paper_optical-cavity-chemistry-paradox": {
       "full_name": "david44hello/paper_optical-cavity-chemistry-paradox",
-      "head_sha": "364d1e50b7d39ec950f8952ee8254a92b4bb7fb3",
+      "head_sha": "8154ed971113fbb85fa8bc9d0725d3d2667c7140",
       "bundle": "bundles/david44hello__paper_optical-cavity-chemistry-paradox.tar.gz",
-      "bundle_bytes": 349727,
+      "bundle_bytes": 350204,
       "lean_files": 67,
-      "sha256": "63b5b135e8326cdfd93b83f05a1b137b10506c63ec5707e76f2e15c8269686c7",
+      "sha256": "c97b2b39c8c93cce6afe0763ac20483f97f3427b2641fed75f06b02183c558a1",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:55Z"
+      "updated_at_utc": "2026-12-26T12:35:19Z"
     },
     "david44hello/paper_kac-spin-glass-frsb": {
       "full_name": "david44hello/paper_kac-spin-glass-frsb",
@@ -31635,13 +31635,13 @@
     },
     "chrisflav/orchestra": {
       "full_name": "chrisflav/orchestra",
-      "head_sha": "48e3a336c31ac724c09bb19dbae02dbe38f20a91",
+      "head_sha": "fc607f37a33ef2e0a2833b6b4e411855ffc9bf44",
       "bundle": "bundles/chrisflav__orchestra.tar.gz",
-      "bundle_bytes": 1295417,
-      "lean_files": 230,
-      "sha256": "40a7e54d24acbcc540fd46d407e228cfb8fb93198ab5ead9db74553f35638a6f",
+      "bundle_bytes": 1298593,
+      "lean_files": 231,
+      "sha256": "bb35768ee5011d24de279ff5d147d5560c6bf3942baba0c846a215a3f466d7f3",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T06:42:07Z"
+      "updated_at_utc": "2026-12-26T12:35:17Z"
     },
     "leansolving/leancsp": {
       "full_name": "leansolving/leancsp",
@@ -31655,13 +31655,13 @@
     },
     "david44hello/paper_inversive-distance-maxwell-capacity": {
       "full_name": "david44hello/paper_inversive-distance-maxwell-capacity",
-      "head_sha": "48fa1367c8636c8bdf2573cefba4e910191559db",
+      "head_sha": "5fedf087a1889dae869e8d1d89f10b587caa33da",
       "bundle": "bundles/david44hello__paper_inversive-distance-maxwell-capacity.tar.gz",
-      "bundle_bytes": 781096,
+      "bundle_bytes": 781242,
       "lean_files": 141,
-      "sha256": "688207249f4b3ca2e6c25ec76663bdedf25609eca5c8a212edf0308ab6a6cf49",
+      "sha256": "41256819bb39bfc99e7410d5cfcdf48324b5f26c164333c2251d63bee7f426bf",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:53Z"
+      "updated_at_utc": "2026-12-26T12:35:18Z"
     },
     "Happyves/LeanGrowAlpha": {
       "full_name": "Happyves/LeanGrowAlpha",
@@ -38115,13 +38115,13 @@
     },
     "FormalizedFormalLogic/AlphaCentauri": {
       "full_name": "FormalizedFormalLogic/AlphaCentauri",
-      "head_sha": "096bc94085d932896ce0da27b14c4c231c1422aa",
+      "head_sha": "69eab0b9a8a4a6430e41ed2319c4611324cf692f",
       "bundle": "bundles/FormalizedFormalLogic__AlphaCentauri.tar.gz",
-      "bundle_bytes": 1099699,
+      "bundle_bytes": 1099690,
       "lean_files": 299,
-      "sha256": "ab59037b207673c73f3e46e13e2538fd8a5815d0f4977a469a39b02f264b5fd5",
+      "sha256": "f8cc5aaf4dd9712407e2108ee3d6dbb1bea68cf3b72cb87d836cee1ddbb3f2ec",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:55Z"
+      "updated_at_utc": "2026-12-26T12:35:18Z"
     },
     "david44hello/paper_shannon-capacity-finite-attainment-undecidable": {
       "full_name": "david44hello/paper_shannon-capacity-finite-attainment-undecidable",
@@ -49292,6 +49292,116 @@
       "sha256": "da3ec0c8e8085bb4e4c3edb5c431b78bd97f10a61f2978bd4e602c0e9077b0f8",
       "status": "updated",
       "updated_at_utc": "2026-12-26T12:35:17Z"
+    },
+    "scottnarmstrong/RegularityStructures": {
+      "full_name": "scottnarmstrong/RegularityStructures",
+      "head_sha": "280380b2cd1323a557c76c2b7483bd234ff4b651",
+      "bundle": "bundles/scottnarmstrong__RegularityStructures.tar.gz",
+      "bundle_bytes": 3427735,
+      "lean_files": 3072,
+      "sha256": "92440c3cabcfd424425bceb8fab67e106c7338a5319b840420240bea1e414e06",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:18Z"
+    },
+    "Vlado-V/natural-cohomology-steiner": {
+      "full_name": "Vlado-V/natural-cohomology-steiner",
+      "head_sha": "d557f602d8f083eceef3c625f9bcee5b6d2beefc",
+      "bundle": "bundles/Vlado-V__natural-cohomology-steiner.tar.gz",
+      "bundle_bytes": 2415611,
+      "lean_files": 2495,
+      "sha256": "63339c52e2a582db10537fb81a1ec708cb062160b542c6054031ca64d0589d63",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:18Z"
+    },
+    "pmaronow/aging-palomar": {
+      "full_name": "pmaronow/aging-palomar",
+      "head_sha": "d3f09f56462be6f73eb20733cb7963410409fa06",
+      "bundle": "bundles/pmaronow__aging-palomar.tar.gz",
+      "bundle_bytes": 2873913,
+      "lean_files": 1921,
+      "sha256": "9753d7b9a02a28a4b42a30b6ca23552d0fcadd391d89139bea130e3501f39fe3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:18Z"
+    },
+    "geogleswift-glitch/-euler2d-finite-lp-nonuniqueness-palomar": {
+      "full_name": "geogleswift-glitch/-euler2d-finite-lp-nonuniqueness-palomar",
+      "head_sha": "66b7b37531d5295a5f8311b6eeb09594b31a74b3",
+      "bundle": "bundles/geogleswift-glitch__-euler2d-finite-lp-nonuniqueness-palomar.tar.gz",
+      "bundle_bytes": 1703807,
+      "lean_files": 1257,
+      "sha256": "e15665fd4128e17a387aa00e0ad9a657cfe7014913e47676c17aa1c6bd743eca",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:19Z"
+    },
+    "anastasiosfragkosmath/Prime_BHT_Palomar_Submission": {
+      "full_name": "anastasiosfragkosmath/Prime_BHT_Palomar_Submission",
+      "head_sha": "37e79d9b22162fdb2d4f0b7de020ee97a28b7746",
+      "bundle": "bundles/anastasiosfragkosmath__Prime_BHT_Palomar_Submission.tar.gz",
+      "bundle_bytes": 4217683,
+      "lean_files": 1934,
+      "sha256": "a4ad3d2fa7ec5be9ae87c2dddc0d256aece3e2e5b02ad73020c391e253ee3c80",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:19Z"
+    },
+    "nitromannitol/Random-Walk-On-Sphere-Packings": {
+      "full_name": "nitromannitol/Random-Walk-On-Sphere-Packings",
+      "head_sha": "7d8ab2b50fb67eaeae751448c4977cc03bf3dc35",
+      "bundle": "bundles/nitromannitol__Random-Walk-On-Sphere-Packings.tar.gz",
+      "bundle_bytes": 738349,
+      "lean_files": 541,
+      "sha256": "3d028005cf16c741731926b6df8310396f513e9875bd61988813aa0656b181f4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:20Z"
+    },
+    "bishara74/lowhalf-mul3": {
+      "full_name": "bishara74/lowhalf-mul3",
+      "head_sha": "88afc511c0b3f19ffdf18baf7c28043b164dc86d",
+      "bundle": "bundles/bishara74__lowhalf-mul3.tar.gz",
+      "bundle_bytes": 103453,
+      "lean_files": 37,
+      "sha256": "0e0f4c3e65c8cac25e4136d079dc0b521c5fc44d44c59272df48a6cfbf2f6e74",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:20Z"
+    },
+    "tdupu/pcfawd-formalization": {
+      "full_name": "tdupu/pcfawd-formalization",
+      "head_sha": "92d22a96518a840f6ea3323f407c86798c40e101",
+      "bundle": "bundles/tdupu__pcfawd-formalization.tar.gz",
+      "bundle_bytes": 2248710,
+      "lean_files": 1053,
+      "sha256": "bb0fbd285afd631ff5852393482257cecece920cb4cf5c9341a0379bea32191c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:20Z"
+    },
+    "kejace/cd4vt": {
+      "full_name": "kejace/cd4vt",
+      "head_sha": "bcb7504479fe76d17091f241f4974f631d4e6242",
+      "bundle": "bundles/kejace__cd4vt.tar.gz",
+      "bundle_bytes": 817611,
+      "lean_files": 193,
+      "sha256": "3aff1a98af91179f4317e0223c39616159111130c0f8f585a7859fb3c4436515",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:20Z"
+    },
+    "ulfarsson/public-12453": {
+      "full_name": "ulfarsson/public-12453",
+      "head_sha": "fd264ebc43232c9393b054a7c0be60e7063147b5",
+      "bundle": "bundles/ulfarsson__public-12453.tar.gz",
+      "bundle_bytes": 150720,
+      "lean_files": 35,
+      "sha256": "83eb4bdb8a235b1f9aa84bc616952ad79db01cd95306fe638d86f10ce0417927",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:20Z"
+    },
+    "haruhisa-enomoto/multiplicative-bases-deformations": {
+      "full_name": "haruhisa-enomoto/multiplicative-bases-deformations",
+      "head_sha": "7b9f39f221d8a420a1531f487a3b93ae6d26ce85",
+      "bundle": "bundles/haruhisa-enomoto__multiplicative-bases-deformations.tar.gz",
+      "bundle_bytes": 1740517,
+      "lean_files": 558,
+      "sha256": "5efffc3d5e478404bb8de45e6d736f9c64d60e521d09a605891e7e374fe3f772",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:21Z"
     }
   }
 }
