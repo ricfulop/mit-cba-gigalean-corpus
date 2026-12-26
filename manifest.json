@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T12:37:04Z",
+  "updated_at_utc": "2026-12-26T12:37:09Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -37405,13 +37405,13 @@
     },
     "mathdiscoveries/microtransitive-banach-spaces-are-hilbert": {
       "full_name": "mathdiscoveries/microtransitive-banach-spaces-are-hilbert",
-      "head_sha": "53e5ead82ce73f30cd1e8511218133787d07f023",
+      "head_sha": "00268a6c27724803c66441cff5986dd925976ae1",
       "bundle": "bundles/mathdiscoveries__microtransitive-banach-spaces-are-hilbert.tar.gz",
-      "bundle_bytes": 1266070,
+      "bundle_bytes": 1266095,
       "lean_files": 93,
-      "sha256": "f5b27687b951c00a8116775ec59c250b820a957c8ad512260200b6d3b7e09514",
+      "sha256": "e5873da319292b8d66fa2c5f782039f469cba798394ab9d1f0a6d2ab6279b49c",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:36Z"
+      "updated_at_utc": "2026-12-26T12:35:00Z"
     },
     "seabiscs/FatSingularSets": {
       "full_name": "seabiscs/FatSingularSets",
@@ -48582,6 +48582,146 @@
       "sha256": "8b4a5baee500ead131a8019f14e51081bbc4ed2f6d05f54517486d354eaa6998",
       "status": "updated",
       "updated_at_utc": "2026-12-26T12:34:59Z"
+    },
+    "mysticflounder/schur-538": {
+      "full_name": "mysticflounder/schur-538",
+      "head_sha": "14666b32e8bf875ec7f49af844b12f3b3ae9e78a",
+      "bundle": "bundles/mysticflounder__schur-538.tar.gz",
+      "bundle_bytes": 598402,
+      "lean_files": 101,
+      "sha256": "cc69575b50ca4daa041a22fcb262516ca9fb1f7760ef74ccd965b89a6b565ddb",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:00Z"
+    },
+    "jvanwinden/PlanarFrontStability": {
+      "full_name": "jvanwinden/PlanarFrontStability",
+      "head_sha": "6b214dc32912eab4fc112cfc1a979fa1f0aa6401",
+      "bundle": "bundles/jvanwinden__PlanarFrontStability.tar.gz",
+      "bundle_bytes": 489577,
+      "lean_files": 348,
+      "sha256": "4851e890f6b9e38c8d17dd1b00c6704e03d75305ab1cd210c222631562964f01",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:00Z"
+    },
+    "mmislan/palomar-template-free-heredity": {
+      "full_name": "mmislan/palomar-template-free-heredity",
+      "head_sha": "771a4dbad576d336e7e054a2d6a71958ea547711",
+      "bundle": "bundles/mmislan__palomar-template-free-heredity.tar.gz",
+      "bundle_bytes": 432894,
+      "lean_files": 446,
+      "sha256": "6923facb2b2b43ce578dc80b2b0a62e6ab2afd187dc03499f604dff7b4aa6de8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:00Z"
+    },
+    "jtraverso/thomassen-girth-five": {
+      "full_name": "jtraverso/thomassen-girth-five",
+      "head_sha": "12765f3362b48fbae04ac467d33873a4f2234083",
+      "bundle": "bundles/jtraverso__thomassen-girth-five.tar.gz",
+      "bundle_bytes": 706204,
+      "lean_files": 326,
+      "sha256": "5517d4f76da30535923f8f4be9df13e24c2c0eebb4946884c8a7dc8fea6dbf3f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:00Z"
+    },
+    "QuanyuTang/polya-neumann-simply-connected-formalization-Palomar-version-v2": {
+      "full_name": "QuanyuTang/polya-neumann-simply-connected-formalization-Palomar-version-v2",
+      "head_sha": "9cc94306a4d35e1cfaca22ae4cd6aab36198fb2a",
+      "bundle": "bundles/QuanyuTang__polya-neumann-simply-connected-formalization-Palomar-version-v2.tar.gz",
+      "bundle_bytes": 1168467,
+      "lean_files": 316,
+      "sha256": "868eab7750af93c3a1ed8dc9743fb6ae3ca50faafe7d9416ae195e64fac20da2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:00Z"
+    },
+    "durcikp/lean-trianglesinplane": {
+      "full_name": "durcikp/lean-trianglesinplane",
+      "head_sha": "3a9abf95990e35c0fe16e08dcbbb8996c66e21eb",
+      "bundle": "bundles/durcikp__lean-trianglesinplane.tar.gz",
+      "bundle_bytes": 395837,
+      "lean_files": 17,
+      "sha256": "3079a174d46fac7848859f7967ae94f06022a579a3fe32414e2b3dd63f3b0388",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:00Z"
+    },
+    "mrklwk/kakeya-two-scale-lean": {
+      "full_name": "mrklwk/kakeya-two-scale-lean",
+      "head_sha": "1eba4ec16c6894aa2390b1c1bcb7d2c0e1c5a46c",
+      "bundle": "bundles/mrklwk__kakeya-two-scale-lean.tar.gz",
+      "bundle_bytes": 1361979,
+      "lean_files": 1057,
+      "sha256": "2d8bde554e920d952b86b93736953b8e06702c0116c31fb0b3e20e63834d320c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:01Z"
+    },
+    "lopatto/tensor-pca-public": {
+      "full_name": "lopatto/tensor-pca-public",
+      "head_sha": "bb8819c75d4c469e58bbe39b30856901751f87cb",
+      "bundle": "bundles/lopatto__tensor-pca-public.tar.gz",
+      "bundle_bytes": 1566657,
+      "lean_files": 961,
+      "sha256": "1543b62f6572fbb81d08e05fbd026f59058fb45e22dea60d6366cdba65c67121",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:01Z"
+    },
+    "IanMcNelly/lean4-tsp-complexity-christofides": {
+      "full_name": "IanMcNelly/lean4-tsp-complexity-christofides",
+      "head_sha": "40039a0386065e50a5da37a2bce324f82a80b7cb",
+      "bundle": "bundles/IanMcNelly__lean4-tsp-complexity-christofides.tar.gz",
+      "bundle_bytes": 76589,
+      "lean_files": 5,
+      "sha256": "b350ee2c6fefc18345ca5404efe8202ad12d2bc07da856253536c1b31e2a6962",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:01Z"
+    },
+    "pmaronow/ccv-palomar": {
+      "full_name": "pmaronow/ccv-palomar",
+      "head_sha": "f3ef2ef312d44bbc693c1d5bea9cee654a29b598",
+      "bundle": "bundles/pmaronow__ccv-palomar.tar.gz",
+      "bundle_bytes": 1130725,
+      "lean_files": 645,
+      "sha256": "c9f29e6f1d04cbfed9be5197d6038e5ea09c85b8cb2e7d0401ade9f034a605c0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:01Z"
+    },
+    "Arth-Singh/crossing-lower-bounds": {
+      "full_name": "Arth-Singh/crossing-lower-bounds",
+      "head_sha": "31ce9aac07ca04c2d12e50635339ebda1fc37417",
+      "bundle": "bundles/Arth-Singh__crossing-lower-bounds.tar.gz",
+      "bundle_bytes": 109688,
+      "lean_files": 6,
+      "sha256": "3eef70a80cfddfb30b1d8e1b3e57eba9489516a2b25d350af205f32f786f7ab2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:01Z"
+    },
+    "QuanyuTang/polya-dirichlet-simply-connected-formalization-Palomar-version": {
+      "full_name": "QuanyuTang/polya-dirichlet-simply-connected-formalization-Palomar-version",
+      "head_sha": "b70cda58ddc4f4761a5a857b056310e713412386",
+      "bundle": "bundles/QuanyuTang__polya-dirichlet-simply-connected-formalization-Palomar-version.tar.gz",
+      "bundle_bytes": 339551,
+      "lean_files": 7,
+      "sha256": "8b41b165a26116fe4e3314bea9c860dfcb271517dc62d3bfc205e7da6e892c3d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:01Z"
+    },
+    "na0b/gaussianriesz-lean": {
+      "full_name": "na0b/gaussianriesz-lean",
+      "head_sha": "97f4f7895616cb2bcaefea70dab6ab0158d0e1b5",
+      "bundle": "bundles/na0b__gaussianriesz-lean.tar.gz",
+      "bundle_bytes": 258985,
+      "lean_files": 198,
+      "sha256": "9a8c3e949fbfd801f05b9e8a3639a32008552383f782828b65ee8cfb8b76dbaf",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:01Z"
+    },
+    "willmfeldman/one-phase-critical-dim": {
+      "full_name": "willmfeldman/one-phase-critical-dim",
+      "head_sha": "03890af7b4a675a6a658586ba05392b5a51de0fd",
+      "bundle": "bundles/willmfeldman__one-phase-critical-dim.tar.gz",
+      "bundle_bytes": 1089248,
+      "lean_files": 244,
+      "sha256": "81ff3e0a53f9672134aba627d9816404a191ddc4bd646f65284919703fb03db1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:35:01Z"
     }
   }
 }
