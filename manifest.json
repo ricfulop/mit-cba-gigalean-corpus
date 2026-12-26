@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T12:35:02Z",
+  "updated_at_utc": "2026-12-26T12:35:10Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -45812,6 +45812,156 @@
       "sha256": "3992d65b94b84b405ddc5884744d1c14438c5449824dbe6556cce9b7fffdc03f",
       "status": "updated",
       "updated_at_utc": "2026-12-26T12:34:21Z"
+    },
+    "Paulee314/erdos699-lean": {
+      "full_name": "Paulee314/erdos699-lean",
+      "head_sha": "b45542b556275d0dbcd9275ca9b4b341d0f47337",
+      "bundle": "bundles/Paulee314__erdos699-lean.tar.gz",
+      "bundle_bytes": 23040,
+      "lean_files": 8,
+      "sha256": "0669a5bb85a383a7b037fec8418e472e2cfba864bb46026f9bb71aea8072b3ac",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:21Z"
+    },
+    "lopatto/fourier-formalization-public": {
+      "full_name": "lopatto/fourier-formalization-public",
+      "head_sha": "eda7f225c99611efa2fd0ee3547ce8ffbb913f2e",
+      "bundle": "bundles/lopatto__fourier-formalization-public.tar.gz",
+      "bundle_bytes": 41568,
+      "lean_files": 23,
+      "sha256": "43721c456f3ec79ab3440deb9d48de8d62101dedefa2f90c09d012c8c0ba1599",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:21Z"
+    },
+    "jtraverso/random-graph-thresholds": {
+      "full_name": "jtraverso/random-graph-thresholds",
+      "head_sha": "86325faff71fb76c0769963525b69095fa0a6241",
+      "bundle": "bundles/jtraverso__random-graph-thresholds.tar.gz",
+      "bundle_bytes": 40452,
+      "lean_files": 16,
+      "sha256": "cc2fdd9dab948c1689c426d7a4881ded1dcb40ef6ab1cef559945da1fd894c82",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:21Z"
+    },
+    "jtraverso/siegel-theorem": {
+      "full_name": "jtraverso/siegel-theorem",
+      "head_sha": "dbe9353374a11317bdd2d436e264536258c5762f",
+      "bundle": "bundles/jtraverso__siegel-theorem.tar.gz",
+      "bundle_bytes": 27802,
+      "lean_files": 10,
+      "sha256": "0cb087d35c01c0e41048e01d246f79c999b93754467b65b9167cb23a273914ba",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:21Z"
+    },
+    "jtraverso/chetwynd-hilton-1989": {
+      "full_name": "jtraverso/chetwynd-hilton-1989",
+      "head_sha": "0f6e485529e810843ea13814d19c8d67b15568b9",
+      "bundle": "bundles/jtraverso__chetwynd-hilton-1989.tar.gz",
+      "bundle_bytes": 39827,
+      "lean_files": 14,
+      "sha256": "116ad31bb32f6d413fb1db311b382ccaec8fd3469a2dbeff0a0776edb213e8b7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:21Z"
+    },
+    "Arthur742Ramos/bayesian-persuasion-lean": {
+      "full_name": "Arthur742Ramos/bayesian-persuasion-lean",
+      "head_sha": "6bb350283717128bcd625daf93da18fe199e13d9",
+      "bundle": "bundles/Arthur742Ramos__bayesian-persuasion-lean.tar.gz",
+      "bundle_bytes": 18960,
+      "lean_files": 10,
+      "sha256": "f843b6cf46a1d36c982ff55c429e706b9ea4166321029095b8318cce8b93b02f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:21Z"
+    },
+    "jtraverso/fabrici-jendrol-light-paths": {
+      "full_name": "jtraverso/fabrici-jendrol-light-paths",
+      "head_sha": "00ea06f84dc1b2b33d58a2b17361fc3a58189814",
+      "bundle": "bundles/jtraverso__fabrici-jendrol-light-paths.tar.gz",
+      "bundle_bytes": 44863,
+      "lean_files": 13,
+      "sha256": "504b900d3bcbf580e480b2e4d4589f12e47c9cbeaa3c0ba864896343e1903347",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:22Z"
+    },
+    "jtraverso/vizing": {
+      "full_name": "jtraverso/vizing",
+      "head_sha": "33b2de836095cf92bc1dec33b6f8787e4036bbc6",
+      "bundle": "bundles/jtraverso__vizing.tar.gz",
+      "bundle_bytes": 31628,
+      "lean_files": 15,
+      "sha256": "e8e1fed7db0decf440efec1a3b3147db696e687a82034bbf733df4f79055f082",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:22Z"
+    },
+    "Arthur742Ramos/falmagne-block-marschak-lean": {
+      "full_name": "Arthur742Ramos/falmagne-block-marschak-lean",
+      "head_sha": "e6078b9b11af9010386207890fb79b792617e65e",
+      "bundle": "bundles/Arthur742Ramos__falmagne-block-marschak-lean.tar.gz",
+      "bundle_bytes": 29777,
+      "lean_files": 13,
+      "sha256": "e60a6014b494b8a50967c6c0441b6ca24b36d1923af6cab40bde9503515e1835",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:22Z"
+    },
+    "jtraverso/asymptotic-one-factorization": {
+      "full_name": "jtraverso/asymptotic-one-factorization",
+      "head_sha": "50bc0b383e5447dc4b70db20e3af1c6c5efc1c2f",
+      "bundle": "bundles/jtraverso__asymptotic-one-factorization.tar.gz",
+      "bundle_bytes": 40661,
+      "lean_files": 18,
+      "sha256": "da1112507bb107981f4f7ed569561a529792b1a16054242ec48b2cfd66ed4159",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:22Z"
+    },
+    "jtraverso/spectral-graph-bounds": {
+      "full_name": "jtraverso/spectral-graph-bounds",
+      "head_sha": "8d8b4ce17e56165b5f1ad3b285fb141666804e1c",
+      "bundle": "bundles/jtraverso__spectral-graph-bounds.tar.gz",
+      "bundle_bytes": 13136,
+      "lean_files": 3,
+      "sha256": "6c0a2b161ba2fb4f6cba93b7afa13547de6c72eaf80fe56f52465e8db61d6554",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:22Z"
+    },
+    "Arthur742Ramos/top-trading-cycles-lean": {
+      "full_name": "Arthur742Ramos/top-trading-cycles-lean",
+      "head_sha": "9fc2a2130983b494831f95b831b9cf28620cf556",
+      "bundle": "bundles/Arthur742Ramos__top-trading-cycles-lean.tar.gz",
+      "bundle_bytes": 21849,
+      "lean_files": 8,
+      "sha256": "77780beaf22d5986fb192bf271ae8741cc4a27cc44b80260e2e9306340ea1a56",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:22Z"
+    },
+    "VjekoKovac/lean-autoconvolutions": {
+      "full_name": "VjekoKovac/lean-autoconvolutions",
+      "head_sha": "581bf12c7a3af6d2f219ec01cab8038f405c439f",
+      "bundle": "bundles/VjekoKovac__lean-autoconvolutions.tar.gz",
+      "bundle_bytes": 28934,
+      "lean_files": 21,
+      "sha256": "80c452ab5751aa0c99e1b83fc4437bcf102bc1ca5ec559377187bef1118732f3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:22Z"
+    },
+    "stalex444/arithmetic-of-time-reversible-units-degree-nine": {
+      "full_name": "stalex444/arithmetic-of-time-reversible-units-degree-nine",
+      "head_sha": "723197b0d1d48fbe12bf19e81683de0090c5ce5c",
+      "bundle": "bundles/stalex444__arithmetic-of-time-reversible-units-degree-nine.tar.gz",
+      "bundle_bytes": 45445,
+      "lean_files": 8,
+      "sha256": "e1db3252426891f07f01c1edc246a83a3011950cb37c8329d00ba12c428f29c8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:22Z"
+    },
+    "AItoBit/erdos-685-elementary-lower-bound": {
+      "full_name": "AItoBit/erdos-685-elementary-lower-bound",
+      "head_sha": "c8618095373664c5c8ea35f78304abdd4ec41691",
+      "bundle": "bundles/AItoBit__erdos-685-elementary-lower-bound.tar.gz",
+      "bundle_bytes": 10994,
+      "lean_files": 7,
+      "sha256": "a0b38576a6ac3d82d05b5bffe2eaccd7c733ccb489718f7a9336a99652358230",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:22Z"
     }
   }
 }
