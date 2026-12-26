@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T12:34:12Z",
+  "updated_at_utc": "2026-12-26T12:34:18Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -44922,6 +44922,156 @@
       "sha256": "ec602549a6c0e3db9bec4ea5a64653ad3dada13aa5b675ff3035c80be49e49b3",
       "status": "updated",
       "updated_at_utc": "2026-12-26T12:34:12Z"
+    },
+    "jtraverso/moore-graphs-hoffman-singleton": {
+      "full_name": "jtraverso/moore-graphs-hoffman-singleton",
+      "head_sha": "8819ccfea5474fab3d1cbc17e703860a4e008254",
+      "bundle": "bundles/jtraverso__moore-graphs-hoffman-singleton.tar.gz",
+      "bundle_bytes": 12560,
+      "lean_files": 4,
+      "sha256": "4eb10c4f85b9f3e0ca0d91c2a62e5ee6f28915b9fa8173b8ffc53db156a0a4f2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:12Z"
+    },
+    "jtraverso/petersen-matching": {
+      "full_name": "jtraverso/petersen-matching",
+      "head_sha": "77630d6771d3f5a3da2185db2ff451f6c6ed5190",
+      "bundle": "bundles/jtraverso__petersen-matching.tar.gz",
+      "bundle_bytes": 12113,
+      "lean_files": 3,
+      "sha256": "c276ac630b092ab6153a3e24cb69a919a168450860067d5492c85c932adcb444",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:12Z"
+    },
+    "jtraverso/mader-connectivity": {
+      "full_name": "jtraverso/mader-connectivity",
+      "head_sha": "b471abcdfbb303aabc1af26f4531e080729bb469",
+      "bundle": "bundles/jtraverso__mader-connectivity.tar.gz",
+      "bundle_bytes": 13196,
+      "lean_files": 5,
+      "sha256": "479818a072b8a02e55b067b45e78babc2937f8a0e51555d71806df6d0836dd56",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:13Z"
+    },
+    "jtraverso/kirkman-steiner-triple-systems": {
+      "full_name": "jtraverso/kirkman-steiner-triple-systems",
+      "head_sha": "18551414d822f7fa4fb7535dc43733c4b316c3a8",
+      "bundle": "bundles/jtraverso__kirkman-steiner-triple-systems.tar.gz",
+      "bundle_bytes": 14772,
+      "lean_files": 6,
+      "sha256": "33bc0fe806ac95c21bc31a896a78aca9adcb382cb301b7cde671b7fbb9490f82",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:13Z"
+    },
+    "jtraverso/beck-fiala": {
+      "full_name": "jtraverso/beck-fiala",
+      "head_sha": "52f1a12a140b0589ac39619dfd07807d98fdbaf5",
+      "bundle": "bundles/jtraverso__beck-fiala.tar.gz",
+      "bundle_bytes": 13789,
+      "lean_files": 4,
+      "sha256": "53f36c0f6ed02b0799b66673dd8c0985f3a6618152bbb202d89e3ace2ce6e257",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:13Z"
+    },
+    "jtraverso/perfect-graphs": {
+      "full_name": "jtraverso/perfect-graphs",
+      "head_sha": "796922460172c4e51c39c96575d03957652c0bab",
+      "bundle": "bundles/jtraverso__perfect-graphs.tar.gz",
+      "bundle_bytes": 13040,
+      "lean_files": 4,
+      "sha256": "3a2d143c23842164dcf54e788775db35ac36efecab68738a5abb8e738adc8948",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:13Z"
+    },
+    "hamsade-google/wowii-conjecture-19-lean": {
+      "full_name": "hamsade-google/wowii-conjecture-19-lean",
+      "head_sha": "949a857bfb20f75c38f57317c4e2c29e2c18aa1b",
+      "bundle": "bundles/hamsade-google__wowii-conjecture-19-lean.tar.gz",
+      "bundle_bytes": 13481,
+      "lean_files": 2,
+      "sha256": "e5219dfbee091629bdb739fad1188000e52e886f00191bb5f47ce17ee5b26a7e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:13Z"
+    },
+    "jtraverso/degree-sequences": {
+      "full_name": "jtraverso/degree-sequences",
+      "head_sha": "b49808e0c0aade945472b777047148399a582858",
+      "bundle": "bundles/jtraverso__degree-sequences.tar.gz",
+      "bundle_bytes": 17704,
+      "lean_files": 3,
+      "sha256": "23400c072333f340976540d1c076e692dd4edd06cf779dcb34c97fc46a0e4c88",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:13Z"
+    },
+    "Arthur742Ramos/agv-mechanism-lean": {
+      "full_name": "Arthur742Ramos/agv-mechanism-lean",
+      "head_sha": "4e1f6b369836e6ec0a5443ea57424b5ed71b97d6",
+      "bundle": "bundles/Arthur742Ramos__agv-mechanism-lean.tar.gz",
+      "bundle_bytes": 8033,
+      "lean_files": 5,
+      "sha256": "fa89e0d868e8b4ccc9464828615d80c7f28a9226d026bb344342e66327433583",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:13Z"
+    },
+    "mnn31/erdos-919-palomar": {
+      "full_name": "mnn31/erdos-919-palomar",
+      "head_sha": "b1aababb75cd555fab236a2217ec8ada6ce047cf",
+      "bundle": "bundles/mnn31__erdos-919-palomar.tar.gz",
+      "bundle_bytes": 19118,
+      "lean_files": 2,
+      "sha256": "f1fd452245ca242ce1eee8e04472bf7b7c760245cc85ceb496a73a0e83012687",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:13Z"
+    },
+    "jtraverso/borodin-light-triangles": {
+      "full_name": "jtraverso/borodin-light-triangles",
+      "head_sha": "5a2639b3fc7d14491f1c79de46fa49cb38c64ddf",
+      "bundle": "bundles/jtraverso__borodin-light-triangles.tar.gz",
+      "bundle_bytes": 17192,
+      "lean_files": 5,
+      "sha256": "fefdc7829637da7179efff2aa9522e5f717de839a2ca7bd0e9997a454d06205a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:13Z"
+    },
+    "jtraverso/keevash-typical-triangle-decompositions": {
+      "full_name": "jtraverso/keevash-typical-triangle-decompositions",
+      "head_sha": "6eb072d132ff300374286b314a4ae7ef6512a8b4",
+      "bundle": "bundles/jtraverso__keevash-typical-triangle-decompositions.tar.gz",
+      "bundle_bytes": 17816,
+      "lean_files": 6,
+      "sha256": "a99f65784972e3e2a754abbda857f153ebdc41e1e77ebd8baa3a6ff86fdd1d3f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:13Z"
+    },
+    "jtraverso/matrix-tree": {
+      "full_name": "jtraverso/matrix-tree",
+      "head_sha": "aeab0f267c523dd3cac9a287b589f65a99d20d01",
+      "bundle": "bundles/jtraverso__matrix-tree.tar.gz",
+      "bundle_bytes": 15825,
+      "lean_files": 3,
+      "sha256": "25a70b15d5d84c90f150feaf7283b83f7fbae546b562c2f37643650dc4ca0bf8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:13Z"
+    },
+    "veljjanoski/erdos935-palomar": {
+      "full_name": "veljjanoski/erdos935-palomar",
+      "head_sha": "80decbdd1cca367db2185caf5e62acefc28a71d6",
+      "bundle": "bundles/veljjanoski__erdos935-palomar.tar.gz",
+      "bundle_bytes": 10636,
+      "lean_files": 2,
+      "sha256": "38f02c484da487623e15c697698f44d8746257c68845f5ab5a34b57e3afec9b6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:13Z"
+    },
+    "Arthur742Ramos/boundary-bumping-lean": {
+      "full_name": "Arthur742Ramos/boundary-bumping-lean",
+      "head_sha": "58831416a12f73312ac01cdaec19c060a6d4b142",
+      "bundle": "bundles/Arthur742Ramos__boundary-bumping-lean.tar.gz",
+      "bundle_bytes": 9469,
+      "lean_files": 3,
+      "sha256": "6decec0db0b0ad5e8b9ba90a703e905ed8c982593cd3a9f7439de7ce22d4a805",
+      "status": "updated",
+      "updated_at_utc": "2026-12-26T12:34:14Z"
     }
   }
 }
