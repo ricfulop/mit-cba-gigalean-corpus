@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-27T18:39:11Z",
+  "updated_at_utc": "2026-12-27T18:39:53Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -4337,13 +4337,13 @@
     },
     "rwilliamspbg-ops/Sovereign-Mohawk-Proto": {
       "full_name": "rwilliamspbg-ops/Sovereign-Mohawk-Proto",
-      "head_sha": "b65a28885deca9fec1d29dbdb5b8775af1d991e3",
+      "head_sha": "9314254d240c975bfe2b26c277079bed9b8786de",
       "bundle": "bundles/rwilliamspbg-ops__Sovereign-Mohawk-Proto.tar.gz",
-      "bundle_bytes": 886014,
+      "bundle_bytes": 886006,
       "lean_files": 152,
-      "sha256": "afcd202e8286d3f2f3ec5037549b8fb12e7153a1a47fd50cddfc0452a605ada6",
+      "sha256": "1c8c0c51b4f720cc020d804383f18aeeecb8b0832476a9fdef00aac90b4085fc",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T12:37:11Z"
+      "updated_at_utc": "2026-12-27T18:39:12Z"
     },
     "CBirkbeck/resolutionOfSingularities": {
       "full_name": "CBirkbeck/resolutionOfSingularities",
@@ -4357,13 +4357,13 @@
     },
     "leanprover-community/mathlib-changelog": {
       "full_name": "leanprover-community/mathlib-changelog",
-      "head_sha": "0f7d0d604bd8f4ddbec0f35b058eafeba58ee8c7",
+      "head_sha": "7d53fe4444506a7e7888842c8d51e9e4c9cb863b",
       "bundle": "bundles/leanprover-community__mathlib-changelog.tar.gz",
-      "bundle_bytes": 90546,
+      "bundle_bytes": 90536,
       "lean_files": 12,
-      "sha256": "11ba0f7c292dab6431e69b5bb03697e05c43b0d1dc922377263dc8a3342b3d4b",
+      "sha256": "50483fc375aca9eb7b7a6e4ff3c2026c7974c384cfc529e33c87f0a38c0d35d6",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T12:37:15Z"
+      "updated_at_utc": "2026-12-27T18:39:47Z"
     },
     "hhu-adam/Robo": {
       "full_name": "hhu-adam/Robo",
@@ -6266,13 +6266,13 @@
     },
     "flamingoponderado/flapjack": {
       "full_name": "flamingoponderado/flapjack",
-      "head_sha": "32f53cc405ae1d644648c0085a0956ea8085f6fd",
+      "head_sha": "634e0d1318dcf0d4a3bddac26c7cb25ec72fee0a",
       "bundle": "bundles/flamingoponderado__flapjack.tar.gz",
-      "bundle_bytes": 13124042,
-      "lean_files": 7572,
-      "sha256": "28fc1c94c384bfd74dbb2542dc522f08c40b0aea11293d72b25af8c54dd860cc",
+      "bundle_bytes": 13208849,
+      "lean_files": 7582,
+      "sha256": "4462ca64bba9b116b6c1ff51fff93e07a5cd112b931a753685b5ccf445547fdc",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T00:45:21Z"
+      "updated_at_utc": "2026-12-27T18:39:45Z"
     },
     "lean-dojo/BlowupZoo": {
       "full_name": "lean-dojo/BlowupZoo",
@@ -21015,13 +21015,13 @@
     },
     "zksecurity/leap": {
       "full_name": "zksecurity/leap",
-      "head_sha": "906e654d34a12c30c13b6b8a5d28618d7859e516",
+      "head_sha": "36d427e1ec728c919abb3639d4374f644a8b1430",
       "bundle": "bundles/zksecurity__leap.tar.gz",
-      "bundle_bytes": 15497228,
-      "lean_files": 2787,
-      "sha256": "9cc6a1bf181db1dcec271eb86d6c49a129b425a5b3ee9be1d99f05f6d5867df0",
+      "bundle_bytes": 15638481,
+      "lean_files": 2822,
+      "sha256": "dca7b453e1524f55d4433f81126f4c96822625bed4648bf4246cf7e7aafc9f3c",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T12:37:22Z"
+      "updated_at_utc": "2026-12-27T18:39:27Z"
     },
     "takkyu2/honeycomb-neel-lean": {
       "full_name": "takkyu2/honeycomb-neel-lean",
@@ -56782,6 +56782,116 @@
       "sha256": "6953929625f6ec6a02e1be79d05a70aaa2582356a40888b57eac18401b200923",
       "status": "updated",
       "updated_at_utc": "2026-12-27T18:39:11Z"
+    },
+    "Layr-Labs/shrincs.golf": {
+      "full_name": "Layr-Labs/shrincs.golf",
+      "head_sha": "8239250529f7831d18cdc1354108646286fdfade",
+      "bundle": "bundles/Layr-Labs__shrincs.golf.tar.gz",
+      "bundle_bytes": 10146804,
+      "lean_files": 991,
+      "sha256": "60ce550ca1162f447f60d16acd8a00d5d95253f5e1a943bfdfbc33aec6b5f86a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:39:13Z"
+    },
+    "EvanDashRust/Conjecture-Killers": {
+      "full_name": "EvanDashRust/Conjecture-Killers",
+      "head_sha": "91c6e35a7c5a443bff88a282037691f3d6c26c47",
+      "bundle": "bundles/EvanDashRust__Conjecture-Killers.tar.gz",
+      "bundle_bytes": 1164832,
+      "lean_files": 486,
+      "sha256": "236934d98f2641e252664f718b433f82e9451d0837505d0b50d6331fbefa9ff5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:39:16Z"
+    },
+    "8lall0/honk": {
+      "full_name": "8lall0/honk",
+      "head_sha": "1d44ad6c02994ccab0e7c20cb7309097cd391f48",
+      "bundle": "bundles/8lall0__honk.tar.gz",
+      "bundle_bytes": 312829,
+      "lean_files": 33,
+      "sha256": "8c68d981f28b58fe61fbe54c62b602cc65251ba3d230662a2a6725b557d000d7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:39:21Z"
+    },
+    "fractal-geometry-explorer/busy-beaver-explorer": {
+      "full_name": "fractal-geometry-explorer/busy-beaver-explorer",
+      "head_sha": "44559a115f649d2010ca85d445b49b3315c89912",
+      "bundle": "bundles/fractal-geometry-explorer__busy-beaver-explorer.tar.gz",
+      "bundle_bytes": 22454346,
+      "lean_files": 6114,
+      "sha256": "927aa0295570478a01ae5742619a782c6b573485efa6b9f11e2b38847b717724",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:39:24Z"
+    },
+    "nitromannitol/ARW-Critical": {
+      "full_name": "nitromannitol/ARW-Critical",
+      "head_sha": "2482319d78955db01b04b4c611f137c9c97777df",
+      "bundle": "bundles/nitromannitol__ARW-Critical.tar.gz",
+      "bundle_bytes": 11761525,
+      "lean_files": 3987,
+      "sha256": "22ce1e4178b40671f0a03c57c5b5c37ae3bc95264b7c25ccdeb8e334027c16cb",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:39:37Z"
+    },
+    "soramitsu/makoto": {
+      "full_name": "soramitsu/makoto",
+      "head_sha": "51018fe494154984f71f413e6e9896a7ad7dc56593b58512d3b11e696bdc6d82",
+      "bundle": "bundles/soramitsu__makoto.tar.gz",
+      "bundle_bytes": 5270783,
+      "lean_files": 3078,
+      "sha256": "21be8813bf42fefac4d7fb62e2948f44b7334c744ecf48ed27074b9d4c8c4c0f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:39:37Z"
+    },
+    "qinz1yang/PaperLean": {
+      "full_name": "qinz1yang/PaperLean",
+      "head_sha": "3caabda9c243239e2ca9bf11e0e8e7df777da2f4",
+      "bundle": "bundles/qinz1yang__PaperLean.tar.gz",
+      "bundle_bytes": 9267859,
+      "lean_files": 7775,
+      "sha256": "caed8d1cf3733d98cfe4a1f402aa083e11c73734f7b05ab1cd29a13ecc60679b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:39:38Z"
+    },
+    "JewJitsu11B/custodiet-scientiam": {
+      "full_name": "JewJitsu11B/custodiet-scientiam",
+      "head_sha": "1146c8d8bfaff98517aafa328e5285265f97723b",
+      "bundle": "bundles/JewJitsu11B__custodiet-scientiam.tar.gz",
+      "bundle_bytes": 667148,
+      "lean_files": 335,
+      "sha256": "f0d7c77094bc61aac797c515e13e3d763375cf87a42e76b1632a667cbaa3cc36",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:39:43Z"
+    },
+    "QuantLamxyz/solana-quantlam": {
+      "full_name": "QuantLamxyz/solana-quantlam",
+      "head_sha": "4dbc6bb4e2273aff5144c2e8009701d1ca13c1c2",
+      "bundle": "bundles/QuantLamxyz__solana-quantlam.tar.gz",
+      "bundle_bytes": 53732,
+      "lean_files": 32,
+      "sha256": "1d1f83dc18a46f86f61f2fc196d46f93f974e4df7ccd39d23b91adfcac31cacb",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:39:44Z"
+    },
+    "eric-vergo/IDEiL-CAD": {
+      "full_name": "eric-vergo/IDEiL-CAD",
+      "head_sha": "7e5b6c308e748e8a75e714c3d4ba43af0d04a359",
+      "bundle": "bundles/eric-vergo__IDEiL-CAD.tar.gz",
+      "bundle_bytes": 6583757,
+      "lean_files": 2199,
+      "sha256": "8ba6d87c8691a16bdb4e9a6abeee060675e5f90f1969f775c0af0909ed24fea0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:39:50Z"
+    },
+    "MGYamada/Qleisli": {
+      "full_name": "MGYamada/Qleisli",
+      "head_sha": "452939e940a679651a813f2a347f18c6522553f1",
+      "bundle": "bundles/MGYamada__Qleisli.tar.gz",
+      "bundle_bytes": 2962710,
+      "lean_files": 1332,
+      "sha256": "7d1ce2d7a6a49bb93ae613c6c8bcaa2331bdd7fdea607347210ffa0b1605a1e4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:39:53Z"
     }
   }
 }
