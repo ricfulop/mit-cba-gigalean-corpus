@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-27T18:35:25Z",
+  "updated_at_utc": "2026-12-27T18:35:30Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -1747,13 +1747,13 @@
     },
     "teorth/pfr": {
       "full_name": "teorth/pfr",
-      "head_sha": "79bcbdfb44809fefe22a9f9487793d5e588838ba",
+      "head_sha": "12600ba4d89c1fc65f30deff61be2332c0d00f95",
       "bundle": "bundles/teorth__pfr.tar.gz",
-      "bundle_bytes": 259528,
+      "bundle_bytes": 259557,
       "lean_files": 74,
-      "sha256": "1d5dc8fa1175d4cfd99eac1f58454766f53324a48a700a57752e8c070958447d",
+      "sha256": "c2d645e460182476f78fb68edee245b47626106fada68b0fc472fcb537a28eca",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T18:35:08Z"
+      "updated_at_utc": "2026-12-27T18:34:52Z"
     },
     "uwdb/Cosette": {
       "full_name": "uwdb/Cosette",
@@ -1777,13 +1777,13 @@
     },
     "dalek-cryptography/curve25519-dalek": {
       "full_name": "dalek-cryptography/curve25519-dalek",
-      "head_sha": "0040d7b05578ea801be17184cf0017e4bc365f54",
+      "head_sha": "ae03054db2ff91d333139755926184e01315d988",
       "bundle": "bundles/dalek-cryptography__curve25519-dalek.tar.gz",
-      "bundle_bytes": 877169,
+      "bundle_bytes": 877149,
       "lean_files": 560,
-      "sha256": "2ac2ec733bec891837a9fe60740777bd8c0cd4a0379fad8b49c9d733f5c67600",
+      "sha256": "ca450b53e98c7269669aa6af7fc32f10e3eb2651cbc9d0292bad6936c0d65803",
       "status": "updated",
-      "updated_at_utc": "2026-12-10T00:57:11Z"
+      "updated_at_utc": "2026-12-27T18:34:53Z"
     },
     "VerifiedQC/Lean-QEC": {
       "full_name": "VerifiedQC/Lean-QEC",
@@ -9036,13 +9036,13 @@
     },
     "kitproj/go2lean": {
       "full_name": "kitproj/go2lean",
-      "head_sha": "0fbf97be154a30ee810b0aa0ab9a487536dc9557",
+      "head_sha": "dd480589571ebf5e5d4c647aa5e9eea61de13efa",
       "bundle": "bundles/kitproj__go2lean.tar.gz",
-      "bundle_bytes": 858644,
-      "lean_files": 461,
-      "sha256": "261a97933ef3f8f22d4729f744ca34efb50737c515dba788b8245717c29985bf",
+      "bundle_bytes": 893680,
+      "lean_files": 497,
+      "sha256": "d33b2ed6cd7c3583c4b7a21bad7f22409b67722a7202aa3f28c1f3e2459f2c36",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T06:39:44Z"
+      "updated_at_utc": "2026-12-27T18:34:53Z"
     },
     "z-tech/z-lean": {
       "full_name": "z-tech/z-lean",
@@ -9986,13 +9986,13 @@
     },
     "vjeux/lean-bench": {
       "full_name": "vjeux/lean-bench",
-      "head_sha": "0d2171503149c92a596eacbc82334d420783a50b",
+      "head_sha": "93cd9f8693d18fd7a9110d300453e1910042832e",
       "bundle": "bundles/vjeux__lean-bench.tar.gz",
-      "bundle_bytes": 436228,
+      "bundle_bytes": 436362,
       "lean_files": 185,
-      "sha256": "d272a098f999772fcaf42def4ce3d187465015195534b48a08cef4c86509086b",
+      "sha256": "9e8875f425f68090d5f7c38dc0d4b613a1f36ca011e487a29331053055c860e9",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T18:35:07Z"
+      "updated_at_utc": "2026-12-27T18:34:51Z"
     },
     "funexists/raylean": {
       "full_name": "funexists/raylean",
@@ -10006,13 +10006,13 @@
     },
     "lean-explore/lean-explore": {
       "full_name": "lean-explore/lean-explore",
-      "head_sha": "7dcd094b8f8ee122dbe03bd63dcb92064e9774e2",
+      "head_sha": "f83d03c0a2cd9d0c29e7138c37e4ea49133e9946",
       "bundle": "bundles/lean-explore__lean-explore.tar.gz",
-      "bundle_bytes": 12283,
+      "bundle_bytes": 12287,
       "lean_files": 14,
-      "sha256": "26564a35f562157b8dbca905dd97f6b2395c5010c2835bfd21a4074a057f26e3",
+      "sha256": "ee19d478239b3c5ae719512f4f806e9d2dac72583eb9c3e798b50f4e0df8dbb9",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:35:28Z"
+      "updated_at_utc": "2026-12-27T18:34:51Z"
     },
     "objectionary/proof": {
       "full_name": "objectionary/proof",
@@ -17655,13 +17655,13 @@
     },
     "MelQiao/lean-proofs": {
       "full_name": "MelQiao/lean-proofs",
-      "head_sha": "3494e983502d18acc05238255a731ef655ac2d3b",
+      "head_sha": "f349b55f282063c6cb29238fdd5655ae61ee6891",
       "bundle": "bundles/MelQiao__lean-proofs.tar.gz",
-      "bundle_bytes": 9100,
-      "lean_files": 4,
-      "sha256": "e36874e504f5cf63821492f969066390a0a8a66377e8c6a8e03d9f05c9f15879",
+      "bundle_bytes": 14515,
+      "lean_files": 6,
+      "sha256": "080f715ec16ac34dc006d7d3aaec50737841c83c0ee40b5884f3f96aaa61a237",
       "status": "updated",
-      "updated_at_utc": "2026-12-15T06:49:37Z"
+      "updated_at_utc": "2026-12-27T18:34:50Z"
     },
     "rbethencourt/wowii-402-disproof": {
       "full_name": "rbethencourt/wowii-402-disproof",
@@ -38105,23 +38105,23 @@
     },
     "david44hello/paper_proof-hierarchy-separations": {
       "full_name": "david44hello/paper_proof-hierarchy-separations",
-      "head_sha": "42c2bbabaf95d624d1f4b45375c2029f94de5015",
+      "head_sha": "8f6e539758357bce63140895c4373e1781f6600e",
       "bundle": "bundles/david44hello__paper_proof-hierarchy-separations.tar.gz",
-      "bundle_bytes": 390293,
+      "bundle_bytes": 390425,
       "lean_files": 65,
-      "sha256": "3d24508a0ea871a617558b39ad585b89dce23808da1ab57ea9eea084c53a14d6",
+      "sha256": "ea66f01ca64fba8a4b611531bb29d0ade0e1a2066290d6f37ca76485f10c08ea",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:54Z"
+      "updated_at_utc": "2026-12-27T18:34:53Z"
     },
     "FormalizedFormalLogic/AlphaCentauri": {
       "full_name": "FormalizedFormalLogic/AlphaCentauri",
-      "head_sha": "69eab0b9a8a4a6430e41ed2319c4611324cf692f",
+      "head_sha": "78f8a72a9425c2c6b9a8e2363c9a6c071f4b3743",
       "bundle": "bundles/FormalizedFormalLogic__AlphaCentauri.tar.gz",
-      "bundle_bytes": 1099690,
-      "lean_files": 299,
-      "sha256": "f8cc5aaf4dd9712407e2108ee3d6dbb1bea68cf3b72cb87d836cee1ddbb3f2ec",
+      "bundle_bytes": 1110422,
+      "lean_files": 303,
+      "sha256": "57a6af9e03c26462ce07db98132e8e5f7c9f7b755d02b6f72d84ffbafebc02f5",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T12:35:18Z"
+      "updated_at_utc": "2026-12-27T18:34:54Z"
     },
     "david44hello/paper_shannon-capacity-finite-attainment-undecidable": {
       "full_name": "david44hello/paper_shannon-capacity-finite-attainment-undecidable",
@@ -49285,13 +49285,13 @@
     },
     "david44hello/paper_weak-local-disorder-amoeba-ronkin-spectral-law": {
       "full_name": "david44hello/paper_weak-local-disorder-amoeba-ronkin-spectral-law",
-      "head_sha": "13a1d00721859e334dbb6a8e7fede88db472a08e",
+      "head_sha": "49889cb9e5550b9999858bb832cf413eb6dd3724",
       "bundle": "bundles/david44hello__paper_weak-local-disorder-amoeba-ronkin-spectral-law.tar.gz",
-      "bundle_bytes": 610571,
+      "bundle_bytes": 610695,
       "lean_files": 34,
-      "sha256": "da3ec0c8e8085bb4e4c3edb5c431b78bd97f10a61f2978bd4e602c0e9077b0f8",
+      "sha256": "0f63c70a7163ed2e58eb4119a44323ee13cc4fc7cbf5152742c8eef62d07d489",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T12:35:17Z"
+      "updated_at_utc": "2026-12-27T18:34:52Z"
     },
     "scottnarmstrong/RegularityStructures": {
       "full_name": "scottnarmstrong/RegularityStructures",
@@ -52975,13 +52975,13 @@
     },
     "AshishBora/ambient-gan": {
       "full_name": "AshishBora/ambient-gan",
-      "head_sha": "a485ec92ac99dc7830dbb9e5ad2677475f5c7b27",
+      "head_sha": "d4214de7fc6a750a41433bc8ede149a0a5fa96eb",
       "bundle": "bundles/AshishBora__ambient-gan.tar.gz",
-      "bundle_bytes": 56710,
+      "bundle_bytes": 56711,
       "lean_files": 11,
-      "sha256": "4baea4e98f4760260525f9aa929f7f291e9d5b650a130cafc892812055cee877",
+      "sha256": "657759a18cc93bf3704da9d7b4c6196cafaa21cd1d5c69990abafd1983043491",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T18:35:06Z"
+      "updated_at_utc": "2026-12-27T18:34:51Z"
     },
     "OurGoldbachProofs/erdos-811-rainbow-cycle": {
       "full_name": "OurGoldbachProofs/erdos-811-rainbow-cycle",
@@ -54952,6 +54952,56 @@
       "sha256": "021b0299a8e6274f8beede666a31ddb099d25442f1165c4f4eeccbc9ff047c16",
       "status": "updated",
       "updated_at_utc": "2026-12-27T18:34:50Z"
+    },
+    "freedom-winds/talqor": {
+      "full_name": "freedom-winds/talqor",
+      "head_sha": "77c02bbdb9512944249649fc2e34e9ae5499f1d2",
+      "bundle": "bundles/freedom-winds__talqor.tar.gz",
+      "bundle_bytes": 1364430,
+      "lean_files": 19,
+      "sha256": "4842398fdb1cb6bf52623cc77e5d716d48b8f309d260a31643f316db43d66036",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:51Z"
+    },
+    "DongZhang1905/binary-perceptron-regular-capacity": {
+      "full_name": "DongZhang1905/binary-perceptron-regular-capacity",
+      "head_sha": "fb2335f3f45053cb097f2af73894248391613ec7",
+      "bundle": "bundles/DongZhang1905__binary-perceptron-regular-capacity.tar.gz",
+      "bundle_bytes": 1191279,
+      "lean_files": 802,
+      "sha256": "3763a7b1309e34dc089df9f6682b2c3e4f46b5b025adc63f06d428d795ad0767",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:51Z"
+    },
+    "mkaratarakis/from-paper-to-proof": {
+      "full_name": "mkaratarakis/from-paper-to-proof",
+      "head_sha": "2b90927692ef803ade33b8ad2ca747bcb0241826",
+      "bundle": "bundles/mkaratarakis__from-paper-to-proof.tar.gz",
+      "bundle_bytes": 148209,
+      "lean_files": 657,
+      "sha256": "024161fcbf66a9b535c21f8421768752bbd910bd3ee1670c9f678985611e34a1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:52Z"
+    },
+    "Beneficial-AI-Foundation/secure-messaging": {
+      "full_name": "Beneficial-AI-Foundation/secure-messaging",
+      "head_sha": "5cc3869e0126c69c4816b3c9fe97eaa3f68b3fa0",
+      "bundle": "bundles/Beneficial-AI-Foundation__secure-messaging.tar.gz",
+      "bundle_bytes": 1281635,
+      "lean_files": 428,
+      "sha256": "334bf07f09db7186ae917e635360a7d0f3af6ac74d4ee0e534067a52cbb4ba30",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:52Z"
+    },
+    "ANRGUSC/rattle2rust": {
+      "full_name": "ANRGUSC/rattle2rust",
+      "head_sha": "a8a50aa3f4acf49af11ebf80c95954db6bd532ee",
+      "bundle": "bundles/ANRGUSC__rattle2rust.tar.gz",
+      "bundle_bytes": 857375,
+      "lean_files": 394,
+      "sha256": "0ff92ba5052db67839948cf59e8e79601c29f7eaa47db9e4ccc18d54a7b77d99",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:53Z"
     }
   }
 }
