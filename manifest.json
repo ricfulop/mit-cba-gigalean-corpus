@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-27T06:40:24Z",
+  "updated_at_utc": "2026-12-27T12:35:20Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -8762,7 +8762,7 @@
       "lean_files": 625,
       "sha256": "8068bf47afa9a93c25582f3ff0f01ef7fec08a356ada6b7304d9d1089de79ad5",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T06:39:11Z"
+      "updated_at_utc": "2026-12-27T12:35:18Z"
     },
     "Bergschaf/lean-banach-tarski": {
       "full_name": "Bergschaf/lean-banach-tarski",
@@ -9522,7 +9522,7 @@
       "lean_files": 114,
       "sha256": "c1a0be67442805dd66fcd23d4e13b758efd0d99152ba700c51d92f345d6bc021",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T06:39:10Z"
+      "updated_at_utc": "2026-12-27T12:35:17Z"
     },
     "oOo0oOo/lean-lsp-mcp": {
       "full_name": "oOo0oOo/lean-lsp-mcp",
@@ -15921,7 +15921,7 @@
       "lean_files": 11,
       "sha256": "6d4f093b804e146d75f94498679e2226b59a224858104414bb0d0081d6c603b6",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T06:39:10Z"
+      "updated_at_utc": "2026-12-27T12:35:17Z"
     },
     "Gusanidas/lonely-runner-classification": {
       "full_name": "Gusanidas/lonely-runner-classification",
@@ -26181,7 +26181,7 @@
       "lean_files": 21,
       "sha256": "b05fc0e41ea5b42791b50299e09cd05229c3cb30d4575df6cc519b1a5078d114",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T06:39:09Z"
+      "updated_at_utc": "2026-12-27T12:35:17Z"
     },
     "patators-commits/erdos-30-sidon-5a-all-n": {
       "full_name": "patators-commits/erdos-30-sidon-5a-all-n",
@@ -26221,7 +26221,7 @@
       "lean_files": 13,
       "sha256": "2e7d910aaa6be42565c6dbfc9156d0aa03763edeff83a6d335b508487469c33f",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T06:39:10Z"
+      "updated_at_utc": "2026-12-27T12:35:17Z"
     },
     "TWildberger/jsp-000315-erdos381": {
       "full_name": "TWildberger/jsp-000315-erdos381",
@@ -31575,13 +31575,13 @@
     },
     "yuxuanfuego/formal-refutations": {
       "full_name": "yuxuanfuego/formal-refutations",
-      "head_sha": "9cfbd3fda054471129e9a8e9275003621f9b4816",
+      "head_sha": "d8adcb4beda4777a596a48935440a9b453dee619",
       "bundle": "bundles/yuxuanfuego__formal-refutations.tar.gz",
-      "bundle_bytes": 233185,
+      "bundle_bytes": 233168,
       "lean_files": 58,
-      "sha256": "a14fd38127530ab7c661ca1f10cab63ffcf02dddd828f623ef9974fa9b876d8c",
+      "sha256": "2d34dc46f558a475992b8835b4d0dc1cfc3465485ae172ada2fcaf8ac0fbe20e",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T06:39:11Z"
+      "updated_at_utc": "2026-12-27T12:35:18Z"
     },
     "ValorZard/lean-sdl-test": {
       "full_name": "ValorZard/lean-sdl-test",
@@ -32845,13 +32845,13 @@
     },
     "fgdorais/batteries-finite-streams": {
       "full_name": "fgdorais/batteries-finite-streams",
-      "head_sha": "7873f3525addbb934f776881a35a74ba26153af3",
+      "head_sha": "98f757e1565d77c8326276eb68394940719e524c",
       "bundle": "bundles/fgdorais__batteries-finite-streams.tar.gz",
-      "bundle_bytes": 18115,
+      "bundle_bytes": 18118,
       "lean_files": 10,
-      "sha256": "4eaaf308342d6467617d94d6a68b46155448b22b86523c74cba530faf1f6d86d",
+      "sha256": "aa83ed8fabaf31390744ddd3755ef78dca163f8730a61b958bf4a30f4fbf8fcd",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T06:39:09Z"
+      "updated_at_utc": "2026-12-27T12:35:17Z"
     },
     "tdzl2003/LeanEuclid": {
       "full_name": "tdzl2003/LeanEuclid",
@@ -41765,13 +41765,13 @@
     },
     "lfglabs-dev/lean-native": {
       "full_name": "lfglabs-dev/lean-native",
-      "head_sha": "feecddeb143bea71ded1b45958ccee2e714a637c",
+      "head_sha": "c006ee7bca9f575f2282a8c055d4e2805289946a",
       "bundle": "bundles/lfglabs-dev__lean-native.tar.gz",
-      "bundle_bytes": 3367852,
+      "bundle_bytes": 3437113,
       "lean_files": 964,
-      "sha256": "1bec1a5482cdd6719d90ac854b1c1daa7dc21b7cae3af277a5f46c1a1da9a360",
+      "sha256": "37e5746d3c8258b90cdef578c7389dd7d6b945725eeefa292f321061232c45dc",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T06:39:12Z"
+      "updated_at_utc": "2026-12-27T12:35:20Z"
     },
     "lfglabs-dev/ethereum-verification-benchmark": {
       "full_name": "lfglabs-dev/ethereum-verification-benchmark",
@@ -43971,7 +43971,7 @@
       "lean_files": 13,
       "sha256": "91d8efabda5af6f3f2b2443d1d7b9cb1c1a9a8b27ad9522a7fb162288c19552c",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T06:39:10Z"
+      "updated_at_utc": "2026-12-27T12:35:17Z"
     },
     "ixixi/rational-floor-seven-fifths-lean": {
       "full_name": "ixixi/rational-floor-seven-fifths-lean",
@@ -44035,13 +44035,13 @@
     },
     "mathdiscoveries/syt-hook-conjecture-refutation": {
       "full_name": "mathdiscoveries/syt-hook-conjecture-refutation",
-      "head_sha": "31eed1c2828f321d54cf133466a3ac7300e5235f",
+      "head_sha": "27537ed64c9fe448c0bf5d8de80c3ae0439fbed9",
       "bundle": "bundles/mathdiscoveries__syt-hook-conjecture-refutation.tar.gz",
-      "bundle_bytes": 386818,
+      "bundle_bytes": 386809,
       "lean_files": 66,
-      "sha256": "8410d8b0225fdbe470f9fa6390878289468a14323a9d5ac85a7d91f098641e04",
+      "sha256": "6a3afc49f4fa02ba098b4f9e5adcff743f5b16e5e7e647fbee40aaf4a808dcda",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T06:39:12Z"
+      "updated_at_utc": "2026-12-27T12:35:17Z"
     },
     "dracoanguis/temporal-graphs": {
       "full_name": "dracoanguis/temporal-graphs",
@@ -52541,7 +52541,7 @@
       "lean_files": 182,
       "sha256": "62c0d61028081b3a4758c13e35b3bb406c8694840f1709572f15ac4c6bcafc47",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T06:39:10Z"
+      "updated_at_utc": "2026-12-27T12:35:17Z"
     },
     "shaikidris/gallai-bowtie-removal": {
       "full_name": "shaikidris/gallai-bowtie-removal",
@@ -52765,13 +52765,13 @@
     },
     "hassanmunif/GameTheoryLib": {
       "full_name": "hassanmunif/GameTheoryLib",
-      "head_sha": "d1ca01601f03dfe1311ce7a220f94333f380e29c",
+      "head_sha": "ae4d46dcd52fcc622a6c5a888f3b439f39da1d69",
       "bundle": "bundles/hassanmunif__GameTheoryLib.tar.gz",
-      "bundle_bytes": 567485,
+      "bundle_bytes": 605784,
       "lean_files": 189,
-      "sha256": "2ee76fa411b19f586812d78fc885307ae23fd8a420832a9e184a33d113af5387",
+      "sha256": "fe4a269e04b42553016de13964d1c04b98f11ff605308d41b7f899747d9d6127",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T06:39:11Z"
+      "updated_at_utc": "2026-12-27T12:35:18Z"
     },
     "BochaoKong/permutohedron": {
       "full_name": "BochaoKong/permutohedron",
@@ -53031,7 +53031,7 @@
       "lean_files": 24,
       "sha256": "369edc347d86dd943d8765df6d8a5f7a8dda38b036ef767a6317b6866ceb094a",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T06:39:11Z"
+      "updated_at_utc": "2026-12-27T12:35:18Z"
     },
     "AIQ-Kitware/aiq-davis-kahan-1970-rotation-eigenvectgors-perturbation-formalization": {
       "full_name": "AIQ-Kitware/aiq-davis-kahan-1970-rotation-eigenvectgors-perturbation-formalization",
@@ -53105,13 +53105,13 @@
     },
     "rainshed/Lean4QIntegrability": {
       "full_name": "rainshed/Lean4QIntegrability",
-      "head_sha": "17aeb4857e76e3ab3983151facd3f7772405d2ca",
+      "head_sha": "bff81c2814a7b76a9f54dc90cf523cf6cddc84a5",
       "bundle": "bundles/rainshed__Lean4QIntegrability.tar.gz",
       "bundle_bytes": 988950,
       "lean_files": 503,
-      "sha256": "c8afd41392b383bb73beb5ffcecd78ba2d61f86358da82bd5daa23ed8e377cb8",
+      "sha256": "c5dfd29e0fd7774fa3bbda5dfe453552b9d98491def98d39380a52d2fea6f153",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T06:39:12Z"
+      "updated_at_utc": "2026-12-27T12:35:19Z"
     },
     "jconorgrogan/prime-minor-arcs-2-15": {
       "full_name": "jconorgrogan/prime-minor-arcs-2-15",
@@ -53345,13 +53345,13 @@
     },
     "qwopqwop200/AIRLean": {
       "full_name": "qwopqwop200/AIRLean",
-      "head_sha": "a9588597e65ba01194c57402585860201a82e557",
+      "head_sha": "8cf5bb80efee7fae2661c4e47bbe76a389a56c25",
       "bundle": "bundles/qwopqwop200__AIRLean.tar.gz",
-      "bundle_bytes": 2710394,
+      "bundle_bytes": 2705019,
       "lean_files": 539,
-      "sha256": "9d17f6d5b1ca362de1b2385d9e15695cddb41eaec1409999c77f962ad04c984c",
+      "sha256": "7fad0989439a08272ae36f522dced54cdf43f52ff3641b6a903b294c903a6e92",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T06:39:13Z"
+      "updated_at_utc": "2026-12-27T12:35:20Z"
     },
     "realazthat/zeta5-lean2": {
       "full_name": "realazthat/zeta5-lean2",
