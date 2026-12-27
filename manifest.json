@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-27T18:36:03Z",
+  "updated_at_utc": "2026-12-27T18:36:08Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -529,12 +529,12 @@
     },
     "teorth/erdosproblems": {
       "full_name": "teorth/erdosproblems",
-      "head_sha": "73d784cdcf6437a9f6964dbc903fcf424934d425",
+      "head_sha": "350b210f569a1dfc93ea1ba6a9d1ac02b44eab71",
       "bundle": null,
       "bundle_bytes": 0,
       "lean_files": 0,
       "status": "empty_no_lean",
-      "updated_at_utc": "2026-12-26T12:35:45Z"
+      "updated_at_utc": "2026-12-27T18:35:38Z"
     },
     "leanprover-community/physlib": {
       "full_name": "leanprover-community/physlib",
@@ -4467,13 +4467,13 @@
     },
     "NethermindEth/LeanCIL": {
       "full_name": "NethermindEth/LeanCIL",
-      "head_sha": "ca7c0673edf19a8e8a3ae2de4fa2054b7f0ea7eb",
+      "head_sha": "7ebff6febb520b4194c25675a9847e8c812a9a6c",
       "bundle": "bundles/NethermindEth__LeanCIL.tar.gz",
-      "bundle_bytes": 2528745,
-      "lean_files": 855,
-      "sha256": "bdcd17a7ec38ffb804bbbaa759bbe65199a6e0d73a724205cdb63b19b7df0680",
+      "bundle_bytes": 2611449,
+      "lean_files": 869,
+      "sha256": "96257e18835fc8d2d81aac9d17485c83d9f4cad8c7bcd91511d5a2e3c10b4256",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T12:35:46Z"
+      "updated_at_utc": "2026-12-27T18:35:38Z"
     },
     "math-xmum/Brouwer": {
       "full_name": "math-xmum/Brouwer",
@@ -15265,13 +15265,13 @@
     },
     "lana-agents/iut": {
       "full_name": "lana-agents/iut",
-      "head_sha": "5485dee5cc79d551e3c5bcc0e840ec7688e9cb1a",
+      "head_sha": "99a919663ee7e9379e635e7818375827c279bc9e",
       "bundle": "bundles/lana-agents__iut.tar.gz",
-      "bundle_bytes": 3540458,
-      "lean_files": 938,
-      "sha256": "9dfca522d2eb8e941942a9ec1ea85e90e265694254ed91af8359e217237b7bef",
+      "bundle_bytes": 3688309,
+      "lean_files": 980,
+      "sha256": "10213ea096245c0f9d4168a56ad6a6dae2216c5727e5817f6532a4b5f797f485",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T12:35:48Z"
+      "updated_at_utc": "2026-12-27T18:35:40Z"
     },
     "maebli/m-bus-parser": {
       "full_name": "maebli/m-bus-parser",
@@ -15295,13 +15295,13 @@
     },
     "twinheterodox/dirichlet-series": {
       "full_name": "twinheterodox/dirichlet-series",
-      "head_sha": "f126932f57fc0971d4393077ba592a2a1fb25d6b",
+      "head_sha": "06c9ae88298ce73b4e8aa1f4476c8d18c8f38920",
       "bundle": "bundles/twinheterodox__dirichlet-series.tar.gz",
-      "bundle_bytes": 1484514,
-      "lean_files": 939,
-      "sha256": "cab75b68645ab495627d88d1a345ddad0abf71c5e7f9be4c0cee2267b1b63aad",
+      "bundle_bytes": 1515256,
+      "lean_files": 976,
+      "sha256": "1762bb22e69047ad79c50ec65491d554c46459daa7c7ee6447018b1d48d0f586",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:35:50Z"
+      "updated_at_utc": "2026-12-27T18:35:40Z"
     },
     "ValentinStrach/eu-law-lean": {
       "full_name": "ValentinStrach/eu-law-lean",
@@ -16485,13 +16485,13 @@
     },
     "carlok/diaz-modulus-lean": {
       "full_name": "carlok/diaz-modulus-lean",
-      "head_sha": "5fbb7151c14defadf35c4d3a409aa21d6e38cfb4",
+      "head_sha": "535cf4e081d429ecbbcc78439319166f2674205b",
       "bundle": "bundles/carlok__diaz-modulus-lean.tar.gz",
-      "bundle_bytes": 1288495,
+      "bundle_bytes": 1288597,
       "lean_files": 782,
-      "sha256": "df9309976595907de794ea77910fb8d37ecbdeaafb789c6f4b317652b671166e",
+      "sha256": "856ef9000feb5625a925ad3694a725536986ef26a805b7848e85f1dcea0ebd04",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T12:35:47Z"
+      "updated_at_utc": "2026-12-27T18:35:38Z"
     },
     "icekylinx/math-research": {
       "full_name": "icekylinx/math-research",
@@ -26325,13 +26325,13 @@
     },
     "silverdavi/lonely-runner": {
       "full_name": "silverdavi/lonely-runner",
-      "head_sha": "77ba9c82f88daa93e3e0cbf6e91252538e9fa035",
+      "head_sha": "ea8426295aa5ff6289c7d58a08aafe73e344ab74",
       "bundle": "bundles/silverdavi__lonely-runner.tar.gz",
-      "bundle_bytes": 8435013,
-      "lean_files": 249,
-      "sha256": "38b67b36002f05133e74f0c0fab8d0d7436c78c58d576936f91db41241cfa412",
+      "bundle_bytes": 8518604,
+      "lean_files": 264,
+      "sha256": "d4ba715cdc44fea3e4067be46f010cbf77209b12ea0fc4d93f433399d12166d8",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T18:35:07Z"
+      "updated_at_utc": "2026-12-27T18:35:38Z"
     },
     "Ranbaixin/base-three-cofactors": {
       "full_name": "Ranbaixin/base-three-cofactors",
@@ -38565,13 +38565,13 @@
     },
     "catskillsresearch/rahimi-eftekhari-2014": {
       "full_name": "catskillsresearch/rahimi-eftekhari-2014",
-      "head_sha": "60e1587da4c13c4140ba26382f22b09d91b6e265",
+      "head_sha": "a2375a69d30ddd109e0d4ea2f777ab499dcc00e7",
       "bundle": "bundles/catskillsresearch__rahimi-eftekhari-2014.tar.gz",
-      "bundle_bytes": 53059,
+      "bundle_bytes": 54167,
       "lean_files": 10,
-      "sha256": "fdd755bb603c40e7eefe938d719ad3863475aacfd899203f63d8c9caf71972b3",
+      "sha256": "0bf1c31b5c3fda1196ef48eb6b75bf8e82678d52e9dc21943a56015d04e09a59",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:35:46Z"
+      "updated_at_utc": "2026-12-27T18:35:40Z"
     },
     "Asaka-Astronage/erdos-logarithmic-representations": {
       "full_name": "Asaka-Astronage/erdos-logarithmic-representations",
@@ -55632,6 +55632,86 @@
       "sha256": "4c4dc6d9b6e970e2354152628a24a490bf977b535631aa9d492b1b1e734eeee9",
       "status": "updated",
       "updated_at_utc": "2026-12-27T18:35:35Z"
+    },
+    "betalyra/haus-fmt": {
+      "full_name": "betalyra/haus-fmt",
+      "head_sha": "52cbe2fba33512b4638e785ace18244c42a114ec",
+      "bundle": "bundles/betalyra__haus-fmt.tar.gz",
+      "bundle_bytes": 1344115,
+      "lean_files": 251,
+      "sha256": "2ee59189daf356942777b1947d977d821559eaadce430540576e43298eb79f39",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:35:36Z"
+    },
+    "KDS5601/Korean_Law_Lean": {
+      "full_name": "KDS5601/Korean_Law_Lean",
+      "head_sha": "7eaaac4d071ae52995b4f58b26b2fa5c7f0f50f1",
+      "bundle": "bundles/KDS5601__Korean_Law_Lean.tar.gz",
+      "bundle_bytes": 26041098,
+      "lean_files": 1509,
+      "sha256": "0a65af41af78fcf7635c1f99117361c9627964a43f1e98eaef73c93c9603c8cb",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:35:36Z"
+    },
+    "aiharry31/NTIL-CQBS": {
+      "full_name": "aiharry31/NTIL-CQBS",
+      "head_sha": "9e504e942d99ec297f23d217ea53d416c220ddb7",
+      "bundle": "bundles/aiharry31__NTIL-CQBS.tar.gz",
+      "bundle_bytes": 407487,
+      "lean_files": 53,
+      "sha256": "7daabc2df5203e4a9c0d3f0059394bef4313c29c9c2130f6f59fc50fec85f65a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:35:37Z"
+    },
+    "Grativy6/rh_proof_redteam": {
+      "full_name": "Grativy6/rh_proof_redteam",
+      "head_sha": "d68debfd48ce67bdaf03eb0a256198c9a7b9f82d",
+      "bundle": "bundles/Grativy6__rh_proof_redteam.tar.gz",
+      "bundle_bytes": 399336,
+      "lean_files": 186,
+      "sha256": "956d73b9a9568f124dcc0372bc3632953412cc0475c058ecc4ec3f3b56396924",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:35:37Z"
+    },
+    "bio-ontology-research-group/lean-semantic-web": {
+      "full_name": "bio-ontology-research-group/lean-semantic-web",
+      "head_sha": "1f18584874b4cd5256baf3263b8eeef5383c4d37",
+      "bundle": "bundles/bio-ontology-research-group__lean-semantic-web.tar.gz",
+      "bundle_bytes": 5946914,
+      "lean_files": 1408,
+      "sha256": "7e886a17c064870d60f64a09a5b701bd3903699ea7e1290bea2bb27619b092b0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:35:38Z"
+    },
+    "Proektsoft-EOOD/ModAB-Root-Finding": {
+      "full_name": "Proektsoft-EOOD/ModAB-Root-Finding",
+      "head_sha": "a7b1fc2b40a7b5f44c791419d034033c8d36ee38",
+      "bundle": "bundles/Proektsoft-EOOD__ModAB-Root-Finding.tar.gz",
+      "bundle_bytes": 1013274,
+      "lean_files": 30,
+      "sha256": "ca94afed4d9d846b4028d84eb49524cee99a0bc19ac61c7f7acb8eff8d965e01",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:35:39Z"
+    },
+    "jordw/leanto": {
+      "full_name": "jordw/leanto",
+      "head_sha": "0fdf2c0e11e5476a32648692123676208437c99f",
+      "bundle": "bundles/jordw__leanto.tar.gz",
+      "bundle_bytes": 1630548,
+      "lean_files": 700,
+      "sha256": "3f0a96151b288eaa05d1c5640445e9922719020f50177dd8f2ad5f80e1867bcf",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:35:39Z"
+    },
+    "mischa-thisness/physproof-system": {
+      "full_name": "mischa-thisness/physproof-system",
+      "head_sha": "00565d0d7ae281a30d96ddac757b3bc01e17dfd7",
+      "bundle": "bundles/mischa-thisness__physproof-system.tar.gz",
+      "bundle_bytes": 1024890,
+      "lean_files": 118,
+      "sha256": "8de591efd4b142118842d648e8a647c99621747f9c6bbdd4aa3b34669f2b2c43",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:35:41Z"
     }
   }
 }
