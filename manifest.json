@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-27T18:37:46Z",
+  "updated_at_utc": "2026-12-27T18:38:15Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -2407,13 +2407,13 @@
     },
     "strata-org/Strata": {
       "full_name": "strata-org/Strata",
-      "head_sha": "7523c910012c39bbdf28d693ce39f240d43f6127",
+      "head_sha": "202143c3fcdc929a08183b44a71bfb0f63da8dfd",
       "bundle": "bundles/strata-org__Strata.tar.gz",
-      "bundle_bytes": 13598348,
-      "lean_files": 2897,
-      "sha256": "2865c12710017b192139d7e4b0b8b4879ac655211ff6feec13690334f3fabfa7",
+      "bundle_bytes": 13701629,
+      "lean_files": 2919,
+      "sha256": "a7946c96a934074919265dc0f1f71ed38c5b5a0274070549af379e3b659a1a2f",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T06:40:08Z"
+      "updated_at_utc": "2026-12-27T18:37:59Z"
     },
     "Verified-zkEVM/leanerVM": {
       "full_name": "Verified-zkEVM/leanerVM",
@@ -16395,13 +16395,13 @@
     },
     "leobon12/lean-formalizations": {
       "full_name": "leobon12/lean-formalizations",
-      "head_sha": "d4fb739046b922d5b65f1a2ea04eed652427b0b7",
+      "head_sha": "45e87fc8d0b4d4d203fc1acf29485fa5aed195b7",
       "bundle": "bundles/leobon12__lean-formalizations.tar.gz",
-      "bundle_bytes": 71388920,
-      "lean_files": 28032,
-      "sha256": "d5e1d1e87beca1b448c03097e25c5df375ce45fe2a044e083651712de8176b94",
+      "bundle_bytes": 76665153,
+      "lean_files": 29888,
+      "sha256": "b8690acc42448338f4659880465efd6f997d27de08c6e47bb62ae106cfcea097",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:43:48Z"
+      "updated_at_utc": "2026-12-27T18:38:14Z"
     },
     "nickgou-nuke/info-geometry-lean": {
       "full_name": "nickgou-nuke/info-geometry-lean",
@@ -18685,13 +18685,13 @@
     },
     "shalunov/math": {
       "full_name": "shalunov/math",
-      "head_sha": "5a85ee0f9bf56b034a0bec8ce13534fd9b281432",
+      "head_sha": "65c8c7c05c8a3e8720cc1df800f6fd043f3a7ea6",
       "bundle": "bundles/shalunov__math.tar.gz",
-      "bundle_bytes": 20132404,
-      "lean_files": 9104,
-      "sha256": "9fb0db8169a727bc19718ebe8805b8b59acba7380b7ff5ce3b9138c43d1bd6a9",
+      "bundle_bytes": 34745050,
+      "lean_files": 18872,
+      "sha256": "7cb0ffcae35945592e4baf4718e71d5d35617d8736da792a2b50b30a8fceca09",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T06:39:58Z"
+      "updated_at_utc": "2026-12-27T18:37:53Z"
     },
     "builtin-pb/Lachesis": {
       "full_name": "builtin-pb/Lachesis",
@@ -29675,13 +29675,13 @@
     },
     "catid/wirehair": {
       "full_name": "catid/wirehair",
-      "head_sha": "2bc931e2ccbb8c96fed8997412c0d9334fe534d9",
+      "head_sha": "06ddf9600f81d797e63c0913af802d14191753e3",
       "bundle": "bundles/catid__wirehair.tar.gz",
-      "bundle_bytes": 65126,
+      "bundle_bytes": 64689,
       "lean_files": 10,
-      "sha256": "54f0551ea633265dd3e392aa9d87bceb92fb58f1fc73bdd01afa8b310ee4d9aa",
+      "sha256": "1ee978206981f15adbbcfd52fe06befcd10b9f7908f74eb624fa6939e73d2a78",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T18:36:06Z"
+      "updated_at_utc": "2026-12-27T18:38:15Z"
     },
     "h-lu/stlc3-switching-complexity": {
       "full_name": "h-lu/stlc3-switching-complexity",
@@ -56512,6 +56512,116 @@
       "sha256": "c5a590eff76ecd9d6574a0b8f6b047d7918eec25488bc557b2a4fac6e87b7887",
       "status": "updated",
       "updated_at_utc": "2026-12-27T18:37:46Z"
+    },
+    "vwulf/ettuge": {
+      "full_name": "vwulf/ettuge",
+      "head_sha": "db271cb1737c2ae448dd3aabefa4f4fed9201bc3",
+      "bundle": "bundles/vwulf__ettuge.tar.gz",
+      "bundle_bytes": 1275581,
+      "lean_files": 485,
+      "sha256": "ccd313e50d369690e790770828802687075cf5a256dd6391e7bf58ae8bf69b24",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:37:46Z"
+    },
+    "xaviercallens/SocrateAI-Scientific-Agora-LeanMaster": {
+      "full_name": "xaviercallens/SocrateAI-Scientific-Agora-LeanMaster",
+      "head_sha": "e5d0f8ae91a7388cd79460c6cfa8abcfcb601bb5",
+      "bundle": "bundles/xaviercallens__SocrateAI-Scientific-Agora-LeanMaster.tar.gz",
+      "bundle_bytes": 6020327,
+      "lean_files": 910,
+      "sha256": "9a888986ebbc6aa9e3f33ac18e4a377da2213807573fb5bc6df6b223689d60ff",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:37:50Z"
+    },
+    "Astrmira/geometric-algorithms-and-complexity": {
+      "full_name": "Astrmira/geometric-algorithms-and-complexity",
+      "head_sha": "82b3306dcb4d64307b04c95854d425bc944303137e2280c111cbf341e227a605",
+      "bundle": "bundles/Astrmira__geometric-algorithms-and-complexity.tar.gz",
+      "bundle_bytes": 3714193,
+      "lean_files": 2607,
+      "sha256": "e3f5b164b541ef7b6f88347d8350af9aa5e039c6f2df6107dc2f280f79b2c748",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:37:50Z"
+    },
+    "mizar/PseudoPrimeLean": {
+      "full_name": "mizar/PseudoPrimeLean",
+      "head_sha": "9e78eb7c6cc958e14f6c6463de9484f442ee44be",
+      "bundle": "bundles/mizar__PseudoPrimeLean.tar.gz",
+      "bundle_bytes": 16774047,
+      "lean_files": 7888,
+      "sha256": "0be503e21cf630a06224d7be2303d2b882abaa7a2ab8b39137132bc798ba1656",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:37:51Z"
+    },
+    "BIOSxDELIRIUM/records-and-proofs": {
+      "full_name": "BIOSxDELIRIUM/records-and-proofs",
+      "head_sha": "adde5909974b4d2837569d62febf7b54e3f621d1",
+      "bundle": "bundles/BIOSxDELIRIUM__records-and-proofs.tar.gz",
+      "bundle_bytes": 582252,
+      "lean_files": 247,
+      "sha256": "2c1faa1b75be26c1122f81cf8d8d61dfa168b9c56cb5cb4d61a2367825286baf",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:37:54Z"
+    },
+    "EmergenceByDesign/The-Lambda-Principle-of-Irreducibility": {
+      "full_name": "EmergenceByDesign/The-Lambda-Principle-of-Irreducibility",
+      "head_sha": "363a8a787879ad90c1a07c485a315517574f39d0",
+      "bundle": "bundles/EmergenceByDesign__The-Lambda-Principle-of-Irreducibility.tar.gz",
+      "bundle_bytes": 45144,
+      "lean_files": 11,
+      "sha256": "ca7939a89cabef45efd5b25e626dc047ba41eaabdb62a43be2695423b4d6d2ac",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:37:55Z"
+    },
+    "xaviercallens/SocrateAI-Scientific-Agora-RamanujanNeuroSymbolic": {
+      "full_name": "xaviercallens/SocrateAI-Scientific-Agora-RamanujanNeuroSymbolic",
+      "head_sha": "c7329d7ad408c4ecc00a4f978019db682802a413",
+      "bundle": "bundles/xaviercallens__SocrateAI-Scientific-Agora-RamanujanNeuroSymbolic.tar.gz",
+      "bundle_bytes": 707095,
+      "lean_files": 254,
+      "sha256": "e53d0b6c7c0182d339b6a401b2477ad84b4e0f9560b32d55da6397680d4c9397",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:37:55Z"
+    },
+    "ai-native-research/OpenSciLang": {
+      "full_name": "ai-native-research/OpenSciLang",
+      "head_sha": "e35546d9e1b28b858c9a188201aff0bcc6eb60d8",
+      "bundle": "bundles/ai-native-research__OpenSciLang.tar.gz",
+      "bundle_bytes": 4371115,
+      "lean_files": 353,
+      "sha256": "8c604e101a3f417608adc4686e6e82f19dc2b4c7265c702ba02f2b2181ad4e41",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:38:05Z"
+    },
+    "alpha-squared-labs/Lean-Dimension-Growth": {
+      "full_name": "alpha-squared-labs/Lean-Dimension-Growth",
+      "head_sha": "6028a8af57564ce72401c12d79e54b9526a07e45",
+      "bundle": "bundles/alpha-squared-labs__Lean-Dimension-Growth.tar.gz",
+      "bundle_bytes": 90142656,
+      "lean_files": 30964,
+      "sha256": "74f005231e5af6fe139ed339c0d50083c7bbb0b487cfc79d8494af0cd07027a4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:38:05Z"
+    },
+    "nasqret/langton": {
+      "full_name": "nasqret/langton",
+      "head_sha": "d524fae9ac680cd028166d95046640168e119d97",
+      "bundle": "bundles/nasqret__langton.tar.gz",
+      "bundle_bytes": 316869,
+      "lean_files": 80,
+      "sha256": "08172d37145300318f3c419231b6afc26a2b87d17e0da0494617bd337474d909",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:38:07Z"
+    },
+    "DavidFox998/steward-counting": {
+      "full_name": "DavidFox998/steward-counting",
+      "head_sha": "087f42d9d0f614858bdf339b2f00d1fd868503d5",
+      "bundle": "bundles/DavidFox998__steward-counting.tar.gz",
+      "bundle_bytes": 22024396,
+      "lean_files": 1228,
+      "sha256": "a498e451488908281650f70461d2cb39c583404accc77179ba67fbd039537ede",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:38:13Z"
     }
   }
 }
