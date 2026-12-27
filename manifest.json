@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-27T18:36:34Z",
+  "updated_at_utc": "2026-12-27T18:36:49Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -2267,13 +2267,13 @@
     },
     "LionSR/QICLean": {
       "full_name": "LionSR/QICLean",
-      "head_sha": "158c888cee6118794a63d23e08d4cb139d62e47c",
+      "head_sha": "12138e4154f56717b8935efd81e66c165050c446",
       "bundle": "bundles/LionSR__QICLean.tar.gz",
-      "bundle_bytes": 7792192,
-      "lean_files": 2290,
-      "sha256": "4c9d471e088ee2f437ab1fd53a31bd5efd344c1cd1290fff4fec6e12136a8f5a",
+      "bundle_bytes": 8298896,
+      "lean_files": 2450,
+      "sha256": "4917a04791252f1becb3562c4eb4a075835a92dfb4ca85dcef808fe7cddc5dfe",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T06:40:03Z"
+      "updated_at_utc": "2026-12-27T18:36:45Z"
     },
     "Verified-zkEVM/clean": {
       "full_name": "Verified-zkEVM/clean",
@@ -4487,13 +4487,13 @@
     },
     "lfglabs-dev/verity": {
       "full_name": "lfglabs-dev/verity",
-      "head_sha": "6fa159916bc9143ead35e61e078e1a1094d948b5",
+      "head_sha": "3a4271c595aec422d4bab0c45efd6dbfbcce0790",
       "bundle": "bundles/lfglabs-dev__verity.tar.gz",
-      "bundle_bytes": 4745267,
-      "lean_files": 1463,
-      "sha256": "b46b1c5d3ce65b47d748b2c87846d9dfad9bb444b4379055ac8004f1cf776832",
+      "bundle_bytes": 4746702,
+      "lean_files": 1464,
+      "sha256": "3703c553e819c4482c1cf39c79747646bea02828954e2fbaabac84e21de68228",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:36:12Z"
+      "updated_at_utc": "2026-12-27T18:36:37Z"
     },
     "cristianoc/TScert": {
       "full_name": "cristianoc/TScert",
@@ -10485,13 +10485,13 @@
     },
     "aeyakovenko/percolator-lean": {
       "full_name": "aeyakovenko/percolator-lean",
-      "head_sha": "8504f03c9fceba94c1f2bf6dcb0d2b74b3236329",
+      "head_sha": "26b0e06d26e6dd5a732229a7dab22d486603645c",
       "bundle": "bundles/aeyakovenko__percolator-lean.tar.gz",
-      "bundle_bytes": 2540259,
-      "lean_files": 886,
-      "sha256": "2cb2d5a23e979ee6afb355bc9737f4bc3502ce41c14e30aaa04552403a76d13f",
+      "bundle_bytes": 2550573,
+      "lean_files": 892,
+      "sha256": "065b2ff8c445b070477922e9e4aad9d3d150d856e0351c63f5b7bfa74b4ce43a",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T12:36:17Z"
+      "updated_at_utc": "2026-12-27T18:36:37Z"
     },
     "nomeata/lean-inductive-models": {
       "full_name": "nomeata/lean-inductive-models",
@@ -13855,13 +13855,13 @@
     },
     "wispiANt/lean-proofs": {
       "full_name": "wispiANt/lean-proofs",
-      "head_sha": "d08d54b76ac066c16177b15cf8d1d7f68ba0538e",
+      "head_sha": "91a54f8d3c14f63d7c34464c257c2b356fb383a4",
       "bundle": "bundles/wispiANt__lean-proofs.tar.gz",
-      "bundle_bytes": 43041039,
-      "lean_files": 10479,
-      "sha256": "756b9580ff0f2dfff5f828c882e6a3d7bc76a947b1db4ce2f1045ebd6e4e91eb",
+      "bundle_bytes": 46601847,
+      "lean_files": 11558,
+      "sha256": "550bf745f7487bdcc1f7b4bac2f31d76d9cbbba540dad44589bc177b353d36fd",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T12:36:23Z"
+      "updated_at_utc": "2026-12-27T18:36:43Z"
     },
     "xliu2022/singleton-transfer-lean": {
       "full_name": "xliu2022/singleton-transfer-lean",
@@ -29635,13 +29635,13 @@
     },
     "IgnatiusPang/collatz-lean4-draft-manuscripts": {
       "full_name": "IgnatiusPang/collatz-lean4-draft-manuscripts",
-      "head_sha": "51a452059a228b87cb6aa782ae5a68be04d0e343",
+      "head_sha": "7b196ac14c09b0e0cc3c87cb152109fc23901552",
       "bundle": "bundles/IgnatiusPang__collatz-lean4-draft-manuscripts.tar.gz",
-      "bundle_bytes": 6445408,
-      "lean_files": 1025,
-      "sha256": "407fdd50ff5e9b3bbad726fec4574b0cf10520736cd1b2f02c31b1781942570d",
+      "bundle_bytes": 7216218,
+      "lean_files": 1152,
+      "sha256": "93beb8e3d092406d13a10cd37df1bc444173144f06ba5a7aa15f28229d761120",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T12:36:02Z"
+      "updated_at_utc": "2026-12-27T18:36:41Z"
     },
     "joangorting/ainders-marton-pfr-18a-palomar": {
       "full_name": "joangorting/ainders-marton-pfr-18a-palomar",
@@ -56112,6 +56112,106 @@
       "sha256": "98b1f05c6eb5dccaa2ceb6a906bb5a923b9d1d46674b3fdae1968939eae056dd",
       "status": "updated",
       "updated_at_utc": "2026-12-27T18:36:34Z"
+    },
+    "thepok/PI": {
+      "full_name": "thepok/PI",
+      "head_sha": "43bc127d838ea8c69efff20e8d8bff8075d94b09",
+      "bundle": "bundles/thepok__PI.tar.gz",
+      "bundle_bytes": 1647043,
+      "lean_files": 404,
+      "sha256": "ea17961af097fba685d729f95a567befcf35a49fde2371db3966366f6f012aa2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:36:35Z"
+    },
+    "gengyoubo/collatzresearch": {
+      "full_name": "gengyoubo/collatzresearch",
+      "head_sha": "4a29f4fc78782d66ff7f1136d0acf095288fa8c7",
+      "bundle": "bundles/gengyoubo__collatzresearch.tar.gz",
+      "bundle_bytes": 314353,
+      "lean_files": 108,
+      "sha256": "5fc0712eebfc96f90a822dc4bdcf5396bd1a84e531d59c99e9f34aa9e29fdf9c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:36:35Z"
+    },
+    "CrocSwap/CertiFFI": {
+      "full_name": "CrocSwap/CertiFFI",
+      "head_sha": "705312cbcd5c8fa3e85c607b04537e9d033eef33",
+      "bundle": "bundles/CrocSwap__CertiFFI.tar.gz",
+      "bundle_bytes": 4851974,
+      "lean_files": 3766,
+      "sha256": "33095a3454180e5f76bb58e2ee6148fa9fea31abb274b49ad46d0afc21b18180",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:36:36Z"
+    },
+    "theironchef/cads-last-stand": {
+      "full_name": "theironchef/cads-last-stand",
+      "head_sha": "14ba37dc97e1f48ba780caa9ad07565d5ba4ae81",
+      "bundle": "bundles/theironchef__cads-last-stand.tar.gz",
+      "bundle_bytes": 456016,
+      "lean_files": 43,
+      "sha256": "77fdb40e31e33b1b2a9c019a0dce3bbe7f936e10bd9a796e89f731f96992da98",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:36:38Z"
+    },
+    "seven0070/noether": {
+      "full_name": "seven0070/noether",
+      "head_sha": "a40668896e9e3808831d0d410e3557914d5ee1c3",
+      "bundle": "bundles/seven0070__noether.tar.gz",
+      "bundle_bytes": 4219311,
+      "lean_files": 20,
+      "sha256": "c6c6249f807cf41983ba3b34bf31c85c7f7c8c69c24d0b7293e13f9f2c804528",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:36:40Z"
+    },
+    "ascrivener/jam-lean": {
+      "full_name": "ascrivener/jam-lean",
+      "head_sha": "3e04f2816255109914b34ac322c891c804f72caf",
+      "bundle": "bundles/ascrivener__jam-lean.tar.gz",
+      "bundle_bytes": 12186451,
+      "lean_files": 1802,
+      "sha256": "d4658266828a33fc8007f3b32ee253b78798a5ea05752f54e793edc376865f1c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:36:42Z"
+    },
+    "elazarg/VegasCore": {
+      "full_name": "elazarg/VegasCore",
+      "head_sha": "35a5553733be9b4632ab145ec2fcc7af705f8d0d",
+      "bundle": "bundles/elazarg__VegasCore.tar.gz",
+      "bundle_bytes": 2153683,
+      "lean_files": 1074,
+      "sha256": "417fede9edac8a3fb6b5afe743a7f6af3fbb8e81eb12fe68814115f753b73c9d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:36:44Z"
+    },
+    "ssenge/LAIF": {
+      "full_name": "ssenge/LAIF",
+      "head_sha": "4c4c97c223aa8e518a47161f5e5409a48c6e4e3e",
+      "bundle": "bundles/ssenge__LAIF.tar.gz",
+      "bundle_bytes": 8741951,
+      "lean_files": 3545,
+      "sha256": "a2195f16b31b2c8abccbc63922ff0c48c59f426af62d63b743771be7fde34dc0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:36:46Z"
+    },
+    "a16z/binary-jolt": {
+      "full_name": "a16z/binary-jolt",
+      "head_sha": "d73ff08bfa547510ab75260f16bacc932f763b8e",
+      "bundle": "bundles/a16z__binary-jolt.tar.gz",
+      "bundle_bytes": 9531912,
+      "lean_files": 3069,
+      "sha256": "7ba02e80610e393885b89b8a725bc5924dfca6c7afc9877249b5d474faf86991",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:36:48Z"
+    },
+    "leonardopedro/timepiece": {
+      "full_name": "leonardopedro/timepiece",
+      "head_sha": "2210b07a1e075b584811a4e89d20acfc0c3ff870",
+      "bundle": "bundles/leonardopedro__timepiece.tar.gz",
+      "bundle_bytes": 13835754,
+      "lean_files": 2734,
+      "sha256": "bb8cb6bb4c75613e1f308fee3b0f40644c22272e4e6b2b18b08737b35d6f0f40",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:36:49Z"
     }
   }
 }
