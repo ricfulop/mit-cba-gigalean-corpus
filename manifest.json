@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-27T12:36:21Z",
+  "updated_at_utc": "2026-12-27T18:34:18Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -20645,13 +20645,13 @@
     },
     "mathdiscoveries/additive-carry-kleitman-popcount-three": {
       "full_name": "mathdiscoveries/additive-carry-kleitman-popcount-three",
-      "head_sha": "e966a2c0da2a898ae09ec2e25e4904ace1d9904b",
+      "head_sha": "656a1eb672bf521069f6213754a5076b0fc1222e",
       "bundle": "bundles/mathdiscoveries__additive-carry-kleitman-popcount-three.tar.gz",
-      "bundle_bytes": 19629,
+      "bundle_bytes": 19877,
       "lean_files": 7,
-      "sha256": "f7e0403dc1b6f1c8732c5d0f0fac2b9ce785be955fcbd6a74751ea2301152e07",
+      "sha256": "07bc14adcc10b76c9fddf0c5b9cc05d30a756843c0bc901bf0d750795e1da2f2",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T12:34:23Z"
+      "updated_at_utc": "2026-12-27T18:34:18Z"
     },
     "PalomarRegistry/PalomarTemplate": {
       "full_name": "PalomarRegistry/PalomarTemplate",
@@ -23435,13 +23435,13 @@
     },
     "mathdiscoveries/arxiv-1901-07502-palindromic-subseq-no-triple": {
       "full_name": "mathdiscoveries/arxiv-1901-07502-palindromic-subseq-no-triple",
-      "head_sha": "27f3173d0230ba5e9c7d22b0041c46b6e92bab9d",
+      "head_sha": "55364566c0a43131d19f2bc7f5e1638c0fa4046d",
       "bundle": "bundles/mathdiscoveries__arxiv-1901-07502-palindromic-subseq-no-triple.tar.gz",
-      "bundle_bytes": 14021,
+      "bundle_bytes": 14020,
       "lean_files": 9,
-      "sha256": "552777b704528ff6ad6a8521bc329a1156d91f238c70e3aafa4b226b63cbd7a8",
+      "sha256": "4e5a09b6a9db5d324e190e881c26a814e80f8a92f7a49f5cea37d505dbbb368a",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T18:34:31Z"
+      "updated_at_utc": "2026-12-27T18:34:17Z"
     },
     "liuhua3251/erdos-1127-davies": {
       "full_name": "liuhua3251/erdos-1127-davies",
@@ -27285,13 +27285,13 @@
     },
     "Paulee314/oeis-a338483-lean": {
       "full_name": "Paulee314/oeis-a338483-lean",
-      "head_sha": "fab10e2ccc66090cca5041018a91bcc3947897d1",
+      "head_sha": "873767ba147f2f6a4f3d1a59bd515b9c4a11fc5a",
       "bundle": "bundles/Paulee314__oeis-a338483-lean.tar.gz",
-      "bundle_bytes": 20788,
+      "bundle_bytes": 20790,
       "lean_files": 6,
-      "sha256": "9244445c2f110054b7cae719fa82872e8ff662116df6a2a22d6a18d27a58452d",
+      "sha256": "9d488861369904d1a35f7298817426c3037b264e479e567b4c31d17a6ab674fb",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T18:34:31Z"
+      "updated_at_utc": "2026-12-27T18:34:17Z"
     },
     "barislabs/waring-repeated-blocks": {
       "full_name": "barislabs/waring-repeated-blocks",
@@ -53712,6 +53712,126 @@
       "sha256": "3185f01d2a69cfa84d0ff0ce6cefdcbe343b302420e73e80fa5d18cfd71372d6",
       "status": "updated",
       "updated_at_utc": "2026-12-27T12:36:15Z"
+    },
+    "brendanzab/lean-holes": {
+      "full_name": "brendanzab/lean-holes",
+      "head_sha": "73655ac3b1cc1e1466b8172b2a499d758b45113b",
+      "bundle": "bundles/brendanzab__lean-holes.tar.gz",
+      "bundle_bytes": 4768,
+      "lean_files": 5,
+      "sha256": "db3083cf199c5cbd2d2ffb141f565deb5b20d5b9e71a7be916fd7449614a3e2b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:16Z"
+    },
+    "ssomayyajula/linear": {
+      "full_name": "ssomayyajula/linear",
+      "head_sha": "dcf28df05e06da1b4fc76bce61b8fa0741300dc8",
+      "bundle": "bundles/ssomayyajula__linear.tar.gz",
+      "bundle_bytes": 4941,
+      "lean_files": 7,
+      "sha256": "50162e8ebbcab54b1bc6a3adf99acb9d6e3c5c38796bba97632f800b71b541e0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:16Z"
+    },
+    "agusakov/category-theory-game": {
+      "full_name": "agusakov/category-theory-game",
+      "head_sha": "652dd7e90ae706643b2a597e2c938403653e167d",
+      "bundle": "bundles/agusakov__category-theory-game.tar.gz",
+      "bundle_bytes": 5323,
+      "lean_files": 21,
+      "sha256": "e30051680dac398a0ffcab06a2751c1a7c6b2c936d5898a83e7eaa4f8975b5be",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:16Z"
+    },
+    "haddadadem618-arch/Erdos-Straus-Modular-Lean4": {
+      "full_name": "haddadadem618-arch/Erdos-Straus-Modular-Lean4",
+      "head_sha": "e2c9904a66d94c74db0cc1c5c6fa5caa727874ef",
+      "bundle": "bundles/haddadadem618-arch__Erdos-Straus-Modular-Lean4.tar.gz",
+      "bundle_bytes": 5100,
+      "lean_files": 1,
+      "sha256": "8384f43ce6ab26bc6c919575d7da436245eee7a2950272c40b78ac519cb13ee1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:16Z"
+    },
+    "leanprover-community/axiom-audit": {
+      "full_name": "leanprover-community/axiom-audit",
+      "head_sha": "71f37dd8ec8f15804551fcd38f5915c698803662",
+      "bundle": "bundles/leanprover-community__axiom-audit.tar.gz",
+      "bundle_bytes": 11616,
+      "lean_files": 2,
+      "sha256": "3dd8991a4ea29bb767a6c601aff2452ffdcdc7321e43246116331b2158a8b975",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:16Z"
+    },
+    "AccessNotEssence/Dedekind-1888": {
+      "full_name": "AccessNotEssence/Dedekind-1888",
+      "head_sha": "c102997cdbc0f664898dc5a3635a1d2e6c7f4fd9",
+      "bundle": "bundles/AccessNotEssence__Dedekind-1888.tar.gz",
+      "bundle_bytes": 5869,
+      "lean_files": 1,
+      "sha256": "988a8e9cbf4eaa93c3ab80872737a2fe3fc31165bd19af6a811e0e9371dcf841",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:16Z"
+    },
+    "chasenorman/Canonical-min": {
+      "full_name": "chasenorman/Canonical-min",
+      "head_sha": "f8a1d31be038ff974d79c62e5781163b52189361",
+      "bundle": "bundles/chasenorman__Canonical-min.tar.gz",
+      "bundle_bytes": 15760,
+      "lean_files": 11,
+      "sha256": "051fd534843a1436e497947fb40bfdd30813a5b5f4ff9b79a9ba61b5d203d690",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:16Z"
+    },
+    "nyuichi/LeanHOL": {
+      "full_name": "nyuichi/LeanHOL",
+      "head_sha": "8190f2d4234f0f39c9e7b5612e552e72ab002798",
+      "bundle": "bundles/nyuichi__LeanHOL.tar.gz",
+      "bundle_bytes": 7397,
+      "lean_files": 4,
+      "sha256": "3b190e47026255abdbad23ba501cdfafe3356a5c70f4bb429ecb7ae5cac863d0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:17Z"
+    },
+    "kim-em/name-the-biggest-number": {
+      "full_name": "kim-em/name-the-biggest-number",
+      "head_sha": "d28de1837725e48a0fd3482f1f45d0cafb174648",
+      "bundle": "bundles/kim-em__name-the-biggest-number.tar.gz",
+      "bundle_bytes": 13713,
+      "lean_files": 13,
+      "sha256": "98e79650a7f3c9b8573c338ff5909775de4fd532a8291537fc80dd44710007e0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:17Z"
+    },
+    "smirnov-in/lean-ium-fall-2026": {
+      "full_name": "smirnov-in/lean-ium-fall-2026",
+      "head_sha": "beee5cb9d0d3436f90b54b8a20f118e82a033d32",
+      "bundle": "bundles/smirnov-in__lean-ium-fall-2026.tar.gz",
+      "bundle_bytes": 22749,
+      "lean_files": 10,
+      "sha256": "37696b30409254ceb73f339d2da0e8b3598ecac58d278664bdb69e18406ffe6e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:17Z"
+    },
+    "AccessNotEssence/Continuum-Hypothesis": {
+      "full_name": "AccessNotEssence/Continuum-Hypothesis",
+      "head_sha": "2ecbe92fbc0855a9e1c505270bd481441e093ac9",
+      "bundle": "bundles/AccessNotEssence__Continuum-Hypothesis.tar.gz",
+      "bundle_bytes": 20912,
+      "lean_files": 6,
+      "sha256": "a0dfded6cfc1a383b2037405abbe3b7cf3836733927000a351afd0a851b99a53",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:18Z"
+    },
+    "Rageking8/lean-no-axiom-theorems": {
+      "full_name": "Rageking8/lean-no-axiom-theorems",
+      "head_sha": "8b558866fd6e9aecbc505ae9901dfc4c79ce5e22",
+      "bundle": "bundles/Rageking8__lean-no-axiom-theorems.tar.gz",
+      "bundle_bytes": 36643,
+      "lean_files": 9,
+      "sha256": "a92fb8a6111ddc8fa8c816c00a67ee531651a6a458edadbec16577aee414ec40",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:18Z"
     }
   }
 }
