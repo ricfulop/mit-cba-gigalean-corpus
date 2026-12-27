@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-27T18:34:18Z",
+  "updated_at_utc": "2026-12-27T18:34:23Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -18795,13 +18795,13 @@
     },
     "mathdiscoveries/three-vector-rademacher-complexity-bound": {
       "full_name": "mathdiscoveries/three-vector-rademacher-complexity-bound",
-      "head_sha": "8cc0d0dfd749c3f1a0757b953122ba279daea8cc",
+      "head_sha": "94fca5a0bcc744d76dd5ed9ed0ea536700b1d315",
       "bundle": "bundles/mathdiscoveries__three-vector-rademacher-complexity-bound.tar.gz",
-      "bundle_bytes": 25737,
+      "bundle_bytes": 27517,
       "lean_files": 7,
-      "sha256": "595a774cdd7ea7d1b0fd9f8507c49740c7899d35bf9379968e935bb12b21dc34",
+      "sha256": "f95ef8a5509058463f07a5ba6621b8e05b1c5090539c3570b3a3b462c1263df6",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T18:34:36Z"
+      "updated_at_utc": "2026-12-27T18:34:19Z"
     },
     "math-optimization-problems/c49a-sunflower-capacity": {
       "full_name": "math-optimization-problems/c49a-sunflower-capacity",
@@ -19135,13 +19135,13 @@
     },
     "mathdiscoveries/exact-one-carry-pascal-cliques": {
       "full_name": "mathdiscoveries/exact-one-carry-pascal-cliques",
-      "head_sha": "457d16268e0e774a057f0cffaaeb862f59c1731b",
+      "head_sha": "5aa833abaacaea5d0aa55514c851f7a56bcc785d",
       "bundle": "bundles/mathdiscoveries__exact-one-carry-pascal-cliques.tar.gz",
-      "bundle_bytes": 40928,
+      "bundle_bytes": 41073,
       "lean_files": 18,
-      "sha256": "2b116eadc7b749661ca655e8c1ff5fe7e625fd7db1452b6d2c65a1ef1a807df9",
+      "sha256": "f75ea8e7219aa1ea405985a5e30153191893b8d3e49ff2a12a1209de1f3bfd95",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T18:34:38Z"
+      "updated_at_utc": "2026-12-27T18:34:19Z"
     },
     "lowrank/square-root-boundary-lean": {
       "full_name": "lowrank/square-root-boundary-lean",
@@ -28315,23 +28315,23 @@
     },
     "mathdiscoveries/matching-query-complexity-sharp-constants-converse": {
       "full_name": "mathdiscoveries/matching-query-complexity-sharp-constants-converse",
-      "head_sha": "487775226924d5acb8519373edb383eb77fcee49",
+      "head_sha": "1364d1a9f74fec5d3b5e3b1cabda91b695446584",
       "bundle": "bundles/mathdiscoveries__matching-query-complexity-sharp-constants-converse.tar.gz",
-      "bundle_bytes": 72832,
+      "bundle_bytes": 72976,
       "lean_files": 11,
-      "sha256": "3273cde64719875217db75aac404878a0549c49d08d02b4444319e2f3fb3ea7c",
+      "sha256": "25c0d8e3c82096a838abd03d6b70828b4adc31dca7162954be6993fbd18ed103",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:34:56Z"
+      "updated_at_utc": "2026-12-27T18:34:18Z"
     },
     "mathdiscoveries/arxiv-1711-04292-cyclic-deficiency-graphs": {
       "full_name": "mathdiscoveries/arxiv-1711-04292-cyclic-deficiency-graphs",
-      "head_sha": "fca60891b4f358e7fde7d52697229bb8d13e0175",
+      "head_sha": "753551c6c00fdaca9c22f41a5e97290da2f1c648",
       "bundle": "bundles/mathdiscoveries__arxiv-1711-04292-cyclic-deficiency-graphs.tar.gz",
-      "bundle_bytes": 67490,
+      "bundle_bytes": 67496,
       "lean_files": 11,
-      "sha256": "7c41272bba167b6bf4e376de667bb4653c0606351f3cced60bc2a4ff7d50625d",
+      "sha256": "1abfd517faa5d125e7c07653635c413cb1153891f0acbecb585950acf63f531d",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T18:34:39Z"
+      "updated_at_utc": "2026-12-27T18:34:19Z"
     },
     "joangorting/ainders-korenblum-68a-palomar": {
       "full_name": "joangorting/ainders-korenblum-68a-palomar",
@@ -32785,13 +32785,13 @@
     },
     "mathdiscoveries/finite-rank-complex-hardy-quotient": {
       "full_name": "mathdiscoveries/finite-rank-complex-hardy-quotient",
-      "head_sha": "46512ab3e250195b1c9b208edce694acf9cde585",
+      "head_sha": "a555f70fdbadd07fbde4ad7e6a3759606edf5132",
       "bundle": "bundles/mathdiscoveries__finite-rank-complex-hardy-quotient.tar.gz",
       "bundle_bytes": 78538,
       "lean_files": 12,
-      "sha256": "487d81222ecc1907f1c7d11dcef2101f976d911a8f72dc37c8b9e05c74100b07",
+      "sha256": "bf895159a4bda57c3be4e9908b77bb623c35694bbcfa9eb6fee24a7297d22f49",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T18:34:36Z"
+      "updated_at_utc": "2026-12-27T18:34:19Z"
     },
     "fireflyprotector/graham-pebbling-lean": {
       "full_name": "fireflyprotector/graham-pebbling-lean",
@@ -40785,13 +40785,13 @@
     },
     "mathdiscoveries/fibonacci-sum-permutations": {
       "full_name": "mathdiscoveries/fibonacci-sum-permutations",
-      "head_sha": "7606d948260055567ff9d9a3085a3bd01a4a655f",
+      "head_sha": "3513495f1a08291ca813b5a4d570156914cd6d7c",
       "bundle": "bundles/mathdiscoveries__fibonacci-sum-permutations.tar.gz",
-      "bundle_bytes": 41817,
+      "bundle_bytes": 41814,
       "lean_files": 10,
-      "sha256": "a3ab6cfc4a48ecf61e4c3a08bf2872f100f3d1e9cb26dc72f4cdff719a0766b4",
+      "sha256": "4a25e0c635be07b65d562d31749b4cffdbc676a8fa74ff18638dd55acc0b5fe8",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:35:09Z"
+      "updated_at_utc": "2026-12-27T18:34:19Z"
     },
     "david44hello/paper_diameters-order-chain-polytopes": {
       "full_name": "david44hello/paper_diameters-order-chain-polytopes",
@@ -43085,13 +43085,13 @@
     },
     "formal-network-science/lean4-louvain": {
       "full_name": "formal-network-science/lean4-louvain",
-      "head_sha": "c3c4e3ca54344d798532183136a172e7b161e61e",
+      "head_sha": "bc1c5f57064c3f61e35f44b9872649d037237265",
       "bundle": "bundles/formal-network-science__lean4-louvain.tar.gz",
-      "bundle_bytes": 60302,
+      "bundle_bytes": 60379,
       "lean_files": 23,
-      "sha256": "9b3c451ce33ee66eefadee6ce171b8933ad2382e8af6e25a0027b002381b8900",
+      "sha256": "57e4e212fd9c55cdcbdd81c6d01bd64270c88cf8af30811998e5b6de90686e96",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T00:44:27Z"
+      "updated_at_utc": "2026-12-27T18:34:19Z"
     },
     "ronak14p/wowii-154-lean": {
       "full_name": "ronak14p/wowii-154-lean",
@@ -43225,13 +43225,13 @@
     },
     "formal-network-science/lean4-fiedler1973": {
       "full_name": "formal-network-science/lean4-fiedler1973",
-      "head_sha": "ba4c023817ef9b9a8e6021ead89b577588b3189e",
+      "head_sha": "588f3cf5f8d8168eb8dc5108223ac4d3b7721ef2",
       "bundle": "bundles/formal-network-science__lean4-fiedler1973.tar.gz",
-      "bundle_bytes": 72390,
+      "bundle_bytes": 72731,
       "lean_files": 29,
-      "sha256": "e803931cbcda840f18da8fce4e40c137389280dfde3af951bf77a6dd4a74f851",
+      "sha256": "916dedf403e67bc510c32d4bc35f223aac17f5063dde7e383145f975d31ae1a3",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T00:44:28Z"
+      "updated_at_utc": "2026-12-27T18:34:19Z"
     },
     "jkfarland-bot/MeanResidue": {
       "full_name": "jkfarland-bot/MeanResidue",
@@ -53832,6 +53832,76 @@
       "sha256": "a92fb8a6111ddc8fa8c816c00a67ee531651a6a458edadbec16577aee414ec40",
       "status": "updated",
       "updated_at_utc": "2026-12-27T18:34:18Z"
+    },
+    "LeanMachineLearning/bridges": {
+      "full_name": "LeanMachineLearning/bridges",
+      "head_sha": "cc3a209ca6d62cf1433444aee262a89b5510f74b",
+      "bundle": "bundles/LeanMachineLearning__bridges.tar.gz",
+      "bundle_bytes": 1948,
+      "lean_files": 1,
+      "sha256": "c53b5c058b52974397c3f058d70c9c72c5c1e4e4231c7bb7146e1a1b898105e0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:18Z"
+    },
+    "david-christiansen/ssft24": {
+      "full_name": "david-christiansen/ssft24",
+      "head_sha": "281c8c3d2c154bcc7f842972d691bfa60031b220",
+      "bundle": "bundles/david-christiansen__ssft24.tar.gz",
+      "bundle_bytes": 20904,
+      "lean_files": 20,
+      "sha256": "a176010d9d4a9325b79e2cd37a18fcbbfaa3d3855b98e9ab49caa4b957f2f6a4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:18Z"
+    },
+    "brown-cs22/CS22-Lean-2023": {
+      "full_name": "brown-cs22/CS22-Lean-2023",
+      "head_sha": "cf275edba583a6a153ebc9b754da4c402942d018",
+      "bundle": "bundles/brown-cs22__CS22-Lean-2023.tar.gz",
+      "bundle_bytes": 40059,
+      "lean_files": 32,
+      "sha256": "8491615899d2fd72fbfdb1d3262b4071dee2d056a9c5e3a7571c120b2c3efd0a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:18Z"
+    },
+    "acoye/banach-tarski-lean": {
+      "full_name": "acoye/banach-tarski-lean",
+      "head_sha": "5986acb949d17c2c68ee40da25067b3d40cd2054",
+      "bundle": "bundles/acoye__banach-tarski-lean.tar.gz",
+      "bundle_bytes": 72936,
+      "lean_files": 17,
+      "sha256": "0c830289b202e3e6cd0276925c59ca9527648b88dd34ed3acb30f1a5e243fb61",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:18Z"
+    },
+    "davidmunozlahoz/lean-course": {
+      "full_name": "davidmunozlahoz/lean-course",
+      "head_sha": "53f21bc861b19531e84449c42ff1e7a2086fe1d8",
+      "bundle": "bundles/davidmunozlahoz__lean-course.tar.gz",
+      "bundle_bytes": 82934,
+      "lean_files": 43,
+      "sha256": "fa458a3c6c14ae668c97f0ed3f350cd444e0c45d3c99777eaab5c4347b9c2780",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:18Z"
+    },
+    "aizelin/kakutani": {
+      "full_name": "aizelin/kakutani",
+      "head_sha": "d812949b16b35e5bb913956c2f9541f095dd7d56",
+      "bundle": "bundles/aizelin__kakutani.tar.gz",
+      "bundle_bytes": 74448,
+      "lean_files": 21,
+      "sha256": "8adb8db1facaf58dcba652514bb3fdfe9cd7cd34156fe32125258ef847696c8c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:18Z"
+    },
+    "b-mehta/exponential-ramsey": {
+      "full_name": "b-mehta/exponential-ramsey",
+      "head_sha": "2cdad383b3235eff3a8e039566b8a600c1b8949b",
+      "bundle": "bundles/b-mehta__exponential-ramsey.tar.gz",
+      "bundle_bytes": 159311,
+      "lean_files": 36,
+      "sha256": "0a1ac88da6054ac2c177d27fa6eab12d24406bd50447b8213b5c9318f87d61aa",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:19Z"
     }
   }
 }
