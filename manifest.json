@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-27T18:34:29Z",
+  "updated_at_utc": "2026-12-27T18:34:36Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -28525,13 +28525,13 @@
     },
     "mathdiscoveries/lychrel-base6": {
       "full_name": "mathdiscoveries/lychrel-base6",
-      "head_sha": "eda83afed6ba459f72ccaf24b8849e5b168f9714",
+      "head_sha": "8ee6b4fa468601c3736ca3b08352793c22848473",
       "bundle": "bundles/mathdiscoveries__lychrel-base6.tar.gz",
-      "bundle_bytes": 58375,
+      "bundle_bytes": 58384,
       "lean_files": 9,
-      "sha256": "b9b1ea030ee34384cd3491f6a55017bb69e5aceb0b26938a3cb20659f86ec033",
+      "sha256": "d2784fcc6767c5a5f8232eac96e3de6a7bf13c60b979a593db380f72448cc63c",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T00:44:30Z"
+      "updated_at_utc": "2026-12-27T18:34:21Z"
     },
     "u5n/fon-der-flaass-palomar": {
       "full_name": "u5n/fon-der-flaass-palomar",
@@ -28545,13 +28545,13 @@
     },
     "mathdiscoveries/indefinite-symmetric-rlct": {
       "full_name": "mathdiscoveries/indefinite-symmetric-rlct",
-      "head_sha": "2e2dcb325f3b0b48cd6131afbd0a98f7965a961e",
+      "head_sha": "cdf15cbcc7c24d467aa052fe30c599a9fb4a8a75",
       "bundle": "bundles/mathdiscoveries__indefinite-symmetric-rlct.tar.gz",
-      "bundle_bytes": 170496,
+      "bundle_bytes": 171471,
       "lean_files": 14,
-      "sha256": "92aa876ea676cc0ef7ac8f2b233ee70f328820e3f26b437824cf44fff650668c",
+      "sha256": "a6249fac7444a3ded1656f290f584094ed16813be31f8c9c00ab445ad2ea12d3",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T12:34:38Z"
+      "updated_at_utc": "2026-12-27T18:34:23Z"
     },
     "joangorting/ainders-chvatal-sankoff-31b-palomar": {
       "full_name": "joangorting/ainders-chvatal-sankoff-31b-palomar",
@@ -33165,13 +33165,13 @@
     },
     "mathdiscoveries/finite-rank-c0-subspaces-norm-attaining": {
       "full_name": "mathdiscoveries/finite-rank-c0-subspaces-norm-attaining",
-      "head_sha": "de449ca92198e849525bb873bdab2511fa057d47",
+      "head_sha": "a5a58db0138612d03d74d6bf7d6b651d0cb0d530",
       "bundle": "bundles/mathdiscoveries__finite-rank-c0-subspaces-norm-attaining.tar.gz",
-      "bundle_bytes": 246534,
+      "bundle_bytes": 246525,
       "lean_files": 26,
-      "sha256": "805431d95ac2c14bc26e34f91666e99987772d5a436723249cb74c91c9f190a8",
+      "sha256": "3a4d66276a84cfdc3c69ccfec76c4b18e5f3a9caf0e6f7da90f56404b07c4568",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T12:34:38Z"
+      "updated_at_utc": "2026-12-27T18:34:23Z"
     },
     "JJYYY-JJY/lean-normal-forms": {
       "full_name": "JJYYY-JJY/lean-normal-forms",
@@ -40965,13 +40965,13 @@
     },
     "mathdiscoveries/relu-simplex-conjecture-with-signed-weights": {
       "full_name": "mathdiscoveries/relu-simplex-conjecture-with-signed-weights",
-      "head_sha": "e514647648982be21402c032616f404f4cc6ae17",
+      "head_sha": "92379589baeb4b9714ec5711ee7674eaac280f67",
       "bundle": "bundles/mathdiscoveries__relu-simplex-conjecture-with-signed-weights.tar.gz",
-      "bundle_bytes": 123239,
+      "bundle_bytes": 123241,
       "lean_files": 64,
-      "sha256": "7213da5e8d57da8d369d66c2ee3829aae89a365101752a9b2b446654de9682b9",
+      "sha256": "8123b1b84c411341da147ba98e1f381db73f225434f4a4ae9b9bf845204fbbea",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T18:34:41Z"
+      "updated_at_utc": "2026-12-27T18:34:22Z"
     },
     "p-form/wowii426-lean": {
       "full_name": "p-form/wowii426-lean",
@@ -40985,13 +40985,13 @@
     },
     "mathdiscoveries/cheese-cut": {
       "full_name": "mathdiscoveries/cheese-cut",
-      "head_sha": "39c8d5b67d7fd7e485259993afd8a2ceb0dd02e4",
+      "head_sha": "9a9061dc092afaffdd56fe4c680bd43b062ac3c7",
       "bundle": "bundles/mathdiscoveries__cheese-cut.tar.gz",
-      "bundle_bytes": 196608,
+      "bundle_bytes": 196611,
       "lean_files": 23,
-      "sha256": "59870cd42861ea7f6c9f9d0ddcb11488a4a04a0901dfda17c05e29630780aa52",
+      "sha256": "ceffbc13300d4f366c5ccd5f9feb335ca788f2ca1331c8bb29eed73970108dfa",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:35:11Z"
+      "updated_at_utc": "2026-12-27T18:34:22Z"
     },
     "mikesellitto/clar-covering-polynomial": {
       "full_name": "mikesellitto/clar-covering-polynomial",
@@ -41045,13 +41045,13 @@
     },
     "mathdiscoveries/strong-dirac": {
       "full_name": "mathdiscoveries/strong-dirac",
-      "head_sha": "28bb0be908f3be98a86620fb62ebc7a159adfbbe",
+      "head_sha": "2e569118c22730879ff5856c1d2de22ed4e30de7",
       "bundle": "bundles/mathdiscoveries__strong-dirac.tar.gz",
-      "bundle_bytes": 121584,
+      "bundle_bytes": 121579,
       "lean_files": 10,
-      "sha256": "b26a85d0e90f979cf3c81b3a3256d2018bf33405d10b6fe608a8b96cf173fd5d",
+      "sha256": "943d84d7d653826296237192dbf83943354274ebdfbdd8e511cfc25b22f1c260",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:35:12Z"
+      "updated_at_utc": "2026-12-27T18:34:23Z"
     },
     "rkielgpt-creator/laguerre-umemura-lean": {
       "full_name": "rkielgpt-creator/laguerre-umemura-lean",
@@ -47255,13 +47255,13 @@
     },
     "formal-network-science/lean4-nagamochi1992": {
       "full_name": "formal-network-science/lean4-nagamochi1992",
-      "head_sha": "8b0d817a1ef2a510cde1fa489c44a80cf36e13da",
+      "head_sha": "61dde3328f324766022ae026149372e159e9531f",
       "bundle": "bundles/formal-network-science__lean4-nagamochi1992.tar.gz",
-      "bundle_bytes": 205612,
-      "lean_files": 59,
-      "sha256": "9d29766831b6a54ed770e9a8962a00a848336d56d2564cea404b037d90778bbb",
+      "bundle_bytes": 178288,
+      "lean_files": 49,
+      "sha256": "e94df124e6e4918c02fb94a7a1a60d7415e7a635ab394ea45e9f27db42eae637",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T12:34:37Z"
+      "updated_at_utc": "2026-12-27T18:34:23Z"
     },
     "jtraverso/thomassen-many-list-colourings": {
       "full_name": "jtraverso/thomassen-many-list-colourings",
@@ -53972,6 +53972,86 @@
       "sha256": "2072a4fdedb16cd35510fadd2ae7b25e9d47f0e0e2161a04d62059cb9ac2a488",
       "status": "updated",
       "updated_at_utc": "2026-12-27T18:34:21Z"
+    },
+    "frenzymath/Archon-FirstProof-Results": {
+      "full_name": "frenzymath/Archon-FirstProof-Results",
+      "head_sha": "35550f2bc0a58289bbe2342a64f10a46ada0f52f",
+      "bundle": "bundles/frenzymath__Archon-FirstProof-Results.tar.gz",
+      "bundle_bytes": 150462,
+      "lean_files": 28,
+      "sha256": "3eac14608013d014d3d07f0556a5006374102b2f477d378b280980ac32ce297c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:21Z"
+    },
+    "research-line/naturalistic-mathematics": {
+      "full_name": "research-line/naturalistic-mathematics",
+      "head_sha": "40332e27b3d55ec68250c90d9a45393d5f251865",
+      "bundle": "bundles/research-line__naturalistic-mathematics.tar.gz",
+      "bundle_bytes": 82088,
+      "lean_files": 13,
+      "sha256": "4fd9c273ccad1844f3d6cedd21ac456c4fd1cc0cf6d258a9fc1cee4808f6de3f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:21Z"
+    },
+    "aimmerwahr/lean-math-exercises": {
+      "full_name": "aimmerwahr/lean-math-exercises",
+      "head_sha": "f9b4c85f96a7419b896f373166fc4af16bc317d0",
+      "bundle": "bundles/aimmerwahr__lean-math-exercises.tar.gz",
+      "bundle_bytes": 139482,
+      "lean_files": 104,
+      "sha256": "57fe8e7d32e602a687984234472a92fd8ec42f187703827aec04582676476753",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:22Z"
+    },
+    "Weittgenstein/efx-three-types-lean": {
+      "full_name": "Weittgenstein/efx-three-types-lean",
+      "head_sha": "71c05fad017f89f46e20eb3a01ea92c9045bfaf5",
+      "bundle": "bundles/Weittgenstein__efx-three-types-lean.tar.gz",
+      "bundle_bytes": 136249,
+      "lean_files": 28,
+      "sha256": "0e423a67261ee594a4f4809050bea5f13d4b14ed011b0be6650050fcec8fae85",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:22Z"
+    },
+    "oathis/decimal-suffixes": {
+      "full_name": "oathis/decimal-suffixes",
+      "head_sha": "70efc9716d52fe0ec9a3a21666c71477ba25bcec",
+      "bundle": "bundles/oathis__decimal-suffixes.tar.gz",
+      "bundle_bytes": 351596,
+      "lean_files": 13,
+      "sha256": "dc4d147908873bebbf6b23564fa8226e62fcd729f40ded3cf670d854a29c3465",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:22Z"
+    },
+    "grothendiecklabs/grothendieck-riemann-roch": {
+      "full_name": "grothendiecklabs/grothendieck-riemann-roch",
+      "head_sha": "ea77e219809b51df4507f7adb7fcafe66b6fe107",
+      "bundle": "bundles/grothendiecklabs__grothendieck-riemann-roch.tar.gz",
+      "bundle_bytes": 115932,
+      "lean_files": 25,
+      "sha256": "d0779a96af56608a0f535c62a8572d532d3f2b1dd3eb018d16f464d15c22dd31",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:22Z"
+    },
+    "Shamrock-Frost/BrouwerFixedPoint": {
+      "full_name": "Shamrock-Frost/BrouwerFixedPoint",
+      "head_sha": "2883ceb0f5d461155fa1689266a7af40ff8ae671",
+      "bundle": "bundles/Shamrock-Frost__BrouwerFixedPoint.tar.gz",
+      "bundle_bytes": 153983,
+      "lean_files": 39,
+      "sha256": "a32a7ce655623872bb82e4267d68d2f0670a752477a5b081c93383fba27eef64",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:22Z"
+    },
+    "lean-dojo/LeanProfiler": {
+      "full_name": "lean-dojo/LeanProfiler",
+      "head_sha": "9c358a678a7875897477bd1a0476d21ef72fda03",
+      "bundle": "bundles/lean-dojo__LeanProfiler.tar.gz",
+      "bundle_bytes": 79674,
+      "lean_files": 86,
+      "sha256": "0c4c6d4ae7475d31406915fce20b95cab0ddebe5218ef419fd21825c9d41cdf7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:23Z"
     }
   }
 }
