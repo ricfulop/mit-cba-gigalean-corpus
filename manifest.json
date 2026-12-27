@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-27T00:46:53Z",
+  "updated_at_utc": "2026-12-27T00:47:09Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -4143,7 +4143,7 @@
       "lean_files": 2126,
       "sha256": "ceb799c157d6eb28dcd7f0935de5729f2a17309896ff8308f1b7e88db3b33a81",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T18:36:02Z"
+      "updated_at_utc": "2026-12-27T00:47:09Z"
     },
     "agenticsnz/unsorry": {
       "full_name": "agenticsnz/unsorry",
@@ -4167,13 +4167,13 @@
     },
     "Broyojo/python-formalization": {
       "full_name": "Broyojo/python-formalization",
-      "head_sha": "c94b41089a5fa674aadea985c28afe6bd9e24cd1",
+      "head_sha": "a93cee5c4bde40e0a388d482f55632eb3705ec89",
       "bundle": "bundles/Broyojo__python-formalization.tar.gz",
-      "bundle_bytes": 14343127,
+      "bundle_bytes": 15034624,
       "lean_files": 2674,
-      "sha256": "2f039f59ced2aa19cefd517c15fe5685d0aa1248c677ea6e5523f08be6ccb508",
+      "sha256": "918852ebf3b917ac69d2639bbcf8f4c194fc505f9640de16f226732bf0db5012",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T18:35:55Z"
+      "updated_at_utc": "2026-12-27T00:47:08Z"
     },
     "leanprover/con-ron": {
       "full_name": "leanprover/con-ron",
@@ -10591,7 +10591,7 @@
       "lean_files": 883,
       "sha256": "fab2994b2e752bd41e60b000606838dabdb2a96a4e182e4d85da7671f7b8bf35",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T18:35:31Z"
+      "updated_at_utc": "2026-12-27T00:46:59Z"
     },
     "madvorak/duality": {
       "full_name": "madvorak/duality",
@@ -11085,13 +11085,13 @@
     },
     "zblore/csd-lean4": {
       "full_name": "zblore/csd-lean4",
-      "head_sha": "d5026bf23abb0a55708dcd2a28a9571d9d329e91",
+      "head_sha": "e79b21e35216b5be044689af9f1df3c5f51c2f4f",
       "bundle": "bundles/zblore__csd-lean4.tar.gz",
-      "bundle_bytes": 7534021,
+      "bundle_bytes": 7592489,
       "lean_files": 1554,
-      "sha256": "5f51e57e73e196594a8fe9900310a3ae7ac6553a480322220bfdc21347a2b976",
+      "sha256": "32aebb352b17e31d368c215424c3b996666e482c24bf8e0e7bca038fbbe954ae",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T18:35:35Z"
+      "updated_at_utc": "2026-12-27T00:47:00Z"
     },
     "n-yamaguchi-0729/ClassFieldTheory": {
       "full_name": "n-yamaguchi-0729/ClassFieldTheory",
@@ -11361,7 +11361,7 @@
       "lean_files": 435,
       "sha256": "64be74e77d3516e0d1bb8929e4c8402709a94693de1188ccb038f6eb8e42c824",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T18:35:47Z"
+      "updated_at_utc": "2026-12-27T00:47:03Z"
     },
     "yawara/odd-order": {
       "full_name": "yawara/odd-order",
@@ -15895,13 +15895,13 @@
     },
     "lukstafi/invargent": {
       "full_name": "lukstafi/invargent",
-      "head_sha": "55165a55dd1aa1c368bde883f4e61557d3519528",
+      "head_sha": "cce048a786c6df5ae0055d18e5d7c0df54e22212",
       "bundle": "bundles/lukstafi__invargent.tar.gz",
-      "bundle_bytes": 2142358,
+      "bundle_bytes": 2143078,
       "lean_files": 2219,
-      "sha256": "2db209517d9a5b82e3debf25ba75ec5800db27ba9936cb5f7d99d7064788863f",
+      "sha256": "40488a5eefbf7a6694c1b755ea0081689028e6a6e36e1bcb9a1854c3ea4f23f9",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T18:35:40Z"
+      "updated_at_utc": "2026-12-27T00:47:01Z"
     },
     "vltanh/lean4-tic-tac-toe": {
       "full_name": "vltanh/lean4-tic-tac-toe",
@@ -20555,13 +20555,13 @@
     },
     "catid/serval": {
       "full_name": "catid/serval",
-      "head_sha": "081923ff227f8cee9d86c6fb3896eb135a3743cf",
+      "head_sha": "080b274c2de3015b98d948dec210528eef7742d0",
       "bundle": "bundles/catid__serval.tar.gz",
-      "bundle_bytes": 75737,
+      "bundle_bytes": 75011,
       "lean_files": 9,
-      "sha256": "3bc0f84a4a7639c67de906fe93ad4ffa653e51dae12dc99b069d7f544ba03e24",
+      "sha256": "19d6a19453b36565707a088d8b8a367f7d9acd6b1505a6a68c89612ef285e3c8",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T18:35:36Z"
+      "updated_at_utc": "2026-12-27T00:46:59Z"
     },
     "QuanyuTang-alt/hilbert-irreducibility-grh-lean": {
       "full_name": "QuanyuTang-alt/hilbert-irreducibility-grh-lean",
@@ -24895,13 +24895,13 @@
     },
     "egilburg/aimath": {
       "full_name": "egilburg/aimath",
-      "head_sha": "5853e6ce4d041794c9773b3a45b3ff6b7aa3f375",
+      "head_sha": "4ce8269f77dc7e31ddb06c436076ba4b09a221cd",
       "bundle": "bundles/egilburg__aimath.tar.gz",
-      "bundle_bytes": 6074133,
+      "bundle_bytes": 6074394,
       "lean_files": 241,
-      "sha256": "a708e23853dcf234b1b089c09ba0e625e27f169983c6b752eea4bd75116a8ecd",
+      "sha256": "407843198dfbe2e9d360125686325ecb216fb2eee1c131378fca22125b20b32e",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T18:35:27Z"
+      "updated_at_utc": "2026-12-27T00:46:55Z"
     },
     "kejace/c4-classification": {
       "full_name": "kejace/c4-classification",
@@ -26775,13 +26775,13 @@
     },
     "stave-lang/stave": {
       "full_name": "stave-lang/stave",
-      "head_sha": "2c5321493229fcdde2f8dac63b0a55b5eade9ea7",
+      "head_sha": "d22e729310e6250eaba097ad9c3957cbc888daa0",
       "bundle": "bundles/stave-lang__stave.tar.gz",
-      "bundle_bytes": 1303144,
+      "bundle_bytes": 1307070,
       "lean_files": 445,
-      "sha256": "7b19518453234b8152567000993e9f4e31e8686faf079f5518e775d6623557d1",
+      "sha256": "562342cff8c99b401a19ae3548c9338e0e1f9aaa2938bdbb42d75c687c24b6bb",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T18:35:31Z"
+      "updated_at_utc": "2026-12-27T00:46:58Z"
     },
     "xqyww123/NTP4VC": {
       "full_name": "xqyww123/NTP4VC",
@@ -31875,13 +31875,13 @@
     },
     "englib-community/Englib": {
       "full_name": "englib-community/Englib",
-      "head_sha": "50892075a85ebd99f9053d93f4d1e76d2b84d976",
+      "head_sha": "f701800b8a5977113b8ad62931f7f0b2b97f0c59",
       "bundle": "bundles/englib-community__Englib.tar.gz",
-      "bundle_bytes": 2534046,
+      "bundle_bytes": 2767892,
       "lean_files": 2102,
-      "sha256": "0baf071e1e762d809991fbb730699de0090ece1d8ede7f88cec3dced97cb4237",
+      "sha256": "e2b10722694b699c6976689e90518dd8dff89b9d45bfbfbe470c052ae4f464ee",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T18:35:24Z"
+      "updated_at_utc": "2026-12-27T00:46:54Z"
     },
     "JonRademacher/standing-algebra": {
       "full_name": "JonRademacher/standing-algebra",
@@ -31985,13 +31985,13 @@
     },
     "eic/EpsilonEridani": {
       "full_name": "eic/EpsilonEridani",
-      "head_sha": "10f2d1cab9fc65f61f538644b17524c5b7b19a57",
+      "head_sha": "ffded74abe12399730cceb8c7878dd7add663035",
       "bundle": "bundles/eic__EpsilonEridani.tar.gz",
-      "bundle_bytes": 2846223,
+      "bundle_bytes": 2933251,
       "lean_files": 961,
-      "sha256": "f825627b62f01d7f551adf8919d38ba57156b54f99014baaf63328e47e6b16a7",
+      "sha256": "cd4a28ccce113b85fc5ac66c801877699aace7d6b5808aad081bf4854b686143",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T18:35:56Z"
+      "updated_at_utc": "2026-12-27T00:47:05Z"
     },
     "pierrec/lz4": {
       "full_name": "pierrec/lz4",
@@ -53461,7 +53461,7 @@
       "lean_files": 161,
       "sha256": "fe0d0ba8bcb897f8e6ae433185cd53570d03aa948db51c6e4d2a18bd46a4998f",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T18:35:26Z"
+      "updated_at_utc": "2026-12-27T00:46:54Z"
     },
     "kbuzzard/lean-stacks-project": {
       "full_name": "kbuzzard/lean-stacks-project",
@@ -53475,13 +53475,13 @@
     },
     "tejstead/heilbronn-site": {
       "full_name": "tejstead/heilbronn-site",
-      "head_sha": "498c58b436342e2b525a49d6d7a167fc75a9aa61",
+      "head_sha": "ef1ef44c018ed2d2b6c207af4fc8056b40fe492d",
       "bundle": "bundles/tejstead__heilbronn-site.tar.gz",
-      "bundle_bytes": 1041671,
+      "bundle_bytes": 1041643,
       "lean_files": 437,
-      "sha256": "2b92c57f791cf33f95208fe134e7e743fe69754e71dfb48777722c42a0d19d4e",
+      "sha256": "a956bb053d60f75264697f379027ac578b3ae9e2ac1258e88155a1dbcd6ec1b3",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T18:35:28Z"
+      "updated_at_utc": "2026-12-27T00:46:55Z"
     },
     "palladin/lean-gen": {
       "full_name": "palladin/lean-gen",
@@ -53525,13 +53525,13 @@
     },
     "mccorvie/arithmetic-deformations-masullo": {
       "full_name": "mccorvie/arithmetic-deformations-masullo",
-      "head_sha": "050ca722cf0f9c0cef585c2eda3d5abc51ff5d55",
+      "head_sha": "6737fd83f13fb9d7744870e2a7730f425012b065",
       "bundle": "bundles/mccorvie__arithmetic-deformations-masullo.tar.gz",
-      "bundle_bytes": 21644211,
+      "bundle_bytes": 21643624,
       "lean_files": 5964,
-      "sha256": "fe9d2731ebb5a6d849408bfa38f6604fb84d335c54cf5141ff32402833e6d95a",
+      "sha256": "19ff63ee62b5983efe19912d1efd8e2d1df273c15397c1226fc6087b4a737f27",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T18:35:35Z"
+      "updated_at_utc": "2026-12-27T00:47:00Z"
     },
     "imxiaoker/gomoku-15x15-proof": {
       "full_name": "imxiaoker/gomoku-15x15-proof",
@@ -53621,7 +53621,7 @@
       "lean_files": 13372,
       "sha256": "a93cecfffb2a168d3bf939c4ce06baf2bb92640eaf24a84b55ca501a7b8c91a9",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T18:35:59Z"
+      "updated_at_utc": "2026-12-27T00:47:08Z"
     },
     "mmasdeu/topologygame": {
       "full_name": "mmasdeu/topologygame",
