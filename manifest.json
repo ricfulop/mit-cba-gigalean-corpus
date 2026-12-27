@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-27T18:37:20Z",
+  "updated_at_utc": "2026-12-27T18:37:46Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -2367,13 +2367,13 @@
     },
     "lambdaclass/concrete": {
       "full_name": "lambdaclass/concrete",
-      "head_sha": "285315c1df0b9b02729214d7e47246b8af56f7e2",
+      "head_sha": "9f651dd3029d2845a332163455a4fe00da6e59cd",
       "bundle": "bundles/lambdaclass__concrete.tar.gz",
-      "bundle_bytes": 6133358,
+      "bundle_bytes": 6133525,
       "lean_files": 942,
-      "sha256": "5206aa8a1acc2ed9a52aecf0d8ce241737dadd29918f9a3267faa69f383e5a1f",
+      "sha256": "7d0109c4d30d625579f7f3037f066ddd27ad78ffba57817066165906b3c06c2d",
       "status": "updated",
-      "updated_at_utc": "2026-12-21T06:47:22Z"
+      "updated_at_utc": "2026-12-27T18:37:38Z"
     },
     "Verified-zkEVM/evm-asm": {
       "full_name": "Verified-zkEVM/evm-asm",
@@ -6216,13 +6216,13 @@
     },
     "quantum-atlas-ai/qatlib": {
       "full_name": "quantum-atlas-ai/qatlib",
-      "head_sha": "3ddfa8275bac877ca18a585e7594c6e8b3b4fc6b",
+      "head_sha": "98d8f86bce8b759e9e52c4977b960bd1d5bbf19a",
       "bundle": "bundles/quantum-atlas-ai__qatlib.tar.gz",
-      "bundle_bytes": 26493954,
-      "lean_files": 10969,
-      "sha256": "e2ba630ea26840e14028ee2d90dc9275d2137e08dbf5818868e9c17beab4317f",
+      "bundle_bytes": 26677115,
+      "lean_files": 11039,
+      "sha256": "746e9cbd7ca847d7b83cd086f55df6b848b0abc6eeac63f69553abdf3b148607",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T12:34:32Z"
+      "updated_at_utc": "2026-12-27T18:37:30Z"
     },
     "argotorg/EquiVM": {
       "full_name": "argotorg/EquiVM",
@@ -18258,10 +18258,10 @@
       "head_sha": "449ddc91554965e2552f10f6a5b0d67d55a39c8d",
       "bundle": "bundles/shencebebetterme__CatLib.tar.gz",
       "bundle_bytes": 45346919,
-      "lean_files": 18589,
+      "lean_files": 20481,
       "sha256": "d1b3eb33d5dcc47a46d5cee61b15fd56837d5db28424c27147c4c24ca000b937",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T12:35:37Z"
+      "updated_at_utc": "2026-12-27T18:37:21Z"
     },
     "epoch-research/LeanOpenProblems-results": {
       "full_name": "epoch-research/LeanOpenProblems-results",
@@ -21705,13 +21705,13 @@
     },
     "tom7/noperts": {
       "full_name": "tom7/noperts",
-      "head_sha": "ed180ed2a78afb834992f625a34330c5f552e935",
+      "head_sha": "ffc512b0e46951e6080dab7740d4986ee155ad9a",
       "bundle": "bundles/tom7__noperts.tar.gz",
-      "bundle_bytes": 16246636,
-      "lean_files": 2150,
-      "sha256": "242c1df911c3d54cf1b3442f42f705bb03034b5f1c22533588a65b7607275cbf",
+      "bundle_bytes": 14170608,
+      "lean_files": 2506,
+      "sha256": "ad389819dd34f908846caff0c7b209d2dc844b30880923fd4db7f5a429b999b3",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T12:36:42Z"
+      "updated_at_utc": "2026-12-27T18:37:34Z"
     },
     "foundation-0/math0": {
       "full_name": "foundation-0/math0",
@@ -27235,13 +27235,13 @@
     },
     "catid/cheetah": {
       "full_name": "catid/cheetah",
-      "head_sha": "0bbeaa198a64d08a6f262ae5305087e7c75412ed",
+      "head_sha": "a7a9a6a97bf936254bc37b0a43759179f93c4b6c",
       "bundle": "bundles/catid__cheetah.tar.gz",
-      "bundle_bytes": 157774,
+      "bundle_bytes": 157609,
       "lean_files": 19,
-      "sha256": "1e0e686089eb1fda80431d2179c704eb758ec1f981cb73ec85f264b486d40c6d",
+      "sha256": "9898848c9ff0b9f2a4de5887cdad1363b359610d6940fe314c9010d57337ed7e",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T12:36:44Z"
+      "updated_at_utc": "2026-12-27T18:37:39Z"
     },
     "TWildberger/wowii-domination-pathcover-counterexamples": {
       "full_name": "TWildberger/wowii-domination-pathcover-counterexamples",
@@ -29275,13 +29275,13 @@
     },
     "kzhang66/witsenhausen-palomar": {
       "full_name": "kzhang66/witsenhausen-palomar",
-      "head_sha": "f7c260c18292df3c7a2dd6cba0a2059131ea0a0b",
+      "head_sha": "56254a96749f20567f0c9d244b46ca92f5553dde",
       "bundle": "bundles/kzhang66__witsenhausen-palomar.tar.gz",
-      "bundle_bytes": 875219,
-      "lean_files": 995,
-      "sha256": "079f9a9e85bcd3113b9e9d1725e4f4b53624f738512fd5c389c79b9b5e72fa21",
+      "bundle_bytes": 79055110,
+      "lean_files": 6232,
+      "sha256": "9742dc82d6af707a4221cb2939abeaba19685536602a46454ef723bbad04048e",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:13Z"
+      "updated_at_utc": "2026-12-27T18:37:30Z"
     },
     "david44hello/paper_nonequilibrium-mermin-wagner-dissipation-floor": {
       "full_name": "david44hello/paper_nonequilibrium-mermin-wagner-dissipation-floor",
@@ -56422,6 +56422,96 @@
       "sha256": "e15fcc7e00d9334fb18f796d0547dbfffa2f0a0d18d8fd4bc5f2aab8a33d9735",
       "status": "updated",
       "updated_at_utc": "2026-12-27T18:37:20Z"
+    },
+    "Argus-AiTeam/argus-mathematics": {
+      "full_name": "Argus-AiTeam/argus-mathematics",
+      "head_sha": "e9a1cb8efe1ce5f55e4dd28b89fbbd8359c55de3",
+      "bundle": "bundles/Argus-AiTeam__argus-mathematics.tar.gz",
+      "bundle_bytes": 6567310,
+      "lean_files": 552,
+      "sha256": "63a96f93280e65d0f33572c7498b83df9967031c0303086f2bffe9328b0dd6ed",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:37:21Z"
+    },
+    "dzackgarza/ai": {
+      "full_name": "dzackgarza/ai",
+      "head_sha": "aa7e96ef1f4c649929f8988f89d65d8948ca7113",
+      "bundle": "bundles/dzackgarza__ai.tar.gz",
+      "bundle_bytes": 704843,
+      "lean_files": 292,
+      "sha256": "9c7b178a637d181ac07f65e6bf15e063e487d38223a2ffc6d5a9dfc38c75715c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:37:22Z"
+    },
+    "prakrititz/Research": {
+      "full_name": "prakrititz/Research",
+      "head_sha": "143c80b87cefe1468cf4dfd091656716bfc935e0",
+      "bundle": "bundles/prakrititz__Research.tar.gz",
+      "bundle_bytes": 5732201,
+      "lean_files": 3407,
+      "sha256": "46d5174bfffc67fe08de408fd5f3fad4d87adc1ba10f3888870ef72a1d8d91f4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:37:24Z"
+    },
+    "wasabipesto-bot/niceness-conjectures": {
+      "full_name": "wasabipesto-bot/niceness-conjectures",
+      "head_sha": "44591d6f0c43688720db8d76dfbcc23a75cc8e6d",
+      "bundle": "bundles/wasabipesto-bot__niceness-conjectures.tar.gz",
+      "bundle_bytes": 12069800,
+      "lean_files": 2848,
+      "sha256": "b23905bf96f83ce8f36585386a4adb610008e0cbcf0d9f15a652f651c7a9edef",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:37:30Z"
+    },
+    "ddanila/lefttosolve": {
+      "full_name": "ddanila/lefttosolve",
+      "head_sha": "1775ddb68d00272341f30be42d8bdffab5032ee7",
+      "bundle": "bundles/ddanila__lefttosolve.tar.gz",
+      "bundle_bytes": 44338057,
+      "lean_files": 2934,
+      "sha256": "b2926b65cbe216a437191807d04424d3f840ae95243230e46301918d52ae0d48",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:37:31Z"
+    },
+    "FormalCommons/symplectic-geometry": {
+      "full_name": "FormalCommons/symplectic-geometry",
+      "head_sha": "e166bc529e8c00fbe5a05f0af843b692410ee266",
+      "bundle": "bundles/FormalCommons__symplectic-geometry.tar.gz",
+      "bundle_bytes": 14951951,
+      "lean_files": 4437,
+      "sha256": "20dec2c583e65a7a5a8afa3c358e339158bef03bb63f3fc3d564618f11a0eb38",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:37:36Z"
+    },
+    "argotorg/solcore-rs": {
+      "full_name": "argotorg/solcore-rs",
+      "head_sha": "e18b05683cafc5957c3ea3c4ed2811b2df3a0e7f",
+      "bundle": "bundles/argotorg__solcore-rs.tar.gz",
+      "bundle_bytes": 21116327,
+      "lean_files": 1830,
+      "sha256": "fc453911a4bba4b73b45dc8293c081efea877089b25355d0257268fb6095c5ee",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:37:40Z"
+    },
+    "dozreg-toplud/ska": {
+      "full_name": "dozreg-toplud/ska",
+      "head_sha": "c120e32e9590a6a0304e99ce63f59aa95fc5f6a5",
+      "bundle": "bundles/dozreg-toplud__ska.tar.gz",
+      "bundle_bytes": 12778824,
+      "lean_files": 3298,
+      "sha256": "f765e32b9e579143e4305ca20b54ca96763da9e93774438e285ca77c270981a6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:37:45Z"
+    },
+    "bigospeedrun/verifier": {
+      "full_name": "bigospeedrun/verifier",
+      "head_sha": "f3988e2626ba557639834e667946266bce4a5534",
+      "bundle": "bundles/bigospeedrun__verifier.tar.gz",
+      "bundle_bytes": 110082986,
+      "lean_files": 8273,
+      "sha256": "c5a590eff76ecd9d6574a0b8f6b047d7918eec25488bc557b2a4fac6e87b7887",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:37:46Z"
     }
   }
 }
