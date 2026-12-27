@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-27T18:35:30Z",
+  "updated_at_utc": "2026-12-27T18:35:36Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -3707,13 +3707,13 @@
     },
     "teorth/expdb": {
       "full_name": "teorth/expdb",
-      "head_sha": "7bad7b1392103c2fc4491b753332444167682fd2",
+      "head_sha": "bb3b3d99091f4fbcebbaca8899dfd8f95b7368bd",
       "bundle": "bundles/teorth__expdb.tar.gz",
-      "bundle_bytes": 172566,
-      "lean_files": 40,
-      "sha256": "d139075c6f8e080a9189a7389c11e9cc85f5c70abfc18dd09fe18d62386a247c",
+      "bundle_bytes": 173992,
+      "lean_files": 41,
+      "sha256": "177edd91b23d24f4c543235528e3b8cb3abfda513d4f6452020ce622bac400bb",
       "status": "updated",
-      "updated_at_utc": "2026-12-15T12:43:43Z"
+      "updated_at_utc": "2026-12-27T18:34:58Z"
     },
     "emad-ii/dot-product": {
       "full_name": "emad-ii/dot-product",
@@ -4897,13 +4897,13 @@
     },
     "manman4/OEIS_04": {
       "full_name": "manman4/OEIS_04",
-      "head_sha": "61f34c00d9eb1acda7de4edd319795d58342a1b4",
+      "head_sha": "509aea1e406e6fed1ff595a0befad6fca3986d36",
       "bundle": "bundles/manman4__OEIS_04.tar.gz",
-      "bundle_bytes": 2472902,
-      "lean_files": 507,
-      "sha256": "05f8689a4b46f178bcdb3e93ccaf1639af7eefb3928c71a2f369a0f4ef5a57f1",
+      "bundle_bytes": 2533737,
+      "lean_files": 557,
+      "sha256": "4c4c409022dd432f87c797272f84ffbd994099711defbb291a4598bb2ad17654",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:35:31Z"
+      "updated_at_utc": "2026-12-27T18:34:54Z"
     },
     "renoirvieir4/lean-brazilian-civil-code": {
       "full_name": "renoirvieir4/lean-brazilian-civil-code",
@@ -5956,13 +5956,13 @@
     },
     "Seasawher/mathlib4-help": {
       "full_name": "Seasawher/mathlib4-help",
-      "head_sha": "5a2f05bbec24e08a21cd2a5a1c9d2adae8fd5040",
+      "head_sha": "cc596eacf5e0231c0e7a8d0f3371c9cf063f5c80",
       "bundle": "bundles/Seasawher__mathlib4-help.tar.gz",
-      "bundle_bytes": 5082,
+      "bundle_bytes": 5089,
       "lean_files": 5,
-      "sha256": "c20d4b23190415ff953f3ef5f32e55b203552d34939d1d3777f698dc78e6fdd5",
+      "sha256": "2b9d70a0c1fe78a6f33d25f766d8cfd72d0958c8f65213d6d6e122f6672e0fca",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T00:44:41Z"
+      "updated_at_utc": "2026-12-27T18:34:55Z"
     },
     "rupakm/leslie": {
       "full_name": "rupakm/leslie",
@@ -13695,13 +13695,13 @@
     },
     "david44hello/paper_mps-horseshoe-conjecture": {
       "full_name": "david44hello/paper_mps-horseshoe-conjecture",
-      "head_sha": "9d606e0aa6761663d7274b5c58e4d12d8177a2b1",
+      "head_sha": "fb304755205282a0265ab91204981c718722d89b",
       "bundle": "bundles/david44hello__paper_mps-horseshoe-conjecture.tar.gz",
-      "bundle_bytes": 622398,
-      "lean_files": 65,
-      "sha256": "7b24a400d06aec01261152d077b923136063efcd3350d208a45ae2a049307101",
+      "bundle_bytes": 622455,
+      "lean_files": 67,
+      "sha256": "fbc525847231334d54860d9612fd0edb2d6e4e2e76a780c9ebb82fc7ec7092ce",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T12:35:15Z"
+      "updated_at_utc": "2026-12-27T18:34:55Z"
     },
     "david44hello/paper_ding-clutter-common-apex-lehman": {
       "full_name": "david44hello/paper_ding-clutter-common-apex-lehman",
@@ -15825,13 +15825,13 @@
     },
     "dsanchezp18/leyes-ecuador-lean": {
       "full_name": "dsanchezp18/leyes-ecuador-lean",
-      "head_sha": "47df98a558ac78a0865ee3771fa5054a70df7044",
+      "head_sha": "97af995c966a66ac3c10bfa4dccc82f26360023a",
       "bundle": "bundles/dsanchezp18__leyes-ecuador-lean.tar.gz",
-      "bundle_bytes": 1876433,
-      "lean_files": 549,
-      "sha256": "25c05461bda6aa299e78c37a83700ce1cc08e11e3d8810e63e79df5a6d690c93",
+      "bundle_bytes": 1922394,
+      "lean_files": 555,
+      "sha256": "043c50efe659c44e6b7007dd8260502ea12f79efdcd114bbe830e9bea5e0b25b",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:35:45Z"
+      "updated_at_utc": "2026-12-27T18:34:55Z"
     },
     "intgrah/metalean": {
       "full_name": "intgrah/metalean",
@@ -25335,13 +25335,13 @@
     },
     "fritzo/hstar-lean": {
       "full_name": "fritzo/hstar-lean",
-      "head_sha": "6f590cb14dda8af2e093116b807106637f3719e3",
+      "head_sha": "2bf30a27b2aaee359970ca38b777b2f82f8f525e",
       "bundle": "bundles/fritzo__hstar-lean.tar.gz",
-      "bundle_bytes": 2405761,
-      "lean_files": 955,
-      "sha256": "bd723f8ed7ae023f774ba91176516af40f25b6563290237ed75d18ca60922a3b",
+      "bundle_bytes": 2441211,
+      "lean_files": 961,
+      "sha256": "44546f3642fff0cd5760ad7dcf2c9696b0bca4b933909ccd09eb11d956df980a",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:58Z"
+      "updated_at_utc": "2026-12-27T18:34:56Z"
     },
     "formal-js/lean262": {
       "full_name": "formal-js/lean262",
@@ -29515,13 +29515,13 @@
     },
     "david44hello/paper_optical-cavity-chemistry-paradox": {
       "full_name": "david44hello/paper_optical-cavity-chemistry-paradox",
-      "head_sha": "8154ed971113fbb85fa8bc9d0725d3d2667c7140",
+      "head_sha": "c2b6be7c40cdfab7986d40a35f85b0836246b0e0",
       "bundle": "bundles/david44hello__paper_optical-cavity-chemistry-paradox.tar.gz",
-      "bundle_bytes": 350204,
+      "bundle_bytes": 350289,
       "lean_files": 67,
-      "sha256": "c97b2b39c8c93cce6afe0763ac20483f97f3427b2641fed75f06b02183c558a1",
+      "sha256": "80b93b84d100f10fca6f4383e93f79c9523f00ab07b8b66b74f828d28c5aba5c",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T12:35:19Z"
+      "updated_at_utc": "2026-12-27T18:34:57Z"
     },
     "david44hello/paper_kac-spin-glass-frsb": {
       "full_name": "david44hello/paper_kac-spin-glass-frsb",
@@ -55002,6 +55002,86 @@
       "sha256": "0ff92ba5052db67839948cf59e8e79601c29f7eaa47db9e4ccc18d54a7b77d99",
       "status": "updated",
       "updated_at_utc": "2026-12-27T18:34:53Z"
+    },
+    "ganjathang/perpup-protocol": {
+      "full_name": "ganjathang/perpup-protocol",
+      "head_sha": "956c62535a9cfe9a0a812d0ee8219b946f5139f2",
+      "bundle": "bundles/ganjathang__perpup-protocol.tar.gz",
+      "bundle_bytes": 794297,
+      "lean_files": 158,
+      "sha256": "389d9a0e7858e2dbcaddd88659587da6469915e14f0dbb57ad623a71aaef80e8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:54Z"
+    },
+    "tsnl/glean": {
+      "full_name": "tsnl/glean",
+      "head_sha": "37ec9b3136030ff5bb7da454a24e6a057d7d40b4",
+      "bundle": "bundles/tsnl__glean.tar.gz",
+      "bundle_bytes": 109282,
+      "lean_files": 36,
+      "sha256": "05275f85fb9fff5b39ba14c98162e0f3ab8b6a1c73ee3402da0e1878e931817c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:54Z"
+    },
+    "AI4Solid/LeanSolid": {
+      "full_name": "AI4Solid/LeanSolid",
+      "head_sha": "ba7563dd9fd48e7f9aa39b6d906f0c84bd5635bf",
+      "bundle": "bundles/AI4Solid__LeanSolid.tar.gz",
+      "bundle_bytes": 1269874,
+      "lean_files": 709,
+      "sha256": "2be3449fbbfb35e493b1a66d2d19aeb812d3bf7aa9343543fd850e2cb40eda3b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:56Z"
+    },
+    "ANRGUSC/wasm2lean": {
+      "full_name": "ANRGUSC/wasm2lean",
+      "head_sha": "b25a3e062ece0620d8705d0589533f1f5f6e5622",
+      "bundle": "bundles/ANRGUSC__wasm2lean.tar.gz",
+      "bundle_bytes": 674646,
+      "lean_files": 260,
+      "sha256": "047b9af8b81dd4bba34b9bea26077bd437db7b17c87da71d6512518481afa3e3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:56Z"
+    },
+    "IQuestLab/reap": {
+      "full_name": "IQuestLab/reap",
+      "head_sha": "778f7a2e39eac8f4c9055a16afd154b58561191c",
+      "bundle": "bundles/IQuestLab__reap.tar.gz",
+      "bundle_bytes": 28763,
+      "lean_files": 20,
+      "sha256": "5789227a2beaedfb46df120fa7ef9c5644ee2ba328654bab81ad81b1c5e86a26",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:56Z"
+    },
+    "izulin/rectmatmul": {
+      "full_name": "izulin/rectmatmul",
+      "head_sha": "530e97f0f29ae8852556b8d88c12a77468d8dbd4",
+      "bundle": "bundles/izulin__rectmatmul.tar.gz",
+      "bundle_bytes": 51174,
+      "lean_files": 40,
+      "sha256": "64cabc4ba9211123928989c22c55d20e1e46205b9d3c6e744d7c238e79cc332c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:57Z"
+    },
+    "alvinhhh/solved-conjectures": {
+      "full_name": "alvinhhh/solved-conjectures",
+      "head_sha": "c162a4f8c8672a31d703ee29653b8dfe72ce4631",
+      "bundle": "bundles/alvinhhh__solved-conjectures.tar.gz",
+      "bundle_bytes": 2504675,
+      "lean_files": 1751,
+      "sha256": "444b4f263ad8c6d342274144eff595e7b56059af49a4e79987949d4a3bd1196a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:57Z"
+    },
+    "Certseeds/awesome-exams-page": {
+      "full_name": "Certseeds/awesome-exams-page",
+      "head_sha": "5d58c159bd5bc8011b6698f480b53f0f2e05fa82",
+      "bundle": "bundles/Certseeds__awesome-exams-page.tar.gz",
+      "bundle_bytes": 2399960,
+      "lean_files": 3027,
+      "sha256": "4b172427be4bc5ac60d0a6889b536af9f22baab85c7f052b7f8a23c0f1e8ea5d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:59Z"
     }
   }
 }
