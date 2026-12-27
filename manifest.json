@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-27T18:34:57Z",
+  "updated_at_utc": "2026-12-27T18:35:02Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -4647,13 +4647,13 @@
     },
     "stefanpenner/git-mq": {
       "full_name": "stefanpenner/git-mq",
-      "head_sha": "c2029e811da89d1615f7de2ebc7670b2de6e53cd",
+      "head_sha": "18e878bf480be46053a33203630eda9a5c47fb5c",
       "bundle": "bundles/stefanpenner__git-mq.tar.gz",
-      "bundle_bytes": 7143,
+      "bundle_bytes": 6540,
       "lean_files": 1,
-      "sha256": "8ac0c8aba1d689bf27e026dc68c6918191adcb10bc645e8c6d9e556a16a5c6b9",
+      "sha256": "6a7ec72c29b4105e3d786880809bacc91d415211c999ddded2eadcb77c3fab20",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T00:44:35Z"
+      "updated_at_utc": "2026-12-27T18:34:34Z"
     },
     "SamuelSchlesinger/shannon-1948-formalization": {
       "full_name": "SamuelSchlesinger/shannon-1948-formalization",
@@ -15185,13 +15185,13 @@
     },
     "ericmj/decimal": {
       "full_name": "ericmj/decimal",
-      "head_sha": "ae9c16427f7cd42556606f2be4f0f8515d794619",
+      "head_sha": "571a57271d948b36c0172b21c0aa75bd125573c6",
       "bundle": "bundles/ericmj__decimal.tar.gz",
-      "bundle_bytes": 337570,
+      "bundle_bytes": 337558,
       "lean_files": 155,
-      "sha256": "8e4eb6a3f7c97e97825ed0ffe1106a9071ad19e7c7baff0a97bbaa092e3712d3",
+      "sha256": "68ba9a6d06d3c643491fdbc784b54abcfabacb5996c4211d1c299d4a081afdb3",
       "status": "updated",
-      "updated_at_utc": "2026-12-16T18:34:50Z"
+      "updated_at_utc": "2026-12-27T18:34:32Z"
     },
     "agupta/effective-approximate-groups": {
       "full_name": "agupta/effective-approximate-groups",
@@ -26695,13 +26695,13 @@
     },
     "budleigh/qmath": {
       "full_name": "budleigh/qmath",
-      "head_sha": "b5779f40f6b051767cbd7e43a3f72970f578d68d",
+      "head_sha": "ef62a87e7f9497fdd1f6f15bb0e71f216ba46ee1",
       "bundle": "bundles/budleigh__qmath.tar.gz",
-      "bundle_bytes": 111848,
-      "lean_files": 11,
-      "sha256": "b994f4f3bef36f13cd27b17cc2afcec28716fe7dbe79010af47b0486e663d2f0",
+      "bundle_bytes": 165952,
+      "lean_files": 62,
+      "sha256": "151ca29ab3266a549811207bb79c507db8111521c4449cd94f6fe665f5687ef4",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T06:40:54Z"
+      "updated_at_utc": "2026-12-27T18:34:32Z"
     },
     "vltanh/lean4-spark-approx-quantile": {
       "full_name": "vltanh/lean4-spark-approx-quantile",
@@ -29175,13 +29175,13 @@
     },
     "david44hello/paper_goldman-dense-orbit-character-varieties": {
       "full_name": "david44hello/paper_goldman-dense-orbit-character-varieties",
-      "head_sha": "76c8308ddf8433d9f4d1eb5349526883316a3439",
+      "head_sha": "5f4b2aa20f5ce5acd82e9461619666d5f648ef4b",
       "bundle": "bundles/david44hello__paper_goldman-dense-orbit-character-varieties.tar.gz",
-      "bundle_bytes": 413868,
+      "bundle_bytes": 413621,
       "lean_files": 136,
-      "sha256": "77cb140a496201dffd0fe1b80567e7864b0c554f70361ca0bbf613462993c725",
+      "sha256": "9173fe079578c192b60acc5c6beba01ed8df857ac0dab6ebbd71f1b932f4c8ab",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:32Z"
+      "updated_at_utc": "2026-12-27T18:34:33Z"
     },
     "dgaz52/manin72": {
       "full_name": "dgaz52/manin72",
@@ -35345,13 +35345,13 @@
     },
     "rolottr/erdos-1183-sublattice-bounds": {
       "full_name": "rolottr/erdos-1183-sublattice-bounds",
-      "head_sha": "c4c8660e307d4d3daa5d0241494a41388e237435",
+      "head_sha": "a1c81ca81ad44fcfa26f567f0010a88f257502d1",
       "bundle": "bundles/rolottr__erdos-1183-sublattice-bounds.tar.gz",
-      "bundle_bytes": 1215259,
+      "bundle_bytes": 1215141,
       "lean_files": 596,
-      "sha256": "895931873f5747dd05c3f9f3105e35c591e26cf5c08f5a5dd67230cfe84bc68a",
+      "sha256": "576da9d14b6d8e340cf50fa824a47520171a6807acd891d1375687a8fbd2bb28",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T12:34:56Z"
+      "updated_at_utc": "2026-12-27T18:34:33Z"
     },
     "haoruilee/jsp-000613-lean": {
       "full_name": "haoruilee/jsp-000613-lean",
@@ -36755,13 +36755,13 @@
     },
     "Nicholas-Amirsoleimani/shermer-conjecture-orthogonal": {
       "full_name": "Nicholas-Amirsoleimani/shermer-conjecture-orthogonal",
-      "head_sha": "ef2b274f337d26cc9b72b147fbf4c7d1db659dc2",
+      "head_sha": "17986b92a99360a6627e50faf038bf58b1b6b906",
       "bundle": "bundles/Nicholas-Amirsoleimani__shermer-conjecture-orthogonal.tar.gz",
-      "bundle_bytes": 288151,
-      "lean_files": 74,
-      "sha256": "b5f9bb1c8a359c8b032a8a2abe41a0fea69dabf4e5facd3fcbd7b6bf8753a851",
+      "bundle_bytes": 483646,
+      "lean_files": 111,
+      "sha256": "52a81fdfd7e5d62b6afaa6767f0bdc11f30cf837c4e5baa31f81c942f3e33b33",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:25Z"
+      "updated_at_utc": "2026-12-27T18:34:32Z"
     },
     "VanGogh7777/c109-lean": {
       "full_name": "VanGogh7777/c109-lean",
@@ -39035,13 +39035,13 @@
     },
     "david44hello/paper_cerny-1969-conjecture-quasi-eulerian": {
       "full_name": "david44hello/paper_cerny-1969-conjecture-quasi-eulerian",
-      "head_sha": "1b27dba8110af09039be805ce5d6e23ff1196053",
+      "head_sha": "4b6abb672ded52ab7d542fc354046d00df53cfc9",
       "bundle": "bundles/david44hello__paper_cerny-1969-conjecture-quasi-eulerian.tar.gz",
-      "bundle_bytes": 180179,
+      "bundle_bytes": 180290,
       "lean_files": 55,
-      "sha256": "99b60967b75152a36973712c0d3e1efb067b2bc8cccd786b05de8e47c194b37d",
+      "sha256": "9715d6021b50c2043084d32aa5ea55428fcc67333cf3e2fc312368a60d65e6af",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:34:41Z"
+      "updated_at_utc": "2026-12-27T18:34:33Z"
     },
     "david44hello/paper_erdos-1974-distance-product": {
       "full_name": "david44hello/paper_erdos-1974-distance-product",
@@ -54432,6 +54432,86 @@
       "sha256": "c1435fe6f7502c2c65eacf056ab29a39ce1cdfe540743015a73795212df269bc",
       "status": "updated",
       "updated_at_utc": "2026-12-27T18:34:31Z"
+    },
+    "IPDSnelting/tba-2022": {
+      "full_name": "IPDSnelting/tba-2022",
+      "head_sha": "1aa29ce5494c1287a282b88e798f8430f7e49af9",
+      "bundle": "bundles/IPDSnelting__tba-2022.tar.gz",
+      "bundle_bytes": 28689,
+      "lean_files": 19,
+      "sha256": "853888ef1493b4e6a4df34d35df85322a959aea4027f592d02b52cdfd534bf7b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:32Z"
+    },
+    "eunomia-bpf/verihook": {
+      "full_name": "eunomia-bpf/verihook",
+      "head_sha": "a02d12b71240f487bb5aa11a63f9d61718d31d9c",
+      "bundle": "bundles/eunomia-bpf__verihook.tar.gz",
+      "bundle_bytes": 561095,
+      "lean_files": 43,
+      "sha256": "2f9b4053491eb8fed7c8bf7fe695a53aeb7e8961edeb925816d13f795c7ce487",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:32Z"
+    },
+    "feixukeji/two-step-melting": {
+      "full_name": "feixukeji/two-step-melting",
+      "head_sha": "d080eddcb69e15158a3577941a86be8cd2231ccd",
+      "bundle": "bundles/feixukeji__two-step-melting.tar.gz",
+      "bundle_bytes": 507511,
+      "lean_files": 344,
+      "sha256": "557e864279fafb156081941e8ec73fe842183f7af2ec10ed6356541a79a7baa5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:32Z"
+    },
+    "vinicius-pi/212-Mathematics": {
+      "full_name": "vinicius-pi/212-Mathematics",
+      "head_sha": "88cd582d6aef4a809c94a930c1279684e0c8628e",
+      "bundle": "bundles/vinicius-pi__212-Mathematics.tar.gz",
+      "bundle_bytes": 124006,
+      "lean_files": 50,
+      "sha256": "9b5a89cf0319d7eae645bd7839f4a63ddddc357844fabdf9fc27943a29e66346",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:33Z"
+    },
+    "0xekez/Uxn-Lean": {
+      "full_name": "0xekez/Uxn-Lean",
+      "head_sha": "0040278c3b289619d868f89ef4ab7aae1f152ceb",
+      "bundle": "bundles/0xekez__Uxn-Lean.tar.gz",
+      "bundle_bytes": 933522,
+      "lean_files": 997,
+      "sha256": "31be8e21d5ea6645a9c5b136befb85ca1474e10b321099b81dd89f1bb5669190",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:33Z"
+    },
+    "hzyhhzy/large-cardinal-research": {
+      "full_name": "hzyhhzy/large-cardinal-research",
+      "head_sha": "b4c6050aba1519eddfade8d33d7ed37d01168889",
+      "bundle": "bundles/hzyhhzy__large-cardinal-research.tar.gz",
+      "bundle_bytes": 66291,
+      "lean_files": 39,
+      "sha256": "d80eb5c6cee0f65aebb04ffa5a69f82df7968ba9c1521b01d8257ccba960811b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:33Z"
+    },
+    "srghma/gemini-free-web-ai-chrome-extension": {
+      "full_name": "srghma/gemini-free-web-ai-chrome-extension",
+      "head_sha": "1f21f2491dff231d9986926dce43841b481ea38f",
+      "bundle": "bundles/srghma__gemini-free-web-ai-chrome-extension.tar.gz",
+      "bundle_bytes": 134026,
+      "lean_files": 185,
+      "sha256": "8b4027e7e967c62506197922712696738a61ca940815643a62f4f7cd9a131cb5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:33Z"
+    },
+    "exercism/lean": {
+      "full_name": "exercism/lean",
+      "head_sha": "a227b4f450465d303a86eaa30eacad07e5b1c45e",
+      "bundle": "bundles/exercism__lean.tar.gz",
+      "bundle_bytes": 491057,
+      "lean_files": 1490,
+      "sha256": "becd328927ef6218fcb1a69a40efc9e613dd6e133777e80189d8aba6637dff04",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:34Z"
     }
   }
 }
