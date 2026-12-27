@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-27T18:35:07Z",
+  "updated_at_utc": "2026-12-27T18:35:12Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -3317,13 +3317,13 @@
     },
     "Halley-Lab/hee": {
       "full_name": "Halley-Lab/hee",
-      "head_sha": "3e2e3d4625786c6db9b6983c181e2e7c075315b5",
+      "head_sha": "65bfc2eaf35664f5dd210d41478dcc2c4d7d5f73",
       "bundle": "bundles/Halley-Lab__hee.tar.gz",
-      "bundle_bytes": 16563,
+      "bundle_bytes": 16562,
       "lean_files": 22,
-      "sha256": "0cb4c1ea3ea12580ce67b70bd24d2c718c64ca07bcd83510e4d68fa085ace905",
+      "sha256": "d532e404cdf24f496eab601574b6d36d519107d2751ca15d216ef20d466d4421",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T12:34:59Z"
+      "updated_at_utc": "2026-12-27T18:34:36Z"
     },
     "leanprover/lean-eval-leaderboard": {
       "full_name": "leanprover/lean-eval-leaderboard",
@@ -15695,13 +15695,13 @@
     },
     "mathdiscoveries/four-moment-martingale-option-pricing": {
       "full_name": "mathdiscoveries/four-moment-martingale-option-pricing",
-      "head_sha": "1418e18ccd981b63e2a93d62df2674d2a459f794",
+      "head_sha": "0f8391da7fe0138607343273832c43719643e2f1",
       "bundle": "bundles/mathdiscoveries__four-moment-martingale-option-pricing.tar.gz",
-      "bundle_bytes": 351022,
+      "bundle_bytes": 353409,
       "lean_files": 51,
-      "sha256": "ede3211e35b8c471002b54bff8e6869212d869b3aea0c4e0b55b9fc649744a1c",
+      "sha256": "91c6b1babcb14d4dc5953e770f3110febe589a7910e224675e4d94e1ce2efbfd",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T00:44:37Z"
+      "updated_at_utc": "2026-12-27T18:34:37Z"
     },
     "theoriclabs/lean-react": {
       "full_name": "theoriclabs/lean-react",
@@ -18645,13 +18645,13 @@
     },
     "msakai/cpl": {
       "full_name": "msakai/cpl",
-      "head_sha": "b6c13295cdd07eb9d396e84586c6ffdc52627ddc",
+      "head_sha": "684558ad7a6325569d2100a0e06486feb8afa03f",
       "bundle": "bundles/msakai__cpl.tar.gz",
-      "bundle_bytes": 228803,
-      "lean_files": 92,
-      "sha256": "a6106573ff57733de47d4ffbe7c63fce27595d726a8a3ee71bfc65030f19850b",
+      "bundle_bytes": 231459,
+      "lean_files": 93,
+      "sha256": "d9650296bd7081805a52be050d52f47a75af33a53ec3de61a1d328789146bc7a",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T18:34:47Z"
+      "updated_at_utc": "2026-12-27T18:34:37Z"
     },
     "PianothShaveck/MetabelianBurnsideOrders": {
       "full_name": "PianothShaveck/MetabelianBurnsideOrders",
@@ -33625,13 +33625,13 @@
     },
     "mk1over137-source/atemporal-math-proofs": {
       "full_name": "mk1over137-source/atemporal-math-proofs",
-      "head_sha": "f06602c8d680eaf4b7f5bb174e3d79e2853063be",
+      "head_sha": "7565fa57847f4212a595063c250620d2503b1585",
       "bundle": "bundles/mk1over137-source__atemporal-math-proofs.tar.gz",
-      "bundle_bytes": 1818420,
-      "lean_files": 812,
-      "sha256": "422f95b5d04da2a431b04be1f73bada0f51b906cd3adca28a265919fd77b5829",
+      "bundle_bytes": 2450765,
+      "lean_files": 1142,
+      "sha256": "1cd937ed864ad76b59369001faeb6577b72fb031c6c26adf90a00fe4ac65d90c",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T12:34:56Z"
+      "updated_at_utc": "2026-12-27T18:34:39Z"
     },
     "jameskurz-filecoin/math": {
       "full_name": "jameskurz-filecoin/math",
@@ -36705,13 +36705,13 @@
     },
     "vltanh/lean4-ultimate-l": {
       "full_name": "vltanh/lean4-ultimate-l",
-      "head_sha": "5dc574902a92cf516403f8d1ad8550137915d732",
+      "head_sha": "5140b5652aa268713be5d0e2404a833078ec1046",
       "bundle": "bundles/vltanh__lean4-ultimate-l.tar.gz",
-      "bundle_bytes": 440259,
-      "lean_files": 133,
-      "sha256": "6bbbb7249285acb15522e2345b1580ac1056caff1a3ad66b312d696bd72349a2",
+      "bundle_bytes": 105145,
+      "lean_files": 27,
+      "sha256": "2df2af31a03ba453f9636bcb50e73906d05211f5c7292ee6e98d6eea6d92f733",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:24Z"
+      "updated_at_utc": "2026-12-27T18:34:38Z"
     },
     "gdroguski/newman-minima": {
       "full_name": "gdroguski/newman-minima",
@@ -37405,13 +37405,13 @@
     },
     "mathdiscoveries/microtransitive-banach-spaces-are-hilbert": {
       "full_name": "mathdiscoveries/microtransitive-banach-spaces-are-hilbert",
-      "head_sha": "00268a6c27724803c66441cff5986dd925976ae1",
+      "head_sha": "f363a9f6c0a1487bec3261e363a3e61ce9d43c17",
       "bundle": "bundles/mathdiscoveries__microtransitive-banach-spaces-are-hilbert.tar.gz",
-      "bundle_bytes": 1266095,
+      "bundle_bytes": 1266051,
       "lean_files": 93,
-      "sha256": "e5873da319292b8d66fa2c5f782039f469cba798394ab9d1f0a6d2ab6279b49c",
+      "sha256": "9e083033bc74c0862de1e8154a5f03332983f37a7fb498133a59c0a9eb1c5fd7",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T12:35:00Z"
+      "updated_at_utc": "2026-12-27T18:34:37Z"
     },
     "seabiscs/FatSingularSets": {
       "full_name": "seabiscs/FatSingularSets",
@@ -48705,13 +48705,13 @@
     },
     "na0b/gaussianriesz-lean": {
       "full_name": "na0b/gaussianriesz-lean",
-      "head_sha": "97f4f7895616cb2bcaefea70dab6ab0158d0e1b5",
+      "head_sha": "d9c4c4139383c656165592b401e37994733b9265",
       "bundle": "bundles/na0b__gaussianriesz-lean.tar.gz",
-      "bundle_bytes": 258985,
+      "bundle_bytes": 258981,
       "lean_files": 198,
-      "sha256": "9a8c3e949fbfd801f05b9e8a3639a32008552383f782828b65ee8cfb8b76dbaf",
+      "sha256": "ecf458559693e5ed2700b49a4fe55e295fd18a5828aa7d9e32c4ab881f2ac0ad",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T12:35:01Z"
+      "updated_at_utc": "2026-12-27T18:34:37Z"
     },
     "willmfeldman/one-phase-critical-dim": {
       "full_name": "willmfeldman/one-phase-critical-dim",
@@ -54602,6 +54602,86 @@
       "sha256": "6f96fb2fb00aa4eee0c74065db31deff7285cd84747bae6aebb0ce5c3ff77cb4",
       "status": "updated",
       "updated_at_utc": "2026-12-27T18:34:36Z"
+    },
+    "cjerzak/DescriptiveRepresentationCalculator-software": {
+      "full_name": "cjerzak/DescriptiveRepresentationCalculator-software",
+      "head_sha": "a6b138fe3cf4b6d136864b6c88e2dcc43b169acb",
+      "bundle": "bundles/cjerzak__DescriptiveRepresentationCalculator-software.tar.gz",
+      "bundle_bytes": 35207,
+      "lean_files": 6,
+      "sha256": "d87b6f13bf31da5cf14a1aa3e3cd11a080f665d2ff1c8d656ce6ad600b21d571",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:36Z"
+    },
+    "william-mmst/lean-math-certificates": {
+      "full_name": "william-mmst/lean-math-certificates",
+      "head_sha": "3f804aec9905014e8d30b5e83d82cd30ee453274",
+      "bundle": "bundles/william-mmst__lean-math-certificates.tar.gz",
+      "bundle_bytes": 896704,
+      "lean_files": 108,
+      "sha256": "7f609111194b610be76faaa586e1422dabc421987a2b315c85bb3b052c012a89",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:37Z"
+    },
+    "saviorand/leangineering": {
+      "full_name": "saviorand/leangineering",
+      "head_sha": "c8fafa01efd0dc2e3fa394c77f6885eb2938b1e5",
+      "bundle": "bundles/saviorand__leangineering.tar.gz",
+      "bundle_bytes": 30263,
+      "lean_files": 9,
+      "sha256": "6b7ee361eb18aacc3200baf2ad53c442ddd93ffad88ee4e1791dac4ed10d91ca",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:37Z"
+    },
+    "ajdnik/deco-core": {
+      "full_name": "ajdnik/deco-core",
+      "head_sha": "2022e66f7335dc964c56078f81e252501bfa15fa",
+      "bundle": "bundles/ajdnik__deco-core.tar.gz",
+      "bundle_bytes": 306031,
+      "lean_files": 75,
+      "sha256": "111b1ca2ee509c225ee973ce90333e7b02d172e2503bdd38c3d9e0f6a95a8b1c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:37Z"
+    },
+    "NyxFoundation/docs2formalspec": {
+      "full_name": "NyxFoundation/docs2formalspec",
+      "head_sha": "97077e18b5b12e7bf5ec1029b0e106e09c1110ee",
+      "bundle": "bundles/NyxFoundation__docs2formalspec.tar.gz",
+      "bundle_bytes": 333717,
+      "lean_files": 35,
+      "sha256": "237fdbb52bdc63bfee6e663f731819ba79297f05da5dc8aa5709437928cfe76e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:39Z"
+    },
+    "ishanpakuwal/open-math-proofs": {
+      "full_name": "ishanpakuwal/open-math-proofs",
+      "head_sha": "84762101930974367f08d13ebea413d31ab653d1",
+      "bundle": "bundles/ishanpakuwal__open-math-proofs.tar.gz",
+      "bundle_bytes": 1334503,
+      "lean_files": 77,
+      "sha256": "a854b05a0cde4b52aa678fe573c6c9be9ae684ad77aef504ac0782e30416c1ae",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:39Z"
+    },
+    "cw-ggg/BTBMS-KP-Upper-Bound": {
+      "full_name": "cw-ggg/BTBMS-KP-Upper-Bound",
+      "head_sha": "092a517f301c6bb6fd4dd4bef09de9c163de1016",
+      "bundle": "bundles/cw-ggg__BTBMS-KP-Upper-Bound.tar.gz",
+      "bundle_bytes": 1209258,
+      "lean_files": 916,
+      "sha256": "b2116c169aadadd94916165d8a90ae540f04ce1c69e4145c4c3a731c543bae5a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:39Z"
+    },
+    "JoeStrangeQ/ratum": {
+      "full_name": "JoeStrangeQ/ratum",
+      "head_sha": "4fbbecbb8959747cff3616e8a424b529af5cbfc5",
+      "bundle": "bundles/JoeStrangeQ__ratum.tar.gz",
+      "bundle_bytes": 31210,
+      "lean_files": 21,
+      "sha256": "33ff3da6e005f07677384d045cef3287447626fcca109fb27b5ece516ff88fa5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:39Z"
     }
   }
 }
