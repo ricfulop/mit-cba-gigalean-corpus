@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-27T18:35:16Z",
+  "updated_at_utc": "2026-12-27T18:35:21Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -350,13 +350,13 @@
     },
     "teorth/analysis": {
       "full_name": "teorth/analysis",
-      "head_sha": "554b68e71ada4b4af7d48e860179a67400fc4ec7",
+      "head_sha": "d0955f4070c4bcafe0d938930c5dbb4913fea045",
       "bundle": "bundles/teorth__analysis.tar.gz",
-      "bundle_bytes": 483666,
+      "bundle_bytes": 488000,
       "lean_files": 109,
-      "sha256": "2a3a2177cab0e5221b9cc3c07f62e11ec7c214b87ce691866d6b773335b22ff9",
+      "sha256": "7f5320ea16f887515400a8714b8a077dcdf56038578def868d8a7b0f0529de53",
       "status": "updated",
-      "updated_at_utc": "2026-12-06T22:09:48Z"
+      "updated_at_utc": "2026-12-27T18:34:44Z"
     },
     "google-deepmind/formal-papers-2010": {
       "full_name": "google-deepmind/formal-papers-2010",
@@ -1587,13 +1587,13 @@
     },
     "TensorLean/TensorLean": {
       "full_name": "TensorLean/TensorLean",
-      "head_sha": "2fdad52df045499e64d3048ae148797eefbe43fa",
+      "head_sha": "e2e6ccc1a555f327ec9902b5abea9edc924541fc",
       "bundle": "bundles/TensorLean__TensorLean.tar.gz",
-      "bundle_bytes": 3632451,
+      "bundle_bytes": 3633055,
       "lean_files": 176,
-      "sha256": "009a68a85a394ed0ec0b335225989bb6d728fb76440944514dfb4135cd30a926",
+      "sha256": "142161e48fb10731ded83e5900054f36ddfb108548a1be9fe7b2339ee8fccc39",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T18:35:05Z"
+      "updated_at_utc": "2026-12-27T18:34:46Z"
     },
     "leanprover-community/flt-regular": {
       "full_name": "leanprover-community/flt-regular",
@@ -5407,13 +5407,13 @@
     },
     "dwrensha/Rupert.lean": {
       "full_name": "dwrensha/Rupert.lean",
-      "head_sha": "cbf35fb664f105b2923239024cdcaec98c0e13f6",
+      "head_sha": "49323bc36cd30c24e25c57e021c84a8aaf2a3f52",
       "bundle": "bundles/dwrensha__Rupert.lean.tar.gz",
-      "bundle_bytes": 20159,
-      "lean_files": 20,
-      "sha256": "06503b7ff4b0ac5d90d0694e2fff8276ab921b95d2afa6ae803f4a479237dd84",
+      "bundle_bytes": 2109627,
+      "lean_files": 334,
+      "sha256": "608bf9ad5ab0aaabd522de9fc8f50d59ee6647d687306c0bca0324b04ef84796",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T12:34:37Z"
+      "updated_at_utc": "2026-12-27T18:34:47Z"
     },
     "leanprover-cookbook/lean-metaprogramming-recipes": {
       "full_name": "leanprover-cookbook/lean-metaprogramming-recipes",
@@ -16445,13 +16445,13 @@
     },
     "physlib-community/PhyslibFrontier_mirror": {
       "full_name": "physlib-community/PhyslibFrontier_mirror",
-      "head_sha": "8d473fc7d859e1ad445d68a27934298442826ba6",
+      "head_sha": "00cc81a53877570d0e19b07d283f26fb310214af",
       "bundle": "bundles/physlib-community__PhyslibFrontier_mirror.tar.gz",
-      "bundle_bytes": 873669,
-      "lean_files": 453,
-      "sha256": "f55ad1ae1ffa70cf85f28eec450df85b187d9c64382d75d528ab6e2dd395b617",
+      "bundle_bytes": 986841,
+      "lean_files": 556,
+      "sha256": "0b549efc66f04f933f567fae873c96700bf4407562b49501dd00afbdb96f8d68",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T12:35:09Z"
+      "updated_at_utc": "2026-12-27T18:34:46Z"
     },
     "8xp4jtb47i5h/cube-dismantling-lean": {
       "full_name": "8xp4jtb47i5h/cube-dismantling-lean",
@@ -29385,23 +29385,23 @@
     },
     "david44hello/paper_rna-ensemble-shape-cone": {
       "full_name": "david44hello/paper_rna-ensemble-shape-cone",
-      "head_sha": "5b750d370b1a70173c2ba13bc2abf772fbaee853",
+      "head_sha": "4fb5081a5241a40a41fe174e626539d7bb9b46d6",
       "bundle": "bundles/david44hello__paper_rna-ensemble-shape-cone.tar.gz",
-      "bundle_bytes": 149939,
+      "bundle_bytes": 149953,
       "lean_files": 49,
-      "sha256": "7650f503f165681ffb3d4cbe312bce2750108fe5402947be62d00b70c5e70139",
+      "sha256": "8e20ad987437eae32ea279b649916abdd9fc4c387864f9ff4c60614c6e00c5d8",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T12:35:03Z"
+      "updated_at_utc": "2026-12-27T18:34:45Z"
     },
     "david44hello/paper_entanglement_doubles_qec_dissipation_floor": {
       "full_name": "david44hello/paper_entanglement_doubles_qec_dissipation_floor",
-      "head_sha": "31bc2c52dd9f10a5dee7c7bec8622d527cdfc93a",
+      "head_sha": "2a1d23362fb3697a0c772bce57dfc18b17e57bca",
       "bundle": "bundles/david44hello__paper_entanglement_doubles_qec_dissipation_floor.tar.gz",
-      "bundle_bytes": 156666,
+      "bundle_bytes": 157080,
       "lean_files": 52,
-      "sha256": "bf30e13557e23ae3a304044897c3d6a30f8ebc1a3656fe291ff6b72eba996eb9",
+      "sha256": "f25742da53990212fc40ca72880c26d5e9b976bd4e37e41f9551650e3284a974",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T12:35:05Z"
+      "updated_at_utc": "2026-12-27T18:34:44Z"
     },
     "david44hello/paper_3d-steep-lennard-jones-crystallization": {
       "full_name": "david44hello/paper_3d-steep-lennard-jones-crystallization",
@@ -33865,13 +33865,13 @@
     },
     "david44hello/paper_yau-nodal-conjecture-surfaces-boundary": {
       "full_name": "david44hello/paper_yau-nodal-conjecture-surfaces-boundary",
-      "head_sha": "3c68f41125764bac2a5208e3c73771fb3f07ce8a",
+      "head_sha": "11412db9149e88240b964226c06562d59dfd1b82",
       "bundle": "bundles/david44hello__paper_yau-nodal-conjecture-surfaces-boundary.tar.gz",
-      "bundle_bytes": 704744,
+      "bundle_bytes": 706699,
       "lean_files": 150,
-      "sha256": "abf5277da987891c2b8134b1dc8804c90ff624df6694f48042b60f528e6fdbe1",
+      "sha256": "4833f1c9ba24975b5c46b0ab6b30b1654fa9c68bb945ccf96b7b3eff2ab4b9b5",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T12:35:07Z"
+      "updated_at_utc": "2026-12-27T18:34:43Z"
     },
     "cameronfreer/vaught-conjecture-palomar": {
       "full_name": "cameronfreer/vaught-conjecture-palomar",
@@ -54782,6 +54782,86 @@
       "sha256": "5b507e6b0f0123cc706145b57ec747c601afe79c499c843114bd58493669f074",
       "status": "updated",
       "updated_at_utc": "2026-12-27T18:34:43Z"
+    },
+    "wlad-svennik/NewfoundJSON": {
+      "full_name": "wlad-svennik/NewfoundJSON",
+      "head_sha": "dbe15ab1de300b3ffd4e5990f6620026627557e4",
+      "bundle": "bundles/wlad-svennik__NewfoundJSON.tar.gz",
+      "bundle_bytes": 414141,
+      "lean_files": 231,
+      "sha256": "11df896b00b893aca4d282386144c5ee29f42546eb860235066ec9995da8470d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:43Z"
+    },
+    "frederik-jatzkowski/go-lean": {
+      "full_name": "frederik-jatzkowski/go-lean",
+      "head_sha": "444179bff6e300b5ff0e8667b0d597823255d369",
+      "bundle": "bundles/frederik-jatzkowski__go-lean.tar.gz",
+      "bundle_bytes": 202805,
+      "lean_files": 91,
+      "sha256": "3598f86b3104e514467e0f927fa2cf34cab634cee0d0fbbfc6b78f2a74e2cda2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:44Z"
+    },
+    "david44hello/paper_skolem-problem-commutative-rings": {
+      "full_name": "david44hello/paper_skolem-problem-commutative-rings",
+      "head_sha": "b9639071ae301dd2d6fa635dc0fc399df3b4139a",
+      "bundle": "bundles/david44hello__paper_skolem-problem-commutative-rings.tar.gz",
+      "bundle_bytes": 37618,
+      "lean_files": 8,
+      "sha256": "81afa8671c8cd61c6cac937180fcb813e14bdd2746fa67a163b48982489cc0f6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:44Z"
+    },
+    "leanprover/distillery": {
+      "full_name": "leanprover/distillery",
+      "head_sha": "83045938ff91b5fec9101726c293b52f5d2c9228",
+      "bundle": "bundles/leanprover__distillery.tar.gz",
+      "bundle_bytes": 330202,
+      "lean_files": 248,
+      "sha256": "38aa07a2a7ae4024a4b13dee009e5b4d9215abdb38ba19a9336ec7ac9cc15e7e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:45Z"
+    },
+    "MatthewHT/Vaughts-conjecture": {
+      "full_name": "MatthewHT/Vaughts-conjecture",
+      "head_sha": "7caf260bfc27d6bbb0c4fdc7f3f4072913dc6357",
+      "bundle": "bundles/MatthewHT__Vaughts-conjecture.tar.gz",
+      "bundle_bytes": 2212447,
+      "lean_files": 230,
+      "sha256": "31c90da97c391b76afbaf0f1b459151422f177db584a115a53405b2c863ce21b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:45Z"
+    },
+    "optsuite/M2F": {
+      "full_name": "optsuite/M2F",
+      "head_sha": "aace03a0e97a67908add5ab2dd6f5ab05ca5b802",
+      "bundle": "bundles/optsuite__M2F.tar.gz",
+      "bundle_bytes": 27923,
+      "lean_files": 5,
+      "sha256": "1e83fdb0d8714c27c23914a34d9ebb2be2c7fe7ae8afcc98dbff90f6677a0b4f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:45Z"
+    },
+    "aurasoph/lean-graph": {
+      "full_name": "aurasoph/lean-graph",
+      "head_sha": "829218d7c43156eb583185e2b6476c781787fa90",
+      "bundle": "bundles/aurasoph__lean-graph.tar.gz",
+      "bundle_bytes": 92003,
+      "lean_files": 60,
+      "sha256": "b0bf0a0545ca9b15b1809c1c3c3f138a451be10dfe32d632e27268c4f9e29959",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:45Z"
+    },
+    "kencyke/quantum-system": {
+      "full_name": "kencyke/quantum-system",
+      "head_sha": "c6749ce81d7e92aa59e1bc1a9207b84827db7dd7",
+      "bundle": "bundles/kencyke__quantum-system.tar.gz",
+      "bundle_bytes": 1106709,
+      "lean_files": 271,
+      "sha256": "5af1c6a5e0f443b2e8b03744a780351901a522e4825133096a7417b9751860a5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:47Z"
     }
   }
 }
