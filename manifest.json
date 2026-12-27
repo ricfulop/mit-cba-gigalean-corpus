@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-27T18:34:48Z",
+  "updated_at_utc": "2026-12-27T18:34:53Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -8736,13 +8736,13 @@
     },
     "djvelleman/STG4": {
       "full_name": "djvelleman/STG4",
-      "head_sha": "2302aff86786230a318fe372b64c71355e367ab2",
+      "head_sha": "29b4c68a2ea075b2d685d31dd24580afc8b59500",
       "bundle": "bundles/djvelleman__STG4.tar.gz",
-      "bundle_bytes": 47833,
-      "lean_files": 64,
-      "sha256": "2b048cf0b0619c382f989e121d64c602a99d63e799781a159da7bc49660eb0e0",
+      "bundle_bytes": 47943,
+      "lean_files": 65,
+      "sha256": "cd5c36fc9d01d9106525fe55035fe0c0830e950724744c0ae1ebaf303520f667",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T06:41:44Z"
+      "updated_at_utc": "2026-12-27T18:34:27Z"
     },
     "or4nge19/NeuralNetworks": {
       "full_name": "or4nge19/NeuralNetworks",
@@ -28925,13 +28925,13 @@
     },
     "barislabs/math-research": {
       "full_name": "barislabs/math-research",
-      "head_sha": "a92ab57ae5aa66cd5746835c7c2ce69e50880b37",
+      "head_sha": "121212336e8c0a26700707839f7d5efe72978e9c",
       "bundle": "bundles/barislabs__math-research.tar.gz",
-      "bundle_bytes": 267302,
+      "bundle_bytes": 268606,
       "lean_files": 106,
-      "sha256": "d6ce308c28642f1fc18a01ecf90993d361eeb5e8a41e5d6a132888c9c41df77f",
+      "sha256": "3697dc1c56697e16f4929d6249eb8500a754c5a7c4aa7a4da7e603705fcd6a22",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:05Z"
+      "updated_at_utc": "2026-12-27T18:34:29Z"
     },
     "h-lu/four-dimensional-single-input-stlc-counterexample": {
       "full_name": "h-lu/four-dimensional-single-input-stlc-counterexample",
@@ -41275,13 +41275,13 @@
     },
     "formal-network-science/lean4-erdos1960": {
       "full_name": "formal-network-science/lean4-erdos1960",
-      "head_sha": "0d5b74b3ee5146700ccdf29cd1970a5502bbcda9",
+      "head_sha": "9af9bc5f2523fa18cfc5d899507963fdc467ee25",
       "bundle": "bundles/formal-network-science__lean4-erdos1960.tar.gz",
-      "bundle_bytes": 667261,
+      "bundle_bytes": 667094,
       "lean_files": 156,
-      "sha256": "4fe661002235dd6ef2520dee84d1260cf8f43cbf3171294f2b83fc1232029ff8",
+      "sha256": "9b897a36a5d9e7691d03367883fd5bc372a009a9d06d503d07e9902662cb65cd",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:35:17Z"
+      "updated_at_utc": "2026-12-27T18:34:29Z"
     },
     "abdulrahimiqbal/additive-complements-gap": {
       "full_name": "abdulrahimiqbal/additive-complements-gap",
@@ -54252,6 +54252,126 @@
       "sha256": "77d91a67fce57b62d554a065ddd476af3333bbfa73afbc09a0b6809a83530aff",
       "status": "updated",
       "updated_at_utc": "2026-12-27T18:34:27Z"
+    },
+    "seewoo5/DifferentProofs": {
+      "full_name": "seewoo5/DifferentProofs",
+      "head_sha": "8a63455362381e8cdfeba7f187319f26c6f757f8",
+      "bundle": "bundles/seewoo5__DifferentProofs.tar.gz",
+      "bundle_bytes": 246804,
+      "lean_files": 112,
+      "sha256": "7b58a3160835aa4526a1e9305e4bf78274d78157aea552bb70d66075709374a0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:27Z"
+    },
+    "daira/CompElliptic": {
+      "full_name": "daira/CompElliptic",
+      "head_sha": "f13670571a7e03a55c79b425b897d10f9cdfa61b",
+      "bundle": "bundles/daira__CompElliptic.tar.gz",
+      "bundle_bytes": 187655,
+      "lean_files": 46,
+      "sha256": "be700cca39666e4439a1ec012af3ff044790408a9aed44611deabdeb97ead2fc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:27Z"
+    },
+    "GhoulRabbit/sharp-nodal-length-lower-bound": {
+      "full_name": "GhoulRabbit/sharp-nodal-length-lower-bound",
+      "head_sha": "b6a11312397eca292f58a7a1f64c297887315f7d",
+      "bundle": "bundles/GhoulRabbit__sharp-nodal-length-lower-bound.tar.gz",
+      "bundle_bytes": 139331,
+      "lean_files": 116,
+      "sha256": "166b27dc4f9ab7c907f0511b3872b24a504bc06966fa101fafbffe8bfed475c7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:27Z"
+    },
+    "tsherryyann/AIProofForSociety": {
+      "full_name": "tsherryyann/AIProofForSociety",
+      "head_sha": "0c1b0c0b8b4dda1d8deda687e89d214979fab2cfba022b174c5601eb61aa3a97",
+      "bundle": "bundles/tsherryyann__AIProofForSociety.tar.gz",
+      "bundle_bytes": 47426,
+      "lean_files": 8,
+      "sha256": "1b2d65d30a3ee5a5c40d2e902f3770fb630753801cd47bf42d394172ef5978ea",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:27Z"
+    },
+    "brofranks/math": {
+      "full_name": "brofranks/math",
+      "head_sha": "60d18c5040332b96426e50fb0cd4d47bd8f75ecf",
+      "bundle": "bundles/brofranks__math.tar.gz",
+      "bundle_bytes": 210428,
+      "lean_files": 105,
+      "sha256": "b0798fff42481346c14d65fd6b19c8d473465d813e14f3403f5d8cdfb95ae602",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:28Z"
+    },
+    "axis87677-lgtm/a-mathematical-and-Godel-incomplete-universe": {
+      "full_name": "axis87677-lgtm/a-mathematical-and-Godel-incomplete-universe",
+      "head_sha": "e0a8a31ff10d9c9fb50119dee4a58cc0239c707e",
+      "bundle": "bundles/axis87677-lgtm__a-mathematical-and-Godel-incomplete-universe.tar.gz",
+      "bundle_bytes": 24960,
+      "lean_files": 2,
+      "sha256": "37c413bacb7443dec0305eecb65411c9217cda650dd90cebdc677c69718dfbe9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:28Z"
+    },
+    "GhoulRabbit/sharp-neumann-eigenvalue-ratios": {
+      "full_name": "GhoulRabbit/sharp-neumann-eigenvalue-ratios",
+      "head_sha": "b1477a088227ad802d1f5543287a1d7a6bffa74f",
+      "bundle": "bundles/GhoulRabbit__sharp-neumann-eigenvalue-ratios.tar.gz",
+      "bundle_bytes": 179189,
+      "lean_files": 63,
+      "sha256": "f895a91d89295850509d55487c2333ce72373deb47be972e18d1791da35e3843",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:28Z"
+    },
+    "davidmunozlahoz/banlat": {
+      "full_name": "davidmunozlahoz/banlat",
+      "head_sha": "3a0b9ec1c63c45b328401870e5425b9de1067955",
+      "bundle": "bundles/davidmunozlahoz__banlat.tar.gz",
+      "bundle_bytes": 752722,
+      "lean_files": 224,
+      "sha256": "7f06264f024521cace391471485cd690eb1970a64f8ba0a8cb54e0b8a41540bc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:28Z"
+    },
+    "M-Ismail-ZA/IsmailsPrimitives": {
+      "full_name": "M-Ismail-ZA/IsmailsPrimitives",
+      "head_sha": "d7bcee3260a6cab642f3c70a6fa4bb074fb97f43",
+      "bundle": "bundles/M-Ismail-ZA__IsmailsPrimitives.tar.gz",
+      "bundle_bytes": 123400,
+      "lean_files": 9,
+      "sha256": "925f270452eb8804003fe501d9b6358f98128fb7bc6d060a90c18ac9d848ea0f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:28Z"
+    },
+    "ayame-aqua/oeis-a178253-lean": {
+      "full_name": "ayame-aqua/oeis-a178253-lean",
+      "head_sha": "9f60bd5a5477974435c7be5031e6d8fa7af02e27",
+      "bundle": "bundles/ayame-aqua__oeis-a178253-lean.tar.gz",
+      "bundle_bytes": 36179,
+      "lean_files": 15,
+      "sha256": "4c6e45b2ad4ac0759a9009f9831b08e672047987a4501d784bcbb62794f9b01d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:29Z"
+    },
+    "fermix-lang/fermix-formal": {
+      "full_name": "fermix-lang/fermix-formal",
+      "head_sha": "667b805c72b77233119dd6e9f2eaba724310d448",
+      "bundle": "bundles/fermix-lang__fermix-formal.tar.gz",
+      "bundle_bytes": 476991,
+      "lean_files": 54,
+      "sha256": "c4b6f7fe2aa6d26c17179262d8461283796ccd6c402089ef63fb553e6d965c1c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:29Z"
+    },
+    "Takeo140/Mathematical-Medicine": {
+      "full_name": "Takeo140/Mathematical-Medicine",
+      "head_sha": "add977348200260cf258da4d897650e9ff9eea76",
+      "bundle": "bundles/Takeo140__Mathematical-Medicine.tar.gz",
+      "bundle_bytes": 266299,
+      "lean_files": 128,
+      "sha256": "0018acf2bdbf824f5dcb1607d32fe95cdcc722e8bead94d4b3045d1913aec1c6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-27T18:34:29Z"
     }
   }
 }
