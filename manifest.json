@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-28T12:39:08Z",
+  "updated_at_utc": "2026-12-28T12:39:14Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -2927,13 +2927,13 @@
     },
     "argumentcomputer/LSpec": {
       "full_name": "argumentcomputer/LSpec",
-      "head_sha": "b12338b60c87cc2d2dfeeeaa16d859100ec038c8",
+      "head_sha": "5a5b03a3918164b14ecb7c172c8109e4a73500ac",
       "bundle": "bundles/argumentcomputer__LSpec.tar.gz",
-      "bundle_bytes": 55207,
+      "bundle_bytes": 55213,
       "lean_files": 18,
-      "sha256": "fb6a8018f570ef661c15528aec42e6fa865cec1a1cf06754c04ba847d83844f6",
+      "sha256": "1398e2417360ea7dd32975b2c7206fab2fca4bef14e40853ff950f234079403d",
       "status": "updated",
-      "updated_at_utc": "2026-12-08T06:41:57Z"
+      "updated_at_utc": "2026-12-28T12:38:34Z"
     },
     "T-Brick/lean-wasm": {
       "full_name": "T-Brick/lean-wasm",
@@ -26215,13 +26215,13 @@
     },
     "mathdiscoveries/cubic-gonality-gap-4-5": {
       "full_name": "mathdiscoveries/cubic-gonality-gap-4-5",
-      "head_sha": "a76632d3c1b9967b7a0d53b31e88fecd6cec968e",
+      "head_sha": "7106c38a998250a56cd83a450aed441068410af6",
       "bundle": "bundles/mathdiscoveries__cubic-gonality-gap-4-5.tar.gz",
-      "bundle_bytes": 144851,
+      "bundle_bytes": 144843,
       "lean_files": 13,
-      "sha256": "2e7d910aaa6be42565c6dbfc9156d0aa03763edeff83a6d335b508487469c33f",
+      "sha256": "6b927cec50dbc8a2962c5b98ec26384a3f4bed237a0121f79a9b76265394024e",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T12:35:17Z"
+      "updated_at_utc": "2026-12-28T12:38:36Z"
     },
     "TWildberger/jsp-000315-erdos381": {
       "full_name": "TWildberger/jsp-000315-erdos381",
@@ -33015,13 +33015,13 @@
     },
     "jonaprieto/lean-grip-tptp": {
       "full_name": "jonaprieto/lean-grip-tptp",
-      "head_sha": "0843f9ac634aa5f6e06e3f79c13e937ddaf40c33",
+      "head_sha": "c45fa802bc3780397b84d24d17bb2e70ced32011",
       "bundle": "bundles/jonaprieto__lean-grip-tptp.tar.gz",
-      "bundle_bytes": 43069,
+      "bundle_bytes": 43078,
       "lean_files": 27,
-      "sha256": "cb7b7aa9f95fd7a949e3da13b778f027d7012c1393e38ce93e017a984787274d",
+      "sha256": "6440bc793ac257c22772a82caffeffc909b34bb1f8f57005fd4f38afe95ac5e7",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T18:34:35Z"
+      "updated_at_utc": "2026-12-28T12:38:35Z"
     },
     "abenenson/rellich-kondrachov": {
       "full_name": "abenenson/rellich-kondrachov",
@@ -36015,13 +36015,13 @@
     },
     "mathdiscoveries/arxiv-2102-04957-turan-problems-for-k-geodetic-synthesis": {
       "full_name": "mathdiscoveries/arxiv-2102-04957-turan-problems-for-k-geodetic-synthesis",
-      "head_sha": "b33623257d376a2ef79985613f8a7f367eff3b72",
+      "head_sha": "d17bc0fcabe14e9b96b3860452fb9fce55d40750",
       "bundle": "bundles/mathdiscoveries__arxiv-2102-04957-turan-problems-for-k-geodetic-synthesis.tar.gz",
-      "bundle_bytes": 180792,
+      "bundle_bytes": 180788,
       "lean_files": 15,
-      "sha256": "34327c251ee316aa16664795fa7d40216709e72acbf061e8e2f500db4acfa1cf",
+      "sha256": "38f0359ad85c35ca75f1facea96458fc4087f53ac4e82b8be69d3cedfbe60761",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:34:21Z"
+      "updated_at_utc": "2026-12-28T12:38:35Z"
     },
     "aniket-basu-roy/coloring-rectangles-lean": {
       "full_name": "aniket-basu-roy/coloring-rectangles-lean",
@@ -40915,13 +40915,13 @@
     },
     "mathdiscoveries/spsp-psi20": {
       "full_name": "mathdiscoveries/spsp-psi20",
-      "head_sha": "191340275862f70344830a68b5ba07548530bb84",
+      "head_sha": "b8c8b983715f86ad743521e4b9f656916c3904de",
       "bundle": "bundles/mathdiscoveries__spsp-psi20.tar.gz",
-      "bundle_bytes": 55619,
+      "bundle_bytes": 55620,
       "lean_files": 9,
-      "sha256": "e4a68f5c035efd3c6c418aa650575198b32a528b4a60fb11d80c9183aeab7c3a",
+      "sha256": "168952410ddad96d291ac5567983f10002345b9de2429f448d936138310108b8",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:35:10Z"
+      "updated_at_utc": "2026-12-28T12:38:35Z"
     },
     "methuku-git-hub/tp3-ramsey-lean": {
       "full_name": "methuku-git-hub/tp3-ramsey-lean",
@@ -43495,13 +43495,13 @@
     },
     "mathdiscoveries/hypercube-edge-bounds": {
       "full_name": "mathdiscoveries/hypercube-edge-bounds",
-      "head_sha": "616f69828d1045031dfa5d23130fda5ede957e14",
+      "head_sha": "4ac1872989b9897883f2c423a00934147b98b228",
       "bundle": "bundles/mathdiscoveries__hypercube-edge-bounds.tar.gz",
-      "bundle_bytes": 100533,
+      "bundle_bytes": 100523,
       "lean_files": 12,
-      "sha256": "575fc618e48e0fa49d024381591e55eb275bf7984a668edeea499a84dc992266",
+      "sha256": "d70d25fb780ff5afe3cfb66c37375790296baf97ee120cdcd8bc0ec308c9fe2c",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T18:34:41Z"
+      "updated_at_utc": "2026-12-28T12:38:35Z"
     },
     "RBarish-UTokyo/MuchaSankowski-PerfectAndMaximumMatching-WordRAM-Lean4": {
       "full_name": "RBarish-UTokyo/MuchaSankowski-PerfectAndMaximumMatching-WordRAM-Lean4",
@@ -53935,13 +53935,13 @@
     },
     "Takeo140/F-Theory_Cosmological_Physics": {
       "full_name": "Takeo140/F-Theory_Cosmological_Physics",
-      "head_sha": "656c18b7ac8d08137fa26670cd415836d9d56bf5",
+      "head_sha": "9bb64905c2c56c887db5b184d12dd73366ad895c",
       "bundle": "bundles/Takeo140__F-Theory_Cosmological_Physics.tar.gz",
-      "bundle_bytes": 62746,
-      "lean_files": 32,
-      "sha256": "cfb74c66cd5bc58dda8a3bd69ff1550b8c57dd1f7be81dfe118c8cacb01cd4da",
+      "bundle_bytes": 69398,
+      "lean_files": 35,
+      "sha256": "45db8ad86d650322b0281155ce59088c8f5cb5d3a7975ab35a978a5556d20177",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:34:20Z"
+      "updated_at_utc": "2026-12-28T12:38:34Z"
     },
     "konnov/leanda": {
       "full_name": "konnov/leanda",
@@ -64262,6 +64262,86 @@
       "sha256": "4f77e636b2e6a76da728e84dd47e6ae4d55070ae38006656b3211d8f8553c6fb",
       "status": "updated",
       "updated_at_utc": "2026-12-28T12:38:34Z"
+    },
+    "karl-mikaelperfekt/bidisc-carlesonmeasures-nehari-lean": {
+      "full_name": "karl-mikaelperfekt/bidisc-carlesonmeasures-nehari-lean",
+      "head_sha": "c765498ddd3ff9518947cc9fe18c0c380dfab68c",
+      "bundle": "bundles/karl-mikaelperfekt__bidisc-carlesonmeasures-nehari-lean.tar.gz",
+      "bundle_bytes": 187081,
+      "lean_files": 3,
+      "sha256": "b5e95937682d242a3e2f86aeb7a3860ba189aa780e0cb2cf92bb0cf264cebfd6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:34Z"
+    },
+    "JOSHCLUNE/QuerySMT": {
+      "full_name": "JOSHCLUNE/QuerySMT",
+      "head_sha": "ca243423a3c5743bf54bb384edb7bf9b61e043b6",
+      "bundle": "bundles/JOSHCLUNE__QuerySMT.tar.gz",
+      "bundle_bytes": 34603,
+      "lean_files": 8,
+      "sha256": "b5890f15cf63fbf60f1313670a2aa934a6aeefabd912fc5b74d01dba36076f96",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:35Z"
+    },
+    "MAO3J1m0Op/algebra-in-lean": {
+      "full_name": "MAO3J1m0Op/algebra-in-lean",
+      "head_sha": "1b93df5d65900996de7652019c55ea50f8f86ada",
+      "bundle": "bundles/MAO3J1m0Op__algebra-in-lean.tar.gz",
+      "bundle_bytes": 39706,
+      "lean_files": 25,
+      "sha256": "2160510d14a42ce1967320626303b32c3f530fe92fbab8f312143e0a073f4e8f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:35Z"
+    },
+    "grenadeComing/formal-conjectures-proofs": {
+      "full_name": "grenadeComing/formal-conjectures-proofs",
+      "head_sha": "e6100be5dce70fb05c78ad538aff86c937123d81",
+      "bundle": "bundles/grenadeComing__formal-conjectures-proofs.tar.gz",
+      "bundle_bytes": 229027,
+      "lean_files": 39,
+      "sha256": "635c3e690305e9d76a874fe68e7ca6edc6182aee5e0ecb3ce27101f20e7093be",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:35Z"
+    },
+    "qedcheck/qedcheck": {
+      "full_name": "qedcheck/qedcheck",
+      "head_sha": "5c90f4719e424b468855593c1d5ad5d2a8aaef73",
+      "bundle": "bundles/qedcheck__qedcheck.tar.gz",
+      "bundle_bytes": 6876,
+      "lean_files": 1,
+      "sha256": "d82536690bbff1a1c83cd6fd5e5497f05342a65a9ba5459202220f6b21357267",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:36Z"
+    },
+    "DerekZeyuZeng/SingFoli_Realization": {
+      "full_name": "DerekZeyuZeng/SingFoli_Realization",
+      "head_sha": "e6da9f4ed024279df0aa107a5ac9764080b6b2d8",
+      "bundle": "bundles/DerekZeyuZeng__SingFoli_Realization.tar.gz",
+      "bundle_bytes": 133691,
+      "lean_files": 83,
+      "sha256": "7664d83041911dd5dd78ac48ec9044c016f8b0781c5d4fd090c786c7ba45803f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:36Z"
+    },
+    "Kiiyya/lean-wgpu": {
+      "full_name": "Kiiyya/lean-wgpu",
+      "head_sha": "dd9a200dc6ef84700a6099ab9e1840a2993d32ed",
+      "bundle": "bundles/Kiiyya__lean-wgpu.tar.gz",
+      "bundle_bytes": 95482,
+      "lean_files": 54,
+      "sha256": "df8edbe7343a02dcda520857a9c6fe0310dfee0330ca92a0c39752bb48c8ac48",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:36Z"
+    },
+    "JovanGerb/infoview_search": {
+      "full_name": "JovanGerb/infoview_search",
+      "head_sha": "92f8f78c8b293b706a20c7523887abf673cabbec",
+      "bundle": "bundles/JovanGerb__infoview_search.tar.gz",
+      "bundle_bytes": 37387,
+      "lean_files": 19,
+      "sha256": "3be6c3592b3ee1a1ee7f410f0c231d9db1b9ba1e32398086a7e16cc3acecbd17",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:36Z"
     }
   }
 }
