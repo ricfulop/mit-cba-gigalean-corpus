@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-28T12:38:18Z",
+  "updated_at_utc": "2026-12-28T12:38:24Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -63332,6 +63332,156 @@
       "sha256": "1633b4a0331a3f7de531dea9a9c69c734824a5b9cececf91a159f2b1741ed4c1",
       "status": "updated",
       "updated_at_utc": "2026-12-28T12:38:15Z"
+    },
+    "drcicero/sqlite.lean": {
+      "full_name": "drcicero/sqlite.lean",
+      "head_sha": "7a198e5f3bb359a1f5c5d119fa7718efdc572729",
+      "bundle": "bundles/drcicero__sqlite.lean.tar.gz",
+      "bundle_bytes": 4470,
+      "lean_files": 5,
+      "sha256": "b8aeee38b947e6cbcbaccbc6ee341d7f9158f0cb3dd7fcd2838533e0c7702a1e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:16Z"
+    },
+    "ataylor24/TaoAnalysisBench": {
+      "full_name": "ataylor24/TaoAnalysisBench",
+      "head_sha": "9275bfd5364b9c7f4f76793d148b78bc81c58121",
+      "bundle": "bundles/ataylor24__TaoAnalysisBench.tar.gz",
+      "bundle_bytes": 955383,
+      "lean_files": 608,
+      "sha256": "c90f373a834c9d6a030a2d20a300aefa3e7c3bf0255f4ae4abe486af4c81386c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:16Z"
+    },
+    "eneoli/dLean": {
+      "full_name": "eneoli/dLean",
+      "head_sha": "902f77847bdb7a6313503bb6df518b31aa00cfd9",
+      "bundle": "bundles/eneoli__dLean.tar.gz",
+      "bundle_bytes": 76813,
+      "lean_files": 35,
+      "sha256": "90060d705c5934d122397ea9206ecc03edc19e41e377edcb09f08bdb06a2d260",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:16Z"
+    },
+    "ebarschkis/ErdosProblem": {
+      "full_name": "ebarschkis/ErdosProblem",
+      "head_sha": "20afb2b3e34eecd7c64807a7e2f64e0057a36e35",
+      "bundle": "bundles/ebarschkis__ErdosProblem.tar.gz",
+      "bundle_bytes": 64607,
+      "lean_files": 6,
+      "sha256": "0c5263260303fc105d2b9aa3816a335609aa6800b78175d8d04cb76ca1bf0a85",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:16Z"
+    },
+    "frenzymath/FATE-X": {
+      "full_name": "frenzymath/FATE-X",
+      "head_sha": "a6fb49ee85fd05bb8ce9fc66e1c66797b5a0592d",
+      "bundle": "bundles/frenzymath__FATE-X.tar.gz",
+      "bundle_bytes": 27426,
+      "lean_files": 102,
+      "sha256": "f302bcfdb966b15637f5fff5b7cb0eb2cda15234e1138d8f512ca170528377ef",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:16Z"
+    },
+    "gleachkr/TermRewriting": {
+      "full_name": "gleachkr/TermRewriting",
+      "head_sha": "6fba957eeb0d809440adb28e9639e1c8d3dae52e",
+      "bundle": "bundles/gleachkr__TermRewriting.tar.gz",
+      "bundle_bytes": 12258,
+      "lean_files": 8,
+      "sha256": "5113eaeded1b9229786dbb978ee1efb2a8c9e57ec914cbf0233e4ff9fc9a5a92",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:17Z"
+    },
+    "haotong-yang/analysis_clone": {
+      "full_name": "haotong-yang/analysis_clone",
+      "head_sha": "2d34287d33a7cc53df39df8d5526440030eecf3e",
+      "bundle": "bundles/haotong-yang__analysis_clone.tar.gz",
+      "bundle_bytes": 372042,
+      "lean_files": 104,
+      "sha256": "e35187d7d1085349079c645bff9940b452c795398f9e40448191151533a0de9b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:18Z"
+    },
+    "harnesslabs/lean-curves": {
+      "full_name": "harnesslabs/lean-curves",
+      "head_sha": "4a8898e6f3e865f4aa36b455d4c40a9f67efc385",
+      "bundle": "bundles/harnesslabs__lean-curves.tar.gz",
+      "bundle_bytes": 2483,
+      "lean_files": 4,
+      "sha256": "e327b61990ddc8cef17d7b3b8e390a5dceaa45b6b328c2e726ae23e28823f2ff",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:18Z"
+    },
+    "gpeyre/flow-sinkhorn": {
+      "full_name": "gpeyre/flow-sinkhorn",
+      "head_sha": "5a0043f56902aac6398cc31edb75ed4eda98f79a",
+      "bundle": "bundles/gpeyre__flow-sinkhorn.tar.gz",
+      "bundle_bytes": 237860,
+      "lean_files": 96,
+      "sha256": "b4cbcfcbcfb27b16e645e148caa42bf6108d031f87296e88aa964144fb6723ed",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:18Z"
+    },
+    "hgoldstein95/dc-systems-demo": {
+      "full_name": "hgoldstein95/dc-systems-demo",
+      "head_sha": "afce7500fc63483ea04d2f79930d82e930efd6fd",
+      "bundle": "bundles/hgoldstein95__dc-systems-demo.tar.gz",
+      "bundle_bytes": 6456,
+      "lean_files": 12,
+      "sha256": "d216df8b9f884c5d012e2581276345b814eeac1b85b547e2ff46d8d600be8e30",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:19Z"
+    },
+    "hojonathanho/isoperimetric": {
+      "full_name": "hojonathanho/isoperimetric",
+      "head_sha": "29768f8beeaf17295cdf3853d37da35d7e2b0a5f",
+      "bundle": "bundles/hojonathanho__isoperimetric.tar.gz",
+      "bundle_bytes": 18010,
+      "lean_files": 5,
+      "sha256": "0f9e51b5d4741e434c2d503ae282639a1d4820b601e756fc4c060121aac8b75c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:19Z"
+    },
+    "hylophile/rise-lean": {
+      "full_name": "hylophile/rise-lean",
+      "head_sha": "067b85bc05a8bab9eb736e8db99394d57adedc11",
+      "bundle": "bundles/hylophile__rise-lean.tar.gz",
+      "bundle_bytes": 28400,
+      "lean_files": 34,
+      "sha256": "0daa586477ef265bf5b1c351bb58a623fce7ea7fdef0df08266fa96d55e98db7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:19Z"
+    },
+    "igorrivin/polya-szego-lean": {
+      "full_name": "igorrivin/polya-szego-lean",
+      "head_sha": "5cac4f71df47699ff6c90d354447f5f3a6b699cc",
+      "bundle": "bundles/igorrivin__polya-szego-lean.tar.gz",
+      "bundle_bytes": 630099,
+      "lean_files": 398,
+      "sha256": "2a1ec8e80ec2c7d2a69f88321c4b06bc188b69fec5b218d1c60b0d74e86cf1fa",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:19Z"
+    },
+    "imbrem/freyd-ssa": {
+      "full_name": "imbrem/freyd-ssa",
+      "head_sha": "162915d418576ea3f36cc0da7740d7101751faa4",
+      "bundle": "bundles/imbrem__freyd-ssa.tar.gz",
+      "bundle_bytes": 71196,
+      "lean_files": 57,
+      "sha256": "0240436ee37e76c89cc05b37fe4f2b0a5366fd1a7ed0c80d67a4792d71f951e8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:19Z"
+    },
+    "javra/dss2024": {
+      "full_name": "javra/dss2024",
+      "head_sha": "05ac6c17f362f42aea274dba399f1df9090c4a13",
+      "bundle": "bundles/javra__dss2024.tar.gz",
+      "bundle_bytes": 4099,
+      "lean_files": 8,
+      "sha256": "4e3b26a3b4eac16bd275ad10529c11dbe93b0f16b37cd215147137858e466296",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:20Z"
     }
   }
 }
