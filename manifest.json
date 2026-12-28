@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-28T12:39:34Z",
+  "updated_at_utc": "2026-12-28T12:39:39Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -37125,13 +37125,13 @@
     },
     "david44hello/paper_tight-frame-zones": {
       "full_name": "david44hello/paper_tight-frame-zones",
-      "head_sha": "c93c3c3cc9fbfbd26d3c39cbc3dae4ef462fa7e9",
+      "head_sha": "b9245cdacfb86397d9304fdba7006c67cdedfbb5",
       "bundle": "bundles/david44hello__paper_tight-frame-zones.tar.gz",
-      "bundle_bytes": 360462,
+      "bundle_bytes": 360463,
       "lean_files": 144,
-      "sha256": "cea025377ecd3733a70385e304bb4bf31ba9f606d24104933800b59090f1f32c",
+      "sha256": "be299fbd88e00b278c3251201b6a1d36a5cfc33f693cda0573253b012016ad4a",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:31Z"
+      "updated_at_utc": "2026-12-28T12:38:45Z"
     },
     "david44hello/paper_smale-mean-value-constant-exceeds-1-1559": {
       "full_name": "david44hello/paper_smale-mean-value-constant-exceeds-1-1559",
@@ -37405,13 +37405,13 @@
     },
     "mathdiscoveries/microtransitive-banach-spaces-are-hilbert": {
       "full_name": "mathdiscoveries/microtransitive-banach-spaces-are-hilbert",
-      "head_sha": "f363a9f6c0a1487bec3261e363a3e61ce9d43c17",
+      "head_sha": "be1217b3e3e50889f577642e370bab4434878fd6",
       "bundle": "bundles/mathdiscoveries__microtransitive-banach-spaces-are-hilbert.tar.gz",
-      "bundle_bytes": 1266051,
+      "bundle_bytes": 1266102,
       "lean_files": 93,
-      "sha256": "9e083033bc74c0862de1e8154a5f03332983f37a7fb498133a59c0a9eb1c5fd7",
+      "sha256": "806744299b9b7d773bf2343b34f328268e8f3234a1ff3a55e15ec236f3db2427",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:34:37Z"
+      "updated_at_utc": "2026-12-28T12:38:47Z"
     },
     "seabiscs/FatSingularSets": {
       "full_name": "seabiscs/FatSingularSets",
@@ -58435,13 +58435,13 @@
     },
     "NousResearch/hermes-agent-self-evolution": {
       "full_name": "NousResearch/hermes-agent-self-evolution",
-      "head_sha": "f2f35d5e4248820b092d25c17641792577e57f65",
+      "head_sha": "dd4883ff7ce44082244befda8897108f16343e2f",
       "bundle": "bundles/NousResearch__hermes-agent-self-evolution.tar.gz",
-      "bundle_bytes": 5341,
+      "bundle_bytes": 5415,
       "lean_files": 1,
-      "sha256": "f676fea7ceb75778eecb1abf4088b55cc7579dde60bf21de24410c2638dec1f7",
+      "sha256": "b8392e63ba19a02c2231c91184201824108a3065fe9db6972a8e9871f7295172",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T00:48:45Z"
+      "updated_at_utc": "2026-12-28T12:38:47Z"
     },
     "Manzatto/exponencial_mixing_implies_wip_for_SRB_measures": {
       "full_name": "Manzatto/exponencial_mixing_implies_wip_for_SRB_measures",
@@ -64802,6 +64802,126 @@
       "sha256": "7e156e42bddb30122c653d57027d1b8acaabac9dbc48ea359e095a5e66a9d7ad",
       "status": "updated",
       "updated_at_utc": "2026-12-28T12:38:45Z"
+    },
+    "OIerYangJZ/mub7-uniqueness-lean": {
+      "full_name": "OIerYangJZ/mub7-uniqueness-lean",
+      "head_sha": "927e6c4dd6c1b82b15e8364aae1c2ae375ad5cb0",
+      "bundle": "bundles/OIerYangJZ__mub7-uniqueness-lean.tar.gz",
+      "bundle_bytes": 1059801,
+      "lean_files": 32,
+      "sha256": "158f2e06f0783816084da16d378f6a318324404174af040e15233043e2532913",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:45Z"
+    },
+    "O6lvl4/wyve": {
+      "full_name": "O6lvl4/wyve",
+      "head_sha": "7a582c99692c09723333df856006811f1dd8560a",
+      "bundle": "bundles/O6lvl4__wyve.tar.gz",
+      "bundle_bytes": 330494,
+      "lean_files": 51,
+      "sha256": "ecc1d9c1ce6bf11a20d096eb93535c0b127b6ddfc51f2d21d5753fe8825bca00",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:45Z"
+    },
+    "Infinitespacemechanic/BSD-earth-analog": {
+      "full_name": "Infinitespacemechanic/BSD-earth-analog",
+      "head_sha": "4c619b69cea078b231ebee307bb4a72d68a58709",
+      "bundle": "bundles/Infinitespacemechanic__BSD-earth-analog.tar.gz",
+      "bundle_bytes": 2678,
+      "lean_files": 3,
+      "sha256": "3206446ba9bf2f383247078432a02bfd6607c557501cc7cf2c5ea129b302c4e4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:45Z"
+    },
+    "aaslyan/cic-cubical-translation": {
+      "full_name": "aaslyan/cic-cubical-translation",
+      "head_sha": "85aa26fec9152a6feaa4a1a31a6556a8e3547df6",
+      "bundle": "bundles/aaslyan__cic-cubical-translation.tar.gz",
+      "bundle_bytes": 146384,
+      "lean_files": 16,
+      "sha256": "f04032f2e4888f7b25a6ded145e30a98d761561b349798564d25931bf74dc68f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:45Z"
+    },
+    "Beneficial-AI-Foundation/deductive-vericoding": {
+      "full_name": "Beneficial-AI-Foundation/deductive-vericoding",
+      "head_sha": "592c4ed50735d47902f1fd70382693cf7e507e5f",
+      "bundle": "bundles/Beneficial-AI-Foundation__deductive-vericoding.tar.gz",
+      "bundle_bytes": 62733,
+      "lean_files": 20,
+      "sha256": "19a3477393b9367a3db6721035121c6cc6a5411fd0acec39225bea1425c8999e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:45Z"
+    },
+    "hyperpolymath/betlang": {
+      "full_name": "hyperpolymath/betlang",
+      "head_sha": "1d95561ea31376ad355d3013488a92599317a0d6",
+      "bundle": "bundles/hyperpolymath__betlang.tar.gz",
+      "bundle_bytes": 17720,
+      "lean_files": 2,
+      "sha256": "e4f2622325f03e1b798b8ac75b6f7dd5bffcb7ac0cc9b90670152d0b556ab29a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:46Z"
+    },
+    "BenFrohman/HODGE-DISPROOF": {
+      "full_name": "BenFrohman/HODGE-DISPROOF",
+      "head_sha": "0e1d044a445ebf9ea9462fe5eef66e192a77ae94",
+      "bundle": "bundles/BenFrohman__HODGE-DISPROOF.tar.gz",
+      "bundle_bytes": 76431,
+      "lean_files": 43,
+      "sha256": "fd2377040557055e2211942300db0963d9bdaaac7d381e35f394b04139781234",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:46Z"
+    },
+    "nomad2102/superconductivity-research": {
+      "full_name": "nomad2102/superconductivity-research",
+      "head_sha": "967e4a9155772a8c6e03d697799c550d6fe6105b",
+      "bundle": "bundles/nomad2102__superconductivity-research.tar.gz",
+      "bundle_bytes": 2422963,
+      "lean_files": 98,
+      "sha256": "6c6872bebd7d10065e803b15ef6732f0a04c45ba80e66db288da285c0d157482",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:46Z"
+    },
+    "chenyili0818/SITA": {
+      "full_name": "chenyili0818/SITA",
+      "head_sha": "1df367c090ebbc9f070343a614fea9a6635f2675",
+      "bundle": "bundles/chenyili0818__SITA.tar.gz",
+      "bundle_bytes": 76985,
+      "lean_files": 32,
+      "sha256": "2ae2562feff953d0fc800423c043279521a39547df08098e20718ad504383d10",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:46Z"
+    },
+    "feixukeji/long-range-phi4-conformal-invariance": {
+      "full_name": "feixukeji/long-range-phi4-conformal-invariance",
+      "head_sha": "70817de26b82a074037854a8e6bbd08f353a53cc",
+      "bundle": "bundles/feixukeji__long-range-phi4-conformal-invariance.tar.gz",
+      "bundle_bytes": 3011524,
+      "lean_files": 1747,
+      "sha256": "cd21694a7e982a255fc79f1bcd100b2701ff906f1d3342870b6098a778d73429",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:46Z"
+    },
+    "plum-umd/wavelet": {
+      "full_name": "plum-umd/wavelet",
+      "head_sha": "9ef3a89aa6b28254820a81e23367c24562eea903",
+      "bundle": "bundles/plum-umd__wavelet.tar.gz",
+      "bundle_bytes": 153586,
+      "lean_files": 92,
+      "sha256": "d719fe1b11bfb885c45de4d48118b69833ed3f0ad389ac82cbde2daa7f2e65f3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:47Z"
+    },
+    "krukah/mccfr": {
+      "full_name": "krukah/mccfr",
+      "head_sha": "7f2496905b42db2fa9a0be90ffe0991760bc33ce",
+      "bundle": "bundles/krukah__mccfr.tar.gz",
+      "bundle_bytes": 139901,
+      "lean_files": 325,
+      "sha256": "dd47671952d5f0a63057e006b4b2e434195f87e541a39c1c1d0efab4fd55e842",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:47Z"
     }
   }
 }
