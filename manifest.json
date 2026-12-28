@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-28T18:34:39Z",
+  "updated_at_utc": "2026-12-28T18:34:46Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -66112,6 +66112,156 @@
       "sha256": "759b100b676e570fd95037af2ae23427ce8899c0bab2ce4e71bb0a032e4e60c0",
       "status": "updated",
       "updated_at_utc": "2026-12-28T18:34:30Z"
+    },
+    "atlas-ignota/verified-fips-in-rust": {
+      "full_name": "atlas-ignota/verified-fips-in-rust",
+      "head_sha": "e85e6328692bd81ec4456d7f3fd4703a2bac2ebc",
+      "bundle": "bundles/atlas-ignota__verified-fips-in-rust.tar.gz",
+      "bundle_bytes": 44563,
+      "lean_files": 25,
+      "sha256": "2dc5d6e54a2163e1ca98f8687cc78cecb2f456d95df5153d2a2352e695c5f7ef",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:30Z"
+    },
+    "anthonyGosme/ontodynamiqueTheory": {
+      "full_name": "anthonyGosme/ontodynamiqueTheory",
+      "head_sha": "6832ac2e4548da1a939bab912550d97cc02f184c",
+      "bundle": "bundles/anthonyGosme__ontodynamiqueTheory.tar.gz",
+      "bundle_bytes": 416527,
+      "lean_files": 79,
+      "sha256": "e5d1b7d819c6c8ec58c5379380d0240ac21348c8046b9eebcf07842ec87ff0b5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:31Z"
+    },
+    "WenrongZou/FormalGroupLaws": {
+      "full_name": "WenrongZou/FormalGroupLaws",
+      "head_sha": "382982fc5fec34366a0addc3122fcd4755c77ab5",
+      "bundle": "bundles/WenrongZou__FormalGroupLaws.tar.gz",
+      "bundle_bytes": 162037,
+      "lean_files": 40,
+      "sha256": "aeb251f11fafadb121af7f15dbd1c8cd68487588553cea4c250fbd2044ccbb2a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:31Z"
+    },
+    "attila-ac/hyperlocal": {
+      "full_name": "attila-ac/hyperlocal",
+      "head_sha": "d5b049cb0cb6c80094be6c4bd6fd63bdb7fb195a",
+      "bundle": "bundles/attila-ac__hyperlocal.tar.gz",
+      "bundle_bytes": 368740,
+      "lean_files": 641,
+      "sha256": "bedb0c8ec9d120aee7577c244bbcc0f8cb52eb5cb6686889d3df5a56b9611f14",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:31Z"
+    },
+    "auto-res/utokyo-math-2026-lean": {
+      "full_name": "auto-res/utokyo-math-2026-lean",
+      "head_sha": "52e2e3ee11d330808c28414c3267bcdca26d75cb",
+      "bundle": "bundles/auto-res__utokyo-math-2026-lean.tar.gz",
+      "bundle_bytes": 95762,
+      "lean_files": 6,
+      "sha256": "8132c6ac4acd47ffd064dae646b192172bad1a494b05198bd4fc83724c9b5b78",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:31Z"
+    },
+    "atvrager/Shoumei-RTL": {
+      "full_name": "atvrager/Shoumei-RTL",
+      "head_sha": "1d8119704838948670f71d5d8ce5d371fe8a9eec",
+      "bundle": "bundles/atvrager__Shoumei-RTL.tar.gz",
+      "bundle_bytes": 953646,
+      "lean_files": 319,
+      "sha256": "1271bc89430c6d96a0735d1283447319e14d62a1a09800161b41127eb8c3aa9d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:31Z"
+    },
+    "bio-ontology-research-group/FunEq": {
+      "full_name": "bio-ontology-research-group/FunEq",
+      "head_sha": "a38d6dbe29ead48ed581ae75291ef1c31339ccee",
+      "bundle": "bundles/bio-ontology-research-group__FunEq.tar.gz",
+      "bundle_bytes": 6262,
+      "lean_files": 1,
+      "sha256": "23ab5c85dee6c6465128cb6213dff21de338ba7d7ae43d04cae4c452610b1218",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:31Z"
+    },
+    "benjaminselfridge/group-theory-course": {
+      "full_name": "benjaminselfridge/group-theory-course",
+      "head_sha": "d676831ef33a8775c8e3eb048df3b20db9c54064",
+      "bundle": "bundles/benjaminselfridge__group-theory-course.tar.gz",
+      "bundle_bytes": 12221,
+      "lean_files": 11,
+      "sha256": "7eecc407ff53b908813c80b5791dab016feabb64ec10373858d4a684e94935f9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:31Z"
+    },
+    "ayushkhaitanrutgers/Intro-to-proofs": {
+      "full_name": "ayushkhaitanrutgers/Intro-to-proofs",
+      "head_sha": "b190ae909ca38e45c36970e45e8e04ee89105f47",
+      "bundle": "bundles/ayushkhaitanrutgers__Intro-to-proofs.tar.gz",
+      "bundle_bytes": 218082,
+      "lean_files": 3202,
+      "sha256": "b25c5ebb79f1d8036f22813695cc2cbae9f3aaccaf330b330a713ca339cd330b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:32Z"
+    },
+    "bjornarhem/topology_lean_game": {
+      "full_name": "bjornarhem/topology_lean_game",
+      "head_sha": "0289282f1bdfdae47268d7850e0aa7ffede8d168",
+      "bundle": "bundles/bjornarhem__topology_lean_game.tar.gz",
+      "bundle_bytes": 58897,
+      "lean_files": 118,
+      "sha256": "fc23f09f29118edd99ca360bf3ea114e11914bf89e75c4f666582ebafe6cf422",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:32Z"
+    },
+    "brando90/learning_lean": {
+      "full_name": "brando90/learning_lean",
+      "head_sha": "02a0bc7168e2c9a3c248996497fe8a9149961ade",
+      "bundle": "bundles/brando90__learning_lean.tar.gz",
+      "bundle_bytes": 10842,
+      "lean_files": 13,
+      "sha256": "8f09e71cba06abc22f2a355113d1f1b73b79f1afdcff9f16b62522a415564736",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:32Z"
+    },
+    "byorgey/lean-core-dump": {
+      "full_name": "byorgey/lean-core-dump",
+      "head_sha": "3d3ae19f83232dad5fe6bb9272f0ca8f0974f092",
+      "bundle": "bundles/byorgey__lean-core-dump.tar.gz",
+      "bundle_bytes": 595,
+      "lean_files": 1,
+      "sha256": "cb6bc112da698c4c085040299ce308f655da2605055e5dcfa1b4a3b9a4483bb9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:32Z"
+    },
+    "ccodel/verus-lean": {
+      "full_name": "ccodel/verus-lean",
+      "head_sha": "476ed61768a4de4b58a4b9bf6718f663ab189de1",
+      "bundle": "bundles/ccodel__verus-lean.tar.gz",
+      "bundle_bytes": 24187,
+      "lean_files": 13,
+      "sha256": "f159e878e4415a471ce49541e7193706fa437ba9ad9a20df7f7cd20c4d2e0152",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:32Z"
+    },
+    "celsobonutti/desafio": {
+      "full_name": "celsobonutti/desafio",
+      "head_sha": "bb8843ad81f35fbd6eaef1d2c1eff95db1b14e3c",
+      "bundle": "bundles/celsobonutti__desafio.tar.gz",
+      "bundle_bytes": 2192,
+      "lean_files": 3,
+      "sha256": "df25bc5e3f9705ec65ebfc6b5f39b9cd80bb508a0efaa98fcd37b2d07e3c3fb1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:32Z"
+    },
+    "claby2/axiomatic-set-theory": {
+      "full_name": "claby2/axiomatic-set-theory",
+      "head_sha": "c1e4e54e501789ec6b4f8d2fa9eeb730dbd48bbb",
+      "bundle": "bundles/claby2__axiomatic-set-theory.tar.gz",
+      "bundle_bytes": 11001,
+      "lean_files": 9,
+      "sha256": "fce06f693e7370daa372041f570c3c391dfd04c451087f8347073c3d8e03a431",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:32Z"
     }
   }
 }
