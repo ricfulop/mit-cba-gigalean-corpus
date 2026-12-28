@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-28T00:49:40Z",
+  "updated_at_utc": "2026-12-28T00:49:46Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -6336,13 +6336,13 @@
     },
     "ethereum/lean-sphincs": {
       "full_name": "ethereum/lean-sphincs",
-      "head_sha": "f563f22fd4c0b08921627a74915a1b9e7422285d",
+      "head_sha": "4731335eb2ecc97029a8efbe852cedef3b25624c",
       "bundle": "bundles/ethereum__lean-sphincs.tar.gz",
-      "bundle_bytes": 4742716,
+      "bundle_bytes": 4742700,
       "lean_files": 1624,
-      "sha256": "8fd61740457e93242a836113d264d66d1760748007ec2ff5c096394e7841be28",
+      "sha256": "8a2ef887af37ef4d3bb848a5d754e7f03a42baf137b50dadff1dfac8f1ae6a56",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:50Z"
+      "updated_at_utc": "2026-12-28T00:49:17Z"
     },
     "kpayson/TowerLog": {
       "full_name": "kpayson/TowerLog",
@@ -55515,13 +55515,13 @@
     },
     "rbeauchamp/acorn": {
       "full_name": "rbeauchamp/acorn",
-      "head_sha": "dcc94af758a1d6a228ca3ac16684865913804f88",
+      "head_sha": "fbd8abd1fca6e5743625ab4eb0d2b8fd6ffc9c90",
       "bundle": "bundles/rbeauchamp__acorn.tar.gz",
-      "bundle_bytes": 3560127,
-      "lean_files": 667,
-      "sha256": "6796af60529dae0defaf3e27f7f85ed62d2a5377cf075dc9dc0d69f4dc17026a",
+      "bundle_bytes": 3655176,
+      "lean_files": 668,
+      "sha256": "e38f08fe9c6e8bf177ccf489fd30cc2e1b9579b7d02eb69fd94bbadcbb270e30",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:35:27Z"
+      "updated_at_utc": "2026-12-28T00:49:16Z"
     },
     "skbaek/jaune": {
       "full_name": "skbaek/jaune",
@@ -59212,6 +59212,136 @@
       "sha256": "624ed4e963e104518cbed861291d2e20f40c9f92f4745caf419bea8b4cd3abd4",
       "status": "updated",
       "updated_at_utc": "2026-12-28T00:49:12Z"
+    },
+    "copull-ai/proofs": {
+      "full_name": "copull-ai/proofs",
+      "head_sha": "f99f521b403abdc554bfe8ef61eec896c46ab5ae",
+      "bundle": "bundles/copull-ai__proofs.tar.gz",
+      "bundle_bytes": 3501346,
+      "lean_files": 117,
+      "sha256": "6b655259faafe6ba65ebf6d38b32c51c772312371c8cce4f5f182b0e82ddf560",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:49:12Z"
+    },
+    "ovodilen/RF-Election-Law-Lean": {
+      "full_name": "ovodilen/RF-Election-Law-Lean",
+      "head_sha": "fd3550075008352c102c794f852aa6fe33e81aee",
+      "bundle": "bundles/ovodilen__RF-Election-Law-Lean.tar.gz",
+      "bundle_bytes": 1921329,
+      "lean_files": 362,
+      "sha256": "f2b75e7e7b670b8f271b2bcd40986373c7cf245409d50f07d23ab9894cdccd22",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:49:13Z"
+    },
+    "cypl0x/vellumory": {
+      "full_name": "cypl0x/vellumory",
+      "head_sha": "9325c5304067d88acfbdc366210862c3a83c1056",
+      "bundle": "bundles/cypl0x__vellumory.tar.gz",
+      "bundle_bytes": 190788,
+      "lean_files": 25,
+      "sha256": "e15a68a8fc08e9cbf64a541377388785b178d502599d3dd3204115a19f638b4e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:49:13Z"
+    },
+    "leanEthereum/leanVM-b": {
+      "full_name": "leanEthereum/leanVM-b",
+      "head_sha": "b7f5ba6ec2dbfd3e46fd0a3343f921db2479b240",
+      "bundle": "bundles/leanEthereum__leanVM-b.tar.gz",
+      "bundle_bytes": 976901,
+      "lean_files": 767,
+      "sha256": "12b09a2914f4c89e58bf48fa301ccbb442373bda0e9e6f968fadf56090465a10",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:49:13Z"
+    },
+    "wonderben-code/convergence-codex": {
+      "full_name": "wonderben-code/convergence-codex",
+      "head_sha": "2832bbba1c2749f5ea0d537785a2ac2f4d916774",
+      "bundle": "bundles/wonderben-code__convergence-codex.tar.gz",
+      "bundle_bytes": 457295,
+      "lean_files": 116,
+      "sha256": "1c1029c61df18ac0ef20dbed303b3446537793477a7e306f4798de13a8792457",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:49:14Z"
+    },
+    "Toolbloxindex/OpenStriker": {
+      "full_name": "Toolbloxindex/OpenStriker",
+      "head_sha": "7c0726b8adb92a072ceff1a818054b1e561969bd",
+      "bundle": "bundles/Toolbloxindex__OpenStriker.tar.gz",
+      "bundle_bytes": 6012,
+      "lean_files": 1,
+      "sha256": "24590140f5769b3f549cf8d42fe166d3e8f23a62dc69bc664e6c6fbb6c55e4b5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:49:14Z"
+    },
+    "jimbaker/effective": {
+      "full_name": "jimbaker/effective",
+      "head_sha": "41f77bc29feea7f695249c073b2bef1b2b2253cf",
+      "bundle": "bundles/jimbaker__effective.tar.gz",
+      "bundle_bytes": 125657,
+      "lean_files": 41,
+      "sha256": "80783d56e99a6bd66d065e55a0d6c19d23efd70c9c11c30057b09af90b248074",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:49:14Z"
+    },
+    "tachyon-zcash/ragu": {
+      "full_name": "tachyon-zcash/ragu",
+      "head_sha": "7d0ede82c54c0c0eec30a3c6408d187b0adbaa3c",
+      "bundle": "bundles/tachyon-zcash__ragu.tar.gz",
+      "bundle_bytes": 211376,
+      "lean_files": 190,
+      "sha256": "8e75e5f63cd9716d453b10bb7ee0028a921b1fa7ca75a90be0f790263261b807",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:49:15Z"
+    },
+    "carlok/openai-math-v436-four-exp": {
+      "full_name": "carlok/openai-math-v436-four-exp",
+      "head_sha": "3bb0872f83a7bba389ef0c916a871212cde12fdd",
+      "bundle": "bundles/carlok__openai-math-v436-four-exp.tar.gz",
+      "bundle_bytes": 15321454,
+      "lean_files": 5988,
+      "sha256": "4b08dd11f0cffa89445b9ef137196414197e7dbb4c2cdcaf20602f8d1d33013e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:49:16Z"
+    },
+    "simon-ai-labs/selvage": {
+      "full_name": "simon-ai-labs/selvage",
+      "head_sha": "7014a5af6878eeff25de6fe271c0d43de6246900",
+      "bundle": "bundles/simon-ai-labs__selvage.tar.gz",
+      "bundle_bytes": 557806,
+      "lean_files": 94,
+      "sha256": "fa9e4826209e27494f5af4f745495d2f0b76b1c9b973041cf467148126ec061d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:49:17Z"
+    },
+    "argumentcomputer/CertiFRI": {
+      "full_name": "argumentcomputer/CertiFRI",
+      "head_sha": "64a17ec8d298f210850c74394c3092d85d00b8f4",
+      "bundle": "bundles/argumentcomputer__CertiFRI.tar.gz",
+      "bundle_bytes": 4781572,
+      "lean_files": 1091,
+      "sha256": "8b8d20baa9715c2258ad6ee9c62e0322baaa8c5ef4c11967746691df24c2b5ed",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:49:18Z"
+    },
+    "Mega-Therion/4Leibniz": {
+      "full_name": "Mega-Therion/4Leibniz",
+      "head_sha": "a168f678f785ef91cbea2421ec353d48a5c126da",
+      "bundle": "bundles/Mega-Therion__4Leibniz.tar.gz",
+      "bundle_bytes": 49579,
+      "lean_files": 26,
+      "sha256": "3a3d3f34c0d3b4ae240c0e95a83572bb634966b1fc99a8677d145a7703863ebf",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:49:18Z"
+    },
+    "HMarcusWH/Riemann-Encabulator-2": {
+      "full_name": "HMarcusWH/Riemann-Encabulator-2",
+      "head_sha": "d8aec001050055fcd77eca3ce668f6d3580a2c91",
+      "bundle": "bundles/HMarcusWH__Riemann-Encabulator-2.tar.gz",
+      "bundle_bytes": 90363,
+      "lean_files": 83,
+      "sha256": "0c1d9b05c6c63d91828d7fcf13bf0c66c240061b5bbef4222bf4d4d737778861",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:49:18Z"
     }
   }
 }
