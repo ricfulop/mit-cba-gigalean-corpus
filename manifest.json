@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-28T12:38:37Z",
+  "updated_at_utc": "2026-12-28T12:38:45Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -6546,13 +6546,13 @@
     },
     "startigerjln/GRH-Alpoge-Shortest": {
       "full_name": "startigerjln/GRH-Alpoge-Shortest",
-      "head_sha": "ec9b75d2307d1974331efe8e3fe13d6a44fdfa12",
+      "head_sha": "fb8b6942abf60da5c8b87009831b0bf92f55f989",
       "bundle": "bundles/startigerjln__GRH-Alpoge-Shortest.tar.gz",
-      "bundle_bytes": 2144,
+      "bundle_bytes": 2227,
       "lean_files": 1,
-      "sha256": "00d29e58b470e1928c17b04e05f63078d2ab16097e96addad33deef82c163d71",
+      "sha256": "7d7ffc0da0a956487712e778c8b97b1764b3115db12480b2dc6a555f2bf9ccd9",
       "status": "updated",
-      "updated_at_utc": "2026-12-20T12:36:05Z"
+      "updated_at_utc": "2026-12-28T12:38:28Z"
     },
     "SamuelSchlesinger/sensitivity-conjecture": {
       "full_name": "SamuelSchlesinger/sensitivity-conjecture",
@@ -22555,13 +22555,13 @@
     },
     "mathdiscoveries/arxiv-1704-08455-digraph-pcp-kernel": {
       "full_name": "mathdiscoveries/arxiv-1704-08455-digraph-pcp-kernel",
-      "head_sha": "835ef28f8c2ec6f97c2dbadf46332dfa2f8c025b",
+      "head_sha": "3fcd8e105faedb72825088616b2cb222203c5e84",
       "bundle": "bundles/mathdiscoveries__arxiv-1704-08455-digraph-pcp-kernel.tar.gz",
-      "bundle_bytes": 18032,
+      "bundle_bytes": 18035,
       "lean_files": 7,
-      "sha256": "fa621c7fcadb1329d78ec64953c551d01bd5a205b64b8e0599302bfb87516f9b",
+      "sha256": "3b9c48b0977befc18f70859c95a1a2ba764fae8f958fa18b3b7e5ef447d51083",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T18:34:11Z"
+      "updated_at_utc": "2026-12-28T12:38:28Z"
     },
     "hutchisonkim/quartic-subtraction-periods": {
       "full_name": "hutchisonkim/quartic-subtraction-periods",
@@ -63782,6 +63782,136 @@
       "sha256": "e133b351d2df7f4ed85316fc4d73ce41bc0ae5ad2b2fc2bcf682f393eb9f63a6",
       "status": "updated",
       "updated_at_utc": "2026-12-28T12:38:26Z"
+    },
+    "limaries30/RLControlLib": {
+      "full_name": "limaries30/RLControlLib",
+      "head_sha": "6a3963f6989f44a20f14ad76072b9b36905412c6",
+      "bundle": "bundles/limaries30__RLControlLib.tar.gz",
+      "bundle_bytes": 6628,
+      "lean_files": 3,
+      "sha256": "f02fb797d240cc7a13912d131026f99d8f7ffbc2027ba1c49e77422a4eeb709c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:26Z"
+    },
+    "adolfont/learning-lean": {
+      "full_name": "adolfont/learning-lean",
+      "head_sha": "a10895da7e3d0445e3d4ef2ef39d9e1d9c841961",
+      "bundle": "bundles/adolfont__learning-lean.tar.gz",
+      "bundle_bytes": 3668,
+      "lean_files": 19,
+      "sha256": "87e71eba96fc837dda1848e2f45cf469315942f77a916314ed8da13a0ee1d743",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:27Z"
+    },
+    "JesseBusman/NNG4_Solutions": {
+      "full_name": "JesseBusman/NNG4_Solutions",
+      "head_sha": "a38899f89a2023546d9cd9eae3b05a265f6c946c",
+      "bundle": "bundles/JesseBusman__NNG4_Solutions.tar.gz",
+      "bundle_bytes": 8600,
+      "lean_files": 12,
+      "sha256": "f6a1446aea9e7d15295c9f77caf15e31e075cfe19ea7f5c2c2a4c14618550df6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:27Z"
+    },
+    "danieldia-dev/proof101-problems": {
+      "full_name": "danieldia-dev/proof101-problems",
+      "head_sha": "9831197814e9100dc04eb60179c6a104fcfa22d7",
+      "bundle": "bundles/danieldia-dev__proof101-problems.tar.gz",
+      "bundle_bytes": 11187,
+      "lean_files": 6,
+      "sha256": "f6c9bffdf270bbec0b91fd34c5b653157038fa880a9aac3ab5c7b7c614060c9e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:27Z"
+    },
+    "spicylemonade/frontier_1": {
+      "full_name": "spicylemonade/frontier_1",
+      "head_sha": "3a1baeb806498fa57ddf6b29e3fd6f9a76658842",
+      "bundle": "bundles/spicylemonade__frontier_1.tar.gz",
+      "bundle_bytes": 13859,
+      "lean_files": 7,
+      "sha256": "cef49f5e92ae69a0844ebca535541398401608ea588e2dff3f0fb66f617bc54c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:27Z"
+    },
+    "aionescu/lean-wasm": {
+      "full_name": "aionescu/lean-wasm",
+      "head_sha": "66f1166f84a763b23475b0eb660153c72ec54d29",
+      "bundle": "bundles/aionescu__lean-wasm.tar.gz",
+      "bundle_bytes": 10953,
+      "lean_files": 9,
+      "sha256": "5db211754bf3f3946521ed2c5b11b23153d2aa9c39d7e6a2ef3a8e86f3ebdb8f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:27Z"
+    },
+    "predictable-machines/lean4-markdown": {
+      "full_name": "predictable-machines/lean4-markdown",
+      "head_sha": "ee1aa6b9c872e11315db7596bdd3713bf12fcf24",
+      "bundle": "bundles/predictable-machines__lean4-markdown.tar.gz",
+      "bundle_bytes": 3220,
+      "lean_files": 4,
+      "sha256": "678c63e2bcbefa6a0989db03393a362e2b4f183a26b7c6ddff3eb17c97dc9359",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:27Z"
+    },
+    "hrmacbeth/metaprogramming": {
+      "full_name": "hrmacbeth/metaprogramming",
+      "head_sha": "291e1b17717e358dfc2837c9aac88173b198ba47",
+      "bundle": "bundles/hrmacbeth__metaprogramming.tar.gz",
+      "bundle_bytes": 10989,
+      "lean_files": 14,
+      "sha256": "2ab315dc6781fcb9ab379e6beb61b7c6a5040ab8ef51d8049e6f676bce3a64f8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:27Z"
+    },
+    "eunomia-bpf/bpflean": {
+      "full_name": "eunomia-bpf/bpflean",
+      "head_sha": "efb9d6155a139a34e0db851d009e3b2e5dae82b2",
+      "bundle": "bundles/eunomia-bpf__bpflean.tar.gz",
+      "bundle_bytes": 18398,
+      "lean_files": 17,
+      "sha256": "2502b46094c4b425e9bb71a18224fac8e849bb3a46e3deae7681e5802268742e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:27Z"
+    },
+    "rsms/soft-mechanics": {
+      "full_name": "rsms/soft-mechanics",
+      "head_sha": "06730114b82a5f9f375dd3df1b390d5414441fbe",
+      "bundle": "bundles/rsms__soft-mechanics.tar.gz",
+      "bundle_bytes": 16989,
+      "lean_files": 11,
+      "sha256": "7c626fe7cb01b01fc6fbb05cc7b4df9751b4721d4d19f30b3dbad028f0a6c5f4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:27Z"
+    },
+    "alok/Limestone": {
+      "full_name": "alok/Limestone",
+      "head_sha": "4a1ed062eceecae6e82e556f5383429e73c6b54a",
+      "bundle": "bundles/alok__Limestone.tar.gz",
+      "bundle_bytes": 13116,
+      "lean_files": 4,
+      "sha256": "2d9a144a37ea8729c0ec8baef8a01153874fac141e7d1351170e8783434ef298",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:28Z"
+    },
+    "jonasnick/GreatRSI": {
+      "full_name": "jonasnick/GreatRSI",
+      "head_sha": "15c11f7a796fd2140a43701ee78dbf2b6c45f4ec",
+      "bundle": "bundles/jonasnick__GreatRSI.tar.gz",
+      "bundle_bytes": 19483,
+      "lean_files": 10,
+      "sha256": "18ed3b11229fb5e7e2a5f6bf45f274956dc93e425707a9931a5df73a6d0b5bd5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:28Z"
+    },
+    "afhverjuekki/claude-code-aristotle-plugin": {
+      "full_name": "afhverjuekki/claude-code-aristotle-plugin",
+      "head_sha": "8e5bc6cd36f3b79b14fde69d2d0baeab43412fa1",
+      "bundle": "bundles/afhverjuekki__claude-code-aristotle-plugin.tar.gz",
+      "bundle_bytes": 6394,
+      "lean_files": 3,
+      "sha256": "25572a36fc4752ccfe28bd9825e6a6554ce5b2a6ed58388e919a2ea6a4c960da",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:28Z"
     }
   }
 }
