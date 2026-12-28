@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-28T00:49:02Z",
+  "updated_at_utc": "2026-12-28T00:49:08Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -27675,13 +27675,13 @@
     },
     "hoonseokyoon/erdos-hooley-delta": {
       "full_name": "hoonseokyoon/erdos-hooley-delta",
-      "head_sha": "b31f93f83a7e957d95fa9079b76703c9d460f7a1",
+      "head_sha": "0a7c992d1ae09cbee35c13ee5bf2546fd47871e4",
       "bundle": "bundles/hoonseokyoon__erdos-hooley-delta.tar.gz",
-      "bundle_bytes": 1206623,
+      "bundle_bytes": 1206692,
       "lean_files": 952,
-      "sha256": "9b903836f0f71ef1b26fb534cc0e07e1cc0a330813d4dab39af539f3486ed14c",
+      "sha256": "90bcb511ee09e4d85e39ac24f1b9b62e845d1cb068ad5654736bab9d117eb012",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T18:34:38Z"
+      "updated_at_utc": "2026-12-28T00:48:40Z"
     },
     "joangorting/ainders-lebesgue-cover-13b-palomar": {
       "full_name": "joangorting/ainders-lebesgue-cover-13b-palomar",
@@ -33675,13 +33675,13 @@
     },
     "jcobosmeta/lean-matveev-theorem": {
       "full_name": "jcobosmeta/lean-matveev-theorem",
-      "head_sha": "47f36108d49316f6ce40dfba30c5f4eb4fed4c4b",
+      "head_sha": "f29bd25ca15b0097aa88e536368ed2e5a527eef2",
       "bundle": "bundles/jcobosmeta__lean-matveev-theorem.tar.gz",
-      "bundle_bytes": 647776,
+      "bundle_bytes": 647852,
       "lean_files": 217,
-      "sha256": "7eee7376e62ecf9946a1af74a21183484a1a9ce9509b381f0e07b703e32b493b",
+      "sha256": "323d759c9f5c85efa762151d8fd0abf61adc796a9710896407e2e6ca4947889c",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T12:34:58Z"
+      "updated_at_utc": "2026-12-28T00:48:40Z"
     },
     "h-lu/drr-degenerate-graphic-periods": {
       "full_name": "h-lu/drr-degenerate-graphic-periods",
@@ -58232,6 +58232,136 @@
       "sha256": "03877afdf1973e45f92649147a006286820c63aef0f8fdb6d0fba6d6a35e2d6a",
       "status": "updated",
       "updated_at_utc": "2026-12-28T00:48:40Z"
+    },
+    "plfa/plfl": {
+      "full_name": "plfa/plfl",
+      "head_sha": "43f82016df067d3500b1383be72d9ca1734021bb",
+      "bundle": "bundles/plfa__plfl.tar.gz",
+      "bundle_bytes": 25717,
+      "lean_files": 15,
+      "sha256": "a15f1e53cf03174e9ceed00a2b452ea1ca8d0af9714a8945fd9bd16af9d8b31d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:41Z"
+    },
+    "quangvdao/loom2": {
+      "full_name": "quangvdao/loom2",
+      "head_sha": "682151a365e50f159f0c5c871823240235fab869",
+      "bundle": "bundles/quangvdao__loom2.tar.gz",
+      "bundle_bytes": 63498,
+      "lean_files": 39,
+      "sha256": "1b1fd1987d5323ae27d819d6d9a32e0deed2166c19c8e1ec01efca4da347e350",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:41Z"
+    },
+    "GitHubAvailable/ProgramVerificationGame": {
+      "full_name": "GitHubAvailable/ProgramVerificationGame",
+      "head_sha": "5d8643cc119746afffb479140bc3e5180b444adc",
+      "bundle": "bundles/GitHubAvailable__ProgramVerificationGame.tar.gz",
+      "bundle_bytes": 80546,
+      "lean_files": 69,
+      "sha256": "0ff1e7c375c3b45b0e41220fccf99535e4e96f4bbada3a72fea69b4c90d8e5f5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:41Z"
+    },
+    "septract/lean-c-semantics": {
+      "full_name": "septract/lean-c-semantics",
+      "head_sha": "ed884636799ed3e6143a151c7ee2f9b1756c96da",
+      "bundle": "bundles/septract__lean-c-semantics.tar.gz",
+      "bundle_bytes": 242801,
+      "lean_files": 78,
+      "sha256": "20949a63be707760137e636daa3cdd68c2bdacfeadcc61a99a093fef6319c755",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:41Z"
+    },
+    "opencompl/alive": {
+      "full_name": "opencompl/alive",
+      "head_sha": "8f5e1d8cc029c7c97c8f3fd7421f6264b57abe49",
+      "bundle": "bundles/opencompl__alive.tar.gz",
+      "bundle_bytes": 14404,
+      "lean_files": 1,
+      "sha256": "c5de758c1afc000cc46dfd8a8c04a10776e418a066db13fc05eb38c0d49712c3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:41Z"
+    },
+    "servil-software-factory/b3sum": {
+      "full_name": "servil-software-factory/b3sum",
+      "head_sha": "77aa892fa4ab70336c4fcfc7981b6f4efc70fd58",
+      "bundle": "bundles/servil-software-factory__b3sum.tar.gz",
+      "bundle_bytes": 200831,
+      "lean_files": 117,
+      "sha256": "46297203be8e9f62d36c7c1660545ccb18d95c164b2b074aab8e854c1e0f79fd",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:41Z"
+    },
+    "artificial-intelligence-edge/lorentzian-classification": {
+      "full_name": "artificial-intelligence-edge/lorentzian-classification",
+      "head_sha": "fe3cb4238f4ddc465cf78fdce541a009e975d209",
+      "bundle": "bundles/artificial-intelligence-edge__lorentzian-classification.tar.gz",
+      "bundle_bytes": 48277,
+      "lean_files": 32,
+      "sha256": "d7198542391d6b795dab337c8282f7471dd10d506f466f05f52e334440eb65b1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:42Z"
+    },
+    "david-engelmann/paperproof": {
+      "full_name": "david-engelmann/paperproof",
+      "head_sha": "7317d4115674aaf12368be27876339ac40eb7659",
+      "bundle": "bundles/david-engelmann__paperproof.tar.gz",
+      "bundle_bytes": 8012,
+      "lean_files": 2,
+      "sha256": "c4c1f82b958620bc5adfecf7aff828df9053bf01ad3670d33499378e0960acb0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:42Z"
+    },
+    "misakaw/landau-maxwell-lean": {
+      "full_name": "misakaw/landau-maxwell-lean",
+      "head_sha": "c560d112f22c8f0cb724844a7a5ea364fc9ad58f",
+      "bundle": "bundles/misakaw__landau-maxwell-lean.tar.gz",
+      "bundle_bytes": 1044065,
+      "lean_files": 914,
+      "sha256": "7f4adeaddacafdda60e373069b148d3e371bbaece42be308d9c721e0a71f4203",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:42Z"
+    },
+    "NON-OS/ggfat": {
+      "full_name": "NON-OS/ggfat",
+      "head_sha": "06c8006b36e544f431c0dc607414fab73d4a5d17",
+      "bundle": "bundles/NON-OS__ggfat.tar.gz",
+      "bundle_bytes": 19909,
+      "lean_files": 6,
+      "sha256": "7f13d95691021c320870275be7295f93e5e7778ef3475131ef74151177cd5e3e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:42Z"
+    },
+    "grok-rs/draughts": {
+      "full_name": "grok-rs/draughts",
+      "head_sha": "62e99e547cf7fe1e2ce2a034c8f5300032a8ea91",
+      "bundle": "bundles/grok-rs__draughts.tar.gz",
+      "bundle_bytes": 61773,
+      "lean_files": 23,
+      "sha256": "20eaa6ef7d578954045d7dea8abc8084aa3926cedb4b64aed555957870462166",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:42Z"
+    },
+    "frstrtr/fv-harness": {
+      "full_name": "frstrtr/fv-harness",
+      "head_sha": "988eebea7ebcfb9f1c25f01cbbef3d39269f9292",
+      "bundle": "bundles/frstrtr__fv-harness.tar.gz",
+      "bundle_bytes": 143276,
+      "lean_files": 73,
+      "sha256": "0b675de01310fe55cf467bcb2d67411945dbc728892db5eaed1adea7d0b86668",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:42Z"
+    },
+    "Lean-Prover/lean-prover": {
+      "full_name": "Lean-Prover/lean-prover",
+      "head_sha": "ca4f5d048390117e42729f369b17017435d49010",
+      "bundle": "bundles/Lean-Prover__lean-prover.tar.gz",
+      "bundle_bytes": 54661,
+      "lean_files": 8,
+      "sha256": "90a26111b4522c956b0acde504af8071fb31ae0da9170ea5b5ccfff2d0ad8b8c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:43Z"
     }
   }
 }
