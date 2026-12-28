@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-28T18:34:33Z",
+  "updated_at_utc": "2026-12-28T18:34:39Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -65962,6 +65962,156 @@
       "sha256": "24c6e99a5d58b607cad7466124943e180152737124057ccf2f8a3ed66109742f",
       "status": "updated",
       "updated_at_utc": "2026-12-28T18:34:28Z"
+    },
+    "Yuras/lean4-http-client": {
+      "full_name": "Yuras/lean4-http-client",
+      "head_sha": "ea48f9ee3af6451cf7950572458c063e42ed161f",
+      "bundle": "bundles/Yuras__lean4-http-client.tar.gz",
+      "bundle_bytes": 5426,
+      "lean_files": 9,
+      "sha256": "503d514b576cb8dc6f19aeecfc1e20a9832bd034d4b55cd8c4d1aa51390082f6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:28Z"
+    },
+    "Panta-Rhei-Research/taulib": {
+      "full_name": "Panta-Rhei-Research/taulib",
+      "head_sha": "675de544c86e02e143bd1697c6f9b55e4e76c46e",
+      "bundle": "bundles/Panta-Rhei-Research__taulib.tar.gz",
+      "bundle_bytes": 2163663,
+      "lean_files": 807,
+      "sha256": "6abe786986fb84a4f8248c36cc979002e4024270d225bade9f647e1a3184f205",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:28Z"
+    },
+    "abdulrahimiqbal/KerrFormalization": {
+      "full_name": "abdulrahimiqbal/KerrFormalization",
+      "head_sha": "2ad2af31851c83596115a9a84d013167d37e9aed",
+      "bundle": "bundles/abdulrahimiqbal__KerrFormalization.tar.gz",
+      "bundle_bytes": 67753,
+      "lean_files": 104,
+      "sha256": "4d5137819c4dafbd59c395e060bcfee0903c1ba316c7582c11d1326cacccae99",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:28Z"
+    },
+    "ahb-sjsu/counter-apologetics": {
+      "full_name": "ahb-sjsu/counter-apologetics",
+      "head_sha": "37349100ce3528601b53d0776990cf69ae18d512",
+      "bundle": "bundles/ahb-sjsu__counter-apologetics.tar.gz",
+      "bundle_bytes": 10367,
+      "lean_files": 4,
+      "sha256": "7a8549e73e78f9d612070c1b5e2c226bd21b90c623e7a6d3e8a2d65b574f4211",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:29Z"
+    },
+    "ahornyai/mathcontest-lean": {
+      "full_name": "ahornyai/mathcontest-lean",
+      "head_sha": "c4848f0d71758846e9b029e6157a47280720efa4",
+      "bundle": "bundles/ahornyai__mathcontest-lean.tar.gz",
+      "bundle_bytes": 68111,
+      "lean_files": 94,
+      "sha256": "afe1103c886dbc63f1cb835bc151c166bb2a75c61bdd892e7fc1a96a9bc5971f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:29Z"
+    },
+    "alerad/iching_": {
+      "full_name": "alerad/iching_",
+      "head_sha": "6c4efc97172d9967452f0394f28266eaf99dadc9",
+      "bundle": "bundles/alerad__iching_.tar.gz",
+      "bundle_bytes": 9717,
+      "lean_files": 7,
+      "sha256": "8a89c4c667bc41dc8278a3652baf45a877c422a4edeac290c4427312269d9c64",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:29Z"
+    },
+    "algebraic-dev/time": {
+      "full_name": "algebraic-dev/time",
+      "head_sha": "78499dd3b9943b395385cfd39162a347c85f3223",
+      "bundle": "bundles/algebraic-dev__time.tar.gz",
+      "bundle_bytes": 462,
+      "lean_files": 2,
+      "sha256": "0212561621854d22b7587358fa3aaa7e586b9db24ccb8ec09da2bac21e58307d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:29Z"
+    },
+    "alok/CoqToLeanAsm": {
+      "full_name": "alok/CoqToLeanAsm",
+      "head_sha": "cbe82b528d798647e366887c10bcefc02d208f56",
+      "bundle": "bundles/alok__CoqToLeanAsm.tar.gz",
+      "bundle_bytes": 39081,
+      "lean_files": 15,
+      "sha256": "3f775e92f553659c583dee05ee8ba2f1d6a6183a6ff3f9076128a6f6ece83bb5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:29Z"
+    },
+    "alok/LeanHypothesis": {
+      "full_name": "alok/LeanHypothesis",
+      "head_sha": "61aecdb8243f85020bc8e513dcd3f20f26e2bafd",
+      "bundle": "bundles/alok__LeanHypothesis.tar.gz",
+      "bundle_bytes": 24629,
+      "lean_files": 18,
+      "sha256": "0897934ffdf7b080cce9bb61a9ca2870a5c55e5fdb58e8a7a34ba3171dbcf656",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:29Z"
+    },
+    "alok/NTSCDemodulator": {
+      "full_name": "alok/NTSCDemodulator",
+      "head_sha": "74b75e1e2df6e7bca207a3b123c8d001200c8f95",
+      "bundle": "bundles/alok__NTSCDemodulator.tar.gz",
+      "bundle_bytes": 3461,
+      "lean_files": 1,
+      "sha256": "3cbaf99d7c4bb9510f2057e21e11f6776b48a49b6af511af097357739a7c5ef8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:29Z"
+    },
+    "alok/Dot4": {
+      "full_name": "alok/Dot4",
+      "head_sha": "f0f3383da8af888d6841bfc0456c156e61e21386",
+      "bundle": "bundles/alok__Dot4.tar.gz",
+      "bundle_bytes": 64103,
+      "lean_files": 28,
+      "sha256": "e3620da4147aff71aec796a12e459d0a5513b33dbe556d42ecabdfece88586af",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:29Z"
+    },
+    "anzenlang/ansiColor": {
+      "full_name": "anzenlang/ansiColor",
+      "head_sha": "5aa91f89b8a3841dbadae3ebe73a4a26f779b8df",
+      "bundle": "bundles/anzenlang__ansiColor.tar.gz",
+      "bundle_bytes": 8573,
+      "lean_files": 4,
+      "sha256": "13105845fe23fc4ce97a5ee4d777ee3938fe4803be49cfd7e46330c572d87fed",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:30Z"
+    },
+    "aniervs/micrograd-lean": {
+      "full_name": "aniervs/micrograd-lean",
+      "head_sha": "223c94828e6733ec57e2e738e1fba9e0d8508d06",
+      "bundle": "bundles/aniervs__micrograd-lean.tar.gz",
+      "bundle_bytes": 9255,
+      "lean_files": 10,
+      "sha256": "5ffdeffb3922a8a07711d2a25f4f229e43be4531157d66fd633064e525baaca0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:30Z"
+    },
+    "aroheebhoja/vizing": {
+      "full_name": "aroheebhoja/vizing",
+      "head_sha": "c4fc77be6af1a48a44351234120898ad3cf6b545",
+      "bundle": "bundles/aroheebhoja__vizing.tar.gz",
+      "bundle_bytes": 28436,
+      "lean_files": 27,
+      "sha256": "cb4240ecf25b3f0760c4a2474ee4c7a8439a630a2a7eeacd8a20009ae53b895a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:30Z"
+    },
+    "anzenlang/cvc.lean": {
+      "full_name": "anzenlang/cvc.lean",
+      "head_sha": "877bfdd15c602ff41b93ea23cba89b89deb0f0b0",
+      "bundle": "bundles/anzenlang__cvc.lean.tar.gz",
+      "bundle_bytes": 458967,
+      "lean_files": 245,
+      "sha256": "759b100b676e570fd95037af2ae23427ce8899c0bab2ce4e71bb0a032e4e60c0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:30Z"
     }
   }
 }
