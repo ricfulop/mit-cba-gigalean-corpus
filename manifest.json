@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-28T18:36:41Z",
+  "updated_at_utc": "2026-12-28T18:36:59Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -4577,13 +4577,13 @@
     },
     "icellan/runar": {
       "full_name": "icellan/runar",
-      "head_sha": "fd5910a27cdffd7c37a9b93a0459ea2b3a1e8915",
+      "head_sha": "e8fabe64cb92f7478c1cde7730e6474dc7bb33a8",
       "bundle": "bundles/icellan__runar.tar.gz",
-      "bundle_bytes": 2386111,
-      "lean_files": 162,
-      "sha256": "ba08b9bed5f86efeba9dc9590c0e25e4ede564c5ef9b0506eb5c7fe85c88eb7d",
+      "bundle_bytes": 2395860,
+      "lean_files": 163,
+      "sha256": "73b548dccc478fb35432581add702950cee73a7e4810c140f2bc3d8082bafa94",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T12:36:50Z"
+      "updated_at_utc": "2026-12-28T18:36:57Z"
     },
     "shenniger/rust-djinn": {
       "full_name": "shenniger/rust-djinn",
@@ -18895,13 +18895,13 @@
     },
     "lifthrasiir/mathri": {
       "full_name": "lifthrasiir/mathri",
-      "head_sha": "2bab303da2e415d694281a8caefa9bd939b80c44",
+      "head_sha": "dab86f0405ea5c3a82255a485c29cc35d539e527",
       "bundle": "bundles/lifthrasiir__mathri.tar.gz",
-      "bundle_bytes": 23674003,
-      "lean_files": 9705,
-      "sha256": "519297ea5d53062c3585b60c8c183dd7433993cbbb4b122205af91399e9fa700",
+      "bundle_bytes": 23671137,
+      "lean_files": 9715,
+      "sha256": "85f72dde05800f95cab1b63a5158c05c64b12680bb28cb9bab2c3b04e484bc98",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T06:51:11Z"
+      "updated_at_utc": "2026-12-28T18:36:44Z"
     },
     "epoch-research/LeanOpenProblems": {
       "full_name": "epoch-research/LeanOpenProblems",
@@ -56185,13 +56185,13 @@
     },
     "ssenge/LAIF": {
       "full_name": "ssenge/LAIF",
-      "head_sha": "1733c65fe405171be0ac76b952f1145071e7c99e",
+      "head_sha": "82d679ea76d1945cef53788a3182c8bf3407b348",
       "bundle": "bundles/ssenge__LAIF.tar.gz",
-      "bundle_bytes": 8971447,
-      "lean_files": 3574,
-      "sha256": "c5f503b23ab4e3ac696a9b82a15c144be8c2f90033d54c6d171c63317bfedea0",
+      "bundle_bytes": 8992164,
+      "lean_files": 3601,
+      "sha256": "dd23dd2679d6c3c0f1d661c3488f1242bcbdc495a0fec1b5f987ecc5b244c03b",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T12:40:10Z"
+      "updated_at_utc": "2026-12-28T18:36:32Z"
     },
     "a16z/binary-jolt": {
       "full_name": "a16z/binary-jolt",
@@ -56225,13 +56225,13 @@
     },
     "Robertboy18/CertiLean": {
       "full_name": "Robertboy18/CertiLean",
-      "head_sha": "ce8b9dcdd8d95287170bbc5478918010c8941556",
+      "head_sha": "faddacf534bd9cedf71f0fad26320678c8e11508",
       "bundle": "bundles/Robertboy18__CertiLean.tar.gz",
-      "bundle_bytes": 13942824,
-      "lean_files": 3929,
-      "sha256": "cb17ad1ef3a0397d00c9bd574265a7382bd9145b11e5efd33da3f2b71f28f32a",
+      "bundle_bytes": 13946328,
+      "lean_files": 4256,
+      "sha256": "25a351b27ca1171ef85c3f06d37edca008364a03b4d7fcdc792fe6f08985c689",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T06:51:07Z"
+      "updated_at_utc": "2026-12-28T18:36:39Z"
     },
     "jyh/x86lean": {
       "full_name": "jyh/x86lean",
@@ -56385,23 +56385,23 @@
     },
     "error-wtf/beweise": {
       "full_name": "error-wtf/beweise",
-      "head_sha": "876028ece61033e28f73b5f18f695cf43e0590d1",
+      "head_sha": "d14ecc7b168fa3942851f32eb0826fd39f59bc91",
       "bundle": "bundles/error-wtf__beweise.tar.gz",
-      "bundle_bytes": 12854535,
-      "lean_files": 2575,
-      "sha256": "cf4a2a994abcae92458f224f4a3c082b0695ba23b1da39da40b6811e100fe105",
+      "bundle_bytes": 12949844,
+      "lean_files": 2576,
+      "sha256": "93553c14f620c5b5c4bf06626c3c1f17663e824816b8fb7bd75ed2d7b5712b94",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T06:51:11Z"
+      "updated_at_utc": "2026-12-28T18:36:35Z"
     },
     "nicholaskouns-create/Identity": {
       "full_name": "nicholaskouns-create/Identity",
-      "head_sha": "87de6f0a15ae6df80b772568ed759feb37ca90b8",
+      "head_sha": "dfb25ba86c483fae773815391b776efc79ca060a",
       "bundle": "bundles/nicholaskouns-create__Identity.tar.gz",
-      "bundle_bytes": 1277540,
+      "bundle_bytes": 1277511,
       "lean_files": 646,
-      "sha256": "aa1baf9ae867bf438d7bcf1e5a9d62a611ac715560d1b527bc114654a9f8f6b6",
+      "sha256": "97ad14836ec539413d6c08d6da495bdf2673710aa5f30eaa406dfd13e0791145",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T06:51:09Z"
+      "updated_at_utc": "2026-12-28T18:36:35Z"
     },
     "12alexanderbell-graham/formalization": {
       "full_name": "12alexanderbell-graham/formalization",
@@ -56455,13 +56455,13 @@
     },
     "wasabipesto-bot/niceness-conjectures": {
       "full_name": "wasabipesto-bot/niceness-conjectures",
-      "head_sha": "bcb65f3ad901b5f344c852cae71686cc315dea0b",
+      "head_sha": "98c00e34281e46e5a61acdee63808d3490f8d1e9",
       "bundle": "bundles/wasabipesto-bot__niceness-conjectures.tar.gz",
-      "bundle_bytes": 12092766,
-      "lean_files": 2872,
-      "sha256": "d3047ca80a2ef7bc5555927924aa135db2dad722610653c5539172b917921245",
+      "bundle_bytes": 12125906,
+      "lean_files": 2908,
+      "sha256": "de7ad4631dd48b085349612f077a182e576e2979c57c14e33daa7fa4c33c7edc",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T06:51:23Z"
+      "updated_at_utc": "2026-12-28T18:36:45Z"
     },
     "ddanila/lefttosolve": {
       "full_name": "ddanila/lefttosolve",
@@ -56475,23 +56475,23 @@
     },
     "FormalCommons/symplectic-geometry": {
       "full_name": "FormalCommons/symplectic-geometry",
-      "head_sha": "5f22d3e00d2c05efe302625c6ded89c2331c54c0",
+      "head_sha": "7db595df7c2f06d05c4f5255d0f009d31888d9e4",
       "bundle": "bundles/FormalCommons__symplectic-geometry.tar.gz",
-      "bundle_bytes": 15426709,
-      "lean_files": 4550,
-      "sha256": "d9ccf6bea8fc2ce6ae4f9ea59f4021bd87085c011f46fd0baaa1c43c252f91b6",
+      "bundle_bytes": 15607927,
+      "lean_files": 4593,
+      "sha256": "bdeea1ec3b31909c20eea24b55245bff0719f9648e2282a9e7e0d337f6e5d116",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T12:40:38Z"
+      "updated_at_utc": "2026-12-28T18:36:51Z"
     },
     "argotorg/solcore-rs": {
       "full_name": "argotorg/solcore-rs",
-      "head_sha": "e18b05683cafc5957c3ea3c4ed2811b2df3a0e7f",
+      "head_sha": "4b50995f5a2af401f30f009630737dc1f77b0e76",
       "bundle": "bundles/argotorg__solcore-rs.tar.gz",
-      "bundle_bytes": 21116327,
+      "bundle_bytes": 21116876,
       "lean_files": 1830,
-      "sha256": "fc453911a4bba4b73b45dc8293c081efea877089b25355d0257268fb6095c5ee",
+      "sha256": "36621a495efeeceeb6c5c125a3160c1af1a8b13c3a76ca2d6cd7a31f90a2d075",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:37:40Z"
+      "updated_at_utc": "2026-12-28T18:36:50Z"
     },
     "dozreg-toplud/ska": {
       "full_name": "dozreg-toplud/ska",
@@ -56555,13 +56555,13 @@
     },
     "BIOSxDELIRIUM/records-and-proofs": {
       "full_name": "BIOSxDELIRIUM/records-and-proofs",
-      "head_sha": "28c8239d846146fd5c2230bc79a98e94c5170016",
+      "head_sha": "d572c56eb38b601abc2a7b3cebc0f34712a39d78",
       "bundle": "bundles/BIOSxDELIRIUM__records-and-proofs.tar.gz",
-      "bundle_bytes": 582259,
+      "bundle_bytes": 582207,
       "lean_files": 247,
-      "sha256": "ba2eded2873339b1569c3fff93a0ffd4067337d7741b413f4eb7c3275de8ffeb",
+      "sha256": "7fc44b9c7bfb6a24e8526c70e5469ea37eec96f3da9cd1fbe3c8f8ce3901b5f1",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T06:51:29Z"
+      "updated_at_utc": "2026-12-28T18:36:55Z"
     },
     "EmergenceByDesign/The-Lambda-Principle-of-Irreducibility": {
       "full_name": "EmergenceByDesign/The-Lambda-Principle-of-Irreducibility",
@@ -56575,13 +56575,13 @@
     },
     "xaviercallens/SocrateAI-Scientific-Agora-RamanujanNeuroSymbolic": {
       "full_name": "xaviercallens/SocrateAI-Scientific-Agora-RamanujanNeuroSymbolic",
-      "head_sha": "6ec79aa6c6016b35ba715c60ec5440bd1058061e",
+      "head_sha": "583c0ac7fea1d278396aef117cd7a943e45f389a",
       "bundle": "bundles/xaviercallens__SocrateAI-Scientific-Agora-RamanujanNeuroSymbolic.tar.gz",
-      "bundle_bytes": 712271,
-      "lean_files": 273,
-      "sha256": "510f25ffb1f195f8c8581393a9bd8c5f34abb499f251e12ce7bf668a29746873",
+      "bundle_bytes": 782487,
+      "lean_files": 289,
+      "sha256": "b356816e0c2eff38de65247523524e54ecce84088337458a7d15298797716f3c",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T06:51:31Z"
+      "updated_at_utc": "2026-12-28T18:36:59Z"
     },
     "ai-native-research/OpenSciLang": {
       "full_name": "ai-native-research/OpenSciLang",
@@ -59625,23 +59625,23 @@
     },
     "tympan-dev/tympan": {
       "full_name": "tympan-dev/tympan",
-      "head_sha": "c049c073ce8a3b337b85e17309c06e7a7a98fe23",
+      "head_sha": "13475d000b5ba92592d392fee299981afc4dfe86",
       "bundle": "bundles/tympan-dev__tympan.tar.gz",
-      "bundle_bytes": 159513,
+      "bundle_bytes": 149052,
       "lean_files": 28,
-      "sha256": "4cade58f4bd717c310e57f352c7e06632a4ea2d57359ba62133c30c5b7d5cb40",
+      "sha256": "234a09915bd3526403fd57f0371c043a0d82bee8a23588c4ef09c33b2b7f41a0",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T00:49:52Z"
+      "updated_at_utc": "2026-12-28T18:36:33Z"
     },
     "9vhwud-max/ternary-double-covers": {
       "full_name": "9vhwud-max/ternary-double-covers",
-      "head_sha": "3db757a0f82ab448e62fd7883b67bf3977679c2d",
+      "head_sha": "14e9332c0b26b19a42aa13c083c898a84c5d33cc",
       "bundle": "bundles/9vhwud-max__ternary-double-covers.tar.gz",
-      "bundle_bytes": 2954566,
-      "lean_files": 2902,
-      "sha256": "e6c70618ad211be2c429f013b9ffe735fa3b72031aaa684cf34b813b83153417",
+      "bundle_bytes": 3267899,
+      "lean_files": 3382,
+      "sha256": "f64d2507cf08b697a21a8dbf9b8ec02cbc97540a07e01ec1e922073c34a621c1",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T06:51:03Z"
+      "updated_at_utc": "2026-12-28T18:36:45Z"
     },
     "jjam-de-boer/mathematical-inference": {
       "full_name": "jjam-de-boer/mathematical-inference",
@@ -59725,13 +59725,13 @@
     },
     "scasella/hn-formal": {
       "full_name": "scasella/hn-formal",
-      "head_sha": "823216757c0e3b5c2ab46b28d98f5592eb261d30",
+      "head_sha": "05f68060df978f1330714975841132c61b87fdb9",
       "bundle": "bundles/scasella__hn-formal.tar.gz",
-      "bundle_bytes": 112091,
-      "lean_files": 94,
-      "sha256": "b80ba1b5aebeaed8240c397e174ad05d4c34f119087b2aa6f36cac90a93f7fa3",
+      "bundle_bytes": 113048,
+      "lean_files": 95,
+      "sha256": "46e46847cce7f66419154ea2297fc9e61da2d94044b86d122e1500c6c00183eb",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T00:50:09Z"
+      "updated_at_utc": "2026-12-28T18:36:34Z"
     },
     "veryshyjelly/lean4game": {
       "full_name": "veryshyjelly/lean4game",
@@ -59785,13 +59785,13 @@
     },
     "AFK-surf/beamc": {
       "full_name": "AFK-surf/beamc",
-      "head_sha": "912df0d1edd105c22acd67334038436409f08a0a",
+      "head_sha": "c2c0e144ec18399d43fb392d2feaff497f165e17",
       "bundle": "bundles/AFK-surf__beamc.tar.gz",
-      "bundle_bytes": 14464541,
-      "lean_files": 3813,
-      "sha256": "95829323f1355d1ebc379be125210c15b78d783fad0ce920ed6d64579505e3fe",
+      "bundle_bytes": 14553997,
+      "lean_files": 3817,
+      "sha256": "65c00195d2a27ea442f0b4a110061336626e172a7983d57359665d578d7632f1",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T00:50:25Z"
+      "updated_at_utc": "2026-12-28T18:36:40Z"
     },
     "mizopl/we-star": {
       "full_name": "mizopl/we-star",
