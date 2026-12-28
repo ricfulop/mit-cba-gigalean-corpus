@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-28T18:34:58Z",
+  "updated_at_utc": "2026-12-28T18:35:04Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -66562,6 +66562,156 @@
       "sha256": "61155384d753de08c4ccd481f20ea4600afe7fb6ca4e03656ae0c2ab7fff3427",
       "status": "updated",
       "updated_at_utc": "2026-12-28T18:34:36Z"
+    },
+    "jacobneu/GeneralizedAlgebra": {
+      "full_name": "jacobneu/GeneralizedAlgebra",
+      "head_sha": "d2f402944052f7d93d2f600ab1131c13d92d4351",
+      "bundle": "bundles/jacobneu__GeneralizedAlgebra.tar.gz",
+      "bundle_bytes": 25477,
+      "lean_files": 49,
+      "sha256": "a9d4891c414fced63a26207a563cc23e5a8e3e59f42148f98c8b3f6bac663822",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:37Z"
+    },
+    "ioannist/six-birds-tiles": {
+      "full_name": "ioannist/six-birds-tiles",
+      "head_sha": "d53d2245bc91c01cf81b6490a1cd6732e7f73bd3",
+      "bundle": "bundles/ioannist__six-birds-tiles.tar.gz",
+      "bundle_bytes": 416043,
+      "lean_files": 87,
+      "sha256": "8407b159aa034d059d2708449c4f3a915a87ffde88bd5cd76ede7055963007ba",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:37Z"
+    },
+    "janmasrovira/mlda": {
+      "full_name": "janmasrovira/mlda",
+      "head_sha": "c4926fd9f75148e76b89c5ecdfdac4ab47bb03ee",
+      "bundle": "bundles/janmasrovira__mlda.tar.gz",
+      "bundle_bytes": 31030,
+      "lean_files": 7,
+      "sha256": "acb0abd8873fbf39af5581ce5225ad6930cf2f6c92a86ba817ecddec8817e997",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:37Z"
+    },
+    "jaumededios/ETHZ_Formalizing_Math": {
+      "full_name": "jaumededios/ETHZ_Formalizing_Math",
+      "head_sha": "a82c3c91a56c6f14c3b6771ac15a7c9ae065cd54",
+      "bundle": "bundles/jaumededios__ETHZ_Formalizing_Math.tar.gz",
+      "bundle_bytes": 51734,
+      "lean_files": 40,
+      "sha256": "0ea81904c0012c4c76c8fbf5266c36373111a13570befff6e9c2be12ee2ee61a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:37Z"
+    },
+    "jazir555/Math-Proofs": {
+      "full_name": "jazir555/Math-Proofs",
+      "head_sha": "b5312744fcae37b7c57e6e40da61a07cee140b25",
+      "bundle": "bundles/jazir555__Math-Proofs.tar.gz",
+      "bundle_bytes": 140533,
+      "lean_files": 8,
+      "sha256": "bf92b7d4ce4a5bb108943e091567192fb32d399846518dccb8dbe00000960a46",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:37Z"
+    },
+    "jjakpor/binary-search": {
+      "full_name": "jjakpor/binary-search",
+      "head_sha": "23bdb517a58064f419bf441d978a9a20c5dba589",
+      "bundle": "bundles/jjakpor__binary-search.tar.gz",
+      "bundle_bytes": 5449,
+      "lean_files": 4,
+      "sha256": "45888868eaa927a24f7a10ec8d2ca33cf45d7186da9719675dab6af259fba083",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:37Z"
+    },
+    "johvnik/lean4-natural-number-game": {
+      "full_name": "johvnik/lean4-natural-number-game",
+      "head_sha": "71a9dfa7fd0e4e9b4d08321ef949d5ec6788fa23",
+      "bundle": "bundles/johvnik__lean4-natural-number-game.tar.gz",
+      "bundle_bytes": 8717,
+      "lean_files": 21,
+      "sha256": "3fe77b7e39eed1d270e54363c35bad6a0e0a5d0634d99c63b9328ddfb459a5b5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:37Z"
+    },
+    "heartpunk/learnability": {
+      "full_name": "heartpunk/learnability",
+      "head_sha": "842f6717dab26033c1fbed3eb46ce7307825f05a",
+      "bundle": "bundles/heartpunk__learnability.tar.gz",
+      "bundle_bytes": 305405,
+      "lean_files": 179,
+      "sha256": "3a577748d4128df25748a48119dc0aca02ede6621e87d7a2e994ee0949bc96a8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:37Z"
+    },
+    "jtriley2p/quantum-lean": {
+      "full_name": "jtriley2p/quantum-lean",
+      "head_sha": "6ee143dfdfc1b6da151a2ade227b806e2db40b48",
+      "bundle": "bundles/jtriley2p__quantum-lean.tar.gz",
+      "bundle_bytes": 2110,
+      "lean_files": 6,
+      "sha256": "37322d77171b87e0c46cf0a8e49b195abc3ce3999de6cf832368c647d2c069df",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:38Z"
+    },
+    "juanjomadrigal/denotational-lean": {
+      "full_name": "juanjomadrigal/denotational-lean",
+      "head_sha": "260ebe9ad2fdb13462a6f4bad87d73999d57bdc4",
+      "bundle": "bundles/juanjomadrigal__denotational-lean.tar.gz",
+      "bundle_bytes": 8567,
+      "lean_files": 10,
+      "sha256": "40287c3ff48a28646312b52b043b5873f92d725576a2ab82c28b130770837652",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:38Z"
+    },
+    "jzxia/WhiteheadTheorem": {
+      "full_name": "jzxia/WhiteheadTheorem",
+      "head_sha": "ee1d4a5c332e6b95853bfa0719efd9f435317307",
+      "bundle": "bundles/jzxia__WhiteheadTheorem.tar.gz",
+      "bundle_bytes": 81635,
+      "lean_files": 32,
+      "sha256": "e1f1d75a894b5f3359fd5a3b31c01934dc006afafef2b22b63592cd418db0ceb",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:38Z"
+    },
+    "kaiarasanen/lean4-collatz-proof-template": {
+      "full_name": "kaiarasanen/lean4-collatz-proof-template",
+      "head_sha": "628b2d40a44f9675d24cceaa1170797b52f0d29b",
+      "bundle": "bundles/kaiarasanen__lean4-collatz-proof-template.tar.gz",
+      "bundle_bytes": 5424,
+      "lean_files": 2,
+      "sha256": "343a318b71474d36f5755b20b350789629a1db9f6a94273dd9a68f0f78c12c18",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:38Z"
+    },
+    "karankashyap04/verified-sat-solver": {
+      "full_name": "karankashyap04/verified-sat-solver",
+      "head_sha": "4b5ee959b6abd85ebc7850ee58e56e7c753986ab",
+      "bundle": "bundles/karankashyap04__verified-sat-solver.tar.gz",
+      "bundle_bytes": 11226,
+      "lean_files": 8,
+      "sha256": "7cea131a302ce8324010f09b26a76ba16433da96ad12f6b221996fad12d852b7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:38Z"
+    },
+    "kbuzzard/DurhamAlgGeom2024": {
+      "full_name": "kbuzzard/DurhamAlgGeom2024",
+      "head_sha": "5ee987c3201b98cdb349f6e6de8d6666f0e5ba61",
+      "bundle": "bundles/kbuzzard__DurhamAlgGeom2024.tar.gz",
+      "bundle_bytes": 21188,
+      "lean_files": 14,
+      "sha256": "3639ba25ba785bc2146148a203c38853b6a3caadcb5c6295d0f0e89b2f5e0201",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:38Z"
+    },
+    "kevinsullivan/cs2120f24": {
+      "full_name": "kevinsullivan/cs2120f24",
+      "head_sha": "17ba9847a26e81ca4eca7b93db1b8530c7856db8",
+      "bundle": "bundles/kevinsullivan__cs2120f24.tar.gz",
+      "bundle_bytes": 159203,
+      "lean_files": 73,
+      "sha256": "f800eac49a6afad35a6fde9a8e87619e1b3a18227ca12ac4cc27fca3a40fbd4d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:38Z"
     }
   }
 }
