@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-28T12:39:19Z",
+  "updated_at_utc": "2026-12-28T12:39:23Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -43995,13 +43995,13 @@
     },
     "mathdiscoveries/polyomino-odd-order": {
       "full_name": "mathdiscoveries/polyomino-odd-order",
-      "head_sha": "4fc01b854235b6df7ef20ad4b7d72ce297f7af20",
+      "head_sha": "66ac11feefbdb9ecf5729f2d721464ec069f2fda",
       "bundle": "bundles/mathdiscoveries__polyomino-odd-order.tar.gz",
-      "bundle_bytes": 378063,
+      "bundle_bytes": 378072,
       "lean_files": 48,
-      "sha256": "089424679e972bdce671e2798f862a70ab217560ccff47760e2addee2fdb17ef",
+      "sha256": "0cbde084c47d81873225845d7a60264d60fdacab7c143bb5f253ab2e40efe74b",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T00:44:33Z"
+      "updated_at_utc": "2026-12-28T12:38:39Z"
     },
     "haruhisa-enomoto/extriangulated-triangulated-embedding": {
       "full_name": "haruhisa-enomoto/extriangulated-triangulated-embedding",
@@ -57855,13 +57855,13 @@
     },
     "ruoso/lean-abstract-machine": {
       "full_name": "ruoso/lean-abstract-machine",
-      "head_sha": "ae8b7ee21d47f1a983cf4c8b508532aa9f64af24",
+      "head_sha": "3999e196670f4ec520044ca296808d794b2a2ee5",
       "bundle": "bundles/ruoso__lean-abstract-machine.tar.gz",
-      "bundle_bytes": 192502,
-      "lean_files": 70,
-      "sha256": "1f736dcde635e7d9d76bb493efa4bada83cd6d509bfe88ec617f8f2f9ccd0567",
+      "bundle_bytes": 192726,
+      "lean_files": 71,
+      "sha256": "d7b123417688fc1e2a506fcd32d6a9ec09865fb35171677625deca5840880bb4",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T00:48:34Z"
+      "updated_at_utc": "2026-12-28T12:38:40Z"
     },
     "sgraf812/mpl": {
       "full_name": "sgraf812/mpl",
@@ -58011,7 +58011,7 @@
       "lean_files": 47,
       "sha256": "35e0b06f26543d275a83834ae268bfa316e21350e7da7216bf4b5f8623956501",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T06:49:26Z"
+      "updated_at_utc": "2026-12-28T12:38:40Z"
     },
     "MarkClaf/wowii-results": {
       "full_name": "MarkClaf/wowii-results",
@@ -64472,6 +64472,126 @@
       "sha256": "f26bade67ca3f567334a77c79409d2f779de6b3fa88cb305a4c17a070f8460fd",
       "status": "updated",
       "updated_at_utc": "2026-12-28T12:38:38Z"
+    },
+    "Mordecai2001/weakly-modular-guarantees-lean": {
+      "full_name": "Mordecai2001/weakly-modular-guarantees-lean",
+      "head_sha": "5db1a46f5f0fbb9b766501916a83284732c23404",
+      "bundle": "bundles/Mordecai2001__weakly-modular-guarantees-lean.tar.gz",
+      "bundle_bytes": 331906,
+      "lean_files": 98,
+      "sha256": "11ecb432dd73ceb2b3c2701f629f78a94ed7d786248859192a172fee69e7da90",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:38Z"
+    },
+    "dingyn23/gradient-nonoscillation": {
+      "full_name": "dingyn23/gradient-nonoscillation",
+      "head_sha": "db531b1634bc9b68025c37593c1df02113d3f4a1",
+      "bundle": "bundles/dingyn23__gradient-nonoscillation.tar.gz",
+      "bundle_bytes": 339822,
+      "lean_files": 4,
+      "sha256": "ccfee56f7942d67ea414a6521dbaad22d6b6ae868d4ca1035e7ef1c0f23e5eee",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:39Z"
+    },
+    "GhoulRabbit/profinite-integer-dimensions": {
+      "full_name": "GhoulRabbit/profinite-integer-dimensions",
+      "head_sha": "95aa80dc0a2572e481da0bb87326840ce18771ce",
+      "bundle": "bundles/GhoulRabbit__profinite-integer-dimensions.tar.gz",
+      "bundle_bytes": 16998,
+      "lean_files": 25,
+      "sha256": "09ffdbd661fd47084a0069e322ffb4b5b5119d0a10851069e67733b78de1ff60",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:39Z"
+    },
+    "lambdaclass/trust-lean": {
+      "full_name": "lambdaclass/trust-lean",
+      "head_sha": "aaf67f6ce98690042318f90573c2b3077b88123b",
+      "bundle": "bundles/lambdaclass__trust-lean.tar.gz",
+      "bundle_bytes": 239011,
+      "lean_files": 127,
+      "sha256": "3c58bad67205ae9e5280443a6a1868ffe29c8c83fe5b2c57f050b6d307cca31b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:39Z"
+    },
+    "BuddenD/hodge-x33": {
+      "full_name": "BuddenD/hodge-x33",
+      "head_sha": "b929908ea43860d5e836079abe7ae2e16c4ce094",
+      "bundle": "bundles/BuddenD__hodge-x33.tar.gz",
+      "bundle_bytes": 6436,
+      "lean_files": 2,
+      "sha256": "be65485048e36c8a8c67356c7965e4f624b7f450f3ebacd58ebc805c627aca7d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:39Z"
+    },
+    "ArthurWalraven/quadratic-no-clash-teaching": {
+      "full_name": "ArthurWalraven/quadratic-no-clash-teaching",
+      "head_sha": "6dc6bd544287935c810f04eb15b09ac93360dfca",
+      "bundle": "bundles/ArthurWalraven__quadratic-no-clash-teaching.tar.gz",
+      "bundle_bytes": 242106,
+      "lean_files": 182,
+      "sha256": "a2f2dd06eb356bb1fb85b447aefd30c78cec46babfdc666e565b39fa3a39c7a5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:39Z"
+    },
+    "willcrichton/layout-types": {
+      "full_name": "willcrichton/layout-types",
+      "head_sha": "4a41c62ad1983b83be0812dd8b83e68d1c2dc60f",
+      "bundle": "bundles/willcrichton__layout-types.tar.gz",
+      "bundle_bytes": 13789,
+      "lean_files": 19,
+      "sha256": "95d9ff10e3650906d96f2c1e24b837d76db9bb6410e0249b29ce62ee5a73147f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:40Z"
+    },
+    "useverdict/verdict-conformance": {
+      "full_name": "useverdict/verdict-conformance",
+      "head_sha": "8a459e5939e367e19b879cebb4f00f331b65e015",
+      "bundle": "bundles/useverdict__verdict-conformance.tar.gz",
+      "bundle_bytes": 36640,
+      "lean_files": 10,
+      "sha256": "db56329b4b7ee496b5ed6f7ad394755a8024ea8a6f8494be0d60932aab26db2a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:40Z"
+    },
+    "sdziembowski/LHL": {
+      "full_name": "sdziembowski/LHL",
+      "head_sha": "0eb31d9dd776ee6637b35cd044bbcd75b6ff8b64",
+      "bundle": "bundles/sdziembowski__LHL.tar.gz",
+      "bundle_bytes": 7074,
+      "lean_files": 1,
+      "sha256": "2095b112e7840b7af882681ecc6c5122c4c59a3e2221f90a456a97cba3de8283",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:40Z"
+    },
+    "Human-Oriented-ATP/automatic-proof-generalization": {
+      "full_name": "Human-Oriented-ATP/automatic-proof-generalization",
+      "head_sha": "0a900628268ebb7cc14dfc1468b444824df67d1d",
+      "bundle": "bundles/Human-Oriented-ATP__automatic-proof-generalization.tar.gz",
+      "bundle_bytes": 27559,
+      "lean_files": 27,
+      "sha256": "6502a68706eb0c354a62a6aaed0537583542d4e6b0d74cdd456519d6eca77cd3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:40Z"
+    },
+    "krukah/nlhe": {
+      "full_name": "krukah/nlhe",
+      "head_sha": "83e292c196c7e0c9497bced3c8a061241e0d3a82",
+      "bundle": "bundles/krukah__nlhe.tar.gz",
+      "bundle_bytes": 210682,
+      "lean_files": 395,
+      "sha256": "f145dc4ab1ba2f55ed075f1ba396ffab37742118cc5819e610fef5d78c867d04",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:40Z"
+    },
+    "j-mayoral/agda-lean-lambda-world": {
+      "full_name": "j-mayoral/agda-lean-lambda-world",
+      "head_sha": "757e4d2297a63d49eb4ce1939ad63cfa066f440f",
+      "bundle": "bundles/j-mayoral__agda-lean-lambda-world.tar.gz",
+      "bundle_bytes": 10446,
+      "lean_files": 8,
+      "sha256": "998137233017d63ed145ab37231d33e7fc07f9c32672c36f09684a763b2c47f1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:41Z"
     }
   }
 }
