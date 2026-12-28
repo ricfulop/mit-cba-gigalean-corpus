@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-28T18:34:46Z",
+  "updated_at_utc": "2026-12-28T18:34:52Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -66262,6 +66262,156 @@
       "sha256": "fce06f693e7370daa372041f570c3c391dfd04c451087f8347073c3d8e03a431",
       "status": "updated",
       "updated_at_utc": "2026-12-28T18:34:32Z"
+    },
+    "corent1234/hairy-ball-theorem-lean": {
+      "full_name": "corent1234/hairy-ball-theorem-lean",
+      "head_sha": "b4c27c60892f0e1699edefdaa36bc30daf367d69",
+      "bundle": "bundles/corent1234__hairy-ball-theorem-lean.tar.gz",
+      "bundle_bytes": 17493,
+      "lean_files": 2,
+      "sha256": "f123cac6db5e2d035e13ab9001f0cb368b983b5c6e732da2c069eb8011bf18a2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:32Z"
+    },
+    "cruisesong7/Imandra-Lean": {
+      "full_name": "cruisesong7/Imandra-Lean",
+      "head_sha": "5df09cb201d4b2a9c62e5551fa7b33c2f090ea97",
+      "bundle": "bundles/cruisesong7__Imandra-Lean.tar.gz",
+      "bundle_bytes": 26737,
+      "lean_files": 14,
+      "sha256": "8b748dcb5a3eee129c4da14f3e4048b24f6ae744bb1b2b4afece44c7321e6f3d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:32Z"
+    },
+    "ddrone/lean-playground": {
+      "full_name": "ddrone/lean-playground",
+      "head_sha": "97c840c2f41fda2e56baf9dfd939c971c1811dda",
+      "bundle": "bundles/ddrone__lean-playground.tar.gz",
+      "bundle_bytes": 2295,
+      "lean_files": 4,
+      "sha256": "55fdbd8a23dffbbf28fc974d75792848ba4af4274b994c02d8dea4b63e8fc811",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:32Z"
+    },
+    "cub-fp-2025/student-materials": {
+      "full_name": "cub-fp-2025/student-materials",
+      "head_sha": "042ef960ed127a78591d46ccc8428dbbca1cb752",
+      "bundle": "bundles/cub-fp-2025__student-materials.tar.gz",
+      "bundle_bytes": 21916,
+      "lean_files": 26,
+      "sha256": "dd3887f345b3a1af0acd0d894246f3bdcca74b673a36ca295441bc991f6b45d6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:32Z"
+    },
+    "edusporto/lean-mqtt": {
+      "full_name": "edusporto/lean-mqtt",
+      "head_sha": "af23e7bea58dace8e361f6d77d69ce6d7254105c",
+      "bundle": "bundles/edusporto__lean-mqtt.tar.gz",
+      "bundle_bytes": 43115,
+      "lean_files": 42,
+      "sha256": "a34045448bf0496e681292eb8b81fb65d979d3d9fd6f46664671e32b6afcd54b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:33Z"
+    },
+    "emap-fm/LoVe": {
+      "full_name": "emap-fm/LoVe",
+      "head_sha": "03f2fce3ffcee10e58df9acff986c09535b37532",
+      "bundle": "bundles/emap-fm__LoVe.tar.gz",
+      "bundle_bytes": 58338,
+      "lean_files": 17,
+      "sha256": "453c74105f9f42626db7a0d0ebbe5dac20b154540894770aaf883561fd5f0668",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:33Z"
+    },
+    "enricozb/buffon-lean": {
+      "full_name": "enricozb/buffon-lean",
+      "head_sha": "e46a97a02997848c68a9bc62a36ecd62edef3c3a",
+      "bundle": "bundles/enricozb__buffon-lean.tar.gz",
+      "bundle_bytes": 10368,
+      "lean_files": 5,
+      "sha256": "10a0eda4b1e8a8b8730a77311a1d79ba7362d631bea83cce69272c98f770f502",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:33Z"
+    },
+    "eval-me/algebra-ist": {
+      "full_name": "eval-me/algebra-ist",
+      "head_sha": "75cc9331a03e46b6dab7d3030f8064a60d1c9369",
+      "bundle": "bundles/eval-me__algebra-ist.tar.gz",
+      "bundle_bytes": 2503,
+      "lean_files": 4,
+      "sha256": "61d2379f3f3243ecad1efb1b60b1267efa0f5a954ba065d0d1b01e36d1622496",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:33Z"
+    },
+    "ezhuchko/RLTL-derivatives": {
+      "full_name": "ezhuchko/RLTL-derivatives",
+      "head_sha": "8cc608e24850702970a85fd952a54fe94eb56719",
+      "bundle": "bundles/ezhuchko__RLTL-derivatives.tar.gz",
+      "bundle_bytes": 10778,
+      "lean_files": 16,
+      "sha256": "aef6bdcc62ca3df9ca74efb96d2c83a7789088f0a1289c51598259124c1230ec",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:33Z"
+    },
+    "fraware/lean-optics": {
+      "full_name": "fraware/lean-optics",
+      "head_sha": "bd3252ae562333b6f592b8f79dde3c91324aeb68",
+      "bundle": "bundles/fraware__lean-optics.tar.gz",
+      "bundle_bytes": 21352,
+      "lean_files": 45,
+      "sha256": "01c90e8e87c127fae4cf548ccb39b6f436bf35b6bbbe8feb7321e3c3bace0874",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:33Z"
+    },
+    "foocker/AI4Math": {
+      "full_name": "foocker/AI4Math",
+      "head_sha": "fce105059e8059dcb4b3ff7a40d271360bfc1cee",
+      "bundle": "bundles/foocker__AI4Math.tar.gz",
+      "bundle_bytes": 50350,
+      "lean_files": 6,
+      "sha256": "4964e58dbbe26d51f1887852c68c5fdc4889e6f796e15cabf6d3ea3aed2efa22",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:33Z"
+    },
+    "fraware/lean-effects": {
+      "full_name": "fraware/lean-effects",
+      "head_sha": "543595bc7e3d3faee74082455ca4ce232f149e1e",
+      "bundle": "bundles/fraware__lean-effects.tar.gz",
+      "bundle_bytes": 38387,
+      "lean_files": 49,
+      "sha256": "635017be3626bd418a25eb791b1b259ad4a2435595546fe28f18a7a7e90831a2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:33Z"
+    },
+    "frenzymath/TreeSearch": {
+      "full_name": "frenzymath/TreeSearch",
+      "head_sha": "532b17a316dc2e61e6e8dbd793a7e9ae97de63ac",
+      "bundle": "bundles/frenzymath__TreeSearch.tar.gz",
+      "bundle_bytes": 6243,
+      "lean_files": 4,
+      "sha256": "132ee2cdbd370121b9cb6d83a63fc894569c8dda70be6940b8633b02df7b4a02",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:33Z"
+    },
+    "frenzymath/requests": {
+      "full_name": "frenzymath/requests",
+      "head_sha": "2210a8f8ed0bd1c3d92ba08594ec2a010831b714",
+      "bundle": "bundles/frenzymath__requests.tar.gz",
+      "bundle_bytes": 9059,
+      "lean_files": 9,
+      "sha256": "bd8dc9973c173e064f55153b423497d7b6049128a44a5482ac3425a1aa94b036",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:33Z"
+    },
+    "gaxiiiiiiiiiiii/Bourbaki": {
+      "full_name": "gaxiiiiiiiiiiii/Bourbaki",
+      "head_sha": "7da3cd5c3c406af7ad339f3796627c93fb2c196d",
+      "bundle": "bundles/gaxiiiiiiiiiiii__Bourbaki.tar.gz",
+      "bundle_bytes": 44904,
+      "lean_files": 32,
+      "sha256": "fce724da76302f67b70b47d94e3f40164f6d7a47d574b98ad0a05b935d1fc786",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:34Z"
     }
   }
 }
