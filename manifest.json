@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-28T18:35:09Z",
+  "updated_at_utc": "2026-12-28T18:35:15Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -19835,13 +19835,13 @@
     },
     "mathdiscoveries/holbrook-quadratic-commuting-product-counterexample": {
       "full_name": "mathdiscoveries/holbrook-quadratic-commuting-product-counterexample",
-      "head_sha": "f0bcce50205b26be97fa286e3053c9ca6bba5284",
+      "head_sha": "a39fb63f37c93ad058ccd3a55c64ed034f497f6e",
       "bundle": "bundles/mathdiscoveries__holbrook-quadratic-commuting-product-counterexample.tar.gz",
-      "bundle_bytes": 20604,
+      "bundle_bytes": 20603,
       "lean_files": 7,
-      "sha256": "72f0ba41e552f963a345eb74c60b910371d90fdc464a76966a35af93b2670c6c",
+      "sha256": "1d9d255dc394a4236ba4312f182721eafb7b8f132e438ec0ef4c12af2d046d27",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T18:34:33Z"
+      "updated_at_utc": "2026-12-28T18:34:42Z"
     },
     "tunaovul/erdos41-even-palomar": {
       "full_name": "tunaovul/erdos41-even-palomar",
@@ -66862,6 +66862,146 @@
       "sha256": "90096cdfb766f6fc32920e12d076b00dff9660f7d90bda8e47486ac0b3bd0fd0",
       "status": "updated",
       "updated_at_utc": "2026-12-28T18:34:40Z"
+    },
+    "rems-project/archsem-lean": {
+      "full_name": "rems-project/archsem-lean",
+      "head_sha": "318583a5f2052c039c25dfd69a3beec0b0a27090",
+      "bundle": "bundles/rems-project__archsem-lean.tar.gz",
+      "bundle_bytes": 47521,
+      "lean_files": 23,
+      "sha256": "e5be7679206be26824e44a1da9e5183dd72ddb78e216f81884bb595ab7bd74b8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:40Z"
+    },
+    "satiscugcat/software-foundations-lean": {
+      "full_name": "satiscugcat/software-foundations-lean",
+      "head_sha": "47ed15c026c75d4c53b7552379d27e42c6c039d4",
+      "bundle": "bundles/satiscugcat__software-foundations-lean.tar.gz",
+      "bundle_bytes": 641,
+      "lean_files": 3,
+      "sha256": "293e038bc39384d1012872a5f0a31bccd32b507c273c6d0e690f9b4cf001d911",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:41Z"
+    },
+    "phillipnicol/stackedSVD": {
+      "full_name": "phillipnicol/stackedSVD",
+      "head_sha": "212978d9689462d9f34505751d8233850e1ee587",
+      "bundle": "bundles/phillipnicol__stackedSVD.tar.gz",
+      "bundle_bytes": 1322105,
+      "lean_files": 237,
+      "sha256": "2fd29458d487bb20dd9016d7ebf89300b5c643692dae855ccd87871db2375be1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:41Z"
+    },
+    "sterraf/ChainBounding": {
+      "full_name": "sterraf/ChainBounding",
+      "head_sha": "bb6d023c11eb42b76cf6cf2801bdea22bd7592f0",
+      "bundle": "bundles/sterraf__ChainBounding.tar.gz",
+      "bundle_bytes": 9245,
+      "lean_files": 4,
+      "sha256": "cccb5279f54a25ffcf7a2001d86f40282d38b8adcaf5bf1a430b92b5f0f73aee",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:41Z"
+    },
+    "statopia/statlean4": {
+      "full_name": "statopia/statlean4",
+      "head_sha": "dd2c4bbc72b7c643e62985d77c84755b31aec9f5",
+      "bundle": "bundles/statopia__statlean4.tar.gz",
+      "bundle_bytes": 908023,
+      "lean_files": 227,
+      "sha256": "a2508adba9e57ea9cd4e56ec927f4ef43c8b1fbf6ec485fdd376cbe6b784630a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:41Z"
+    },
+    "taterowney/PythonLeanBridge": {
+      "full_name": "taterowney/PythonLeanBridge",
+      "head_sha": "d0c0a8f540b96230e51f3545bde590353304d2bf",
+      "bundle": "bundles/taterowney__PythonLeanBridge.tar.gz",
+      "bundle_bytes": 16381,
+      "lean_files": 12,
+      "sha256": "4f7c0975e3e702ae60e372b6b22b2900f835e6d7b63c986fe5d62bcb29ffe0fd",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:41Z"
+    },
+    "sweis/protoken-rs": {
+      "full_name": "sweis/protoken-rs",
+      "head_sha": "f4ccaf882e55403be438791e8dd1884f67395edc",
+      "bundle": "bundles/sweis__protoken-rs.tar.gz",
+      "bundle_bytes": 49632,
+      "lean_files": 19,
+      "sha256": "5c17344c7905c939491f9e1973c035efcb7c80a761352a203464ff428b141231",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:41Z"
+    },
+    "ttuegel/HttpServer.lean": {
+      "full_name": "ttuegel/HttpServer.lean",
+      "head_sha": "c30ac5de2c3cac7fc15fbb06c144cef4d281b9df",
+      "bundle": "bundles/ttuegel__HttpServer.lean.tar.gz",
+      "bundle_bytes": 1767,
+      "lean_files": 2,
+      "sha256": "a8da1a9c25a5b099d8455b3f4f337a77dd93aae445a6b19fe6fc486e9dffb1c7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:41Z"
+    },
+    "uw-math-ai/lean-polyhedral-geometry": {
+      "full_name": "uw-math-ai/lean-polyhedral-geometry",
+      "head_sha": "1e159e427a50fe04e20815286bac664616280054",
+      "bundle": "bundles/uw-math-ai__lean-polyhedral-geometry.tar.gz",
+      "bundle_bytes": 29225,
+      "lean_files": 7,
+      "sha256": "bc591475c08cac8f3050830369c076e9b3bf6f4807ec6d9ce90109fb43756910",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:42Z"
+    },
+    "xiyin137/stochasticpde-itocalculus": {
+      "full_name": "xiyin137/stochasticpde-itocalculus",
+      "head_sha": "0b92a0f630db14e32967b2fc248c4199c051d28e",
+      "bundle": "bundles/xiyin137__stochasticpde-itocalculus.tar.gz",
+      "bundle_bytes": 240380,
+      "lean_files": 34,
+      "sha256": "8f7f6c0c327d5b8e24787dd4039f5f239130db833907e190edb207c63f226176",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:42Z"
+    },
+    "ucsd-cse230/wi25": {
+      "full_name": "ucsd-cse230/wi25",
+      "head_sha": "c3547c8f87c81e7060069d846e79ae2fca358129",
+      "bundle": "bundles/ucsd-cse230__wi25.tar.gz",
+      "bundle_bytes": 70900,
+      "lean_files": 26,
+      "sha256": "0cc31ba8fbbc18fdb5681a5c8e9ec8fd40e8e0405f729956844ce4cd90d85120",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:42Z"
+    },
+    "yannickseurin/CryptoSecProofs": {
+      "full_name": "yannickseurin/CryptoSecProofs",
+      "head_sha": "a1e680b01ecdafb5e9f892f5704d47697efcfc0e",
+      "bundle": "bundles/yannickseurin__CryptoSecProofs.tar.gz",
+      "bundle_bytes": 28438,
+      "lean_files": 8,
+      "sha256": "e7ebf7e12cf89d0bece23607e1b8df3d359a26284e5ed89bd5a18877229447ad",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:42Z"
+    },
+    "skayla2007/goldbach-18-blank-halt": {
+      "full_name": "skayla2007/goldbach-18-blank-halt",
+      "head_sha": "c5627fe6946be89b01ee2d66e1cf713eb698d798",
+      "bundle": "bundles/skayla2007__goldbach-18-blank-halt.tar.gz",
+      "bundle_bytes": 20535,
+      "lean_files": 3,
+      "sha256": "a2d30117083c98cd1558e94e153813f1fdf0ecde21b328cac71992acd110cd90",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:42Z"
+    },
+    "zianyan233/lean-proof-audit": {
+      "full_name": "zianyan233/lean-proof-audit",
+      "head_sha": "5f7c160473c45a174825ea314987c847a60410b6",
+      "bundle": "bundles/zianyan233__lean-proof-audit.tar.gz",
+      "bundle_bytes": 12567,
+      "lean_files": 15,
+      "sha256": "7d5d8f09016ec33b00507b421fc1252c10ecc1d3bcd90dbb118df739824c4c9d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:42Z"
     }
   }
 }
