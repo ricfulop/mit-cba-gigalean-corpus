@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-28T06:50:28Z",
+  "updated_at_utc": "2026-12-28T06:50:32Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -5956,13 +5956,13 @@
     },
     "Seasawher/mathlib4-help": {
       "full_name": "Seasawher/mathlib4-help",
-      "head_sha": "cc596eacf5e0231c0e7a8d0f3371c9cf063f5c80",
+      "head_sha": "07f104015306866dbd82656e9971c4248b94512a",
       "bundle": "bundles/Seasawher__mathlib4-help.tar.gz",
       "bundle_bytes": 5089,
       "lean_files": 5,
-      "sha256": "2b9d70a0c1fe78a6f33d25f766d8cfd72d0958c8f65213d6d6e122f6672e0fca",
+      "sha256": "8b862ff0eefb7083fbed0cd2a31f3c2b044564710e34df69d5d081e85e4e2f1b",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:34:55Z"
+      "updated_at_utc": "2026-12-28T06:49:38Z"
     },
     "rupakm/leslie": {
       "full_name": "rupakm/leslie",
@@ -9036,13 +9036,13 @@
     },
     "kitproj/go2lean": {
       "full_name": "kitproj/go2lean",
-      "head_sha": "dd480589571ebf5e5d4c647aa5e9eea61de13efa",
+      "head_sha": "c44bb73e971f36e2d873922fa7a6da9237009ff8",
       "bundle": "bundles/kitproj__go2lean.tar.gz",
-      "bundle_bytes": 893680,
-      "lean_files": 497,
-      "sha256": "d33b2ed6cd7c3583c4b7a21bad7f22409b67722a7202aa3f28c1f3e2459f2c36",
+      "bundle_bytes": 935594,
+      "lean_files": 533,
+      "sha256": "2a8d9edbbdc9f38690f9c008eb8ad0e3039c6dd2d31f09e8f6361bf25f276051",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:34:53Z"
+      "updated_at_utc": "2026-12-28T06:49:39Z"
     },
     "z-tech/z-lean": {
       "full_name": "z-tech/z-lean",
@@ -25335,13 +25335,13 @@
     },
     "fritzo/hstar-lean": {
       "full_name": "fritzo/hstar-lean",
-      "head_sha": "2bf30a27b2aaee359970ca38b777b2f82f8f525e",
+      "head_sha": "981d1ad49866c2a15618d86b3838b237816ced1f",
       "bundle": "bundles/fritzo__hstar-lean.tar.gz",
-      "bundle_bytes": 2441211,
-      "lean_files": 961,
-      "sha256": "44546f3642fff0cd5760ad7dcf2c9696b0bca4b933909ccd09eb11d956df980a",
+      "bundle_bytes": 2450148,
+      "lean_files": 973,
+      "sha256": "306ca5891fc0c0b4cd36714ee915144405e9f7aef5e19af268d991815d1333b0",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:34:56Z"
+      "updated_at_utc": "2026-12-28T06:49:39Z"
     },
     "formal-js/lean262": {
       "full_name": "formal-js/lean262",
@@ -38115,13 +38115,13 @@
     },
     "FormalizedFormalLogic/AlphaCentauri": {
       "full_name": "FormalizedFormalLogic/AlphaCentauri",
-      "head_sha": "78f8a72a9425c2c6b9a8e2363c9a6c071f4b3743",
+      "head_sha": "61c86a56b2dca24f395320de4206d18cf1e35a89",
       "bundle": "bundles/FormalizedFormalLogic__AlphaCentauri.tar.gz",
-      "bundle_bytes": 1110422,
-      "lean_files": 303,
-      "sha256": "57a6af9e03c26462ce07db98132e8e5f7c9f7b755d02b6f72d84ffbafebc02f5",
+      "bundle_bytes": 1125372,
+      "lean_files": 304,
+      "sha256": "dd4573aecf64c31976dcaa3c3b9c2e7035907ef307487d7ba37ed0772c0a93ee",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:34:54Z"
+      "updated_at_utc": "2026-12-28T06:49:37Z"
     },
     "david44hello/paper_shannon-capacity-finite-attainment-undecidable": {
       "full_name": "david44hello/paper_shannon-capacity-finite-attainment-undecidable",
@@ -55015,13 +55015,13 @@
     },
     "tsnl/glean": {
       "full_name": "tsnl/glean",
-      "head_sha": "37ec9b3136030ff5bb7da454a24e6a057d7d40b4",
+      "head_sha": "f31e9f5bd07224fa4a6366a078b5445e082a3a57",
       "bundle": "bundles/tsnl__glean.tar.gz",
-      "bundle_bytes": 109282,
+      "bundle_bytes": 95634,
       "lean_files": 36,
-      "sha256": "05275f85fb9fff5b39ba14c98162e0f3ab8b6a1c73ee3402da0e1878e931817c",
+      "sha256": "b052c2391017cb6c3d074d81f055730b7d7305f9bfe9afee526ee88d914b7727",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:34:54Z"
+      "updated_at_utc": "2026-12-28T06:49:38Z"
     },
     "AI4Solid/LeanSolid": {
       "full_name": "AI4Solid/LeanSolid",
@@ -58755,13 +58755,13 @@
     },
     "higher-category-formalization/lean-formalizations": {
       "full_name": "higher-category-formalization/lean-formalizations",
-      "head_sha": "0c96da72dc397374f6d73c4c9ac3fa1140c8e856",
+      "head_sha": "a8c63dd2ddf7b9901f2baab4fd5093efa1cc1acd",
       "bundle": "bundles/higher-category-formalization__lean-formalizations.tar.gz",
-      "bundle_bytes": 2696575,
-      "lean_files": 1467,
-      "sha256": "79807c694116165a3ab33fbec4859877d5201149470e2dc06ea5c072cc859f0d",
+      "bundle_bytes": 2720764,
+      "lean_files": 1573,
+      "sha256": "130b7d749e965ae49aa2f28c16d048cc32e531747ecc43b1fbeabe695f6e4378",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T00:48:54Z"
+      "updated_at_utc": "2026-12-28T06:49:38Z"
     },
     "AolinHAN/Linnik-Goldbach-K3": {
       "full_name": "AolinHAN/Linnik-Goldbach-K3",
@@ -61832,6 +61832,96 @@
       "sha256": "ec1ce8c043b2ce07b3f682b42d1152c8dd814666932e7ac319b24a2ec55628ea",
       "status": "updated",
       "updated_at_utc": "2026-12-28T06:49:37Z"
+    },
+    "bollu/monodrone": {
+      "full_name": "bollu/monodrone",
+      "head_sha": "ab590ee4b009c4e171cbb2463ce77db2da58ea01",
+      "bundle": "bundles/bollu__monodrone.tar.gz",
+      "bundle_bytes": 1398,
+      "lean_files": 1,
+      "sha256": "73fd49b7808df4bf3da74b56a249800e08a764b9aa906ba0f06e1e505b28e4b7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:37Z"
+    },
+    "daizisheng/erdos-361": {
+      "full_name": "daizisheng/erdos-361",
+      "head_sha": "dc36695cea1b1511c37191a15508e228e2da02ea",
+      "bundle": "bundles/daizisheng__erdos-361.tar.gz",
+      "bundle_bytes": 416705,
+      "lean_files": 138,
+      "sha256": "b3bea88a67a383fb4bf36f798a580e0d0c32e04e19002cc526d1278ea2632d15",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:37Z"
+    },
+    "solresol/function-field-littlewood": {
+      "full_name": "solresol/function-field-littlewood",
+      "head_sha": "e853646ff11c1e97674ae8efde3185c453b0b810",
+      "bundle": "bundles/solresol__function-field-littlewood.tar.gz",
+      "bundle_bytes": 144461,
+      "lean_files": 66,
+      "sha256": "6a23ff14560ee306da1c650ea8abb90db07130adf7bf99dceee5ec582ec4874c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:37Z"
+    },
+    "takayuki-koike-math/ueda-global-complete-intersections": {
+      "full_name": "takayuki-koike-math/ueda-global-complete-intersections",
+      "head_sha": "6bb1f42b34be952d4a2ca3342122c19a338e86c8",
+      "bundle": "bundles/takayuki-koike-math__ueda-global-complete-intersections.tar.gz",
+      "bundle_bytes": 1349087,
+      "lean_files": 1370,
+      "sha256": "624ccc319b7e9295dec0ac3eb45f8176a2ea05d8733708a8fe5821123d06e970",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:37Z"
+    },
+    "conao3/rust-ritsulint": {
+      "full_name": "conao3/rust-ritsulint",
+      "head_sha": "c5d577f966dbd597a7174f4f6c66ebaa61e1bb18",
+      "bundle": "bundles/conao3__rust-ritsulint.tar.gz",
+      "bundle_bytes": 49223,
+      "lean_files": 10,
+      "sha256": "e25bfaf71c4876e05b9a30e60580cd70c380608bce1b0b04ae94b82934e433a9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:38Z"
+    },
+    "Crykkkk/math": {
+      "full_name": "Crykkkk/math",
+      "head_sha": "d0d7f7acbf58742e48ebfdee7392eb766ed69e6f",
+      "bundle": "bundles/Crykkkk__math.tar.gz",
+      "bundle_bytes": 439568,
+      "lean_files": 353,
+      "sha256": "452c4a0e57ce6510e3cdbb5570a1e3a4bfcda30e5953eece7c8fbcfa8bb2e8de",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:38Z"
+    },
+    "rzeta0/Lean-First-Steps": {
+      "full_name": "rzeta0/Lean-First-Steps",
+      "head_sha": "d755d38207d3beac5f8efb0ea8845cc1967a564c",
+      "bundle": "bundles/rzeta0__Lean-First-Steps.tar.gz",
+      "bundle_bytes": 11690,
+      "lean_files": 26,
+      "sha256": "01538748a2cff38794f16231c28e712349dfd748416b36bbf9738b5e3c468a36",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:39Z"
+    },
+    "dct-cell/graph-theory-results": {
+      "full_name": "dct-cell/graph-theory-results",
+      "head_sha": "a3a690cb91b5e7598a9222cd6c4045dc8edc2e20",
+      "bundle": "bundles/dct-cell__graph-theory-results.tar.gz",
+      "bundle_bytes": 1373935,
+      "lean_files": 284,
+      "sha256": "08b64ddf27730f08b7a6b24a324e1b9b326d53730ad79cf9f709672b082f9f94",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:39Z"
+    },
+    "LoganEvans/chiral-gauge-dynamics": {
+      "full_name": "LoganEvans/chiral-gauge-dynamics",
+      "head_sha": "479e5e8d4034af3ac5ba7e2b12ab6ed9ffc516c4",
+      "bundle": "bundles/LoganEvans__chiral-gauge-dynamics.tar.gz",
+      "bundle_bytes": 492597,
+      "lean_files": 307,
+      "sha256": "567b7b2dd942c75310c8576e055db6d5530d5ad07b32efe1da78a1fa68d2e17e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:39Z"
     }
   }
 }
