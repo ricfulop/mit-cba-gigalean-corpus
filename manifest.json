@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-28T00:49:13Z",
+  "updated_at_utc": "2026-12-28T00:49:17Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -4607,13 +4607,13 @@
     },
     "trishullab/PutnamBench": {
       "full_name": "trishullab/PutnamBench",
-      "head_sha": "5fb50bbcdc24954889e571005dee91c199384360",
+      "head_sha": "d409f06a0cac987f60c4b03e7aa86a6729a54ac3",
       "bundle": "bundles/trishullab__PutnamBench.tar.gz",
-      "bundle_bytes": 169985,
-      "lean_files": 674,
-      "sha256": "6ca23ffd8f3713e28f24c9a9cf4aea0a11e144a1a45f4d20c032a6884fd168e9",
+      "bundle_bytes": 174180,
+      "lean_files": 686,
+      "sha256": "f30cf902a3263aeb54cc733865d525bb0af78ac3ce1f28a0214f3d88ba8f1d15",
       "status": "updated",
-      "updated_at_utc": "2026-12-09T00:48:15Z"
+      "updated_at_utc": "2026-12-28T00:48:46Z"
     },
     "AxiomMath/CollatzPositiveDensity": {
       "full_name": "AxiomMath/CollatzPositiveDensity",
@@ -52765,13 +52765,13 @@
     },
     "hassanmunif/GameTheoryLib": {
       "full_name": "hassanmunif/GameTheoryLib",
-      "head_sha": "ae4d46dcd52fcc622a6c5a888f3b439f39da1d69",
+      "head_sha": "0e7a51fa8e9a341c4d57ee2f1cb9a8efdf3cb4da",
       "bundle": "bundles/hassanmunif__GameTheoryLib.tar.gz",
-      "bundle_bytes": 605784,
-      "lean_files": 189,
-      "sha256": "fe4a269e04b42553016de13964d1c04b98f11ff605308d41b7f899747d9d6127",
+      "bundle_bytes": 635685,
+      "lean_files": 319,
+      "sha256": "bbba7dd34d16bbfd0249e767ecad67fbb0d9a3a6e78b4f6a31c697193d163750",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T12:35:18Z"
+      "updated_at_utc": "2026-12-28T00:48:47Z"
     },
     "BochaoKong/permutohedron": {
       "full_name": "BochaoKong/permutohedron",
@@ -58462,6 +58462,136 @@
       "sha256": "0d18e12d80f295527b81f1b12fc49d68ef377619b1ad5e37fb3b230738f70625",
       "status": "updated",
       "updated_at_utc": "2026-12-28T00:48:45Z"
+    },
+    "hyperpolymath/mathesis": {
+      "full_name": "hyperpolymath/mathesis",
+      "head_sha": "928c6408fe084296a389a37065bda67de71d9dc9",
+      "bundle": "bundles/hyperpolymath__mathesis.tar.gz",
+      "bundle_bytes": 30723,
+      "lean_files": 12,
+      "sha256": "788021f5981c226ccea9d789017d6fc7d84ed05f7527424be7875e84ff031671",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:46Z"
+    },
+    "hiloopai/iris-lean": {
+      "full_name": "hiloopai/iris-lean",
+      "head_sha": "956f5482cf6f3970bb34d68e3813c73b0f9b1245",
+      "bundle": "bundles/hiloopai__iris-lean.tar.gz",
+      "bundle_bytes": 841679,
+      "lean_files": 321,
+      "sha256": "27a75dfa60be96251c7ce74004a58a20bd0ab5d3303c3311b64b318c77341612",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:46Z"
+    },
+    "funexists/coq-lean-cheatsheet": {
+      "full_name": "funexists/coq-lean-cheatsheet",
+      "head_sha": "59e49fc6cac6f8e74d4a87c3dad06806a3d383e0",
+      "bundle": "bundles/funexists__coq-lean-cheatsheet.tar.gz",
+      "bundle_bytes": 6688,
+      "lean_files": 1,
+      "sha256": "c0a96378ab31f3000ce52bf67a066f190022dc190c8bb4c09e4b1eaa657ae6b8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:46Z"
+    },
+    "bpcakes/wvn": {
+      "full_name": "bpcakes/wvn",
+      "head_sha": "313d5acdeec4e8b93f5499198ea5ed6ee68b7415",
+      "bundle": "bundles/bpcakes__wvn.tar.gz",
+      "bundle_bytes": 1263025,
+      "lean_files": 709,
+      "sha256": "c1f6e27d87b0f33a9b7af7c32bd3a3b95163acb7d5e3a7f74f267b57bbba5493",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:46Z"
+    },
+    "rmcrkd/time-monotone-odes": {
+      "full_name": "rmcrkd/time-monotone-odes",
+      "head_sha": "e7b0043b7da7c706960051a8703dbb0434a81c31",
+      "bundle": "bundles/rmcrkd__time-monotone-odes.tar.gz",
+      "bundle_bytes": 191049,
+      "lean_files": 54,
+      "sha256": "e3f85b7d3f2229718f2d39472033d28a88ba8d17699e8ab37b83e661f83960bd",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:47Z"
+    },
+    "antonioricciardo/IASLean": {
+      "full_name": "antonioricciardo/IASLean",
+      "head_sha": "4a48bb1a3443882e6695186ae6b1930356925f72",
+      "bundle": "bundles/antonioricciardo__IASLean.tar.gz",
+      "bundle_bytes": 202735,
+      "lean_files": 41,
+      "sha256": "bee4159e8d5a4960b382d50c318d52ca7edfef7a2a273f8492d270038130ceac",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:47Z"
+    },
+    "BaDaaS/baldssl": {
+      "full_name": "BaDaaS/baldssl",
+      "head_sha": "e3b2c16b4aece9f741651af5418bcf0ba0b9b581",
+      "bundle": "bundles/BaDaaS__baldssl.tar.gz",
+      "bundle_bytes": 6875,
+      "lean_files": 1,
+      "sha256": "7f845308768e159e386446db0982ca175859af8c7eda64d69acd77be834fb507",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:47Z"
+    },
+    "glasss13/rivet": {
+      "full_name": "glasss13/rivet",
+      "head_sha": "54ffdf0a343c9404b9476925c9cbd376c6f98e60",
+      "bundle": "bundles/glasss13__rivet.tar.gz",
+      "bundle_bytes": 93724,
+      "lean_files": 34,
+      "sha256": "a3b06b05172e19f25a5d4cb86eb054dfa6c2088506a65b31ec9168f1d391ae0e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:47Z"
+    },
+    "Isagoge-Labs/LeanWarp-SDK": {
+      "full_name": "Isagoge-Labs/LeanWarp-SDK",
+      "head_sha": "532ce9ad2b831f11a451f3115f3feff792cd7e8f",
+      "bundle": "bundles/Isagoge-Labs__LeanWarp-SDK.tar.gz",
+      "bundle_bytes": 10336,
+      "lean_files": 2,
+      "sha256": "0e8b18147f01d8390f1bb1775c1785e04da409aaa3687325225541c21f2f8591",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:47Z"
+    },
+    "kim-em/lean-category-theory": {
+      "full_name": "kim-em/lean-category-theory",
+      "head_sha": "1f2bff331a6b1e79fa51df7a843b7ae5383c4160",
+      "bundle": "bundles/kim-em__lean-category-theory.tar.gz",
+      "bundle_bytes": 17646,
+      "lean_files": 36,
+      "sha256": "d95ac180994573ba00d78fa7babeb4150551b18183244abc8108e39cb8a75087",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:47Z"
+    },
+    "LeanMachineLearning/exposition": {
+      "full_name": "LeanMachineLearning/exposition",
+      "head_sha": "6747de3f7f6edc0e6ab1170d8f104d4f81450762",
+      "bundle": "bundles/LeanMachineLearning__exposition.tar.gz",
+      "bundle_bytes": 310975,
+      "lean_files": 48,
+      "sha256": "65dcf1076bc17dec01eac796d98b08995c02a0c8c4e217b250fa8911341b777e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:48Z"
+    },
+    "sneed-and-feed/daemon-mesh-verify": {
+      "full_name": "sneed-and-feed/daemon-mesh-verify",
+      "head_sha": "c7a5e8b9ff8e66992f062ff7721360ca29dd16b1",
+      "bundle": "bundles/sneed-and-feed__daemon-mesh-verify.tar.gz",
+      "bundle_bytes": 80117,
+      "lean_files": 16,
+      "sha256": "0298f2b9fac356b929a2ac6b4896004034d5cbaba508202f27b8233bf1f7ff9b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:48Z"
+    },
+    "jdlongmire/triadic-reality-theory": {
+      "full_name": "jdlongmire/triadic-reality-theory",
+      "head_sha": "4855a68d9160c1292ab25915474a1bd62c7fdb3a",
+      "bundle": "bundles/jdlongmire__triadic-reality-theory.tar.gz",
+      "bundle_bytes": 91311,
+      "lean_files": 32,
+      "sha256": "57507f272000456ee2428b84bb0e6951f247a51798d06879261865f9986373a6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:48Z"
     }
   }
 }
