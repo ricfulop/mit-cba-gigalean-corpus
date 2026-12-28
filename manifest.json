@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-28T06:50:32Z",
+  "updated_at_utc": "2026-12-28T06:50:37Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -4567,13 +4567,13 @@
     },
     "matheconlib/matheconlib": {
       "full_name": "matheconlib/matheconlib",
-      "head_sha": "a1fa46d13cf612ce91d063b87940d587fc8c3570",
+      "head_sha": "e6a25a85dc6a7c224f1d4bc4c66a63e43c59ab82",
       "bundle": "bundles/matheconlib__matheconlib.tar.gz",
-      "bundle_bytes": 970735,
-      "lean_files": 548,
-      "sha256": "49330d1563b2c508a6409c57feb7287d2512663d587d7393d62224c2644b15ae",
+      "bundle_bytes": 988932,
+      "lean_files": 560,
+      "sha256": "3db0fa3823691af52e4f6e3564f5d50059d3e7eaab4049ce4c95a8fc41eb4547",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:35:04Z"
+      "updated_at_utc": "2026-12-28T06:49:42Z"
     },
     "icellan/runar": {
       "full_name": "icellan/runar",
@@ -55025,13 +55025,13 @@
     },
     "AI4Solid/LeanSolid": {
       "full_name": "AI4Solid/LeanSolid",
-      "head_sha": "ba7563dd9fd48e7f9aa39b6d906f0c84bd5635bf",
+      "head_sha": "bc05b2e3eb5b7c726f71d2ed68d7a2ea3595dc89",
       "bundle": "bundles/AI4Solid__LeanSolid.tar.gz",
-      "bundle_bytes": 1269874,
-      "lean_files": 709,
-      "sha256": "2be3449fbbfb35e493b1a66d2d19aeb812d3bf7aa9343543fd850e2cb40eda3b",
+      "bundle_bytes": 1216153,
+      "lean_files": 696,
+      "sha256": "f66dced0885daa924314ab1f9db1e63bf6508a4e4a4d3d687a48252e8a5c834d",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:34:56Z"
+      "updated_at_utc": "2026-12-28T06:49:41Z"
     },
     "ANRGUSC/wasm2lean": {
       "full_name": "ANRGUSC/wasm2lean",
@@ -55175,13 +55175,13 @@
     },
     "JosiahPark/steklov-lean": {
       "full_name": "JosiahPark/steklov-lean",
-      "head_sha": "4fb5d0ff38e45df32d660f10b60e010f1b6e5376",
+      "head_sha": "cd2203c7944c74b33056273b8705aff4a992c810",
       "bundle": "bundles/JosiahPark__steklov-lean.tar.gz",
-      "bundle_bytes": 386328,
-      "lean_files": 296,
-      "sha256": "1231f2f75a25f48ef68932e275506c693019d1496301102f3b8d59440a9effbb",
+      "bundle_bytes": 388564,
+      "lean_files": 297,
+      "sha256": "0eea29ee9572f54955a576c74dac071ec59267cb60dba1f77b98dacbf6fd4209",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:35:05Z"
+      "updated_at_utc": "2026-12-28T06:49:42Z"
     },
     "kim-em/lean-crypto-hash": {
       "full_name": "kim-em/lean-crypto-hash",
@@ -55195,13 +55195,13 @@
     },
     "the-omega-institute/omegamath": {
       "full_name": "the-omega-institute/omegamath",
-      "head_sha": "4c4e845e628f5b407d11700faf2b040c238c1c92",
+      "head_sha": "758e260a3da2d90f69f1bc6e34011d2efef89aff",
       "bundle": "bundles/the-omega-institute__omegamath.tar.gz",
-      "bundle_bytes": 2478680,
+      "bundle_bytes": 2478674,
       "lean_files": 1299,
-      "sha256": "9d833e5ae5ef18018f825e39825a803aabc7c5901c920b2f31fc64cb521bea51",
+      "sha256": "9c592302967cc5077e2afc72da181fb8b854c3fc9ef6c4ab77a757e1a216e70f",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:35:07Z"
+      "updated_at_utc": "2026-12-28T06:49:42Z"
     },
     "libdense/lifting-the-cat-publication": {
       "full_name": "libdense/lifting-the-cat-publication",
@@ -55245,13 +55245,13 @@
     },
     "golfbum71/RNS-Sieve-Network": {
       "full_name": "golfbum71/RNS-Sieve-Network",
-      "head_sha": "e76d0ec673748b49dd2222c04f9eefa7f5bb358b",
+      "head_sha": "0333516f4002cbb3a53dcf2ac4258a7ed938c0a9",
       "bundle": "bundles/golfbum71__RNS-Sieve-Network.tar.gz",
-      "bundle_bytes": 587173,
+      "bundle_bytes": 583764,
       "lean_files": 259,
-      "sha256": "fb02ad1c60894055bf1a5b7bb6679d1ff988ff23a0f655394e6c64c4315439f7",
+      "sha256": "52823deb3ae7f7ef1078a0a822aaeb2f6fa0ce5c8ba2515f720c71ab5a381416",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:35:10Z"
+      "updated_at_utc": "2026-12-28T06:49:43Z"
     },
     "Infinilux/xiaoti-kuangzuo": {
       "full_name": "Infinilux/xiaoti-kuangzuo",
@@ -61922,6 +61922,106 @@
       "sha256": "567b7b2dd942c75310c8576e055db6d5530d5ad07b32efe1da78a1fa68d2e17e",
       "status": "updated",
       "updated_at_utc": "2026-12-28T06:49:39Z"
+    },
+    "SteveWmoc/takeuti-glc": {
+      "full_name": "SteveWmoc/takeuti-glc",
+      "head_sha": "8c2959e85064f2f9e006371cb155dafc7c7e012b",
+      "bundle": "bundles/SteveWmoc__takeuti-glc.tar.gz",
+      "bundle_bytes": 43720,
+      "lean_files": 28,
+      "sha256": "234d7935a5fcd20c84e24bc8a0504bdae6263928f00147556fa5322793df01ab",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:39Z"
+    },
+    "bug-ops/pjs": {
+      "full_name": "bug-ops/pjs",
+      "head_sha": "34024318ea43473c9e9bf3b3718c799bffa9b6db",
+      "bundle": "bundles/bug-ops__pjs.tar.gz",
+      "bundle_bytes": 53662,
+      "lean_files": 35,
+      "sha256": "002be204a4f9b37f3cda862f571286d680fe76feb10ce76c08d770ce945ff7e5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:40Z"
+    },
+    "scidonia/SpecAMQP": {
+      "full_name": "scidonia/SpecAMQP",
+      "head_sha": "014a99ecf51fb2c46f38d2d2c7fb7b34653d2a33",
+      "bundle": "bundles/scidonia__SpecAMQP.tar.gz",
+      "bundle_bytes": 934130,
+      "lean_files": 146,
+      "sha256": "651cd99e6c5bb918e6b6b4f682c2ccd0618f48f5e05ce7a0a57ac51f0f8ea9aa",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:40Z"
+    },
+    "ilyasergey/lean-move": {
+      "full_name": "ilyasergey/lean-move",
+      "head_sha": "e8476a0e15d60dff8fd1c7cdfb53a0bc8014e365",
+      "bundle": "bundles/ilyasergey__lean-move.tar.gz",
+      "bundle_bytes": 383242,
+      "lean_files": 120,
+      "sha256": "fb61e3b629ca0afd045b784e7cea11dd827eee5ea114d91b41c31ad93fe1c9ce",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:40Z"
+    },
+    "aikjx/openmath": {
+      "full_name": "aikjx/openmath",
+      "head_sha": "cc8262ae142533b7540c79469c9486588de4140b",
+      "bundle": "bundles/aikjx__openmath.tar.gz",
+      "bundle_bytes": 5529,
+      "lean_files": 3,
+      "sha256": "f40aedc57f18a7773cdb99e8af0b304956f0877918f6166056a682f6a8b91a04",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:40Z"
+    },
+    "ajreynol/telos": {
+      "full_name": "ajreynol/telos",
+      "head_sha": "cfd11eda54bfaadf17844d6478fd7324788a121b",
+      "bundle": "bundles/ajreynol__telos.tar.gz",
+      "bundle_bytes": 1820550,
+      "lean_files": 508,
+      "sha256": "13481ead232b60779024ef8daad821eeaa4248dd9e601c2d8d69b3af4e823c6c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:40Z"
+    },
+    "John-Colvin/By-The-Numbers": {
+      "full_name": "John-Colvin/By-The-Numbers",
+      "head_sha": "45662a785a84dc382df5416b4065f58910cde12f",
+      "bundle": "bundles/John-Colvin__By-The-Numbers.tar.gz",
+      "bundle_bytes": 7708042,
+      "lean_files": 44,
+      "sha256": "3151e6ce6f5e85aa109c7163373a484d8caa6c8f89193db1025b4d6a6138040d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:41Z"
+    },
+    "ryanmickler/StanleyConjecture": {
+      "full_name": "ryanmickler/StanleyConjecture",
+      "head_sha": "b87e755cbf803c7c0477f8c609a5f4f4059e13af",
+      "bundle": "bundles/ryanmickler__StanleyConjecture.tar.gz",
+      "bundle_bytes": 4908217,
+      "lean_files": 1605,
+      "sha256": "a597227f3b4194ed6f9488422029c3b7123ff3ac143ba8ec20234e8f65c124c8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:42Z"
+    },
+    "guyz/papers": {
+      "full_name": "guyz/papers",
+      "head_sha": "fcdfda53d117129e717b5efc63bd0d715d978c03",
+      "bundle": "bundles/guyz__papers.tar.gz",
+      "bundle_bytes": 1114061,
+      "lean_files": 264,
+      "sha256": "7b6350483ca6e65e3e51d660a3e360ad9e503fd6eda03841ac2af2a173355110",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:42Z"
+    },
+    "JALB-epsilon/mmse-conjecture-counterexample": {
+      "full_name": "JALB-epsilon/mmse-conjecture-counterexample",
+      "head_sha": "3dae2305cf05219ca85211cc4327d709731d7109",
+      "bundle": "bundles/JALB-epsilon__mmse-conjecture-counterexample.tar.gz",
+      "bundle_bytes": 578077,
+      "lean_files": 508,
+      "sha256": "f1d14d4f0e1d590ee59e68ad76d5d5c056ad24effd3abe2f5296954b07dacc4e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:43Z"
     }
   }
 }
