@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-28T00:59:06Z",
+  "updated_at_utc": "2026-12-28T06:49:19Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -60222,6 +60222,156 @@
       "sha256": "48b7923cb4ec7a9345e65cef6c8554242e5d89df9ef0dfc8b08214139ddf0224",
       "status": "updated",
       "updated_at_utc": "2026-12-28T00:58:00Z"
+    },
+    "ooseven-zh2013/i55-verify-own": {
+      "full_name": "ooseven-zh2013/i55-verify-own",
+      "head_sha": "c166be93022b397264a7bb8b0630b7248ef5d38d",
+      "bundle": "bundles/ooseven-zh2013__i55-verify-own.tar.gz",
+      "bundle_bytes": 1490,
+      "lean_files": 3,
+      "sha256": "36a487c336c6403dd9587e28e1626d2c8ce779ebb1844f277cb70538295954c2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:18Z"
+    },
+    "ooseven-zh2013/i28-verify-own": {
+      "full_name": "ooseven-zh2013/i28-verify-own",
+      "head_sha": "40fd9b6bfa661911004c220ec7c5e0d08c4efa7f",
+      "bundle": "bundles/ooseven-zh2013__i28-verify-own.tar.gz",
+      "bundle_bytes": 1565,
+      "lean_files": 3,
+      "sha256": "43380509befdbf35e64648d1c429ae60840cc4efd5b737264e9fa088cc22a936",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:18Z"
+    },
+    "bertramwooster/lean": {
+      "full_name": "bertramwooster/lean",
+      "head_sha": "52f899dd6c50c7763448430a1f90c30dbb384d95",
+      "bundle": "bundles/bertramwooster__lean.tar.gz",
+      "bundle_bytes": 6411,
+      "lean_files": 8,
+      "sha256": "23b31bc979d52e36d3f7e163b078466276644cb6d85df95928edcfa4058b4520",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:18Z"
+    },
+    "Kevin-ishimwe/LEAN-basics-ATOMS-LAB-": {
+      "full_name": "Kevin-ishimwe/LEAN-basics-ATOMS-LAB-",
+      "head_sha": "bd4eef2584d28f19c8bb2d7cd8f9c95e194cc7ee",
+      "bundle": "bundles/Kevin-ishimwe__LEAN-basics-ATOMS-LAB-.tar.gz",
+      "bundle_bytes": 3634,
+      "lean_files": 7,
+      "sha256": "a86e2368be161931aeeca060201a7b262fe3261a4c280aed4e2f65680ef9c275",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:18Z"
+    },
+    "richardsondx/lean-kuramoto-networks": {
+      "full_name": "richardsondx/lean-kuramoto-networks",
+      "head_sha": "67d43dcc22a9f2c31a29e9a3959cf3e434c90032",
+      "bundle": "bundles/richardsondx__lean-kuramoto-networks.tar.gz",
+      "bundle_bytes": 5357,
+      "lean_files": 2,
+      "sha256": "60472d153870d3d4a4f1cf154326469fac6afcaf4fd0f57e15a1ff03986f3115",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:18Z"
+    },
+    "haddadadem618-arch/Erdos-Straus-General-Lean4": {
+      "full_name": "haddadadem618-arch/Erdos-Straus-General-Lean4",
+      "head_sha": "b5e5078610da1b7043324a1c36d46a2594a27668",
+      "bundle": "bundles/haddadadem618-arch__Erdos-Straus-General-Lean4.tar.gz",
+      "bundle_bytes": 6851,
+      "lean_files": 1,
+      "sha256": "cc051314d2f8ed32f865cc3d40f19fc0183fe1ca34a85aec079417f13249834f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:18Z"
+    },
+    "MavenRain/halo2-formal": {
+      "full_name": "MavenRain/halo2-formal",
+      "head_sha": "5133111b79e41f63a7cfdddfbedd6bf584d82749",
+      "bundle": "bundles/MavenRain__halo2-formal.tar.gz",
+      "bundle_bytes": 5460,
+      "lean_files": 3,
+      "sha256": "8bc219da5822e3dd0d58cbf31342b829039eeaeaf3a4aa46e854ded6e3470c93",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:18Z"
+    },
+    "cspr-rad/cspr-consensus-formal": {
+      "full_name": "cspr-rad/cspr-consensus-formal",
+      "head_sha": "ca67b8a3b39e38a15b7762821235fbc64a8301cd",
+      "bundle": "bundles/cspr-rad__cspr-consensus-formal.tar.gz",
+      "bundle_bytes": 2206,
+      "lean_files": 5,
+      "sha256": "3de5d82b9b4d64fe4e92ea902997330b1d7d214d75b5bb4f726d0be6e7b3054c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:18Z"
+    },
+    "hargoniX/pfmt": {
+      "full_name": "hargoniX/pfmt",
+      "head_sha": "703d5fb060ea10634139863a545076f79fc8c661",
+      "bundle": "bundles/hargoniX__pfmt.tar.gz",
+      "bundle_bytes": 5725,
+      "lean_files": 3,
+      "sha256": "7327b455b24591b663f8adbe3c968a3f02890f0cac3a00eed44ebfdc0d1a863a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:19Z"
+    },
+    "FPIEDRAH-BU/forall-x": {
+      "full_name": "FPIEDRAH-BU/forall-x",
+      "head_sha": "f38ca772b0eab3e3444a3bd0de13be7df3502f68",
+      "bundle": "bundles/FPIEDRAH-BU__forall-x.tar.gz",
+      "bundle_bytes": 4433,
+      "lean_files": 9,
+      "sha256": "82cbb3916ae92fce037f042c8c757751ca52234be304cf99ad7ed38001f99334",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:19Z"
+    },
+    "BaSO-4/LogRac-lean-project": {
+      "full_name": "BaSO-4/LogRac-lean-project",
+      "head_sha": "adf7784dbb2aa28a76445147433d7666d1cff9e8",
+      "bundle": "bundles/BaSO-4__LogRac-lean-project.tar.gz",
+      "bundle_bytes": 3535,
+      "lean_files": 4,
+      "sha256": "3e170073c7969cc0b462d5ea68291822f85cd6a406fbc5490098a2cb4cba80d9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:19Z"
+    },
+    "lonemehran/symmetric-two-arm-inscribed-square": {
+      "full_name": "lonemehran/symmetric-two-arm-inscribed-square",
+      "head_sha": "2d6db055dff687348fa8ff987da0a7b7b14598ac",
+      "bundle": "bundles/lonemehran__symmetric-two-arm-inscribed-square.tar.gz",
+      "bundle_bytes": 6050,
+      "lean_files": 2,
+      "sha256": "5e17c91aa5f7add923934c93381cdff15a3538cc867d262cd39e08af4c489379",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:19Z"
+    },
+    "arakur/LeanExample": {
+      "full_name": "arakur/LeanExample",
+      "head_sha": "87d16a5c4380f8bde4c78e6cb34a2591702678dd",
+      "bundle": "bundles/arakur__LeanExample.tar.gz",
+      "bundle_bytes": 10216,
+      "lean_files": 6,
+      "sha256": "a34f62d39ea5cb04cef221e48dea7da806e33568fdb525a5317a9ef877cf827c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:19Z"
+    },
+    "gleachkr/x86.lean": {
+      "full_name": "gleachkr/x86.lean",
+      "head_sha": "269d16262c9249db16eb0f3796dcc26c5d5b2429",
+      "bundle": "bundles/gleachkr__x86.lean.tar.gz",
+      "bundle_bytes": 8788,
+      "lean_files": 20,
+      "sha256": "51a80772cc65b8fe2387afeb47c0147731f6cb879f4d8514ac9b0361891935fd",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:19Z"
+    },
+    "GhostDriftTheory/als-finite-experiment-kernel": {
+      "full_name": "GhostDriftTheory/als-finite-experiment-kernel",
+      "head_sha": "b7475a7480f2c9c443a2009b1a3b5274edb71d93",
+      "bundle": "bundles/GhostDriftTheory__als-finite-experiment-kernel.tar.gz",
+      "bundle_bytes": 9333,
+      "lean_files": 2,
+      "sha256": "2d60e0744e25e649a4a5448c0b20d21fb710c72f058cc8d0310e355ad785b75b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:19Z"
     }
   }
 }
