@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-28T07:04:09Z",
+  "updated_at_utc": "2026-12-28T12:38:12Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -63032,6 +63032,156 @@
       "sha256": "100fc449e3c823ff558a5841092e6bceddcb84772a65b31bcbb062619f7b4268",
       "status": "updated",
       "updated_at_utc": "2026-12-28T07:03:45Z"
+    },
+    "ANSSI-FR/lean-cryptolib": {
+      "full_name": "ANSSI-FR/lean-cryptolib",
+      "head_sha": "45fbdc118e35d94b03264c193756bdcefb07abf6",
+      "bundle": "bundles/ANSSI-FR__lean-cryptolib.tar.gz",
+      "bundle_bytes": 13374,
+      "lean_files": 11,
+      "sha256": "b76175e811794a7f348b7d132ac3e175252a79ebde24b4770dabdb5a78ef11f3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:10Z"
+    },
+    "BrownCS1951x/fpv2024": {
+      "full_name": "BrownCS1951x/fpv2024",
+      "head_sha": "35cbec8ad84e327c23b4a60fb192ee87025da33d",
+      "bundle": "bundles/BrownCS1951x__fpv2024.tar.gz",
+      "bundle_bytes": 112856,
+      "lean_files": 37,
+      "sha256": "c4f5beca4d68f74f0351378378d615a72dc3ec641392d484791d92fb93480f8e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:10Z"
+    },
+    "ATOMSLab/LeanBET": {
+      "full_name": "ATOMSLab/LeanBET",
+      "head_sha": "55c4d4c2b544f6d1f4cc2f50f29f11119988492e",
+      "bundle": "bundles/ATOMSLab__LeanBET.tar.gz",
+      "bundle_bytes": 33062,
+      "lean_files": 17,
+      "sha256": "a11bc0d574c60bb999ce5041fdf1e8ff6dc40f6326064a959c6e41cc330db847",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:10Z"
+    },
+    "DawidLipin/Project_Tate_Thesis": {
+      "full_name": "DawidLipin/Project_Tate_Thesis",
+      "head_sha": "3ee6c0354aab553192b6c8dc3b3be1b82d5415f5",
+      "bundle": "bundles/DawidLipin__Project_Tate_Thesis.tar.gz",
+      "bundle_bytes": 9247,
+      "lean_files": 7,
+      "sha256": "548323f9a4be40e1360bd55f73c399cf697ebe6e44c396e7fe4d313faaa305d7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:11Z"
+    },
+    "Ericson2314/lean-tic-tac-toe": {
+      "full_name": "Ericson2314/lean-tic-tac-toe",
+      "head_sha": "fe33a8290351097e49332cdecd0c8c98fb0ffa00",
+      "bundle": "bundles/Ericson2314__lean-tic-tac-toe.tar.gz",
+      "bundle_bytes": 3707,
+      "lean_files": 7,
+      "sha256": "1fd28bd5f817cbcdcecc593ecc321512ac4389c9f46aedf27a936cc70eefbef7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:11Z"
+    },
+    "Equilibris/dissertation": {
+      "full_name": "Equilibris/dissertation",
+      "head_sha": "92227835aac515b4a33a0fafd14a2522749efa63",
+      "bundle": "bundles/Equilibris__dissertation.tar.gz",
+      "bundle_bytes": 99820,
+      "lean_files": 86,
+      "sha256": "ac5a7d4f1abf769b93aa225a26f066a1b44bd866dd229b9290d798a5cad72680",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:11Z"
+    },
+    "FormalizedFormalLogic/GodExistence": {
+      "full_name": "FormalizedFormalLogic/GodExistence",
+      "head_sha": "3a4ed8e4479db14841878c22db47dd68d6be3bf2",
+      "bundle": "bundles/FormalizedFormalLogic__GodExistence.tar.gz",
+      "bundle_bytes": 9424,
+      "lean_files": 4,
+      "sha256": "ce0132aa88a76864748910562096adc2ceac3549535f46aef4597898116ea543",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:11Z"
+    },
+    "FormalizedFormalLogic/awesome-logic-formalization": {
+      "full_name": "FormalizedFormalLogic/awesome-logic-formalization",
+      "head_sha": "c838bd9f8a45ae1879dfe1609063ec4190c8edbe",
+      "bundle": "bundles/FormalizedFormalLogic__awesome-logic-formalization.tar.gz",
+      "bundle_bytes": 14363,
+      "lean_files": 4,
+      "sha256": "c283e2f3f1c08fd030d6fe17f951c9ec964e796ddc5863a4806f26e8faa42e0a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:11Z"
+    },
+    "FormulaRabbit81/ProkhorovTheorem": {
+      "full_name": "FormulaRabbit81/ProkhorovTheorem",
+      "head_sha": "92d1b9006ca1a8e903a96fbf46ac15782f1e6e95",
+      "bundle": "bundles/FormulaRabbit81__ProkhorovTheorem.tar.gz",
+      "bundle_bytes": 33107,
+      "lean_files": 9,
+      "sha256": "9755f8356dbd11bf73cdf25615689e5fc60d98831c86d89512887e4ee86e147d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:11Z"
+    },
+    "Forthoney/karatsuba": {
+      "full_name": "Forthoney/karatsuba",
+      "head_sha": "0b1c0721a2381d4f999a71cdc29687f4edb22428",
+      "bundle": "bundles/Forthoney__karatsuba.tar.gz",
+      "bundle_bytes": 3382,
+      "lean_files": 3,
+      "sha256": "43fcc59541b029de24a94a080a301321514d7699e7e6ade7e139a7e8dbfe78b8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:12Z"
+    },
+    "GasStationManager/CodeProofBenchmark": {
+      "full_name": "GasStationManager/CodeProofBenchmark",
+      "head_sha": "1283b7b1d3097dfdf3dcac8f6c768e7574309b74",
+      "bundle": "bundles/GasStationManager__CodeProofBenchmark.tar.gz",
+      "bundle_bytes": 8557,
+      "lean_files": 3,
+      "sha256": "6e9809f6ae852f82399c2ab65d16a6f76fb0b00d726a5e26caf5a78eee5aa4f2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:12Z"
+    },
+    "Hyun2023/GBLean": {
+      "full_name": "Hyun2023/GBLean",
+      "head_sha": "bf99ce460ba678a8373509a1d7e336c293684a2f",
+      "bundle": "bundles/Hyun2023__GBLean.tar.gz",
+      "bundle_bytes": 28909,
+      "lean_files": 10,
+      "sha256": "9141c71f26b2c6762490235e4bcbe59373296df5724323b9e36c1dd4f13b3391",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:12Z"
+    },
+    "ColombanD/open-source-game-theory": {
+      "full_name": "ColombanD/open-source-game-theory",
+      "head_sha": "cd0c37b20598861e5b9a68f9f33617a51cef45cc",
+      "bundle": "bundles/ColombanD__open-source-game-theory.tar.gz",
+      "bundle_bytes": 2359996,
+      "lean_files": 565,
+      "sha256": "0fd7c2048236b236b2cf38f07666a1ebc0bc45609d055dfe51d8f7aa4203ffd4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:12Z"
+    },
+    "JGalego/torchlib": {
+      "full_name": "JGalego/torchlib",
+      "head_sha": "3aa6b88e5ea5f65fde6a44f19c099b93db22baee",
+      "bundle": "bundles/JGalego__torchlib.tar.gz",
+      "bundle_bytes": 70557,
+      "lean_files": 39,
+      "sha256": "be30137f6de35d06937d2b50c0aaac5b84a834d73cc32aeb555f267f3e48e2bf",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:12Z"
+    },
+    "SamuelSchlesinger/zug-consensus-formalization": {
+      "full_name": "SamuelSchlesinger/zug-consensus-formalization",
+      "head_sha": "90e1bdab8196b7df1c9598f6f2c0ef0706e57e23",
+      "bundle": "bundles/SamuelSchlesinger__zug-consensus-formalization.tar.gz",
+      "bundle_bytes": 37554,
+      "lean_files": 25,
+      "sha256": "4c41eed08295f3b325de308dbec94d12c0915d1667cb05998e1dfc88d17bb0e1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:12Z"
     }
   }
 }
