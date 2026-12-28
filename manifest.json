@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-28T06:49:56Z",
+  "updated_at_utc": "2026-12-28T06:50:00Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -13155,13 +13155,13 @@
     },
     "mathdiscoveries/tuza-triangle-cover": {
       "full_name": "mathdiscoveries/tuza-triangle-cover",
-      "head_sha": "04a5d640b289fc878fc1b82a74b47832ca479ce6",
+      "head_sha": "81720479ef66159a04a3e0be49c5a86aca452718",
       "bundle": "bundles/mathdiscoveries__tuza-triangle-cover.tar.gz",
-      "bundle_bytes": 182371,
+      "bundle_bytes": 182344,
       "lean_files": 39,
-      "sha256": "a66106d66a8765ad765222210be5936079610df641866b888f8adea388b510b0",
+      "sha256": "22fcf602b9b3e50194a3be90885c7f493a759ed1cb0037efc59882eb22b28051",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:24Z"
+      "updated_at_utc": "2026-12-28T06:49:26Z"
     },
     "vltanh/lean4-cube-regions": {
       "full_name": "vltanh/lean4-cube-regions",
@@ -33385,13 +33385,13 @@
     },
     "luong-anh/linial-counterexamples": {
       "full_name": "luong-anh/linial-counterexamples",
-      "head_sha": "650101d13cc71bfb87aef98a823154ac667c1a13",
+      "head_sha": "509eaf2f73c082ddecb75a0503604e2ef3c92711",
       "bundle": "bundles/luong-anh__linial-counterexamples.tar.gz",
-      "bundle_bytes": 79414,
+      "bundle_bytes": 69635,
       "lean_files": 16,
-      "sha256": "77fbb17dd0bd721787588b3bb02e3b7087c7a4acfce3dfb3c9ac4bb936f2232f",
+      "sha256": "abc2520cdd67e1f5330417a350b55bc4c2e5ed599b332b9d68c7194d3bef8034",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T12:34:46Z"
+      "updated_at_utc": "2026-12-28T06:49:26Z"
     },
     "formal-audit/lean4-numpy-hypergeometric": {
       "full_name": "formal-audit/lean4-numpy-hypergeometric",
@@ -54185,13 +54185,13 @@
     },
     "Grativy6/peer-review": {
       "full_name": "Grativy6/peer-review",
-      "head_sha": "8fc54e08c17753a68d84ef79335c87577c8856e5",
+      "head_sha": "e4f8eed551227b91c8ddb9fb5fa55124b04eb77f",
       "bundle": "bundles/Grativy6__peer-review.tar.gz",
-      "bundle_bytes": 129566,
-      "lean_files": 98,
-      "sha256": "5949cfa8d5337c6ce0616f301d9bfe683e2fe5c814625a2e552c489c15552d4e",
+      "bundle_bytes": 158939,
+      "lean_files": 109,
+      "sha256": "514da76d588b9f094bc7d357ec0ecff2589f701df7a10e3397e7b74ecb0e6cc3",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:34:25Z"
+      "updated_at_utc": "2026-12-28T06:49:26Z"
     },
     "lacker/kata": {
       "full_name": "lacker/kata",
@@ -58011,7 +58011,7 @@
       "lean_files": 47,
       "sha256": "35e0b06f26543d275a83834ae268bfa316e21350e7da7216bf4b5f8623956501",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T00:48:36Z"
+      "updated_at_utc": "2026-12-28T06:49:26Z"
     },
     "MarkClaf/wowii-results": {
       "full_name": "MarkClaf/wowii-results",
@@ -61102,6 +61102,116 @@
       "sha256": "0319090ade9e20ba781ed34726be2bf142c848785f4b2358215f1063a7332ee0",
       "status": "updated",
       "updated_at_utc": "2026-12-28T06:49:25Z"
+    },
+    "kim-em/lean-bench": {
+      "full_name": "kim-em/lean-bench",
+      "head_sha": "fbbcee704b0121e1afb34c461ad1ced228bdcace",
+      "bundle": "bundles/kim-em__lean-bench.tar.gz",
+      "bundle_bytes": 222386,
+      "lean_files": 66,
+      "sha256": "5aca5336fb82b84bfb287ff8ed330cbc5ebe51d6c94c0716bd43b806e0199fb4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:25Z"
+    },
+    "baoqj/leanatom": {
+      "full_name": "baoqj/leanatom",
+      "head_sha": "fea2eb666504fd7a763262e138156af296a0522c",
+      "bundle": "bundles/baoqj__leanatom.tar.gz",
+      "bundle_bytes": 5916,
+      "lean_files": 3,
+      "sha256": "d7bd829c7c9de08e3be4a05e9507a371ac089aebc1d5ab544ac7e4cfb01d02ca",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:26Z"
+    },
+    "Gucixdev/devframework": {
+      "full_name": "Gucixdev/devframework",
+      "head_sha": "2d2a4811b8e407f16166989e66892caf2ae884ad",
+      "bundle": "bundles/Gucixdev__devframework.tar.gz",
+      "bundle_bytes": 104465,
+      "lean_files": 97,
+      "sha256": "b6491c7ecac9af68b79b562dae9631d8b98dca2d08f0ec2c9acdce7d197fa15e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:26Z"
+    },
+    "meelgroup/cfg_formalization": {
+      "full_name": "meelgroup/cfg_formalization",
+      "head_sha": "70f1fa278d8cda5a86d85958e9b946f19e2f11dc",
+      "bundle": "bundles/meelgroup__cfg_formalization.tar.gz",
+      "bundle_bytes": 350788,
+      "lean_files": 31,
+      "sha256": "c0a596ec4d8b20a146724658d6acbffe8f3ebf8d2a02dc198b37026194eb01aa",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:26Z"
+    },
+    "focs-lab/lean-relational-algebra": {
+      "full_name": "focs-lab/lean-relational-algebra",
+      "head_sha": "d18ca09997a169431a3a66cfb0e2a6f8d2475e93",
+      "bundle": "bundles/focs-lab__lean-relational-algebra.tar.gz",
+      "bundle_bytes": 260475,
+      "lean_files": 121,
+      "sha256": "71790cece04c8c4bcc4f8577784bab56e093dd00d7bbd31247cda3d158df8617",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:26Z"
+    },
+    "Infinitespacemechanic/Laakkonen-Paradox": {
+      "full_name": "Infinitespacemechanic/Laakkonen-Paradox",
+      "head_sha": "4e8de0534047b465330a78de6cae234756705bc6",
+      "bundle": "bundles/Infinitespacemechanic__Laakkonen-Paradox.tar.gz",
+      "bundle_bytes": 4782,
+      "lean_files": 5,
+      "sha256": "9c894574f73120b962a8dba0cd224178c301287776533c47b63b4f752b6158d2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:26Z"
+    },
+    "cornell-pl/wnetkat-lean": {
+      "full_name": "cornell-pl/wnetkat-lean",
+      "head_sha": "98b15c97e3d670e10c86bc5eaa172ef779cac0b8",
+      "bundle": "bundles/cornell-pl__wnetkat-lean.tar.gz",
+      "bundle_bytes": 94825,
+      "lean_files": 42,
+      "sha256": "fb60f93d6f71c11deef265ccbd765844a1df049ffc6132f21fc5c21642e57554",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:26Z"
+    },
+    "SunHao-0/Vero": {
+      "full_name": "SunHao-0/Vero",
+      "head_sha": "e9079b4c1cdef562cf1c3c21fd125148fcee92e0",
+      "bundle": "bundles/SunHao-0__Vero.tar.gz",
+      "bundle_bytes": 120105,
+      "lean_files": 258,
+      "sha256": "a52c2d8b19e7d911715ade024d0c75994d3810b12f48b65dbd5b222566dbdcbb",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:26Z"
+    },
+    "chenjulang/rubikcubegroup": {
+      "full_name": "chenjulang/rubikcubegroup",
+      "head_sha": "48460a1a541a61d918d0faf289a579122f7fda93",
+      "bundle": "bundles/chenjulang__rubikcubegroup.tar.gz",
+      "bundle_bytes": 128467,
+      "lean_files": 35,
+      "sha256": "b952340f5d3e3ed34d17f1862e93206e7b80345a35d0d99fc7ec5d2cf626e46d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:26Z"
+    },
+    "rokopt/geb-lang": {
+      "full_name": "rokopt/geb-lang",
+      "head_sha": "2d5e6b0949753f3c813a8eeb086384eb534205ef",
+      "bundle": "bundles/rokopt__geb-lang.tar.gz",
+      "bundle_bytes": 14614,
+      "lean_files": 16,
+      "sha256": "da60aa622016230b202cb6b03475bc7d2e8330dbfd2a6604a2a5014d235578db",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:26Z"
+    },
+    "henriquebalieiro/optical-orthogonal-codes": {
+      "full_name": "henriquebalieiro/optical-orthogonal-codes",
+      "head_sha": "411f2561b58bd1c6292701dfcba5fa50e1772b13",
+      "bundle": "bundles/henriquebalieiro__optical-orthogonal-codes.tar.gz",
+      "bundle_bytes": 123329,
+      "lean_files": 30,
+      "sha256": "350219ccb5103b5ba08049cefcb095bdc4ef1c6c868a15de108d6d62b882d653",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:26Z"
     }
   }
 }
