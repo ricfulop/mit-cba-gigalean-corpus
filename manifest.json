@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-28T12:46:50Z",
+  "updated_at_utc": "2026-12-28T18:34:26Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -65662,6 +65662,156 @@
       "sha256": "2566848e8ce81a9eb4eaf8649bd57bcbbc9e71b6943becfc97a0dddd5adeb017",
       "status": "updated",
       "updated_at_utc": "2026-12-28T12:41:49Z"
+    },
+    "AeneasVerif/jxl-proofs": {
+      "full_name": "AeneasVerif/jxl-proofs",
+      "head_sha": "79ea57c0e9f630e06e9ec3a6d1d61fa9ed50e55d",
+      "bundle": "bundles/AeneasVerif__jxl-proofs.tar.gz",
+      "bundle_bytes": 5879,
+      "lean_files": 5,
+      "sha256": "1704280f8d76ccc833fcc9159eaf0a82dcc1d389df35913110b104bee39c8525",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:25Z"
+    },
+    "Aksenov239/lean-fun": {
+      "full_name": "Aksenov239/lean-fun",
+      "head_sha": "355be35ab526c2428730ab5b34dea07388cb53e3",
+      "bundle": "bundles/Aksenov239__lean-fun.tar.gz",
+      "bundle_bytes": 15367,
+      "lean_files": 40,
+      "sha256": "49007907ec58acc01777a7213c28106be47bead683cf0a4daceff0719bce8975",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:25Z"
+    },
+    "4kusto/vie": {
+      "full_name": "4kusto/vie",
+      "head_sha": "f7dd127996bf4dc670f4bdca0f75edabf602151a",
+      "bundle": "bundles/4kusto__vie.tar.gz",
+      "bundle_bytes": 143513,
+      "lean_files": 85,
+      "sha256": "eeb6e9aad24e3ec48857d315495b15075982c2433ce674603367e80e9f89e542",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:25Z"
+    },
+    "Adi-Swag/lean-geometry-compiler": {
+      "full_name": "Adi-Swag/lean-geometry-compiler",
+      "head_sha": "784bacc4a8ad3dbad2bd8bf11591a26dce9cf4ff",
+      "bundle": "bundles/Adi-Swag__lean-geometry-compiler.tar.gz",
+      "bundle_bytes": 123126,
+      "lean_files": 499,
+      "sha256": "74cf1d32692a81536cdce03a844bd164829e9db180c67ca608e27f81bb2e8b99",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:25Z"
+    },
+    "Axiomatic-AI/lean-qkd": {
+      "full_name": "Axiomatic-AI/lean-qkd",
+      "head_sha": "7eabf73b9c9b71c7a94af8ad1059f124de9ed197",
+      "bundle": "bundles/Axiomatic-AI__lean-qkd.tar.gz",
+      "bundle_bytes": 13380,
+      "lean_files": 2,
+      "sha256": "6b65bc3565c0bb00aae5557be5c85133177b77ba6c0e3c690e271b89abf08831",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:25Z"
+    },
+    "Blackfeather007/Filtered_Ring": {
+      "full_name": "Blackfeather007/Filtered_Ring",
+      "head_sha": "d2cad8a7aa1b2724012ba27d86418cf7b7eaf2a8",
+      "bundle": "bundles/Blackfeather007__Filtered_Ring.tar.gz",
+      "bundle_bytes": 32000,
+      "lean_files": 19,
+      "sha256": "b51cf954e46ac70cb802553b4b50018d94cc74f983e8ebde7581527fd901e05c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:25Z"
+    },
+    "Beneficial-AI-Foundation/probe-lean": {
+      "full_name": "Beneficial-AI-Foundation/probe-lean",
+      "head_sha": "fc06fd74a5d8953d062e724608c19aa28d7d4534",
+      "bundle": "bundles/Beneficial-AI-Foundation__probe-lean.tar.gz",
+      "bundle_bytes": 227029,
+      "lean_files": 123,
+      "sha256": "d68c4a40a904db5e0ccd78b8cf55e494e02779d1e0cf7f7ed32bba5dd07a3e85",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:25Z"
+    },
+    "Andrewp2/lean-experiment": {
+      "full_name": "Andrewp2/lean-experiment",
+      "head_sha": "ee4642af52753457e963bcfb069463098146d2d0",
+      "bundle": "bundles/Andrewp2__lean-experiment.tar.gz",
+      "bundle_bytes": 69507,
+      "lean_files": 12,
+      "sha256": "7a29f6a962516cfef30e9786d7b9f05a16de55dd7cb08d09bcfffde85b733037",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:25Z"
+    },
+    "BrownCS1951x/fpv2024-test": {
+      "full_name": "BrownCS1951x/fpv2024-test",
+      "head_sha": "a41c30637539e3e01ac89dc404e8231115f794c4",
+      "bundle": "bundles/BrownCS1951x__fpv2024-test.tar.gz",
+      "bundle_bytes": 116495,
+      "lean_files": 46,
+      "sha256": "b40b906e7f9c25e257e7535d3a3082ca7984175a78cd4cbef334cbb1edb718e2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:25Z"
+    },
+    "DanielHL/autoformalization_pilot": {
+      "full_name": "DanielHL/autoformalization_pilot",
+      "head_sha": "b117395728b8c2943701b3c05b46251113d8659b",
+      "bundle": "bundles/DanielHL__autoformalization_pilot.tar.gz",
+      "bundle_bytes": 34914,
+      "lean_files": 4,
+      "sha256": "1b488c227040054b398492ddd2c5d8b956fe3a8eef55a54d14f3dce4f392c9fa",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:25Z"
+    },
+    "CoreyThuro/RB-TT": {
+      "full_name": "CoreyThuro/RB-TT",
+      "head_sha": "a27ea85d2d41f4b085920a235b37eaf190189852",
+      "bundle": "bundles/CoreyThuro__RB-TT.tar.gz",
+      "bundle_bytes": 59118,
+      "lean_files": 32,
+      "sha256": "f9b413f564b7b988123c6937c51b3d7eddf51c7626d1219fbd000e6e62a7991f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:26Z"
+    },
+    "Drus008/Aritmetica-Eligroup": {
+      "full_name": "Drus008/Aritmetica-Eligroup",
+      "head_sha": "70eda601728fb1fe40427d200f287a7a114cbf70",
+      "bundle": "bundles/Drus008__Aritmetica-Eligroup.tar.gz",
+      "bundle_bytes": 6795,
+      "lean_files": 13,
+      "sha256": "e328ca9b5d37880fe1494319614cc8c3a784c30b13d72d4d389a4c8dc0b62b6b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:26Z"
+    },
+    "DjangoPeeters/transfinite-nim-calculator": {
+      "full_name": "DjangoPeeters/transfinite-nim-calculator",
+      "head_sha": "d8d776f6df2dc919e0e9068bb3086d8c22ddc401",
+      "bundle": "bundles/DjangoPeeters__transfinite-nim-calculator.tar.gz",
+      "bundle_bytes": 197032,
+      "lean_files": 46,
+      "sha256": "d92604275eb58e5a603d8b396ef57df92ae7da30fc92e80196ee5530767cd610",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:26Z"
+    },
+    "ENS-formal-math/lean_course": {
+      "full_name": "ENS-formal-math/lean_course",
+      "head_sha": "e667a9d4f062e01169a5c638d9f172d5988eff83",
+      "bundle": "bundles/ENS-formal-math__lean_course.tar.gz",
+      "bundle_bytes": 33061,
+      "lean_files": 30,
+      "sha256": "fc8e0550a85f826a2e9a928e5f00bd06ad71f65b90bd9235c0da2aefa439a9f5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:26Z"
+    },
+    "Eduardogbg/zkinet": {
+      "full_name": "Eduardogbg/zkinet",
+      "head_sha": "14c35b124aa333a3bb37d2dfe08f24d254e0b037",
+      "bundle": "bundles/Eduardogbg__zkinet.tar.gz",
+      "bundle_bytes": 5623,
+      "lean_files": 1,
+      "sha256": "f81515e38a96ca7bbb4914861ffed3ab903ba99f1c79bbcca3e98c0d871ceb8d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:26Z"
     }
   }
 }
