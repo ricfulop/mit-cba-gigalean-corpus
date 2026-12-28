@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-28T00:49:31Z",
+  "updated_at_utc": "2026-12-28T00:49:36Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -10046,13 +10046,13 @@
     },
     "consensusframework/yang-mills-mass-gap": {
       "full_name": "consensusframework/yang-mills-mass-gap",
-      "head_sha": "cd862831c98d5bbab8413d2bd6f0c389a2825700",
+      "head_sha": "6b0fe0d833393aba69009f98ba1442b71952d77c",
       "bundle": "bundles/consensusframework__yang-mills-mass-gap.tar.gz",
-      "bundle_bytes": 646955,
-      "lean_files": 152,
-      "sha256": "c0c3e86ec0c0926c7665f0be1b0df6537c72f4a8b8215361f247f4db4d751b95",
+      "bundle_bytes": 688368,
+      "lean_files": 160,
+      "sha256": "98605cbb17468f0934088d6bc15502b593dacc48dcc1fe895dff36548618d03d",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T06:41:07Z"
+      "updated_at_utc": "2026-12-28T00:49:03Z"
     },
     "gdncc/Cryptography": {
       "full_name": "gdncc/Cryptography",
@@ -19495,13 +19495,13 @@
     },
     "valargroup/bonsai": {
       "full_name": "valargroup/bonsai",
-      "head_sha": "744c75e05ab4e2ec718dd01c220d29603eae8389",
+      "head_sha": "56402e903c480a72564d0432d420788208465be1",
       "bundle": "bundles/valargroup__bonsai.tar.gz",
-      "bundle_bytes": 1258937,
+      "bundle_bytes": 1259046,
       "lean_files": 313,
-      "sha256": "0f60eab5cada5157ba95caa873a9893935712001f38efafe1b1b65cf93922eda",
+      "sha256": "bee9eccd29997187e52d533d7c319a650240f597312d6a6dcc163b5215ae6f95",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T12:35:30Z"
+      "updated_at_utc": "2026-12-28T00:49:02Z"
     },
     "mathdiscoveries/run-game-on-the-integers": {
       "full_name": "mathdiscoveries/run-game-on-the-integers",
@@ -29545,13 +29545,13 @@
     },
     "david44hello/paper_hard-sphere-landau-lifshitz-fluctuations": {
       "full_name": "david44hello/paper_hard-sphere-landau-lifshitz-fluctuations",
-      "head_sha": "3574be1898bbe837a84cc36fdfa9b79ed4c40ed0",
+      "head_sha": "b9ee9466cb5d819f18c17f721388c7c6ddbefb57",
       "bundle": "bundles/david44hello__paper_hard-sphere-landau-lifshitz-fluctuations.tar.gz",
-      "bundle_bytes": 2187510,
+      "bundle_bytes": 2187565,
       "lean_files": 524,
-      "sha256": "2aa682dfc18eba5857b77fbddeb9c7e3f86d7aaf05d76d4b375811dba6312db7",
+      "sha256": "851b87db66172a6f6bb69d6d82088e103053e60c2386bc2297c474e6efd64e9c",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:42:04Z"
+      "updated_at_utc": "2026-12-28T00:49:04Z"
     },
     "linh-math-proofs/szykula-avg-reset-o-sqrt-n-whp-expectation-and-lower-tail": {
       "full_name": "linh-math-proofs/szykula-avg-reset-o-sqrt-n-whp-expectation-and-lower-tail",
@@ -55275,13 +55275,13 @@
     },
     "brianrabern/bkdb": {
       "full_name": "brianrabern/bkdb",
-      "head_sha": "d24ebcbfc3dd00fa6a7e73c4a6453c3d6bb8898a",
+      "head_sha": "e654f0507b2f9528a60da30af3b4850668b37e69",
       "bundle": "bundles/brianrabern__bkdb.tar.gz",
-      "bundle_bytes": 3925938,
+      "bundle_bytes": 3926021,
       "lean_files": 1714,
-      "sha256": "ba4ded34420f5a635bd2c962f9931372e464fbee4928e2f5895c785ffa0f1d2b",
+      "sha256": "b86f10e91c05a076bde32006afbba749225c4b8f9e4b9f253c916a5b58daaa0f",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:35:13Z"
+      "updated_at_utc": "2026-12-28T00:49:06Z"
     },
     "AD1024/lean-crush": {
       "full_name": "AD1024/lean-crush",
@@ -58972,6 +58972,116 @@
       "sha256": "09e9d42b2cf92a7d644493e3e6b3235d90ab85e39e65b8a8fe9c13b0ea15cd10",
       "status": "updated",
       "updated_at_utc": "2026-12-28T00:49:01Z"
+    },
+    "nahatav/nontheorems": {
+      "full_name": "nahatav/nontheorems",
+      "head_sha": "740ea41c1228766c5843ec32bb05ee235ea3428e",
+      "bundle": "bundles/nahatav__nontheorems.tar.gz",
+      "bundle_bytes": 10231,
+      "lean_files": 2,
+      "sha256": "bae575c680e79d9144df20d645f45261e34e3c7f61a20ece64e0ba2d4744169c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:49:01Z"
+    },
+    "FilipJaskovic/math": {
+      "full_name": "FilipJaskovic/math",
+      "head_sha": "4101308173e1dcf1dfec32a72013efc438fa17d2",
+      "bundle": "bundles/FilipJaskovic__math.tar.gz",
+      "bundle_bytes": 1941234,
+      "lean_files": 1395,
+      "sha256": "8354a640c16785f0bb657943b8d2c6d22b6e8958865218c2f5ef019c8faecf0c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:49:01Z"
+    },
+    "patrik-cihal/lean-graph": {
+      "full_name": "patrik-cihal/lean-graph",
+      "head_sha": "12fe82c12a41a827265bac725351cade3511d28a",
+      "bundle": "bundles/patrik-cihal__lean-graph.tar.gz",
+      "bundle_bytes": 3521,
+      "lean_files": 2,
+      "sha256": "d87a67daf3b221a1cc14bc4e24e9abf9f38f2fbaf7541790c4f839a8cec289f3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:49:01Z"
+    },
+    "continuon-org/core": {
+      "full_name": "continuon-org/core",
+      "head_sha": "dcefd8775f68dded1ab1acca1144b81ddc794cb5",
+      "bundle": "bundles/continuon-org__core.tar.gz",
+      "bundle_bytes": 462129,
+      "lean_files": 152,
+      "sha256": "1d0be07644809c76f1f5394db744a1d6da0b3b9ca0f29ec3f152372f6825cdcd",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:49:02Z"
+    },
+    "bitminetech/x86lean": {
+      "full_name": "bitminetech/x86lean",
+      "head_sha": "34cb6ab9d736992086c6214de269a01f5707ed7b",
+      "bundle": "bundles/bitminetech__x86lean.tar.gz",
+      "bundle_bytes": 1250892,
+      "lean_files": 61,
+      "sha256": "1b61f98443df2a7684a2823466280d546a38f0b8bbf1996795f7b139b4b10eae",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:49:02Z"
+    },
+    "bwesterb/ks": {
+      "full_name": "bwesterb/ks",
+      "head_sha": "94fe44e2ff626cc9d9aad1231629376b4892a0a3",
+      "bundle": "bundles/bwesterb__ks.tar.gz",
+      "bundle_bytes": 618210,
+      "lean_files": 100,
+      "sha256": "2babd87d2d50b403fbfa93ff877eedbf51ff99f0683db7b627f5abe15b4e5ed1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:49:03Z"
+    },
+    "Mega-Therion/RYTT-Sovereign-Semiotics": {
+      "full_name": "Mega-Therion/RYTT-Sovereign-Semiotics",
+      "head_sha": "bf579964d2ea11a6635448ffcc28632e7f13458a",
+      "bundle": "bundles/Mega-Therion__RYTT-Sovereign-Semiotics.tar.gz",
+      "bundle_bytes": 27832,
+      "lean_files": 13,
+      "sha256": "4de483c3868562c4b467a08ed667f65d58682b1a919657b0195948d58442c81d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:49:04Z"
+    },
+    "nagisanzenin/nagi-quant": {
+      "full_name": "nagisanzenin/nagi-quant",
+      "head_sha": "656dc9ec0960ae6191958d0afe3b3efbec47e551",
+      "bundle": "bundles/nagisanzenin__nagi-quant.tar.gz",
+      "bundle_bytes": 270545,
+      "lean_files": 17,
+      "sha256": "e5742c73df65066fb40b8596d8b5f4d66380558caafa7d3a34bf490573798a9f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:49:04Z"
+    },
+    "aripiprazole/rinha": {
+      "full_name": "aripiprazole/rinha",
+      "head_sha": "ac25bfdf4f1bfc0840c5d5e10c9129ea4b6bb6e4",
+      "bundle": "bundles/aripiprazole__rinha.tar.gz",
+      "bundle_bytes": 3453,
+      "lean_files": 5,
+      "sha256": "53cdfebcf5c62ca5d882792448635d519b9d681ecfec81a70cd93285370c36cf",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:49:04Z"
+    },
+    "hypertrial/hypertrial": {
+      "full_name": "hypertrial/hypertrial",
+      "head_sha": "4d37c52d7865de6415e157ca7e7cfcefb813b317",
+      "bundle": "bundles/hypertrial__hypertrial.tar.gz",
+      "bundle_bytes": 7896,
+      "lean_files": 4,
+      "sha256": "25a190c7d0aa2c89073c44e5e6d017a48ea66cddb9910c8aeece0a2655f708db",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:49:04Z"
+    },
+    "jxi24/DISFact": {
+      "full_name": "jxi24/DISFact",
+      "head_sha": "fac55273b2e6a34037e76110946354ac958964be",
+      "bundle": "bundles/jxi24__DISFact.tar.gz",
+      "bundle_bytes": 3020823,
+      "lean_files": 630,
+      "sha256": "7701a23c8ef6194ae5dd6bbafe0cbad338302c8bcfc2d893a16853fa804b6ba6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:49:05Z"
     }
   }
 }
