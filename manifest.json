@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-28T00:49:56Z",
+  "updated_at_utc": "2026-12-28T00:50:01Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -11085,13 +11085,13 @@
     },
     "zblore/csd-lean4": {
       "full_name": "zblore/csd-lean4",
-      "head_sha": "c5464efad28bea29b0d3914aba80648ec58c6423",
+      "head_sha": "5688a11bde7aa9a2e6a43eddf3e2d3c0e9105633",
       "bundle": "bundles/zblore__csd-lean4.tar.gz",
-      "bundle_bytes": 7624747,
-      "lean_files": 1554,
-      "sha256": "6f869fcf4f884271eaea5154e71cec5c0619155693a6fdfb329729e57cb372c8",
+      "bundle_bytes": 7639493,
+      "lean_files": 1595,
+      "sha256": "c56450dcaf974f741eddd08489e5a13480975014cb51a97a08dc6d2a4a7aba8f",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T12:35:25Z"
+      "updated_at_utc": "2026-12-28T00:49:52Z"
     },
     "n-yamaguchi-0729/ClassFieldTheory": {
       "full_name": "n-yamaguchi-0729/ClassFieldTheory",
@@ -14035,13 +14035,13 @@
     },
     "nasa-jpl/PropertyKindCalculus": {
       "full_name": "nasa-jpl/PropertyKindCalculus",
-      "head_sha": "751c69293b065011189e8e7de6e0871b35c4a0da",
+      "head_sha": "4bafcff719e82c2a5ba2a5c68ba66bf5330da0bf",
       "bundle": "bundles/nasa-jpl__PropertyKindCalculus.tar.gz",
-      "bundle_bytes": 2186560,
+      "bundle_bytes": 2186646,
       "lean_files": 595,
-      "sha256": "a46628aaa5d7a0041e4bbd558e859430f1ad9e4ba45b7d60fa09f03cc2b897c2",
+      "sha256": "fe0dfd482f207d7904039bc785603f270c398f23c7e77d0ad12b89d762c96982",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:43:05Z"
+      "updated_at_utc": "2026-12-28T00:49:47Z"
     },
     "emad-ii/tfp": {
       "full_name": "emad-ii/tfp",
@@ -55765,13 +55765,13 @@
     },
     "jiajunma/unipotentrepn": {
       "full_name": "jiajunma/unipotentrepn",
-      "head_sha": "3e6aea0793758eeef93f1c7ee610d47f1d7e1fd8",
+      "head_sha": "aee119bcf525a30acef6f6c6b9123a547d4103dd",
       "bundle": "bundles/jiajunma__unipotentrepn.tar.gz",
-      "bundle_bytes": 4315058,
-      "lean_files": 1240,
-      "sha256": "d9d0f70384ed88891b3e072e6d7a8e390c5a4da8e4a322161f9f47f401f88415",
+      "bundle_bytes": 5015412,
+      "lean_files": 4090,
+      "sha256": "99e53b9e532760456418ed14bc48531b888dce98c3f23da3dd011dc2a9caa503",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:35:46Z"
+      "updated_at_utc": "2026-12-28T00:49:45Z"
     },
     "KagamiChan/clannad.moe": {
       "full_name": "KagamiChan/clannad.moe",
@@ -56071,17 +56071,17 @@
       "lean_files": 2026,
       "sha256": "fea470d2cf994048b8b0ac711e3da5a4e77170f343226077b665e2b57ed249ef",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:36:21Z"
+      "updated_at_utc": "2026-12-28T00:49:43Z"
     },
     "Cnoack3/RiemannResearch": {
       "full_name": "Cnoack3/RiemannResearch",
-      "head_sha": "a3854c660fd23bee1b609f9fe014ed8ba997e3a9",
+      "head_sha": "1150087e7f735dd6093b495784b7dcb15fb903a6",
       "bundle": "bundles/Cnoack3__RiemannResearch.tar.gz",
-      "bundle_bytes": 19707832,
-      "lean_files": 8839,
-      "sha256": "fd1196cd89c6837e2fd4ada230e370f42c4c656856bbfd95068972a15d406266",
+      "bundle_bytes": 19763899,
+      "lean_files": 8890,
+      "sha256": "324f9774994440292b0f8c81d6a436f22985bbc373b83e4cbbc884a89638533c",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:36:27Z"
+      "updated_at_utc": "2026-12-28T00:49:52Z"
     },
     "maxtuno/riveros_obras_completas": {
       "full_name": "maxtuno/riveros_obras_completas",
@@ -59532,6 +59532,106 @@
       "sha256": "f00c19c18b958d8a31855fdde7b4123b9dcdc4174f893c68a158b235259dce76",
       "status": "updated",
       "updated_at_utc": "2026-12-28T00:49:38Z"
+    },
+    "shouya/thinking-dumps": {
+      "full_name": "shouya/thinking-dumps",
+      "head_sha": "3bc8861968532b28c4b0fbedea0503b328e2d9ed",
+      "bundle": "bundles/shouya__thinking-dumps.tar.gz",
+      "bundle_bytes": 15046,
+      "lean_files": 10,
+      "sha256": "aacd3f56d005ccee1935a0b1e7a57ccefa18374d905fd945ac852df9a71ff24d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:49:41Z"
+    },
+    "Saleh1967/Mashru": {
+      "full_name": "Saleh1967/Mashru",
+      "head_sha": "e8171d58822053541060f9ebac2ea5e4a2b9632a",
+      "bundle": "bundles/Saleh1967__Mashru.tar.gz",
+      "bundle_bytes": 2292154,
+      "lean_files": 532,
+      "sha256": "bb44fc435de94e81a01e6f9badedbaf47bdb1c1e1ebe8c94fc7a7b6bb0062b51",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:49:41Z"
+    },
+    "supermaxlol/Lean-verified-equilibrium-existence-for-interest-free-ownership-economies": {
+      "full_name": "supermaxlol/Lean-verified-equilibrium-existence-for-interest-free-ownership-economies",
+      "head_sha": "9ab22e772912eff79f82b05f282871f7579d52d0",
+      "bundle": "bundles/supermaxlol__Lean-verified-equilibrium-existence-for-interest-free-ownership-economies.tar.gz",
+      "bundle_bytes": 9449511,
+      "lean_files": 2329,
+      "sha256": "0391df992447aa6401d3af8f6b157d095c0d416e94a62005203b8c2299fec603",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:49:42Z"
+    },
+    "IlPreteRosso/RadiiPolynomial": {
+      "full_name": "IlPreteRosso/RadiiPolynomial",
+      "head_sha": "702ea4aa0c77910e51eab44b56039ec118f21e87",
+      "bundle": "bundles/IlPreteRosso__RadiiPolynomial.tar.gz",
+      "bundle_bytes": 1832367,
+      "lean_files": 1313,
+      "sha256": "43bd3dcd5ca8e3e3f7c5150d05d3faddb2b88563b0b363f9ae3e9bb9d1dd6da6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:49:43Z"
+    },
+    "fderuiter/quasiperfect": {
+      "full_name": "fderuiter/quasiperfect",
+      "head_sha": "bbcff3c09e8150ad860ca306bd339c3eb592ebb0",
+      "bundle": "bundles/fderuiter__quasiperfect.tar.gz",
+      "bundle_bytes": 3582109,
+      "lean_files": 1012,
+      "sha256": "3bec4a0b211bc15d9f2a940d5ab2c53b9a13ee71fa778a2925d81067ea9cb26e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:49:45Z"
+    },
+    "swva-technologies/Knomosis": {
+      "full_name": "swva-technologies/Knomosis",
+      "head_sha": "1ce6bad823cccf7096366b79ffdf3311ae72da5c",
+      "bundle": "bundles/swva-technologies__Knomosis.tar.gz",
+      "bundle_bytes": 1785458,
+      "lean_files": 529,
+      "sha256": "7d4293d71769fa1338b92f2bc2c86b88e1487637b347a9f55ab7a79fd52f56cd",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:49:45Z"
+    },
+    "xaviercallens/SocrateAI-Scientific-DualScaleSimulator": {
+      "full_name": "xaviercallens/SocrateAI-Scientific-DualScaleSimulator",
+      "head_sha": "a0e7d40fb3bf88dcb63bf5c24d551a8f22285daa",
+      "bundle": "bundles/xaviercallens__SocrateAI-Scientific-DualScaleSimulator.tar.gz",
+      "bundle_bytes": 1123727,
+      "lean_files": 292,
+      "sha256": "8d0fdad5a124b0d5b0d39cc1bd433784e5e042df8e6ec3ee5f510c9a9a06ce18",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:49:47Z"
+    },
+    "Jayyhk/erdos-lean": {
+      "full_name": "Jayyhk/erdos-lean",
+      "head_sha": "1629457367b981f47fbb8f18d1fce1bc1f28477e",
+      "bundle": "bundles/Jayyhk__erdos-lean.tar.gz",
+      "bundle_bytes": 39263939,
+      "lean_files": 355,
+      "sha256": "b544e686b54d602954ea21736760eaa479fe839e60360c5ac50836631e552445",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:49:48Z"
+    },
+    "Rongjun-ANU/DeepSleep": {
+      "full_name": "Rongjun-ANU/DeepSleep",
+      "head_sha": "665258a5617d06755e49a3cac751cb6fd2ad4b8c",
+      "bundle": "bundles/Rongjun-ANU__DeepSleep.tar.gz",
+      "bundle_bytes": 49055,
+      "lean_files": 17,
+      "sha256": "47eae0b1ed2899bb7c567c9734d625313ca0f49d7e75b20cf37413b48c12ce34",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:49:50Z"
+    },
+    "tympan-dev/tympan": {
+      "full_name": "tympan-dev/tympan",
+      "head_sha": "c049c073ce8a3b337b85e17309c06e7a7a98fe23",
+      "bundle": "bundles/tympan-dev__tympan.tar.gz",
+      "bundle_bytes": 159513,
+      "lean_files": 28,
+      "sha256": "4cade58f4bd717c310e57f352c7e06632a4ea2d57359ba62133c30c5b7d5cb40",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:49:52Z"
     }
   }
 }
