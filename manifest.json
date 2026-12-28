@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-28T18:34:26Z",
+  "updated_at_utc": "2026-12-28T18:34:33Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -65812,6 +65812,156 @@
       "sha256": "f81515e38a96ca7bbb4914861ffed3ab903ba99f1c79bbcca3e98c0d871ceb8d",
       "status": "updated",
       "updated_at_utc": "2026-12-28T18:34:26Z"
+    },
+    "EQUENOS-2/Push-Limit-2": {
+      "full_name": "EQUENOS-2/Push-Limit-2",
+      "head_sha": "ce5d86d38007964df986f5cbb0b9a22af3c8843c",
+      "bundle": "bundles/EQUENOS-2__Push-Limit-2.tar.gz",
+      "bundle_bytes": 24766,
+      "lean_files": 2,
+      "sha256": "345753cbcf00d7a95a21c7cdf9761c503c66628995d10df2c2b4b1761935ab69",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:26Z"
+    },
+    "Frank-9976/Funny-Semifield-Facts": {
+      "full_name": "Frank-9976/Funny-Semifield-Facts",
+      "head_sha": "6d4eb54f0c67816509a1d9a7a76bb4394aa9018f",
+      "bundle": "bundles/Frank-9976__Funny-Semifield-Facts.tar.gz",
+      "bundle_bytes": 3405,
+      "lean_files": 1,
+      "sha256": "3049ccddf5270d8cc0d558694cb871f86c576c6940b1e2ebb737c79bee8d2884",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:26Z"
+    },
+    "FernandoChu/LeanMinicurso2025": {
+      "full_name": "FernandoChu/LeanMinicurso2025",
+      "head_sha": "6656aaea69f4b11248328df970c197e68f09fa63",
+      "bundle": "bundles/FernandoChu__LeanMinicurso2025.tar.gz",
+      "bundle_bytes": 12014,
+      "lean_files": 10,
+      "sha256": "2760f7f328e44178218dff4cb92e8209afce4e39694cd3d2f39adcf8284ae67a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:26Z"
+    },
+    "JilinWang326/Begriffsschrift-in-lean": {
+      "full_name": "JilinWang326/Begriffsschrift-in-lean",
+      "head_sha": "f6c5926acbfc31366ee133ba56f2e4b57819f3e8",
+      "bundle": "bundles/JilinWang326__Begriffsschrift-in-lean.tar.gz",
+      "bundle_bytes": 4170,
+      "lean_files": 5,
+      "sha256": "058e859045b98212f2d6569588ae2652b02962ee1ac714385c1b626b429ccbce",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:26Z"
+    },
+    "IMFM-SI/bridge-query-language": {
+      "full_name": "IMFM-SI/bridge-query-language",
+      "head_sha": "076d95459b3b3fae239d182190706fcbc922c991",
+      "bundle": "bundles/IMFM-SI__bridge-query-language.tar.gz",
+      "bundle_bytes": 41515,
+      "lean_files": 39,
+      "sha256": "4bbda128093c6e67079a6ac690fef2e8164fcdaf685be5a171754dfe67297480",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:26Z"
+    },
+    "JoshuaPurtell/lean-crafter": {
+      "full_name": "JoshuaPurtell/lean-crafter",
+      "head_sha": "d3315493e2121183fa3a96137e1db785acd38a46",
+      "bundle": "bundles/JoshuaPurtell__lean-crafter.tar.gz",
+      "bundle_bytes": 50764,
+      "lean_files": 30,
+      "sha256": "5d665e4f8b97cbbc1647f564864c7ae4926a230fbe0fcb015aaee0bcd8d1d19c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:27Z"
+    },
+    "Kevew/TheMechanicsOfProofSolutions": {
+      "full_name": "Kevew/TheMechanicsOfProofSolutions",
+      "head_sha": "395094e2c99464c9e4efe113f3d13f7b4665375f",
+      "bundle": "bundles/Kevew__TheMechanicsOfProofSolutions.tar.gz",
+      "bundle_bytes": 27981,
+      "lean_files": 33,
+      "sha256": "9d5be15bdebac4b250c2a17688075e594838da4dddb17880b982e83bdaab6fb0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:27Z"
+    },
+    "Krillof/Lean4_math_training": {
+      "full_name": "Krillof/Lean4_math_training",
+      "head_sha": "1f1f7d499a535f7075ec859454bcfad37ceab10b",
+      "bundle": "bundles/Krillof__Lean4_math_training.tar.gz",
+      "bundle_bytes": 11963,
+      "lean_files": 9,
+      "sha256": "a674c5ecd16d99a1b25ab39c9948434977016c07e70bf6f6310e38be498668fe",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:27Z"
+    },
+    "Lean-zh/binary": {
+      "full_name": "Lean-zh/binary",
+      "head_sha": "016586750d8111d20e51efd3e850b5adbc045842",
+      "bundle": "bundles/Lean-zh__binary.tar.gz",
+      "bundle_bytes": 9777,
+      "lean_files": 8,
+      "sha256": "150dcf5881744afb24886e9c3b439091e5007b5a87c0ec181a8add59bd63b607",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:27Z"
+    },
+    "SHoltzen/tinyppl-lean": {
+      "full_name": "SHoltzen/tinyppl-lean",
+      "head_sha": "07e6a559a6d1c42d5ab8f3e379cd66a8b1e4cb06",
+      "bundle": "bundles/SHoltzen__tinyppl-lean.tar.gz",
+      "bundle_bytes": 1844,
+      "lean_files": 4,
+      "sha256": "acc0ecaeab433fc3baccbed4ec88f76b20b2bc786b98c0ee5f93e41942bf9435",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:27Z"
+    },
+    "Linyxus/met-lean4": {
+      "full_name": "Linyxus/met-lean4",
+      "head_sha": "c4c42f7ec210275bb4e9309f338e4ad79dd49217",
+      "bundle": "bundles/Linyxus__met-lean4.tar.gz",
+      "bundle_bytes": 2257,
+      "lean_files": 7,
+      "sha256": "748b2ab3105f68264872a4fc696c33b383cbc61d070a7eb3d261978c490b3bf5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:27Z"
+    },
+    "Ru645/Russel-complete-in-lean4": {
+      "full_name": "Ru645/Russel-complete-in-lean4",
+      "head_sha": "b9e5fc11e4e32b8a902414afecf37d8c605bd00c",
+      "bundle": "bundles/Ru645__Russel-complete-in-lean4.tar.gz",
+      "bundle_bytes": 10088,
+      "lean_files": 2,
+      "sha256": "4cda94280e1065afb1e7ea06ac96dbb886ce4fb4c40e4ee3865833ef130c3164",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:27Z"
+    },
+    "Seasawher/InterpreterBook": {
+      "full_name": "Seasawher/InterpreterBook",
+      "head_sha": "a9608f7d5cf37e2936b1310fa4c6f587aed7e571",
+      "bundle": "bundles/Seasawher__InterpreterBook.tar.gz",
+      "bundle_bytes": 8963,
+      "lean_files": 8,
+      "sha256": "d936011aaec7bf4a5882fddfae0ef77743cba196b92da36fcb19c8b3ac98bddf",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:28Z"
+    },
+    "SentinelOps-CI/lean-toolchain": {
+      "full_name": "SentinelOps-CI/lean-toolchain",
+      "head_sha": "83616b2439386a967d9a8e2268c0cea858eaf94a",
+      "bundle": "bundles/SentinelOps-CI__lean-toolchain.tar.gz",
+      "bundle_bytes": 33746,
+      "lean_files": 24,
+      "sha256": "25ef64e4a835cec78ee631eda2ad7164bbdb1564e6ead3416ccd31d0faf68888",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:28Z"
+    },
+    "WangFrankie/QuadraticNumberFields": {
+      "full_name": "WangFrankie/QuadraticNumberFields",
+      "head_sha": "a458ae67e9a10e91355afaebfdd55ecbceebc4bc",
+      "bundle": "bundles/WangFrankie__QuadraticNumberFields.tar.gz",
+      "bundle_bytes": 336454,
+      "lean_files": 182,
+      "sha256": "24c6e99a5d58b607cad7466124943e180152737124057ccf2f8a3ed66109742f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:28Z"
     }
   }
 }
