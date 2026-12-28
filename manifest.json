@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-28T06:49:39Z",
+  "updated_at_utc": "2026-12-28T06:49:46Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -5417,13 +5417,13 @@
     },
     "leanprover-cookbook/lean-metaprogramming-recipes": {
       "full_name": "leanprover-cookbook/lean-metaprogramming-recipes",
-      "head_sha": "18c12de7a681c856a96e4a594fec6d39d952f7f3",
+      "head_sha": "b6c52a6047aad03207a8faab3e28414dfb5a97ee",
       "bundle": "bundles/leanprover-cookbook__lean-metaprogramming-recipes.tar.gz",
-      "bundle_bytes": 71799,
+      "bundle_bytes": 72233,
       "lean_files": 74,
-      "sha256": "aa7444f67a31b916d4b11ec7b118ec220a96c3fe04e1fa6f4f473b3264a8fba7",
+      "sha256": "cf55d9edaf8d12eb69285e084f6edba6d619128a3c5c39056ddf9a6d361d9df5",
       "status": "updated",
-      "updated_at_utc": "2026-12-09T18:36:48Z"
+      "updated_at_utc": "2026-12-28T06:49:23Z"
     },
     "digama0/ConZF": {
       "full_name": "digama0/ConZF",
@@ -27425,13 +27425,13 @@
     },
     "mathdiscoveries/arxiv-1612-09045-krishnapur-sarkar-anticoncentration": {
       "full_name": "mathdiscoveries/arxiv-1612-09045-krishnapur-sarkar-anticoncentration",
-      "head_sha": "f5d73fd8a6221d342fdbf8b94bc159d1ed60ec20",
+      "head_sha": "8f0569ce38dc36b122f98b04cab07cb7597966d8",
       "bundle": "bundles/mathdiscoveries__arxiv-1612-09045-krishnapur-sarkar-anticoncentration.tar.gz",
-      "bundle_bytes": 63188,
+      "bundle_bytes": 63192,
       "lean_files": 11,
-      "sha256": "a3e22fec70e57b5fe477e4a9a58a6c086bfe13ccdc998e26192efec2fc171fef",
+      "sha256": "1c26defcb8816e8fc71cf317e9dd76f066117939c52283c530cc3c37d6f501f2",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:34:20Z"
+      "updated_at_utc": "2026-12-28T06:49:23Z"
     },
     "kenatiod/PellPrimeCoverage": {
       "full_name": "kenatiod/PellPrimeCoverage",
@@ -40905,13 +40905,13 @@
     },
     "mathdiscoveries/every-integer-substitution-matrix-has-p-th-power": {
       "full_name": "mathdiscoveries/every-integer-substitution-matrix-has-p-th-power",
-      "head_sha": "c033c0746623e9a011f3224a358192f1187370ae",
+      "head_sha": "7a644fc5354fa2c9e1ee2905249a94921e09f1c1",
       "bundle": "bundles/mathdiscoveries__every-integer-substitution-matrix-has-p-th-power.tar.gz",
-      "bundle_bytes": 112394,
+      "bundle_bytes": 112382,
       "lean_files": 49,
-      "sha256": "849e0526b1bbf25ae0f947afaf0a231bf33be7bc4d51bd6d3225c7431328c065",
+      "sha256": "a3fc3927a551fb5652556863505103dc27cce46213cde84970f2e4a44367a6f8",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:34:20Z"
+      "updated_at_utc": "2026-12-28T06:49:23Z"
     },
     "mathdiscoveries/spsp-psi20": {
       "full_name": "mathdiscoveries/spsp-psi20",
@@ -53915,23 +53915,23 @@
     },
     "fgdorais/batteries-kmp": {
       "full_name": "fgdorais/batteries-kmp",
-      "head_sha": "1906081c0afc10c485ad6635b20b2953cd0aaf84",
+      "head_sha": "e6d317eadb53756dbd134cf07f4c1e5f0373fa9f",
       "bundle": "bundles/fgdorais__batteries-kmp.tar.gz",
-      "bundle_bytes": 22130,
+      "bundle_bytes": 22128,
       "lean_files": 15,
-      "sha256": "0f313e74eee65e9bbb22c1b9f9ef58840e9dca7064713089694156c3b6a7ed50",
+      "sha256": "a98ddcfd2e61d7bee600e64b214c31415e6ae7d99387faa749ac0df0d8df635e",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:34:20Z"
+      "updated_at_utc": "2026-12-28T06:49:23Z"
     },
     "fgdorais/batteries-complex-float": {
       "full_name": "fgdorais/batteries-complex-float",
-      "head_sha": "429b24d30b4a8fb4cdc9a9846b930ece0b73a49d",
+      "head_sha": "93271e8aa709f06de408d1b619f61efa5d91663c",
       "bundle": "bundles/fgdorais__batteries-complex-float.tar.gz",
-      "bundle_bytes": 48433,
+      "bundle_bytes": 48429,
       "lean_files": 32,
-      "sha256": "03def7450069d9cc1bbfa093e2eb6c57371959b66f28f780cac69c612e18cd51",
+      "sha256": "dc16788315bf4022293d6fcd4173e7adaf9cc6aeb732f16f2ce9c1bc26d4bc0d",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:34:20Z"
+      "updated_at_utc": "2026-12-28T06:49:23Z"
     },
     "Takeo140/F-Theory_Cosmological_Physics": {
       "full_name": "Takeo140/F-Theory_Cosmological_Physics",
@@ -57681,7 +57681,7 @@
       "lean_files": 1,
       "sha256": "433663ed90f700663d401c41f904eefdcd7a17ca08a776315416a4f5e49275c1",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T00:48:32Z"
+      "updated_at_utc": "2026-12-28T06:49:23Z"
     },
     "Drodt/Rust-LAGC": {
       "full_name": "Drodt/Rust-LAGC",
@@ -60742,6 +60742,96 @@
       "sha256": "c9c06d9c22dc1d0c916e418d547e64282f1d652135cae169f17b896fb5b282dd",
       "status": "updated",
       "updated_at_utc": "2026-12-28T06:49:22Z"
+    },
+    "rwilliamspbg-ops/CausalMohawkBridge": {
+      "full_name": "rwilliamspbg-ops/CausalMohawkBridge",
+      "head_sha": "388ad6d46dcc8cf5131c879d45ed1cf5ea1e1891",
+      "bundle": "bundles/rwilliamspbg-ops__CausalMohawkBridge.tar.gz",
+      "bundle_bytes": 45081,
+      "lean_files": 21,
+      "sha256": "d66228cc4db5df09a296b35fedee5269d46726967bff2c628ee77809ae84670d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:22Z"
+    },
+    "sauceeeeage/linearTransformer_turingCompleteness": {
+      "full_name": "sauceeeeage/linearTransformer_turingCompleteness",
+      "head_sha": "59270549521095d01fa71e21f858f9300bc19fa6",
+      "bundle": "bundles/sauceeeeage__linearTransformer_turingCompleteness.tar.gz",
+      "bundle_bytes": 77923,
+      "lean_files": 30,
+      "sha256": "7b5f0062bf591d693c0f6679b95f113cefc5c6562ecba933fb7673169d718329",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:22Z"
+    },
+    "seewoo5/lean-poly-abc": {
+      "full_name": "seewoo5/lean-poly-abc",
+      "head_sha": "a0e58b7734acd4e6251a021e66af431ea59582ad",
+      "bundle": "bundles/seewoo5__lean-poly-abc.tar.gz",
+      "bundle_bytes": 19946,
+      "lean_files": 11,
+      "sha256": "aff64e390378e57cad4d762cb62da6a3fdfe24dde043d1f8400656a0136ff201",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:22Z"
+    },
+    "BrownCS1951x/fpv2023": {
+      "full_name": "BrownCS1951x/fpv2023",
+      "head_sha": "9aaf6b5c454aa9a70fc4e6807adf3123b001ea66",
+      "bundle": "bundles/BrownCS1951x__fpv2023.tar.gz",
+      "bundle_bytes": 117090,
+      "lean_files": 48,
+      "sha256": "c6eb6d09542faafc16d07bbc653ab1df6434ff9382ade4d3c7b85201c87d3eb8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:23Z"
+    },
+    "Lampese/s-word-problem": {
+      "full_name": "Lampese/s-word-problem",
+      "head_sha": "4aa10cc30c7fca2a797fa5616b51addad2a63b6a",
+      "bundle": "bundles/Lampese__s-word-problem.tar.gz",
+      "bundle_bytes": 156398,
+      "lean_files": 123,
+      "sha256": "eb673b06596040ffdaf9e7ada951c96523fd044703e7f7d4be72013701d5267a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:23Z"
+    },
+    "Kairose-master/CatPrism": {
+      "full_name": "Kairose-master/CatPrism",
+      "head_sha": "497269f20185172f4f84c7ed6b6f1efd97cb0811",
+      "bundle": "bundles/Kairose-master__CatPrism.tar.gz",
+      "bundle_bytes": 6529,
+      "lean_files": 11,
+      "sha256": "6e5c98ef6ee9228ca5a210d1a297660305b5b4428b3df9b7ad6c3d98c7e07dff",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:23Z"
+    },
+    "mgsium/102_comb_lean": {
+      "full_name": "mgsium/102_comb_lean",
+      "head_sha": "047a4fbd1b7bfbbbf3ebd5d6b3b99ac3ce6043f1",
+      "bundle": "bundles/mgsium__102_comb_lean.tar.gz",
+      "bundle_bytes": 17446,
+      "lean_files": 11,
+      "sha256": "708dd58227b3f690e49e93fa3b69630aea7979d8810314ee0fe8dc4bd15d8500",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:23Z"
+    },
+    "NPU-HanhanWang/sharp_psd_landscape": {
+      "full_name": "NPU-HanhanWang/sharp_psd_landscape",
+      "head_sha": "e3a8a758367d99fe9dce58bd7db48f36327f3345",
+      "bundle": "bundles/NPU-HanhanWang__sharp_psd_landscape.tar.gz",
+      "bundle_bytes": 119954,
+      "lean_files": 49,
+      "sha256": "f5ec8ec0606193fc826be79f132b1cc1173b4e94a6eb4bd2f32a41486b9cba71",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:23Z"
+    },
+    "aleksejmohov647-hub/EvenClifford": {
+      "full_name": "aleksejmohov647-hub/EvenClifford",
+      "head_sha": "4098511644c3e2b6d5131815437d329f8572b1bd",
+      "bundle": "bundles/aleksejmohov647-hub__EvenClifford.tar.gz",
+      "bundle_bytes": 36589,
+      "lean_files": 6,
+      "sha256": "ebf625504c9f620b03e01ccb1f3ee9ca3d4e2d1e4ccbd2526ce5342ae1290854",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:23Z"
     }
   }
 }
