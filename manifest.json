@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-28T06:50:10Z",
+  "updated_at_utc": "2026-12-28T06:50:14Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -3337,13 +3337,13 @@
     },
     "fraware/leanverifier": {
       "full_name": "fraware/leanverifier",
-      "head_sha": "b04208beae426c83e5cbe62df282a0b716814641",
+      "head_sha": "5edec3ca463579cdcdba496c695147381ed5ace3",
       "bundle": "bundles/fraware__leanverifier.tar.gz",
-      "bundle_bytes": 41582,
-      "lean_files": 39,
-      "sha256": "0d142c78120633dda3e6f381b8af791e35400d60bcd432a7975cbb23409d5bf4",
+      "bundle_bytes": 51614,
+      "lean_files": 45,
+      "sha256": "3dc4946f561456418297f12a56c5fa218385764a066ca7e2674cce0b58739b49",
       "status": "updated",
-      "updated_at_utc": "2026-12-08T06:42:02Z"
+      "updated_at_utc": "2026-12-28T06:49:30Z"
     },
     "kongtou20070406/proofline": {
       "full_name": "kongtou20070406/proofline",
@@ -4447,13 +4447,13 @@
     },
     "nakanoasaservice/uuid58": {
       "full_name": "nakanoasaservice/uuid58",
-      "head_sha": "d9cc0df8001cc4d67285120364a672eb776bc9c3",
+      "head_sha": "6a3fedaa1d3823385540cc490e8c85a1b10f1039",
       "bundle": "bundles/nakanoasaservice__uuid58.tar.gz",
-      "bundle_bytes": 69073,
+      "bundle_bytes": 69079,
       "lean_files": 25,
-      "sha256": "11a135ffec1275c1ed9d4a5ed7ee3123795d05ac3b6e58b331560e2c3ead1252",
+      "sha256": "451d3a4c274e5ef97b30ee977380a8a1e69834db2f3d0b7c5639bd8d1b5bef8b",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:38Z"
+      "updated_at_utc": "2026-12-28T06:49:30Z"
     },
     "scidonia/leanin": {
       "full_name": "scidonia/leanin",
@@ -18645,13 +18645,13 @@
     },
     "msakai/cpl": {
       "full_name": "msakai/cpl",
-      "head_sha": "684558ad7a6325569d2100a0e06486feb8afa03f",
+      "head_sha": "3f2a1fabf1beb39cee19870fc89d7f7a26cb3325",
       "bundle": "bundles/msakai__cpl.tar.gz",
-      "bundle_bytes": 231459,
+      "bundle_bytes": 231462,
       "lean_files": 93,
-      "sha256": "d9650296bd7081805a52be050d52f47a75af33a53ec3de61a1d328789146bc7a",
+      "sha256": "56ccd6fcdab6b324cc0461967b608d5ad9dfd81ee52ee288e03844c1259b7b4f",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:34:37Z"
+      "updated_at_utc": "2026-12-28T06:49:30Z"
     },
     "PianothShaveck/MetabelianBurnsideOrders": {
       "full_name": "PianothShaveck/MetabelianBurnsideOrders",
@@ -24005,13 +24005,13 @@
     },
     "1-13rm0d/sublemma": {
       "full_name": "1-13rm0d/sublemma",
-      "head_sha": "8ba2e041a637aad579345f1df378b7e881c663f3",
+      "head_sha": "f504b9c587ded9a2e75463f3fa9b098f651d7df4",
       "bundle": "bundles/1-13rm0d__sublemma.tar.gz",
-      "bundle_bytes": 839374,
-      "lean_files": 51,
-      "sha256": "f947deb248d32648a90306da4e1c34f0f23bb93a67b62a49335bc323d90edd6f",
+      "bundle_bytes": 852526,
+      "lean_files": 54,
+      "sha256": "809b7a6bbb1e3ba7dffa6e27a931b9986cf3a7741a4ab9ad889d426ef8513968",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:34:35Z"
+      "updated_at_utc": "2026-12-28T06:49:30Z"
     },
     "VanGogh7777/c201-lean": {
       "full_name": "VanGogh7777/c201-lean",
@@ -54405,13 +54405,13 @@
     },
     "glebourh-bzh/Morita-Equivalence": {
       "full_name": "glebourh-bzh/Morita-Equivalence",
-      "head_sha": "afbb9b62203d5b395dbedb064364eb9044c773e2",
+      "head_sha": "62c2cea51af5738de1ad7d856cfa0a64a44a40da",
       "bundle": "bundles/glebourh-bzh__Morita-Equivalence.tar.gz",
-      "bundle_bytes": 70580,
-      "lean_files": 24,
-      "sha256": "4f7cd80cc166cd7a46dd2ab15c1dc8de95f4e24b535405b6fdd95c09816823cd",
+      "bundle_bytes": 71321,
+      "lean_files": 26,
+      "sha256": "b07f4f78162ffd96444197138b0b6eab4fbaa0e92645652013f138ea47f476df",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:34:31Z"
+      "updated_at_utc": "2026-12-28T06:49:29Z"
     },
     "shivam88-lean/MPCClean": {
       "full_name": "shivam88-lean/MPCClean",
@@ -54655,13 +54655,13 @@
     },
     "ishanpakuwal/open-math-proofs": {
       "full_name": "ishanpakuwal/open-math-proofs",
-      "head_sha": "84762101930974367f08d13ebea413d31ab653d1",
+      "head_sha": "3d285c19974809138c6299d7aaa466d501a63dda",
       "bundle": "bundles/ishanpakuwal__open-math-proofs.tar.gz",
-      "bundle_bytes": 1334503,
-      "lean_files": 77,
-      "sha256": "a854b05a0cde4b52aa678fe573c6c9be9ae684ad77aef504ac0782e30416c1ae",
+      "bundle_bytes": 1788804,
+      "lean_files": 172,
+      "sha256": "36bc42403194d5b3dbca6077ac528ccb23efd0d32d65910768dd7e0878242def",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:34:39Z"
+      "updated_at_utc": "2026-12-28T06:49:30Z"
     },
     "cw-ggg/BTBMS-KP-Upper-Bound": {
       "full_name": "cw-ggg/BTBMS-KP-Upper-Bound",
@@ -58261,7 +58261,7 @@
       "lean_files": 69,
       "sha256": "0ff1e7c375c3b45b0e41220fccf99535e4e96f4bbada3a72fea69b4c90d8e5f5",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T00:48:41Z"
+      "updated_at_utc": "2026-12-28T06:49:29Z"
     },
     "septract/lean-c-semantics": {
       "full_name": "septract/lean-c-semantics",
@@ -61482,6 +61482,86 @@
       "sha256": "762642d64bc821080e453c0f1ea0ef1591b127c1fc4e57443a89a1e87abdebe6",
       "status": "updated",
       "updated_at_utc": "2026-12-28T06:49:29Z"
+    },
+    "QuanyuTang-alt/dirichlet-polya-high-dimensions": {
+      "full_name": "QuanyuTang-alt/dirichlet-polya-high-dimensions",
+      "head_sha": "2857b039df94825cf760d3dccd3d2057c88242b9",
+      "bundle": "bundles/QuanyuTang-alt__dirichlet-polya-high-dimensions.tar.gz",
+      "bundle_bytes": 1710272,
+      "lean_files": 319,
+      "sha256": "0fbf8a61470add1b9e76db2ed4865726fd478e1190dc983076d80e6ca1333590",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:29Z"
+    },
+    "PolloXDDD/P-NP-PSPACE-LEAN4": {
+      "full_name": "PolloXDDD/P-NP-PSPACE-LEAN4",
+      "head_sha": "b8121d5bf8f6646d8ff461a63b51fe8cf049a6b1",
+      "bundle": "bundles/PolloXDDD__P-NP-PSPACE-LEAN4.tar.gz",
+      "bundle_bytes": 329279,
+      "lean_files": 217,
+      "sha256": "bae811ef5e039304cdf826b5927f3a086ee1c32317ff789603793b35230e4114",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:29Z"
+    },
+    "benmandrew/mise": {
+      "full_name": "benmandrew/mise",
+      "head_sha": "fa2322877d3303def435ee16cd4768fe3b6af0f4",
+      "bundle": "bundles/benmandrew__mise.tar.gz",
+      "bundle_bytes": 172006,
+      "lean_files": 48,
+      "sha256": "2be2d99e7aac836613e0ecc59ad4dcbc5bcd1eaef8026b86bcda8a6ede3cfaee",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:30Z"
+    },
+    "conao3/lean-leanclove": {
+      "full_name": "conao3/lean-leanclove",
+      "head_sha": "39857cc28fd569ad06f2a89f07445dd88d79532b",
+      "bundle": "bundles/conao3__lean-leanclove.tar.gz",
+      "bundle_bytes": 33218,
+      "lean_files": 21,
+      "sha256": "c0aa95fecfb88bcb81aae0f42a3030f2338099bccd301943c1114ca79e42c965",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:30Z"
+    },
+    "Alex-Sanchez-666/weighted-cercignani-lean": {
+      "full_name": "Alex-Sanchez-666/weighted-cercignani-lean",
+      "head_sha": "ea045ce083dcd6d7f6176eb7d3927b87e3ea062f",
+      "bundle": "bundles/Alex-Sanchez-666__weighted-cercignani-lean.tar.gz",
+      "bundle_bytes": 971664,
+      "lean_files": 1370,
+      "sha256": "1580b4ec0c8ea1d76def2c22542d6fec82739952cecdc7d99d500c54cc11ae55",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:30Z"
+    },
+    "gianlucamazza/universe": {
+      "full_name": "gianlucamazza/universe",
+      "head_sha": "d6848841dd577c8c81bddba8a0e93bb85055e024",
+      "bundle": "bundles/gianlucamazza__universe.tar.gz",
+      "bundle_bytes": 610400,
+      "lean_files": 112,
+      "sha256": "91bc6b231d421e04f0ff219393064a993b2e5ef108d1b804f6f964809d23b044",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:30Z"
+    },
+    "conao3/rust-cljember": {
+      "full_name": "conao3/rust-cljember",
+      "head_sha": "e3568d11dd231b5c8cb5af64862111c49ff147e1",
+      "bundle": "bundles/conao3__rust-cljember.tar.gz",
+      "bundle_bytes": 11848,
+      "lean_files": 2,
+      "sha256": "872b90bb6639d60119aff9ef1d1eea30e08d72b551af708681c249a5988a188e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:31Z"
+    },
+    "conao3/rust-leanwake": {
+      "full_name": "conao3/rust-leanwake",
+      "head_sha": "92f0030b373cef0720c9a4a707046367c9b3deab",
+      "bundle": "bundles/conao3__rust-leanwake.tar.gz",
+      "bundle_bytes": 16196,
+      "lean_files": 28,
+      "sha256": "6d8dbf81fdba846c5488d33e684c98699be7d4999c07d9c3ff1dca2252f3cd80",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:31Z"
     }
   }
 }
