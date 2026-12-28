@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-28T06:49:46Z",
+  "updated_at_utc": "2026-12-28T06:49:51Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -60832,6 +60832,156 @@
       "sha256": "ebf625504c9f620b03e01ccb1f3ee9ca3d4e2d1e4ccbd2526ce5342ae1290854",
       "status": "updated",
       "updated_at_utc": "2026-12-28T06:49:23Z"
+    },
+    "xaviercallens/xaviercallens-SocrateAI-Scientific-LeanMaster-StringTheoryFormalization": {
+      "full_name": "xaviercallens/xaviercallens-SocrateAI-Scientific-LeanMaster-StringTheoryFormalization",
+      "head_sha": "15f48990861d7d7efe7bdda088d37c05de5e5734",
+      "bundle": "bundles/xaviercallens__xaviercallens-SocrateAI-Scientific-LeanMaster-StringTheoryFormalization.tar.gz",
+      "bundle_bytes": 73225,
+      "lean_files": 39,
+      "sha256": "eb2b52c7c55267051cd887f690c4c10ac13c7ec310bbb9b89f077f7b0f0cd90c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:23Z"
+    },
+    "SolanaPerc/perc": {
+      "full_name": "SolanaPerc/perc",
+      "head_sha": "0e24d975f6455a492fad95203e22e0e6c06e7d9d",
+      "bundle": "bundles/SolanaPerc__perc.tar.gz",
+      "bundle_bytes": 55949,
+      "lean_files": 12,
+      "sha256": "8fcb5790efc93d25d6a009427b92c6a8eb1ceb12e2eae8e0e98978af9534e7ce",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:23Z"
+    },
+    "tannerduve/computability": {
+      "full_name": "tannerduve/computability",
+      "head_sha": "e07f3a17c5285e777af6b5b08fb4059fdfb28379",
+      "bundle": "bundles/tannerduve__computability.tar.gz",
+      "bundle_bytes": 33693,
+      "lean_files": 18,
+      "sha256": "3c0142fc694815634cc3235e8bfe7a4fde06e7592f4e913e4cf9148ed8587844",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:23Z"
+    },
+    "jonwashburn/recognition-physics": {
+      "full_name": "jonwashburn/recognition-physics",
+      "head_sha": "f4aa5cd9d41184121224f6bf4f9fd24ff0224ea1",
+      "bundle": "bundles/jonwashburn__recognition-physics.tar.gz",
+      "bundle_bytes": 228638,
+      "lean_files": 50,
+      "sha256": "a097bedce2c49218bef8afe9844c5ebb185a0addbeb86f3e56c981be7082688f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:24Z"
+    },
+    "Ethan-prog-netizen/erdos-677-tier1-v2-unconditional": {
+      "full_name": "Ethan-prog-netizen/erdos-677-tier1-v2-unconditional",
+      "head_sha": "fe31cdcb0f6d4c2a91e8def37cd801c61a9059dd",
+      "bundle": "bundles/Ethan-prog-netizen__erdos-677-tier1-v2-unconditional.tar.gz",
+      "bundle_bytes": 256630,
+      "lean_files": 38,
+      "sha256": "9108fac1ad839efd7552761b0f6b9a78f74f1f3b2db255845b7add57da8800ee",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:24Z"
+    },
+    "alexdv124/binary-prime-windows": {
+      "full_name": "alexdv124/binary-prime-windows",
+      "head_sha": "745ba88c4dbc94ed5feee3944b501ff16584b79a",
+      "bundle": "bundles/alexdv124__binary-prime-windows.tar.gz",
+      "bundle_bytes": 223377,
+      "lean_files": 2,
+      "sha256": "6807c645f3449842fe3562f774aa45b0a5d6b65198060317b8934bcbbc927390",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:24Z"
+    },
+    "jaeohwoo/turan-poisson-insertion": {
+      "full_name": "jaeohwoo/turan-poisson-insertion",
+      "head_sha": "cf7a5a61bd7b72c56ea6887833ea8d5dfed6482b",
+      "bundle": "bundles/jaeohwoo__turan-poisson-insertion.tar.gz",
+      "bundle_bytes": 228167,
+      "lean_files": 67,
+      "sha256": "118d93c4e356e6b3febf779852088a2c7e96743d97c2135bdb746bea6523439a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:24Z"
+    },
+    "adamtopaz/CopenhagenMasterclass2023": {
+      "full_name": "adamtopaz/CopenhagenMasterclass2023",
+      "head_sha": "a293ca1554f7e80d891fd4d86fb092c54d8a0a01",
+      "bundle": "bundles/adamtopaz__CopenhagenMasterclass2023.tar.gz",
+      "bundle_bytes": 50903,
+      "lean_files": 46,
+      "sha256": "ded3fabe1e92a46ffaa29aabb5f1acce5078e5b68ba5f420e02df4adbb71de13",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:24Z"
+    },
+    "AndrewVSutherland/schoenfeld-rh-lean": {
+      "full_name": "AndrewVSutherland/schoenfeld-rh-lean",
+      "head_sha": "7c447f133be3fe12fde0f6129565858d851da0a2",
+      "bundle": "bundles/AndrewVSutherland__schoenfeld-rh-lean.tar.gz",
+      "bundle_bytes": 208340,
+      "lean_files": 90,
+      "sha256": "5784c623f2253492ab6c64a14c5999dff5b80c39e157ce303a2e7ff30893c754",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:24Z"
+    },
+    "docxology/millennium_audit": {
+      "full_name": "docxology/millennium_audit",
+      "head_sha": "773870ba17c4ab8c7ce2d9cb1d2fffe707ebbc05",
+      "bundle": "bundles/docxology__millennium_audit.tar.gz",
+      "bundle_bytes": 11801,
+      "lean_files": 3,
+      "sha256": "667f551b101b063a14ae2e0f263272edb00c5a549a1c82cba496af22aabf8da4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:24Z"
+    },
+    "michelsol/more-math": {
+      "full_name": "michelsol/more-math",
+      "head_sha": "0786fa7475e01de69f6b436aa8a4844742222fdb",
+      "bundle": "bundles/michelsol__more-math.tar.gz",
+      "bundle_bytes": 218190,
+      "lean_files": 123,
+      "sha256": "caacb7b3424c5a0d4c72497f66d5defe564d15e7eaff7feb62ff633197222749",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:24Z"
+    },
+    "sfmqrb/lean-verifications-weighted-k-server": {
+      "full_name": "sfmqrb/lean-verifications-weighted-k-server",
+      "head_sha": "b09304e28c4146c0449a38aefcc46eb00a5c5cb2",
+      "bundle": "bundles/sfmqrb__lean-verifications-weighted-k-server.tar.gz",
+      "bundle_bytes": 244617,
+      "lean_files": 111,
+      "sha256": "61a6fbb3a9d8d77b0c2893917a3a9130c07dc0835df799abd43190c2deffabb2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:24Z"
+    },
+    "mizopl/pqc-formal-circuits": {
+      "full_name": "mizopl/pqc-formal-circuits",
+      "head_sha": "3b18e7e772bb4e90b0dedaa7cb7e105137543063",
+      "bundle": "bundles/mizopl__pqc-formal-circuits.tar.gz",
+      "bundle_bytes": 52550,
+      "lean_files": 9,
+      "sha256": "4fdf73774fff47cb5b28c6344b1748fc9fff402160421ed4b9da591a6fcdc9fd",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:24Z"
+    },
+    "NguyenJT/proof-engine": {
+      "full_name": "NguyenJT/proof-engine",
+      "head_sha": "71129ac53f8343632b13571e471d353d30f8e5a1",
+      "bundle": "bundles/NguyenJT__proof-engine.tar.gz",
+      "bundle_bytes": 2199,
+      "lean_files": 2,
+      "sha256": "bd93dd6fa83b045a05ddee65ed5597b7f783e6ad097438d726855a7c671e2e24",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:24Z"
+    },
+    "yangleicq/adaptcert": {
+      "full_name": "yangleicq/adaptcert",
+      "head_sha": "6e565339885774537d6d4f618590d119cac3693b",
+      "bundle": "bundles/yangleicq__adaptcert.tar.gz",
+      "bundle_bytes": 107249,
+      "lean_files": 18,
+      "sha256": "9407da9f8bb46461970b74ba0a92e543817c739bddfd6a6c6e7ae808e4fb3f8e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:24Z"
     }
   }
 }
