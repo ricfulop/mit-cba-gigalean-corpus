@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-28T00:49:08Z",
+  "updated_at_utc": "2026-12-28T00:49:13Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -1487,13 +1487,13 @@
     },
     "pandaman64/lean-regex": {
       "full_name": "pandaman64/lean-regex",
-      "head_sha": "94d147ce899f598322aa339d1bf4099487801901",
+      "head_sha": "7527bc804ca12c9d8ec466518ba76c7ab41afd36",
       "bundle": "bundles/pandaman64__lean-regex.tar.gz",
-      "bundle_bytes": 172289,
+      "bundle_bytes": 174871,
       "lean_files": 138,
-      "sha256": "8811d7fce835c583f5c36d280d9b8b2ffb1355824972baa4a3137fa999a57e97",
+      "sha256": "3a9d5db5946f74e067dea22bd8c704bce61f01b22eb4b6855d7454dbda8d54bd",
       "status": "updated",
-      "updated_at_utc": "2026-12-16T18:34:51Z"
+      "updated_at_utc": "2026-12-28T00:48:43Z"
     },
     "Verilean/ember": {
       "full_name": "Verilean/ember",
@@ -13605,13 +13605,13 @@
     },
     "mathdiscoveries/the-ouroboros-conjecture": {
       "full_name": "mathdiscoveries/the-ouroboros-conjecture",
-      "head_sha": "739704b88bc49788564349f33eab38877b97d1ca",
+      "head_sha": "2606f41be0820cfb7dc319609d19a4582dcb10b9",
       "bundle": "bundles/mathdiscoveries__the-ouroboros-conjecture.tar.gz",
-      "bundle_bytes": 1618033,
+      "bundle_bytes": 1618056,
       "lean_files": 130,
-      "sha256": "651062357a864387c30a94c53a438c51302e60ad45d2aad55d2dbb8d8e25c9ec",
+      "sha256": "a9db919c4fb50eb1be28ba387273425b87a7bae69aa665b810eb64e17fa0892c",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:35:23Z"
+      "updated_at_utc": "2026-12-28T00:48:44Z"
     },
     "VictorLiwentao/fc-palomar-proofs": {
       "full_name": "VictorLiwentao/fc-palomar-proofs",
@@ -23095,13 +23095,13 @@
     },
     "hoonseokyoon/prime-coverings": {
       "full_name": "hoonseokyoon/prime-coverings",
-      "head_sha": "64ffca6ec48c1d1fcd868c5b9e7824c9844cb5e7",
+      "head_sha": "37804c020e1165ba5f297c1c0247eb94bf016ec8",
       "bundle": "bundles/hoonseokyoon__prime-coverings.tar.gz",
-      "bundle_bytes": 2179737,
+      "bundle_bytes": 2179751,
       "lean_files": 903,
-      "sha256": "fb7212efcae0e65f4abe82ef5132677a70f6ff8891d9f8b6ef00bf15b5af4dc1",
+      "sha256": "a648edf2d7445a299416528f8a2c3abf006083730afdf66c8648d723ad82aee7",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T18:34:40Z"
+      "updated_at_utc": "2026-12-28T00:48:44Z"
     },
     "MColbrook/ricci-collapse-distortion-lean": {
       "full_name": "MColbrook/ricci-collapse-distortion-lean",
@@ -26635,13 +26635,13 @@
     },
     "rolottr/erdos-471-ulam-seed": {
       "full_name": "rolottr/erdos-471-ulam-seed",
-      "head_sha": "df8d7fbd436661bace22f4b4773d34f93d219f80",
+      "head_sha": "d9418a7742f178ca67be5c4dbf98d9f96a41df26",
       "bundle": "bundles/rolottr__erdos-471-ulam-seed.tar.gz",
-      "bundle_bytes": 40470,
+      "bundle_bytes": 42430,
       "lean_files": 13,
-      "sha256": "23090533ce26f450f08c88847f75148956209f66a933fb5c7bf713fddb0260d0",
+      "sha256": "33cfec6e3284c39e36d9ad3dceb18c491c6342a01f95d98c8ab23d247df835ad",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:11Z"
+      "updated_at_utc": "2026-12-28T00:48:46Z"
     },
     "dtarkent2-sys/adaptive-dyadic-gamma-flips": {
       "full_name": "dtarkent2-sys/adaptive-dyadic-gamma-flips",
@@ -31345,13 +31345,13 @@
     },
     "arademaker/vizagrams": {
       "full_name": "arademaker/vizagrams",
-      "head_sha": "40be865b6e8c4c2744a0cb77f8e22eab68dad118",
+      "head_sha": "de7889148851fd4e9acaf7ba9c2730e8c82d2f73",
       "bundle": "bundles/arademaker__vizagrams.tar.gz",
-      "bundle_bytes": 259370,
+      "bundle_bytes": 262762,
       "lean_files": 119,
-      "sha256": "4682d11f90c6cc41a31aa96d1fc2b75899146d8858f7e2228a1b9068fc3799d9",
+      "sha256": "ed7be089fd5f29afbb001a4a0b59321546b2d9d1202480f9454496c32c6999a7",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T06:41:50Z"
+      "updated_at_utc": "2026-12-28T00:48:43Z"
     },
     "cavargar/SHSLib": {
       "full_name": "cavargar/SHSLib",
@@ -58362,6 +58362,106 @@
       "sha256": "90a26111b4522c956b0acde504af8071fb31ae0da9170ea5b5ccfff2d0ad8b8c",
       "status": "updated",
       "updated_at_utc": "2026-12-28T00:48:43Z"
+    },
+    "hyperpolymath/jtv-lang": {
+      "full_name": "hyperpolymath/jtv-lang",
+      "head_sha": "8c4f9fd7d956a4bdf82b88a2c7374f18d581693a",
+      "bundle": "bundles/hyperpolymath__jtv-lang.tar.gz",
+      "bundle_bytes": 48819,
+      "lean_files": 12,
+      "sha256": "2024adc1f9cfdbb3aeebeed12f11ac8b817f7b2c8df2dd629358a781397f39c2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:43Z"
+    },
+    "opencompl/lean-mlir-old": {
+      "full_name": "opencompl/lean-mlir-old",
+      "head_sha": "fc863c4b0972ec251950eb4dc4cb2768d8f347a4",
+      "bundle": "bundles/opencompl__lean-mlir-old.tar.gz",
+      "bundle_bytes": 196864,
+      "lean_files": 111,
+      "sha256": "1dd02276707815bc923f0ec749fb76c46e451516fe8d8ed032ce54724154d23b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:43Z"
+    },
+    "nionsisre/akwaba-id": {
+      "full_name": "nionsisre/akwaba-id",
+      "head_sha": "9ca05d517a49414a5bd6760c0345bf3fdd1fe572",
+      "bundle": "bundles/nionsisre__akwaba-id.tar.gz",
+      "bundle_bytes": 31663,
+      "lean_files": 7,
+      "sha256": "9db678ef8ba06b420f71d188f472c62f30b9f87fadacb7205f1e2b419b7f322f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:43Z"
+    },
+    "Kha/electrolysis": {
+      "full_name": "Kha/electrolysis",
+      "head_sha": "bd4655d91ca65856fb8373637ce3e7b17ee3a190",
+      "bundle": "bundles/Kha__electrolysis.tar.gz",
+      "bundle_bytes": 46596,
+      "lean_files": 87,
+      "sha256": "b19121cdb39fc1ae0b73653ad456253fadba1f8b3047883b9d93a94e7a499e6a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:44Z"
+    },
+    "cnfjlhj/formalevolve": {
+      "full_name": "cnfjlhj/formalevolve",
+      "head_sha": "7c3f87b3d54e8ef7e96ef67d7e953df8bbcca2bb",
+      "bundle": "bundles/cnfjlhj__formalevolve.tar.gz",
+      "bundle_bytes": 6914,
+      "lean_files": 1,
+      "sha256": "edfb6051eab8da3c2b793c7fe42cdab2e63bb4da83ad9eb7642105832963bf07",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:44Z"
+    },
+    "ethereum/eth-xmss-vrf": {
+      "full_name": "ethereum/eth-xmss-vrf",
+      "head_sha": "26b64d1d7ca52ff4bb47c5c3f730883c9b9f37b2",
+      "bundle": "bundles/ethereum__eth-xmss-vrf.tar.gz",
+      "bundle_bytes": 674596,
+      "lean_files": 255,
+      "sha256": "8f6a9b0c4453224b1c73c8ccad4868db106dcd7f21f0da02099c498d9e0dda0f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:44Z"
+    },
+    "dmarzzz/zk-payments-confetti": {
+      "full_name": "dmarzzz/zk-payments-confetti",
+      "head_sha": "d583bb2d17567a7d162a1f81aba1bbb3ad3d5277",
+      "bundle": "bundles/dmarzzz__zk-payments-confetti.tar.gz",
+      "bundle_bytes": 292915,
+      "lean_files": 85,
+      "sha256": "dbcf01cca23206499993fc98627d3753677fe809ff4440b1dae4c7a1f3e68ebb",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:45Z"
+    },
+    "NousResearch/hermes-agent-self-evolution": {
+      "full_name": "NousResearch/hermes-agent-self-evolution",
+      "head_sha": "f2f35d5e4248820b092d25c17641792577e57f65",
+      "bundle": "bundles/NousResearch__hermes-agent-self-evolution.tar.gz",
+      "bundle_bytes": 5341,
+      "lean_files": 1,
+      "sha256": "f676fea7ceb75778eecb1abf4088b55cc7579dde60bf21de24410c2638dec1f7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:45Z"
+    },
+    "Manzatto/exponencial_mixing_implies_wip_for_SRB_measures": {
+      "full_name": "Manzatto/exponencial_mixing_implies_wip_for_SRB_measures",
+      "head_sha": "5db5bc98b8cf011446db9f6929046403284ed09b",
+      "bundle": "bundles/Manzatto__exponencial_mixing_implies_wip_for_SRB_measures.tar.gz",
+      "bundle_bytes": 2033995,
+      "lean_files": 687,
+      "sha256": "d15d62ffb168b0ce5444c01134c3dd9c434ca4c6ada64b41fdb53f561a019070",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:45Z"
+    },
+    "qubyyang/AI4Math": {
+      "full_name": "qubyyang/AI4Math",
+      "head_sha": "efcc247cc4d4b5b3aea3fa1217ff95d30ea34633",
+      "bundle": "bundles/qubyyang__AI4Math.tar.gz",
+      "bundle_bytes": 1850494,
+      "lean_files": 767,
+      "sha256": "0d18e12d80f295527b81f1b12fc49d68ef377619b1ad5e37fb3b230738f70625",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:45Z"
     }
   }
 }
