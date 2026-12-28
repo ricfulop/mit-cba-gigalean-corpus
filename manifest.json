@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-28T12:39:39Z",
+  "updated_at_utc": "2026-12-28T12:39:44Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -1487,13 +1487,13 @@
     },
     "pandaman64/lean-regex": {
       "full_name": "pandaman64/lean-regex",
-      "head_sha": "7527bc804ca12c9d8ec466518ba76c7ab41afd36",
+      "head_sha": "edec009dd92a38f9f305a671b4b76139f8648294",
       "bundle": "bundles/pandaman64__lean-regex.tar.gz",
-      "bundle_bytes": 174871,
-      "lean_files": 138,
-      "sha256": "3a9d5db5946f74e067dea22bd8c704bce61f01b22eb4b6855d7454dbda8d54bd",
+      "bundle_bytes": 209435,
+      "lean_files": 158,
+      "sha256": "3b4e17356b232b025e3fed8def1af2e4abd14c14f9462b0892e07e06887f9eec",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T00:48:43Z"
+      "updated_at_utc": "2026-12-28T12:38:48Z"
     },
     "Verilean/ember": {
       "full_name": "Verilean/ember",
@@ -33625,13 +33625,13 @@
     },
     "mk1over137-source/atemporal-math-proofs": {
       "full_name": "mk1over137-source/atemporal-math-proofs",
-      "head_sha": "7565fa57847f4212a595063c250620d2503b1585",
+      "head_sha": "39f79321fb60bd55c5a862b58a1a346ef1cda8bf",
       "bundle": "bundles/mk1over137-source__atemporal-math-proofs.tar.gz",
-      "bundle_bytes": 2450765,
-      "lean_files": 1142,
-      "sha256": "1cd937ed864ad76b59369001faeb6577b72fb031c6c26adf90a00fe4ac65d90c",
+      "bundle_bytes": 2756552,
+      "lean_files": 1342,
+      "sha256": "47aacf520c8395d9272347c0dba9d259f3bbd538fee4f51d3aa8f5a5982527c3",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:34:39Z"
+      "updated_at_utc": "2026-12-28T12:38:50Z"
     },
     "jameskurz-filecoin/math": {
       "full_name": "jameskurz-filecoin/math",
@@ -37515,13 +37515,13 @@
     },
     "david44hello/paper_five-spherical-zones": {
       "full_name": "david44hello/paper_five-spherical-zones",
-      "head_sha": "713753277342e3853fe24bd8f5b654b933e85681",
+      "head_sha": "6f7224980528a8eed20bed78af25d797cd739a41",
       "bundle": "bundles/david44hello__paper_five-spherical-zones.tar.gz",
-      "bundle_bytes": 810741,
+      "bundle_bytes": 810838,
       "lean_files": 265,
-      "sha256": "e1fe7f5db6db326b71058e5d0b014408ff7d38b1940c3f55490e2f6dd8dc5344",
+      "sha256": "219510997423ee7e713009613399ac85cffc539a2f5fc3b8f1bdcfb97f69e72b",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:35:21Z"
+      "updated_at_utc": "2026-12-28T12:38:49Z"
     },
     "DavidAvezzano/erdos-657-lean": {
       "full_name": "DavidAvezzano/erdos-657-lean",
@@ -41445,13 +41445,13 @@
     },
     "david44hello/paper_spherical-zone-inradius": {
       "full_name": "david44hello/paper_spherical-zone-inradius",
-      "head_sha": "5c669aa51176aa32e9f5ccecb9090f9db110853d",
+      "head_sha": "e73580414b0bab42dcf295b24c29ff47016b8976",
       "bundle": "bundles/david44hello__paper_spherical-zone-inradius.tar.gz",
-      "bundle_bytes": 109136,
+      "bundle_bytes": 108888,
       "lean_files": 80,
-      "sha256": "004b8ba9390f8e0270fc5e90a8ed1f295e986c6850b8c4aa8dcd2792f8d39e56",
+      "sha256": "09cecc52d664689375ccbe53157918e3f5ee3f6af1a3bbaa11549232995d4bae",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:35:22Z"
+      "updated_at_utc": "2026-12-28T12:38:49Z"
     },
     "0thernes/spectral-eclipse-frontier": {
       "full_name": "0thernes/spectral-eclipse-frontier",
@@ -58315,13 +58315,13 @@
     },
     "misakaw/landau-maxwell-lean": {
       "full_name": "misakaw/landau-maxwell-lean",
-      "head_sha": "c560d112f22c8f0cb724844a7a5ea364fc9ad58f",
+      "head_sha": "140e230359a22f6a13203cce1aafacb11dc1dd48",
       "bundle": "bundles/misakaw__landau-maxwell-lean.tar.gz",
-      "bundle_bytes": 1044065,
-      "lean_files": 914,
-      "sha256": "7f4adeaddacafdda60e373069b148d3e371bbaece42be308d9c721e0a71f4203",
+      "bundle_bytes": 1657388,
+      "lean_files": 1130,
+      "sha256": "29bc995ff4d4cb760cc6b42bc65a1b56dde72ad33a3ef1dbd6d20fc0b24dc380",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T00:48:42Z"
+      "updated_at_utc": "2026-12-28T12:38:49Z"
     },
     "NON-OS/ggfat": {
       "full_name": "NON-OS/ggfat",
@@ -61425,13 +61425,13 @@
     },
     "Runitupshawty/matchmark": {
       "full_name": "Runitupshawty/matchmark",
-      "head_sha": "cdaa89e832f3f456b7cf33a5e7bed60240734749",
+      "head_sha": "c62e9386958ef47c1f838d4650067a6daf1566cb",
       "bundle": "bundles/Runitupshawty__matchmark.tar.gz",
-      "bundle_bytes": 208004,
-      "lean_files": 79,
-      "sha256": "9d0e07b11d29383c83784f4bd59820965e5bfc98027614481f074a92b89e42f3",
+      "bundle_bytes": 235977,
+      "lean_files": 80,
+      "sha256": "0108dcf6b40bf4081e31582ab34f70b4c3cc0fa3fde59879167d36e49e403447",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T06:49:29Z"
+      "updated_at_utc": "2026-12-28T12:38:48Z"
     },
     "JamesKane/Vestra": {
       "full_name": "JamesKane/Vestra",
@@ -64922,6 +64922,96 @@
       "sha256": "dd47671952d5f0a63057e006b4b2e434195f87e541a39c1c1d0efab4fd55e842",
       "status": "updated",
       "updated_at_utc": "2026-12-28T12:38:47Z"
+    },
+    "zerc20io/zerc20": {
+      "full_name": "zerc20io/zerc20",
+      "head_sha": "9758e174b3b3113cc7823bf84298c46b96e85be6",
+      "bundle": "bundles/zerc20io__zerc20.tar.gz",
+      "bundle_bytes": 640335,
+      "lean_files": 28,
+      "sha256": "f84b98132850431ea6374e36d6b7f6f9478a3cc142e58b70d06ebee83d1e72b4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:47Z"
+    },
+    "Macaulean/Macaulean": {
+      "full_name": "Macaulean/Macaulean",
+      "head_sha": "26e107f66969b7c9463d8a3fbcc9463d61e322b1",
+      "bundle": "bundles/Macaulean__Macaulean.tar.gz",
+      "bundle_bytes": 300488,
+      "lean_files": 214,
+      "sha256": "c8969e14057305d5c58aa4e5c843eb790b73fe5ad5b4c7f4863ceab54d6b1ce1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:48Z"
+    },
+    "jonaprieto/lean-termcolor-widgets": {
+      "full_name": "jonaprieto/lean-termcolor-widgets",
+      "head_sha": "5d32c32bcb2f3a316924b7328663efa7882d59d6",
+      "bundle": "bundles/jonaprieto__lean-termcolor-widgets.tar.gz",
+      "bundle_bytes": 14993,
+      "lean_files": 7,
+      "sha256": "a6f00bc6efce46019234422299cfb998f96d45fad2ce9534ebb9e6b16faf1fa0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:48Z"
+    },
+    "jonaprieto/lean-termcolor-terminal": {
+      "full_name": "jonaprieto/lean-termcolor-terminal",
+      "head_sha": "bf168cfc143769863a308c009dbd3462e03576bc",
+      "bundle": "bundles/jonaprieto__lean-termcolor-terminal.tar.gz",
+      "bundle_bytes": 28920,
+      "lean_files": 14,
+      "sha256": "018c7526af1d6a097f99defc6ead8967712b42fabf5314005b5d023756c49ff7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:48Z"
+    },
+    "jonaprieto/oatp": {
+      "full_name": "jonaprieto/oatp",
+      "head_sha": "b6d3bc982e0c62d1e5f436fa0998ce86bd100ea7",
+      "bundle": "bundles/jonaprieto__oatp.tar.gz",
+      "bundle_bytes": 75363,
+      "lean_files": 30,
+      "sha256": "9924bc59c681191d1843c81364b345e3430491340fb06023abadd3befee28a2f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:48Z"
+    },
+    "sthubbar/lean-lab-preprints": {
+      "full_name": "sthubbar/lean-lab-preprints",
+      "head_sha": "4725e52e3f0680a1a6ef31f4d53eb9771cbe1f88",
+      "bundle": "bundles/sthubbar__lean-lab-preprints.tar.gz",
+      "bundle_bytes": 2426913,
+      "lean_files": 543,
+      "sha256": "67731cbf932e65f70790203f48db81bb3705e21153aac98a036abd4a47111063",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:49Z"
+    },
+    "CeadeS/perm5": {
+      "full_name": "CeadeS/perm5",
+      "head_sha": "e407edd6c859403f27c0939f880dca7654a4064f",
+      "bundle": "bundles/CeadeS__perm5.tar.gz",
+      "bundle_bytes": 223525,
+      "lean_files": 74,
+      "sha256": "38e98aae6163d1a24e7d7cf07f3f5c533c2d6a94a55fc73ddcec6e43725761d5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:49Z"
+    },
+    "gijzelaerr/s7commplus-lean": {
+      "full_name": "gijzelaerr/s7commplus-lean",
+      "head_sha": "e2e1a2acf4f1673d529ae4c2d7fc7a8ee975b405",
+      "bundle": "bundles/gijzelaerr__s7commplus-lean.tar.gz",
+      "bundle_bytes": 489815,
+      "lean_files": 84,
+      "sha256": "029b68bd9b45e08ec055dd497e29f85d0ad34a44f043c353f538cca5c9018298",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:50Z"
+    },
+    "poitevin/conditional-kernels-lean": {
+      "full_name": "poitevin/conditional-kernels-lean",
+      "head_sha": "b8bffb20305319bd82eee38e672c8cc21b82446b",
+      "bundle": "bundles/poitevin__conditional-kernels-lean.tar.gz",
+      "bundle_bytes": 2300075,
+      "lean_files": 1123,
+      "sha256": "7c7fb3e8888da38be0e317a0f277fa038d67da5f9a90c5ee34bb28f512116d88",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:50Z"
     }
   }
 }
