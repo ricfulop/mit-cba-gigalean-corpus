@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-28T00:49:36Z",
+  "updated_at_utc": "2026-12-28T00:49:40Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -55255,13 +55255,13 @@
     },
     "Infinilux/xiaoti-kuangzuo": {
       "full_name": "Infinilux/xiaoti-kuangzuo",
-      "head_sha": "85b597f66175254207c7b57d4c0e216f321127d4",
+      "head_sha": "6af2093791a514241e6463932aa7e3df3e10792a",
       "bundle": "bundles/Infinilux__xiaoti-kuangzuo.tar.gz",
-      "bundle_bytes": 1695155,
+      "bundle_bytes": 1811251,
       "lean_files": 765,
-      "sha256": "ebfff9194b77c89ba40c48ebd5b54525d0cf1870b749a515c4d8fcaf26506a27",
+      "sha256": "14914d4c3eaa01805e3b3a1eb624adca21bc9948061c0e311b3d2e8408926294",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:35:12Z"
+      "updated_at_utc": "2026-12-28T00:49:09Z"
     },
     "rtynbirf/lean-canon": {
       "full_name": "rtynbirf/lean-canon",
@@ -55305,13 +55305,13 @@
     },
     "aleksejmohov647-hub/boundary-inversion-lean4": {
       "full_name": "aleksejmohov647-hub/boundary-inversion-lean4",
-      "head_sha": "2c1cc07199550f2e6e5f7565a8a5952822063e1f",
+      "head_sha": "862d6982a297630619589994336d55425d2bf94b",
       "bundle": "bundles/aleksejmohov647-hub__boundary-inversion-lean4.tar.gz",
-      "bundle_bytes": 113307,
+      "bundle_bytes": 120551,
       "lean_files": 6,
-      "sha256": "9a3e16844de7aae8a6add84a735318d41624f603d503bda22d6807a5d690f44f",
+      "sha256": "03c0ae244635b784f925f582018b40aedd3b0074d459a81ec478adbf41150f5e",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:35:14Z"
+      "updated_at_utc": "2026-12-28T00:49:10Z"
     },
     "TreeAtOr/VePS": {
       "full_name": "TreeAtOr/VePS",
@@ -59082,6 +59082,136 @@
       "sha256": "7701a23c8ef6194ae5dd6bbafe0cbad338302c8bcfc2d893a16853fa804b6ba6",
       "status": "updated",
       "updated_at_utc": "2026-12-28T00:49:05Z"
+    },
+    "xiaowang52421/block-sieve": {
+      "full_name": "xiaowang52421/block-sieve",
+      "head_sha": "ed7e0df01ffa4a1086448c72e7cafb6226fa8744",
+      "bundle": "bundles/xiaowang52421__block-sieve.tar.gz",
+      "bundle_bytes": 2644755,
+      "lean_files": 3322,
+      "sha256": "c274f13a7a7aa66305d4bdc9eedce2eda8666fb88969495850e4d87e8aeea5e8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:49:06Z"
+    },
+    "jcguu95/verified-sectorlisp": {
+      "full_name": "jcguu95/verified-sectorlisp",
+      "head_sha": "b0a7eecff171b2368b586fe325a1a31e3eef7221",
+      "bundle": "bundles/jcguu95__verified-sectorlisp.tar.gz",
+      "bundle_bytes": 5903549,
+      "lean_files": 4970,
+      "sha256": "10cdcad48a3aefebf37cd4e7f39199c6a5e5f850c36aa12a62457d0fc438a1bf",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:49:06Z"
+    },
+    "mathvet/mathvet": {
+      "full_name": "mathvet/mathvet",
+      "head_sha": "9dde6a96a4bef1fa3cac647aaf05f28bdc354916",
+      "bundle": "bundles/mathvet__mathvet.tar.gz",
+      "bundle_bytes": 130490,
+      "lean_files": 55,
+      "sha256": "cc205266dd5f99d65eb9ce821824db30d57cab29431edc4f87843caee46a5009",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:49:07Z"
+    },
+    "aisathome/aisathome": {
+      "full_name": "aisathome/aisathome",
+      "head_sha": "8d1dcb8293568ec1ad19f6e4c0c220e03b96a13c",
+      "bundle": "bundles/aisathome__aisathome.tar.gz",
+      "bundle_bytes": 8684,
+      "lean_files": 1,
+      "sha256": "a0b0777ceffaf85efead5aac0a4d6cfded07b9908085e56b72befb220be7e980",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:49:07Z"
+    },
+    "takei-batu/lean": {
+      "full_name": "takei-batu/lean",
+      "head_sha": "5551d1f296a6dd452199b2d6de05ff16be5ce397",
+      "bundle": "bundles/takei-batu__lean.tar.gz",
+      "bundle_bytes": 183062,
+      "lean_files": 122,
+      "sha256": "ed9d50b36cd0ea6ac81d7102dfad1f0439759a6a58ee0e84ceba1d4112c6fbe8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:49:08Z"
+    },
+    "YueNing0327/math-archaeology": {
+      "full_name": "YueNing0327/math-archaeology",
+      "head_sha": "99d98ee03e041bd667b34ad37589e1457e2386e5",
+      "bundle": "bundles/YueNing0327__math-archaeology.tar.gz",
+      "bundle_bytes": 3665881,
+      "lean_files": 1523,
+      "sha256": "5653cbc4b9b50cda18d22ded37c69f9c9b58d4bd8a3124236007379f961855c2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:49:08Z"
+    },
+    "jihoo12/jihoo": {
+      "full_name": "jihoo12/jihoo",
+      "head_sha": "5f18751de4e80bc09f62a9899f8d66b5641fb9a1",
+      "bundle": "bundles/jihoo12__jihoo.tar.gz",
+      "bundle_bytes": 2239461,
+      "lean_files": 1182,
+      "sha256": "d6ca95242e04c6984e47073ec6572177cdd3144104918c3cefbbcc160d78c9f2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:49:08Z"
+    },
+    "evmts/zevm": {
+      "full_name": "evmts/zevm",
+      "head_sha": "6e4ecfb81728ce59c06bb41ce4bf956e67c75b89",
+      "bundle": "bundles/evmts__zevm.tar.gz",
+      "bundle_bytes": 80577,
+      "lean_files": 14,
+      "sha256": "7fc602090202d8f1aba664abe93a26bf788c926897f06de471c7d14e0668c988",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:49:09Z"
+    },
+    "Isaac-Kwon/lawlean": {
+      "full_name": "Isaac-Kwon/lawlean",
+      "head_sha": "0b58e77f61d186375afe769c5992a7b7cbb3e95b",
+      "bundle": "bundles/Isaac-Kwon__lawlean.tar.gz",
+      "bundle_bytes": 624823,
+      "lean_files": 169,
+      "sha256": "d05b28850055d7d0d75b0fb0df35a38745437985747ad80f060af71c4f6cbbe1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:49:09Z"
+    },
+    "schlafly1/realfp": {
+      "full_name": "schlafly1/realfp",
+      "head_sha": "572c902780372f139348b85f3917440e48d93f34",
+      "bundle": "bundles/schlafly1__realfp.tar.gz",
+      "bundle_bytes": 1899853,
+      "lean_files": 820,
+      "sha256": "d8ce41b4b2083d52778ef999dcb997edc3e63b9de00e0acf7b720837f35a1a84",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:49:09Z"
+    },
+    "OmegaSoftDLL/Lume": {
+      "full_name": "OmegaSoftDLL/Lume",
+      "head_sha": "70bd05c8adff6cdbcc32ffb507468688a220726a",
+      "bundle": "bundles/OmegaSoftDLL__Lume.tar.gz",
+      "bundle_bytes": 138304,
+      "lean_files": 12,
+      "sha256": "68ffafcd2ace00d5458747e5a415fae999b750649f07230cd93d50249287756d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:49:10Z"
+    },
+    "david-engelmann/durer": {
+      "full_name": "david-engelmann/durer",
+      "head_sha": "6ccf66234827a51b48b843ce3a048d18aaf91d36d1b7cce6c8e927c3c2b3eda3",
+      "bundle": "bundles/david-engelmann__durer.tar.gz",
+      "bundle_bytes": 26488,
+      "lean_files": 23,
+      "sha256": "204d0abd76168a4c6b10f912b81bde717a0082ee0b81ab9aca1ea42a7890ffbb",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:49:12Z"
+    },
+    "awkronos/navier": {
+      "full_name": "awkronos/navier",
+      "head_sha": "0cdb3a7b5c21324f3a678a46eebe22792b50f451",
+      "bundle": "bundles/awkronos__navier.tar.gz",
+      "bundle_bytes": 6347180,
+      "lean_files": 1159,
+      "sha256": "624ed4e963e104518cbed861291d2e20f40c9f92f4745caf419bea8b4cd3abd4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:49:12Z"
     }
   }
 }
