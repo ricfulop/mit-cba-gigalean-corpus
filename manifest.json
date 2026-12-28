@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-28T00:51:47Z",
+  "updated_at_utc": "2026-12-28T00:52:52Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -638,13 +638,13 @@
     },
     "TauCetiProject/TauCetiRoadmap": {
       "full_name": "TauCetiProject/TauCetiRoadmap",
-      "head_sha": "b80525b8ac0a5040ab62a5b36bc550345642f6a7",
+      "head_sha": "7614413eb112acfa32d7aa8db7e26fb281c9ce54",
       "bundle": "bundles/TauCetiProject__TauCetiRoadmap.tar.gz",
-      "bundle_bytes": 7404149,
-      "lean_files": 1427,
-      "sha256": "c78333da20815020b24e60a0afa0c10ae5878c08dc850720c659bbc9e94f3c32",
+      "bundle_bytes": 7493425,
+      "lean_files": 1447,
+      "sha256": "d7c1fc22e2e901ab3828fc4e687ebe29654af26b266decd158e7a5a99c612e00",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T12:36:11Z"
+      "updated_at_utc": "2026-12-28T00:52:21Z"
     },
     "TauCetiProject/TauCetiRoadmapJobs": {
       "full_name": "TauCetiProject/TauCetiRoadmapJobs",
@@ -4307,13 +4307,13 @@
     },
     "1337isnot1337/solved-conjectures": {
       "full_name": "1337isnot1337/solved-conjectures",
-      "head_sha": "0056ed1d3e348d3cc2c263c75ce9012882d81ce9",
+      "head_sha": "f51a6f97710bf1bf11f33e3e73e798e889a05e74",
       "bundle": "bundles/1337isnot1337__solved-conjectures.tar.gz",
-      "bundle_bytes": 34652144,
-      "lean_files": 11727,
-      "sha256": "ef197ce91102d14f4cdd48625e5db727011064db9d60aefb5a58a5e276aef1d8",
+      "bundle_bytes": 35033971,
+      "lean_files": 11740,
+      "sha256": "e8afc1b8641dab8a9ff40674b9f9a079a31d8df339c1864e7134cbcd7dcbcb8c",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:41:02Z"
+      "updated_at_utc": "2026-12-28T00:52:43Z"
     },
     "opencompl/veir": {
       "full_name": "opencompl/veir",
@@ -11585,13 +11585,13 @@
     },
     "iroha1203/AlgebraicArchitectureTheoryV2": {
       "full_name": "iroha1203/AlgebraicArchitectureTheoryV2",
-      "head_sha": "88d1b40957cfe8f72fbfe1ee2452c9babf612e6d",
+      "head_sha": "7833b742853b1494900da338a2b0e9c2c5f70ce5",
       "bundle": "bundles/iroha1203__AlgebraicArchitectureTheoryV2.tar.gz",
-      "bundle_bytes": 17857083,
+      "bundle_bytes": 17857118,
       "lean_files": 13927,
-      "sha256": "682a2cd0cbcdf973db7193a1ed63aec087bc0dfd7b8c55faadcf1af49a0707f9",
+      "sha256": "495ebe70608ad87c9c1473ab40b6616e3d303c34508f6c4bf0ae7d3d2b5139a7",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T12:36:18Z"
+      "updated_at_utc": "2026-12-28T00:52:40Z"
     },
     "qinz1yang/differential-geometry": {
       "full_name": "qinz1yang/differential-geometry",
@@ -17575,13 +17575,13 @@
     },
     "kixel-ai/rind": {
       "full_name": "kixel-ai/rind",
-      "head_sha": "57ef0b906e6170f3fbe1850e5c7ab938df903819",
+      "head_sha": "0f839ec17368c0a11b924f532a00d985f41e9abf",
       "bundle": "bundles/kixel-ai__rind.tar.gz",
-      "bundle_bytes": 16324739,
-      "lean_files": 5126,
-      "sha256": "258e528eb6a5c934459e96df29f39976f8ef28cefb8f3deacff2c4eed1dc667f",
+      "bundle_bytes": 17149788,
+      "lean_files": 5075,
+      "sha256": "2e118fb30cbd24cf335874715c0e5b6aa38013a801ba070157bc766bef9fd4f2",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:40:18Z"
+      "updated_at_utc": "2026-12-28T00:51:57Z"
     },
     "mr-zwets/zk-verifier-bench": {
       "full_name": "mr-zwets/zk-verifier-bench",
@@ -18075,13 +18075,13 @@
     },
     "vexpaer/justsomepaper": {
       "full_name": "vexpaer/justsomepaper",
-      "head_sha": "c9ac9c45304f5b5dd44e37c24537c2ac38ff8770",
+      "head_sha": "b822977aa71dc0478397c9dbcf05bd70937b1ec1",
       "bundle": "bundles/vexpaer__justsomepaper.tar.gz",
-      "bundle_bytes": 4194183,
-      "lean_files": 805,
-      "sha256": "f5572e886dfa84ff127528e95c61e64da4c57df4d8852b19b9530ac5c38a9875",
+      "bundle_bytes": 4234982,
+      "lean_files": 885,
+      "sha256": "f5fc922bc2f26300ffa795260dec01d0618de38e9b3a328ddd998b2ada7ccff5",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T12:36:07Z"
+      "updated_at_utc": "2026-12-28T00:52:24Z"
     },
     "kirill-kondrashov/mlc": {
       "full_name": "kirill-kondrashov/mlc",
@@ -26085,13 +26085,13 @@
     },
     "justrach/firelang": {
       "full_name": "justrach/firelang",
-      "head_sha": "865bec4c2f63e7d230349d7510e23751b276b55c",
+      "head_sha": "22727c3dd50134655dec1628b52d12466f3d4ee4",
       "bundle": "bundles/justrach__firelang.tar.gz",
-      "bundle_bytes": 268639,
-      "lean_files": 52,
-      "sha256": "d15d81c76d17994fc0c5c4b0d57567823dda8a2bcf70d59c420a118a44967fc4",
+      "bundle_bytes": 268628,
+      "lean_files": 79,
+      "sha256": "9a00ac323b43257c863e5a7d64547797839075ae2f10f4a310d5828b72cbb614",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T12:35:44Z"
+      "updated_at_utc": "2026-12-28T00:51:53Z"
     },
     "kbuehler17/ssw-four-colours-lean": {
       "full_name": "kbuehler17/ssw-four-colours-lean",
@@ -29695,13 +29695,13 @@
     },
     "bramcohen/shrincsplus-ring-golf": {
       "full_name": "bramcohen/shrincsplus-ring-golf",
-      "head_sha": "386d89bbdae896f85f6ed0aa21a028119917775e",
+      "head_sha": "d583003f03c6f89ea1b88fdbeb679d9211c7ef8e",
       "bundle": "bundles/bramcohen__shrincsplus-ring-golf.tar.gz",
-      "bundle_bytes": 23457609,
-      "lean_files": 19198,
-      "sha256": "7815f4c54659f35ebbcf823b4ba905926910689744bcfc926eddafdb90f0288b",
+      "bundle_bytes": 23049963,
+      "lean_files": 19328,
+      "sha256": "8a8288fb3668c25d71482b74b47e463e92e56348aba85b12bc3b1142360c31dc",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:40:48Z"
+      "updated_at_utc": "2026-12-28T00:52:22Z"
     },
     "willdguo/levine_hat_problem": {
       "full_name": "willdguo/levine_hat_problem",
@@ -60022,6 +60022,86 @@
       "sha256": "ee765ccc458de1cd4f4fb5ec8973e1339684bf9abd4ab56a45153a374965a000",
       "status": "updated",
       "updated_at_utc": "2026-12-28T00:51:47Z"
+    },
+    "bobikenobi12/koigonapisa": {
+      "full_name": "bobikenobi12/koigonapisa",
+      "head_sha": "e9720bbcd43eff7b7d4027690b8278e2089fcef2",
+      "bundle": "bundles/bobikenobi12__koigonapisa.tar.gz",
+      "bundle_bytes": 22965,
+      "lean_files": 16,
+      "sha256": "1c30a1275dbc601976b6b6dfc38991d53cfb6e8aafd139f540b56ce218268e22",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:51:59Z"
+    },
+    "CIRISAI/CIRISHolon": {
+      "full_name": "CIRISAI/CIRISHolon",
+      "head_sha": "aba36221510b54bd0ad713dee381fc66eb9c6bad",
+      "bundle": "bundles/CIRISAI__CIRISHolon.tar.gz",
+      "bundle_bytes": 1484205,
+      "lean_files": 299,
+      "sha256": "ec717e54f5835fe64402c0f1d6ee2c5faae27e13383ed2a76c77c6e20928591b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:52:00Z"
+    },
+    "Cartilage-Stairwells/tscp-anchor": {
+      "full_name": "Cartilage-Stairwells/tscp-anchor",
+      "head_sha": "923a70c007277717abe1dc62a05b702128a3b18f",
+      "bundle": "bundles/Cartilage-Stairwells__tscp-anchor.tar.gz",
+      "bundle_bytes": 45494,
+      "lean_files": 18,
+      "sha256": "6100c5cd2f300e587988600a3db01c077b49d90a0837a22b3a76372bd6c2750d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:52:00Z"
+    },
+    "vaportown/vaportown": {
+      "full_name": "vaportown/vaportown",
+      "head_sha": "9a450ae256a3966d1ee4a8d36061a839474dd409",
+      "bundle": "bundles/vaportown__vaportown.tar.gz",
+      "bundle_bytes": 8664,
+      "lean_files": 3,
+      "sha256": "27a8f56cdab3357d466f162042ca0d1139fdf71252d32b28951cc40e41fc6405",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:52:02Z"
+    },
+    "Mega-Therion/Res-Nova": {
+      "full_name": "Mega-Therion/Res-Nova",
+      "head_sha": "73107a85f5c1811b4a78a0474023b94e9cd1ce38",
+      "bundle": "bundles/Mega-Therion__Res-Nova.tar.gz",
+      "bundle_bytes": 712247,
+      "lean_files": 414,
+      "sha256": "05ba869debfd2b124dd355c8d966e20b82b5fe10164391ab1990e2015ee2dea0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:52:03Z"
+    },
+    "amlalabs/fictionet-sdk": {
+      "full_name": "amlalabs/fictionet-sdk",
+      "head_sha": "e179157f93a3822b4e581826b1395c1c79a1e3cd",
+      "bundle": "bundles/amlalabs__fictionet-sdk.tar.gz",
+      "bundle_bytes": 39700380,
+      "lean_files": 28353,
+      "sha256": "3ffc66afc631a46db541cd955ca902e2fb64b75e7b332d3a46c7cb2b84570cc3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:52:16Z"
+    },
+    "cluesurf/fate": {
+      "full_name": "cluesurf/fate",
+      "head_sha": "fc5fd2338a7d35593883ca383aca883aaa2a956d",
+      "bundle": "bundles/cluesurf__fate.tar.gz",
+      "bundle_bytes": 106548,
+      "lean_files": 15,
+      "sha256": "809b753de82738e000b485fdfd6321333a2ae2e2a23d463dc4d7da58c39ba0c4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:52:33Z"
+    },
+    "Commutator-IO/grothendieck-project": {
+      "full_name": "Commutator-IO/grothendieck-project",
+      "head_sha": "4648436ff8dfadeebe73c1f8fb5869bf8f74648d",
+      "bundle": "bundles/Commutator-IO__grothendieck-project.tar.gz",
+      "bundle_bytes": 232223,
+      "lean_files": 73,
+      "sha256": "816c34ed0c7a9c1d1d519c0510313840e69d30a80256da3a3759b92010ce0b7b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:52:52Z"
     }
   }
 }
