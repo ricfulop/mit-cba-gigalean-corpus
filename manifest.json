@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-28T06:50:23Z",
+  "updated_at_utc": "2026-12-28T06:50:28Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -10006,13 +10006,13 @@
     },
     "lean-explore/lean-explore": {
       "full_name": "lean-explore/lean-explore",
-      "head_sha": "f83d03c0a2cd9d0c29e7138c37e4ea49133e9946",
+      "head_sha": "76783bd8400c3a290a45255b9d75be4e5a71005f",
       "bundle": "bundles/lean-explore__lean-explore.tar.gz",
-      "bundle_bytes": 12287,
+      "bundle_bytes": 12286,
       "lean_files": 14,
-      "sha256": "ee19d478239b3c5ae719512f4f806e9d2dac72583eb9c3e798b50f4e0df8dbb9",
+      "sha256": "7e2e5a424075fdee65396198c8f6311d81f3953bd7dda81784e83152ada34dca",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:34:51Z"
+      "updated_at_utc": "2026-12-28T06:49:36Z"
     },
     "objectionary/proof": {
       "full_name": "objectionary/proof",
@@ -52975,13 +52975,13 @@
     },
     "AshishBora/ambient-gan": {
       "full_name": "AshishBora/ambient-gan",
-      "head_sha": "d4214de7fc6a750a41433bc8ede149a0a5fa96eb",
+      "head_sha": "65e024b8ccb39503b65fa666d9c18b6fd550136a",
       "bundle": "bundles/AshishBora__ambient-gan.tar.gz",
       "bundle_bytes": 56711,
       "lean_files": 11,
-      "sha256": "657759a18cc93bf3704da9d7b4c6196cafaa21cd1d5c69990abafd1983043491",
+      "sha256": "4e3042e3c8d161e926d22d9441e38f4a06ab3be26d8ddc6209adb3d117179836",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:34:51Z"
+      "updated_at_utc": "2026-12-28T06:49:36Z"
     },
     "OurGoldbachProofs/erdos-811-rainbow-cycle": {
       "full_name": "OurGoldbachProofs/erdos-811-rainbow-cycle",
@@ -54925,13 +54925,13 @@
     },
     "cedar-policy/lean-parser-generator": {
       "full_name": "cedar-policy/lean-parser-generator",
-      "head_sha": "0befbc973b30ca518734a6a774365a9fde38ca59",
+      "head_sha": "5a8ae555a5f137739ff5f03fd23ba6eb4d56b159",
       "bundle": "bundles/cedar-policy__lean-parser-generator.tar.gz",
-      "bundle_bytes": 995100,
-      "lean_files": 160,
-      "sha256": "03cbd11790adeff4bd973d46fc95a8085ca3a25cf5de5f6933fa4c22869aa6a9",
+      "bundle_bytes": 1036794,
+      "lean_files": 168,
+      "sha256": "7bf8f546eab86ef189b5998e227ba046b3f4175a5dc76eab647bf66183ff4467",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:34:50Z"
+      "updated_at_utc": "2026-12-28T06:49:36Z"
     },
     "Theo7c/open-maths-results": {
       "full_name": "Theo7c/open-maths-results",
@@ -58705,13 +58705,13 @@
     },
     "DuhItzAniket/Cartesian": {
       "full_name": "DuhItzAniket/Cartesian",
-      "head_sha": "75377ea863a6a48fdb724479c9a0599f8d683740c6363528121072c96bf8110e",
+      "head_sha": "e195ca5666c32cd6b8de49b06aed96e73d59364ff9896ecc4fb9e2ba018c99ee",
       "bundle": "bundles/DuhItzAniket__Cartesian.tar.gz",
-      "bundle_bytes": 61486,
+      "bundle_bytes": 62286,
       "lean_files": 21,
-      "sha256": "bd6227c2eb20797b3d7fe7f3751d9cc5d1404444a06acd30ceeb943e28434452",
+      "sha256": "138a7c5b23925f3363bdc985506fd30070bf101f194ffd20a6b0a5bd04887a89",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T00:48:53Z"
+      "updated_at_utc": "2026-12-28T06:49:35Z"
     },
     "NJUWallSpider/RIFT": {
       "full_name": "NJUWallSpider/RIFT",
@@ -61722,6 +61722,116 @@
       "sha256": "68e908ba97739b827f9715f72c2878a3f44089c775e302c8606c5ddcddfaeb13",
       "status": "updated",
       "updated_at_utc": "2026-12-28T06:49:35Z"
+    },
+    "rkirov/jacobian-claude": {
+      "full_name": "rkirov/jacobian-claude",
+      "head_sha": "73212f7ef2bb46a7884710b18fe1e18b8509e3e5",
+      "bundle": "bundles/rkirov__jacobian-claude.tar.gz",
+      "bundle_bytes": 989807,
+      "lean_files": 264,
+      "sha256": "f3e23a77030fda2899b82001a71c8493019f697846a2f49f6100873d793082f8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:35Z"
+    },
+    "dollspace-gay/Erdos-881": {
+      "full_name": "dollspace-gay/Erdos-881",
+      "head_sha": "dc194c37c0206959ca71ef3722a8a686b48a4b82",
+      "bundle": "bundles/dollspace-gay__Erdos-881.tar.gz",
+      "bundle_bytes": 1197932,
+      "lean_files": 74,
+      "sha256": "d1fab0434036995f3f136d4c35b453d55d66e7e3258aa1c05811e8bf38009295",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:35Z"
+    },
+    "sw1sh/vibe-proof": {
+      "full_name": "sw1sh/vibe-proof",
+      "head_sha": "fb5572f368e70458fcf62534dce05a59b33be57e",
+      "bundle": "bundles/sw1sh__vibe-proof.tar.gz",
+      "bundle_bytes": 20401,
+      "lean_files": 11,
+      "sha256": "1f795ee65177cf4b57e8916bced11d49f59182516528169a427ce6345cea8e6a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:35Z"
+    },
+    "aarontrowbridge/ImpurityComplexity": {
+      "full_name": "aarontrowbridge/ImpurityComplexity",
+      "head_sha": "73afbd1f77b3b57fff607a2e32202c9b001be97d",
+      "bundle": "bundles/aarontrowbridge__ImpurityComplexity.tar.gz",
+      "bundle_bytes": 3420293,
+      "lean_files": 428,
+      "sha256": "ed014ac58420472752d36519b2fe852bc6a0322fec2728900cfbf0176b43f5a1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:35Z"
+    },
+    "jsmorph/talos": {
+      "full_name": "jsmorph/talos",
+      "head_sha": "cd031cf3d9f30b3e1046790eb17f2a9775a80a36",
+      "bundle": "bundles/jsmorph__talos.tar.gz",
+      "bundle_bytes": 952793,
+      "lean_files": 272,
+      "sha256": "3b49ea06627307129244450aacdcd94fa05d0f79af3f44593c1581c530c06b9e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:36Z"
+    },
+    "takayuki-koike-math/divisor-neighborhoods": {
+      "full_name": "takayuki-koike-math/divisor-neighborhoods",
+      "head_sha": "acab979d7d45182965b2faf7e73e0c979d852424",
+      "bundle": "bundles/takayuki-koike-math__divisor-neighborhoods.tar.gz",
+      "bundle_bytes": 1053487,
+      "lean_files": 604,
+      "sha256": "8ed4cd1698a8c5edd6e27235511a1ac8ee0a1b5e1aa40933a68276e94ca6af07",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:36Z"
+    },
+    "solresol/lean-np-hardness": {
+      "full_name": "solresol/lean-np-hardness",
+      "head_sha": "5addc48dd280a6adf37f2efed27fc6f318523007",
+      "bundle": "bundles/solresol__lean-np-hardness.tar.gz",
+      "bundle_bytes": 527779,
+      "lean_files": 202,
+      "sha256": "fa666544db1545ee4f2bf95498838083a665f98dc667582bb5b81fa20f8949b1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:36Z"
+    },
+    "DmitryKorolev/kefir": {
+      "full_name": "DmitryKorolev/kefir",
+      "head_sha": "c6872b9d46423ae1b7c4e3d22aab07bb970e36c0",
+      "bundle": "bundles/DmitryKorolev__kefir.tar.gz",
+      "bundle_bytes": 10950,
+      "lean_files": 1,
+      "sha256": "0667df544da6bb2024be5fa8b20b8a5337a5d8e525a77d04af19c8d0d8285a37",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:36Z"
+    },
+    "docxology/template_formal": {
+      "full_name": "docxology/template_formal",
+      "head_sha": "6b2f990d7e6975a1e3e99e9b29653ee18176efd2",
+      "bundle": "bundles/docxology__template_formal.tar.gz",
+      "bundle_bytes": 11590,
+      "lean_files": 2,
+      "sha256": "60e3f8510f55348dfb459e6f207090ec578b21aaa4eea571a355c154d56a95a1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:36Z"
+    },
+    "newsniper-org/leo4": {
+      "full_name": "newsniper-org/leo4",
+      "head_sha": "cbb2af9014fd62a9d88ccba5fb456e936b9d9ac2",
+      "bundle": "bundles/newsniper-org__leo4.tar.gz",
+      "bundle_bytes": 101159,
+      "lean_files": 37,
+      "sha256": "755ee8710706e606b2edb67e6f4c1eeb1e28b2625904001f6c098b4902849f06",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:36Z"
+    },
+    "Siddhartha-Mahajan/suranyi-lean": {
+      "full_name": "Siddhartha-Mahajan/suranyi-lean",
+      "head_sha": "4bed305bd6c6483ccb9302893305b21e50e759c0",
+      "bundle": "bundles/Siddhartha-Mahajan__suranyi-lean.tar.gz",
+      "bundle_bytes": 2056569,
+      "lean_files": 840,
+      "sha256": "ec1ce8c043b2ce07b3f682b42d1152c8dd814666932e7ac319b24a2ec55628ea",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:37Z"
     }
   }
 }
