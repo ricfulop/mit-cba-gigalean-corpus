@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-28T00:48:47Z",
+  "updated_at_utc": "2026-12-28T00:48:52Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -17185,13 +17185,13 @@
     },
     "Dayapguy/leanpaper": {
       "full_name": "Dayapguy/leanpaper",
-      "head_sha": "60a9614776c9f511a4e2cd9f1f0e54936ed671bd",
+      "head_sha": "cd0697a0b890a87b6b0cdb3f7fd128858ad21ceb",
       "bundle": "bundles/Dayapguy__leanpaper.tar.gz",
-      "bundle_bytes": 22047,
+      "bundle_bytes": 22049,
       "lean_files": 13,
-      "sha256": "c3d85403887038af0bfbf87f440384307a9638315d63bac87073475ae9ee5fd7",
+      "sha256": "a844b68f1d060e591ea7f1d7f297f8ada7fa0dade457c1b0cc89c88dfe24fe53",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:03Z"
+      "updated_at_utc": "2026-12-28T00:48:35Z"
     },
     "rbethencourt/wowii-418b-proof": {
       "full_name": "rbethencourt/wowii-418b-proof",
@@ -57822,6 +57822,146 @@
       "sha256": "79a2f61f86ead6fc28cfe99d7068b088b40a7b079b23fec22c89ad61a77234d9",
       "status": "updated",
       "updated_at_utc": "2026-12-28T00:48:34Z"
+    },
+    "NethermindEth/Clear": {
+      "full_name": "NethermindEth/Clear",
+      "head_sha": "6ef2e7eda01080e5d5fd7474354c1a71adab5071",
+      "bundle": "bundles/NethermindEth__Clear.tar.gz",
+      "bundle_bytes": 41591,
+      "lean_files": 42,
+      "sha256": "50e4a7c4a68e2cdb98aebdeedb7433787ce757230b8308d4b887984166ab017a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:34Z"
+    },
+    "lean-crypto-foundations/QuantumFoundations": {
+      "full_name": "lean-crypto-foundations/QuantumFoundations",
+      "head_sha": "be1a5f3924536b528f0b64b1e1d5d0628da43492",
+      "bundle": "bundles/lean-crypto-foundations__QuantumFoundations.tar.gz",
+      "bundle_bytes": 208819,
+      "lean_files": 64,
+      "sha256": "4b313f3bb9aa3496a78777035414d79796293897c461af0075f3138241e15f79",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:34Z"
+    },
+    "structural-explainability/se-theory-transformation": {
+      "full_name": "structural-explainability/se-theory-transformation",
+      "head_sha": "0a37be272e33f345d82d3b9751386c16301b9ed6",
+      "bundle": "bundles/structural-explainability__se-theory-transformation.tar.gz",
+      "bundle_bytes": 24799,
+      "lean_files": 31,
+      "sha256": "93bc12bc523f280805c3ba64ab9719a411930029ee4a58209816ad30ce410bb4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:34Z"
+    },
+    "ruoso/lean-abstract-machine": {
+      "full_name": "ruoso/lean-abstract-machine",
+      "head_sha": "ae8b7ee21d47f1a983cf4c8b508532aa9f64af24",
+      "bundle": "bundles/ruoso__lean-abstract-machine.tar.gz",
+      "bundle_bytes": 192502,
+      "lean_files": 70,
+      "sha256": "1f736dcde635e7d9d76bb493efa4bada83cd6d509bfe88ec617f8f2f9ccd0567",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:34Z"
+    },
+    "sgraf812/mpl": {
+      "full_name": "sgraf812/mpl",
+      "head_sha": "1dbf6bc75ff5398f59b77ae320f1f0a0781b721e",
+      "bundle": "bundles/sgraf812__mpl.tar.gz",
+      "bundle_bytes": 86443,
+      "lean_files": 64,
+      "sha256": "062ee01da34c098c072699e3ccf1a234b1751a7425ac61b08d94ddf78bbf4dfc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:34Z"
+    },
+    "poweronrecord/kneser-pebbling": {
+      "full_name": "poweronrecord/kneser-pebbling",
+      "head_sha": "94a251eded85f4a41a5abc4de521faae4ae544ec",
+      "bundle": "bundles/poweronrecord__kneser-pebbling.tar.gz",
+      "bundle_bytes": 72760,
+      "lean_files": 33,
+      "sha256": "0fe1f010a43eb94c394c9ba790cef6a1497d99d6d4d83d17a7c673cb4f5a2d9e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:34Z"
+    },
+    "structural-explainability/se-theory-persistence": {
+      "full_name": "structural-explainability/se-theory-persistence",
+      "head_sha": "92cfdc0913eea89db3e408ededcb6765efc677b3",
+      "bundle": "bundles/structural-explainability__se-theory-persistence.tar.gz",
+      "bundle_bytes": 50088,
+      "lean_files": 41,
+      "sha256": "b344bd3dc96b94d1221952d913aa362642b79e7bc0d78245e28a6c845fa1688e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:35Z"
+    },
+    "opencompl/valaig": {
+      "full_name": "opencompl/valaig",
+      "head_sha": "89b546176a0eb0974bdc1d8c6bbdbb2435f4b333",
+      "bundle": "bundles/opencompl__valaig.tar.gz",
+      "bundle_bytes": 101415,
+      "lean_files": 64,
+      "sha256": "822c8dfbc3f2f7f6e776a0e211f981724214f7bac6a71e238e0902fb04de5543",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:35Z"
+    },
+    "Mega-Therion/MVPC-X": {
+      "full_name": "Mega-Therion/MVPC-X",
+      "head_sha": "16effaad762599c3fda9ff9f4cfc96976bb5939b",
+      "bundle": "bundles/Mega-Therion__MVPC-X.tar.gz",
+      "bundle_bytes": 3512,
+      "lean_files": 5,
+      "sha256": "9d5e1fb89987ade1fd3ae3d6278db4fd6bed88077e83eae1639f5be92c1d35ea",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:35Z"
+    },
+    "gpartin/LeanMetricDerivation": {
+      "full_name": "gpartin/LeanMetricDerivation",
+      "head_sha": "0216a39463d289ab284e594c0289620da963a821",
+      "bundle": "bundles/gpartin__LeanMetricDerivation.tar.gz",
+      "bundle_bytes": 61434,
+      "lean_files": 47,
+      "sha256": "ce632520dc36ec4930019a98604317362f70469b70f818c1d8555d2aa8bd875a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:35Z"
+    },
+    "gpartin/LeanLorentzInvariance": {
+      "full_name": "gpartin/LeanLorentzInvariance",
+      "head_sha": "d2cea3b95044102b065f4b05084300adc4433340",
+      "bundle": "bundles/gpartin__LeanLorentzInvariance.tar.gz",
+      "bundle_bytes": 79050,
+      "lean_files": 51,
+      "sha256": "79991b2fbf5f9031c197c99b03fee77bb069ee28e26b8e53252ffb6b4de51d88",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:35Z"
+    },
+    "yxchen-leo/trace-tilting-inequality": {
+      "full_name": "yxchen-leo/trace-tilting-inequality",
+      "head_sha": "5c1f2587146a71fe2c2ab74c0e80ff73b3a7a603",
+      "bundle": "bundles/yxchen-leo__trace-tilting-inequality.tar.gz",
+      "bundle_bytes": 83406,
+      "lean_files": 26,
+      "sha256": "a36ca1b43415c476530e4e5fd92b45868fc3059a0d549890f66db1c3e9e0819e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:35Z"
+    },
+    "kazah-png/athanor": {
+      "full_name": "kazah-png/athanor",
+      "head_sha": "18473217d9781793920329b4ccd099784091c41b",
+      "bundle": "bundles/kazah-png__athanor.tar.gz",
+      "bundle_bytes": 18034,
+      "lean_files": 9,
+      "sha256": "98c6172579ec496dc80b856000cd5c3ae11579820577f37f6e0d5acbf774bc38",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:36Z"
+    },
+    "kim-em/lean-tidy": {
+      "full_name": "kim-em/lean-tidy",
+      "head_sha": "6c1d46de6cff05e1c2c4c9692af812bca3e13b6c",
+      "bundle": "bundles/kim-em__lean-tidy.tar.gz",
+      "bundle_bytes": 11640,
+      "lean_files": 24,
+      "sha256": "06db855b135c1938a804483738f066f9b504e548266da2150e3c0dc7b4cd557f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:36Z"
     }
   }
 }
