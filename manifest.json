@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-28T06:49:25Z",
+  "updated_at_utc": "2026-12-28T06:49:32Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -27305,13 +27305,13 @@
     },
     "mathdiscoveries/arxiv-1701-04472-fixed-points-morphisms": {
       "full_name": "mathdiscoveries/arxiv-1701-04472-fixed-points-morphisms",
-      "head_sha": "5fd0cb46229797550920f7525c238cc5d787823b",
+      "head_sha": "76fee53ed95f2d232199d1b17342fb3db455dc60",
       "bundle": "bundles/mathdiscoveries__arxiv-1701-04472-fixed-points-morphisms.tar.gz",
-      "bundle_bytes": 27520,
+      "bundle_bytes": 27516,
       "lean_files": 7,
-      "sha256": "e576ceeb758930be6072f6b0e8724d01b6a40c066ab73245f7ed4d869847cc58",
+      "sha256": "6a0122dc7d04d3e22d15f7176c52c52ead9fcbaf1f867cfa2ab75a85055c55f9",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T12:34:20Z"
+      "updated_at_utc": "2026-12-28T06:49:21Z"
     },
     "haoruilee/jsp-000728-lean": {
       "full_name": "haoruilee/jsp-000728-lean",
@@ -39305,13 +39305,13 @@
     },
     "raidwaleed/formal-conjectures-proofs-2": {
       "full_name": "raidwaleed/formal-conjectures-proofs-2",
-      "head_sha": "1bbe9eb97ec41b709da81402cd2310175d5887ea",
+      "head_sha": "023be5af45a292c322995ad1a5ad4ce5f21b0918",
       "bundle": "bundles/raidwaleed__formal-conjectures-proofs-2.tar.gz",
-      "bundle_bytes": 43633,
+      "bundle_bytes": 44424,
       "lean_files": 9,
-      "sha256": "22f6acf5c78b93afb7c05d9ad3b600c796c80aa9d974c1c249cabe86541b7eea",
+      "sha256": "74be2514d2755f3ce96243d7e0d221caacaceecfb730d8d13423e1dc17c2cca9",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:34:48Z"
+      "updated_at_utc": "2026-12-28T06:49:21Z"
     },
     "robertbsmith/integral-box-uniqueness": {
       "full_name": "robertbsmith/integral-box-uniqueness",
@@ -60512,6 +60512,136 @@
       "sha256": "a018df7da4269ad7d550ea9e4579c6093901ef21b956ed9596327aa10eeaa8d0",
       "status": "updated",
       "updated_at_utc": "2026-12-28T06:49:20Z"
+    },
+    "avigad/lafny-experiments": {
+      "full_name": "avigad/lafny-experiments",
+      "head_sha": "e39b1e3a555b9066a48652a8b602cd3a2a5c7f9e",
+      "bundle": "bundles/avigad__lafny-experiments.tar.gz",
+      "bundle_bytes": 25806,
+      "lean_files": 20,
+      "sha256": "7ed4b6c26cd6098177b922661163d900ea7d0fff95b41ddb32a51efe461bc869",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:20Z"
+    },
+    "rookie-joe/automatic-lean4-compilation": {
+      "full_name": "rookie-joe/automatic-lean4-compilation",
+      "head_sha": "73b4a45802b011092e6504f93940cbb9831599ab",
+      "bundle": "bundles/rookie-joe__automatic-lean4-compilation.tar.gz",
+      "bundle_bytes": 22496,
+      "lean_files": 13,
+      "sha256": "ee818282f6a63d5baa71b180ac336a64060f8e53eb12af4d6ee81dbd339cd29c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:21Z"
+    },
+    "HLC040208/imo-geometry-lean4": {
+      "full_name": "HLC040208/imo-geometry-lean4",
+      "head_sha": "448655a8ce6905915eb2db7dad90e879af422b00",
+      "bundle": "bundles/HLC040208__imo-geometry-lean4.tar.gz",
+      "bundle_bytes": 34772,
+      "lean_files": 44,
+      "sha256": "fd02edb4e4ff67870b7544aed8c4a3d5f997f4e3b59381506b48add488eeb58d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:21Z"
+    },
+    "doomslide/baby-compiler": {
+      "full_name": "doomslide/baby-compiler",
+      "head_sha": "f8d8e91dc9488200ac8d631861b9b9cc0c7fa633",
+      "bundle": "bundles/doomslide__baby-compiler.tar.gz",
+      "bundle_bytes": 13688,
+      "lean_files": 17,
+      "sha256": "f9c5e479be2ebb66222892bbcad1e0aac4aa8dc508f6afba7dff39ef4f86be8c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:21Z"
+    },
+    "Jun2M/LeanAoC2024": {
+      "full_name": "Jun2M/LeanAoC2024",
+      "head_sha": "82fdcdad66deb380b6e6deca9a504cf5889de197",
+      "bundle": "bundles/Jun2M__LeanAoC2024.tar.gz",
+      "bundle_bytes": 3691,
+      "lean_files": 11,
+      "sha256": "8be9e578bc67b0e1c4b58f9e53fd62abc415a73d32fcc625992650f09446a45e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:21Z"
+    },
+    "josojo/Lean4Repl": {
+      "full_name": "josojo/Lean4Repl",
+      "head_sha": "2ab541e3756033fcd06743c6d0d696a14231db8b",
+      "bundle": "bundles/josojo__Lean4Repl.tar.gz",
+      "bundle_bytes": 31470,
+      "lean_files": 5,
+      "sha256": "863b4f2c508a1dbb0fbc1ac531a3d08d5af88969eb23fc2a19bb9755cf1f125d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:21Z"
+    },
+    "rohanbalani/quantum-walk-mixing": {
+      "full_name": "rohanbalani/quantum-walk-mixing",
+      "head_sha": "243a5fc0aa08f7f56e6b1b143d2bef94d7d62495",
+      "bundle": "bundles/rohanbalani__quantum-walk-mixing.tar.gz",
+      "bundle_bytes": 46064,
+      "lean_files": 10,
+      "sha256": "ed6142646167c85f0f0d7daa2e9a6eb92fd8c1965114e7876fec444b91f108dd",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:21Z"
+    },
+    "janhubicka/lean-density-hales-jewett": {
+      "full_name": "janhubicka/lean-density-hales-jewett",
+      "head_sha": "a7d4063edf08a38c14c5c45460ce25e446874b4b",
+      "bundle": "bundles/janhubicka__lean-density-hales-jewett.tar.gz",
+      "bundle_bytes": 43421,
+      "lean_files": 21,
+      "sha256": "60b4f1e8d3432a4c4913848fc87d139b5c715a85ba9d7283f90da142b0291e7c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:21Z"
+    },
+    "timorbit/Gossip-in-Lean": {
+      "full_name": "timorbit/Gossip-in-Lean",
+      "head_sha": "07bf9670c3522f21561d071c960aecd4819364bf",
+      "bundle": "bundles/timorbit__Gossip-in-Lean.tar.gz",
+      "bundle_bytes": 9903,
+      "lean_files": 5,
+      "sha256": "09213ebdc642366c8c9d6286cf00bef11895175970812d33588cb3a8c4807778",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:21Z"
+    },
+    "TOTBWF/lean-rz": {
+      "full_name": "TOTBWF/lean-rz",
+      "head_sha": "dab15112bb5d6ee96bf253dfd8a59324ea636c4c",
+      "bundle": "bundles/TOTBWF__lean-rz.tar.gz",
+      "bundle_bytes": 28270,
+      "lean_files": 32,
+      "sha256": "163b51381f1bf53f28c7f8a95bb977557d6a8261eb74a55196abb95ac41ba782",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:21Z"
+    },
+    "merely-true/merely-true": {
+      "full_name": "merely-true/merely-true",
+      "head_sha": "f4ff319d4622f410e001ebab016c4e7d23f9cd97",
+      "bundle": "bundles/merely-true__merely-true.tar.gz",
+      "bundle_bytes": 146449,
+      "lean_files": 42,
+      "sha256": "6fd55ccdb738f3a5252d27c62ddd21540aba9a4b8c36bfac98e71ac7a0da81d6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:21Z"
+    },
+    "pointsgame/points-lean": {
+      "full_name": "pointsgame/points-lean",
+      "head_sha": "ccf99b37c1a58709974a3ee016ce088a1dfb0d11",
+      "bundle": "bundles/pointsgame__points-lean.tar.gz",
+      "bundle_bytes": 7801,
+      "lean_files": 8,
+      "sha256": "3efc4b7a5eefce4258072965e81a231092ed599d79f92694d65659a2fdc00945",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:21Z"
+    },
+    "aetilley/banach-tarski": {
+      "full_name": "aetilley/banach-tarski",
+      "head_sha": "a920deea0a3f3207049f8201fc1e7a0bb8cf4c93",
+      "bundle": "bundles/aetilley__banach-tarski.tar.gz",
+      "bundle_bytes": 63631,
+      "lean_files": 8,
+      "sha256": "20a9f577a1a4058969dd41852ed00f55efd89691e302861d6589a7a356626139",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:21Z"
     }
   }
 }
