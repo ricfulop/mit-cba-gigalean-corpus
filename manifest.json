@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-28T06:49:32Z",
+  "updated_at_utc": "2026-12-28T06:49:39Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -26455,13 +26455,13 @@
     },
     "mathdiscoveries/arxiv-1604-07035-faber-harris-isolation-extremals": {
       "full_name": "mathdiscoveries/arxiv-1604-07035-faber-harris-isolation-extremals",
-      "head_sha": "94f950fe1c566906751363d805c6a190ba171571",
+      "head_sha": "ce480c9d1b5f3bef05efdda8815bf9cb2d8f4974",
       "bundle": "bundles/mathdiscoveries__arxiv-1604-07035-faber-harris-isolation-extremals.tar.gz",
-      "bundle_bytes": 54453,
+      "bundle_bytes": 54460,
       "lean_files": 9,
-      "sha256": "47bf8f68a46917d9f0f3e5d9e680a32e2fcecf4c8a3a681f40f63020b6775535",
+      "sha256": "8063160cc4131244f0985d13e4cee332eff457059c0fde9fe42ab6fce59be346",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T12:34:28Z"
+      "updated_at_utc": "2026-12-28T06:49:22Z"
     },
     "skyho0526/doubled-spike-representability-disproof": {
       "full_name": "skyho0526/doubled-spike-representability-disproof",
@@ -32845,13 +32845,13 @@
     },
     "fgdorais/batteries-finite-streams": {
       "full_name": "fgdorais/batteries-finite-streams",
-      "head_sha": "98f757e1565d77c8326276eb68394940719e524c",
+      "head_sha": "dc6c7839a3ed67afcf2cb0e70691f701088f6691",
       "bundle": "bundles/fgdorais__batteries-finite-streams.tar.gz",
-      "bundle_bytes": 18118,
+      "bundle_bytes": 18119,
       "lean_files": 10,
-      "sha256": "aa83ed8fabaf31390744ddd3755ef78dca163f8730a61b958bf4a30f4fbf8fcd",
+      "sha256": "1ddefea0dbf61fe810c10fcd77ea1aec1e2bb1b2b9a98638678cc5ee6d3f026f",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T12:35:17Z"
+      "updated_at_utc": "2026-12-28T06:49:22Z"
     },
     "tdzl2003/LeanEuclid": {
       "full_name": "tdzl2003/LeanEuclid",
@@ -35325,13 +35325,13 @@
     },
     "mathdiscoveries/odd-length-rim-hook-game-the-grundy-value-is-lam": {
       "full_name": "mathdiscoveries/odd-length-rim-hook-game-the-grundy-value-is-lam",
-      "head_sha": "9a52a5542a6e9e46abbb446ad940ceefe5264310",
+      "head_sha": "c314adf8a0f1d22cb8cec86b9c3cdc15ffed549a",
       "bundle": "bundles/mathdiscoveries__odd-length-rim-hook-game-the-grundy-value-is-lam.tar.gz",
-      "bundle_bytes": 36143,
+      "bundle_bytes": 36145,
       "lean_files": 10,
-      "sha256": "ddac30a122c902e2d2b09d4035142c6ec33409d089d82f8491959b7238f88ca6",
+      "sha256": "7d5e3a2bfea29833a30b6066952a1bfd55ad45eaf834420f4794524d9c55a824",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:10Z"
+      "updated_at_utc": "2026-12-28T06:49:22Z"
     },
     "rolottr/erdos-699-binomial-gcd": {
       "full_name": "rolottr/erdos-699-binomial-gcd",
@@ -35525,13 +35525,13 @@
     },
     "mathdiscoveries/arxiv-1712-08910-walrasian-dynamics-in-multi-uni-synthesis": {
       "full_name": "mathdiscoveries/arxiv-1712-08910-walrasian-dynamics-in-multi-uni-synthesis",
-      "head_sha": "2c4bc1c7bbebd23d88f2bc001aef7a32ae924857",
+      "head_sha": "dd4e446447857e248fa538044cde8ada3266b1cf",
       "bundle": "bundles/mathdiscoveries__arxiv-1712-08910-walrasian-dynamics-in-multi-uni-synthesis.tar.gz",
-      "bundle_bytes": 77820,
+      "bundle_bytes": 77818,
       "lean_files": 11,
-      "sha256": "aec34095c84e7af2b0d73608c52018084250a434aa70f1436be2bf99e2d86873",
+      "sha256": "b571f803ebf0576c24d9e5916e3410967b5fe88b3460901c5aa9c9833d49e685",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T12:34:31Z"
+      "updated_at_utc": "2026-12-28T06:49:22Z"
     },
     "saiarung27/branch-number-separation": {
       "full_name": "saiarung27/branch-number-separation",
@@ -40675,13 +40675,13 @@
     },
     "mathdiscoveries/dobbins-lee-order-type-three-interior": {
       "full_name": "mathdiscoveries/dobbins-lee-order-type-three-interior",
-      "head_sha": "8bbc3628046bc27fecc2f0a2fef1778827228cd3",
+      "head_sha": "964a3b3db8733b4fca82dc426785c86ba03b61d6",
       "bundle": "bundles/mathdiscoveries__dobbins-lee-order-type-three-interior.tar.gz",
-      "bundle_bytes": 42041,
+      "bundle_bytes": 42046,
       "lean_files": 10,
-      "sha256": "6a3594ee4e909df3f7ae26ec92219f9cf7e9cdc0a7f7bbb8fa60c46620a1344e",
+      "sha256": "f64c02cc8ca626ba0221cebf1a0aad05ac7c78028349f05d72c68d2b29627755",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:35:07Z"
+      "updated_at_utc": "2026-12-28T06:49:22Z"
     },
     "Arthur742Ramos/quantitative-individual-sufficiency-lean": {
       "full_name": "Arthur742Ramos/quantitative-individual-sufficiency-lean",
@@ -60642,6 +60642,106 @@
       "sha256": "20a9f577a1a4058969dd41852ed00f55efd89691e302861d6589a7a356626139",
       "status": "updated",
       "updated_at_utc": "2026-12-28T06:49:21Z"
+    },
+    "Lymm37/eye-messages": {
+      "full_name": "Lymm37/eye-messages",
+      "head_sha": "184bea7e633e8cddd46ad56fa51bc9969d5c0da8",
+      "bundle": "bundles/Lymm37__eye-messages.tar.gz",
+      "bundle_bytes": 77128,
+      "lean_files": 42,
+      "sha256": "a8a149a40a35ba885188c766be83ce1d8945d7d7f9b7251c77fcf2b0f1e6cdd4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:22Z"
+    },
+    "bicmr-ai4math/group3-algebraic_integers_of_Q_adjoin_sqrt_-3_is_PID": {
+      "full_name": "bicmr-ai4math/group3-algebraic_integers_of_Q_adjoin_sqrt_-3_is_PID",
+      "head_sha": "32732d03ed3a5053c4719c69636acedaaa845c7c",
+      "bundle": "bundles/bicmr-ai4math__group3-algebraic_integers_of_Q_adjoin_sqrt_-3_is_PID.tar.gz",
+      "bundle_bytes": 28985,
+      "lean_files": 7,
+      "sha256": "355cd2268c0526b7a5b0cbe8e390a26c2ba53e58002071a9e49b8143b2dcb67b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:22Z"
+    },
+    "sfmqrb/lean-verifications-firstfit-intervals": {
+      "full_name": "sfmqrb/lean-verifications-firstfit-intervals",
+      "head_sha": "0e80e3e69cfd1a4841b4c7cf093514e0dd04d6eb",
+      "bundle": "bundles/sfmqrb__lean-verifications-firstfit-intervals.tar.gz",
+      "bundle_bytes": 77029,
+      "lean_files": 47,
+      "sha256": "6da7fad664e48dc3946d27c82d0983bedddae2c1128c558c30e1f76249ea298c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:22Z"
+    },
+    "wand125/problem-solving": {
+      "full_name": "wand125/problem-solving",
+      "head_sha": "edb1916101320ba0d9e97a18c1a5bb9546122b47",
+      "bundle": "bundles/wand125__problem-solving.tar.gz",
+      "bundle_bytes": 45154,
+      "lean_files": 23,
+      "sha256": "39b87577a0557bf34e6dc0c75c689c846a93263f7663a81facd8b4d7fa5e32ba",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:22Z"
+    },
+    "658060/topos": {
+      "full_name": "658060/topos",
+      "head_sha": "18236e687937ca65ef1ed08c1b3001662344fb0b",
+      "bundle": "bundles/658060__topos.tar.gz",
+      "bundle_bytes": 15149,
+      "lean_files": 7,
+      "sha256": "865f1c20c08fd57ac40f262c6fbda4b578f78b20f88be69b24fed1a0c0f4a40c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:22Z"
+    },
+    "AviCraimer/relational-calculus-library-lean4": {
+      "full_name": "AviCraimer/relational-calculus-library-lean4",
+      "head_sha": "cdeb6527170d46d8f8c4eb9883b15fed3f9169d3",
+      "bundle": "bundles/AviCraimer__relational-calculus-library-lean4.tar.gz",
+      "bundle_bytes": 22293,
+      "lean_files": 21,
+      "sha256": "845aa302ef9dd14ff527d4800b6f8d694c5ac1e1f9ea75636290c7794bd2f14b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:22Z"
+    },
+    "sdiehl/aoc-2025-lean": {
+      "full_name": "sdiehl/aoc-2025-lean",
+      "head_sha": "e0beb20703f8a344b3ff052278231e84cec31525",
+      "bundle": "bundles/sdiehl__aoc-2025-lean.tar.gz",
+      "bundle_bytes": 13689,
+      "lean_files": 18,
+      "sha256": "274ab7a849715608f03fe6c49314715882f23dbc7f2c4579d337fa70cf9c80f1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:22Z"
+    },
+    "HeywoodGeblomi/mplus-chain-lean": {
+      "full_name": "HeywoodGeblomi/mplus-chain-lean",
+      "head_sha": "6cff8861b5456d819a2514039e0b3b3b7a9adf1f",
+      "bundle": "bundles/HeywoodGeblomi__mplus-chain-lean.tar.gz",
+      "bundle_bytes": 81966,
+      "lean_files": 11,
+      "sha256": "b5f1436695e71b438c680a37bf13b05950fe235da2497f69b040f7a8a3defe88",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:22Z"
+    },
+    "lucamu/pfv-adders-lean": {
+      "full_name": "lucamu/pfv-adders-lean",
+      "head_sha": "d1d9c517f5c121f3392d62e3f80c1fca96cceb6d",
+      "bundle": "bundles/lucamu__pfv-adders-lean.tar.gz",
+      "bundle_bytes": 67791,
+      "lean_files": 22,
+      "sha256": "7fed12a9b2537fdbf4f8f556d3f03dc0ca1bbfa515c8cf98a8ee314bde1f65d7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:22Z"
+    },
+    "leanprover/nauty-ffi": {
+      "full_name": "leanprover/nauty-ffi",
+      "head_sha": "5acf80ba8ba4b5b4d85f08fe40c097bfbe47a92f",
+      "bundle": "bundles/leanprover__nauty-ffi.tar.gz",
+      "bundle_bytes": 14745,
+      "lean_files": 7,
+      "sha256": "c9c06d9c22dc1d0c916e418d547e64282f1d652135cae169f17b896fb5b282dd",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:22Z"
     }
   }
 }
