@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-28T00:48:34Z",
+  "updated_at_utc": "2026-12-28T00:48:40Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -35515,13 +35515,13 @@
     },
     "m-ow/cr-lambda-pi-lr": {
       "full_name": "m-ow/cr-lambda-pi-lr",
-      "head_sha": "b2bde215d89e09e3c83252ce00e301861ad27761",
+      "head_sha": "cc616e47d49aa95b2cdbf066f276f395dd5937eb",
       "bundle": "bundles/m-ow__cr-lambda-pi-lr.tar.gz",
-      "bundle_bytes": 103123,
+      "bundle_bytes": 103152,
       "lean_files": 34,
-      "sha256": "81374e6d4677a30198d4c66c164f4b7b194f6d1af8c58fa8f6764335e9fee149",
+      "sha256": "09c6825870a370ed9c932b01624b97b78f50f452585db848f28bad75415c795a",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:12Z"
+      "updated_at_utc": "2026-12-28T00:48:31Z"
     },
     "mathdiscoveries/arxiv-1712-08910-walrasian-dynamics-in-multi-uni-synthesis": {
       "full_name": "mathdiscoveries/arxiv-1712-08910-walrasian-dynamics-in-multi-uni-synthesis",
@@ -57552,6 +57552,146 @@
       "sha256": "a4248cedf541e4050ae93041a18b11a4790f7f2f52bd7fecfd54b55a1613b86a",
       "status": "updated",
       "updated_at_utc": "2026-12-28T00:48:30Z"
+    },
+    "microsoft/AliveInLean": {
+      "full_name": "microsoft/AliveInLean",
+      "head_sha": "4b739dd6e4266b26a045613849df221374119871",
+      "bundle": "bundles/microsoft__AliveInLean.tar.gz",
+      "bundle_bytes": 75522,
+      "lean_files": 30,
+      "sha256": "56f9b99ed945c7adfdc832a6d6b80c9b178294f1bccb246104211ac8fa255178",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:30Z"
+    },
+    "mdr/aoc-2024": {
+      "full_name": "mdr/aoc-2024",
+      "head_sha": "d99074199f2cdf4ce6e608cd790c2ae817707c2e",
+      "bundle": "bundles/mdr__aoc-2024.tar.gz",
+      "bundle_bytes": 14143,
+      "lean_files": 57,
+      "sha256": "2879dec2df6cac19393d2dd36db24a1e0de52d4e5437a94ce3ab514b50d28eb4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:31Z"
+    },
+    "UniversalAlgebra/lean-ualib": {
+      "full_name": "UniversalAlgebra/lean-ualib",
+      "head_sha": "ab9cbddbb5bdf1eeac4b0d5994bd6cad2a3665d4",
+      "bundle": "bundles/UniversalAlgebra__lean-ualib.tar.gz",
+      "bundle_bytes": 16205,
+      "lean_files": 9,
+      "sha256": "1ad5806b081c773b2554f18afdd710307063bac94d47c8332e0cb916d156ca98",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:31Z"
+    },
+    "leanprover-community/tutorials": {
+      "full_name": "leanprover-community/tutorials",
+      "head_sha": "cf6d067632cedda813d880eaf730324d021c653e",
+      "bundle": "bundles/leanprover-community__tutorials.tar.gz",
+      "bundle_bytes": 56849,
+      "lean_files": 23,
+      "sha256": "e0ed4e7b896f93dcaba42300b2f8462b7a58c0051d7c529de8b95b60929e349e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:31Z"
+    },
+    "AccessNotEssence/topos-of-spaces": {
+      "full_name": "AccessNotEssence/topos-of-spaces",
+      "head_sha": "5cbfc5f81eeb0bca0576476535e491cf535c8276",
+      "bundle": "bundles/AccessNotEssence__topos-of-spaces.tar.gz",
+      "bundle_bytes": 26162,
+      "lean_files": 7,
+      "sha256": "9fdf73e81718f79b9ba7adea1aaa64ce89f89fc0a00eecacb6fe12d47bcade90",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:31Z"
+    },
+    "lean-ja/lean-by-example-legacy": {
+      "full_name": "lean-ja/lean-by-example-legacy",
+      "head_sha": "df5a7c42b4d8f53cbe9cd3ca363689b71b80054a",
+      "bundle": "bundles/lean-ja__lean-by-example-legacy.tar.gz",
+      "bundle_bytes": 25792,
+      "lean_files": 39,
+      "sha256": "9e6969fc118ff7b5eb7695500b022abcbc74aecec67a550a786d318a43593e3d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:31Z"
+    },
+    "smorel394/ProjectiveSpace_lean4": {
+      "full_name": "smorel394/ProjectiveSpace_lean4",
+      "head_sha": "71e4c847425c66899c3d44f97de96a45938bb9d1",
+      "bundle": "bundles/smorel394__ProjectiveSpace_lean4.tar.gz",
+      "bundle_bytes": 55577,
+      "lean_files": 19,
+      "sha256": "3689ec956b11971392acef756be6acff24f186bf43667e945cae7f69dd4cdfa6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:31Z"
+    },
+    "zkpstandard/wg-plonkish": {
+      "full_name": "zkpstandard/wg-plonkish",
+      "head_sha": "58e18d83d1e9102b8e6894e1f514ef585246e1fb",
+      "bundle": "bundles/zkpstandard__wg-plonkish.tar.gz",
+      "bundle_bytes": 9087,
+      "lean_files": 4,
+      "sha256": "8652baea773893659240217b8c68e739b5b366c4dce207b6b5730836f3290908",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:31Z"
+    },
+    "fadoss/maude2lean": {
+      "full_name": "fadoss/maude2lean",
+      "head_sha": "ed56342c68043894d5726f98dcfb19b9b732d7b5",
+      "bundle": "bundles/fadoss__maude2lean.tar.gz",
+      "bundle_bytes": 51428,
+      "lean_files": 15,
+      "sha256": "e92a764f652c8b66515fdee1fceee54f1d3467e435bff578d711a46f2c014956",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:31Z"
+    },
+    "yannick-cw/korb": {
+      "full_name": "yannick-cw/korb",
+      "head_sha": "9069f532cdb8be93becd440378a18a42ffcae0fa",
+      "bundle": "bundles/yannick-cw__korb.tar.gz",
+      "bundle_bytes": 6429,
+      "lean_files": 3,
+      "sha256": "f846eae1b09279f0bc629142a797cd57198f296d9f14ea2a3c0e76a0ee2a8d07",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:31Z"
+    },
+    "ybzhang-nxu/amplitude-complexity-barriers": {
+      "full_name": "ybzhang-nxu/amplitude-complexity-barriers",
+      "head_sha": "abce98556f5015dfe05e0192855160fedda7a945",
+      "bundle": "bundles/ybzhang-nxu__amplitude-complexity-barriers.tar.gz",
+      "bundle_bytes": 133010,
+      "lean_files": 52,
+      "sha256": "bbfc92b79574061b7692c9ca0d349686c3cf0e0706a3b330ac18f82b0ca8c6e5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:32Z"
+    },
+    "dselsam/binport": {
+      "full_name": "dselsam/binport",
+      "head_sha": "aef374df0e169e2c3f1dc911de240c076315805c",
+      "bundle": "bundles/dselsam__binport.tar.gz",
+      "bundle_bytes": 26051,
+      "lean_files": 28,
+      "sha256": "b3c7919d504479a41f86fb2836d20c5ea0f4ea381fa320d5f45220134179183a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:32Z"
+    },
+    "argmaxin/xrcu": {
+      "full_name": "argmaxin/xrcu",
+      "head_sha": "d7a2757a245495d0ba09f18ac56d2ef4441fc62fa5d8b7569318e608d6c8836a",
+      "bundle": "bundles/argmaxin__xrcu.tar.gz",
+      "bundle_bytes": 16719,
+      "lean_files": 1,
+      "sha256": "433663ed90f700663d401c41f904eefdcd7a17ca08a776315416a4f5e49275c1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:32Z"
+    },
+    "Drodt/Rust-LAGC": {
+      "full_name": "Drodt/Rust-LAGC",
+      "head_sha": "b10e7000d23400bca770924163e8c520b443feb7",
+      "bundle": "bundles/Drodt__Rust-LAGC.tar.gz",
+      "bundle_bytes": 33759,
+      "lean_files": 14,
+      "sha256": "a3e385b3092ba1c784ba3e8df17385ed8faa9c2934ac97d5f7995cb88da34839",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:32Z"
     }
   }
 }
