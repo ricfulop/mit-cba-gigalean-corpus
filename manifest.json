@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-28T00:49:26Z",
+  "updated_at_utc": "2026-12-28T00:49:31Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -26315,13 +26315,13 @@
     },
     "ethereum/lean-xmss": {
       "full_name": "ethereum/lean-xmss",
-      "head_sha": "1ae569807d1783f778be35db40db5a3456584216",
+      "head_sha": "94ad083f6ecf22098868c180d9776a14167f7229",
       "bundle": "bundles/ethereum__lean-xmss.tar.gz",
-      "bundle_bytes": 1365031,
+      "bundle_bytes": 1365028,
       "lean_files": 270,
-      "sha256": "c488f396c281d2cc31a41ba4ed7a350dcd3ff1a456b797916769af5e81476929",
+      "sha256": "5b16dd43308021641c6145f2543067b34e17bb64307fe804fcdd8fd44b8bde32",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T18:34:57Z"
+      "updated_at_utc": "2026-12-28T00:48:59Z"
     },
     "silverdavi/lonely-runner": {
       "full_name": "silverdavi/lonely-runner",
@@ -29115,13 +29115,13 @@
     },
     "lucianjasperdomeisen/beat-lieb": {
       "full_name": "lucianjasperdomeisen/beat-lieb",
-      "head_sha": "c8b19653296916cf5f0909c9fb13bb9654779d92",
+      "head_sha": "3a599484885ed19f1d0deaf6b699d2819aa7d35d",
       "bundle": "bundles/lucianjasperdomeisen__beat-lieb.tar.gz",
-      "bundle_bytes": 2362421,
+      "bundle_bytes": 2362773,
       "lean_files": 259,
-      "sha256": "379721e7ffbdd9b76f043bc0f15d9354f03ffae605bca41af5d24fe71fa9a6e3",
+      "sha256": "26322c698e8636c0774b72026c87b4a8db0a6360b20b309eac9cefd171200390",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:42:00Z"
+      "updated_at_utc": "2026-12-28T00:48:58Z"
     },
     "haoruilee/jsp-000711-lean": {
       "full_name": "haoruilee/jsp-000711-lean",
@@ -58842,6 +58842,136 @@
       "sha256": "12bc65cf8645a5e73848169857becb667008e8daeb30d4272b8c7ddfd9cfbe9f",
       "status": "updated",
       "updated_at_utc": "2026-12-28T00:48:57Z"
+    },
+    "Volland/metastrudel": {
+      "full_name": "Volland/metastrudel",
+      "head_sha": "4d569dd870c7b8fb9d65d3fd867d8dc4a7714814",
+      "bundle": "bundles/Volland__metastrudel.tar.gz",
+      "bundle_bytes": 1261756,
+      "lean_files": 231,
+      "sha256": "6f0814eb7fce8363c8ceec1266555b0ed9f34978471f444df70aae51c574070e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:57Z"
+    },
+    "lividgreen/research-kit": {
+      "full_name": "lividgreen/research-kit",
+      "head_sha": "1f60d1927f8b7a5fdedf8c77b19ad1873005d238",
+      "bundle": "bundles/lividgreen__research-kit.tar.gz",
+      "bundle_bytes": 20648,
+      "lean_files": 1,
+      "sha256": "6e6aac64e8548c57e9efb2e03e5fcc3cc9c930c93e8334a27ec4818fa91ff4ec",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:58Z"
+    },
+    "matteobusi/margin": {
+      "full_name": "matteobusi/margin",
+      "head_sha": "196939e9802f8c8924a73d5019dbed71d2507de5",
+      "bundle": "bundles/matteobusi__margin.tar.gz",
+      "bundle_bytes": 263751,
+      "lean_files": 86,
+      "sha256": "fdfdd45beb9b3536be630a71accf3f32882552b8d3f1093b4e6b3094c8a13903",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:58Z"
+    },
+    "cedrati/Homometry": {
+      "full_name": "cedrati/Homometry",
+      "head_sha": "244b944a2c5b50a2bd1b54a8d538fc1ae4dc6632",
+      "bundle": "bundles/cedrati__Homometry.tar.gz",
+      "bundle_bytes": 143422,
+      "lean_files": 51,
+      "sha256": "4fcbcb052f2dfd74c3946b74443f390262bbfe5800eb7bfd67dc78225acc7d29",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:59Z"
+    },
+    "shnarazk/advent-of-code": {
+      "full_name": "shnarazk/advent-of-code",
+      "head_sha": "a8b8c4532dfaa3d0162a5f7e79646efaf2066a4d",
+      "bundle": "bundles/shnarazk__advent-of-code.tar.gz",
+      "bundle_bytes": 72126,
+      "lean_files": 73,
+      "sha256": "dd69ad4db5b8d92bb44d53e7caefa7f546fcb896dd560697c542e116213e79d8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:59Z"
+    },
+    "HemangKumawat/statera": {
+      "full_name": "HemangKumawat/statera",
+      "head_sha": "b24d421f708f26ad9d29b353d6abf4bab7d5446b",
+      "bundle": "bundles/HemangKumawat__statera.tar.gz",
+      "bundle_bytes": 111988,
+      "lean_files": 60,
+      "sha256": "1da8626dddfb92e16a8b91312ec27ed28342cb34269f15cf8ca37d6fa8efe42d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:59Z"
+    },
+    "dtumad/cslib": {
+      "full_name": "dtumad/cslib",
+      "head_sha": "f8acdb37c713b0124ad36b863f50c200a5f1cdba",
+      "bundle": "bundles/dtumad__cslib.tar.gz",
+      "bundle_bytes": 517135,
+      "lean_files": 344,
+      "sha256": "68ebc62021f0493681b8a7d8213310588e5df0470203db206335f45dcc10be1d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:59Z"
+    },
+    "kazzarai/keynes-treatise-lean-audit": {
+      "full_name": "kazzarai/keynes-treatise-lean-audit",
+      "head_sha": "78eef6bce680839be763ecc7d47eb899c8af4db2",
+      "bundle": "bundles/kazzarai__keynes-treatise-lean-audit.tar.gz",
+      "bundle_bytes": 836830,
+      "lean_files": 94,
+      "sha256": "5b038de81cc370e14d7665fa5b1b67f8ffaeaf6f03e0e3a000d4af0d4a6c1ccf",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:49:00Z"
+    },
+    "ssm123ssm/statClaim": {
+      "full_name": "ssm123ssm/statClaim",
+      "head_sha": "9b7fd9b89d9e73fbafe45048f20c34dcc43a2c31",
+      "bundle": "bundles/ssm123ssm__statClaim.tar.gz",
+      "bundle_bytes": 217599,
+      "lean_files": 100,
+      "sha256": "56e85da64bcfd923ea88bf2c247d4618804515f2a657e7f2b111700c08bd926b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:49:00Z"
+    },
+    "Stefan-Raffel/Polykontextural-Logische-Architektur": {
+      "full_name": "Stefan-Raffel/Polykontextural-Logische-Architektur",
+      "head_sha": "56ba8c0b0fd24a85e859ba270ba2628b60a51431",
+      "bundle": "bundles/Stefan-Raffel__Polykontextural-Logische-Architektur.tar.gz",
+      "bundle_bytes": 963732,
+      "lean_files": 245,
+      "sha256": "a567703f86ef82d64b05d1c96d89715e6e27e8807108824ca1fd2a3fe42905f9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:49:00Z"
+    },
+    "LakshitSinghBishtTM/xLaDe": {
+      "full_name": "LakshitSinghBishtTM/xLaDe",
+      "head_sha": "5f59c2679ee1a60fe04c146616be22e8d721eab7",
+      "bundle": "bundles/LakshitSinghBishtTM__xLaDe.tar.gz",
+      "bundle_bytes": 23105,
+      "lean_files": 9,
+      "sha256": "822c7687edf63f450f95e9ef5c089b4a4a35a63d43eae19febeafa5fccaf87f3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:49:00Z"
+    },
+    "YOUTH368/wowii-solved-problems": {
+      "full_name": "YOUTH368/wowii-solved-problems",
+      "head_sha": "f52a44fadd24eec196287b2cbfaf771cd5de3463",
+      "bundle": "bundles/YOUTH368__wowii-solved-problems.tar.gz",
+      "bundle_bytes": 3760766,
+      "lean_files": 1259,
+      "sha256": "3417c4d57077ca1502337a4b19eab6d46d5376a8ea7d8da487ca3dad77560c28",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:49:01Z"
+    },
+    "azenyxx/Bitcoin-Quantum-Shield": {
+      "full_name": "azenyxx/Bitcoin-Quantum-Shield",
+      "head_sha": "a6ff71b0c5a2621b9d7ae9e050a6033f6a96df05",
+      "bundle": "bundles/azenyxx__Bitcoin-Quantum-Shield.tar.gz",
+      "bundle_bytes": 70809,
+      "lean_files": 27,
+      "sha256": "09e9d42b2cf92a7d644493e3e6b3235d90ab85e39e65b8a8fe9c13b0ea15cd10",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:49:01Z"
     }
   }
 }
