@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-28T18:34:52Z",
+  "updated_at_utc": "2026-12-28T18:34:58Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -66412,6 +66412,156 @@
       "sha256": "fce724da76302f67b70b47d94e3f40164f6d7a47d574b98ad0a05b935d1fc786",
       "status": "updated",
       "updated_at_utc": "2026-12-28T18:34:34Z"
+    },
+    "future-ai-org/lean4-toolkit": {
+      "full_name": "future-ai-org/lean4-toolkit",
+      "head_sha": "3000700f8eefc329ab22dd46d8afbda5c9b15b84",
+      "bundle": "bundles/future-ai-org__lean4-toolkit.tar.gz",
+      "bundle_bytes": 7451,
+      "lean_files": 14,
+      "sha256": "82d72ce2137fcd62141a30850000f78b3ce3bd3febecb1c05b0cb691c760ee9c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:34Z"
+    },
+    "gaetanserre/KernelHom": {
+      "full_name": "gaetanserre/KernelHom",
+      "head_sha": "37dce0d3af739a177be750470e51fdb263d6bacb",
+      "bundle": "bundles/gaetanserre__KernelHom.tar.gz",
+      "bundle_bytes": 49648,
+      "lean_files": 37,
+      "sha256": "2fc6f3713632dd397722f6891eab9e501517132a91296e88e82520f6595530f5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:34Z"
+    },
+    "gleachkr/syb.lean": {
+      "full_name": "gleachkr/syb.lean",
+      "head_sha": "a5a8a28fc25b9cf254001b537dd984ed40eb8000",
+      "bundle": "bundles/gleachkr__syb.lean.tar.gz",
+      "bundle_bytes": 5517,
+      "lean_files": 6,
+      "sha256": "9c0c4061a6935d952fdb40c41e7c0d763af4384084a902c0cb9d254e988a1e95",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:34Z"
+    },
+    "guest2180/lean4-quantum": {
+      "full_name": "guest2180/lean4-quantum",
+      "head_sha": "fe605cf9a0772e91229d35e1f16e686799a5f3a3",
+      "bundle": "bundles/guest2180__lean4-quantum.tar.gz",
+      "bundle_bytes": 30834,
+      "lean_files": 10,
+      "sha256": "5ad24cc745eb72245117586f038b6fa99d7733d7b6a88dca2b302513028a0e96",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:34Z"
+    },
+    "goens/lean-metaprogramming-slides": {
+      "full_name": "goens/lean-metaprogramming-slides",
+      "head_sha": "afc39ee49b598d30d56f3df8cbf3b32753dc9d1c",
+      "bundle": "bundles/goens__lean-metaprogramming-slides.tar.gz",
+      "bundle_bytes": 3306,
+      "lean_files": 3,
+      "sha256": "022fcae638aa7401ad53ce54a091d0d89b9dd672ece5d84a0c5984a6c5f0462d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:34Z"
+    },
+    "hhboorstein/ClueLean": {
+      "full_name": "hhboorstein/ClueLean",
+      "head_sha": "9b6a74018362065058fe6ed248ede74d8f53ad8b",
+      "bundle": "bundles/hhboorstein__ClueLean.tar.gz",
+      "bundle_bytes": 6274,
+      "lean_files": 4,
+      "sha256": "2c5440cebb7f16bb25517e4775504e5eeded7b221f1c5e6eac5fae872b06ecf5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:35Z"
+    },
+    "holo-q/foom": {
+      "full_name": "holo-q/foom",
+      "head_sha": "aa9f50f3e292c837f571f099d35b9ec253224efd",
+      "bundle": "bundles/holo-q__foom.tar.gz",
+      "bundle_bytes": 13111,
+      "lean_files": 3,
+      "sha256": "9df97d17beff74aa04e905d0fb7ce6947b6c8f4918bd50fb23bca2483ccff913",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:35Z"
+    },
+    "hrmacbeth/symplectic": {
+      "full_name": "hrmacbeth/symplectic",
+      "head_sha": "acc509702046aaae6a3c9be4546d5735ad7450cf",
+      "bundle": "bundles/hrmacbeth__symplectic.tar.gz",
+      "bundle_bytes": 3516,
+      "lean_files": 6,
+      "sha256": "b054a3972ffc7ed604eca92fb8f565a8aaa00882dcba513588208f6d650a7104",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:35Z"
+    },
+    "hyeoniuwu/CiL": {
+      "full_name": "hyeoniuwu/CiL",
+      "head_sha": "3287a880f11fad06b657e022f8fd3288e300e627",
+      "bundle": "bundles/hyeoniuwu__CiL.tar.gz",
+      "bundle_bytes": 130649,
+      "lean_files": 38,
+      "sha256": "bb7ab082d6234f79ee3ef78958fce80352d8aa2651f5dd6e5f8812da0d73d781",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:35Z"
+    },
+    "ikelax/algebraic-complexity": {
+      "full_name": "ikelax/algebraic-complexity",
+      "head_sha": "267d8dbef7fa1d51f289bf8d46631d16c6c8fcda",
+      "bundle": "bundles/ikelax__algebraic-complexity.tar.gz",
+      "bundle_bytes": 11302,
+      "lean_files": 4,
+      "sha256": "cc8a27164c6308f6ead68f55088474172374364645a5b01c34db4b45d672ebf9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:35Z"
+    },
+    "hannahfechtner/braids_better": {
+      "full_name": "hannahfechtner/braids_better",
+      "head_sha": "ea7068a85cd4736efb7f458ca2e5c43e3b1d1728",
+      "bundle": "bundles/hannahfechtner__braids_better.tar.gz",
+      "bundle_bytes": 206208,
+      "lean_files": 116,
+      "sha256": "1c2448a6c9abfc0095b8427ac9b1a9a0a7e7b50155ac2e48537c513b0bf35e27",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:35Z"
+    },
+    "imaqtkatt/batata": {
+      "full_name": "imaqtkatt/batata",
+      "head_sha": "38b8b7b0f07670bdf35b9cd707ab10c0605282f0",
+      "bundle": "bundles/imaqtkatt__batata.tar.gz",
+      "bundle_bytes": 3131,
+      "lean_files": 7,
+      "sha256": "9041f7bc5454cfc5ce73c70f1a7d9eae6f6492bd93bc1ba376f8f3af1a40d97d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:35Z"
+    },
+    "imbrem/dlcf": {
+      "full_name": "imbrem/dlcf",
+      "head_sha": "92821d918cc45ceece3dad166a4c8998872586d8",
+      "bundle": "bundles/imbrem__dlcf.tar.gz",
+      "bundle_bytes": 11773,
+      "lean_files": 11,
+      "sha256": "d5931d70b9d7ca8f16c54e8d8fa5520332b381ed279545b15ead1cf67b481ed0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:36Z"
+    },
+    "input-output-hk/rnd-midgard": {
+      "full_name": "input-output-hk/rnd-midgard",
+      "head_sha": "98151eb90e113e7cab6870bd6379d2044f7e50cb",
+      "bundle": "bundles/input-output-hk__rnd-midgard.tar.gz",
+      "bundle_bytes": 159358,
+      "lean_files": 139,
+      "sha256": "1a4ad70d3829ab0bfc2e7872d9fa486f8950b81c474617f4812e7d078dcb960b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:36Z"
+    },
+    "ishiut/fo_zfc": {
+      "full_name": "ishiut/fo_zfc",
+      "head_sha": "bc2453ee286e4375827b17cfc0e4a0187ee0e09e",
+      "bundle": "bundles/ishiut__fo_zfc.tar.gz",
+      "bundle_bytes": 21012,
+      "lean_files": 10,
+      "sha256": "61155384d753de08c4ccd481f20ea4600afe7fb6ca4e03656ae0c2ab7fff3427",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:36Z"
     }
   }
 }
