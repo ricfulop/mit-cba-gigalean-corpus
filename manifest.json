@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-28T06:50:05Z",
+  "updated_at_utc": "2026-12-28T06:50:10Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -54505,13 +54505,13 @@
     },
     "exercism/lean": {
       "full_name": "exercism/lean",
-      "head_sha": "a227b4f450465d303a86eaa30eacad07e5b1c45e",
+      "head_sha": "2a031216736682b665df63788d4bd66ba3b9305d",
       "bundle": "bundles/exercism__lean.tar.gz",
-      "bundle_bytes": 491057,
+      "bundle_bytes": 491060,
       "lean_files": 1490,
-      "sha256": "becd328927ef6218fcb1a69a40efc9e613dd6e133777e80189d8aba6637dff04",
+      "sha256": "033ce8a7a5d4cdd2508bf40129d075a3cf344039d523ec191bca0f39c47473ff",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:34:34Z"
+      "updated_at_utc": "2026-12-28T06:49:29Z"
     },
     "levjj/esverify-theory": {
       "full_name": "levjj/esverify-theory",
@@ -61342,6 +61342,146 @@
       "sha256": "f4da3163fe01da848a24288c1ba993bc07848c1bcf1147bfb20c17b9a6ac678f",
       "status": "updated",
       "updated_at_utc": "2026-12-28T06:49:28Z"
+    },
+    "glin93/how-deep-should-we-retest": {
+      "full_name": "glin93/how-deep-should-we-retest",
+      "head_sha": "762070fda40382638e5221691ac530f62656feff",
+      "bundle": "bundles/glin93__how-deep-should-we-retest.tar.gz",
+      "bundle_bytes": 468485,
+      "lean_files": 493,
+      "sha256": "476659d5dd1e7032345b23fd73e881a973f67595a64b5e4d329275c942d5e83b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:28Z"
+    },
+    "linmuidanya/even-forest-lean": {
+      "full_name": "linmuidanya/even-forest-lean",
+      "head_sha": "f76a59cd86eb1d465d49213243e7eb272f098101",
+      "bundle": "bundles/linmuidanya__even-forest-lean.tar.gz",
+      "bundle_bytes": 310023,
+      "lean_files": 50,
+      "sha256": "b453821ccc8bfe5173754edd18af5da7cfc6a8c8f2cc1b0047c1890e70a0a6b4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:28Z"
+    },
+    "alainchmt/RingOfIntegersProject": {
+      "full_name": "alainchmt/RingOfIntegersProject",
+      "head_sha": "b2bfff66bb5354694df289dff1507f29a9271df2",
+      "bundle": "bundles/alainchmt__RingOfIntegersProject.tar.gz",
+      "bundle_bytes": 435585,
+      "lean_files": 641,
+      "sha256": "6b03545562f0d4108335e4894e71e9d798a0667a3c7bb14760fa9bc887d19ed8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:28Z"
+    },
+    "aSleepyTree/sequential-calibration-exponent": {
+      "full_name": "aSleepyTree/sequential-calibration-exponent",
+      "head_sha": "f8fe533789a550e1caae92c08ee3ce061085306f",
+      "bundle": "bundles/aSleepyTree__sequential-calibration-exponent.tar.gz",
+      "bundle_bytes": 218324,
+      "lean_files": 14,
+      "sha256": "a3124be46774b8874acbe2e412c0c1bc3e85084e48fb4ddb28783c1089d85ba6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:28Z"
+    },
+    "conao3/rust-sellaite": {
+      "full_name": "conao3/rust-sellaite",
+      "head_sha": "16549ba7f0ca9b40a08255278e286f71bbdf351b",
+      "bundle": "bundles/conao3__rust-sellaite.tar.gz",
+      "bundle_bytes": 8349,
+      "lean_files": 5,
+      "sha256": "3fd40038e20dee8583811ece5b430c949a1326f5ef12d732203c27ed72e13dc1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:28Z"
+    },
+    "conao3/rust-cljsound": {
+      "full_name": "conao3/rust-cljsound",
+      "head_sha": "60d3c7b184e3dae36694847ed13fd2040504d2ec",
+      "bundle": "bundles/conao3__rust-cljsound.tar.gz",
+      "bundle_bytes": 41554,
+      "lean_files": 11,
+      "sha256": "3320d8bd625cb33ed6a6941f60dd256b75ae37e423db0edfa66dbe9747120d8b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:28Z"
+    },
+    "Biglup/cometa.lean": {
+      "full_name": "Biglup/cometa.lean",
+      "head_sha": "ee2ed88cc4598837f7513ce04f12c0b96480ff7e",
+      "bundle": "bundles/Biglup__cometa.lean.tar.gz",
+      "bundle_bytes": 245942,
+      "lean_files": 146,
+      "sha256": "d32c55aa7e5581202129f4175561874f606affdee7b9d41507a48dfa6f1e4c37",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:28Z"
+    },
+    "NUS-Math-Formalization/coxeter": {
+      "full_name": "NUS-Math-Formalization/coxeter",
+      "head_sha": "96af8aee7943ca8685ed1b00cc83a559ea389a97",
+      "bundle": "bundles/NUS-Math-Formalization__coxeter.tar.gz",
+      "bundle_bytes": 81509,
+      "lean_files": 41,
+      "sha256": "aa99478fe280434e5d03f0c83bc665f171b10bcbbfe43f76659893267c9d92d7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:28Z"
+    },
+    "Runitupshawty/matchmark": {
+      "full_name": "Runitupshawty/matchmark",
+      "head_sha": "cdaa89e832f3f456b7cf33a5e7bed60240734749",
+      "bundle": "bundles/Runitupshawty__matchmark.tar.gz",
+      "bundle_bytes": 208004,
+      "lean_files": 79,
+      "sha256": "9d0e07b11d29383c83784f4bd59820965e5bfc98027614481f074a92b89e42f3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:29Z"
+    },
+    "JamesKane/Vestra": {
+      "full_name": "JamesKane/Vestra",
+      "head_sha": "82c30fb9715148502c2e350358326a7f44371109",
+      "bundle": "bundles/JamesKane__Vestra.tar.gz",
+      "bundle_bytes": 157101,
+      "lean_files": 27,
+      "sha256": "05e85cde9da0cda3fb87be830eb0661078381b03a6674da8c85397f509052513",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:29Z"
+    },
+    "feixukeji/crystals-three-dimensions": {
+      "full_name": "feixukeji/crystals-three-dimensions",
+      "head_sha": "728d636052012a0abc6943bb6bd7bb09fc2a5e1a",
+      "bundle": "bundles/feixukeji__crystals-three-dimensions.tar.gz",
+      "bundle_bytes": 954429,
+      "lean_files": 104,
+      "sha256": "36a493d5d9b2573ac19b11a1de7e68a33a2da565c6ed925b8f199ab0fe222c6b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:29Z"
+    },
+    "x66ccff/threebody": {
+      "full_name": "x66ccff/threebody",
+      "head_sha": "1e2b5ba173c7c72ef060fe31b3e6400444aa8aa9",
+      "bundle": "bundles/x66ccff__threebody.tar.gz",
+      "bundle_bytes": 8839,
+      "lean_files": 3,
+      "sha256": "bc8f2aca2068bffdd7feb79370bc19cec4d3cc7da0b5c793bb5cff6f74f6d3a2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:29Z"
+    },
+    "conao3/rust-lsp-touchstone": {
+      "full_name": "conao3/rust-lsp-touchstone",
+      "head_sha": "b96c3c7cd1f1f36b7cb706dd02348b26f291c2c1",
+      "bundle": "bundles/conao3__rust-lsp-touchstone.tar.gz",
+      "bundle_bytes": 7108,
+      "lean_files": 3,
+      "sha256": "a7a362799a9502de2258e8009ec16875c8ed474198c61eefbb22ab0239fb375a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:29Z"
+    },
+    "SmaniaD/EntropyRealPowers": {
+      "full_name": "SmaniaD/EntropyRealPowers",
+      "head_sha": "abc204f2314fe82179ab8472a2cca8eb68d60cce",
+      "bundle": "bundles/SmaniaD__EntropyRealPowers.tar.gz",
+      "bundle_bytes": 481970,
+      "lean_files": 244,
+      "sha256": "762642d64bc821080e453c0f1ea0ef1591b127c1fc4e57443a89a1e87abdebe6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:29Z"
     }
   }
 }
