@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-28T18:35:25Z",
+  "updated_at_utc": "2026-12-28T18:35:30Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -19305,13 +19305,13 @@
     },
     "predictable-machines/lean4-tree-sitter": {
       "full_name": "predictable-machines/lean4-tree-sitter",
-      "head_sha": "ce42a7deeb0607fe3a77a2f54759d5ef1ddfa814",
+      "head_sha": "5cd96e4924f04e513f022d313179d31430d167ff",
       "bundle": "bundles/predictable-machines__lean4-tree-sitter.tar.gz",
-      "bundle_bytes": 19638,
+      "bundle_bytes": 19639,
       "lean_files": 40,
-      "sha256": "b498e7e6c4f4ce6b5507d550f5b970ee0e1a115c333449d40c83498525cf67e9",
+      "sha256": "8b07408b58b043b8c76eb620328302b1fb3c8f15149437b67fa6547ed2199fea",
       "status": "updated",
-      "updated_at_utc": "2026-12-21T00:53:04Z"
+      "updated_at_utc": "2026-12-28T18:34:49Z"
     },
     "mizchi/formal-methods-playground": {
       "full_name": "mizchi/formal-methods-playground",
@@ -25835,13 +25835,13 @@
     },
     "Sinity/odd-upper-counts": {
       "full_name": "Sinity/odd-upper-counts",
-      "head_sha": "b673836b2325e20e612220b0e13f6ea94d1cd634",
+      "head_sha": "9fd70452d0d90169516cecfb0b4bd1f2130f30a9",
       "bundle": "bundles/Sinity__odd-upper-counts.tar.gz",
-      "bundle_bytes": 74140,
-      "lean_files": 2,
-      "sha256": "0b496ac19ef5e84164749d54a9016c24408ad49c406811d978b1f68bbe6ce405",
+      "bundle_bytes": 117341,
+      "lean_files": 3,
+      "sha256": "772d3cdc72640736c0898146f70492a232d93435edd3a81017a357e28633a8d2",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T06:49:25Z"
+      "updated_at_utc": "2026-12-28T18:34:49Z"
     },
     "kryptonite309/ring-loading-249-200-lean": {
       "full_name": "kryptonite309/ring-loading-249-200-lean",
@@ -31195,13 +31195,13 @@
     },
     "conao3/lean-leanassay": {
       "full_name": "conao3/lean-leanassay",
-      "head_sha": "5d9357ddc1272b356e5182caa147ce450c339862",
+      "head_sha": "4cae4b77005175b03a18331412d5cf8cf6374286",
       "bundle": "bundles/conao3__lean-leanassay.tar.gz",
-      "bundle_bytes": 75066,
+      "bundle_bytes": 75064,
       "lean_files": 76,
-      "sha256": "762481236b7305b112709d4f1aa3dd786d5406aa951f93f940a7d7bca234c519",
+      "sha256": "e7eaf17ecfe9435dec1e82f151cda50b04c966cd6e4d2387f5736964848ba55a",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T06:49:27Z"
+      "updated_at_utc": "2026-12-28T18:34:47Z"
     },
     "kkaunda/spgf": {
       "full_name": "kkaunda/spgf",
@@ -36925,13 +36925,13 @@
     },
     "mathdiscoveries/chow-robbins-coin-game": {
       "full_name": "mathdiscoveries/chow-robbins-coin-game",
-      "head_sha": "4777da7b324473b3963719c7d29ae97d5e7d2671",
+      "head_sha": "cc584cf7dd02a6f1f9dc9e89994c0a1ef4c3d37f",
       "bundle": "bundles/mathdiscoveries__chow-robbins-coin-game.tar.gz",
-      "bundle_bytes": 253002,
+      "bundle_bytes": 253193,
       "lean_files": 19,
-      "sha256": "80429de475639b7a04446d29f1a298822d522e7e4db05d64512decbcf16214da",
+      "sha256": "8f32d9fcf86fc9c1593d1abc18091e4f12c55db211b64a0d73682bad94c122a5",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:35:17Z"
+      "updated_at_utc": "2026-12-28T18:34:47Z"
     },
     "ad-he-nx/fifo-feedback-lean": {
       "full_name": "ad-he-nx/fifo-feedback-lean",
@@ -36995,13 +36995,13 @@
     },
     "mathdiscoveries/cerny-synchronizing-automata": {
       "full_name": "mathdiscoveries/cerny-synchronizing-automata",
-      "head_sha": "133436c5bdc87518821f34b6e073811b88f6aa78",
+      "head_sha": "8fe8d9b768d15c5a421fe02e6d482152ba0209c7",
       "bundle": "bundles/mathdiscoveries__cerny-synchronizing-automata.tar.gz",
-      "bundle_bytes": 184123,
+      "bundle_bytes": 186511,
       "lean_files": 30,
-      "sha256": "e7a6cab29dda4295d4bcf3448b0508e4bc746d1a44a34bd560fa1e8afb597ddc",
+      "sha256": "ddde2aca1775725b08f6e55cff3d9fcad6a7161c1a580d91dc4d3ecb185c12cc",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:35:17Z"
+      "updated_at_utc": "2026-12-28T18:34:48Z"
     },
     "kpcpark/preorder-filter-polytopes": {
       "full_name": "kpcpark/preorder-filter-polytopes",
@@ -54015,13 +54015,13 @@
     },
     "oathis/decimal-suffixes": {
       "full_name": "oathis/decimal-suffixes",
-      "head_sha": "70efc9716d52fe0ec9a3a21666c71477ba25bcec",
+      "head_sha": "b490ef4e66e3ab0873a3e92fbd3bc4758eafa983",
       "bundle": "bundles/oathis__decimal-suffixes.tar.gz",
-      "bundle_bytes": 351596,
-      "lean_files": 13,
-      "sha256": "dc4d147908873bebbf6b23564fa8226e62fcd729f40ded3cf670d854a29c3465",
+      "bundle_bytes": 352740,
+      "lean_files": 244,
+      "sha256": "1cbf449a20762273d347b0ba894d46fb04e13da54daa15efd645088bb50547ce",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:34:22Z"
+      "updated_at_utc": "2026-12-28T18:34:48Z"
     },
     "grothendiecklabs/grothendieck-riemann-roch": {
       "full_name": "grothendiecklabs/grothendieck-riemann-roch",
@@ -54365,13 +54365,13 @@
     },
     "Takeo140/Mathematical-Medicine": {
       "full_name": "Takeo140/Mathematical-Medicine",
-      "head_sha": "add977348200260cf258da4d897650e9ff9eea76",
+      "head_sha": "e18abd1e2fb9241c8b1c2c5319b6b4ed39287efd",
       "bundle": "bundles/Takeo140__Mathematical-Medicine.tar.gz",
-      "bundle_bytes": 266299,
+      "bundle_bytes": 266627,
       "lean_files": 128,
-      "sha256": "0018acf2bdbf824f5dcb1607d32fe95cdcc722e8bead94d4b3045d1913aec1c6",
+      "sha256": "6229aee81a5d8c3c7220d6d39b8a6ed691ad6518459369d6f56ba37fbcd191db",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:34:29Z"
+      "updated_at_utc": "2026-12-28T18:34:48Z"
     },
     "CreadevOrg/theorums": {
       "full_name": "CreadevOrg/theorums",
@@ -58085,13 +58085,13 @@
     },
     "zuhalsicim/sql-rewrite-scorecard": {
       "full_name": "zuhalsicim/sql-rewrite-scorecard",
-      "head_sha": "eeb6303cdeb59a2a231c578764f5b494ffee994f",
+      "head_sha": "dc8d81900948927e4272ca7442f254a156fcd103",
       "bundle": "bundles/zuhalsicim__sql-rewrite-scorecard.tar.gz",
-      "bundle_bytes": 19530,
+      "bundle_bytes": 20826,
       "lean_files": 4,
-      "sha256": "fb5b5e41047a67cdc107e174c53b840acc33ec153b1b691c981b981f2e9651bf",
+      "sha256": "6c8c371f8bf29429303c394c38e3d113b6feececb72a4eb2f7593cdc6289916d",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T00:48:37Z"
+      "updated_at_utc": "2026-12-28T18:34:47Z"
     },
     "leanprover/lake": {
       "full_name": "leanprover/lake",
@@ -60845,13 +60845,13 @@
     },
     "SolanaPerc/perc": {
       "full_name": "SolanaPerc/perc",
-      "head_sha": "0e24d975f6455a492fad95203e22e0e6c06e7d9d",
+      "head_sha": "7da5edd8821dee6d78a4f0cb02b3d2c80b13457c",
       "bundle": "bundles/SolanaPerc__perc.tar.gz",
-      "bundle_bytes": 55949,
-      "lean_files": 12,
-      "sha256": "8fcb5790efc93d25d6a009427b92c6a8eb1ceb12e2eae8e0e98978af9534e7ce",
+      "bundle_bytes": 65226,
+      "lean_files": 35,
+      "sha256": "a19ff4abc988a944038a40f0b57352f9fec3f74d9d55146d3840588e8a970a6a",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T06:49:23Z"
+      "updated_at_utc": "2026-12-28T18:34:47Z"
     },
     "tannerduve/computability": {
       "full_name": "tannerduve/computability",
@@ -61465,13 +61465,13 @@
     },
     "conao3/rust-lsp-touchstone": {
       "full_name": "conao3/rust-lsp-touchstone",
-      "head_sha": "b96c3c7cd1f1f36b7cb706dd02348b26f291c2c1",
+      "head_sha": "7339d533fc290ae8adb6e2ff7cbb50e58ce46382",
       "bundle": "bundles/conao3__rust-lsp-touchstone.tar.gz",
-      "bundle_bytes": 7108,
+      "bundle_bytes": 7107,
       "lean_files": 3,
-      "sha256": "a7a362799a9502de2258e8009ec16875c8ed474198c61eefbb22ab0239fb375a",
+      "sha256": "60a7d5a5004bceea2148011f38c97625947a0ae93d089c8208c980d28a529357",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T06:49:29Z"
+      "updated_at_utc": "2026-12-28T18:34:49Z"
     },
     "SmaniaD/EntropyRealPowers": {
       "full_name": "SmaniaD/EntropyRealPowers",
@@ -67082,6 +67082,56 @@
       "sha256": "99ca40cb90b52484ec934dc8018432ea44a92a7352e7001b44cba5b56c27e8c9",
       "status": "updated",
       "updated_at_utc": "2026-12-28T18:34:47Z"
+    },
+    "gbid/power-down-scheduling": {
+      "full_name": "gbid/power-down-scheduling",
+      "head_sha": "3cc46666789eed394218464208778732d62ef70f",
+      "bundle": "bundles/gbid__power-down-scheduling.tar.gz",
+      "bundle_bytes": 138651,
+      "lean_files": 79,
+      "sha256": "780e29573fd7a5d38e19ee0d3e12a48b6d183d6fec21a8524d96e02c396cc521",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:48Z"
+    },
+    "michael-koller-91/cme-lean": {
+      "full_name": "michael-koller-91/cme-lean",
+      "head_sha": "ec485a09e9267ed0a3d5c613b64dc6ddf3924d07",
+      "bundle": "bundles/michael-koller-91__cme-lean.tar.gz",
+      "bundle_bytes": 193496,
+      "lean_files": 7,
+      "sha256": "f9d33d75f47ece7ae1fcb746894b4bbf61dd70b78bc6611b40d4dc4bd95ed8b0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:48Z"
+    },
+    "mathlib-initiative/metabench-suites": {
+      "full_name": "mathlib-initiative/metabench-suites",
+      "head_sha": "43c224f36f7b308c9c8c465352e3faa3c2dfef6b",
+      "bundle": "bundles/mathlib-initiative__metabench-suites.tar.gz",
+      "bundle_bytes": 28522,
+      "lean_files": 18,
+      "sha256": "07c1f1c42993d67d54a3cf1878c7d5d0eb9d5b8a8a2006f46013b85130fcc36b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:48Z"
+    },
+    "Enrique-ZA/ep": {
+      "full_name": "Enrique-ZA/ep",
+      "head_sha": "a249d8434a0ff68d44420e55be75a638f7292e46",
+      "bundle": "bundles/Enrique-ZA__ep.tar.gz",
+      "bundle_bytes": 322566,
+      "lean_files": 133,
+      "sha256": "4314ca51178df15cff3423f86c5b289361b7df38a967f0ff3416d6770391915e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:49Z"
+    },
+    "boisgera/leap": {
+      "full_name": "boisgera/leap",
+      "head_sha": "be1a8e03b6f0a5475d47d5e1af7818eec9ca7622",
+      "bundle": "bundles/boisgera__leap.tar.gz",
+      "bundle_bytes": 265754,
+      "lean_files": 150,
+      "sha256": "d083964c529fd57ce5e609d146988cc9b82a4b7f7fdd6056f70a59487443aa27",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:49Z"
     }
   }
 }
