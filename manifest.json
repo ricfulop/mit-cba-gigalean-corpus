@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-28T00:50:31Z",
+  "updated_at_utc": "2026-12-28T00:51:09Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -4247,13 +4247,13 @@
     },
     "leanprover/con-leche": {
       "full_name": "leanprover/con-leche",
-      "head_sha": "ee811aeff335ada2bad4725111e9693034ed49d8",
+      "head_sha": "2899d8c104009e09bc8eca475e1e6467fdf9aa24",
       "bundle": "bundles/leanprover__con-leche.tar.gz",
-      "bundle_bytes": 3474475,
-      "lean_files": 1391,
-      "sha256": "cf5337de8fdb87e1852281fe4470cb386ea6ecb21b52a7f18dd4259ede77177f",
+      "bundle_bytes": 3513146,
+      "lean_files": 1398,
+      "sha256": "9fadf36fe3dcc0c9565467ef3a4d9bcf222c18741a23c5c79f08b2566f7d6579",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T18:36:05Z"
+      "updated_at_utc": "2026-12-28T00:50:42Z"
     },
     "ethereum/EthLib": {
       "full_name": "ethereum/EthLib",
@@ -34305,13 +34305,13 @@
     },
     "dtq1997/regular-polygons-in-four": {
       "full_name": "dtq1997/regular-polygons-in-four",
-      "head_sha": "cca097a75c1275f8a2d561c9a6cfe4070d8b05ca",
+      "head_sha": "6f7786395b77dd97d5dd2541bf8066c039471cd6",
       "bundle": "bundles/dtq1997__regular-polygons-in-four.tar.gz",
-      "bundle_bytes": 209574,
-      "lean_files": 108,
-      "sha256": "8ceea428e1b9a04cbf555c8fadf0aa3e7dd3ffcbd407842b917d58a967f9838e",
+      "bundle_bytes": 452158,
+      "lean_files": 400,
+      "sha256": "69f029217807e45aa22dca361280ab2bc4f243f902d005ec0732ed51a0f89cae",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T12:35:35Z"
+      "updated_at_utc": "2026-12-28T00:50:55Z"
     },
     "timbrigham/ZeroParadox": {
       "full_name": "timbrigham/ZeroParadox",
@@ -53665,13 +53665,13 @@
     },
     "haraldschilly/austrian-law-lean": {
       "full_name": "haraldschilly/austrian-law-lean",
-      "head_sha": "52c578acb4147193479e7665a343b8c775d6896e",
+      "head_sha": "cce4c4de23ac7ed0e3273ad86d03481e9b782548",
       "bundle": "bundles/haraldschilly__austrian-law-lean.tar.gz",
-      "bundle_bytes": 37130372,
-      "lean_files": 5738,
-      "sha256": "3ece091f8d56840701c0b5fd2d199463784d0580c75323e0e9f80d8be4621497",
+      "bundle_bytes": 38345985,
+      "lean_files": 6265,
+      "sha256": "d2d349c5b05a473f4b08d6e33601d8f38747784db9baa7b943e94dc6d16561e1",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T12:35:49Z"
+      "updated_at_utc": "2026-12-28T00:50:51Z"
     },
     "ethanwsussman/Yang--Mills-LLM-experiment": {
       "full_name": "ethanwsussman/Yang--Mills-LLM-experiment",
@@ -56528,10 +56528,10 @@
       "head_sha": "e5d0f8ae91a7388cd79460c6cfa8abcfcb601bb5",
       "bundle": "bundles/xaviercallens__SocrateAI-Scientific-Agora-LeanMaster.tar.gz",
       "bundle_bytes": 6020327,
-      "lean_files": 910,
+      "lean_files": 912,
       "sha256": "9a888986ebbc6aa9e3f33ac18e4a377da2213807573fb5bc6df6b223689d60ff",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:37:50Z"
+      "updated_at_utc": "2026-12-28T00:50:38Z"
     },
     "Astrmira/geometric-algorithms-and-complexity": {
       "full_name": "Astrmira/geometric-algorithms-and-complexity",
@@ -57125,13 +57125,13 @@
     },
     "Dugongue/MathProofs": {
       "full_name": "Dugongue/MathProofs",
-      "head_sha": "bece60dc4052cffbfe38006af1e08b275841e445",
+      "head_sha": "95e53683d3d49b226c5ed5f1f0125132e1981aed",
       "bundle": "bundles/Dugongue__MathProofs.tar.gz",
-      "bundle_bytes": 23610328,
+      "bundle_bytes": 23612986,
       "lean_files": 3993,
-      "sha256": "f7852d83a126d2288295563dec4224785bcac2490a1b2a8bcf6fd6a0b5c4f8d6",
+      "sha256": "fa5fbacabc8c49fa02185ed5d6766c7472cf20f77dbe2a0f3129589b240edf9f",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:43:34Z"
+      "updated_at_utc": "2026-12-28T00:50:41Z"
     },
     "abderrahim-lectures/wilf-conjecture": {
       "full_name": "abderrahim-lectures/wilf-conjecture",
@@ -59822,6 +59822,106 @@
       "sha256": "bb161d897cbcc7d0a0552353c43c72683f565d02b05ed21ba573113a0b70f062",
       "status": "updated",
       "updated_at_utc": "2026-12-28T00:50:31Z"
+    },
+    "sunke251127-debug/solved-math-problems": {
+      "full_name": "sunke251127-debug/solved-math-problems",
+      "head_sha": "8b77784dc0574e568b4b9fb58440348593e9d615",
+      "bundle": "bundles/sunke251127-debug__solved-math-problems.tar.gz",
+      "bundle_bytes": 3372418,
+      "lean_files": 1530,
+      "sha256": "0ae42e41dce87c24fc1429d716b15344326736b1ce159ac36dabd9fae9265a83",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:50:34Z"
+    },
+    "HenryHe520/a177356-rumor-sequence-lean4": {
+      "full_name": "HenryHe520/a177356-rumor-sequence-lean4",
+      "head_sha": "6cf9fded28db8801151ec793ee460dd931782804",
+      "bundle": "bundles/HenryHe520__a177356-rumor-sequence-lean4.tar.gz",
+      "bundle_bytes": 418777,
+      "lean_files": 179,
+      "sha256": "db3bdbfed4b49c5377584eb4ae84783c095a84f6a6105fc6b936917f06c4204e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:50:34Z"
+    },
+    "jasisz/aver": {
+      "full_name": "jasisz/aver",
+      "head_sha": "e42acd38ac14f22874ca54e57e9b66947bd94ebc",
+      "bundle": "bundles/jasisz__aver.tar.gz",
+      "bundle_bytes": 371829,
+      "lean_files": 52,
+      "sha256": "adffb80be02f5bf76277a59b47cb39539579e290a4997539539771dbb464018a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:50:45Z"
+    },
+    "Deskuma/dkmath": {
+      "full_name": "Deskuma/dkmath",
+      "head_sha": "dc43d5e59ae2f442b5d286098df2ca1ce1179ee7",
+      "bundle": "bundles/Deskuma__dkmath.tar.gz",
+      "bundle_bytes": 6429666,
+      "lean_files": 4179,
+      "sha256": "94ee8e9119b9685e7ceff402f2283c1affdf3705861484106dc762c7f5de562a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:50:51Z"
+    },
+    "glenzli/math-library": {
+      "full_name": "glenzli/math-library",
+      "head_sha": "bda8991d8c2259f6c57c27e07300d730ae1b01b6",
+      "bundle": "bundles/glenzli__math-library.tar.gz",
+      "bundle_bytes": 3400170,
+      "lean_files": 620,
+      "sha256": "3a73a677705b378049074a9e2767d8cb4dda604d99cc90642500ea757c53a5cf",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:50:52Z"
+    },
+    "6/clank-lab": {
+      "full_name": "6/clank-lab",
+      "head_sha": "67829ab9ac166c94da0f3bf0b29ef1c9c074a08b",
+      "bundle": "bundles/6__clank-lab.tar.gz",
+      "bundle_bytes": 10501636,
+      "lean_files": 3702,
+      "sha256": "dbe72ea38129bf2e2feb4fbcf3595b07865d29c53c2c8eeb48c469c8ea4ab201",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:50:59Z"
+    },
+    "metask-ai/metacodes": {
+      "full_name": "metask-ai/metacodes",
+      "head_sha": "710096e07196d3355d3d8695f5717b40e63f3d19",
+      "bundle": "bundles/metask-ai__metacodes.tar.gz",
+      "bundle_bytes": 84608,
+      "lean_files": 34,
+      "sha256": "9d6fd267247dca9abfc8adc3f53a28e438ab123ca609f09c856f1d1b2aa0a2ff",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:51:00Z"
+    },
+    "d3lefts/d3lefts": {
+      "full_name": "d3lefts/d3lefts",
+      "head_sha": "c9afff319f108cfdaedc31195acabfb671524143",
+      "bundle": "bundles/d3lefts__d3lefts.tar.gz",
+      "bundle_bytes": 1520479,
+      "lean_files": 966,
+      "sha256": "6722c02c651b6c0f711b37fbd173c6fd1793f4783c91c4f25c2a9692dda91622",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:51:03Z"
+    },
+    "jhalfar/superpermutation-almanac-lean": {
+      "full_name": "jhalfar/superpermutation-almanac-lean",
+      "head_sha": "babf0e7e2775c9d9b23277ecdf2f3a173c64c6fb",
+      "bundle": "bundles/jhalfar__superpermutation-almanac-lean.tar.gz",
+      "bundle_bytes": 15066965,
+      "lean_files": 1190,
+      "sha256": "02aa7d6ef3a0dd1f7a9da5cd191c2bd8583dc5cf0ea6edcb987afad4f83de5d8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:51:05Z"
+    },
+    "Hologram-Technologies/Hologram": {
+      "full_name": "Hologram-Technologies/Hologram",
+      "head_sha": "e12d664ab748442d7082d8be1697e986e5026b55",
+      "bundle": "bundles/Hologram-Technologies__Hologram.tar.gz",
+      "bundle_bytes": 6272,
+      "lean_files": 1,
+      "sha256": "43a543faae208d78b9366903f78fad3d774d729f8a80d039929dca434f988be5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:51:09Z"
     }
   }
 }
