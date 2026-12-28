@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-28T00:48:40Z",
+  "updated_at_utc": "2026-12-28T00:48:47Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -12745,13 +12745,13 @@
     },
     "mathdiscoveries/cayley-graphs-second-eigenvalue": {
       "full_name": "mathdiscoveries/cayley-graphs-second-eigenvalue",
-      "head_sha": "02d78bc73f6fd523db03119115bd6e490e0b089d",
+      "head_sha": "cf77671ecaafb5d72074051fa1d470148e9c24cd",
       "bundle": "bundles/mathdiscoveries__cayley-graphs-second-eigenvalue.tar.gz",
-      "bundle_bytes": 118461,
+      "bundle_bytes": 118468,
       "lean_files": 15,
-      "sha256": "9decca9794a0540f815be0a5b10c770b6205dec3d595229ac638fd499d114457",
+      "sha256": "2d181497ec6319b219d3ecdccb0356ac22075fbff12f4ffd0b9683767d8bb6aa",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:35:13Z"
+      "updated_at_utc": "2026-12-28T00:48:34Z"
     },
     "Dominik-O22/open-problems": {
       "full_name": "Dominik-O22/open-problems",
@@ -36215,13 +36215,13 @@
     },
     "m-ow/un-surjective-pairing": {
       "full_name": "m-ow/un-surjective-pairing",
-      "head_sha": "e7e4ad25cb7cd390ec2e500d0f214193f24240e9",
+      "head_sha": "83e5f3039768a13f1585e9da1a746017cad59c77",
       "bundle": "bundles/m-ow__un-surjective-pairing.tar.gz",
-      "bundle_bytes": 129321,
+      "bundle_bytes": 129408,
       "lean_files": 47,
-      "sha256": "41c6f7e6bab4df428928847870e31abb1f79f498c9de78b8c0cb12041ffaf7a4",
+      "sha256": "2936002acb729b5adf5791415d0b9393cd12bac9f9ba068857c97aa240eb91ee",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:18Z"
+      "updated_at_utc": "2026-12-28T00:48:33Z"
     },
     "savarin/lean-malliavin": {
       "full_name": "savarin/lean-malliavin",
@@ -57692,6 +57692,136 @@
       "sha256": "a3e385b3092ba1c784ba3e8df17385ed8faa9c2934ac97d5f7995cb88da34839",
       "status": "updated",
       "updated_at_utc": "2026-12-28T00:48:32Z"
+    },
+    "joelriou/reedy": {
+      "full_name": "joelriou/reedy",
+      "head_sha": "c4b5b9ad870779f93fe048cddb8daaece5612109",
+      "bundle": "bundles/joelriou__reedy.tar.gz",
+      "bundle_bytes": 36492,
+      "lean_files": 43,
+      "sha256": "c07514d7dac6d56ab46a5cd3545c7f297666b2554f78574e0d90ece67dc2c503",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:32Z"
+    },
+    "vihdzp/ordinal-notation": {
+      "full_name": "vihdzp/ordinal-notation",
+      "head_sha": "46a81b1c5d342414b06571927a79fe3cc7f1803b",
+      "bundle": "bundles/vihdzp__ordinal-notation.tar.gz",
+      "bundle_bytes": 55671,
+      "lean_files": 11,
+      "sha256": "494ef7f85256966a0bb922e43e8d81f17ebfc2ebda48eb3e6b5251c0c4942754",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:32Z"
+    },
+    "jubnzv/polkavm-semantics": {
+      "full_name": "jubnzv/polkavm-semantics",
+      "head_sha": "9430957437897b73fe46d350a65856834918d0ab",
+      "bundle": "bundles/jubnzv__polkavm-semantics.tar.gz",
+      "bundle_bytes": 52454,
+      "lean_files": 22,
+      "sha256": "5e592c85ee75b6319af45d5e3c34d14bf6e0b2f264f9d5f546aa58ac3d5011ea",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:32Z"
+    },
+    "gpartin/C19FieldSectors": {
+      "full_name": "gpartin/C19FieldSectors",
+      "head_sha": "18a291bfac49d5a692527f5149f12fcfe969ed21",
+      "bundle": "bundles/gpartin__C19FieldSectors.tar.gz",
+      "bundle_bytes": 9337,
+      "lean_files": 33,
+      "sha256": "98bc097cb57598a03f8879071ff1d851596cc0df23e7ae7756e50d90ff67e9d0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:32Z"
+    },
+    "structural-explainability/se-theory-structural-explainability": {
+      "full_name": "structural-explainability/se-theory-structural-explainability",
+      "head_sha": "aa7ef1bb2917560ec56a18c8afb75a319fdd56bb",
+      "bundle": "bundles/structural-explainability__se-theory-structural-explainability.tar.gz",
+      "bundle_bytes": 12403,
+      "lean_files": 7,
+      "sha256": "7ae8240868e68d772932aa6af21f8107bef79a8b711a1a467bafcc1642f59bec",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:33Z"
+    },
+    "Souldssr/synthetic-riemann-roch-triangle": {
+      "full_name": "Souldssr/synthetic-riemann-roch-triangle",
+      "head_sha": "98d2ce865cd19dab3b9674931f74dc5b3637bd9f",
+      "bundle": "bundles/Souldssr__synthetic-riemann-roch-triangle.tar.gz",
+      "bundle_bytes": 58916,
+      "lean_files": 50,
+      "sha256": "bde8496fb860a4ba4a4294669f7ff58534bb1921f19df7b8e00a043f5c109657",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:33Z"
+    },
+    "leanprover-community/mathzoo": {
+      "full_name": "leanprover-community/mathzoo",
+      "head_sha": "87e9b492daeb929838706942aaa2437621b34a0e",
+      "bundle": "bundles/leanprover-community__mathzoo.tar.gz",
+      "bundle_bytes": 92432,
+      "lean_files": 516,
+      "sha256": "becf677fb143fb0c2bad3e5d1ad8edfbc8f18bc69ddbd5c0fc11fe4136c5d7d3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:33Z"
+    },
+    "josephbebel/grassmann-degree-one": {
+      "full_name": "josephbebel/grassmann-degree-one",
+      "head_sha": "52b2b3277d8a7c42e902f29fe4218f42b3049b8a",
+      "bundle": "bundles/josephbebel__grassmann-degree-one.tar.gz",
+      "bundle_bytes": 206168,
+      "lean_files": 101,
+      "sha256": "fc1dc7316f7771701a037ec528d345d16c3d1332cbe4158f2815453ca8000da0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:33Z"
+    },
+    "openai/lean-gym": {
+      "full_name": "openai/lean-gym",
+      "head_sha": "1585ac4d2e56a1ceb72243ce859645b9d0069d34",
+      "bundle": "bundles/openai__lean-gym.tar.gz",
+      "bundle_bytes": 22464,
+      "lean_files": 11,
+      "sha256": "0f0ece168c12967a76be3fd2e29828e41c2ef5b08d732f513caf17950b895030",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:33Z"
+    },
+    "structural-explainability/se-theory-operational-identity": {
+      "full_name": "structural-explainability/se-theory-operational-identity",
+      "head_sha": "6a502d96369e7633b78a9855488b2051b66706eb",
+      "bundle": "bundles/structural-explainability__se-theory-operational-identity.tar.gz",
+      "bundle_bytes": 31688,
+      "lean_files": 21,
+      "sha256": "7d10e14bc285e3744e27059698377e5df7b60efead8a13898642b60fa012d567",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:33Z"
+    },
+    "structural-explainability/se-theory-common-ground": {
+      "full_name": "structural-explainability/se-theory-common-ground",
+      "head_sha": "55afdfd0934610ae21bc9327a429e5b3d043d3d4",
+      "bundle": "bundles/structural-explainability__se-theory-common-ground.tar.gz",
+      "bundle_bytes": 18386,
+      "lean_files": 36,
+      "sha256": "b27d6e173851c130e55481177f04fbde0b398d740379db72c270fca5e768b045",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:33Z"
+    },
+    "structural-explainability/se-theory-transformation-persistence": {
+      "full_name": "structural-explainability/se-theory-transformation-persistence",
+      "head_sha": "a8a6b90ebcdcab758a316a0a763fb776e9d3ef6d",
+      "bundle": "bundles/structural-explainability__se-theory-transformation-persistence.tar.gz",
+      "bundle_bytes": 21027,
+      "lean_files": 15,
+      "sha256": "cc07d643f688fec346b2557d7dc4945520a78efa43c4d23d9b514fa371100aa7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:33Z"
+    },
+    "structural-explainability/se-theory-coreference": {
+      "full_name": "structural-explainability/se-theory-coreference",
+      "head_sha": "c5537923dd545682a85ee26da5e7c5bf8e8815c9",
+      "bundle": "bundles/structural-explainability__se-theory-coreference.tar.gz",
+      "bundle_bytes": 10589,
+      "lean_files": 9,
+      "sha256": "79a2f61f86ead6fc28cfe99d7068b088b40a7b079b23fec22c89ad61a77234d9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:34Z"
     }
   }
 }
