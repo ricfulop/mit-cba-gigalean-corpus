@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-28T12:39:54Z",
+  "updated_at_utc": "2026-12-28T12:39:59Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -9036,13 +9036,13 @@
     },
     "kitproj/go2lean": {
       "full_name": "kitproj/go2lean",
-      "head_sha": "c44bb73e971f36e2d873922fa7a6da9237009ff8",
+      "head_sha": "827efce30a655b9f3c4680ed95f0518fea381e08",
       "bundle": "bundles/kitproj__go2lean.tar.gz",
-      "bundle_bytes": 935594,
-      "lean_files": 533,
-      "sha256": "2a8d9edbbdc9f38690f9c008eb8ad0e3039c6dd2d31f09e8f6361bf25f276051",
+      "bundle_bytes": 934892,
+      "lean_files": 567,
+      "sha256": "6b385541ce70144341ae671afc7035e195f26839e485f8d467b5dca77203da20",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T06:49:39Z"
+      "updated_at_utc": "2026-12-28T12:38:58Z"
     },
     "z-tech/z-lean": {
       "full_name": "z-tech/z-lean",
@@ -53105,13 +53105,13 @@
     },
     "rainshed/Lean4QIntegrability": {
       "full_name": "rainshed/Lean4QIntegrability",
-      "head_sha": "34b18f3b926107d6d9012e1eba1b61f76a777896",
+      "head_sha": "8d9d00839ff0ee54be81bf807368338669de3e31",
       "bundle": "bundles/rainshed__Lean4QIntegrability.tar.gz",
-      "bundle_bytes": 989486,
-      "lean_files": 620,
-      "sha256": "cbf4727f5f5b96f34e8f691841b1ee64fe736ace2c570ade027038625ba9d5d9",
+      "bundle_bytes": 1016058,
+      "lean_files": 647,
+      "sha256": "9e00eac2746b1ad0f9615f629f154ca06489995d732b5a750999951eaace80ff",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T00:48:57Z"
+      "updated_at_utc": "2026-12-28T12:38:57Z"
     },
     "jconorgrogan/prime-minor-arcs-2-15": {
       "full_name": "jconorgrogan/prime-minor-arcs-2-15",
@@ -58745,13 +58745,13 @@
     },
     "Protonk/a-pulso": {
       "full_name": "Protonk/a-pulso",
-      "head_sha": "0083479127492755280d019ad4d47c446bcc0d1b",
+      "head_sha": "99b18daaa218fd083a461e4b2f3f7774ec962469",
       "bundle": "bundles/Protonk__a-pulso.tar.gz",
-      "bundle_bytes": 691637,
-      "lean_files": 407,
-      "sha256": "8c0f8271f212a85c41f95c61fa2f2318d419770957e854fb653ad829b38f062a",
+      "bundle_bytes": 791552,
+      "lean_files": 527,
+      "sha256": "9b955b32a3a94c10b7c7639f7b20c0444f0788db34bc6aefa6d3d33140b87014",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T00:48:54Z"
+      "updated_at_utc": "2026-12-28T12:38:59Z"
     },
     "higher-category-formalization/lean-formalizations": {
       "full_name": "higher-category-formalization/lean-formalizations",
@@ -58805,33 +58805,33 @@
     },
     "birbprophet/proofseam": {
       "full_name": "birbprophet/proofseam",
-      "head_sha": "1618fe18967c54ef7c0fac77e3ffa85bde321949",
+      "head_sha": "feab1e2dd3a5c9d9e6cd5e8b698fe4c86e6be64a",
       "bundle": "bundles/birbprophet__proofseam.tar.gz",
-      "bundle_bytes": 154828,
+      "bundle_bytes": 154825,
       "lean_files": 48,
-      "sha256": "28dbf5cb8e87fdeece8d6896b781c16814a122c942890a401aa41e8394b856ef",
+      "sha256": "ea5bd106c7037bb57cc827a3ecba1f2323533b6ce2dc21faa50f8f66eeded4c0",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T00:48:56Z"
+      "updated_at_utc": "2026-12-28T12:38:58Z"
     },
     "ldallolio/crosscheck": {
       "full_name": "ldallolio/crosscheck",
-      "head_sha": "fa609c128aca91a7a6c162aa1fbe4b355d9e8a57",
+      "head_sha": "7efb02b30e5150aaa5dbb3f248b02acaa2c8ffd6",
       "bundle": "bundles/ldallolio__crosscheck.tar.gz",
-      "bundle_bytes": 379322,
+      "bundle_bytes": 379320,
       "lean_files": 55,
-      "sha256": "e84553268f7ffddace81b8287b9d1e0a248693d1c25653a4f370ce8637b54770",
+      "sha256": "40138f564679f1ce105fe35111ffcb50cb9bb87e48275afd78ae41a261ae0bf7",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T00:48:56Z"
+      "updated_at_utc": "2026-12-28T12:38:58Z"
     },
     "bshevchenko/neolution-ontology": {
       "full_name": "bshevchenko/neolution-ontology",
-      "head_sha": "cd45a00460325da1e92377b52ff1d97846dcc064",
+      "head_sha": "c5be8f2e8d152bfee3daf85af9b7d4cec53a12bf",
       "bundle": "bundles/bshevchenko__neolution-ontology.tar.gz",
-      "bundle_bytes": 41699,
+      "bundle_bytes": 42837,
       "lean_files": 4,
-      "sha256": "f6172b5073d9d7e715fcc31034fd77b67bdb4c17dfe603b687f851dc722060c8",
+      "sha256": "886c4f0eaddbeb0ce93ea20d8acb67cbaae23cba8e4d4aac5400e1487a7ce864",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T00:48:56Z"
+      "updated_at_utc": "2026-12-28T12:38:57Z"
     },
     "cypl0x/slender": {
       "full_name": "cypl0x/slender",
@@ -58925,13 +58925,13 @@
     },
     "ssm123ssm/statClaim": {
       "full_name": "ssm123ssm/statClaim",
-      "head_sha": "9b7fd9b89d9e73fbafe45048f20c34dcc43a2c31",
+      "head_sha": "e25c59c60010e6ddb29d2356ffdc607cc1bdf118",
       "bundle": "bundles/ssm123ssm__statClaim.tar.gz",
-      "bundle_bytes": 217599,
+      "bundle_bytes": 217611,
       "lean_files": 100,
-      "sha256": "56e85da64bcfd923ea88bf2c247d4618804515f2a657e7f2b111700c08bd926b",
+      "sha256": "d4f9a5bed1f0154951c9d2c65326a12a79d9cedf68c12ee24461f8f570b43d1f",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T00:49:00Z"
+      "updated_at_utc": "2026-12-28T12:38:59Z"
     },
     "Stefan-Raffel/Polykontextural-Logische-Architektur": {
       "full_name": "Stefan-Raffel/Polykontextural-Logische-Architektur",
@@ -58975,13 +58975,13 @@
     },
     "nahatav/nontheorems": {
       "full_name": "nahatav/nontheorems",
-      "head_sha": "740ea41c1228766c5843ec32bb05ee235ea3428e",
+      "head_sha": "75db4083bff0284de94d4ccdff6ad271f06d99f1",
       "bundle": "bundles/nahatav__nontheorems.tar.gz",
-      "bundle_bytes": 10231,
+      "bundle_bytes": 9303,
       "lean_files": 2,
-      "sha256": "bae575c680e79d9144df20d645f45261e34e3c7f61a20ece64e0ba2d4744169c",
+      "sha256": "2ce595dfe751864c5887d8591d20e5bc859f181fdeff0fd55b2b3bec4cfc64b6",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T00:49:01Z"
+      "updated_at_utc": "2026-12-28T12:38:58Z"
     },
     "FilipJaskovic/math": {
       "full_name": "FilipJaskovic/math",
@@ -65162,6 +65162,76 @@
       "sha256": "b2b19e716e172577d28c84709cdb60e563561deb2a7728ffe2bef83a764d5dfd",
       "status": "updated",
       "updated_at_utc": "2026-12-28T12:38:55Z"
+    },
+    "SeungheonOh/Moist": {
+      "full_name": "SeungheonOh/Moist",
+      "head_sha": "9d52f745e3ad7b12b34d87a495e8c68f2ac7fba2",
+      "bundle": "bundles/SeungheonOh__Moist.tar.gz",
+      "bundle_bytes": 1036607,
+      "lean_files": 428,
+      "sha256": "25bd83200f3cbc8171a004d904f9bfb1f94afe3e99bc54407b664f941bd28244",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:56Z"
+    },
+    "Vikmanou/lean-roblox-creator-docs": {
+      "full_name": "Vikmanou/lean-roblox-creator-docs",
+      "head_sha": "2f0c8dfc0ef38784d303286a9d8d8f1622603cbf",
+      "bundle": "bundles/Vikmanou__lean-roblox-creator-docs.tar.gz",
+      "bundle_bytes": 1694561,
+      "lean_files": 531,
+      "sha256": "03b98658a02120576646de93c8361a069f1f0cb91ef36dc7333a7e9e49d85961",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:56Z"
+    },
+    "uw-math-ai/lean-error-correction": {
+      "full_name": "uw-math-ai/lean-error-correction",
+      "head_sha": "152829196deb5c1f5e9abe7e683cadd409e64b16",
+      "bundle": "bundles/uw-math-ai__lean-error-correction.tar.gz",
+      "bundle_bytes": 112105,
+      "lean_files": 1306,
+      "sha256": "9c8048f036dd3dbbd3322c040c35ec05a5dabe7d600b34c39b4b19e4b9f3b3e3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:56Z"
+    },
+    "Kisketch/mmrank22-all-fields": {
+      "full_name": "Kisketch/mmrank22-all-fields",
+      "head_sha": "a6cfc227d798e300de7e09c9c9c574e846e9499d",
+      "bundle": "bundles/Kisketch__mmrank22-all-fields.tar.gz",
+      "bundle_bytes": 3377981,
+      "lean_files": 2278,
+      "sha256": "d9bb3fef6256e818cbcd18542971fac50324cabdb5e5d912b075f70480c24c35",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:57Z"
+    },
+    "Chris4081/MAAT-SO10-Lean": {
+      "full_name": "Chris4081/MAAT-SO10-Lean",
+      "head_sha": "025e438e2de3ecb675bc66fb8b4333275e81b490",
+      "bundle": "bundles/Chris4081__MAAT-SO10-Lean.tar.gz",
+      "bundle_bytes": 2482853,
+      "lean_files": 1982,
+      "sha256": "88425f331c4ec17f0eb2b8087b75df9af60dbd4b36139a58536fcfb69481b3b2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:57Z"
+    },
+    "jonaprieto/mailbox-actors": {
+      "full_name": "jonaprieto/mailbox-actors",
+      "head_sha": "4c8e242b5e67f0ce963cb671e7ae9db8c67b6f9f",
+      "bundle": "bundles/jonaprieto__mailbox-actors.tar.gz",
+      "bundle_bytes": 62223,
+      "lean_files": 90,
+      "sha256": "b51c189bbb36046bea10a1b38194db0c402699bb98f10e069548208e9e807336",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:58Z"
+    },
+    "tonyfettes/open-problems": {
+      "full_name": "tonyfettes/open-problems",
+      "head_sha": "f21a1bb7d902bcde913059fddc73a13c7533f166",
+      "bundle": "bundles/tonyfettes__open-problems.tar.gz",
+      "bundle_bytes": 409968,
+      "lean_files": 56,
+      "sha256": "1f59aaf828e8f23377ac54a1c5483687dc14ad9d04dfb0ac0ed30360d4f658c3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:59Z"
     }
   }
 }
