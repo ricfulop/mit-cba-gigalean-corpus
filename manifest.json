@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-28T18:35:04Z",
+  "updated_at_utc": "2026-12-28T18:35:09Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -66712,6 +66712,156 @@
       "sha256": "f800eac49a6afad35a6fde9a8e87619e1b3a18227ca12ac4cc27fca3a40fbd4d",
       "status": "updated",
       "updated_at_utc": "2026-12-28T18:34:38Z"
+    },
+    "kik/EcGroupLaw": {
+      "full_name": "kik/EcGroupLaw",
+      "head_sha": "4d9b0d50e1a98888c76711ef96dd37d60600096a",
+      "bundle": "bundles/kik__EcGroupLaw.tar.gz",
+      "bundle_bytes": 16008,
+      "lean_files": 9,
+      "sha256": "acfb20469194e4affb759d5bc18fef600622fb35d6ab39cbd5e28b7690902b11",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:38Z"
+    },
+    "kevinsullivan/DMT1": {
+      "full_name": "kevinsullivan/DMT1",
+      "head_sha": "ae46b9e18052b434edf32b4b55f6a807cfe1f693",
+      "bundle": "bundles/kevinsullivan__DMT1.tar.gz",
+      "bundle_bytes": 305232,
+      "lean_files": 136,
+      "sha256": "e14c917b583005d9111d9097bb0fbf93d2d31ba263b63669a28aedc67b9d778e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:38Z"
+    },
+    "kiranandcode/leanslop": {
+      "full_name": "kiranandcode/leanslop",
+      "head_sha": "95d3adbc70459f1e1f11cbb885365a406f88a187",
+      "bundle": "bundles/kiranandcode__leanslop.tar.gz",
+      "bundle_bytes": 7231,
+      "lean_files": 9,
+      "sha256": "b15f511082b78da8dbfe39841fed0dbc4e24f2afaa9791c464f17f3c9c57fb4d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:39Z"
+    },
+    "lambdaclass/lambda_compiler_kit": {
+      "full_name": "lambdaclass/lambda_compiler_kit",
+      "head_sha": "70f275234e8592100b4c26515f9cfe3dce804312",
+      "bundle": "bundles/lambdaclass__lambda_compiler_kit.tar.gz",
+      "bundle_bytes": 18827,
+      "lean_files": 15,
+      "sha256": "89722ae93a57bb98ee765291a5ceea0b46e15efd5de7fb5d16fdbbfa5c0a7954",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:39Z"
+    },
+    "lean-ja/bct": {
+      "full_name": "lean-ja/bct",
+      "head_sha": "d7ab2ff7cd190014d430257ab6a1b6f582a9f71d",
+      "bundle": "bundles/lean-ja__bct.tar.gz",
+      "bundle_bytes": 9741,
+      "lean_files": 5,
+      "sha256": "57619186ae0389a1e89721bd292063cf64bd3a8292b1756d07bde1006ae6ee48",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:39Z"
+    },
+    "lememta/sage-lang": {
+      "full_name": "lememta/sage-lang",
+      "head_sha": "9869c317f5bd1ab3a1e7c48dce41397911fb8b18",
+      "bundle": "bundles/lememta__sage-lang.tar.gz",
+      "bundle_bytes": 28070,
+      "lean_files": 19,
+      "sha256": "3a7cfe242b47b91c811582cfd88a515b4cb026003f26409071aef2bb2df40af8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:39Z"
+    },
+    "madvorak/lean4-tutorial": {
+      "full_name": "madvorak/lean4-tutorial",
+      "head_sha": "afbd119cf422c2a47960c9803a3ea122b28f8693",
+      "bundle": "bundles/madvorak__lean4-tutorial.tar.gz",
+      "bundle_bytes": 3400,
+      "lean_files": 4,
+      "sha256": "a395a2a3e201d4d9cebd94ce2cf91706b2bc4d8b33254f7daa58fb51a1764e75",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:39Z"
+    },
+    "marcusrossel/grind-extraction": {
+      "full_name": "marcusrossel/grind-extraction",
+      "head_sha": "9539703e4270373dad55c495398e0c902ef01e7b",
+      "bundle": "bundles/marcusrossel__grind-extraction.tar.gz",
+      "bundle_bytes": 18755,
+      "lean_files": 14,
+      "sha256": "8a3f156e6107c618d6f5d8b8dac492ed92d399f19973bb52e60f6aa5e932d676",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:39Z"
+    },
+    "losfair/async-ebpf": {
+      "full_name": "losfair/async-ebpf",
+      "head_sha": "7e8a7cbce195d68a1d579608b7a28b55f6fce7fd",
+      "bundle": "bundles/losfair__async-ebpf.tar.gz",
+      "bundle_bytes": 451962,
+      "lean_files": 40,
+      "sha256": "e1bd06a2c33c5ff09510c425f45d466e98190b65cdc570e6550bf27922e4e75d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:39Z"
+    },
+    "mfornet/project-euler-lean": {
+      "full_name": "mfornet/project-euler-lean",
+      "head_sha": "edd0537c589bd6314fe23e5677f5da1fd749a784",
+      "bundle": "bundles/mfornet__project-euler-lean.tar.gz",
+      "bundle_bytes": 4127,
+      "lean_files": 3,
+      "sha256": "56f28b399b71b969d79a824b11c9f3adfb665d3625afa54c3036f297786fa817",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:40Z"
+    },
+    "markusdemedeiros/Metrology": {
+      "full_name": "markusdemedeiros/Metrology",
+      "head_sha": "ce10bc83ffba741d748979d95b3b9c8b81c69f2f",
+      "bundle": "bundles/markusdemedeiros__Metrology.tar.gz",
+      "bundle_bytes": 543354,
+      "lean_files": 180,
+      "sha256": "e41fb1d7ae077a702b5ffea9a3af1a50e69207127bce066a9134901d45902774",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:40Z"
+    },
+    "mmaaz-git/stable-marriage-lean": {
+      "full_name": "mmaaz-git/stable-marriage-lean",
+      "head_sha": "111e42c5ea8192247c70470a2e65cdf2c1ef2cba",
+      "bundle": "bundles/mmaaz-git__stable-marriage-lean.tar.gz",
+      "bundle_bytes": 11728,
+      "lean_files": 7,
+      "sha256": "2d4a26ec345fcec2db45708c423489e22b90ef0f39c94f1308763d7dab048dbe",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:40Z"
+    },
+    "palladin/lean-snippets": {
+      "full_name": "palladin/lean-snippets",
+      "head_sha": "0730c89b974716b158d95e7c4cf422b044456033",
+      "bundle": "bundles/palladin__lean-snippets.tar.gz",
+      "bundle_bytes": 15296,
+      "lean_files": 16,
+      "sha256": "6b07973be5190516f5e054b2082ddbeb5c1db9749723f7cbf28713196c96da69",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:40Z"
+    },
+    "nek0las/lean-cats": {
+      "full_name": "nek0las/lean-cats",
+      "head_sha": "15670e58cffbf001fccb243ce07b4a3d30ca610a",
+      "bundle": "bundles/nek0las__lean-cats.tar.gz",
+      "bundle_bytes": 27013,
+      "lean_files": 23,
+      "sha256": "0aed624a88d9517756ff566f5d486b32e27c2e437a23f71c40daf8bc51aaa6a2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:40Z"
+    },
+    "project-numina/Numina-Putnam2025": {
+      "full_name": "project-numina/Numina-Putnam2025",
+      "head_sha": "60d33c8ba19af905bd731e938ebde1c5b8c76519",
+      "bundle": "bundles/project-numina__Numina-Putnam2025.tar.gz",
+      "bundle_bytes": 175588,
+      "lean_files": 13,
+      "sha256": "90096cdfb766f6fc32920e12d076b00dff9660f7d90bda8e47486ac0b3bd0fd0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T18:34:40Z"
     }
   }
 }
