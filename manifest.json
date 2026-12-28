@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-28T06:49:19Z",
+  "updated_at_utc": "2026-12-28T06:49:25Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -19795,13 +19795,13 @@
     },
     "raidwaleed/ciobanu-turaev-vpl-groups": {
       "full_name": "raidwaleed/ciobanu-turaev-vpl-groups",
-      "head_sha": "4a4230f7ac4fd35263eb6bda5592845bb58fcb81",
+      "head_sha": "4e4aba4798a7478df9cc6133db82e21c28874957",
       "bundle": "bundles/raidwaleed__ciobanu-turaev-vpl-groups.tar.gz",
-      "bundle_bytes": 15398,
+      "bundle_bytes": 15863,
       "lean_files": 5,
-      "sha256": "5f74a4424cba7375bb81b57463be74eae75473e84d0cda0c2184725f55237eb4",
+      "sha256": "52c10e33911961de405f638e53d340b096b773c270417f72bf7f1b4921dc857b",
       "status": "updated",
-      "updated_at_utc": "2026-12-18T18:34:19Z"
+      "updated_at_utc": "2026-12-28T06:49:19Z"
     },
     "atp89/planar-three-body-order": {
       "full_name": "atp89/planar-three-body-order",
@@ -60372,6 +60372,146 @@
       "sha256": "2d60e0744e25e649a4a5448c0b20d21fb710c72f058cc8d0310e355ad785b75b",
       "status": "updated",
       "updated_at_utc": "2026-12-28T06:49:19Z"
+    },
+    "traiansf/semantics-in-lean": {
+      "full_name": "traiansf/semantics-in-lean",
+      "head_sha": "0083ba46fef8d43ecc2a615799b779032371a3f8",
+      "bundle": "bundles/traiansf__semantics-in-lean.tar.gz",
+      "bundle_bytes": 16456,
+      "lean_files": 4,
+      "sha256": "3a854c796b85dae1dcf02d07e8e8ddd6dd80ad477bb767a1ba46ee6c2e0d2425",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:19Z"
+    },
+    "matematiflo/MathlibDependency": {
+      "full_name": "matematiflo/MathlibDependency",
+      "head_sha": "70bb527a901ec4c275e6444186cc1b94a8804789",
+      "bundle": "bundles/matematiflo__MathlibDependency.tar.gz",
+      "bundle_bytes": 6412,
+      "lean_files": 8,
+      "sha256": "066cb7af9ec25b3e7ac1fb132374fd9ae64ba7084724d1faba6cdeff2edae9da",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:19Z"
+    },
+    "digama0/tpil25": {
+      "full_name": "digama0/tpil25",
+      "head_sha": "1cb0fb18e1e109dc850f4f3747655fcc4c6905a6",
+      "bundle": "bundles/digama0__tpil25.tar.gz",
+      "bundle_bytes": 16039,
+      "lean_files": 5,
+      "sha256": "25320423d9e9d112f0de997013ec555c64d46c860709e80f2071532a379ca13e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:19Z"
+    },
+    "deancureton/Puiseux": {
+      "full_name": "deancureton/Puiseux",
+      "head_sha": "73e78681d7bb78ddb202e29cb92ab3c16b723126",
+      "bundle": "bundles/deancureton__Puiseux.tar.gz",
+      "bundle_bytes": 16884,
+      "lean_files": 6,
+      "sha256": "39faf78eeb234237c0a5a250a58d66f4771e9e10e48b7f9c0b9b7bfcebce5505",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:19Z"
+    },
+    "rafneves/provable-rate-limit": {
+      "full_name": "rafneves/provable-rate-limit",
+      "head_sha": "2de2d946ac46c5d7ca65c2ee9a89c41053aa433a",
+      "bundle": "bundles/rafneves__provable-rate-limit.tar.gz",
+      "bundle_bytes": 7907,
+      "lean_files": 6,
+      "sha256": "4b971df59e7024c65915afb91db545151d236379d34dadeceb803907f3e188ec",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:20Z"
+    },
+    "jonhanke/quadratic_forms_in_lean": {
+      "full_name": "jonhanke/quadratic_forms_in_lean",
+      "head_sha": "e3621b4bbda87400dbfb2d22914cd7b3ce51ed73",
+      "bundle": "bundles/jonhanke__quadratic_forms_in_lean.tar.gz",
+      "bundle_bytes": 12042,
+      "lean_files": 54,
+      "sha256": "ac4b8cd5bf9da0b4084ea770e4fa7818b92443f0e247c1028da52c1455697d67",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:20Z"
+    },
+    "kowale/scp": {
+      "full_name": "kowale/scp",
+      "head_sha": "1fa0e4fdb29e6cfbd26c48c3716208dd07f430c8",
+      "bundle": "bundles/kowale__scp.tar.gz",
+      "bundle_bytes": 12360,
+      "lean_files": 5,
+      "sha256": "55c942ecb4b4c6bbe69974d0003de34fe14a9d558e4b0e91b2478058f31ab2b6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:20Z"
+    },
+    "Arnav123-s/cubic-idempotent-bound": {
+      "full_name": "Arnav123-s/cubic-idempotent-bound",
+      "head_sha": "fa9d013cc72b85976fac37b75e80f79ae97e1102",
+      "bundle": "bundles/Arnav123-s__cubic-idempotent-bound.tar.gz",
+      "bundle_bytes": 26138,
+      "lean_files": 26,
+      "sha256": "8a6c3300ecc03e0b36c406a27c1d7b2dc8567e816e0f7eb55bdbe648e7c7294b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:20Z"
+    },
+    "cymcymcymcym/Unique_Factorization_Lean4": {
+      "full_name": "cymcymcymcym/Unique_Factorization_Lean4",
+      "head_sha": "f64a9056ce28ebe5c3946d6c522a1a79e56f835d",
+      "bundle": "bundles/cymcymcymcym__Unique_Factorization_Lean4.tar.gz",
+      "bundle_bytes": 17733,
+      "lean_files": 12,
+      "sha256": "b63bbcda1b623967ba8668b33356ecd541e75c6781a650b7c3680dbf15d2f7d8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:20Z"
+    },
+    "nanand2/aristotle_putnam25": {
+      "full_name": "nanand2/aristotle_putnam25",
+      "head_sha": "561e77e1fe53c316a35bc594a194778b99652352",
+      "bundle": "bundles/nanand2__aristotle_putnam25.tar.gz",
+      "bundle_bytes": 41573,
+      "lean_files": 11,
+      "sha256": "140a1b0bed7658a4f732692cfd3b2cf7f3f1cd390cd7c94912b3aff2d69a9d3b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:20Z"
+    },
+    "david-christiansen/bob24": {
+      "full_name": "david-christiansen/bob24",
+      "head_sha": "73ac2757baed0045b42e422debeedd3ebd34f120",
+      "bundle": "bundles/david-christiansen__bob24.tar.gz",
+      "bundle_bytes": 5518,
+      "lean_files": 8,
+      "sha256": "3f249c9b4f99f93b3577b01066a7b8d7d1cccb85dee3136892b5d44c42f648f1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:20Z"
+    },
+    "nocaptheorem/TypeTheoryGym": {
+      "full_name": "nocaptheorem/TypeTheoryGym",
+      "head_sha": "746922c3cbb76240701ef1e62fecd58d1a0b9657",
+      "bundle": "bundles/nocaptheorem__TypeTheoryGym.tar.gz",
+      "bundle_bytes": 31979,
+      "lean_files": 3,
+      "sha256": "073bdcbabc012966567c491f662c8a1f6d493d587ee3f27bf15a18253c04fe1d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:20Z"
+    },
+    "artdol/FormalEthicsGame": {
+      "full_name": "artdol/FormalEthicsGame",
+      "head_sha": "2257ba206e405ad2900a5a059c28883befe62607",
+      "bundle": "bundles/artdol__FormalEthicsGame.tar.gz",
+      "bundle_bytes": 3951,
+      "lean_files": 9,
+      "sha256": "f8a39ec666ffaa1e324e3bef088985bcb8f02412ce66d6ca7050f6b64b6df9f0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:20Z"
+    },
+    "llostinthesauce/longest-tunes": {
+      "full_name": "llostinthesauce/longest-tunes",
+      "head_sha": "5f7b3f89c39c9821c558bc54fdf688d992fa78c0",
+      "bundle": "bundles/llostinthesauce__longest-tunes.tar.gz",
+      "bundle_bytes": 8603,
+      "lean_files": 35,
+      "sha256": "a018df7da4269ad7d550ea9e4579c6093901ef21b956ed9596327aa10eeaa8d0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:20Z"
     }
   }
 }
