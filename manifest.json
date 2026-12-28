@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-28T06:50:19Z",
+  "updated_at_utc": "2026-12-28T06:50:23Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -3527,13 +3527,13 @@
     },
     "leanprover/lean-kernel-arena": {
       "full_name": "leanprover/lean-kernel-arena",
-      "head_sha": "0f1680bcad10a23170495b412e58374c0470fdc4",
+      "head_sha": "e8b02c1f3f76e789d8c0d0f0fde427a822c5d1a7",
       "bundle": "bundles/leanprover__lean-kernel-arena.tar.gz",
-      "bundle_bytes": 117140,
+      "bundle_bytes": 117141,
       "lean_files": 137,
-      "sha256": "fdff6fd6740d3917f2fc9b6953c1664a34616b3ce2c2474a8772d70b97b6e2c4",
+      "sha256": "179d2c9edc19f8d31e1c7fc591f74f905990a084d1a0bc9f557025e3573163df",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:34:47Z"
+      "updated_at_utc": "2026-12-28T06:49:34Z"
     },
     "ilyasergey/langlib": {
       "full_name": "ilyasergey/langlib",
@@ -27715,13 +27715,13 @@
     },
     "kylamadrian-hub/Dockery_LamYan": {
       "full_name": "kylamadrian-hub/Dockery_LamYan",
-      "head_sha": "8ecfcb616fd0e56e8fd01b1d07fa5d0eef2b903e",
+      "head_sha": "32efad891b9b2e74e9f88ab35ff48b5ed732753d",
       "bundle": "bundles/kylamadrian-hub__Dockery_LamYan.tar.gz",
-      "bundle_bytes": 1963956,
+      "bundle_bytes": 1964313,
       "lean_files": 450,
-      "sha256": "02ccf2b3a906a933c1eb7d77ce968dfaf767de7eecc8e7e44697ea3523f608e8",
+      "sha256": "b32a51bdebc8f609a6797a352fd1d57368d1624a35916754d47382737b5993f1",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:35:22Z"
+      "updated_at_utc": "2026-12-28T06:49:33Z"
     },
     "vltanh/lean4-lru": {
       "full_name": "vltanh/lean4-lru",
@@ -54795,13 +54795,13 @@
     },
     "frederik-jatzkowski/go-lean": {
       "full_name": "frederik-jatzkowski/go-lean",
-      "head_sha": "444179bff6e300b5ff0e8667b0d597823255d369",
+      "head_sha": "c36ec27f359997ac9c04af9d58e28d40692f0270",
       "bundle": "bundles/frederik-jatzkowski__go-lean.tar.gz",
-      "bundle_bytes": 202805,
-      "lean_files": 91,
-      "sha256": "3598f86b3104e514467e0f927fa2cf34cab634cee0d0fbbfc6b78f2a74e2cda2",
+      "bundle_bytes": 240926,
+      "lean_files": 108,
+      "sha256": "2484897de447798fa90cde69679b21f659f6fcb3450f7852430a51ecaa22cd3b",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:34:44Z"
+      "updated_at_utc": "2026-12-28T06:49:33Z"
     },
     "david44hello/paper_skolem-problem-commutative-rings": {
       "full_name": "david44hello/paper_skolem-problem-commutative-rings",
@@ -54895,13 +54895,13 @@
     },
     "ChristianFranchi/Brahman": {
       "full_name": "ChristianFranchi/Brahman",
-      "head_sha": "78bd4ae2fc9cbffa00bbb59c83d959a6a597c1c1",
+      "head_sha": "8b01e7fa9760a39538f20ebf91b867f3cb984dfd",
       "bundle": "bundles/ChristianFranchi__Brahman.tar.gz",
-      "bundle_bytes": 8496,
+      "bundle_bytes": 8493,
       "lean_files": 6,
-      "sha256": "31bc5669415a427015ee473404716b4d423bfd377c6b07c4fc106f785ea592c8",
+      "sha256": "2b8ceb3b77257106a7770915bfe93027022855954bd5a9fa28cf01d935d9b767",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:34:49Z"
+      "updated_at_utc": "2026-12-28T06:49:35Z"
     },
     "HanielUlises/Possible-World-Semantics": {
       "full_name": "HanielUlises/Possible-World-Semantics",
@@ -54935,13 +54935,13 @@
     },
     "Theo7c/open-maths-results": {
       "full_name": "Theo7c/open-maths-results",
-      "head_sha": "5d194291b67f2a5d89768049d12df2e6556ca387",
+      "head_sha": "58e47114b4201b17cc21fe5def2ba894915d503b",
       "bundle": "bundles/Theo7c__open-maths-results.tar.gz",
-      "bundle_bytes": 1971717,
-      "lean_files": 222,
-      "sha256": "b749eae88485cd5912928a5c09cd16403623d60aa59d09eaa24b2d0c9154ea41",
+      "bundle_bytes": 2316873,
+      "lean_files": 439,
+      "sha256": "b14bf5e75ec9fb1511a47b061ce2dd703595ca16a1ec5a7ee0d474a6181daa09",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:34:50Z"
+      "updated_at_utc": "2026-12-28T06:49:34Z"
     },
     "haoyuzhao123/LeanIneqComp": {
       "full_name": "haoyuzhao123/LeanIneqComp",
@@ -61622,6 +61622,106 @@
       "sha256": "e4c04288ad2bffedb1afc44457270f222180a57e194836eea3aaf008ad68fac2",
       "status": "updated",
       "updated_at_utc": "2026-12-28T06:49:33Z"
+    },
+    "CharlesHoskinson/ICEUTxO": {
+      "full_name": "CharlesHoskinson/ICEUTxO",
+      "head_sha": "c0af57654b5d8b64725d8ed705ee3794ea6952a9",
+      "bundle": "bundles/CharlesHoskinson__ICEUTxO.tar.gz",
+      "bundle_bytes": 53950,
+      "lean_files": 14,
+      "sha256": "b6c0b83f99513d2c680a09f7337d2062a37626c3d2d919433a0bd48bf9512e6f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:33Z"
+    },
+    "richardsondx/lean-saskatchewan-law": {
+      "full_name": "richardsondx/lean-saskatchewan-law",
+      "head_sha": "3d04e6c5a2c39a9d6c3088ea472431478d48a607",
+      "bundle": "bundles/richardsondx__lean-saskatchewan-law.tar.gz",
+      "bundle_bytes": 746231,
+      "lean_files": 35,
+      "sha256": "18a083ea44b981b4938ff58b40cbb142355d4fda80982a8cfa76a38ae95d6b3b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:33Z"
+    },
+    "conao3/rust-elsmith": {
+      "full_name": "conao3/rust-elsmith",
+      "head_sha": "b464067eb419de7eab68ef232c6911c2e09383b1",
+      "bundle": "bundles/conao3__rust-elsmith.tar.gz",
+      "bundle_bytes": 26634,
+      "lean_files": 14,
+      "sha256": "925f33355fae6bb8cc606a371545ab54ea4e6ebef948f783f1793fbb3dc2a206",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:33Z"
+    },
+    "Linyxus/semantic": {
+      "full_name": "Linyxus/semantic",
+      "head_sha": "97b7b5a4013e696a317de9bfbbcde43d3cc2e8e9",
+      "bundle": "bundles/Linyxus__semantic.tar.gz",
+      "bundle_bytes": 564143,
+      "lean_files": 141,
+      "sha256": "fea766ef325a42204689b8b057106c80f61d38ff95668ef06a43262f954780ad",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:33Z"
+    },
+    "cango91/beyond-full-rank": {
+      "full_name": "cango91/beyond-full-rank",
+      "head_sha": "8753c7463599eaf6cd60dfe2627854784cbfed53",
+      "bundle": "bundles/cango91__beyond-full-rank.tar.gz",
+      "bundle_bytes": 64393,
+      "lean_files": 7,
+      "sha256": "d382909099f4a289e83a918b2dceebeadaed2c59dcb97f3660b9d2d3ac04b4c5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:33Z"
+    },
+    "inaciovasquez2020/poincare-new-derivation": {
+      "full_name": "inaciovasquez2020/poincare-new-derivation",
+      "head_sha": "b3797595ef519f587f730c62f302d7a23ca26581",
+      "bundle": "bundles/inaciovasquez2020__poincare-new-derivation.tar.gz",
+      "bundle_bytes": 603096,
+      "lean_files": 527,
+      "sha256": "461dfc677d387b6c004f78c4755fd071e50874ab15e0825e0abcd55e0d536c12",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:33Z"
+    },
+    "blanchette/interactive_theorem_proving_2025": {
+      "full_name": "blanchette/interactive_theorem_proving_2025",
+      "head_sha": "9a9491f141abd0d98a24891e2e6269258ff77b09",
+      "bundle": "bundles/blanchette__interactive_theorem_proving_2025.tar.gz",
+      "bundle_bytes": 88980,
+      "lean_files": 55,
+      "sha256": "4ab1f087e86c43442fbf9ef5b8c5cb700899bc20a63be6fa6ab357724708ac58",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:34Z"
+    },
+    "lambdaclass/lean-extremevaluetheory": {
+      "full_name": "lambdaclass/lean-extremevaluetheory",
+      "head_sha": "97188239f14f8c367e4bb7b7af61d78b87c14825",
+      "bundle": "bundles/lambdaclass__lean-extremevaluetheory.tar.gz",
+      "bundle_bytes": 1603312,
+      "lean_files": 298,
+      "sha256": "1056977efdc4e1bf32d4f5c97c12b4a8e9f494a9ee3be6fee0515cb1e913f193",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:34Z"
+    },
+    "solresol/scholz-brauer": {
+      "full_name": "solresol/scholz-brauer",
+      "head_sha": "b78311370b2471370f0732ea849d6c8ebbc3f718",
+      "bundle": "bundles/solresol__scholz-brauer.tar.gz",
+      "bundle_bytes": 2049200,
+      "lean_files": 135,
+      "sha256": "bc7b6d7c0656a39265a3cf65e9d45a50642bc95d912b0adc5f22d821eab3e3fd",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:34Z"
+    },
+    "Volland/credenza": {
+      "full_name": "Volland/credenza",
+      "head_sha": "51422704ba098ce160d2c7eef375d154540d36cb",
+      "bundle": "bundles/Volland__credenza.tar.gz",
+      "bundle_bytes": 116738,
+      "lean_files": 103,
+      "sha256": "68e908ba97739b827f9715f72c2878a3f44089c775e302c8606c5ddcddfaeb13",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T06:49:35Z"
     }
   }
 }
