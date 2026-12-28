@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-28T00:51:09Z",
+  "updated_at_utc": "2026-12-28T00:51:47Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -4257,13 +4257,13 @@
     },
     "ethereum/EthLib": {
       "full_name": "ethereum/EthLib",
-      "head_sha": "92075ce45204dc79a8a8f6dcb1d55afa595aabb2",
+      "head_sha": "28f919583440c675afbb38f9faa9e338d1c78b9a",
       "bundle": "bundles/ethereum__EthLib.tar.gz",
-      "bundle_bytes": 11771223,
-      "lean_files": 2751,
-      "sha256": "1bf24b1fccdbf111e52f77b4d53511536d853462330ef93dc8f4211dc12ec222",
+      "bundle_bytes": 11801110,
+      "lean_files": 2755,
+      "sha256": "be7ad53f3c862dd9a4a52116d0262d7abd314dc4a3edfec0bdf5d123c86528d8",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:40:03Z"
+      "updated_at_utc": "2026-12-28T00:51:46Z"
     },
     "LuminaBench/solved-conjectures": {
       "full_name": "LuminaBench/solved-conjectures",
@@ -14615,13 +14615,13 @@
     },
     "vjeux/slean": {
       "full_name": "vjeux/slean",
-      "head_sha": "066a9151da5de70e2796c53b41a4f9fad34ef92a",
+      "head_sha": "ae3e0d7a55e9099ebf2651e6522595a61b456d63",
       "bundle": "bundles/vjeux__slean.tar.gz",
-      "bundle_bytes": 9108609,
-      "lean_files": 5149,
-      "sha256": "917a96d3a8cb42ca4c994c434adfde352db950e7fb9fb5497de5d3cfb699b331",
+      "bundle_bytes": 9669830,
+      "lean_files": 5390,
+      "sha256": "b32850f7b8471020fb0b29f3a100faeac455456cfc40aa2821803a077ac54251",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T12:35:41Z"
+      "updated_at_utc": "2026-12-28T00:51:39Z"
     },
     "nocompiler-dev/h5i": {
       "full_name": "nocompiler-dev/h5i",
@@ -25575,13 +25575,13 @@
     },
     "futurepaul/bitcoinmath": {
       "full_name": "futurepaul/bitcoinmath",
-      "head_sha": "39e29133b96559184e936ed2810e3c1eb1fcba62",
+      "head_sha": "bff9a597cc478e9d46c00308589cad66adbd699d",
       "bundle": "bundles/futurepaul__bitcoinmath.tar.gz",
-      "bundle_bytes": 110525511,
+      "bundle_bytes": 110660080,
       "lean_files": 3010,
-      "sha256": "f1d1c20543225529b850b57d8cba6f38442505ee8841d3fcb1eaa04b29a5fd86",
+      "sha256": "e3992133f183dde108207b25f61d10900995c2244d108daf153a18d87649f6c3",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T06:43:59Z"
+      "updated_at_utc": "2026-12-28T00:51:14Z"
     },
     "firstpair/verifiedtalmud": {
       "full_name": "firstpair/verifiedtalmud",
@@ -56795,13 +56795,13 @@
     },
     "EvanDashRust/Conjecture-Killers": {
       "full_name": "EvanDashRust/Conjecture-Killers",
-      "head_sha": "91c6e35a7c5a443bff88a282037691f3d6c26c47",
+      "head_sha": "a5d3c8ff8b5fbd0b14c677caa9d35ae50c22c74b",
       "bundle": "bundles/EvanDashRust__Conjecture-Killers.tar.gz",
-      "bundle_bytes": 1164832,
+      "bundle_bytes": 1164876,
       "lean_files": 486,
-      "sha256": "236934d98f2641e252664f718b433f82e9451d0837505d0b50d6331fbefa9ff5",
+      "sha256": "ebb374f6d2a23349f2f8eb63769d0bc0e28e84cca0506339b5eee73e63ad7beb",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:39:16Z"
+      "updated_at_utc": "2026-12-28T00:51:29Z"
     },
     "8lall0/honk": {
       "full_name": "8lall0/honk",
@@ -56815,13 +56815,13 @@
     },
     "fractal-geometry-explorer/busy-beaver-explorer": {
       "full_name": "fractal-geometry-explorer/busy-beaver-explorer",
-      "head_sha": "44559a115f649d2010ca85d445b49b3315c89912",
+      "head_sha": "6bbe5b63bc88de72fc82e9dc23308697ac63e32c",
       "bundle": "bundles/fractal-geometry-explorer__busy-beaver-explorer.tar.gz",
-      "bundle_bytes": 22454346,
-      "lean_files": 6114,
-      "sha256": "927aa0295570478a01ae5742619a782c6b573485efa6b9f11e2b38847b717724",
+      "bundle_bytes": 23357410,
+      "lean_files": 6404,
+      "sha256": "543bfa19e25104e3bee624b5938153403710a739fb411e2fae5161dd95baa9c5",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:39:24Z"
+      "updated_at_utc": "2026-12-28T00:51:33Z"
     },
     "nitromannitol/ARW-Critical": {
       "full_name": "nitromannitol/ARW-Critical",
@@ -59922,6 +59922,106 @@
       "sha256": "43a543faae208d78b9366903f78fad3d774d729f8a80d039929dca434f988be5",
       "status": "updated",
       "updated_at_utc": "2026-12-28T00:51:09Z"
+    },
+    "mak777uh/herness": {
+      "full_name": "mak777uh/herness",
+      "head_sha": "32b7543fbc9459833e2ddf075a900cc9d9ad2cb9",
+      "bundle": "bundles/mak777uh__herness.tar.gz",
+      "bundle_bytes": 101760,
+      "lean_files": 29,
+      "sha256": "9f2612e98a2675b6e4b761c955cf035abe5f0939436c1607f30905fa4bb0765f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:51:09Z"
+    },
+    "optpku/ReasBook": {
+      "full_name": "optpku/ReasBook",
+      "head_sha": "e2b3019739bd94a256181b3b7982123a1341b2d5",
+      "bundle": "bundles/optpku__ReasBook.tar.gz",
+      "bundle_bytes": 75729,
+      "lean_files": 20,
+      "sha256": "f0d1012f71ef6464aef0805ea85be5c80d37b3afd0202481b2b8bfd2ded04acc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:51:10Z"
+    },
+    "Hakkush-07/bariz": {
+      "full_name": "Hakkush-07/bariz",
+      "head_sha": "28dc374456668171f583333baf4120dca9e16a43",
+      "bundle": "bundles/Hakkush-07__bariz.tar.gz",
+      "bundle_bytes": 237082,
+      "lean_files": 76,
+      "sha256": "f27b7947ec65c20993ddd8d4365cfd0dff97327dbe54a6f8692d87fb9e15d156",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:51:10Z"
+    },
+    "SimonVitzethum/Gabbro": {
+      "full_name": "SimonVitzethum/Gabbro",
+      "head_sha": "bf6b4abd405581ffb5bb341f1171dc4bed9727d6",
+      "bundle": "bundles/SimonVitzethum__Gabbro.tar.gz",
+      "bundle_bytes": 3803193,
+      "lean_files": 1582,
+      "sha256": "e655f0e085ed464d0e74f2135f74df1f9006ccc3657508c1f1a4ba2eba955314",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:51:12Z"
+    },
+    "bio-ontology-research-group/kobayashi-marust": {
+      "full_name": "bio-ontology-research-group/kobayashi-marust",
+      "head_sha": "d9ca3f74ca7ebcae8a31059c90131e31a79a6107",
+      "bundle": "bundles/bio-ontology-research-group__kobayashi-marust.tar.gz",
+      "bundle_bytes": 4005456,
+      "lean_files": 1446,
+      "sha256": "fc3f1ed33447aa2c492b28657958b9461b5a22c8afd834eae5c84e2fcb05dec2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:51:17Z"
+    },
+    "0thernes/unsolved-problems-mega-atlas": {
+      "full_name": "0thernes/unsolved-problems-mega-atlas",
+      "head_sha": "70d143c1fd5de413fd81522787d418b94cc02e5c",
+      "bundle": "bundles/0thernes__unsolved-problems-mega-atlas.tar.gz",
+      "bundle_bytes": 25139,
+      "lean_files": 14,
+      "sha256": "e23bbb52df914728c1e470742e872efadfaea2c29b8591f2605e276807949793",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:51:19Z"
+    },
+    "katopz/katgpt-rs": {
+      "full_name": "katopz/katgpt-rs",
+      "head_sha": "c06570ec783b65b41cd9256b319690eff66a033a",
+      "bundle": "bundles/katopz__katgpt-rs.tar.gz",
+      "bundle_bytes": 243363,
+      "lean_files": 28,
+      "sha256": "9fac71066d5d4040309288d6b4ce4eddd5dd3bd513f9df53263a855ba429d1f8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:51:23Z"
+    },
+    "leanprover-community/mathlib3": {
+      "full_name": "leanprover-community/mathlib3",
+      "head_sha": "65a1391a0106c9204fe45bc73a039f056558cb83",
+      "bundle": "bundles/leanprover-community__mathlib3.tar.gz",
+      "bundle_bytes": 10864301,
+      "lean_files": 3468,
+      "sha256": "e65463d04fc5e2147bd2a61db80780dcdea340d1a05c7a835733ab42b7c9051c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:51:27Z"
+    },
+    "ProgramComputer/open-math-research": {
+      "full_name": "ProgramComputer/open-math-research",
+      "head_sha": "5df4b47701ee60c99e45cb43409a0e64ce250216",
+      "bundle": "bundles/ProgramComputer__open-math-research.tar.gz",
+      "bundle_bytes": 2309475,
+      "lean_files": 790,
+      "sha256": "8f0a26869346ab6d0d29a1e2d02bd46a0a2832ae77f859e598e2d24820809b42",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:51:32Z"
+    },
+    "leanprover-community/mathlib3port": {
+      "full_name": "leanprover-community/mathlib3port",
+      "head_sha": "2836efbbb0a3c67ed0178272a08d7d1775a1778a",
+      "bundle": "bundles/leanprover-community__mathlib3port.tar.gz",
+      "bundle_bytes": 12840112,
+      "lean_files": 3293,
+      "sha256": "ee765ccc458de1cd4f4fb5ec8973e1339684bf9abd4ab56a45153a374965a000",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:51:47Z"
     }
   }
 }
