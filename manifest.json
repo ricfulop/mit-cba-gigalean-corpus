@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-28T12:38:54Z",
+  "updated_at_utc": "2026-12-28T12:39:02Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -26175,13 +26175,13 @@
     },
     "mathdiscoveries/diameter-of-the-two-color-necklace-swap-graph": {
       "full_name": "mathdiscoveries/diameter-of-the-two-color-necklace-swap-graph",
-      "head_sha": "1210420eea9f74ae89e97e6f283f8beedf02ae51",
+      "head_sha": "35a1b8fc6271a5acb2c9a133d51cbfac0140d1a8",
       "bundle": "bundles/mathdiscoveries__diameter-of-the-two-color-necklace-swap-graph.tar.gz",
-      "bundle_bytes": 32430,
+      "bundle_bytes": 32426,
       "lean_files": 21,
-      "sha256": "b05fc0e41ea5b42791b50299e09cd05229c3cb30d4575df6cc519b1a5078d114",
+      "sha256": "586bbdf232c3695a9a5bb35d0f9e3f1f0dc658cd8c7b8f1281b8ab7929da40b7",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T12:35:17Z"
+      "updated_at_utc": "2026-12-28T12:38:31Z"
     },
     "patators-commits/erdos-30-sidon-5a-all-n": {
       "full_name": "patators-commits/erdos-30-sidon-5a-all-n",
@@ -57465,13 +57465,13 @@
     },
     "kazah-png/aegis-vmm": {
       "full_name": "kazah-png/aegis-vmm",
-      "head_sha": "a1455da6394982382b558d0123ac3b43382832ab",
+      "head_sha": "3751ba4b4172e85f073a864d4398f1c318883c0c",
       "bundle": "bundles/kazah-png__aegis-vmm.tar.gz",
-      "bundle_bytes": 7198,
+      "bundle_bytes": 7203,
       "lean_files": 5,
-      "sha256": "c9a3f7c3be06f5c652d41c862004e254f10e24aec38c93b108fc252d6f1a7ade",
+      "sha256": "745a53fbb0d7f5679fb3df9a776d1045972823c8e112c4cdc278319186a27876",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T00:48:29Z"
+      "updated_at_utc": "2026-12-28T12:38:30Z"
     },
     "discrete-conformal/DiscreteWeyl": {
       "full_name": "discrete-conformal/DiscreteWeyl",
@@ -64052,6 +64052,136 @@
       "sha256": "f85f8ee9383f195680a82f29d43fac857e35224258fa2c5736775cd2409bc102",
       "status": "updated",
       "updated_at_utc": "2026-12-28T12:38:30Z"
+    },
+    "harfe/fixed-point-theorems-lean4": {
+      "full_name": "harfe/fixed-point-theorems-lean4",
+      "head_sha": "93a3eed3364281a9dbf9652bb52356a8db65057c",
+      "bundle": "bundles/harfe__fixed-point-theorems-lean4.tar.gz",
+      "bundle_bytes": 26804,
+      "lean_files": 8,
+      "sha256": "4136111d8dfd52cb359914208f7c88b4fbe072226d6a6370c10dee6ee4bc4d53",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:30Z"
+    },
+    "zksecurity/simple-rbr-fri": {
+      "full_name": "zksecurity/simple-rbr-fri",
+      "head_sha": "5d99bc7bcabc7b640e063f4d75f17d8262e00a8a",
+      "bundle": "bundles/zksecurity__simple-rbr-fri.tar.gz",
+      "bundle_bytes": 52802,
+      "lean_files": 8,
+      "sha256": "331f6fbc3f715a93a1201d988514653310345e2f3efdae9acd9335305d57c346",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:30Z"
+    },
+    "mfornet/advent-of-code-2024": {
+      "full_name": "mfornet/advent-of-code-2024",
+      "head_sha": "ecc7c93cd337b9e8f4831b315c5783b3cc16ce1c",
+      "bundle": "bundles/mfornet__advent-of-code-2024.tar.gz",
+      "bundle_bytes": 19093,
+      "lean_files": 28,
+      "sha256": "39cf8de3183b255e1ab4273956b1d59c03f3020b5f02a183b8fde2a3c23500c8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:31Z"
+    },
+    "hrmacbeth/Simons2025": {
+      "full_name": "hrmacbeth/Simons2025",
+      "head_sha": "44d1d930a3b532e6f77abe2a96931eed63884c81",
+      "bundle": "bundles/hrmacbeth__Simons2025.tar.gz",
+      "bundle_bytes": 43997,
+      "lean_files": 31,
+      "sha256": "77946cc4ff831bff696cda2c7d78ba3d7dcbde40d3f6fb8395bc7d9c8501e739",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:31Z"
+    },
+    "enricozb/logic": {
+      "full_name": "enricozb/logic",
+      "head_sha": "6e66feb65927c46ada88034feda85ca234a1f673",
+      "bundle": "bundles/enricozb__logic.tar.gz",
+      "bundle_bytes": 21169,
+      "lean_files": 16,
+      "sha256": "339372242f8da8cfc14a3021d997282ea903002bc1745b8f1387bf6ec7a5040d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:31Z"
+    },
+    "krukah/zk-snark": {
+      "full_name": "krukah/zk-snark",
+      "head_sha": "3ea394edc29c508b48965d4f332850d90f9abd9a",
+      "bundle": "bundles/krukah__zk-snark.tar.gz",
+      "bundle_bytes": 26627,
+      "lean_files": 44,
+      "sha256": "cbc0c3c13794ab7c305449af23ee6bbcfa7127d885b9a9e1da6e6528bcf0fa94",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:31Z"
+    },
+    "PolloXDDD/Universal-Proof-Search-Engine": {
+      "full_name": "PolloXDDD/Universal-Proof-Search-Engine",
+      "head_sha": "7efff4be9953b6940057acd753eab7ac3d347975",
+      "bundle": "bundles/PolloXDDD__Universal-Proof-Search-Engine.tar.gz",
+      "bundle_bytes": 47209,
+      "lean_files": 43,
+      "sha256": "da64b5148a1b05166778d38e27ff6a85d09c81f33fe76bb85850b377965e17df",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:31Z"
+    },
+    "urkud/DeRhamCohomology": {
+      "full_name": "urkud/DeRhamCohomology",
+      "head_sha": "a58bf456b75d152770a5336321562b6aada200f4",
+      "bundle": "bundles/urkud__DeRhamCohomology.tar.gz",
+      "bundle_bytes": 20973,
+      "lean_files": 15,
+      "sha256": "755f6a2a8d227022f3b57c4ca782284ffd07c54b42f8c75468b2b5d885eed676",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:31Z"
+    },
+    "mwillsey/cs263": {
+      "full_name": "mwillsey/cs263",
+      "head_sha": "24c104ad220ab256d238508192ebbd2156f61bac",
+      "bundle": "bundles/mwillsey__cs263.tar.gz",
+      "bundle_bytes": 78174,
+      "lean_files": 29,
+      "sha256": "4ff9bd306264f3fe570670578118b59de69f5ee2c1ddcbd2a46a4009f9ee87cb",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:32Z"
+    },
+    "mmsbrggr/polynomial-positivity": {
+      "full_name": "mmsbrggr/polynomial-positivity",
+      "head_sha": "0de5bc8062aa9dd048c2dae91ee9662d8d15637d",
+      "bundle": "bundles/mmsbrggr__polynomial-positivity.tar.gz",
+      "bundle_bytes": 93725,
+      "lean_files": 24,
+      "sha256": "b013b178561b9fff34f9fda26b8acf8916cd2b7cb0036cef03275a949628054b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:32Z"
+    },
+    "txa/LACpub": {
+      "full_name": "txa/LACpub",
+      "head_sha": "efc99beff23cd0067dc2db0da11fbd217d21b5be",
+      "bundle": "bundles/txa__LACpub.tar.gz",
+      "bundle_bytes": 35326,
+      "lean_files": 34,
+      "sha256": "219165423bf3e8ee533a3da2320ac87c23bbb8cdfe4463e5acfa37dececc6f7d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:32Z"
+    },
+    "jonaprieto/lean-termcolor-repl": {
+      "full_name": "jonaprieto/lean-termcolor-repl",
+      "head_sha": "72762c7ea59eae4e6524c5b756aed9402929a41d",
+      "bundle": "bundles/jonaprieto__lean-termcolor-repl.tar.gz",
+      "bundle_bytes": 18582,
+      "lean_files": 9,
+      "sha256": "129cb4bbe8c4502e899f7c2efaf988c21bfe88e37d84010f0d69d578d1fe62e4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:32Z"
+    },
+    "zeyonaut/pcf-lean": {
+      "full_name": "zeyonaut/pcf-lean",
+      "head_sha": "288668629a0a1ee8062db75da29a1fde789de4d1",
+      "bundle": "bundles/zeyonaut__pcf-lean.tar.gz",
+      "bundle_bytes": 29767,
+      "lean_files": 14,
+      "sha256": "90dd5880581a8adc455e86af99bed777f0a126714c6fb25270710a704ecf029e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:32Z"
     }
   }
 }
