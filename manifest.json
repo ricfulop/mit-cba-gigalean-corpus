@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-28T00:49:17Z",
+  "updated_at_utc": "2026-12-28T00:49:22Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -1687,13 +1687,13 @@
     },
     "lean-ja/lean-by-example": {
       "full_name": "lean-ja/lean-by-example",
-      "head_sha": "16f558ddb8ffa79345b119a6506b8b0255978228",
+      "head_sha": "cc7d81a2611b1b512805e8a18a52266e21c718cd",
       "bundle": "bundles/lean-ja__lean-by-example.tar.gz",
-      "bundle_bytes": 352330,
-      "lean_files": 411,
-      "sha256": "4dd39bfedc180e2a8477348ecf1c35ac717ab859b61f969119569cec7d849f5e",
+      "bundle_bytes": 351081,
+      "lean_files": 409,
+      "sha256": "12970971e75db18e4387b12d9026dde5e082a5fdfa25cfb5eac87f376581bb0c",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T12:35:15Z"
+      "updated_at_utc": "2026-12-28T00:48:52Z"
     },
     "leanprover-community/aesop": {
       "full_name": "leanprover-community/aesop",
@@ -31575,13 +31575,13 @@
     },
     "yuxuanfuego/formal-refutations": {
       "full_name": "yuxuanfuego/formal-refutations",
-      "head_sha": "d8adcb4beda4777a596a48935440a9b453dee619",
+      "head_sha": "7589d5268c1bf4d136c4babca53db982bbc78999",
       "bundle": "bundles/yuxuanfuego__formal-refutations.tar.gz",
-      "bundle_bytes": 233168,
+      "bundle_bytes": 233173,
       "lean_files": 58,
-      "sha256": "2d34dc46f558a475992b8835b4d0dc1cfc3465485ae172ada2fcaf8ac0fbe20e",
+      "sha256": "011be4b7d9caeb8bd17474cb699ae350c7342dcf8742e5f8ad67e1b8371d28a5",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T12:35:18Z"
+      "updated_at_utc": "2026-12-28T00:48:52Z"
     },
     "ValorZard/lean-sdl-test": {
       "full_name": "ValorZard/lean-sdl-test",
@@ -58592,6 +58592,136 @@
       "sha256": "57507f272000456ee2428b84bb0e6951f247a51798d06879261865f9986373a6",
       "status": "updated",
       "updated_at_utc": "2026-12-28T00:48:48Z"
+    },
+    "LX8/tupa-epistemic-verifier": {
+      "full_name": "LX8/tupa-epistemic-verifier",
+      "head_sha": "68e767b4a3546faf1d31aeb41c4ff15158d1c004",
+      "bundle": "bundles/LX8__tupa-epistemic-verifier.tar.gz",
+      "bundle_bytes": 100724,
+      "lean_files": 22,
+      "sha256": "77765c92d781bfa5f5ed01b410a61f7cbc1ca3a5801182dd0b0b963adcdf52f3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:48Z"
+    },
+    "alluckyone/Results": {
+      "full_name": "alluckyone/Results",
+      "head_sha": "9b5839c47d46407dc17750b1b15049c6cd98765b",
+      "bundle": "bundles/alluckyone__Results.tar.gz",
+      "bundle_bytes": 1125941,
+      "lean_files": 212,
+      "sha256": "5523fc8161a1a5d0813ce4fad64322d226099eeb014b3aa3a3cbe695ba15716a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:48Z"
+    },
+    "conao3/lean-leangage": {
+      "full_name": "conao3/lean-leangage",
+      "head_sha": "7eed69e66760869fbf89f265d520e5976b62f935",
+      "bundle": "bundles/conao3__lean-leangage.tar.gz",
+      "bundle_bytes": 143563,
+      "lean_files": 78,
+      "sha256": "07baac6ff34204fd015f0621f36a077066d686c878c766ed7381192d369d89aa",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:49Z"
+    },
+    "gouhai65-dot/math-lean-proofs-1": {
+      "full_name": "gouhai65-dot/math-lean-proofs-1",
+      "head_sha": "058992cbcbc1e05aaf2604ca063e776f0d92540c",
+      "bundle": "bundles/gouhai65-dot__math-lean-proofs-1.tar.gz",
+      "bundle_bytes": 198202,
+      "lean_files": 74,
+      "sha256": "3351438cdab044f941dc48e2fca36c9274546ecf1d5729738eaf8749447bd1c5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:50Z"
+    },
+    "yo4e/PvsNP-Cartography": {
+      "full_name": "yo4e/PvsNP-Cartography",
+      "head_sha": "dd89d7d79fbf950e2de096d330193eb0325e25c5",
+      "bundle": "bundles/yo4e__PvsNP-Cartography.tar.gz",
+      "bundle_bytes": 92143,
+      "lean_files": 81,
+      "sha256": "7062224e563371be4d3e65180d872e1e1355fb58e32ed092f0b1559cadaa43e8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:50Z"
+    },
+    "yamafaktory/formal": {
+      "full_name": "yamafaktory/formal",
+      "head_sha": "a65e453a98dec14f3f9e6ca3486f76e67de319b8",
+      "bundle": "bundles/yamafaktory__formal.tar.gz",
+      "bundle_bytes": 397953,
+      "lean_files": 346,
+      "sha256": "4e9570692e7dea8edfa5d7ec8cbcc62d391f9a4e350d89358a14f67a5718fc50",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:50Z"
+    },
+    "sidprasad/spytial-lean": {
+      "full_name": "sidprasad/spytial-lean",
+      "head_sha": "425ea864100146481fd3b737e0d6b7b646ceedd8",
+      "bundle": "bundles/sidprasad__spytial-lean.tar.gz",
+      "bundle_bytes": 335872,
+      "lean_files": 103,
+      "sha256": "0366de9a4ba93ba084737a8dd903e6536e8be56f67fc361be6e35b957363bc99",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:51Z"
+    },
+    "fradamt/verified-consensus": {
+      "full_name": "fradamt/verified-consensus",
+      "head_sha": "9656271b7ca915713606dd82d0845cf88f6e2719",
+      "bundle": "bundles/fradamt__verified-consensus.tar.gz",
+      "bundle_bytes": 3095280,
+      "lean_files": 1047,
+      "sha256": "e141d173bc6a7d8e195c12fb049e35398bc1e6d433391d2787d11f7b65434695",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:52Z"
+    },
+    "gift-framework/core": {
+      "full_name": "gift-framework/core",
+      "head_sha": "e8bdc00c7a03b0b990d3d2e955a30a800334b4bb",
+      "bundle": "bundles/gift-framework__core.tar.gz",
+      "bundle_bytes": 860925,
+      "lean_files": 156,
+      "sha256": "3daad59a02bace0cde7d1994187f26f917f5d7f87d01dc02f4a6800f6ae82aac",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:52Z"
+    },
+    "tangentstorm/b4": {
+      "full_name": "tangentstorm/b4",
+      "head_sha": "aff9016ca62f54d0d0dd97e56e5426c8679e5ddf",
+      "bundle": "bundles/tangentstorm__b4.tar.gz",
+      "bundle_bytes": 29000,
+      "lean_files": 13,
+      "sha256": "7d7652cceab3f1dc4d91b35f754cdeff567e76573d685aa673cc91f585a9b023",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:52Z"
+    },
+    "tangentstorm/tangentlabs": {
+      "full_name": "tangentstorm/tangentlabs",
+      "head_sha": "5a050458a88c7e3180b11a0278fd28b50f53bf38",
+      "bundle": "bundles/tangentstorm__tangentlabs.tar.gz",
+      "bundle_bytes": 5429,
+      "lean_files": 6,
+      "sha256": "52c317a9ad8d9eb93f82a9541990d88acfd73146f52c7a2b6a45f760af86da7b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:52Z"
+    },
+    "DuhItzAniket/Cartesian": {
+      "full_name": "DuhItzAniket/Cartesian",
+      "head_sha": "75377ea863a6a48fdb724479c9a0599f8d683740c6363528121072c96bf8110e",
+      "bundle": "bundles/DuhItzAniket__Cartesian.tar.gz",
+      "bundle_bytes": 61486,
+      "lean_files": 21,
+      "sha256": "bd6227c2eb20797b3d7fe7f3751d9cc5d1404444a06acd30ceeb943e28434452",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:53Z"
+    },
+    "NJUWallSpider/RIFT": {
+      "full_name": "NJUWallSpider/RIFT",
+      "head_sha": "88ac78c9990397c2523bcd9b0b885e760dd2ab60",
+      "bundle": "bundles/NJUWallSpider__RIFT.tar.gz",
+      "bundle_bytes": 41477,
+      "lean_files": 28,
+      "sha256": "f2b14ac52b2b02bcfb0ddb70647ce4ac4fd24db6ee831db71535549ed3b30ea2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:53Z"
     }
   }
 }
