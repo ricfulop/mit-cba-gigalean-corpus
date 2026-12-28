@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-27T18:53:37Z",
+  "updated_at_utc": "2026-12-28T00:48:29Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -57262,6 +57262,156 @@
       "sha256": "49f6f77315b7a5854251c112c4cd8839cf21d1ac5f7bdd7cbd4b09899a53dac0",
       "status": "updated",
       "updated_at_utc": "2026-12-27T18:53:37Z"
+    },
+    "frenzymath/lean_test_v4160": {
+      "full_name": "frenzymath/lean_test_v4160",
+      "head_sha": "faf496a4bc025db8f13170ab85b8bdd5a0737a36",
+      "bundle": "bundles/frenzymath__lean_test_v4160.tar.gz",
+      "bundle_bytes": 715,
+      "lean_files": 4,
+      "sha256": "1686eb92f10858615e847582974f32bc04883cd1417f9e1eeaa63b24bd552a0a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:28Z"
+    },
+    "algebraic-dev/melp": {
+      "full_name": "algebraic-dev/melp",
+      "head_sha": "583fb56f4a27ba27856e29cdb4070f74415e9ea3",
+      "bundle": "bundles/algebraic-dev__melp.tar.gz",
+      "bundle_bytes": 4461,
+      "lean_files": 7,
+      "sha256": "5821a9ce4f2c0edcb591d7f215714dc20aeee65c8135e7c2bfdfa50c0ee694cf",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:28Z"
+    },
+    "xiw/arithcc": {
+      "full_name": "xiw/arithcc",
+      "head_sha": "f3e0e689d3d5b53b54005303e495e49019e77532",
+      "bundle": "bundles/xiw__arithcc.tar.gz",
+      "bundle_bytes": 7813,
+      "lean_files": 2,
+      "sha256": "07c507e3757f78c7bd2b2aef297f3152b9313f59d0e165dcba4cab2fbc853b69",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:28Z"
+    },
+    "James-Oswald/alphaproof-outputs-mirror": {
+      "full_name": "James-Oswald/alphaproof-outputs-mirror",
+      "head_sha": "f8770a79402b45054f313927b2ed84a6d5c2cc23",
+      "bundle": "bundles/James-Oswald__alphaproof-outputs-mirror.tar.gz",
+      "bundle_bytes": 8984,
+      "lean_files": 7,
+      "sha256": "b01c27449d3c2c541a5bf57f17c1f5fcacf793a7d7c8e7c018ff7040ff2185d8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:28Z"
+    },
+    "nsglover/lean-lovasz-local-lemma": {
+      "full_name": "nsglover/lean-lovasz-local-lemma",
+      "head_sha": "c10a8b29a82e1661da95f5fe1664856be37be554",
+      "bundle": "bundles/nsglover__lean-lovasz-local-lemma.tar.gz",
+      "bundle_bytes": 8474,
+      "lean_files": 1,
+      "sha256": "6ca280ae626a83219ec6524bb21a3d749cdb8ad5af68c2b5d12d6006e6aeb38c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:28Z"
+    },
+    "frenzymath/interactive": {
+      "full_name": "frenzymath/interactive",
+      "head_sha": "9e7417953d80de8e4daff17c550ad872fde7f9bb",
+      "bundle": "bundles/frenzymath__interactive.tar.gz",
+      "bundle_bytes": 6941,
+      "lean_files": 10,
+      "sha256": "67aaf1954785fe6e92ca0a3d951033b36f38e416641109a5ff8c3f1a9bc8815c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:28Z"
+    },
+    "parcadei/sylvester-gallai-lean4": {
+      "full_name": "parcadei/sylvester-gallai-lean4",
+      "head_sha": "8537e59d0578caad9c06835227bee3e6835f6ad1",
+      "bundle": "bundles/parcadei__sylvester-gallai-lean4.tar.gz",
+      "bundle_bytes": 14477,
+      "lean_files": 3,
+      "sha256": "b7dfb76892af26a83bf6ed746f8edcd557ae5089bfb50b5fb1cd1dcfe7af7ab4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:28Z"
+    },
+    "NethermindEth/Yul-Specification": {
+      "full_name": "NethermindEth/Yul-Specification",
+      "head_sha": "35b8620b920758684f13810859ec48c55544a8fe",
+      "bundle": "bundles/NethermindEth__Yul-Specification.tar.gz",
+      "bundle_bytes": 15976,
+      "lean_files": 4,
+      "sha256": "e87759503c5a560111021c2b1a422cc70fd17a6576dab5ee9b37682661b27f9d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:28Z"
+    },
+    "EdAyers/lean-humanproof": {
+      "full_name": "EdAyers/lean-humanproof",
+      "head_sha": "7fa4cc5a95c1bd4d7dc309bb8c132a6ca500fe8e",
+      "bundle": "bundles/EdAyers__lean-humanproof.tar.gz",
+      "bundle_bytes": 3333,
+      "lean_files": 2,
+      "sha256": "131d61f49bd847d56d05d7e60aa3595adfbce7c470cd970b0ed5722e827df4bb",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:28Z"
+    },
+    "jonsterling/project-pterosaur": {
+      "full_name": "jonsterling/project-pterosaur",
+      "head_sha": "55b111fda61f434827f401f37fbd0d402f39f9aa",
+      "bundle": "bundles/jonsterling__project-pterosaur.tar.gz",
+      "bundle_bytes": 17945,
+      "lean_files": 27,
+      "sha256": "e5ae01ffee0d45581db08984abf2a58f88231bb5c869173de62d19167ced296f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:28Z"
+    },
+    "lean-crypto-proofs/dolev-yao-lean": {
+      "full_name": "lean-crypto-proofs/dolev-yao-lean",
+      "head_sha": "62e6cd3c0774cda65425d51a15a48d7ea895b0f1",
+      "bundle": "bundles/lean-crypto-proofs__dolev-yao-lean.tar.gz",
+      "bundle_bytes": 23646,
+      "lean_files": 8,
+      "sha256": "ddf871835c25d885961c894f5a6dc015db20c96c25557d587b5bc7ec205c42bd",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:28Z"
+    },
+    "algebraic-dev/soda": {
+      "full_name": "algebraic-dev/soda",
+      "head_sha": "41c34bb9472b700dd6682dd37f3f0dfae45ed947",
+      "bundle": "bundles/algebraic-dev__soda.tar.gz",
+      "bundle_bytes": 4741,
+      "lean_files": 9,
+      "sha256": "38ebc144b0378887f284144e624aa0b89c1bddc2189abed2a184b98d0bac1c87",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:28Z"
+    },
+    "algebraic-dev/ash": {
+      "full_name": "algebraic-dev/ash",
+      "head_sha": "5dfa95a53f57c192d77fb266da550979e3e8d82e",
+      "bundle": "bundles/algebraic-dev__ash.tar.gz",
+      "bundle_bytes": 4401,
+      "lean_files": 6,
+      "sha256": "3a5e17c5efa4a601cbced6d7e78e911008588dc87c45521b4860755861e2327e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:29Z"
+    },
+    "lean-crypto-proofs/secrecy-systems-lean": {
+      "full_name": "lean-crypto-proofs/secrecy-systems-lean",
+      "head_sha": "11ce9a676943e17d89dfc5984c7e88f6e9c83570",
+      "bundle": "bundles/lean-crypto-proofs__secrecy-systems-lean.tar.gz",
+      "bundle_bytes": 31001,
+      "lean_files": 9,
+      "sha256": "6d40ff6de2659466bda5c6c8174350608f7c38619c8854a22a1a1b9130a40d3c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:29Z"
+    },
+    "xubaiw/Reservoir.lean": {
+      "full_name": "xubaiw/Reservoir.lean",
+      "head_sha": "a2e048e8263b61da67f1f78697ac9a4e4e5a83a6",
+      "bundle": "bundles/xubaiw__Reservoir.lean.tar.gz",
+      "bundle_bytes": 8536,
+      "lean_files": 12,
+      "sha256": "a4c225c5e027a825231521b8716d1b0d5dd9759ab2ad40a627bed67f0fb715ee",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T00:48:29Z"
     }
   }
 }
