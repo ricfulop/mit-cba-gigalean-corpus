@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-28T12:38:12Z",
+  "updated_at_utc": "2026-12-28T12:38:18Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -63182,6 +63182,156 @@
       "sha256": "4c41eed08295f3b325de308dbec94d12c0915d1667cb05998e1dfc88d17bb0e1",
       "status": "updated",
       "updated_at_utc": "2026-12-28T12:38:12Z"
+    },
+    "Tomodovodoo/firstproof": {
+      "full_name": "Tomodovodoo/firstproof",
+      "head_sha": "47f53927512e3c1998ea30f5d96e829910769705",
+      "bundle": "bundles/Tomodovodoo__firstproof.tar.gz",
+      "bundle_bytes": 30401,
+      "lean_files": 5,
+      "sha256": "cee7fcf5867ae9df00d48f854fc60512f2d3ce788fce090f983f8355c6bfc5f7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:13Z"
+    },
+    "SpringSense-Innovation-Institute/ai-for-math-lean": {
+      "full_name": "SpringSense-Innovation-Institute/ai-for-math-lean",
+      "head_sha": "7222fb34e4763dc4609621f0e0e8c3aa5b51a9b6",
+      "bundle": "bundles/SpringSense-Innovation-Institute__ai-for-math-lean.tar.gz",
+      "bundle_bytes": 926303,
+      "lean_files": 210,
+      "sha256": "41b6972d95b5593324d1a9c7638b5e41f1b5dd5ed4939dc0e3db636796c88cc5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:13Z"
+    },
+    "VCA-EPFL/lean-star": {
+      "full_name": "VCA-EPFL/lean-star",
+      "head_sha": "68c7fe9a5c3843ee5dfbd6712d1189553aa4cff6",
+      "bundle": "bundles/VCA-EPFL__lean-star.tar.gz",
+      "bundle_bytes": 71103,
+      "lean_files": 17,
+      "sha256": "44a117fad1572778002daea8f446db3d1a99cb187c6e276c670bf4cc20bf77ce",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:13Z"
+    },
+    "WuProver/lean_characteristic_set": {
+      "full_name": "WuProver/lean_characteristic_set",
+      "head_sha": "25fbf051419951eb9580ae986a627de1fdd8e814",
+      "bundle": "bundles/WuProver__lean_characteristic_set.tar.gz",
+      "bundle_bytes": 44010,
+      "lean_files": 9,
+      "sha256": "bee0f774f3792ec1e2a27ac99077ba8613443bc7cb17eef232aa842814539c4e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:13Z"
+    },
+    "baragona/catlab": {
+      "full_name": "baragona/catlab",
+      "head_sha": "1dd57b7567a9f24c3019bcc914a6e58c92d9cdb9",
+      "bundle": "bundles/baragona__catlab.tar.gz",
+      "bundle_bytes": 242797,
+      "lean_files": 141,
+      "sha256": "c3faadbba5c45c3ac451c20dfd543f0161262102f43e483613bb096313211f5d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:13Z"
+    },
+    "boogie-org/lean-embedding": {
+      "full_name": "boogie-org/lean-embedding",
+      "head_sha": "bf2dab83b2ba965c01316a725941c42f25536185",
+      "bundle": "bundles/boogie-org__lean-embedding.tar.gz",
+      "bundle_bytes": 41676,
+      "lean_files": 27,
+      "sha256": "6879fed8233944b67855f66eec82167c630dcc863e88a07f9f479dc95eac0425",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:13Z"
+    },
+    "brown-cs22/CS22-Lean-2025": {
+      "full_name": "brown-cs22/CS22-Lean-2025",
+      "head_sha": "f6fe7c4b00026897ce7ef184fb26c654ba6c7e7e",
+      "bundle": "bundles/brown-cs22__CS22-Lean-2025.tar.gz",
+      "bundle_bytes": 34570,
+      "lean_files": 33,
+      "sha256": "770060a38a6920c8e9eb363b375c0d9afdd8d41b94b7230cf1a452e2e8f9d31e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:14Z"
+    },
+    "chenson2018/LeanScratch": {
+      "full_name": "chenson2018/LeanScratch",
+      "head_sha": "3268a8b7d270bbaa3d9c546ac08a3c3ba7fdaf3c",
+      "bundle": "bundles/chenson2018__LeanScratch.tar.gz",
+      "bundle_bytes": 23134,
+      "lean_files": 16,
+      "sha256": "866090a42edf7ec77f7c58ed0df648e3d3bd871ab1b1c6c16603be2c0792778d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:14Z"
+    },
+    "chinawat/cpe-frap": {
+      "full_name": "chinawat/cpe-frap",
+      "head_sha": "1347b7bc5ed1a68ace363eb610b24d5ca64a8710",
+      "bundle": "bundles/chinawat__cpe-frap.tar.gz",
+      "bundle_bytes": 116658,
+      "lean_files": 47,
+      "sha256": "093f0ae378573374146e0a6c69249680d4417fd7ff91442d4dd28f7f20ce1964",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:14Z"
+    },
+    "codyroux/lean-to-python": {
+      "full_name": "codyroux/lean-to-python",
+      "head_sha": "9c26146cd62985998605b1462168823063c30d17",
+      "bundle": "bundles/codyroux__lean-to-python.tar.gz",
+      "bundle_bytes": 4571,
+      "lean_files": 3,
+      "sha256": "419e3693b565ead589b6008ef51ce6ad10cb8f98f2947efe8bd69a4025c1a7b8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:14Z"
+    },
+    "daira/zcash-lean": {
+      "full_name": "daira/zcash-lean",
+      "head_sha": "95d0c8990cc8cd99004f70a713db44ed4efe70fc",
+      "bundle": "bundles/daira__zcash-lean.tar.gz",
+      "bundle_bytes": 10259,
+      "lean_files": 6,
+      "sha256": "59ebd8860f5b5aa1aff75d8636dff4572b9c4c309f4d578c40e8f15d197adddc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:14Z"
+    },
+    "david-christiansen/lean-fkbh-24": {
+      "full_name": "david-christiansen/lean-fkbh-24",
+      "head_sha": "a7dea43270bbedb570a7114da507d70383d0672e",
+      "bundle": "bundles/david-christiansen__lean-fkbh-24.tar.gz",
+      "bundle_bytes": 5770,
+      "lean_files": 8,
+      "sha256": "a80bbf4f740a6840032099e3beab6203f6eb2e0d42ecc8cf19577dbfb2c74080",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:14Z"
+    },
+    "david-christiansen/lean-fkbh-24-2": {
+      "full_name": "david-christiansen/lean-fkbh-24-2",
+      "head_sha": "c43a1d83ced70d94c87d87da79a093288c270bf9",
+      "bundle": "bundles/david-christiansen__lean-fkbh-24-2.tar.gz",
+      "bundle_bytes": 9899,
+      "lean_files": 13,
+      "sha256": "63f850a713d0a68fc8ff0faeb73ebe4fb06dd1b7a9ff35a4d32c42ed29394065",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:15Z"
+    },
+    "deanpfoster/lean-manifests": {
+      "full_name": "deanpfoster/lean-manifests",
+      "head_sha": "4974a99b3ab376f310be70024a89b4f55bda3289",
+      "bundle": "bundles/deanpfoster__lean-manifests.tar.gz",
+      "bundle_bytes": 59131,
+      "lean_files": 32,
+      "sha256": "066e92d06eb7ab8d6e20fa30600025398371cd10f5b2b9bd083b87d6e923640e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:15Z"
+    },
+    "dhyan-aranha/Monsky": {
+      "full_name": "dhyan-aranha/Monsky",
+      "head_sha": "355f153f9007dbbbd0c2eed127dc194a5c1ef10f",
+      "bundle": "bundles/dhyan-aranha__Monsky.tar.gz",
+      "bundle_bytes": 82856,
+      "lean_files": 12,
+      "sha256": "1633b4a0331a3f7de531dea9a9c69c734824a5b9cececf91a159f2b1741ed4c1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:15Z"
     }
   }
 }
