@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-28T12:38:24Z",
+  "updated_at_utc": "2026-12-28T12:38:30Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -63482,6 +63482,156 @@
       "sha256": "4e3b26a3b4eac16bd275ad10529c11dbe93b0f16b37cd215147137858e466296",
       "status": "updated",
       "updated_at_utc": "2026-12-28T12:38:20Z"
+    },
+    "jtriley2p/naturals-lean": {
+      "full_name": "jtriley2p/naturals-lean",
+      "head_sha": "308159945529358227b74de10791005655d9f5f6",
+      "bundle": "bundles/jtriley2p__naturals-lean.tar.gz",
+      "bundle_bytes": 3623,
+      "lean_files": 4,
+      "sha256": "cf9cb7e5c5e79315a6837d6c250a9c1541c9ed1c436b0bb25f970f4be07f286b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:20Z"
+    },
+    "juanjomadrigal/lean-crafter": {
+      "full_name": "juanjomadrigal/lean-crafter",
+      "head_sha": "c87567f41f8e969707c036be7b74986de0ecd8d9",
+      "bundle": "bundles/juanjomadrigal__lean-crafter.tar.gz",
+      "bundle_bytes": 4505,
+      "lean_files": 30,
+      "sha256": "6cca3d75968cb700844e26a09a25ef63f22de86519abf6d8b148fb1c97382787",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:20Z"
+    },
+    "jzuiddam/GroupTheoreticShannonCapacity": {
+      "full_name": "jzuiddam/GroupTheoreticShannonCapacity",
+      "head_sha": "b3293c2c912c08768684ea560f3a59afe59920b1",
+      "bundle": "bundles/jzuiddam__GroupTheoreticShannonCapacity.tar.gz",
+      "bundle_bytes": 176432,
+      "lean_files": 20,
+      "sha256": "1759feba8cc71d2bfc5890a98dd455bf28a1d71f090aac91f8f076d25debdd67",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:20Z"
+    },
+    "dominicmkennedy/synth-xfer": {
+      "full_name": "dominicmkennedy/synth-xfer",
+      "head_sha": "c83ee0f08e13fcfa634769a6af6cbaa9d8e70c00",
+      "bundle": "bundles/dominicmkennedy__synth-xfer.tar.gz",
+      "bundle_bytes": 107376,
+      "lean_files": 42,
+      "sha256": "a4450d0bde2599b073d1e46a4e445fdcdae9c76267de5f3c9561f0eaa8dd7ed5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:20Z"
+    },
+    "kiranandcode/deriving-such-that": {
+      "full_name": "kiranandcode/deriving-such-that",
+      "head_sha": "0e1043a14ad86f3ea2820a6c98309ddb6211e7f6",
+      "bundle": "bundles/kiranandcode__deriving-such-that.tar.gz",
+      "bundle_bytes": 3221,
+      "lean_files": 4,
+      "sha256": "a642b6f8dc6c23571208eece2d42ec9eda80c9f5b21374a9072c63d5d3d0e392",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:21Z"
+    },
+    "lean-chs/charleston-lean-meetup": {
+      "full_name": "lean-chs/charleston-lean-meetup",
+      "head_sha": "22e57b2cc58a77b95bd6f019604c29bb13d2ce3b",
+      "bundle": "bundles/lean-chs__charleston-lean-meetup.tar.gz",
+      "bundle_bytes": 14419,
+      "lean_files": 11,
+      "sha256": "b56508f6517f857c5d5faff7495fdf1c01826e9e9def293e12b662475d400a79",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:21Z"
+    },
+    "kevinsullivan/dmtl4": {
+      "full_name": "kevinsullivan/dmtl4",
+      "head_sha": "da57f6620b4390f573964fb434bff9b3417387d0",
+      "bundle": "bundles/kevinsullivan__dmtl4.tar.gz",
+      "bundle_bytes": 248559,
+      "lean_files": 112,
+      "sha256": "b85c819727c1e5ee0d2d9638fb5129cbf41ab4131bf5f955c262960dc9e7e445",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:21Z"
+    },
+    "liminalisht/freely": {
+      "full_name": "liminalisht/freely",
+      "head_sha": "cc380c0906e67abec8bd9e0e61c049ba252f9568",
+      "bundle": "bundles/liminalisht__freely.tar.gz",
+      "bundle_bytes": 95822,
+      "lean_files": 104,
+      "sha256": "66ef2be8ca45195a63eff6841098e3ab093881e85957ddcd01a80da1dc93e328",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:21Z"
+    },
+    "llSourcell/Solving_Erdos_Problems_with_AI": {
+      "full_name": "llSourcell/Solving_Erdos_Problems_with_AI",
+      "head_sha": "041e4dc759e00a2dddeb9402a992451afc447a67",
+      "bundle": "bundles/llSourcell__Solving_Erdos_Problems_with_AI.tar.gz",
+      "bundle_bytes": 7357,
+      "lean_files": 5,
+      "sha256": "51a1c79a6704aa5dc216b2d1312ae162dfbb498caa5faab37dad914a6677b80b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:21Z"
+    },
+    "madvorak/formalisms": {
+      "full_name": "madvorak/formalisms",
+      "head_sha": "77fc05e7ba2f5dcf38e8aff84feb3317a1b36a6b",
+      "bundle": "bundles/madvorak__formalisms.tar.gz",
+      "bundle_bytes": 10093,
+      "lean_files": 13,
+      "sha256": "57cc3679177048e0badc4260c099079d1a63d489513f79971d29007bb093e6c4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:21Z"
+    },
+    "markusdemedeiros/Eileen": {
+      "full_name": "markusdemedeiros/Eileen",
+      "head_sha": "8e788e8a1c8567495206b03ccbc508a6490edb6e",
+      "bundle": "bundles/markusdemedeiros__Eileen.tar.gz",
+      "bundle_bytes": 27100,
+      "lean_files": 9,
+      "sha256": "8c9a1101988024c88aba55d86baef871c2eef6b1741d528653f84122f883013c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:21Z"
+    },
+    "maksym-radziwill/TT": {
+      "full_name": "maksym-radziwill/TT",
+      "head_sha": "0bc170d833826eaabd5c06909b640278dbb0bd6c",
+      "bundle": "bundles/maksym-radziwill__TT.tar.gz",
+      "bundle_bytes": 25405,
+      "lean_files": 11,
+      "sha256": "771473ba00b59f5e27c01f05864de71b2e8dd929e756aa9b739b4a0a99de74c4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:22Z"
+    },
+    "nemo-ufes/gufoevents": {
+      "full_name": "nemo-ufes/gufoevents",
+      "head_sha": "b1701ba51521131f7c98565c1c9fa9133de1b92a",
+      "bundle": "bundles/nemo-ufes__gufoevents.tar.gz",
+      "bundle_bytes": 36688,
+      "lean_files": 22,
+      "sha256": "de284a16547a7fe715c1707a8b209ccb6379ae97fdfe901012eca2f2f1f1ce82",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:22Z"
+    },
+    "nikomatsakis/rusty-logic": {
+      "full_name": "nikomatsakis/rusty-logic",
+      "head_sha": "53ed36b1f19c61a970e8101c94dc7af14aa0f3bd",
+      "bundle": "bundles/nikomatsakis__rusty-logic.tar.gz",
+      "bundle_bytes": 7695,
+      "lean_files": 8,
+      "sha256": "ce8d4d11b26ba20edbd82539564943d2f1ea54d28089d2502a80cf2bd2ee8acc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:22Z"
+    },
+    "proof-by-vibes/sodium": {
+      "full_name": "proof-by-vibes/sodium",
+      "head_sha": "003da99bd453c6c4e242e69e4c4d695e9ce7b319",
+      "bundle": "bundles/proof-by-vibes__sodium.tar.gz",
+      "bundle_bytes": 29684,
+      "lean_files": 32,
+      "sha256": "3838bd7a2b259e8bbf10f9af3e3197ad05125ba42197d9e49060823842d31b15",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:22Z"
     }
   }
 }
