@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-28T12:39:02Z",
+  "updated_at_utc": "2026-12-28T12:39:08Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -15435,13 +15435,13 @@
     },
     "mathdiscoveries/integral-box-uniqueness-refutation": {
       "full_name": "mathdiscoveries/integral-box-uniqueness-refutation",
-      "head_sha": "68a21b6606ef2a53a967d6f82b2cb4ff5ba0d067",
+      "head_sha": "b5ce0d46f8a1f8f3490c096226d497abcd71a716",
       "bundle": "bundles/mathdiscoveries__integral-box-uniqueness-refutation.tar.gz",
-      "bundle_bytes": 47763,
+      "bundle_bytes": 47762,
       "lean_files": 9,
-      "sha256": "b5757a268fd7be4aa704b0d2f3854dfabb3a7ace03a423a88a30adf29c910992",
+      "sha256": "f2de727ed92a47520f1fe6591cbf9c3f069f17dd93a8fe529ffa405a1a49adf1",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T18:34:38Z"
+      "updated_at_utc": "2026-12-28T12:38:33Z"
     },
     "truth-mines/number-field-subexponential-abc": {
       "full_name": "truth-mines/number-field-subexponential-abc",
@@ -19575,13 +19575,13 @@
     },
     "mathdiscoveries/burcroff-antipower-conjecture": {
       "full_name": "mathdiscoveries/burcroff-antipower-conjecture",
-      "head_sha": "e3ee30971b7bae1826815a94c1938c6e690fcf56",
+      "head_sha": "2d8284936ae1f0aee655e2246dced85ebaef74d4",
       "bundle": "bundles/mathdiscoveries__burcroff-antipower-conjecture.tar.gz",
-      "bundle_bytes": 48419,
+      "bundle_bytes": 48411,
       "lean_files": 10,
-      "sha256": "ba41ce87e71d29547e18160e375b855356d4c92857f3b06f3cf4fea8abed1d9b",
+      "sha256": "a0fdbfbf16a2385584d1fbd566aef15b0c1a16b647a870b0b4e8147a6a4d2591",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T18:34:40Z"
+      "updated_at_utc": "2026-12-28T12:38:34Z"
     },
     "truth-mines/tetrahedron-packing-density": {
       "full_name": "truth-mines/tetrahedron-packing-density",
@@ -25815,13 +25815,13 @@
     },
     "mathdiscoveries/k-player-war-smallest-cycle-and-period": {
       "full_name": "mathdiscoveries/k-player-war-smallest-cycle-and-period",
-      "head_sha": "6adb3bd23802675d6d3265fde064ab71a9ee007a",
+      "head_sha": "212970c389d6b0c1e1a006e02f4028b596b18323",
       "bundle": "bundles/mathdiscoveries__k-player-war-smallest-cycle-and-period.tar.gz",
       "bundle_bytes": 71305,
       "lean_files": 16,
-      "sha256": "5c4d5a4ded2eb971c603ba1465ab19c884b6cdde6922b83b30be8b884ef4e369",
+      "sha256": "f18bc12471541a1dc62f128f0c66b9dd40272de216c5ff2df226241b2a6a1017",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T00:44:29Z"
+      "updated_at_utc": "2026-12-28T12:38:33Z"
     },
     "rolottr/erdos-151-clique-transversals-cap16": {
       "full_name": "rolottr/erdos-151-clique-transversals-cap16",
@@ -43255,13 +43255,13 @@
     },
     "mathdiscoveries/balanced-sequences-critical-exponent": {
       "full_name": "mathdiscoveries/balanced-sequences-critical-exponent",
-      "head_sha": "6b93adee99d3b362ae3c3ff3c986a4d017dd9a52",
+      "head_sha": "43f9cc9cee3a63740121aee794c345fada85a876",
       "bundle": "bundles/mathdiscoveries__balanced-sequences-critical-exponent.tar.gz",
-      "bundle_bytes": 101401,
+      "bundle_bytes": 101404,
       "lean_files": 17,
-      "sha256": "8342037ee398e11bd8efd536df01def38a606b0cb595d362d3932743c927b04d",
+      "sha256": "9eed69a733c8cd6053946e4009b97d57dd42b70b9f1710c933a7f848dc943bc8",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T18:34:38Z"
+      "updated_at_utc": "2026-12-28T12:38:33Z"
     },
     "Kuprel/oqm-f17": {
       "full_name": "Kuprel/oqm-f17",
@@ -43375,13 +43375,13 @@
     },
     "mathdiscoveries/sweep-acycloids-not-oriented-matroids": {
       "full_name": "mathdiscoveries/sweep-acycloids-not-oriented-matroids",
-      "head_sha": "e22cc67934899ea54e48b5d05521a4c931e6f39b",
+      "head_sha": "45321bb26de589f8f043a9eb965818f63f4ecb8c",
       "bundle": "bundles/mathdiscoveries__sweep-acycloids-not-oriented-matroids.tar.gz",
-      "bundle_bytes": 111737,
+      "bundle_bytes": 111732,
       "lean_files": 16,
-      "sha256": "915762a42c0108330a7640467866e73e5a26d1ed2bc75ef7f96b2a7009c2824c",
+      "sha256": "fab992ef7bdefca02070e5f1e9d1493f9ac0d403d4bdf1ddc6e35253fe463a1d",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T18:34:39Z"
+      "updated_at_utc": "2026-12-28T12:38:33Z"
     },
     "carlok/four-exponentials-trdeg-one-lean": {
       "full_name": "carlok/four-exponentials-trdeg-one-lean",
@@ -57675,23 +57675,23 @@
     },
     "argmaxin/xrcu": {
       "full_name": "argmaxin/xrcu",
-      "head_sha": "d7a2757a245495d0ba09f18ac56d2ef4441fc62fa5d8b7569318e608d6c8836a",
+      "head_sha": "c1bc29468a938a10741bb2f9b2fb659a4518d33e016e9b99f55532684ef3ab04",
       "bundle": "bundles/argmaxin__xrcu.tar.gz",
-      "bundle_bytes": 16719,
+      "bundle_bytes": 22397,
       "lean_files": 1,
-      "sha256": "433663ed90f700663d401c41f904eefdcd7a17ca08a776315416a4f5e49275c1",
+      "sha256": "6a9a1c8ee4c793e7a780f6e3da5e294692ae9beddefdf123cf51252d20b4d328",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T06:49:23Z"
+      "updated_at_utc": "2026-12-28T12:38:33Z"
     },
     "Drodt/Rust-LAGC": {
       "full_name": "Drodt/Rust-LAGC",
-      "head_sha": "b10e7000d23400bca770924163e8c520b443feb7",
+      "head_sha": "a5badb75d8a4bdd797ab4486cd3a9be11f967a61",
       "bundle": "bundles/Drodt__Rust-LAGC.tar.gz",
-      "bundle_bytes": 33759,
+      "bundle_bytes": 39337,
       "lean_files": 14,
-      "sha256": "a3e385b3092ba1c784ba3e8df17385ed8faa9c2934ac97d5f7995cb88da34839",
+      "sha256": "93bf95221cbe4670cb2513689f38ba53fd47a93ce047de6c3065b1179b7c1deb",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T00:48:32Z"
+      "updated_at_utc": "2026-12-28T12:38:34Z"
     },
     "joelriou/reedy": {
       "full_name": "joelriou/reedy",
@@ -64182,6 +64182,86 @@
       "sha256": "90dd5880581a8adc455e86af99bed777f0a126714c6fb25270710a704ecf029e",
       "status": "updated",
       "updated_at_utc": "2026-12-28T12:38:32Z"
+    },
+    "CAIMEOX/AC0P-Frege": {
+      "full_name": "CAIMEOX/AC0P-Frege",
+      "head_sha": "28f4fcd20026866803f4dd465e23a21c1c88f4e0",
+      "bundle": "bundles/CAIMEOX__AC0P-Frege.tar.gz",
+      "bundle_bytes": 108097,
+      "lean_files": 48,
+      "sha256": "86a8f097c8a54e03aac888217880b71c50c470bdc3878bb49aac369f43dea093",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:32Z"
+    },
+    "hrishioa/tao-formalization-hank": {
+      "full_name": "hrishioa/tao-formalization-hank",
+      "head_sha": "446a9bc2ccd71550996dfc94e10f336896dbc8a2",
+      "bundle": "bundles/hrishioa__tao-formalization-hank.tar.gz",
+      "bundle_bytes": 16949,
+      "lean_files": 23,
+      "sha256": "49af8bb7e0b17b5f4c4032c0d7323d2a606fa5c1be815ac961510dd485c30e40",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:32Z"
+    },
+    "taterowney/DSLean": {
+      "full_name": "taterowney/DSLean",
+      "head_sha": "7f819f4e861bccddefb2697d28ec9bf235bbce4f",
+      "bundle": "bundles/taterowney__DSLean.tar.gz",
+      "bundle_bytes": 35904,
+      "lean_files": 18,
+      "sha256": "502fe549f40868b722f20fafdfaa2658905c6a2cfd8920d4d752a85358f50e8e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:33Z"
+    },
+    "pa-ba/guarded-lean": {
+      "full_name": "pa-ba/guarded-lean",
+      "head_sha": "65d48c30aa5dd90496cbdd341c4f961294de90f1",
+      "bundle": "bundles/pa-ba__guarded-lean.tar.gz",
+      "bundle_bytes": 13913,
+      "lean_files": 5,
+      "sha256": "b910aacad30e68e5fc4664bc68e88f805a4c865defb6a01790518e8556145ff5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:33Z"
+    },
+    "abderr03/gamma-derivatives": {
+      "full_name": "abderr03/gamma-derivatives",
+      "head_sha": "1d5acd2af41c18c109553ffce4a582bddd2901ff",
+      "bundle": "bundles/abderr03__gamma-derivatives.tar.gz",
+      "bundle_bytes": 49631,
+      "lean_files": 18,
+      "sha256": "33a703ac319c7b068f43c7312041fe6d9f96eb0cad97daa70075bfd9f08e078f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:33Z"
+    },
+    "jthulhu/2ltt": {
+      "full_name": "jthulhu/2ltt",
+      "head_sha": "6077427bdc4d7e0c521c18f811a54d2dcf85c0a0",
+      "bundle": "bundles/jthulhu__2ltt.tar.gz",
+      "bundle_bytes": 66111,
+      "lean_files": 35,
+      "sha256": "98985a37be9ddb89e1b133bcd13aef426d0750dabede1ac166693469731b1643",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:34Z"
+    },
+    "OathTech/lean-tcb": {
+      "full_name": "OathTech/lean-tcb",
+      "head_sha": "79d49148076114dcd3a18e11bcb82e00448cee92",
+      "bundle": "bundles/OathTech__lean-tcb.tar.gz",
+      "bundle_bytes": 36979,
+      "lean_files": 23,
+      "sha256": "ec0e96a970e65a60c58b7c6b58dff2306875357fcc29104a62c698c4dbca4555",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:34Z"
+    },
+    "nonagenticai/lean4-prover": {
+      "full_name": "nonagenticai/lean4-prover",
+      "head_sha": "80664c70a222dd2aa63d30d8bcba77e5b3020a2e",
+      "bundle": "bundles/nonagenticai__lean4-prover.tar.gz",
+      "bundle_bytes": 8126,
+      "lean_files": 1,
+      "sha256": "4f77e636b2e6a76da728e84dd47e6ae4d55070ae38006656b3211d8f8553c6fb",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:38:34Z"
     }
   }
 }
