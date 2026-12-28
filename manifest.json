@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-28T12:40:15Z",
+  "updated_at_utc": "2026-12-28T12:40:20Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -31875,13 +31875,13 @@
     },
     "englib-community/Englib": {
       "full_name": "englib-community/Englib",
-      "head_sha": "b6588442c1aa0911fa00443c3d9a827f85077c28",
+      "head_sha": "50362b260dea4a5bf0cb92d874d11c617856a45c",
       "bundle": "bundles/englib-community__Englib.tar.gz",
-      "bundle_bytes": 3242403,
-      "lean_files": 2222,
-      "sha256": "0155d44f299d1cae47f98cafb22e6b0b7c741a5fb02a51bc785318eb6e4fcf37",
+      "bundle_bytes": 3321598,
+      "lean_files": 2277,
+      "sha256": "150ace29d144a8fb96e370e6e16d2f9b6f1f9c970f050277cc76a56d61ef2b64",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T00:49:22Z"
+      "updated_at_utc": "2026-12-28T12:39:23Z"
     },
     "JonRademacher/standing-algebra": {
       "full_name": "JonRademacher/standing-algebra",
@@ -41765,13 +41765,13 @@
     },
     "lfglabs-dev/lean-native": {
       "full_name": "lfglabs-dev/lean-native",
-      "head_sha": "397ee2c1f427eb4422f45e22f73a34dde1555f2f",
+      "head_sha": "f520f45f2e54ab73084a2691c4bb7b09ae448d85",
       "bundle": "bundles/lfglabs-dev__lean-native.tar.gz",
-      "bundle_bytes": 3856568,
-      "lean_files": 1072,
-      "sha256": "ad05338ad2395e778321c8ae99610cb5ac42e7405f28732c140c0a3d208f6d1e",
+      "bundle_bytes": 4043659,
+      "lean_files": 1235,
+      "sha256": "b31007f212543eed2ed5bb0d976297246df4407c24095e8264006317c6f2389e",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T00:49:20Z"
+      "updated_at_utc": "2026-12-28T12:39:20Z"
     },
     "lfglabs-dev/ethereum-verification-benchmark": {
       "full_name": "lfglabs-dev/ethereum-verification-benchmark",
@@ -55085,13 +55085,13 @@
     },
     "marikgoldstein/qed3-mass-gap": {
       "full_name": "marikgoldstein/qed3-mass-gap",
-      "head_sha": "ae798153b56caf21b5efdfac843fa8aeece07744",
+      "head_sha": "8b7a261f7bbd8584fb02a97adcc38fd3912d0ce5",
       "bundle": "bundles/marikgoldstein__qed3-mass-gap.tar.gz",
-      "bundle_bytes": 2695886,
-      "lean_files": 396,
-      "sha256": "69b119b50c6163e538b8aa7dd13e4f12d2c5e8cc7b4aeab81b1c6a78a596336e",
+      "bundle_bytes": 17907405,
+      "lean_files": 7677,
+      "sha256": "09a1967768482de78935ce07caa2b9803128d13bcab5ecc425710be02c87ea8c",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:34:59Z"
+      "updated_at_utc": "2026-12-28T12:39:26Z"
     },
     "trailofbits/constructive-cryptography": {
       "full_name": "trailofbits/constructive-cryptography",
@@ -55655,13 +55655,13 @@
     },
     "aiharry31/NTIL-CQBS": {
       "full_name": "aiharry31/NTIL-CQBS",
-      "head_sha": "9e504e942d99ec297f23d217ea53d416c220ddb7",
+      "head_sha": "f3e219d1f19529b9c4652d5138ac3fa8a1748958",
       "bundle": "bundles/aiharry31__NTIL-CQBS.tar.gz",
-      "bundle_bytes": 407487,
+      "bundle_bytes": 408098,
       "lean_files": 53,
-      "sha256": "7daabc2df5203e4a9c0d3f0059394bef4313c29c9c2130f6f59fc50fec85f65a",
+      "sha256": "0e03f09003cc34b1106a0bba35598b9ff6b243a724e74e6cce1556efb44c6283",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:35:37Z"
+      "updated_at_utc": "2026-12-28T12:39:21Z"
     },
     "Grativy6/rh_proof_redteam": {
       "full_name": "Grativy6/rh_proof_redteam",
@@ -55755,13 +55755,13 @@
     },
     "MachinaIO/SigabaNeo": {
       "full_name": "MachinaIO/SigabaNeo",
-      "head_sha": "d0eb0fa83e962e64a5a1ff259d1d3d66cbba1b90",
+      "head_sha": "835ba85e504eb8efed7478bc708e2df64055ac64",
       "bundle": "bundles/MachinaIO__SigabaNeo.tar.gz",
-      "bundle_bytes": 2488976,
-      "lean_files": 976,
-      "sha256": "131b5f262311bf06e76d7578628eba9d791028072dcd47ca678aa90dd56a9dff",
+      "bundle_bytes": 2525829,
+      "lean_files": 999,
+      "sha256": "ad5021cf36a77ee8b791a68bd4ef8afa3a5ce8dd5a670b1a4e65d127208410e6",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:35:46Z"
+      "updated_at_utc": "2026-12-28T12:39:21Z"
     },
     "jiajunma/unipotentrepn": {
       "full_name": "jiajunma/unipotentrepn",
@@ -55775,13 +55775,13 @@
     },
     "KagamiChan/clannad.moe": {
       "full_name": "KagamiChan/clannad.moe",
-      "head_sha": "853214ddb4a44912dc578247a5c2c5fc142b9876",
+      "head_sha": "fe3b1f853b253f87a49e2e3a688d035351cd7887",
       "bundle": "bundles/KagamiChan__clannad.moe.tar.gz",
-      "bundle_bytes": 1628357,
-      "lean_files": 250,
-      "sha256": "1202803a51432ec4eac83318874c950fb03602d6814d40baed50a3e5b275f98c",
+      "bundle_bytes": 1648612,
+      "lean_files": 252,
+      "sha256": "7d84bda5e2195ba90d7d44fea35f2595ab41e465f34fb48ccfb9936f6a998a42",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:35:47Z"
+      "updated_at_utc": "2026-12-28T12:39:23Z"
     },
     "EgoFakeFantasy/InfinitaryCombinatorics": {
       "full_name": "EgoFakeFantasy/InfinitaryCombinatorics",
@@ -55795,13 +55795,13 @@
     },
     "laubeing-droid/legal-math-modeling": {
       "full_name": "laubeing-droid/legal-math-modeling",
-      "head_sha": "bcee3977508b1dee1406c60a9d10ec7a330d807a",
+      "head_sha": "806f60d020e53120e5c47ceae3738b72d0e0cd1f",
       "bundle": "bundles/laubeing-droid__legal-math-modeling.tar.gz",
-      "bundle_bytes": 2188115,
+      "bundle_bytes": 2188129,
       "lean_files": 686,
-      "sha256": "de5b2e3c1a8d90df76a1c36d0f06433efb6185b7fa3ec9143fc2662033b7669a",
+      "sha256": "d89e059c75ada691cb221dd744649f1a658ff1186e954d45fc022f25a10ad8e5",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:35:49Z"
+      "updated_at_utc": "2026-12-28T12:39:23Z"
     },
     "Infinilux/ultimate-l-lean": {
       "full_name": "Infinilux/ultimate-l-lean",
@@ -59335,13 +59335,13 @@
     },
     "HMarcusWH/Riemann-Encabulator-2": {
       "full_name": "HMarcusWH/Riemann-Encabulator-2",
-      "head_sha": "d8aec001050055fcd77eca3ce668f6d3580a2c91",
+      "head_sha": "218f24fc949f421376c631931d7b3d8cd486a3a7",
       "bundle": "bundles/HMarcusWH__Riemann-Encabulator-2.tar.gz",
-      "bundle_bytes": 90363,
-      "lean_files": 83,
-      "sha256": "0c1d9b05c6c63d91828d7fcf13bf0c66c240061b5bbef4222bf4d4d737778861",
+      "bundle_bytes": 157993,
+      "lean_files": 101,
+      "sha256": "24bb390e00444808c60ed56b090af561a357a7d160de67514400f5cfdaf69b7b",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T00:49:18Z"
+      "updated_at_utc": "2026-12-28T12:39:19Z"
     },
     "0thernes/unsolved-mathematics": {
       "full_name": "0thernes/unsolved-mathematics",
@@ -59365,23 +59365,23 @@
     },
     "vincentqb/linger": {
       "full_name": "vincentqb/linger",
-      "head_sha": "be167038403f47a4d1f5774b4bd6a5e2e1b69159",
+      "head_sha": "4caa91da27e5164c1089beeb22a3686a89ba603e",
       "bundle": "bundles/vincentqb__linger.tar.gz",
-      "bundle_bytes": 3945530,
+      "bundle_bytes": 3953851,
       "lean_files": 471,
-      "sha256": "6c2edfcb927f72034243d394eea111ca81e7e5697f526e3a4678205c8a295938",
+      "sha256": "f2b929c1729f7986ff11e98a0c3b6d54cd3e55503a30df52aa60a870547b5749",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T00:49:22Z"
+      "updated_at_utc": "2026-12-28T12:39:18Z"
     },
     "c4milo/colibri": {
       "full_name": "c4milo/colibri",
-      "head_sha": "d4207bdda6bed3d8986f08c7aadb5fd9df86e93a",
+      "head_sha": "6249e10a0413c301fbe49bcf6b59a129a6748c9e",
       "bundle": "bundles/c4milo__colibri.tar.gz",
-      "bundle_bytes": 58188,
+      "bundle_bytes": 58220,
       "lean_files": 20,
-      "sha256": "37d1d236fa8e6d03c2afadabd58d47260d4ec0c7d40334ab435f49900b1f0b06",
+      "sha256": "9eb3afa28cd3265b787fd6e3d8e14cb39624b438e34cbbcea54942d0b56aee29",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T00:49:22Z"
+      "updated_at_utc": "2026-12-28T12:39:21Z"
     },
     "snjax/hence-lang": {
       "full_name": "snjax/hence-lang",
@@ -65442,6 +65442,56 @@
       "sha256": "dd9dde85832bd757bd961262ebaf4d6786000f6a2fb6d01fb650532a386842b4",
       "status": "updated",
       "updated_at_utc": "2026-12-28T12:39:16Z"
+    },
+    "ronggexu/lean4_workshop_26winter": {
+      "full_name": "ronggexu/lean4_workshop_26winter",
+      "head_sha": "d7bf5d95e9ea751293574a8231a75f4ade35e7ae",
+      "bundle": "bundles/ronggexu__lean4_workshop_26winter.tar.gz",
+      "bundle_bytes": 52749,
+      "lean_files": 18,
+      "sha256": "ac76bc9ca5bf3a7aaa4ad0cc4c64ea416ec2e6683d8ca55d70cb2a90208f44c5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:39:17Z"
+    },
+    "davidkinkead/conceptual_mathematics": {
+      "full_name": "davidkinkead/conceptual_mathematics",
+      "head_sha": "f998e98113a5900c446db3aad26b117d259fac5e",
+      "bundle": "bundles/davidkinkead__conceptual_mathematics.tar.gz",
+      "bundle_bytes": 223534,
+      "lean_files": 119,
+      "sha256": "a6a03a9e16ec2868fc77d5c7c67f14f3dd869d48fdec12c1ded68b30fac8a9ad",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:39:18Z"
+    },
+    "Chengzong-Zhang/AI4M": {
+      "full_name": "Chengzong-Zhang/AI4M",
+      "head_sha": "a606ccab4615625c54c76e2acee0088e7ac89ed4",
+      "bundle": "bundles/Chengzong-Zhang__AI4M.tar.gz",
+      "bundle_bytes": 1979293,
+      "lean_files": 1300,
+      "sha256": "3592014b83aefca18072e341f1200a24543906b965b30bea0fbaf314a236dd93",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:39:19Z"
+    },
+    "htzh/flt_for_human": {
+      "full_name": "htzh/flt_for_human",
+      "head_sha": "fb823aae70f642ffb39660c8286037482aacbc69",
+      "bundle": "bundles/htzh__flt_for_human.tar.gz",
+      "bundle_bytes": 11401838,
+      "lean_files": 2142,
+      "sha256": "39a76e07f83c88849cb28ed5b8792f79e1e526cd4b2909a8c3e0861a03e1bac9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:39:27Z"
+    },
+    "willmcginnis/principia-mathematica-lean": {
+      "full_name": "willmcginnis/principia-mathematica-lean",
+      "head_sha": "dc79b1816d7b33bb81917537158b6500c8a0770d",
+      "bundle": "bundles/willmcginnis__principia-mathematica-lean.tar.gz",
+      "bundle_bytes": 5777129,
+      "lean_files": 1771,
+      "sha256": "9627884de8e87c46897af4f5d18f734fbc4597159c42029d58563235ef17761b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-28T12:39:27Z"
     }
   }
 }
