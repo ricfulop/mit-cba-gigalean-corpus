@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-29T18:36:40Z",
+  "updated_at_utc": "2026-12-29T18:36:47Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -19835,13 +19835,13 @@
     },
     "mathdiscoveries/holbrook-quadratic-commuting-product-counterexample": {
       "full_name": "mathdiscoveries/holbrook-quadratic-commuting-product-counterexample",
-      "head_sha": "a39fb63f37c93ad058ccd3a55c64ed034f497f6e",
+      "head_sha": "601be2c32d62f0fce961b189bc96cfe849699ac8",
       "bundle": "bundles/mathdiscoveries__holbrook-quadratic-commuting-product-counterexample.tar.gz",
-      "bundle_bytes": 20603,
+      "bundle_bytes": 21332,
       "lean_files": 7,
-      "sha256": "1d9d255dc394a4236ba4312f182721eafb7b8f132e438ec0ef4c12af2d046d27",
+      "sha256": "4e6e968b0be36cd3e314069084c94912eeefca362d03f0ef1d042a8419cc66e1",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T18:34:42Z"
+      "updated_at_utc": "2026-12-29T18:36:15Z"
     },
     "tunaovul/erdos41-even-palomar": {
       "full_name": "tunaovul/erdos41-even-palomar",
@@ -23435,13 +23435,13 @@
     },
     "mathdiscoveries/arxiv-1901-07502-palindromic-subseq-no-triple": {
       "full_name": "mathdiscoveries/arxiv-1901-07502-palindromic-subseq-no-triple",
-      "head_sha": "55364566c0a43131d19f2bc7f5e1638c0fa4046d",
+      "head_sha": "4e93a55142e3055080403dcb6591db217fcb7cdd",
       "bundle": "bundles/mathdiscoveries__arxiv-1901-07502-palindromic-subseq-no-triple.tar.gz",
-      "bundle_bytes": 14020,
+      "bundle_bytes": 14182,
       "lean_files": 9,
-      "sha256": "4e5a09b6a9db5d324e190e881c26a814e80f8a92f7a49f5cea37d505dbbb368a",
+      "sha256": "8ce3075ff47db91f77efa19e386327f3d564025c4d2d6642c56c293364786d30",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:34:17Z"
+      "updated_at_utc": "2026-12-29T18:36:15Z"
     },
     "liuhua3251/erdos-1127-davies": {
       "full_name": "liuhua3251/erdos-1127-davies",
@@ -23495,13 +23495,13 @@
     },
     "mathdiscoveries/arxiv-2103-17140-deeply-critical-oriented-clique": {
       "full_name": "mathdiscoveries/arxiv-2103-17140-deeply-critical-oriented-clique",
-      "head_sha": "ba17a95ae55f47278936867a54e42131ea51d7ce",
+      "head_sha": "e60692be836e98e921eb3ee7e4122b7c00dff1b7",
       "bundle": "bundles/mathdiscoveries__arxiv-2103-17140-deeply-critical-oriented-clique.tar.gz",
-      "bundle_bytes": 26584,
+      "bundle_bytes": 28056,
       "lean_files": 7,
-      "sha256": "55c584fbe528a6c07b465090d9d12c9ddf468b4651f018f2b27bb8320a33133a",
+      "sha256": "3de304e01deae3dbb7be6612032fd08db27a9cb8a44c8ebf23d06ab099299307",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:42:17Z"
+      "updated_at_utc": "2026-12-29T18:36:16Z"
     },
     "syzygy1/DoroLean": {
       "full_name": "syzygy1/DoroLean",
@@ -26455,13 +26455,13 @@
     },
     "mathdiscoveries/arxiv-1604-07035-faber-harris-isolation-extremals": {
       "full_name": "mathdiscoveries/arxiv-1604-07035-faber-harris-isolation-extremals",
-      "head_sha": "ce480c9d1b5f3bef05efdda8815bf9cb2d8f4974",
+      "head_sha": "a58effe5f65a0ada5469e4df715b0a34327a6255",
       "bundle": "bundles/mathdiscoveries__arxiv-1604-07035-faber-harris-isolation-extremals.tar.gz",
-      "bundle_bytes": 54460,
+      "bundle_bytes": 54581,
       "lean_files": 9,
-      "sha256": "8063160cc4131244f0985d13e4cee332eff457059c0fde9fe42ab6fce59be346",
+      "sha256": "6dd3f97931ab5a886278767b80614155cc5ff1cc58c170031ea6153b338e663a",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T06:49:22Z"
+      "updated_at_utc": "2026-12-29T18:36:16Z"
     },
     "skyho0526/doubled-spike-representability-disproof": {
       "full_name": "skyho0526/doubled-spike-representability-disproof",
@@ -35325,13 +35325,13 @@
     },
     "mathdiscoveries/odd-length-rim-hook-game-the-grundy-value-is-lam": {
       "full_name": "mathdiscoveries/odd-length-rim-hook-game-the-grundy-value-is-lam",
-      "head_sha": "c314adf8a0f1d22cb8cec86b9c3cdc15ffed549a",
+      "head_sha": "17f825b8eea1c921e9035eb6b1bdfdc0784bf96f",
       "bundle": "bundles/mathdiscoveries__odd-length-rim-hook-game-the-grundy-value-is-lam.tar.gz",
-      "bundle_bytes": 36145,
+      "bundle_bytes": 36297,
       "lean_files": 10,
-      "sha256": "7d5e3a2bfea29833a30b6066952a1bfd55ad45eaf834420f4794524d9c55a824",
+      "sha256": "61128aae57b8fa424835a4bad849caaef7a64898a268989329bc1ebfd9f3d82b",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T06:49:22Z"
+      "updated_at_utc": "2026-12-29T18:36:16Z"
     },
     "rolottr/erdos-699-binomial-gcd": {
       "full_name": "rolottr/erdos-699-binomial-gcd",
@@ -53825,13 +53825,13 @@
     },
     "Rageking8/lean-no-axiom-theorems": {
       "full_name": "Rageking8/lean-no-axiom-theorems",
-      "head_sha": "ab35cdb5bcb81d8f2b8c0d8404a92fd03b8ec4f4",
+      "head_sha": "2bb4fe7f326c3b566c17b10f7f62fe86826fb6d2",
       "bundle": "bundles/Rageking8__lean-no-axiom-theorems.tar.gz",
-      "bundle_bytes": 39558,
-      "lean_files": 15,
-      "sha256": "c07333d2554782cf10d28be379210aeffa2bd28512e0175cba3b67d4b7a64d1e",
+      "bundle_bytes": 37584,
+      "lean_files": 17,
+      "sha256": "b13e890f9007c7d106b66a0b914b43e099b4ddab4cfef8b3d9be3014e60d8330",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:42:18Z"
+      "updated_at_utc": "2026-12-29T18:36:16Z"
     },
     "LeanMachineLearning/bridges": {
       "full_name": "LeanMachineLearning/bridges",
@@ -57465,13 +57465,13 @@
     },
     "kazah-png/aegis-vmm": {
       "full_name": "kazah-png/aegis-vmm",
-      "head_sha": "3751ba4b4172e85f073a864d4398f1c318883c0c",
+      "head_sha": "4a13850eba88fdbdf9a02684cc3142148684d1e6",
       "bundle": "bundles/kazah-png__aegis-vmm.tar.gz",
-      "bundle_bytes": 7203,
+      "bundle_bytes": 7198,
       "lean_files": 5,
-      "sha256": "745a53fbb0d7f5679fb3df9a776d1045972823c8e112c4cdc278319186a27876",
+      "sha256": "4c62f1530a30c5e8fc52113fd1874f0249cc4929e27447a1785795f3ad9c9427",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T12:38:30Z"
+      "updated_at_utc": "2026-12-29T18:36:16Z"
     },
     "discrete-conformal/DiscreteWeyl": {
       "full_name": "discrete-conformal/DiscreteWeyl",
@@ -63995,13 +63995,13 @@
     },
     "tamnd/biology-lean": {
       "full_name": "tamnd/biology-lean",
-      "head_sha": "00203d3d09e9cfd34aa30c50fdaf3c4311214781",
+      "head_sha": "32f56492d38f3662a005b028307bea608b17588f",
       "bundle": "bundles/tamnd__biology-lean.tar.gz",
-      "bundle_bytes": 48979,
-      "lean_files": 25,
-      "sha256": "6ed34136d3e532c4b73993995fd8cba40e1af33d0bdaa7e0fb761c65419a1443",
+      "bundle_bytes": 49061,
+      "lean_files": 32,
+      "sha256": "2962db2bc9fc62e734b09924be6a55f7d4615b52e95b6bff7ea90461676e8ce0",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T12:38:29Z"
+      "updated_at_utc": "2026-12-29T18:36:16Z"
     },
     "dhsorens/LC3-Lean": {
       "full_name": "dhsorens/LC3-Lean",
@@ -66995,13 +66995,13 @@
     },
     "zianyan233/lean-proof-audit": {
       "full_name": "zianyan233/lean-proof-audit",
-      "head_sha": "5f7c160473c45a174825ea314987c847a60410b6",
+      "head_sha": "b47980bcfae17d9e5896422707bd114ab5613fc6",
       "bundle": "bundles/zianyan233__lean-proof-audit.tar.gz",
-      "bundle_bytes": 12567,
+      "bundle_bytes": 13042,
       "lean_files": 15,
-      "sha256": "7d5d8f09016ec33b00507b421fc1252c10ecc1d3bcd90dbb118df739824c4c9d",
+      "sha256": "83c70c3891eb5cbc20bafe32b2655a89918cfe7bff9420e228060aff4c76fbef",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T18:34:42Z"
+      "updated_at_utc": "2026-12-29T18:36:16Z"
     },
     "verse-lab/bobbin": {
       "full_name": "verse-lab/bobbin",
@@ -67795,13 +67795,13 @@
     },
     "Dessertion/CO739-public": {
       "full_name": "Dessertion/CO739-public",
-      "head_sha": "42fb6eac3017b1bbb40e424471d84900f807c0c6",
+      "head_sha": "bbb6224d86af24ee375f4916a13bf4c8eda40bad",
       "bundle": "bundles/Dessertion__CO739-public.tar.gz",
-      "bundle_bytes": 19823,
-      "lean_files": 8,
-      "sha256": "8c581f23535b4481b23e353f479564c5dd1d6f8f002fc45bef64517dcb860f2e",
+      "bundle_bytes": 38881,
+      "lean_files": 10,
+      "sha256": "77ca95674345fd9efa379bcdb1bc4448500e97a99076c5e7ccfb4f7493a66726",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:42:02Z"
+      "updated_at_utc": "2026-12-29T18:36:16Z"
     },
     "Fletterio/C-compiler": {
       "full_name": "Fletterio/C-compiler",
@@ -71872,6 +71872,56 @@
       "sha256": "1ad683a98f9d6273410d5f7e3ad781421d0892597aed1035b42c2a53dcc7f1b9",
       "status": "updated",
       "updated_at_utc": "2026-12-29T18:36:15Z"
+    },
+    "xvade/LearnedBranching": {
+      "full_name": "xvade/LearnedBranching",
+      "head_sha": "f60862768103b4ea2154e9dfa5d7fa289c93f7a9",
+      "bundle": "bundles/xvade__LearnedBranching.tar.gz",
+      "bundle_bytes": 316359,
+      "lean_files": 906,
+      "sha256": "ed048c7d496d1d4fa10296d625ef8f4c38583382a3b311d62e540f413d16219e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:15Z"
+    },
+    "dgjszy/sextic-spr-degree-necessity": {
+      "full_name": "dgjszy/sextic-spr-degree-necessity",
+      "head_sha": "7b078386275c2b26074aa3e95bbd0dd55f7984f0",
+      "bundle": "bundles/dgjszy__sextic-spr-degree-necessity.tar.gz",
+      "bundle_bytes": 28180,
+      "lean_files": 22,
+      "sha256": "5ad968420e51c0c74718dabb6e0a2f377b1dc30f479da210715fe674855f220e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:15Z"
+    },
+    "AxiomMath/challenge_3": {
+      "full_name": "AxiomMath/challenge_3",
+      "head_sha": "0dd50ef5ec8003a9983cbf3d32b8dc1d29812453",
+      "bundle": "bundles/AxiomMath__challenge_3.tar.gz",
+      "bundle_bytes": 23351,
+      "lean_files": 4,
+      "sha256": "15cbf14e4385e299ecd893463765ed7063c3aaa21054118363f6e25b7f9052f2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:15Z"
+    },
+    "dgjszy/quartic-spr-proof": {
+      "full_name": "dgjszy/quartic-spr-proof",
+      "head_sha": "0514c886e113464e91bcb02f4c0e4731b54847b8",
+      "bundle": "bundles/dgjszy__quartic-spr-proof.tar.gz",
+      "bundle_bytes": 11061,
+      "lean_files": 9,
+      "sha256": "a266f87f33287b546825617a462060450fd25e4634908e506b0fb6910c9f5b46",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:15Z"
+    },
+    "simnalamburt/lean-practice": {
+      "full_name": "simnalamburt/lean-practice",
+      "head_sha": "df7c0a456a0841dd50bce4900e28677a9a95d7f0",
+      "bundle": "bundles/simnalamburt__lean-practice.tar.gz",
+      "bundle_bytes": 33505,
+      "lean_files": 11,
+      "sha256": "86254a1f58cb40bc2e2db4c3732c90ecf0d92c1535fc5a44c2b94a2e3a65d9d7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:16Z"
     }
   }
 }
