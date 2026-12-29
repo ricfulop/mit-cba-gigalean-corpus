@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-29T06:43:11Z",
+  "updated_at_utc": "2026-12-29T06:43:16Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -12745,13 +12745,13 @@
     },
     "mathdiscoveries/cayley-graphs-second-eigenvalue": {
       "full_name": "mathdiscoveries/cayley-graphs-second-eigenvalue",
-      "head_sha": "cf77671ecaafb5d72074051fa1d470148e9c24cd",
+      "head_sha": "22fae43af3832ab45d4a1f39ec27a16c78a95f1c",
       "bundle": "bundles/mathdiscoveries__cayley-graphs-second-eigenvalue.tar.gz",
-      "bundle_bytes": 118468,
+      "bundle_bytes": 119407,
       "lean_files": 15,
-      "sha256": "2d181497ec6319b219d3ecdccb0356ac22075fbff12f4ffd0b9683767d8bb6aa",
+      "sha256": "58bf02e3611cfc7e97d85662b863bae2623f12d55f6ec5bfa82dcb849bdb9b54",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T00:48:34Z"
+      "updated_at_utc": "2026-12-29T06:42:22Z"
     },
     "Dominik-O22/open-problems": {
       "full_name": "Dominik-O22/open-problems",
@@ -17695,13 +17695,13 @@
     },
     "timbrigham/lean-mind-map": {
       "full_name": "timbrigham/lean-mind-map",
-      "head_sha": "5a1322b4af780422d05512cc27ef74d6433fa491",
+      "head_sha": "a7eaf9cee875ea0e9475794320f85cbb92b29760",
       "bundle": "bundles/timbrigham__lean-mind-map.tar.gz",
-      "bundle_bytes": 161786,
-      "lean_files": 71,
-      "sha256": "ff7c6c4c5b54a69491d51d449072e64709a4d6808a93dbc43f1c2ce640190905",
+      "bundle_bytes": 165102,
+      "lean_files": 72,
+      "sha256": "86171aa1410b5bf87a86846a595d7f25d5f05e54fba6cb10b85560645445b047",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T12:34:43Z"
+      "updated_at_utc": "2026-12-29T06:42:23Z"
     },
     "mathdiscoveries/curling-number-conjecture-partial": {
       "full_name": "mathdiscoveries/curling-number-conjecture-partial",
@@ -36295,13 +36295,13 @@
     },
     "jkfarland-bot/FailingModel": {
       "full_name": "jkfarland-bot/FailingModel",
-      "head_sha": "613bf2e20d282e90dd35c2f55fe2aa2d892d5465",
+      "head_sha": "7c6130a5375c986c1df12797f2c88f026429bb14",
       "bundle": "bundles/jkfarland-bot__FailingModel.tar.gz",
-      "bundle_bytes": 197690,
-      "lean_files": 64,
-      "sha256": "97211ff7c6e0e01c2c80cb09b51cbe8480c60fe9efa43b600f088770ee4e4881",
+      "bundle_bytes": 283311,
+      "lean_files": 72,
+      "sha256": "b9234c41177aabcfe7734bb518271ba356d6d494ee3d9fda40976a558ec328e2",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T12:38:38Z"
+      "updated_at_utc": "2026-12-29T06:42:23Z"
     },
     "ad-he-nx/erdos-462-lean": {
       "full_name": "ad-he-nx/erdos-462-lean",
@@ -40965,13 +40965,13 @@
     },
     "mathdiscoveries/relu-simplex-conjecture-with-signed-weights": {
       "full_name": "mathdiscoveries/relu-simplex-conjecture-with-signed-weights",
-      "head_sha": "92379589baeb4b9714ec5711ee7674eaac280f67",
+      "head_sha": "c79f6d793e47e037df5d77cbe7e0b2d55fbda294",
       "bundle": "bundles/mathdiscoveries__relu-simplex-conjecture-with-signed-weights.tar.gz",
-      "bundle_bytes": 123241,
+      "bundle_bytes": 125057,
       "lean_files": 64,
-      "sha256": "8123b1b84c411341da147ba98e1f381db73f225434f4a4ae9b9bf845204fbbea",
+      "sha256": "5b766166ffa3959b6460fbe9bb314cc012f82a7da378f2fd0dd1be27051fd8e1",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:34:22Z"
+      "updated_at_utc": "2026-12-29T06:42:22Z"
     },
     "p-form/wowii426-lean": {
       "full_name": "p-form/wowii426-lean",
@@ -61025,13 +61025,13 @@
     },
     "pragyaangaur/bns-lean-check": {
       "full_name": "pragyaangaur/bns-lean-check",
-      "head_sha": "af198b3578a4ca40517844c9e0ceff881dee7b09",
+      "head_sha": "3fb10d6a6f2ee44c9fda630d5ca7ad92860c853d",
       "bundle": "bundles/pragyaangaur__bns-lean-check.tar.gz",
-      "bundle_bytes": 133170,
+      "bundle_bytes": 133166,
       "lean_files": 8,
-      "sha256": "0de5ca53a8426a723eadd6ea4486e01bcb5661404bcf09e6ebe56e71fe11db55",
+      "sha256": "3c5ecbd99ba368057098b14105e75a038a646630c95f66ceb76a2708847b8140",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T06:49:25Z"
+      "updated_at_utc": "2026-12-29T06:42:23Z"
     },
     "PUITAR/ulam-lsh-distortion": {
       "full_name": "PUITAR/ulam-lsh-distortion",
@@ -64405,13 +64405,13 @@
     },
     "suns1232023/HTSIE-Research-Program": {
       "full_name": "suns1232023/HTSIE-Research-Program",
-      "head_sha": "ed88f26f7320cb00b671443b24e1f4b7d5ad38a3",
+      "head_sha": "1f2a4311ba02c9739e91791c02648060831fd4aa",
       "bundle": "bundles/suns1232023__HTSIE-Research-Program.tar.gz",
-      "bundle_bytes": 34631,
-      "lean_files": 39,
-      "sha256": "076afcdd56c876acc02dfca92127e745ce3f7aa4ce4d290d464bb7b6a0a8c4cc",
+      "bundle_bytes": 63267,
+      "lean_files": 40,
+      "sha256": "9ab52b7fb5cf1ecdc2245dff7849d9dfac4e02e6ad6526e840a172762b49bc4d",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T12:38:37Z"
+      "updated_at_utc": "2026-12-29T06:42:22Z"
     },
     "palladin/SmtLibDsl": {
       "full_name": "palladin/SmtLibDsl",
@@ -69422,6 +69422,96 @@
       "sha256": "a41a1e35789c058777f61110f2f3979d2533292bbdf8a1e8cefbc5b9d3cd438b",
       "status": "updated",
       "updated_at_utc": "2026-12-29T06:42:22Z"
+    },
+    "alok/hegel-lean": {
+      "full_name": "alok/hegel-lean",
+      "head_sha": "bc7ae4948582f94f39eceaeca40d9e8d7e703531",
+      "bundle": "bundles/alok__hegel-lean.tar.gz",
+      "bundle_bytes": 188079,
+      "lean_files": 69,
+      "sha256": "ee28f6efc9bbfbf36e8a58552f31503e9fbb5e0874a1819011efb75535e437ce",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:22Z"
+    },
+    "gasin/tsumego-spec": {
+      "full_name": "gasin/tsumego-spec",
+      "head_sha": "3e9873c192d1bd34614c218c70a73138ee41ac60",
+      "bundle": "bundles/gasin__tsumego-spec.tar.gz",
+      "bundle_bytes": 52307,
+      "lean_files": 16,
+      "sha256": "6aad716f9648b30cec55e2089a1aa37e56a31c5299757f99f5ef228038f826c2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:22Z"
+    },
+    "long-mathematics/rank-two-poisson-counterexample": {
+      "full_name": "long-mathematics/rank-two-poisson-counterexample",
+      "head_sha": "3a894b5f7f7558a10be1643d267914dd64c88859",
+      "bundle": "bundles/long-mathematics__rank-two-poisson-counterexample.tar.gz",
+      "bundle_bytes": 35392,
+      "lean_files": 22,
+      "sha256": "33a7b702dc375d3155a445fd113fe534a158fc096548a762b8fff542be48bc9a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:23Z"
+    },
+    "optsuite/lean-tools-mcp": {
+      "full_name": "optsuite/lean-tools-mcp",
+      "head_sha": "f18fc1b1b0b5164409d245ade0b525d5421af949",
+      "bundle": "bundles/optsuite__lean-tools-mcp.tar.gz",
+      "bundle_bytes": 183548,
+      "lean_files": 36,
+      "sha256": "d22ee85d2e9ba6d7ca06f293b1c8ba37935d9b7c5edef3cdd7339cd5663ca9a7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:23Z"
+    },
+    "mathdiscoveries/fence-lattice-chain-decompositions": {
+      "full_name": "mathdiscoveries/fence-lattice-chain-decompositions",
+      "head_sha": "6b6291f418828afc63529500d63f6c930a300a48",
+      "bundle": "bundles/mathdiscoveries__fence-lattice-chain-decompositions.tar.gz",
+      "bundle_bytes": 220561,
+      "lean_files": 230,
+      "sha256": "aa73310123caf759883519649c86727d1514aaca6874ba185370127d5a792239",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:23Z"
+    },
+    "ayhon/sha3.lean": {
+      "full_name": "ayhon/sha3.lean",
+      "head_sha": "b01b9cf4d2316b95c308adfe8216fb761b2f8c2e",
+      "bundle": "bundles/ayhon__sha3.lean.tar.gz",
+      "bundle_bytes": 20913,
+      "lean_files": 13,
+      "sha256": "d84728b1d3ddb5cb8b94ab64dba902842534878bffefc7cf7254dfa8bb7ffab3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:23Z"
+    },
+    "long-mathematics/mathieu-property-compact-connected-lie-groups": {
+      "full_name": "long-mathematics/mathieu-property-compact-connected-lie-groups",
+      "head_sha": "97b774e663910dc0ac9df4f41c33ffde32c2e5a6",
+      "bundle": "bundles/long-mathematics__mathieu-property-compact-connected-lie-groups.tar.gz",
+      "bundle_bytes": 271593,
+      "lean_files": 196,
+      "sha256": "c0fd5455b2b879ad308e90ce53fdfd8b30a415f2d59a4af5b83de9a58e8f1385",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:23Z"
+    },
+    "alok/LeviCivita": {
+      "full_name": "alok/LeviCivita",
+      "head_sha": "df1d09218e308aa4705a48fe8c7ac36b63cafcf7",
+      "bundle": "bundles/alok__LeviCivita.tar.gz",
+      "bundle_bytes": 162325,
+      "lean_files": 40,
+      "sha256": "8b33551ab20abe5b5772bb462486cc7aae30fceaa5bfd7b48d98d52decf2576d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:23Z"
+    },
+    "acomarce/Flywheel": {
+      "full_name": "acomarce/Flywheel",
+      "head_sha": "6b80194cc881335515493abd9271bf1d132baf33",
+      "bundle": "bundles/acomarce__Flywheel.tar.gz",
+      "bundle_bytes": 167215,
+      "lean_files": 14,
+      "sha256": "5b061434e6d228ab9144283938adfb385b99fa97afba8a07ebcd27ee98f5db75",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:23Z"
     }
   }
 }
