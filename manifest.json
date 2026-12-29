@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-29T06:44:49Z",
+  "updated_at_utc": "2026-12-29T06:44:53Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -2137,13 +2137,13 @@
     },
     "plclub/sf-in-lean": {
       "full_name": "plclub/sf-in-lean",
-      "head_sha": "877c49d45f7177ea99cf394dc0eb007b15833d8e",
+      "head_sha": "cfd7ac6267dc9c9d8cae70e2977c410ba52b86f3",
       "bundle": "bundles/plclub__sf-in-lean.tar.gz",
-      "bundle_bytes": 711021,
+      "bundle_bytes": 713393,
       "lean_files": 89,
-      "sha256": "98b90f02d28d7ec2172a2fd4f5ef234086b69abad27ba5902e4974a5ff8bd13f",
+      "sha256": "9c746624df1acae72f468c2b6acbf61a39e123f4a245cdc0c9b12529bc4a9822",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T06:50:21Z"
+      "updated_at_utc": "2026-12-29T06:43:54Z"
     },
     "google-deepmind/formal-quantum-computation": {
       "full_name": "google-deepmind/formal-quantum-computation",
@@ -2337,13 +2337,13 @@
     },
     "libdither/disp": {
       "full_name": "libdither/disp",
-      "head_sha": "6e61b34a11ad5ea4cf7fdf16cd2680853c48632d",
+      "head_sha": "17f4f06cea8e267bc859d5b8af720da0c7d4c7f2",
       "bundle": "bundles/libdither__disp.tar.gz",
-      "bundle_bytes": 312072,
-      "lean_files": 50,
-      "sha256": "a39543008e1163ec7f028c5ebad3b81c6aaa3fd072c254ce44babac928d98173",
+      "bundle_bytes": 326092,
+      "lean_files": 65,
+      "sha256": "6d8d706b8e4874a18ffd9088ef082f6df053f8905b6a0b3a14acfef544383c1d",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T18:35:42Z"
+      "updated_at_utc": "2026-12-29T06:43:56Z"
     },
     "QECLean/QECLean": {
       "full_name": "QECLean/QECLean",
@@ -4277,13 +4277,13 @@
     },
     "nikhgarg/AppliedModelingLib": {
       "full_name": "nikhgarg/AppliedModelingLib",
-      "head_sha": "de99346a1983d50aa5f727601d35e72256f42fd1",
+      "head_sha": "71ebd92823c5a991f9b16720afb424132e38f43c",
       "bundle": "bundles/nikhgarg__AppliedModelingLib.tar.gz",
-      "bundle_bytes": 14641624,
-      "lean_files": 2410,
-      "sha256": "e9dcb89e026d912216cedc8a0cf3a744dba6227ab20d3ced35caeba1b57fc997",
+      "bundle_bytes": 14642069,
+      "lean_files": 2411,
+      "sha256": "c32680effdb90040c316717123f75304a3edca795ebd858a79238a2617d0063e",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T12:39:34Z"
+      "updated_at_utc": "2026-12-29T06:43:57Z"
     },
     "leochlon/tiny-bayes": {
       "full_name": "leochlon/tiny-bayes",
@@ -18045,13 +18045,13 @@
     },
     "leanEthereum/leanPCS": {
       "full_name": "leanEthereum/leanPCS",
-      "head_sha": "3756db2b3cb1b6e48dd4bfadaa1cad0d43df9048",
+      "head_sha": "67e63be30398cc1df4e22c23dea1b7b01f6a5ade",
       "bundle": "bundles/leanEthereum__leanPCS.tar.gz",
-      "bundle_bytes": 4481862,
-      "lean_files": 1683,
-      "sha256": "eb0a036c6f0eadc9b30c9198a2de48394e51116a4d1bc13ab4b06cc4fd1a4bb6",
+      "bundle_bytes": 4295806,
+      "lean_files": 1660,
+      "sha256": "c77e3b762e9ab8e3337d7e3fb06e1d824a7f84954bf02f9aa25f1556a29c4972",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T06:50:23Z"
+      "updated_at_utc": "2026-12-29T06:43:58Z"
     },
     "tomzorz/lean-hu-law": {
       "full_name": "tomzorz/lean-hu-law",
@@ -31945,13 +31945,13 @@
     },
     "strata-org/Strata-Python": {
       "full_name": "strata-org/Strata-Python",
-      "head_sha": "f0b6d33b69a7603ef304a8f425d4336a6785723a",
+      "head_sha": "55894caa7538057ed36899b8350ec760be5781a6",
       "bundle": "bundles/strata-org__Strata-Python.tar.gz",
-      "bundle_bytes": 3581068,
+      "bundle_bytes": 3581186,
       "lean_files": 3741,
-      "sha256": "ce5708d5c178ef0db1ecd74293d977dee6226511ed148a873f497f69e43144f6",
+      "sha256": "d96dec7617a9065d1f6c021ef5739d3d7f5ebcd61be308924474d7071f4f0d36",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:36:04Z"
+      "updated_at_utc": "2026-12-29T06:43:55Z"
     },
     "lindy-labs/corelib_verification": {
       "full_name": "lindy-labs/corelib_verification",
@@ -55905,13 +55905,13 @@
     },
     "kokuyouwind/spinelean": {
       "full_name": "kokuyouwind/spinelean",
-      "head_sha": "3771c0fff9f7db0b16c7856ab5dd359cca8354ec",
+      "head_sha": "a0860de939cdf6cef3b9120665efb239dd2405c7",
       "bundle": "bundles/kokuyouwind__spinelean.tar.gz",
-      "bundle_bytes": 3438326,
-      "lean_files": 1315,
-      "sha256": "9a8ca6ff88341cc39ca1dae568000ac6233f46536f31db72be99e133e7c14710",
+      "bundle_bytes": 3475186,
+      "lean_files": 1323,
+      "sha256": "4dba08b56c9e913253ede319c34c5589d58f3e0462eecc32ef3d4cd30ce5a6ea",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T18:35:45Z"
+      "updated_at_utc": "2026-12-29T06:44:01Z"
     },
     "LionSR/LGTLean": {
       "full_name": "LionSR/LGTLean",
@@ -55945,13 +55945,13 @@
     },
     "Everaldtah/P-equals-NP-daily-agent-": {
       "full_name": "Everaldtah/P-equals-NP-daily-agent-",
-      "head_sha": "1bff9602ddb954eba0e08b3ca5ce96f1549ef27a",
+      "head_sha": "9bf079411d04bae726d7070511756621bc35e86c",
       "bundle": "bundles/Everaldtah__P-equals-NP-daily-agent-.tar.gz",
-      "bundle_bytes": 3965783,
+      "bundle_bytes": 3965725,
       "lean_files": 369,
-      "sha256": "1f0f44c83082da2e4d035fcab6914b4748984684e8d1a25c712a9077167d39a8",
+      "sha256": "6bdd3fc785c6f5847cfeb81de05b8a361a47b86a3478304b8607e8aec5f14ed1",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T18:35:51Z"
+      "updated_at_utc": "2026-12-29T06:44:01Z"
     },
     "humanfia/hoa": {
       "full_name": "humanfia/hoa",
@@ -59405,13 +59405,13 @@
     },
     "sdiehl/prism": {
       "full_name": "sdiehl/prism",
-      "head_sha": "50535dd43646167b4ecafcf7a8cca1c0cc62613c",
+      "head_sha": "2f1bc4bcca0e3cd86ebfdf57d262901d02fe6f06",
       "bundle": "bundles/sdiehl__prism.tar.gz",
-      "bundle_bytes": 39772,
+      "bundle_bytes": 39771,
       "lean_files": 14,
-      "sha256": "a74edef0b3076df67f9b34320d36213d306efab9f0c03d77e2fe6782a815fa18",
+      "sha256": "e9251754f3e412a9dcafecd55556ce65f8f87623bd43ccc0d3f750b1d4d836de",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T18:35:48Z"
+      "updated_at_utc": "2026-12-29T06:43:58Z"
     },
     "weir-lang/weir": {
       "full_name": "weir-lang/weir",
@@ -59425,13 +59425,13 @@
     },
     "gosuda/bamTiScript": {
       "full_name": "gosuda/bamTiScript",
-      "head_sha": "8a5c1504878c90cf487eccb66a30d05d07434dd5",
+      "head_sha": "8a921060c2408f7dd79a8ad373ea833ac24a78f8",
       "bundle": "bundles/gosuda__bamTiScript.tar.gz",
-      "bundle_bytes": 35605,
+      "bundle_bytes": 35606,
       "lean_files": 12,
-      "sha256": "bb5c04b52092c30c8de8251c6fcf29374b7ebbf6beb43b1ccc1a52dea2ed8077",
+      "sha256": "ef255841f330bd03f1e5ccb50c9871cc450894b1c3f3443d9b6c7e03ae7787ff",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T12:39:32Z"
+      "updated_at_utc": "2026-12-29T06:43:53Z"
     },
     "cameronfreer/LeanDepViz": {
       "full_name": "cameronfreer/LeanDepViz",
@@ -59455,13 +59455,13 @@
     },
     "TommyMaHaoKun/Quod-Erat-Demonstrandum-ex-Machina": {
       "full_name": "TommyMaHaoKun/Quod-Erat-Demonstrandum-ex-Machina",
-      "head_sha": "3758afe98360d1f5b48bb1f5e9a3b358fd41787a",
+      "head_sha": "597d63a90e29fe38d48de143716d8ac13e5a43e8",
       "bundle": "bundles/TommyMaHaoKun__Quod-Erat-Demonstrandum-ex-Machina.tar.gz",
-      "bundle_bytes": 779572,
+      "bundle_bytes": 779834,
       "lean_files": 113,
-      "sha256": "2b6e050414065699e8ab5bbb4cbddab2896500ec2e54544b6b2587f2f960e433",
+      "sha256": "99e678408fceca38ef4093393945e356e2fbf6c098680446baebe108ce109ef8",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T00:49:31Z"
+      "updated_at_utc": "2026-12-29T06:44:00Z"
     },
     "anaxia-research/liouville-energy-rh": {
       "full_name": "anaxia-research/liouville-energy-rh",
@@ -59495,13 +59495,13 @@
     },
     "ericeallen/arta": {
       "full_name": "ericeallen/arta",
-      "head_sha": "c3dab83a0f66278576c9c480a66b0d0fc122c8ed",
+      "head_sha": "2edf352c5dd89f67e6b3bc5fa432cd303833a200",
       "bundle": "bundles/ericeallen__arta.tar.gz",
-      "bundle_bytes": 3604055,
-      "lean_files": 853,
-      "sha256": "989cc9d82d2f1766c0703c1afeb0914ca7a2032213012348fac8e89463150b8b",
+      "bundle_bytes": 3731669,
+      "lean_files": 867,
+      "sha256": "af93f37593c5a825c7e41780720a7ee78cfab741732c96d8e2b5f73f56c04f72",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T00:49:33Z"
+      "updated_at_utc": "2026-12-29T06:43:58Z"
     },
     "sepahead/NCP": {
       "full_name": "sepahead/NCP",
@@ -70592,6 +70592,46 @@
       "sha256": "479439a85f7f1b9d75d7663fbd6e2f25f83d6c978c3e0053441e0c5a974ca0b6",
       "status": "updated",
       "updated_at_utc": "2026-12-29T06:43:49Z"
+    },
+    "Vilin97/MazurTheorem": {
+      "full_name": "Vilin97/MazurTheorem",
+      "head_sha": "9327963d4ec14fba49c7b14b004fd00707ffc2e9",
+      "bundle": "bundles/Vilin97__MazurTheorem.tar.gz",
+      "bundle_bytes": 13371087,
+      "lean_files": 2081,
+      "sha256": "639b21f4f898af82de9c7bc8c8246f753240db5a74abb1314ca5b8e1f810784b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:43:53Z"
+    },
+    "physlib-community/Physlib-City": {
+      "full_name": "physlib-community/Physlib-City",
+      "head_sha": "9a705312bcb98e9c32a5391ce9968d647309e271",
+      "bundle": "bundles/physlib-community__Physlib-City.tar.gz",
+      "bundle_bytes": 5556,
+      "lean_files": 3,
+      "sha256": "0fe11698c62f992d8b40304fad7921dac871ab0df880fbba2fcf78a904b52894",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:43:54Z"
+    },
+    "jipsen/Lean-LaTeX-translator": {
+      "full_name": "jipsen/Lean-LaTeX-translator",
+      "head_sha": "cbf96c6bb12c92289a80ebf9447cdd917649e697",
+      "bundle": "bundles/jipsen__Lean-LaTeX-translator.tar.gz",
+      "bundle_bytes": 182366,
+      "lean_files": 54,
+      "sha256": "33a8a25d0637d6e2da7da7645684eda70828611022ad17bc5d0807053ef43a79",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:43:55Z"
+    },
+    "what-social-construct/HodgeConjecture": {
+      "full_name": "what-social-construct/HodgeConjecture",
+      "head_sha": "0e1142f8afe843ef45cd169d4316eef94b73dd25",
+      "bundle": "bundles/what-social-construct__HodgeConjecture.tar.gz",
+      "bundle_bytes": 1809589,
+      "lean_files": 1174,
+      "sha256": "b061c9e2617383cc0dd4ad307e87c61b725c207a13d9b5a951665997835d11a0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:43:59Z"
     }
   }
 }
