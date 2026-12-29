@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-29T18:37:00Z",
+  "updated_at_utc": "2026-12-29T18:37:06Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -12815,13 +12815,13 @@
     },
     "mathdiscoveries/gcd-omega-graph-chromatic-number": {
       "full_name": "mathdiscoveries/gcd-omega-graph-chromatic-number",
-      "head_sha": "54a64cdc2443ab30e8534597b4ab58474c21fbb2",
+      "head_sha": "a8ebc7f7753f9b18b8654feed3566e9ce98678f0",
       "bundle": "bundles/mathdiscoveries__gcd-omega-graph-chromatic-number.tar.gz",
-      "bundle_bytes": 422686,
+      "bundle_bytes": 422879,
       "lean_files": 42,
-      "sha256": "b0ba34db8f34ef89311ef56aec0311fad22d4f3ef67b01783a6dcc7dc4fcb673",
+      "sha256": "6979bfc3898b3571ee5c0f5718765584d20d896ffa9b08635adbd6b00db4cc51",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:42:21Z"
+      "updated_at_utc": "2026-12-29T18:36:20Z"
     },
     "ankpradh/maxlat-inexpressibility": {
       "full_name": "ankpradh/maxlat-inexpressibility",
@@ -33165,13 +33165,13 @@
     },
     "mathdiscoveries/finite-rank-c0-subspaces-norm-attaining": {
       "full_name": "mathdiscoveries/finite-rank-c0-subspaces-norm-attaining",
-      "head_sha": "a5a58db0138612d03d74d6bf7d6b651d0cb0d530",
+      "head_sha": "73a49581c325cf0b77c781e588307c7a042cc682",
       "bundle": "bundles/mathdiscoveries__finite-rank-c0-subspaces-norm-attaining.tar.gz",
-      "bundle_bytes": 246525,
+      "bundle_bytes": 246473,
       "lean_files": 26,
-      "sha256": "3a4d66276a84cfdc3c69ccfec76c4b18e5f3a9caf0e6f7da90f56404b07c4568",
+      "sha256": "f3af0b359d42c3ce7f5370f23ece0abe25187627120888442a0c4b5b38fb76f8",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:34:23Z"
+      "updated_at_utc": "2026-12-29T18:36:21Z"
     },
     "JJYYY-JJY/lean-normal-forms": {
       "full_name": "JJYYY-JJY/lean-normal-forms",
@@ -36015,13 +36015,13 @@
     },
     "mathdiscoveries/arxiv-2102-04957-turan-problems-for-k-geodetic-synthesis": {
       "full_name": "mathdiscoveries/arxiv-2102-04957-turan-problems-for-k-geodetic-synthesis",
-      "head_sha": "d17bc0fcabe14e9b96b3860452fb9fce55d40750",
+      "head_sha": "c889b0f08ae8b1ce7cecce94d8e5d7ebe328214f",
       "bundle": "bundles/mathdiscoveries__arxiv-2102-04957-turan-problems-for-k-geodetic-synthesis.tar.gz",
-      "bundle_bytes": 180788,
+      "bundle_bytes": 181083,
       "lean_files": 15,
-      "sha256": "38f0359ad85c35ca75f1facea96458fc4087f53ac4e82b8be69d3cedfbe60761",
+      "sha256": "136ffe392ee847e5a22f7d0d48b0151a1ad172576e26de3ebe692cb898f2afcf",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T12:38:35Z"
+      "updated_at_utc": "2026-12-29T18:36:21Z"
     },
     "aniket-basu-roy/coloring-rectangles-lean": {
       "full_name": "aniket-basu-roy/coloring-rectangles-lean",
@@ -36195,13 +36195,13 @@
     },
     "mathdiscoveries/ew-tableaux-zero-columns": {
       "full_name": "mathdiscoveries/ew-tableaux-zero-columns",
-      "head_sha": "36fcb76c378d83e2f70d4382493a6867e1653c58",
+      "head_sha": "c0a75446362d97ad89d8e81a0b571ff352b75dbe",
       "bundle": "bundles/mathdiscoveries__ew-tableaux-zero-columns.tar.gz",
-      "bundle_bytes": 125070,
+      "bundle_bytes": 125065,
       "lean_files": 10,
-      "sha256": "67809b02173c3ace59d4d524bd0e9e5f047e3514b5c70593b96562e77489ee72",
+      "sha256": "0ea26a80d239d0161bb043be20afd8653b00b32cfc45b50f9f7f23a155e967ba",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T12:34:38Z"
+      "updated_at_utc": "2026-12-29T18:36:21Z"
     },
     "ehrlich-b/euclidean-jordan": {
       "full_name": "ehrlich-b/euclidean-jordan",
@@ -53955,13 +53955,13 @@
     },
     "substratum-labs/harmonia": {
       "full_name": "substratum-labs/harmonia",
-      "head_sha": "4a6e4d7d09602662f56fd8cf4dd0e2554a91d0f6",
+      "head_sha": "0c9687a0d35d403d5d385beafc0f976515fd850d",
       "bundle": "bundles/substratum-labs__harmonia.tar.gz",
-      "bundle_bytes": 146175,
-      "lean_files": 100,
-      "sha256": "b6e38be2e5368d781c47b19c346a54d14493eae2b4b3e53918a40e329479a264",
+      "bundle_bytes": 174824,
+      "lean_files": 203,
+      "sha256": "3ae885915e7d797672687fec31a818d2413679beb87606d532878938e424e026",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:34:20Z"
+      "updated_at_utc": "2026-12-29T18:36:21Z"
     },
     "pae-labs/Errata": {
       "full_name": "pae-labs/Errata",
@@ -54065,13 +54065,13 @@
     },
     "Qedium/lean-techcore": {
       "full_name": "Qedium/lean-techcore",
-      "head_sha": "f999e31267514dd3e99be0c0fe40118289630bd8",
+      "head_sha": "3a645cc90d9c5224b65a56c62f0dce54cd9d2722",
       "bundle": "bundles/Qedium__lean-techcore.tar.gz",
-      "bundle_bytes": 60866,
+      "bundle_bytes": 60858,
       "lean_files": 10,
-      "sha256": "f0176bb229c9a8947b9f794bae9341ad801f9f6e0fb4ffd8255186e016eb1d4f",
+      "sha256": "b6c0e043ed975d9748964fbb16b2b2b6bc60bbc929899970e9070e9a6d855607",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T18:34:45Z"
+      "updated_at_utc": "2026-12-29T18:36:20Z"
     },
     "mit-plv/lean4-itree": {
       "full_name": "mit-plv/lean4-itree",
@@ -60995,13 +60995,13 @@
     },
     "andreibrash/lev-conjecture": {
       "full_name": "andreibrash/lev-conjecture",
-      "head_sha": "152c665c5436db88cc6fcaa0342fc9084a42b223",
+      "head_sha": "f72ffeaad2ab7f6018ca75fe12aef5fd7abd5a2b",
       "bundle": "bundles/andreibrash__lev-conjecture.tar.gz",
-      "bundle_bytes": 330275,
+      "bundle_bytes": 330292,
       "lean_files": 68,
-      "sha256": "bc46aaf8ace1dae85a6de10b6fc34be7618d1fb3839f18a6c31c3133f8d8f316",
+      "sha256": "e39c1d0f1f79b50ef7bfccc041bd7b10177666826a5dc78aec1cce074b8d49f7",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T06:49:25Z"
+      "updated_at_utc": "2026-12-29T18:36:22Z"
     },
     "k1ngmang/ixion-verifier": {
       "full_name": "k1ngmang/ixion-verifier",
@@ -67035,13 +67035,13 @@
     },
     "moreal/lean-korean-wordle-solver": {
       "full_name": "moreal/lean-korean-wordle-solver",
-      "head_sha": "9ec4760e326b297dbdb55c003038c1e0ceaa79a3",
+      "head_sha": "0f8418b4948e260981280b4e628abd38c6404d28",
       "bundle": "bundles/moreal__lean-korean-wordle-solver.tar.gz",
-      "bundle_bytes": 38141,
+      "bundle_bytes": 38412,
       "lean_files": 21,
-      "sha256": "153fe18342219d4ab96ff51133ea08c00c09231efb008a23ea77f9e10e4e5fe7",
+      "sha256": "5a726cd1aabbe6962e7a26d16eed35d30a78a9b3807a1eb695b159a8461490bd",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T18:34:44Z"
+      "updated_at_utc": "2026-12-29T18:36:21Z"
     },
     "bemanproject/gates": {
       "full_name": "bemanproject/gates",
@@ -67735,13 +67735,13 @@
     },
     "Brian-Nugent/Nugent_Lean": {
       "full_name": "Brian-Nugent/Nugent_Lean",
-      "head_sha": "5fe6e1667aa0f3d0484ce37fa7dba565ed44e12a",
+      "head_sha": "0c86a5f27b2b4cc13c54584815af8f6b6eab9c73",
       "bundle": "bundles/Brian-Nugent__Nugent_Lean.tar.gz",
-      "bundle_bytes": 117644,
-      "lean_files": 88,
-      "sha256": "eed23917fc8b83ed960ad62b3919c5e51823963fdf19955c9fc63fc26e35ac73",
+      "bundle_bytes": 114216,
+      "lean_files": 87,
+      "sha256": "094b4a9bcfea4068b577af3700da15c2db52d7cf8d70d44ab396502dcce87545",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:42:02Z"
+      "updated_at_utc": "2026-12-29T18:36:21Z"
     },
     "ChihChengLiang/arrow": {
       "full_name": "ChihChengLiang/arrow",
@@ -72062,6 +72062,66 @@
       "sha256": "88d885d43a492e7aee9081b58417499804b4673a7bc67c10728f888009fc65be",
       "status": "updated",
       "updated_at_utc": "2026-12-29T18:36:20Z"
+    },
+    "psinary-sketch/SIDE-kernel": {
+      "full_name": "psinary-sketch/SIDE-kernel",
+      "head_sha": "9647f1780b5423a1fda051069c975dc1573947f5",
+      "bundle": "bundles/psinary-sketch__SIDE-kernel.tar.gz",
+      "bundle_bytes": 130738,
+      "lean_files": 145,
+      "sha256": "eed8bdeaee0f48043e5de41f0675b3c9c0a0aa801b7c5629d44384042d72b81c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:20Z"
+    },
+    "BenFrohman/orlov-equivalence-VF": {
+      "full_name": "BenFrohman/orlov-equivalence-VF",
+      "head_sha": "36ffa10fd0c7a4f23fffb40191c423fe9ece49ba",
+      "bundle": "bundles/BenFrohman__orlov-equivalence-VF.tar.gz",
+      "bundle_bytes": 7510,
+      "lean_files": 3,
+      "sha256": "f537a923d8dfd28c6a5ae8ac43b1d8ec2d42374d2ecffdd8c1f2e412d86a75ba",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:20Z"
+    },
+    "BenFrohman/FermatQuinticHost": {
+      "full_name": "BenFrohman/FermatQuinticHost",
+      "head_sha": "968f42a995fc2b46cceb62c1cb6d308362e80856",
+      "bundle": "bundles/BenFrohman__FermatQuinticHost.tar.gz",
+      "bundle_bytes": 7449,
+      "lean_files": 2,
+      "sha256": "f78781a5d659a986f5b2085aad3a6b36d9b862f725cc0d956bddb98288cdedc6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:20Z"
+    },
+    "mathdiscoveries/doc-quantum-channels-envelope-ppt-squared": {
+      "full_name": "mathdiscoveries/doc-quantum-channels-envelope-ppt-squared",
+      "head_sha": "2fc0d2ea4e6f6bf8c218bd0a500faf53e4ede68a",
+      "bundle": "bundles/mathdiscoveries__doc-quantum-channels-envelope-ppt-squared.tar.gz",
+      "bundle_bytes": 69697,
+      "lean_files": 10,
+      "sha256": "c1401b8bf001ba5bd40dfa0c2ab44414d9133a218bdbc4eb1165fbd522b09e65",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:21Z"
+    },
+    "AbhinavNigam123/finite-gabor-windows": {
+      "full_name": "AbhinavNigam123/finite-gabor-windows",
+      "head_sha": "fd12b5fae25b277a72771661ce313354102c2236",
+      "bundle": "bundles/AbhinavNigam123__finite-gabor-windows.tar.gz",
+      "bundle_bytes": 29027,
+      "lean_files": 14,
+      "sha256": "e54e0e78a211250457c72889877801e7d65998c3948ccac5c38fcad800f9906b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:21Z"
+    },
+    "TPColor/categorical-local-langlands-conjecture": {
+      "full_name": "TPColor/categorical-local-langlands-conjecture",
+      "head_sha": "9c6647f87f25f0d0d5ea4ff1e5dbce32e0e19341",
+      "bundle": "bundles/TPColor__categorical-local-langlands-conjecture.tar.gz",
+      "bundle_bytes": 8448,
+      "lean_files": 1,
+      "sha256": "b3bb89065da836b3e7941454b7562ecc3f42aba4f0d8ddbcbda17e9600c80123",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:21Z"
     }
   }
 }
