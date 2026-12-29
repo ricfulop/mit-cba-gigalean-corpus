@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-29T18:36:23Z",
+  "updated_at_utc": "2026-12-29T18:36:31Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -71592,6 +71592,156 @@
       "sha256": "7a57e7bdfaeb3555440eaac535335035d703ca7d02a0d94a871e770d762e7f7e",
       "status": "updated",
       "updated_at_utc": "2026-12-29T18:36:09Z"
+    },
+    "menik1126/NL2Chip": {
+      "full_name": "menik1126/NL2Chip",
+      "head_sha": "5f068aa54182642d5b2d7d89226ae2b37a795708",
+      "bundle": "bundles/menik1126__NL2Chip.tar.gz",
+      "bundle_bytes": 477681,
+      "lean_files": 286,
+      "sha256": "47e603ceacc446041c23e18b40d3800900347466055c36dfb3d09f7ba0f4673c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:09Z"
+    },
+    "optpku/CAM-Bench": {
+      "full_name": "optpku/CAM-Bench",
+      "head_sha": "a36ff77720e2f5f149bed756d4dd5370ba1b43ef",
+      "bundle": "bundles/optpku__CAM-Bench.tar.gz",
+      "bundle_bytes": 261630,
+      "lean_files": 780,
+      "sha256": "282224c00f79fe56365d925a229b58f0a5599e261ad87679ee5c26aade823973",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:10Z"
+    },
+    "pandaman64/Tables": {
+      "full_name": "pandaman64/Tables",
+      "head_sha": "2143451e74928cf0d7ae716fc026520e30bdb4b1",
+      "bundle": "bundles/pandaman64__Tables.tar.gz",
+      "bundle_bytes": 34249,
+      "lean_files": 27,
+      "sha256": "ef18af11300386c9f7c5493b402f49d75529eb528c3eafed747fb163e49e2fec",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:10Z"
+    },
+    "oe-parks/Blossom": {
+      "full_name": "oe-parks/Blossom",
+      "head_sha": "a2ae16e95be256f209ba58496fc51a5ddf38bb1a",
+      "bundle": "bundles/oe-parks__Blossom.tar.gz",
+      "bundle_bytes": 135206,
+      "lean_files": 41,
+      "sha256": "9248deb3eb6d8ac6ad147356835b19e529f792346fc7e21b77ee340caa4e3e2e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:10Z"
+    },
+    "mrdouglasny/jacobian-challenge": {
+      "full_name": "mrdouglasny/jacobian-challenge",
+      "head_sha": "8ce1ec28aed1c78b3b39d0bae26e2858c82f5143",
+      "bundle": "bundles/mrdouglasny__jacobian-challenge.tar.gz",
+      "bundle_bytes": 4153567,
+      "lean_files": 870,
+      "sha256": "ba19dba597feb04c88403f8bb449ade0ef4bad5c53579c984ae5c4c6a80f8f35",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:10Z"
+    },
+    "pangenome/bluntg": {
+      "full_name": "pangenome/bluntg",
+      "head_sha": "21ed8bf76d9b26322adfb9a5ad24589a2c60cb23",
+      "bundle": "bundles/pangenome__bluntg.tar.gz",
+      "bundle_bytes": 40609,
+      "lean_files": 13,
+      "sha256": "fc61a0f340e438b9d8fd9a526f450f67b6c534dd4d5ee09a1aad5138b1b00cf3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:10Z"
+    },
+    "philipphungerlaender-coder/k-page-crossing-number": {
+      "full_name": "philipphungerlaender-coder/k-page-crossing-number",
+      "head_sha": "ae20df01d15939f20f9972b4a640690eb1a1eb87",
+      "bundle": "bundles/philipphungerlaender-coder__k-page-crossing-number.tar.gz",
+      "bundle_bytes": 443387,
+      "lean_files": 135,
+      "sha256": "da5dcd5b82fcf5e9cd338b3ee5364434319e5c3c9e7ff2344e0c87557604ee38",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:11Z"
+    },
+    "poteat/lean-bytes": {
+      "full_name": "poteat/lean-bytes",
+      "head_sha": "6aa77d71c35fde410a2d556d94ff992f9da5097c",
+      "bundle": "bundles/poteat__lean-bytes.tar.gz",
+      "bundle_bytes": 20025,
+      "lean_files": 8,
+      "sha256": "3d8dc234ebd02978e8864d629392683d7283c29fda3f5fd7bc60579d26014d10",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:11Z"
+    },
+    "philipphungerlaender-coder/crossing-lemma": {
+      "full_name": "philipphungerlaender-coder/crossing-lemma",
+      "head_sha": "523c01d798b5fdd559ee8fc945162d65402e3b5b",
+      "bundle": "bundles/philipphungerlaender-coder__crossing-lemma.tar.gz",
+      "bundle_bytes": 335100,
+      "lean_files": 313,
+      "sha256": "26dce0453029cc3ec8c9b1d954bfc963e62ec36781b3131cddfd40bb28594d79",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:11Z"
+    },
+    "plankevm/sir-lean": {
+      "full_name": "plankevm/sir-lean",
+      "head_sha": "331d4a4b72d3255759246a111bc6b0654e980a31",
+      "bundle": "bundles/plankevm__sir-lean.tar.gz",
+      "bundle_bytes": 805581,
+      "lean_files": 284,
+      "sha256": "908e62adac72f4f1d35dd106e1a8862dbace35446ce279d93cca32b7ad76dfdd",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:11Z"
+    },
+    "rafkom72/praxeology-lean": {
+      "full_name": "rafkom72/praxeology-lean",
+      "head_sha": "379ca67e1462f1fe854ee6331abe3b0ea79050cd",
+      "bundle": "bundles/rafkom72__praxeology-lean.tar.gz",
+      "bundle_bytes": 25086,
+      "lean_files": 1,
+      "sha256": "0e816b9f132338ea5ccdc888185dc7446a13f1b96a0263a50ffdd32ecf510d4d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:11Z"
+    },
+    "regehr/lean4-popcount": {
+      "full_name": "regehr/lean4-popcount",
+      "head_sha": "31765eea0e8fa7f478fbcfecce6b3803bb2fb7ec",
+      "bundle": "bundles/regehr__lean4-popcount.tar.gz",
+      "bundle_bytes": 4002,
+      "lean_files": 3,
+      "sha256": "16fc2c8c4f6e83d98d0208b06bfa5d47f384cde6cb03b08b808557d8712f2907",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:11Z"
+    },
+    "sgraf812/lattice-proof-mode": {
+      "full_name": "sgraf812/lattice-proof-mode",
+      "head_sha": "c4a71eed8920be56bdf35cb36d44305b4499665f",
+      "bundle": "bundles/sgraf812__lattice-proof-mode.tar.gz",
+      "bundle_bytes": 36512,
+      "lean_files": 26,
+      "sha256": "811e007ecd5a2cf1618667a112df8abc943c0c59afbcd725f95d9ec32a7e9d14",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:11Z"
+    },
+    "sebthedoc/risk-sharing-nonuniqueness": {
+      "full_name": "sebthedoc/risk-sharing-nonuniqueness",
+      "head_sha": "8acf28fdf49664cd301739dfe5d6b31d1c8e987c",
+      "bundle": "bundles/sebthedoc__risk-sharing-nonuniqueness.tar.gz",
+      "bundle_bytes": 427946,
+      "lean_files": 12,
+      "sha256": "38967f65dd1b3e296c7d36993c225a05777b5592ad52e05213bea102180c60d1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:11Z"
+    },
+    "smnicoletti/lean-ufo": {
+      "full_name": "smnicoletti/lean-ufo",
+      "head_sha": "b921e163dbbeafb90ca34a8c9a82755b9b6f6814",
+      "bundle": "bundles/smnicoletti__lean-ufo.tar.gz",
+      "bundle_bytes": 803016,
+      "lean_files": 269,
+      "sha256": "11cf149a86264731da9348f6318f27eeb36f7f2bc020598416655507d673d64c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:12Z"
     }
   }
 }
