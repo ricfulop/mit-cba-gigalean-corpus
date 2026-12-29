@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-29T18:38:23Z",
+  "updated_at_utc": "2026-12-29T18:38:30Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -10485,13 +10485,13 @@
     },
     "aeyakovenko/percolator-lean": {
       "full_name": "aeyakovenko/percolator-lean",
-      "head_sha": "1ca436a9cfbe688bbb1c8f89a90acb5bc5bb0419",
+      "head_sha": "a6c7e9d12f5b183a3a4e83139a90475af8ca1416",
       "bundle": "bundles/aeyakovenko__percolator-lean.tar.gz",
-      "bundle_bytes": 2550573,
-      "lean_files": 892,
-      "sha256": "55343d7a620e0e6051b93a4de78a96c16b64d6fb45ed747dd5959ab8c0c98ae3",
+      "bundle_bytes": 2568795,
+      "lean_files": 897,
+      "sha256": "d2404b307f2409d87f147c112d69f51d71232b82f093e43e7142f6d7f8cecc8c",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T18:36:13Z"
+      "updated_at_utc": "2026-12-29T18:37:52Z"
     },
     "nomeata/lean-inductive-models": {
       "full_name": "nomeata/lean-inductive-models",
@@ -10925,13 +10925,13 @@
     },
     "VeriInfra-Lab/VeriTile": {
       "full_name": "VeriInfra-Lab/VeriTile",
-      "head_sha": "b916311b04b0e5d86b41c8a3975cad0a5c31888e",
+      "head_sha": "2231882ed6ecdc7ef15b38b3f78d5a66fbde673b",
       "bundle": "bundles/VeriInfra-Lab__VeriTile.tar.gz",
-      "bundle_bytes": 2395241,
-      "lean_files": 1317,
-      "sha256": "35d9b3d833bd3df115fd17fb04076f59ef5c7aefba6a896abf00bcdb8186596c",
+      "bundle_bytes": 2576575,
+      "lean_files": 1372,
+      "sha256": "6a36c286dfaebf86be62a81f4c7720c7b40a61839fcf04edbfaa907725f3ad6d",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:36:18Z"
+      "updated_at_utc": "2026-12-29T18:37:41Z"
     },
     "fischerman/GPU-transformation-verifier": {
       "full_name": "fischerman/GPU-transformation-verifier",
@@ -19105,13 +19105,13 @@
     },
     "FireflySentinel/wp-open-math-problem-llm-experiment": {
       "full_name": "FireflySentinel/wp-open-math-problem-llm-experiment",
-      "head_sha": "d0bf4a5542c6515d715621ce38bf0c3fd2a1ef2d",
+      "head_sha": "92e4e958021551016aacb24abc6658ec9cd7dc55",
       "bundle": "bundles/FireflySentinel__wp-open-math-problem-llm-experiment.tar.gz",
-      "bundle_bytes": 2743746,
+      "bundle_bytes": 2744216,
       "lean_files": 779,
-      "sha256": "c1883ad7ccc32be010e769f630629fa1769c96b57948c0ac04483caf650afda3",
+      "sha256": "b86b24d21c3109e418035e3345e3b52edd14ba11d284820be6f63c464d101283",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:36:17Z"
+      "updated_at_utc": "2026-12-29T18:37:39Z"
     },
     "tomato414941/truth-mines": {
       "full_name": "tomato414941/truth-mines",
@@ -26035,13 +26035,13 @@
     },
     "androidpoeple-research-bot/aixiv-research": {
       "full_name": "androidpoeple-research-bot/aixiv-research",
-      "head_sha": "5869b62fdd94f3672a4bf659f4d05c0acf3c3462",
+      "head_sha": "26d5c496ae892ef1107584a3b99e8518c60e2bcc",
       "bundle": "bundles/androidpoeple-research-bot__aixiv-research.tar.gz",
-      "bundle_bytes": 835685,
-      "lean_files": 141,
-      "sha256": "a70465c4f6d5f213a207caa6c28dcffef0a9418f4a09a9da10a51bc5eb56de8e",
+      "bundle_bytes": 846746,
+      "lean_files": 152,
+      "sha256": "2251f68961690de42f0b185bc4074b1a25c9f1ae13b3acea4a77af8064b322e3",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T12:39:40Z"
+      "updated_at_utc": "2026-12-29T18:37:50Z"
     },
     "MColbrook/weighted-p-calderon-lean": {
       "full_name": "MColbrook/weighted-p-calderon-lean",
@@ -26775,13 +26775,13 @@
     },
     "stave-lang/stave": {
       "full_name": "stave-lang/stave",
-      "head_sha": "a21203944eb920dba891bc707791c2ccc826f48b",
+      "head_sha": "c79d0b2847c939f3a86398f41e1fa68ad02a3854",
       "bundle": "bundles/stave-lang__stave.tar.gz",
-      "bundle_bytes": 4128256,
-      "lean_files": 1263,
-      "sha256": "fde63ee72cfc54d0f2a9ff5aa3c9ccdcb97ed84ff10bcf1c2d37f924b41c6849",
+      "bundle_bytes": 4260311,
+      "lean_files": 1292,
+      "sha256": "921f0abe51a0279c4017a801f6503c1dd1faddb92e2d6d78823adf34bd774fc0",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:44:16Z"
+      "updated_at_utc": "2026-12-29T18:37:50Z"
     },
     "xqyww123/NTP4VC": {
       "full_name": "xqyww123/NTP4VC",
@@ -55815,13 +55815,13 @@
     },
     "AnabLab/section-conjecture": {
       "full_name": "AnabLab/section-conjecture",
-      "head_sha": "8e941a7591f41245de8350218e03d54262f7ad9d",
+      "head_sha": "d3a34866214ff4acb478199498af757c856ccd46",
       "bundle": "bundles/AnabLab__section-conjecture.tar.gz",
-      "bundle_bytes": 18361034,
-      "lean_files": 9381,
-      "sha256": "99131caad318e58c949a3e337bcb06c910365ef6d8fcc8233fb7633bc18c8cd4",
+      "bundle_bytes": 18652855,
+      "lean_files": 9952,
+      "sha256": "d5643b08fe3d431fe34676b9ff0f31434d2ac2c540011ef155e1566d33ba6e56",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T12:38:00Z"
+      "updated_at_utc": "2026-12-29T18:37:41Z"
     },
     "cvc5/logos": {
       "full_name": "cvc5/logos",
@@ -55945,13 +55945,13 @@
     },
     "Everaldtah/P-equals-NP-daily-agent-": {
       "full_name": "Everaldtah/P-equals-NP-daily-agent-",
-      "head_sha": "9bf079411d04bae726d7070511756621bc35e86c",
+      "head_sha": "4335722465c042d7afc4e8c2f8db271d0690972e",
       "bundle": "bundles/Everaldtah__P-equals-NP-daily-agent-.tar.gz",
-      "bundle_bytes": 3965725,
+      "bundle_bytes": 3965700,
       "lean_files": 369,
-      "sha256": "6bdd3fc785c6f5847cfeb81de05b8a361a47b86a3478304b8607e8aec5f14ed1",
+      "sha256": "cc2166255d75d4e7df8795d969a68425a97cd977b4e6004c8ac642e6dda65e42",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:44:01Z"
+      "updated_at_utc": "2026-12-29T18:37:36Z"
     },
     "humanfia/hoa": {
       "full_name": "humanfia/hoa",
@@ -55965,13 +55965,13 @@
     },
     "mhogrefe/azurite": {
       "full_name": "mhogrefe/azurite",
-      "head_sha": "9b998ddb098f962b101879b5c65eb0354ce037de",
+      "head_sha": "e349009e63509244920bd951bd8f599b21f8c64e",
       "bundle": "bundles/mhogrefe__azurite.tar.gz",
-      "bundle_bytes": 18035065,
-      "lean_files": 6450,
-      "sha256": "a64b6539054755c7a644573b0da3522c105e2ab661797b140876594fb0aa7a04",
+      "bundle_bytes": 18292298,
+      "lean_files": 6487,
+      "sha256": "1953847bf25e36fb43cfbe0fed9731ac436852b8834fa951e8f474703f817ea9",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T18:35:57Z"
+      "updated_at_utc": "2026-12-29T18:37:47Z"
     },
     "omerliran/mandelbrot-area-lean": {
       "full_name": "omerliran/mandelbrot-area-lean",
@@ -56035,13 +56035,13 @@
     },
     "pmatos/mojo-grimoire": {
       "full_name": "pmatos/mojo-grimoire",
-      "head_sha": "e3ff9bfba87d191aeca3e1febcc6a275626f1d58",
+      "head_sha": "a3b8ece84ccf760336db39fd4b5d998b0ea412a7",
       "bundle": "bundles/pmatos__mojo-grimoire.tar.gz",
-      "bundle_bytes": 4972902,
-      "lean_files": 3054,
-      "sha256": "4abaad313c2a1ee0b2f3f63fc2835ad2193b797870a225cff3ea82954aef12df",
+      "bundle_bytes": 5091766,
+      "lean_files": 3128,
+      "sha256": "3150e337466eea8b01f0630110caa74cf6984a0287d385f5caaf49ecec58a520",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T18:35:55Z"
+      "updated_at_utc": "2026-12-29T18:37:44Z"
     },
     "philipphungerlaender-coder/three-page-crossing-numbers": {
       "full_name": "philipphungerlaender-coder/three-page-crossing-numbers",
@@ -56065,13 +56065,13 @@
     },
     "LFDT-Nightstream/Nightstream": {
       "full_name": "LFDT-Nightstream/Nightstream",
-      "head_sha": "efa3bfcf89b99a1e73932425634da4313e22b359e6b56c851570db1e1f4f3c8a",
+      "head_sha": "962c70c0dbcbe86068682544fc59324790b4d37352512eba453c92a59bcdefb6",
       "bundle": "bundles/LFDT-Nightstream__Nightstream.tar.gz",
-      "bundle_bytes": 4699714,
+      "bundle_bytes": 4719393,
       "lean_files": 2026,
-      "sha256": "16e96b48afc8b91b2cc6031cc846b749db5d6caae0f9b71df8de1395a3d2267d",
+      "sha256": "e07ae564cb616fe5b36c25656b75267b15ad644e051111a06226a0c826f73a85",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T12:38:07Z"
+      "updated_at_utc": "2026-12-29T18:37:46Z"
     },
     "Cnoack3/RiemannResearch": {
       "full_name": "Cnoack3/RiemannResearch",
@@ -56125,13 +56125,13 @@
     },
     "gengyoubo/collatzresearch": {
       "full_name": "gengyoubo/collatzresearch",
-      "head_sha": "ff67138f02490d6acef2075aca585a5ce39f2c1a",
+      "head_sha": "d67e098447a6d22e7629660407fe497d78f98c23",
       "bundle": "bundles/gengyoubo__collatzresearch.tar.gz",
-      "bundle_bytes": 315627,
-      "lean_files": 115,
-      "sha256": "d2e1b655a2da98228b2c1e6baf64ea3fca8d5623283b0ac610e1ad31dca2ec13",
+      "bundle_bytes": 319776,
+      "lean_files": 116,
+      "sha256": "77d6a18f10dfa9c420f7470c5df7295e2cd7952775700248cc4db25c2cf47673",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T18:36:14Z"
+      "updated_at_utc": "2026-12-29T18:37:53Z"
     },
     "CrocSwap/CertiFFI": {
       "full_name": "CrocSwap/CertiFFI",
@@ -59415,13 +59415,13 @@
     },
     "weir-lang/weir": {
       "full_name": "weir-lang/weir",
-      "head_sha": "5af470b88524096285d2c96027d3c7fd2a20e305",
+      "head_sha": "329176e1eca886a8cb56c2967cbe1f3984fac250",
       "bundle": "bundles/weir-lang__weir.tar.gz",
-      "bundle_bytes": 2036544,
+      "bundle_bytes": 2040248,
       "lean_files": 219,
-      "sha256": "2c12c98ad8b32612fab1a36cc8749bcda63db47f9489368fa1ea541151c5110e",
+      "sha256": "383e5a0ab566ab67f440e064513c6ba2498fd06b72fe76d72ef05a462e37144d",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:44:02Z"
+      "updated_at_utc": "2026-12-29T18:37:47Z"
     },
     "gosuda/bamTiScript": {
       "full_name": "gosuda/bamTiScript",
@@ -59555,13 +59555,13 @@
     },
     "supermaxlol/Lean-verified-equilibrium-existence-for-interest-free-ownership-economies": {
       "full_name": "supermaxlol/Lean-verified-equilibrium-existence-for-interest-free-ownership-economies",
-      "head_sha": "1864dc80e132002784c8c1098e78572fcf734c07",
+      "head_sha": "ee2526d922f9234d9992de14aeef4bcaa99fc0c8",
       "bundle": "bundles/supermaxlol__Lean-verified-equilibrium-existence-for-interest-free-ownership-economies.tar.gz",
-      "bundle_bytes": 9635006,
-      "lean_files": 2343,
-      "sha256": "81aaa5394aaaed6f153dfac1f3d9ac61c09ac3f317063ce888eb8c482d363582",
+      "bundle_bytes": 9754800,
+      "lean_files": 2347,
+      "sha256": "7472963deaef7f75f02700bf7c0b6bb7179d5769b8edfd9226025f7233056314",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T12:39:28Z"
+      "updated_at_utc": "2026-12-29T18:37:40Z"
     },
     "IlPreteRosso/RadiiPolynomial": {
       "full_name": "IlPreteRosso/RadiiPolynomial",
@@ -67545,13 +67545,13 @@
     },
     "jeffgurd888/thet-logos": {
       "full_name": "jeffgurd888/thet-logos",
-      "head_sha": "c5ea077158c1214bb25884cf7cb70cf2b7f4adc8",
+      "head_sha": "ede9b95dfc0de8f871fe477ad667db45977ffdbf",
       "bundle": "bundles/jeffgurd888__thet-logos.tar.gz",
-      "bundle_bytes": 6434850,
+      "bundle_bytes": 6434808,
       "lean_files": 1162,
-      "sha256": "f28317ce0e6f291d3f4e4d4354e033e5b018f6409f8b173baa06d7a50dcdd5a3",
+      "sha256": "6235d86471c822d0a74b4fa8f27c00f14fa72b56030c0c38fc3f48a9ac8725e0",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T18:35:58Z"
+      "updated_at_utc": "2026-12-29T18:37:44Z"
     },
     "1jehuang/form-lang": {
       "full_name": "1jehuang/form-lang",
@@ -72752,6 +72752,16 @@
       "sha256": "24c57c84d88d4040d0c77dfa29dd2bc5a605f6d0302f26817d9603b037a101f5",
       "status": "updated",
       "updated_at_utc": "2026-12-29T18:37:26Z"
+    },
+    "eunomia-bpf/bpftime": {
+      "full_name": "eunomia-bpf/bpftime",
+      "head_sha": "1b441a73de2270b73084011e8ecd298649dc1366",
+      "bundle": "bundles/eunomia-bpf__bpftime.tar.gz",
+      "bundle_bytes": 702729,
+      "lean_files": 14,
+      "sha256": "1503090ec4344f439e474d2be40d3b674c3ae0a69f6a7cadd973e6a615444e23",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:37:37Z"
     }
   }
 }
