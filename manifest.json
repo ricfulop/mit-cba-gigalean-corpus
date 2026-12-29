@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-29T06:43:42Z",
+  "updated_at_utc": "2026-12-29T06:43:46Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -9696,13 +9696,13 @@
     },
     "hgoldstein95/basalt": {
       "full_name": "hgoldstein95/basalt",
-      "head_sha": "f0211a8798134abe588e3ffd0f5190cb731bd2ed",
+      "head_sha": "08d314691a93f5c749e1bf578cc0b4d1736104d6",
       "bundle": "bundles/hgoldstein95__basalt.tar.gz",
-      "bundle_bytes": 228411,
-      "lean_files": 121,
-      "sha256": "f3fbe027c9c3644f2e7e19fa2e0fb8bbfcde7db760f23ba6307607f827278de5",
+      "bundle_bytes": 235243,
+      "lean_files": 124,
+      "sha256": "6ed97d1e2fae0d401192bf174c77c5e25d4c2e6ca1f1358a225b05d470670116",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:20Z"
+      "updated_at_utc": "2026-12-29T06:42:34Z"
     },
     "RemyDegenne/kolmogorov_extension4": {
       "full_name": "RemyDegenne/kolmogorov_extension4",
@@ -13605,13 +13605,13 @@
     },
     "mathdiscoveries/the-ouroboros-conjecture": {
       "full_name": "mathdiscoveries/the-ouroboros-conjecture",
-      "head_sha": "2606f41be0820cfb7dc319609d19a4582dcb10b9",
+      "head_sha": "dda74ac7150a50e6a47c46e4a98cec545a040603",
       "bundle": "bundles/mathdiscoveries__the-ouroboros-conjecture.tar.gz",
-      "bundle_bytes": 1618056,
+      "bundle_bytes": 1619991,
       "lean_files": 130,
-      "sha256": "a9db919c4fb50eb1be28ba387273425b87a7bae69aa665b810eb64e17fa0892c",
+      "sha256": "a6df8efc7915d5a80cbc18007675d965685dd6a46e2731be9472851990a779ef",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T00:48:44Z"
+      "updated_at_utc": "2026-12-29T06:42:33Z"
     },
     "VictorLiwentao/fc-palomar-proofs": {
       "full_name": "VictorLiwentao/fc-palomar-proofs",
@@ -40915,13 +40915,13 @@
     },
     "mathdiscoveries/spsp-psi20": {
       "full_name": "mathdiscoveries/spsp-psi20",
-      "head_sha": "b8c8b983715f86ad743521e4b9f656916c3904de",
+      "head_sha": "80b3dd57c5ee349dfce7f42732c822efb84ff314",
       "bundle": "bundles/mathdiscoveries__spsp-psi20.tar.gz",
-      "bundle_bytes": 55620,
+      "bundle_bytes": 56070,
       "lean_files": 9,
-      "sha256": "168952410ddad96d291ac5567983f10002345b9de2429f448d936138310108b8",
+      "sha256": "7e3fd86ad0f6636ab864bb6ae3d1bfe87fbc3954bf3302263f51098d74a94f99",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T12:38:35Z"
+      "updated_at_utc": "2026-12-29T06:42:32Z"
     },
     "methuku-git-hub/tp3-ramsey-lean": {
       "full_name": "methuku-git-hub/tp3-ramsey-lean",
@@ -54655,13 +54655,13 @@
     },
     "ishanpakuwal/open-math-proofs": {
       "full_name": "ishanpakuwal/open-math-proofs",
-      "head_sha": "1dffea5018eab4f7723312a6c623484062319b6f",
+      "head_sha": "a53892abb16d7245110598d644b2948c913f7e2b",
       "bundle": "bundles/ishanpakuwal__open-math-proofs.tar.gz",
-      "bundle_bytes": 1963067,
-      "lean_files": 232,
-      "sha256": "4ad0683b4ddfd7c295a9ab0b55d59f48634ea32dd0205c6f4e4d4fb85ccd39fa",
+      "bundle_bytes": 2380787,
+      "lean_files": 263,
+      "sha256": "442b476d345726df8c05f78873114e29e091017983df5d9c6bf4cd1f0ad4d078",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T18:35:00Z"
+      "updated_at_utc": "2026-12-29T06:42:35Z"
     },
     "cw-ggg/BTBMS-KP-Upper-Bound": {
       "full_name": "cw-ggg/BTBMS-KP-Upper-Bound",
@@ -54745,13 +54745,13 @@
     },
     "mfornet/busybeaver": {
       "full_name": "mfornet/busybeaver",
-      "head_sha": "fd01fc7e2035eb2c6f1f0a65b280b3719f724ce1",
+      "head_sha": "694c6c1612a8f4428dcc578d72452e9ca5f7a4f4",
       "bundle": "bundles/mfornet__busybeaver.tar.gz",
-      "bundle_bytes": 339313,
+      "bundle_bytes": 338628,
       "lean_files": 97,
-      "sha256": "269f2dccdc70c16b75a4c977407a9f71acc20cc0757ac7afac5b0888f210266e",
+      "sha256": "091540fdc548cf4adf57f344c275584befbbbbd992567f8e4a5fed57b77daa16",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:34:41Z"
+      "updated_at_utc": "2026-12-29T06:42:34Z"
     },
     "komplexkonjugat/blood-oath": {
       "full_name": "komplexkonjugat/blood-oath",
@@ -58335,13 +58335,13 @@
     },
     "grok-rs/draughts": {
       "full_name": "grok-rs/draughts",
-      "head_sha": "65e90f5473dca3b1f11ba6b848051d9b534ec439",
+      "head_sha": "b34057846cd87a8f4dbf8eb94dbaecb4ec8750d6",
       "bundle": "bundles/grok-rs__draughts.tar.gz",
-      "bundle_bytes": 67165,
-      "lean_files": 23,
-      "sha256": "13ca214b86446e9005b9c4a77e2bedce6ff63247862990012e320c7fc499ef0a",
+      "bundle_bytes": 73073,
+      "lean_files": 24,
+      "sha256": "e2fb583bf0fa8f94bfe2e254f3f9bf46edc3b81f4d80d9e13d2583d17ae587e8",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T18:34:55Z"
+      "updated_at_utc": "2026-12-29T06:42:33Z"
     },
     "frstrtr/fv-harness": {
       "full_name": "frstrtr/fv-harness",
@@ -58415,13 +58415,13 @@
     },
     "ethereum/eth-xmss-vrf": {
       "full_name": "ethereum/eth-xmss-vrf",
-      "head_sha": "26b64d1d7ca52ff4bb47c5c3f730883c9b9f37b2",
+      "head_sha": "3282d60dac9bf02c669eed6c4f0e3d015eaf2953",
       "bundle": "bundles/ethereum__eth-xmss-vrf.tar.gz",
-      "bundle_bytes": 674596,
+      "bundle_bytes": 674658,
       "lean_files": 255,
-      "sha256": "8f6a9b0c4453224b1c73c8ccad4868db106dcd7f21f0da02099c498d9e0dda0f",
+      "sha256": "020235b7d377d7a6304bef239cddd41e9cf0097c36c67e2f7bff7b4f5c2cda81",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T00:48:44Z"
+      "updated_at_utc": "2026-12-29T06:42:34Z"
     },
     "dmarzzz/zk-payments-confetti": {
       "full_name": "dmarzzz/zk-payments-confetti",
@@ -58455,23 +58455,23 @@
     },
     "qubyyang/AI4Math": {
       "full_name": "qubyyang/AI4Math",
-      "head_sha": "efcc247cc4d4b5b3aea3fa1217ff95d30ea34633",
+      "head_sha": "ac5d8bc93153549f1cda1ea482bd01496450c80b",
       "bundle": "bundles/qubyyang__AI4Math.tar.gz",
-      "bundle_bytes": 1850494,
-      "lean_files": 767,
-      "sha256": "0d18e12d80f295527b81f1b12fc49d68ef377619b1ad5e37fb3b230738f70625",
+      "bundle_bytes": 1911799,
+      "lean_files": 874,
+      "sha256": "3511f9567268c40065379ec81c4c8beb0970c1ff8e655e180add0ff1bf2f66e9",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T00:48:45Z"
+      "updated_at_utc": "2026-12-29T06:42:34Z"
     },
     "hyperpolymath/mathesis": {
       "full_name": "hyperpolymath/mathesis",
-      "head_sha": "928c6408fe084296a389a37065bda67de71d9dc9",
+      "head_sha": "aa808fff9febe6e3fa273381945bc40f4c103a6a",
       "bundle": "bundles/hyperpolymath__mathesis.tar.gz",
-      "bundle_bytes": 30723,
-      "lean_files": 12,
-      "sha256": "788021f5981c226ccea9d789017d6fc7d84ed05f7527424be7875e84ff031671",
+      "bundle_bytes": 43629,
+      "lean_files": 14,
+      "sha256": "9cc7efcd095a1ef63853271783d66ff3df880913fe63ebabb49afa17f2940f58",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T00:48:46Z"
+      "updated_at_utc": "2026-12-29T06:42:34Z"
     },
     "hiloopai/iris-lean": {
       "full_name": "hiloopai/iris-lean",
@@ -65025,13 +65025,13 @@
     },
     "eunomia-bpf/rupti": {
       "full_name": "eunomia-bpf/rupti",
-      "head_sha": "9ee02452572356b4efb0b984e4ee192a94a2be33",
+      "head_sha": "7c66e78cd22c8297626e63f9be7d6d075bfa4fe7",
       "bundle": "bundles/eunomia-bpf__rupti.tar.gz",
-      "bundle_bytes": 1178546,
+      "bundle_bytes": 1219398,
       "lean_files": 45,
-      "sha256": "565a3a7886692ab5438091f18fc234c4aa3114361d5994570d19649f44cc4e02",
+      "sha256": "443441da8d93dc9c4e2656b063b8e9fca21d5ad4b9f2aff5b50db25541c47c54",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T12:38:50Z"
+      "updated_at_utc": "2026-12-29T06:42:33Z"
     },
     "gijzelaerr/s7-lean": {
       "full_name": "gijzelaerr/s7-lean",
@@ -69942,6 +69942,56 @@
       "sha256": "05892f1db5ee135b285dc88f83137e9e534df0974b1e1db39b0eb0fd1d68f70a",
       "status": "updated",
       "updated_at_utc": "2026-12-29T06:42:32Z"
+    },
+    "revofusion/ETHCryptoLean": {
+      "full_name": "revofusion/ETHCryptoLean",
+      "head_sha": "d3889e9f2d433b9edeeab87fc5dd025d9a0d14fd",
+      "bundle": "bundles/revofusion__ETHCryptoLean.tar.gz",
+      "bundle_bytes": 28963,
+      "lean_files": 18,
+      "sha256": "bf662ccb1f0f19c1e9bd158199e08ed42eaeb62737c18da31e418878e4ea40ad",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:32Z"
+    },
+    "adamtopaz/OrlikSolomon": {
+      "full_name": "adamtopaz/OrlikSolomon",
+      "head_sha": "1568c3994d24e53d39471ffe810cb076cfbccc8c",
+      "bundle": "bundles/adamtopaz__OrlikSolomon.tar.gz",
+      "bundle_bytes": 1301729,
+      "lean_files": 454,
+      "sha256": "816fb84f56160b8ad5dd94780c008a45b28e7f32a2c5b5a063f4a9217e6734ac",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:33Z"
+    },
+    "long-mathematics/entropy-constrained-missing-mass": {
+      "full_name": "long-mathematics/entropy-constrained-missing-mass",
+      "head_sha": "822a2eb0236d1405fa844fce529fa90ccab202fc",
+      "bundle": "bundles/long-mathematics__entropy-constrained-missing-mass.tar.gz",
+      "bundle_bytes": 194648,
+      "lean_files": 113,
+      "sha256": "a0dace12344da90c42b9cbb1bea4087d02250a634dd6158f592378bb8ec4199c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:33Z"
+    },
+    "Hardonian/UNIFORM": {
+      "full_name": "Hardonian/UNIFORM",
+      "head_sha": "a9d32a9f6a5a013e4e19296c04f73293932e43ba",
+      "bundle": "bundles/Hardonian__UNIFORM.tar.gz",
+      "bundle_bytes": 672116,
+      "lean_files": 114,
+      "sha256": "ed436c041729d93bb72b37bf6e4bacf24276b7d84951b6fdd72b7709a1549f92",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:33Z"
+    },
+    "hexproofdev/coprime": {
+      "full_name": "hexproofdev/coprime",
+      "head_sha": "c79b120061f3d06bcc8208e65a2b76beebab1d70",
+      "bundle": "bundles/hexproofdev__coprime.tar.gz",
+      "bundle_bytes": 419189,
+      "lean_files": 78,
+      "sha256": "56162e5164d620d4c346494a97fbeec95d89b7cb267e85f02245017d3ba6d54b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:34Z"
     }
   }
 }
