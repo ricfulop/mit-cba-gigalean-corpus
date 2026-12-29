@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-29T06:42:59Z",
+  "updated_at_utc": "2026-12-29T06:43:03Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -12595,13 +12595,13 @@
     },
     "Sun16z/erdos789": {
       "full_name": "Sun16z/erdos789",
-      "head_sha": "64ff0b12497f45493ef2011be4def2aa461243a2",
+      "head_sha": "2cb2f2f247942d4ceaded3fc1b5593e64dc613dc",
       "bundle": "bundles/Sun16z__erdos789.tar.gz",
-      "bundle_bytes": 62921,
+      "bundle_bytes": 78606,
       "lean_files": 9,
-      "sha256": "f60d23acc67de87f0936546a11454331ba56c82bb189a08103bad5ebf13f1149",
+      "sha256": "6c14e4a2276934689190732d6676e9efe3805214d39885c5e90c7aa44bc617bb",
       "status": "updated",
-      "updated_at_utc": "2026-12-16T12:35:25Z"
+      "updated_at_utc": "2026-12-29T06:42:19Z"
     },
     "max-otc/crx-erdos-935": {
       "full_name": "max-otc/crx-erdos-935",
@@ -15915,13 +15915,13 @@
     },
     "mathdiscoveries/multi-species-lattice-gas-zero-free-polydisk": {
       "full_name": "mathdiscoveries/multi-species-lattice-gas-zero-free-polydisk",
-      "head_sha": "a57442a46e15eb7a32d9012d55c4df0d12df1aa7",
+      "head_sha": "bacb620b70ce0d4fa485cec09fdd5532e8329db7",
       "bundle": "bundles/mathdiscoveries__multi-species-lattice-gas-zero-free-polydisk.tar.gz",
-      "bundle_bytes": 92241,
+      "bundle_bytes": 92234,
       "lean_files": 11,
-      "sha256": "6d4f093b804e146d75f94498679e2226b59a224858104414bb0d0081d6c603b6",
+      "sha256": "f3204ec50ed146a5ec7a6477ac5d93846d35fd4f014da4ec1b56977b0915d746",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T12:35:17Z"
+      "updated_at_utc": "2026-12-29T06:42:20Z"
     },
     "Gusanidas/lonely-runner-classification": {
       "full_name": "Gusanidas/lonely-runner-classification",
@@ -27005,13 +27005,13 @@
     },
     "mathdiscoveries/rado-numbers-last-exception": {
       "full_name": "mathdiscoveries/rado-numbers-last-exception",
-      "head_sha": "a2aadcd86eb501078daa3e3e3027556256dcd579",
+      "head_sha": "e6f6611014f2378ccbeee3709eb17cefc11dd16e",
       "bundle": "bundles/mathdiscoveries__rado-numbers-last-exception.tar.gz",
-      "bundle_bytes": 34110,
+      "bundle_bytes": 34109,
       "lean_files": 8,
-      "sha256": "fe0ce94985d1805471f3e3d983c0d0f6db2e7eb3b10170bad7bcd999533debd6",
+      "sha256": "e110155beb11a57a02206641e694c90ef97ef8ab1ad4d947db92f76d35643004",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T18:34:43Z"
+      "updated_at_utc": "2026-12-29T06:42:19Z"
     },
     "igor-kortchemski/stable-bgw-tail-bounds": {
       "full_name": "igor-kortchemski/stable-bgw-tail-bounds",
@@ -28325,13 +28325,13 @@
     },
     "mathdiscoveries/arxiv-1711-04292-cyclic-deficiency-graphs": {
       "full_name": "mathdiscoveries/arxiv-1711-04292-cyclic-deficiency-graphs",
-      "head_sha": "753551c6c00fdaca9c22f41a5e97290da2f1c648",
+      "head_sha": "56d83eb2392a9dc92404fba0c189dc1de1ce4817",
       "bundle": "bundles/mathdiscoveries__arxiv-1711-04292-cyclic-deficiency-graphs.tar.gz",
-      "bundle_bytes": 67496,
+      "bundle_bytes": 67574,
       "lean_files": 11,
-      "sha256": "1abfd517faa5d125e7c07653635c413cb1153891f0acbecb585950acf63f531d",
+      "sha256": "a4c11a5cb43f3bfeba56043dffa1985b3ceaafccd3fe9eec74c435f790bccd52",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:34:19Z"
+      "updated_at_utc": "2026-12-29T06:42:20Z"
     },
     "joangorting/ainders-korenblum-68a-palomar": {
       "full_name": "joangorting/ainders-korenblum-68a-palomar",
@@ -32845,13 +32845,13 @@
     },
     "fgdorais/batteries-finite-streams": {
       "full_name": "fgdorais/batteries-finite-streams",
-      "head_sha": "dc6c7839a3ed67afcf2cb0e70691f701088f6691",
+      "head_sha": "2111bb576955f4f62df4dee9b1ecc61720e4f6c0",
       "bundle": "bundles/fgdorais__batteries-finite-streams.tar.gz",
-      "bundle_bytes": 18119,
+      "bundle_bytes": 18112,
       "lean_files": 10,
-      "sha256": "1ddefea0dbf61fe810c10fcd77ea1aec1e2bb1b2b9a98638678cc5ee6d3f026f",
+      "sha256": "2a73a8d4e6c1182a4755e9623aa2a28b02e0199021315ff24e10a94ad0624c10",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T06:49:22Z"
+      "updated_at_utc": "2026-12-29T06:42:19Z"
     },
     "tdzl2003/LeanEuclid": {
       "full_name": "tdzl2003/LeanEuclid",
@@ -35525,13 +35525,13 @@
     },
     "mathdiscoveries/arxiv-1712-08910-walrasian-dynamics-in-multi-uni-synthesis": {
       "full_name": "mathdiscoveries/arxiv-1712-08910-walrasian-dynamics-in-multi-uni-synthesis",
-      "head_sha": "dd4e446447857e248fa538044cde8ada3266b1cf",
+      "head_sha": "d0583a00e664d9a4cd0bf6df7b3e529a86d7767c",
       "bundle": "bundles/mathdiscoveries__arxiv-1712-08910-walrasian-dynamics-in-multi-uni-synthesis.tar.gz",
-      "bundle_bytes": 77818,
+      "bundle_bytes": 78364,
       "lean_files": 11,
-      "sha256": "b571f803ebf0576c24d9e5916e3410967b5fe88b3460901c5aa9c9833d49e685",
+      "sha256": "dcdcd300702d13b3fc2f63eb1a698de2fcdaf44e45f5d2c72f77e42050bc909a",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T06:49:22Z"
+      "updated_at_utc": "2026-12-29T06:42:19Z"
     },
     "saiarung27/branch-number-separation": {
       "full_name": "saiarung27/branch-number-separation",
@@ -43255,13 +43255,13 @@
     },
     "mathdiscoveries/balanced-sequences-critical-exponent": {
       "full_name": "mathdiscoveries/balanced-sequences-critical-exponent",
-      "head_sha": "43f9cc9cee3a63740121aee794c345fada85a876",
+      "head_sha": "a74337cbe66b90789d9aa117f685a742b64f89bb",
       "bundle": "bundles/mathdiscoveries__balanced-sequences-critical-exponent.tar.gz",
-      "bundle_bytes": 101404,
+      "bundle_bytes": 101548,
       "lean_files": 17,
-      "sha256": "9eed69a733c8cd6053946e4009b97d57dd42b70b9f1710c933a7f848dc943bc8",
+      "sha256": "23c26c5c067f82be9f19a3d79f60693b00c025e1b3d7d2b44a6be230c34f3809",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T12:38:33Z"
+      "updated_at_utc": "2026-12-29T06:42:19Z"
     },
     "Kuprel/oqm-f17": {
       "full_name": "Kuprel/oqm-f17",
@@ -43375,13 +43375,13 @@
     },
     "mathdiscoveries/sweep-acycloids-not-oriented-matroids": {
       "full_name": "mathdiscoveries/sweep-acycloids-not-oriented-matroids",
-      "head_sha": "45321bb26de589f8f043a9eb965818f63f4ecb8c",
+      "head_sha": "242f47a2a2595b33fe4fba12e8d986cfaf898068",
       "bundle": "bundles/mathdiscoveries__sweep-acycloids-not-oriented-matroids.tar.gz",
-      "bundle_bytes": 111732,
+      "bundle_bytes": 112724,
       "lean_files": 16,
-      "sha256": "fab992ef7bdefca02070e5f1e9d1493f9ac0d403d4bdf1ddc6e35253fe463a1d",
+      "sha256": "1d6cec5938b1f42f83b0bca917e8a4653614ccdbd295832350f6ddb96df4b4df",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T12:38:33Z"
+      "updated_at_utc": "2026-12-29T06:42:20Z"
     },
     "carlok/four-exponentials-trdeg-one-lean": {
       "full_name": "carlok/four-exponentials-trdeg-one-lean",
@@ -53915,13 +53915,13 @@
     },
     "fgdorais/batteries-kmp": {
       "full_name": "fgdorais/batteries-kmp",
-      "head_sha": "e6d317eadb53756dbd134cf07f4c1e5f0373fa9f",
+      "head_sha": "d2e0dbe02918f3cdd2c4e7fa13bbbdf966c95fc2",
       "bundle": "bundles/fgdorais__batteries-kmp.tar.gz",
-      "bundle_bytes": 22128,
+      "bundle_bytes": 22126,
       "lean_files": 15,
-      "sha256": "a98ddcfd2e61d7bee600e64b214c31415e6ae7d99387faa749ac0df0d8df635e",
+      "sha256": "720e0763ded7b10d8c2bd4ce214b0ee1fef0bdf1cc64c85c020570bbd01c4f0b",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T06:49:23Z"
+      "updated_at_utc": "2026-12-29T06:42:20Z"
     },
     "fgdorais/batteries-complex-float": {
       "full_name": "fgdorais/batteries-complex-float",
@@ -57675,13 +57675,13 @@
     },
     "argmaxin/xrcu": {
       "full_name": "argmaxin/xrcu",
-      "head_sha": "6fe7e76fa8297de8c069c9eeb18798fddd8c27f5232951ba4658ec1c101e47b2",
+      "head_sha": "ec18930dd21f1c2e5a133235537bdd1c9867e5fb3b0d2d091946345dda80746b",
       "bundle": "bundles/argmaxin__xrcu.tar.gz",
-      "bundle_bytes": 22396,
+      "bundle_bytes": 22393,
       "lean_files": 1,
-      "sha256": "f115e9f04a2f8aee13f6bf422ff669cf5a034bafd085d7f1eabfa248c088ad8c",
+      "sha256": "4dfbbc80e2a14796fd242e3696c40d16967f1415bfb5cad70ad835dd30c93950",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T18:34:44Z"
+      "updated_at_utc": "2026-12-29T06:42:20Z"
     },
     "Drodt/Rust-LAGC": {
       "full_name": "Drodt/Rust-LAGC",
@@ -69220,6 +69220,56 @@
       "bundle_bytes": 21537,
       "lean_files": 1,
       "sha256": "b3aefdf1c6a2c4c8b9856db6306dd202c3ad2517b9603a2fd39d51ce8001a535",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:19Z"
+    },
+    "bjoernkjoshanssen/deontic": {
+      "full_name": "bjoernkjoshanssen/deontic",
+      "head_sha": "ad93b838cba7e0d1bcb5c53467f2f046403506e3",
+      "bundle": "bundles/bjoernkjoshanssen__deontic.tar.gz",
+      "bundle_bytes": 51170,
+      "lean_files": 13,
+      "sha256": "d7cb62b9d7e423aa738d2829d6007422fc9cff3e0c29ebb92105f178828d87a4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:19Z"
+    },
+    "Svyable/erdos-1115": {
+      "full_name": "Svyable/erdos-1115",
+      "head_sha": "1781eb6771ee4bcd2333c744d4c3faeeb34fd8fe",
+      "bundle": "bundles/Svyable__erdos-1115.tar.gz",
+      "bundle_bytes": 43097,
+      "lean_files": 9,
+      "sha256": "698fc2f1d667e1e26dc7e1bb0d114283292a1c6ae0453a8ac4e1446661e9f930",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:19Z"
+    },
+    "BenFrohman/StandardConjectures": {
+      "full_name": "BenFrohman/StandardConjectures",
+      "head_sha": "d272cb3e61607761b2250d9404ed525c25680211",
+      "bundle": "bundles/BenFrohman__StandardConjectures.tar.gz",
+      "bundle_bytes": 6824,
+      "lean_files": 2,
+      "sha256": "92c3daa95accdcd6c3a9ce908e448737e0da0ec343ece8e184f4e7bd34eb0517",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:19Z"
+    },
+    "abigalekim/784-project": {
+      "full_name": "abigalekim/784-project",
+      "head_sha": "14c82c52cdaae52290f57e73b65a5fcc5d31b719",
+      "bundle": "bundles/abigalekim__784-project.tar.gz",
+      "bundle_bytes": 8393,
+      "lean_files": 12,
+      "sha256": "8769229a02169201587ff7eab2c53b9be72b909d90e023973399a51db5662c6e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:19Z"
+    },
+    "schergen-org/lfetch": {
+      "full_name": "schergen-org/lfetch",
+      "head_sha": "34fade5a270e88cdaba430d5750d77cba4e596b5",
+      "bundle": "bundles/schergen-org__lfetch.tar.gz",
+      "bundle_bytes": 16960,
+      "lean_files": 27,
+      "sha256": "144b70a079ddb8e683c019805c61bb7fa6233e3dcb1c9f65a5aaaa1018f91a3e",
       "status": "updated",
       "updated_at_utc": "2026-12-29T06:42:19Z"
     }
