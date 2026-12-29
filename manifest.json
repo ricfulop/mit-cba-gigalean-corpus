@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-29T06:43:07Z",
+  "updated_at_utc": "2026-12-29T06:43:11Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -12765,13 +12765,13 @@
     },
     "mathdiscoveries/subword-order-homology-sundaram": {
       "full_name": "mathdiscoveries/subword-order-homology-sundaram",
-      "head_sha": "2d74c7f0eff601b09de793b5bbf46e653906e12c",
+      "head_sha": "a5f6d88a980e76c5850ed1845df9566edc466b0c",
       "bundle": "bundles/mathdiscoveries__subword-order-homology-sundaram.tar.gz",
-      "bundle_bytes": 132871,
+      "bundle_bytes": 132876,
       "lean_files": 12,
-      "sha256": "7982c57961d99d2297b7c0dc43e1bc110a2c09205e1887f39061a4da508e1fea",
+      "sha256": "f98c29661a1091362f77580abbe9426efac36c4afdea3d30ad3b557a876a18fe",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T12:34:38Z"
+      "updated_at_utc": "2026-12-29T06:42:22Z"
     },
     "Dominik-O22/oeis-a091984": {
       "full_name": "Dominik-O22/oeis-a091984",
@@ -12815,13 +12815,13 @@
     },
     "mathdiscoveries/gcd-omega-graph-chromatic-number": {
       "full_name": "mathdiscoveries/gcd-omega-graph-chromatic-number",
-      "head_sha": "e5422f755e0b8886896cd27f37c7eaef90a4bb61",
+      "head_sha": "54a64cdc2443ab30e8534597b4ab58474c21fbb2",
       "bundle": "bundles/mathdiscoveries__gcd-omega-graph-chromatic-number.tar.gz",
-      "bundle_bytes": 421795,
+      "bundle_bytes": 422686,
       "lean_files": 42,
-      "sha256": "ac698f220b5fa9f5cc4e299cbe356551dcb2ec417e1150b3ead1fa2cbf3047e6",
+      "sha256": "b0ba34db8f34ef89311ef56aec0311fad22d4f3ef67b01783a6dcc7dc4fcb673",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T18:34:43Z"
+      "updated_at_utc": "2026-12-29T06:42:21Z"
     },
     "ankpradh/maxlat-inexpressibility": {
       "full_name": "ankpradh/maxlat-inexpressibility",
@@ -27465,13 +27465,13 @@
     },
     "mathdiscoveries/second-numerical-index-hilbert-function-spaces": {
       "full_name": "mathdiscoveries/second-numerical-index-hilbert-function-spaces",
-      "head_sha": "9756711a11c436e2529ecdf830b82b244dd178df",
+      "head_sha": "b67c44defa3b631a4bf7effc4f6f10b5341586fa",
       "bundle": "bundles/mathdiscoveries__second-numerical-index-hilbert-function-spaces.tar.gz",
-      "bundle_bytes": 265408,
+      "bundle_bytes": 266367,
       "lean_files": 17,
-      "sha256": "5c19b9df3801575ac2829d3b9705b59e2ca8fff35bfe0e26923e910321be8651",
+      "sha256": "125a771a9c17590b84a45a74b82ce2fbfe8bfb7be83a163e1268b6c96a90aca7",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T18:34:34Z"
+      "updated_at_utc": "2026-12-29T06:42:21Z"
     },
     "igor-kortchemski/self-similar-markov-chains": {
       "full_name": "igor-kortchemski/self-similar-markov-chains",
@@ -28545,13 +28545,13 @@
     },
     "mathdiscoveries/indefinite-symmetric-rlct": {
       "full_name": "mathdiscoveries/indefinite-symmetric-rlct",
-      "head_sha": "cdf15cbcc7c24d467aa052fe30c599a9fb4a8a75",
+      "head_sha": "1b5150fadb54f9ded30ac372d145ec651006f250",
       "bundle": "bundles/mathdiscoveries__indefinite-symmetric-rlct.tar.gz",
-      "bundle_bytes": 171471,
+      "bundle_bytes": 171357,
       "lean_files": 14,
-      "sha256": "a6249fac7444a3ded1656f290f584094ed16813be31f8c9c00ab445ad2ea12d3",
+      "sha256": "5399fc5a2eab15badfd5a9d0a17cd90a6ae4cd0356878587ddeec271bd12f322",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:34:23Z"
+      "updated_at_utc": "2026-12-29T06:42:21Z"
     },
     "joangorting/ainders-chvatal-sankoff-31b-palomar": {
       "full_name": "joangorting/ainders-chvatal-sankoff-31b-palomar",
@@ -53985,13 +53985,13 @@
     },
     "research-line/naturalistic-mathematics": {
       "full_name": "research-line/naturalistic-mathematics",
-      "head_sha": "40332e27b3d55ec68250c90d9a45393d5f251865",
+      "head_sha": "8348f0cc082a2e42784909331d05400f8ff1344d",
       "bundle": "bundles/research-line__naturalistic-mathematics.tar.gz",
-      "bundle_bytes": 82088,
+      "bundle_bytes": 82512,
       "lean_files": 13,
-      "sha256": "4fd9c273ccad1844f3d6cedd21ac456c4fd1cc0cf6d258a9fc1cee4808f6de3f",
+      "sha256": "56489b144f418415b8d96987a7a0261f6c03049948922a01673f5b923e8906da",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:34:21Z"
+      "updated_at_utc": "2026-12-29T06:42:22Z"
     },
     "aimmerwahr/lean-math-exercises": {
       "full_name": "aimmerwahr/lean-math-exercises",
@@ -54105,13 +54105,13 @@
     },
     "hyperpolymath/gnpl": {
       "full_name": "hyperpolymath/gnpl",
-      "head_sha": "0fb8f40bf7da020f36c019ba9380e4274691d244",
+      "head_sha": "a9a32ecb085ab45689a5b108bdd51f567bdd60f6",
       "bundle": "bundles/hyperpolymath__gnpl.tar.gz",
-      "bundle_bytes": 90610,
+      "bundle_bytes": 90600,
       "lean_files": 48,
-      "sha256": "c48abb5eb277b8c958a88df193da70b26ec6777ffd12148e0ce4a624ca01f04b",
+      "sha256": "70572ede8bd735e0228112296f8645c0673fd6683fd3398a4dbb984b17c54f31",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:34:24Z"
+      "updated_at_utc": "2026-12-29T06:42:22Z"
     },
     "KhaiHoanMath/hasse-power-bases-lean": {
       "full_name": "KhaiHoanMath/hasse-power-bases-lean",
@@ -57685,13 +57685,13 @@
     },
     "Drodt/Rust-LAGC": {
       "full_name": "Drodt/Rust-LAGC",
-      "head_sha": "a5badb75d8a4bdd797ab4486cd3a9be11f967a61",
+      "head_sha": "f4e26a80284ad6b0b4527c5a3d1bbf264fca3fea",
       "bundle": "bundles/Drodt__Rust-LAGC.tar.gz",
-      "bundle_bytes": 39337,
-      "lean_files": 14,
-      "sha256": "93bf95221cbe4670cb2513689f38ba53fd47a93ce047de6c3065b1179b7c1deb",
+      "bundle_bytes": 107674,
+      "lean_files": 27,
+      "sha256": "3797b7879746b4ac8953ded0ceaad6bfec8021ba727ff9268249ffdb6f5c8a18",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T12:38:34Z"
+      "updated_at_utc": "2026-12-29T06:42:22Z"
     },
     "joelriou/reedy": {
       "full_name": "joelriou/reedy",
@@ -69342,6 +69342,86 @@
       "sha256": "e852e339064ed3a30b9070dd5557baef1dd24e13a906966a0b2c875a0c2f11d2",
       "status": "updated",
       "updated_at_utc": "2026-12-29T06:42:21Z"
+    },
+    "MilesCranmer/julia2lean": {
+      "full_name": "MilesCranmer/julia2lean",
+      "head_sha": "5a544f06cdcdafb2f91c2447eda619ff6e935a16",
+      "bundle": "bundles/MilesCranmer__julia2lean.tar.gz",
+      "bundle_bytes": 225114,
+      "lean_files": 46,
+      "sha256": "4bb6af8ff335fd058684452a95bd6ffc35489049fc86dab104ca279dd1db070e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:21Z"
+    },
+    "kory33/kripke-game-analysis": {
+      "full_name": "kory33/kripke-game-analysis",
+      "head_sha": "6008ae61899ba30cba168b4a5b303d2b6d705503",
+      "bundle": "bundles/kory33__kripke-game-analysis.tar.gz",
+      "bundle_bytes": 39835,
+      "lean_files": 17,
+      "sha256": "664d6b3f37640b248439b9c58e990fd7e4deb7ccfe8cf140fbb701f68507b403",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:21Z"
+    },
+    "crm4244/Portals": {
+      "full_name": "crm4244/Portals",
+      "head_sha": "acd8804e3ebd070a76e4ba9a87f33a9a10cb84fc",
+      "bundle": "bundles/crm4244__Portals.tar.gz",
+      "bundle_bytes": 57342,
+      "lean_files": 34,
+      "sha256": "f8f9d8df9b46367ec4499190910fdefb995b1ddfa7b60ed0c623a8e8f24d2857",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:21Z"
+    },
+    "zilberstein/pcol": {
+      "full_name": "zilberstein/pcol",
+      "head_sha": "91d5445359da950694c68129b07342ececc4f749",
+      "bundle": "bundles/zilberstein__pcol.tar.gz",
+      "bundle_bytes": 73109,
+      "lean_files": 27,
+      "sha256": "bdfe8fbaba2d1afc539d89a13e60be08b5988a11c9be2987b6f80456a2d04978",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:21Z"
+    },
+    "long-mathematics/gaussian-moments-counterexamples": {
+      "full_name": "long-mathematics/gaussian-moments-counterexamples",
+      "head_sha": "9e1342e3d3eb92db7c5c9d0c4b578dc1cdcafc11",
+      "bundle": "bundles/long-mathematics__gaussian-moments-counterexamples.tar.gz",
+      "bundle_bytes": 27080,
+      "lean_files": 23,
+      "sha256": "243970d1463b573ed8440a96cf9dbf6e2087c48e43b6d3c07c585391b3fa1d9c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:21Z"
+    },
+    "Verified-zkEVM/zkLean": {
+      "full_name": "Verified-zkEVM/zkLean",
+      "head_sha": "eb17e501ba5b81ab77a20df52c590533e537657e",
+      "bundle": "bundles/Verified-zkEVM__zkLean.tar.gz",
+      "bundle_bytes": 41331,
+      "lean_files": 42,
+      "sha256": "6ab2fb15e679736246296d60e3e9331a4f91285ed9ebd0083f8a5460f22d0588",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:22Z"
+    },
+    "long-mathematics/xz-mathieu-su2-counterexamples": {
+      "full_name": "long-mathematics/xz-mathieu-su2-counterexamples",
+      "head_sha": "5f0ae52128a430e34292aacb9836835b2b5005a9",
+      "bundle": "bundles/long-mathematics__xz-mathieu-su2-counterexamples.tar.gz",
+      "bundle_bytes": 32759,
+      "lean_files": 27,
+      "sha256": "c8c8c0a1e64646354f34162fe39c4b1c3660a0b6409497a232a1b2571e56a6ac",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:22Z"
+    },
+    "ahuoguo/lean-lr": {
+      "full_name": "ahuoguo/lean-lr",
+      "head_sha": "6bb45cec4a3d7b42b3fd369e48cb279089465c00",
+      "bundle": "bundles/ahuoguo__lean-lr.tar.gz",
+      "bundle_bytes": 353140,
+      "lean_files": 107,
+      "sha256": "a41a1e35789c058777f61110f2f3979d2533292bbdf8a1e8cefbc5b9d3cd438b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:22Z"
     }
   }
 }
