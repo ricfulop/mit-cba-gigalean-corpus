@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-29T12:38:36Z",
+  "updated_at_utc": "2026-12-29T12:38:48Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -31985,23 +31985,23 @@
     },
     "eic/EpsilonEridani": {
       "full_name": "eic/EpsilonEridani",
-      "head_sha": "36646c3bf78b1ec84e2aabd17298e4c0d86d8e0d",
+      "head_sha": "4be80a88564e00650fbabd69cbcff9e551293a7c",
       "bundle": "bundles/eic__EpsilonEridani.tar.gz",
-      "bundle_bytes": 3290247,
+      "bundle_bytes": 3310205,
       "lean_files": 1141,
-      "sha256": "de60a2b4dcfcb99420bfd8495ae2f6037af194b2edde947c825a5e95af58c749",
+      "sha256": "1866fa9e6d5eb56e1839cc3f33f5b5ebebf4ee9cbd6f63ef30c9b749a52d6192",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:45:03Z"
+      "updated_at_utc": "2026-12-29T12:38:37Z"
     },
     "pierrec/lz4": {
       "full_name": "pierrec/lz4",
-      "head_sha": "1c27694d406901ea41ba051b700d7d6e9e6e1d33",
+      "head_sha": "a59ca324398361a69411a3c688ba4de8e612d030",
       "bundle": "bundles/pierrec__lz4.tar.gz",
-      "bundle_bytes": 258666,
+      "bundle_bytes": 258651,
       "lean_files": 77,
-      "sha256": "2d269a74b9e9b63417b3e8dbe9d7f2b073994fad2e62fef88c6995f10cccca53",
+      "sha256": "5ba132126434b68098f86ba5b9434d85d746d038b76dbdcbbb5f6e502fbd8b62",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:45:12Z"
+      "updated_at_utc": "2026-12-29T12:38:43Z"
     },
     "math-xmum/AbstractAlgebra": {
       "full_name": "math-xmum/AbstractAlgebra",
@@ -56095,13 +56095,13 @@
     },
     "forever-and-ever/math": {
       "full_name": "forever-and-ever/math",
-      "head_sha": "b8bb70ff5c7db9e0e359e9ce238fde0fc46797dd",
+      "head_sha": "76aa2c8e2d88dee34d8071031486b6460348d67e",
       "bundle": "bundles/forever-and-ever__math.tar.gz",
-      "bundle_bytes": 3070063,
+      "bundle_bytes": 3084848,
       "lean_files": 1483,
-      "sha256": "6c24608bc86d0fe99f0397f3e9fabcc4ad9f7bc56c15533dbbfe8bec5a6af271",
+      "sha256": "30f9a80afd9b34e2e9aab0c46d8d27c0159d0cc4c3b7ba5ec1b1f8c6a5f8735e",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:45:15Z"
+      "updated_at_utc": "2026-12-29T12:38:47Z"
     },
     "PerAlexandersson/RealRooted": {
       "full_name": "PerAlexandersson/RealRooted",
@@ -56145,13 +56145,13 @@
     },
     "theironchef/cads-last-stand": {
       "full_name": "theironchef/cads-last-stand",
-      "head_sha": "c48b388b5a0fe0368dc21c88a19b6f3f5dc02563",
+      "head_sha": "12130a9d6d447f6cfe2fbf57ffadb35857cd9b01",
       "bundle": "bundles/theironchef__cads-last-stand.tar.gz",
-      "bundle_bytes": 617627,
+      "bundle_bytes": 617636,
       "lean_files": 45,
-      "sha256": "5ce4503a005399db5168ecedd11c4f45d38776b0f57528d8f3360e991b50268c",
+      "sha256": "5a5209141eae29c250012bb09bb269b3522e9149b8ec262abaea7b42b88a3904",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:44:56Z"
+      "updated_at_utc": "2026-12-29T12:38:39Z"
     },
     "seven0070/noether": {
       "full_name": "seven0070/noether",
@@ -56271,7 +56271,7 @@
       "lean_files": 1738,
       "sha256": "07058b1db6a9e80afdaf9c37b6e61184c4d1cf5fefe23a009a0ec7a7a09bf8a9",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:45:02Z"
+      "updated_at_utc": "2026-12-29T12:38:36Z"
     },
     "IharBury/mtg": {
       "full_name": "IharBury/mtg",
@@ -56285,13 +56285,13 @@
     },
     "makai891124-prog/Xinghan-Project": {
       "full_name": "makai891124-prog/Xinghan-Project",
-      "head_sha": "5afc89f6eb0911152fae83a40a495fa15b432583",
+      "head_sha": "5fd1bc15cd0e321771002891e4dda1ceeebf9ce1",
       "bundle": "bundles/makai891124-prog__Xinghan-Project.tar.gz",
-      "bundle_bytes": 3515331,
+      "bundle_bytes": 3677282,
       "lean_files": 3006,
-      "sha256": "03e03f4d7a9fc841883ae99ae8c4a52f85497ec5cb3bf9fbe9ad40f7be3d6eea",
+      "sha256": "e780312703726f1f1bc6b8893e351d3f0a00bcfcd516686a0d676176834e4c9f",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:45:14Z"
+      "updated_at_utc": "2026-12-29T12:38:46Z"
     },
     "sigilante/lean-ski": {
       "full_name": "sigilante/lean-ski",
@@ -56315,13 +56315,13 @@
     },
     "daniel-munro/leaps-in-bounds": {
       "full_name": "daniel-munro/leaps-in-bounds",
-      "head_sha": "94d94860e5c4e4cb4c09a989c7de0a8382f54f3f",
+      "head_sha": "6c2167fa922fa03dcb60b913f3c3055330549f66",
       "bundle": "bundles/daniel-munro__leaps-in-bounds.tar.gz",
-      "bundle_bytes": 9889696,
+      "bundle_bytes": 10832294,
       "lean_files": 4067,
-      "sha256": "5ee4f4d3a1597e0396f7b200a10e54d5934fea6c0135d4dd257f54fb0f99ef94",
+      "sha256": "18d56203724438892c0a6cc020618d544a610675bfc48b0ca4d78f2db3802ac4",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:45:07Z"
+      "updated_at_utc": "2026-12-29T12:38:40Z"
     },
     "Brian141421/BDdGLeanFormalization-release": {
       "full_name": "Brian141421/BDdGLeanFormalization-release",
@@ -56345,23 +56345,23 @@
     },
     "HuggingMath/theorem-os-harness": {
       "full_name": "HuggingMath/theorem-os-harness",
-      "head_sha": "a027498208693d490a8c7267a3ca0a9f53a86c26",
+      "head_sha": "0881919c38e9f47989759cae3b38037a3688f421",
       "bundle": "bundles/HuggingMath__theorem-os-harness.tar.gz",
-      "bundle_bytes": 2904230,
+      "bundle_bytes": 2904182,
       "lean_files": 821,
-      "sha256": "b6b68c80039c7d1616bc1029f473d4fc9958ae57265a6559ae354c30bc03c077",
+      "sha256": "744529f84bb8d38ca3a51e162be24908bfc04fe05e6037969d1481cb4a11990c",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:45:06Z"
+      "updated_at_utc": "2026-12-29T12:38:39Z"
     },
     "vrai-lang/vrai": {
       "full_name": "vrai-lang/vrai",
-      "head_sha": "9e9ba79c211bbb85cf093e08221832481fe498a1",
+      "head_sha": "f7b0d05fa351060f241ccf087facc7955e9cd5f6",
       "bundle": "bundles/vrai-lang__vrai.tar.gz",
-      "bundle_bytes": 6592079,
+      "bundle_bytes": 6592331,
       "lean_files": 2291,
-      "sha256": "1469d3f283e083ba6898f7010ef1ca1df0a85da2b62542dffa50b1f2f1ca5a81",
+      "sha256": "aee4f6469cfbb53e099d01e1de1b477ca85e2a99bcf6cb8c2027736aae7f08a1",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:45:13Z"
+      "updated_at_utc": "2026-12-29T12:38:44Z"
     },
     "Calhooon/bsv-script-lean": {
       "full_name": "Calhooon/bsv-script-lean",
@@ -56385,23 +56385,23 @@
     },
     "error-wtf/beweise": {
       "full_name": "error-wtf/beweise",
-      "head_sha": "3b34077d0ccb960047d85e14b4d204409ccd7a96",
+      "head_sha": "6dfe39c01b08d97531d2f4b24d8affe816dc3042",
       "bundle": "bundles/error-wtf__beweise.tar.gz",
-      "bundle_bytes": 13088786,
+      "bundle_bytes": 13166503,
       "lean_files": 2607,
-      "sha256": "7469f43c6da1f55a353a7083c82f1ca5174867d63501b4f73525e8d5c5fdf051",
+      "sha256": "637068de52826470b969e4075399462875711569acda3c61a22b6d797f6140b0",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:45:08Z"
+      "updated_at_utc": "2026-12-29T12:38:44Z"
     },
     "nicholaskouns-create/Identity": {
       "full_name": "nicholaskouns-create/Identity",
-      "head_sha": "b4b93de6ed85c9a3e03644e0beace97f5e87fcb0",
+      "head_sha": "ab3b0638366ee61732384ecac0f321d46cd248cb",
       "bundle": "bundles/nicholaskouns-create__Identity.tar.gz",
-      "bundle_bytes": 1277535,
+      "bundle_bytes": 1277527,
       "lean_files": 646,
-      "sha256": "1a2671d324d53e650a6f5eaab12017ef1f712874b3a35e1090138220a92db189",
+      "sha256": "31ca5d0a0cdf2381a8f9cbf35300d9a56be91b8f624d29c88305baa83716de6b",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:45:15Z"
+      "updated_at_utc": "2026-12-29T12:38:47Z"
     },
     "12alexanderbell-graham/formalization": {
       "full_name": "12alexanderbell-graham/formalization",
@@ -56435,13 +56435,13 @@
     },
     "dzackgarza/ai": {
       "full_name": "dzackgarza/ai",
-      "head_sha": "f2d92dbffeb447a7b5942645d33db0070fbe793d",
+      "head_sha": "575e1f4d74aa081d0db34b393ddb4a50c3c72a69",
       "bundle": "bundles/dzackgarza__ai.tar.gz",
-      "bundle_bytes": 708515,
+      "bundle_bytes": 716555,
       "lean_files": 297,
-      "sha256": "0f59b19527722b735206ef206638ed1ca6605ae91ed23df93bc62d8a1299c4bf",
+      "sha256": "a21c6fdaadcad53cb29258fd06564d67de312b3441aa4f659187179c7378c67c",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:45:17Z"
+      "updated_at_utc": "2026-12-29T12:38:48Z"
     },
     "prakrititz/Research": {
       "full_name": "prakrititz/Research",
@@ -56451,7 +56451,7 @@
       "lean_files": 3584,
       "sha256": "c3d568c7993372f4e34e4216d5e7e698a9da05708d2f6c459f19d7820c474419",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:45:16Z"
+      "updated_at_utc": "2026-12-29T12:38:48Z"
     },
     "wasabipesto-bot/niceness-conjectures": {
       "full_name": "wasabipesto-bot/niceness-conjectures",
@@ -59745,13 +59745,13 @@
     },
     "higher-category-formalization/higher-topos-theory": {
       "full_name": "higher-category-formalization/higher-topos-theory",
-      "head_sha": "1842cbbd2fc6f5f384a1ab5028e1d525112a1858",
+      "head_sha": "2d3d20143ef0a4d96e1ef4703876114b25dde551",
       "bundle": "bundles/higher-category-formalization__higher-topos-theory.tar.gz",
-      "bundle_bytes": 30349854,
+      "bundle_bytes": 30416642,
       "lean_files": 9656,
-      "sha256": "386b08335b156b0af72a02ac13e9b817a095d0510103deaf8ce6b40e26a6e881",
+      "sha256": "e3ab47ef27bb57845dab5320cac86b774a0c91fc66d6af03cbfda80bbabbf746",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:45:10Z"
+      "updated_at_utc": "2026-12-29T12:38:45Z"
     },
     "rwst/AoP-lean": {
       "full_name": "rwst/AoP-lean",
@@ -62705,13 +62705,13 @@
     },
     "pragyaangaur/discrete-geometry": {
       "full_name": "pragyaangaur/discrete-geometry",
-      "head_sha": "868fdee1be5dba017432c27f0648293046a5041a",
+      "head_sha": "8c20e742bb2a785a4d199fe9c9fa3fc06c5096b9",
       "bundle": "bundles/pragyaangaur__discrete-geometry.tar.gz",
-      "bundle_bytes": 696655,
+      "bundle_bytes": 696645,
       "lean_files": 314,
-      "sha256": "2dae2e7697a0e8b69f514c677fa4fa88ef4ce8e710cf0d8abd2058cba8fbedfb",
+      "sha256": "705c1a621b3bc88711089ef5ebe3f48340b8e11fa6bbdf35aaa818bb2ed301b4",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:45:11Z"
+      "updated_at_utc": "2026-12-29T12:38:41Z"
     },
     "certainty-principle/favard-length-endpoint": {
       "full_name": "certainty-principle/favard-length-endpoint",
