@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-29T06:42:45Z",
+  "updated_at_utc": "2026-12-29T06:42:51Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -21895,13 +21895,13 @@
     },
     "mathdiscoveries/diophantine-graph-hamiltonian-obstruction": {
       "full_name": "mathdiscoveries/diophantine-graph-hamiltonian-obstruction",
-      "head_sha": "bb00915c44978c58a89748d55a133a74410d83cc",
+      "head_sha": "b64e7d694bdc9e7737853a7cb4369db51d4374e7",
       "bundle": "bundles/mathdiscoveries__diophantine-graph-hamiltonian-obstruction.tar.gz",
-      "bundle_bytes": 19903,
+      "bundle_bytes": 20153,
       "lean_files": 7,
-      "sha256": "5f55f0dfc81a3de9db7e44acc9072d30b1e0e8d52746e2fabe29b0d9cbbb2f2b",
+      "sha256": "d4f2cbbdeb19132db1e37ccc2c86742729ddb9dbe7e3cf42bda53f161146c0f7",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T12:38:28Z"
+      "updated_at_utc": "2026-12-29T06:42:17Z"
     },
     "recurshawn/hat-guessing-hourglass": {
       "full_name": "recurshawn/hat-guessing-hourglass",
@@ -65895,13 +65895,13 @@
     },
     "Lean-zh/binary": {
       "full_name": "Lean-zh/binary",
-      "head_sha": "016586750d8111d20e51efd3e850b5adbc045842",
+      "head_sha": "c1adb7380ea3a538cd800bc5974a1fa05d8b488e",
       "bundle": "bundles/Lean-zh__binary.tar.gz",
-      "bundle_bytes": 9777,
-      "lean_files": 8,
-      "sha256": "150dcf5881744afb24886e9c3b439091e5007b5a87c0ec181a8add59bd63b607",
+      "bundle_bytes": 11238,
+      "lean_files": 11,
+      "sha256": "9512d4196b98099b24529d6d3ac004fe73dea38def7f08f9a9850e37f357eb5e",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T18:34:27Z"
+      "updated_at_utc": "2026-12-29T06:42:17Z"
     },
     "SHoltzen/tinyppl-lean": {
       "full_name": "SHoltzen/tinyppl-lean",
@@ -68892,6 +68892,136 @@
       "sha256": "ec007766a0dd49eab336e42c4f24a8cbc412472f24f38cb84e9c04003ff90097",
       "status": "updated",
       "updated_at_utc": "2026-12-29T06:42:16Z"
+    },
+    "alok/koika-lean4": {
+      "full_name": "alok/koika-lean4",
+      "head_sha": "62bde0171cd3a2f3d922d0b87f4bb0f76f105b8e",
+      "bundle": "bundles/alok__koika-lean4.tar.gz",
+      "bundle_bytes": 24922,
+      "lean_files": 17,
+      "sha256": "a3bfd3aac771f34b4d64f1cefb64a2c2abe2f32066b0b2fc94c83a8d9f4a8dba",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:16Z"
+    },
+    "Vvauted/NyaOJ_Sandbox": {
+      "full_name": "Vvauted/NyaOJ_Sandbox",
+      "head_sha": "b463ef1e53da5ddc948c7e5f972531555389b2d8",
+      "bundle": "bundles/Vvauted__NyaOJ_Sandbox.tar.gz",
+      "bundle_bytes": 11152,
+      "lean_files": 10,
+      "sha256": "118d0d6167c9da23b7bd9b7861a8ab1f796f9591017153a58b5f8218498ad6ad",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:16Z"
+    },
+    "SamuelSchlesinger/introduction-to-modern-cryptography": {
+      "full_name": "SamuelSchlesinger/introduction-to-modern-cryptography",
+      "head_sha": "822ff209d441bf1f741650aa0689a49a91a488f1",
+      "bundle": "bundles/SamuelSchlesinger__introduction-to-modern-cryptography.tar.gz",
+      "bundle_bytes": 4955,
+      "lean_files": 8,
+      "sha256": "44018630158dd2aa29875ed41f68026a6ac0d2c08db41c9ddcbd4099f7a583b3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:16Z"
+    },
+    "astroautomata/VisualTest": {
+      "full_name": "astroautomata/VisualTest",
+      "head_sha": "d540ccc8341dd85b17ae396c113f66d6959ceea7",
+      "bundle": "bundles/astroautomata__VisualTest.tar.gz",
+      "bundle_bytes": 15757,
+      "lean_files": 8,
+      "sha256": "fe45a31ba3ac42d4c34321d6561827cbb2d93e9ae6f659b1d4ed5d999da41148",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:16Z"
+    },
+    "ooovi/AbstractPolytopes": {
+      "full_name": "ooovi/AbstractPolytopes",
+      "head_sha": "a854e2749a8709a29fdd9be81f12ed7aa8277f77",
+      "bundle": "bundles/ooovi__AbstractPolytopes.tar.gz",
+      "bundle_bytes": 11070,
+      "lean_files": 7,
+      "sha256": "7e997f7f6614f8732a9c8e5a902f8178aeefff6920fa61943ff81fb3b3fef48c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:16Z"
+    },
+    "peter5000/Theorem-Proving-In-Lean-Solutions": {
+      "full_name": "peter5000/Theorem-Proving-In-Lean-Solutions",
+      "head_sha": "e3df4abd5f39481cbf86dc001f9a745225106cdf",
+      "bundle": "bundles/peter5000__Theorem-Proving-In-Lean-Solutions.tar.gz",
+      "bundle_bytes": 11607,
+      "lean_files": 10,
+      "sha256": "9016f2889a1499e87eac7bb90621d0d0fbcbc6d23667cd26bddaefb70fd99ad8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:16Z"
+    },
+    "BenFrohman/hodge-diagnostic": {
+      "full_name": "BenFrohman/hodge-diagnostic",
+      "head_sha": "365a4a86b91c701877127d5fac4a03ad37e814f3",
+      "bundle": "bundles/BenFrohman__hodge-diagnostic.tar.gz",
+      "bundle_bytes": 13091,
+      "lean_files": 6,
+      "sha256": "a1aaf64bc8bb042494150c58e030d777af652a7e096137846b154b3c3316502d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:16Z"
+    },
+    "MichaelStollBayreuth/FunctionFields": {
+      "full_name": "MichaelStollBayreuth/FunctionFields",
+      "head_sha": "2367767cf0ddbfe57f3cc145ef3fffd196e63fdb",
+      "bundle": "bundles/MichaelStollBayreuth__FunctionFields.tar.gz",
+      "bundle_bytes": 11145,
+      "lean_files": 4,
+      "sha256": "29e43f6a2ef11033018f1de638d697e59876f821f14b43b7702fabc4930b8364",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:16Z"
+    },
+    "Raph-DG/SymmetricAlgebra": {
+      "full_name": "Raph-DG/SymmetricAlgebra",
+      "head_sha": "4cf0cac8c101a47833bb1cddbf4a10c8f177fec9",
+      "bundle": "bundles/Raph-DG__SymmetricAlgebra.tar.gz",
+      "bundle_bytes": 10798,
+      "lean_files": 5,
+      "sha256": "73984bc257bfc4c09a870abcf03fb26daa8b514d882995db19baa99c6b16269b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:17Z"
+    },
+    "tdzl2003/learn_lean": {
+      "full_name": "tdzl2003/learn_lean",
+      "head_sha": "88089c34533b46317c2c61aa89d6954b317000ad",
+      "bundle": "bundles/tdzl2003__learn_lean.tar.gz",
+      "bundle_bytes": 20702,
+      "lean_files": 26,
+      "sha256": "13db8de395cd0ca5d5d1edef0fdef964f83d398a01f2d442e270a1c6c95c99e0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:17Z"
+    },
+    "opencompl/sail-lean": {
+      "full_name": "opencompl/sail-lean",
+      "head_sha": "6e523c5ed0e130ca6b36d2e8fe1e5fbdf04db0aa",
+      "bundle": "bundles/opencompl__sail-lean.tar.gz",
+      "bundle_bytes": 8713,
+      "lean_files": 8,
+      "sha256": "19a6b40b54f2840bb5a0a597c3adc66e3fde209b9c7cae29adbfc0d6e52d03fc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:17Z"
+    },
+    "alok/Law": {
+      "full_name": "alok/Law",
+      "head_sha": "7dd469c1bc50397e79ae29b43a2bb134a7287b3e",
+      "bundle": "bundles/alok__Law.tar.gz",
+      "bundle_bytes": 25401,
+      "lean_files": 64,
+      "sha256": "a4915bbc10616c706ee35669411e4daec763b73920d28f17cc029f94bc241a23",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:17Z"
+    },
+    "V-Sekai-fire/interactor-cloth-fit-guest": {
+      "full_name": "V-Sekai-fire/interactor-cloth-fit-guest",
+      "head_sha": "56e2d6f0886cd01c68223138371108ddeeb6c85b",
+      "bundle": "bundles/V-Sekai-fire__interactor-cloth-fit-guest.tar.gz",
+      "bundle_bytes": 4038,
+      "lean_files": 6,
+      "sha256": "ac0ae46634eaf8917a7cb963ae1d96b261b6de00a0c537a215c9f9188f7265a1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:17Z"
     }
   }
 }
