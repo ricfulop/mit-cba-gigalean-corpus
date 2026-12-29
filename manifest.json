@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-29T07:04:38Z",
+  "updated_at_utc": "2026-12-29T12:37:12Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -22561,7 +22561,7 @@
       "lean_files": 7,
       "sha256": "c83a3bdce0d84edc118623b2711357ee047b638b3684f2a44e668ef1630d421c",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:42:17Z"
+      "updated_at_utc": "2026-12-29T12:37:11Z"
     },
     "hutchisonkim/quartic-subtraction-periods": {
       "full_name": "hutchisonkim/quartic-subtraction-periods",
@@ -27465,13 +27465,13 @@
     },
     "mathdiscoveries/second-numerical-index-hilbert-function-spaces": {
       "full_name": "mathdiscoveries/second-numerical-index-hilbert-function-spaces",
-      "head_sha": "b67c44defa3b631a4bf7effc4f6f10b5341586fa",
+      "head_sha": "10875a34a571613da1bb0c308f328ab1a926fbd1",
       "bundle": "bundles/mathdiscoveries__second-numerical-index-hilbert-function-spaces.tar.gz",
-      "bundle_bytes": 266367,
+      "bundle_bytes": 266243,
       "lean_files": 17,
-      "sha256": "125a771a9c17590b84a45a74b82ce2fbfe8bfb7be83a163e1268b6c96a90aca7",
+      "sha256": "61df03a87a3d6b6b32d2e8912effcd46033fccfa4e8c2766dc2c68ebfb2bb1c4",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:42:21Z"
+      "updated_at_utc": "2026-12-29T12:37:12Z"
     },
     "igor-kortchemski/self-similar-markov-chains": {
       "full_name": "igor-kortchemski/self-similar-markov-chains",
@@ -36011,7 +36011,7 @@
       "lean_files": 29,
       "sha256": "d78820b58726510e36c1be122e0e8fe90e0e84219d1bd60aba073d54ce1db4e5",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:42:20Z"
+      "updated_at_utc": "2026-12-29T12:37:11Z"
     },
     "mathdiscoveries/arxiv-2102-04957-turan-problems-for-k-geodetic-synthesis": {
       "full_name": "mathdiscoveries/arxiv-2102-04957-turan-problems-for-k-geodetic-synthesis",
@@ -43381,7 +43381,7 @@
       "lean_files": 16,
       "sha256": "1d6cec5938b1f42f83b0bca917e8a4653614ccdbd295832350f6ddb96df4b4df",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:42:20Z"
+      "updated_at_utc": "2026-12-29T12:37:11Z"
     },
     "carlok/four-exponentials-trdeg-one-lean": {
       "full_name": "carlok/four-exponentials-trdeg-one-lean",
@@ -57675,13 +57675,13 @@
     },
     "argmaxin/xrcu": {
       "full_name": "argmaxin/xrcu",
-      "head_sha": "ec18930dd21f1c2e5a133235537bdd1c9867e5fb3b0d2d091946345dda80746b",
+      "head_sha": "6b38905be44242cb10a9acf5fd572685c3c11b4d7c4a78f2cf38dac0dc9d2c85",
       "bundle": "bundles/argmaxin__xrcu.tar.gz",
-      "bundle_bytes": 22393,
+      "bundle_bytes": 22412,
       "lean_files": 1,
-      "sha256": "4dfbbc80e2a14796fd242e3696c40d16967f1415bfb5cad70ad835dd30c93950",
+      "sha256": "b4c8ee2ce7572f392dc4f8b1140faf4c5cdcbf5ff3310989c2df4163a1258dc4",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:42:20Z"
+      "updated_at_utc": "2026-12-29T12:37:11Z"
     },
     "Drodt/Rust-LAGC": {
       "full_name": "Drodt/Rust-LAGC",
@@ -60491,7 +60491,7 @@
       "lean_files": 3,
       "sha256": "5c1dbf32b4b3e70f6b6acb8abdbd302c23a015d1d1f9105924fab10c839457e2",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:42:17Z"
+      "updated_at_utc": "2026-12-29T12:37:11Z"
     },
     "artdol/FormalEthicsGame": {
       "full_name": "artdol/FormalEthicsGame",
@@ -63925,13 +63925,13 @@
     },
     "spacelibres/STKCraft-MathLib4": {
       "full_name": "spacelibres/STKCraft-MathLib4",
-      "head_sha": "e674705449358f94271885decc5628260205d15f",
+      "head_sha": "b67fa7d71c3d9affbc12aee6155659f6317b1977",
       "bundle": "bundles/spacelibres__STKCraft-MathLib4.tar.gz",
-      "bundle_bytes": 28181,
+      "bundle_bytes": 30779,
       "lean_files": 7,
-      "sha256": "e47a6cd36d79f3bd9de5f0b3dee30c971f59b7a78e1c5b9f2ae267ecc7a4b9d5",
+      "sha256": "da73ff76dbccea14ff47c10979e6aa266fed6c06351c116d9dacbca4e0fb718c",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:42:18Z"
+      "updated_at_utc": "2026-12-29T12:37:11Z"
     },
     "haskell-spec/veriflex": {
       "full_name": "haskell-spec/veriflex",
@@ -64405,13 +64405,13 @@
     },
     "suns1232023/HTSIE-Research-Program": {
       "full_name": "suns1232023/HTSIE-Research-Program",
-      "head_sha": "1f2a4311ba02c9739e91791c02648060831fd4aa",
+      "head_sha": "b45c7654c68264ed926f6ddac16885137584c12b",
       "bundle": "bundles/suns1232023__HTSIE-Research-Program.tar.gz",
-      "bundle_bytes": 63267,
+      "bundle_bytes": 94862,
       "lean_files": 40,
-      "sha256": "9ab52b7fb5cf1ecdc2245dff7849d9dfac4e02e6ad6526e840a172762b49bc4d",
+      "sha256": "bfebd8625a777c54d827a3f9525d16124a948765dca4f9b9e05c6131f1f1eeff",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:42:22Z"
+      "updated_at_utc": "2026-12-29T12:37:12Z"
     },
     "palladin/SmtLibDsl": {
       "full_name": "palladin/SmtLibDsl",
@@ -69201,7 +69201,7 @@
       "lean_files": 22,
       "sha256": "3da72a95941b1394962d28d12358e63972c3ab65e51711b585b31c831a3999df",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:42:19Z"
+      "updated_at_utc": "2026-12-29T12:37:11Z"
     },
     "LeastAuthority/WHIR": {
       "full_name": "LeastAuthority/WHIR",
@@ -69251,7 +69251,7 @@
       "lean_files": 2,
       "sha256": "92c3daa95accdcd6c3a9ce908e448737e0da0ec343ece8e184f4e7bd34eb0517",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:42:19Z"
+      "updated_at_utc": "2026-12-29T12:37:11Z"
     },
     "abigalekim/784-project": {
       "full_name": "abigalekim/784-project",
@@ -69301,7 +69301,7 @@
       "lean_files": 2,
       "sha256": "665fd279a711aa290a359a8d579b51dda803604a648ed47cb1cd19de66210bd0",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:42:20Z"
+      "updated_at_utc": "2026-12-29T12:37:11Z"
     },
     "Project-Navi/fd-formalization": {
       "full_name": "Project-Navi/fd-formalization",
@@ -69321,7 +69321,7 @@
       "lean_files": 4,
       "sha256": "4e35e657279150e1b37f60626cdf1e078b5a9fb0b73379b5b37d88aa90942f00",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:42:21Z"
+      "updated_at_utc": "2026-12-29T12:37:12Z"
     },
     "logical-intelligence/erdos-unit-distance": {
       "full_name": "logical-intelligence/erdos-unit-distance",
@@ -69341,7 +69341,7 @@
       "lean_files": 4,
       "sha256": "e852e339064ed3a30b9070dd5557baef1dd24e13a906966a0b2c875a0c2f11d2",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:42:21Z"
+      "updated_at_utc": "2026-12-29T12:37:12Z"
     },
     "MilesCranmer/julia2lean": {
       "full_name": "MilesCranmer/julia2lean",
@@ -69371,7 +69371,7 @@
       "lean_files": 34,
       "sha256": "f8f9d8df9b46367ec4499190910fdefb995b1ddfa7b60ed0c623a8e8f24d2857",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:42:21Z"
+      "updated_at_utc": "2026-12-29T12:37:12Z"
     },
     "zilberstein/pcol": {
       "full_name": "zilberstein/pcol",
@@ -69521,7 +69521,7 @@
       "lean_files": 4,
       "sha256": "e09de3af1cd30f775572261c8edc1e0e38a8e5d6ee602198777567a284041377",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:42:23Z"
+      "updated_at_utc": "2026-12-29T12:37:12Z"
     },
     "narumiruna/optimlib": {
       "full_name": "narumiruna/optimlib",

@@ -2,10 +2,10 @@
 
 Full Lean 4 source archive (`.lean` files + `lean-toolchain` / `lakefile.*` / `formalization.yaml`) for the repositories indexed by **[MIT CBA GigaLean](https://github.com/ricfulop/mit-cba-gigalean)**.
 
-- **Updated UTC:** `2026-12-29T07:04:38Z`
+- **Updated UTC:** `2026-12-29T12:37:12Z`
 - **Mirrored Lean 4 Archives:** `7091` active bundles across `7099` Lean 4 repositories
 - **Indexed `.lean` Files:** `10,698,076`
-- **Total Compressed LFS Bundle Size:** `43058.55 MiB` (`42.05 GiB`)
+- **Total Compressed LFS Bundle Size:** `43058.58 MiB` (`42.05 GiB`)
 - **CBA Forgejo Pull-Mirror:** `https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus`
 
 ## Quick Usage
@@ -3546,7 +3546,7 @@ git clone https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus.git
 | `rwst/Confinement-Certificates` | 40 | 0.24 MiB | `e773310a` | `bundles/rwst__Confinement-Certificates.tar.gz` |
 | `skyho0526/cyclic-colors-hanoi` | 40 | 0.06 MiB | `400094df` | `bundles/skyho0526__cyclic-colors-hanoi.tar.gz` |
 | `sortforge/ttsort` | 40 | 0.16 MiB | `7ff4abc3` | `bundles/sortforge__ttsort.tar.gz` |
-| `suns1232023/HTSIE-Research-Program` | 40 | 0.06 MiB | `1f2a4311` | `bundles/suns1232023__HTSIE-Research-Program.tar.gz` |
+| `suns1232023/HTSIE-Research-Program` | 40 | 0.09 MiB | `b45c7654` | `bundles/suns1232023__HTSIE-Research-Program.tar.gz` |
 | `sven-manthe/A-formalization-of-Borel-determinacy-in-Lean` | 40 | 0.10 MiB | `42bc874b` | `bundles/sven-manthe__A-formalization-of-Borel-determinacy-in-Lean.tar.gz` |
 | `yxchen-leo/constant-margin-matrix-inequality` | 40 | 0.05 MiB | `236b3531` | `bundles/yxchen-leo__constant-margin-matrix-inequality.tar.gz` |
 | `zkcrypto/cryptolib` | 40 | 0.04 MiB | `64de71c9` | `bundles/zkcrypto__cryptolib.tar.gz` |
@@ -4693,7 +4693,7 @@ git clone https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus.git
 | `math-optimization-problems/c3b-kakeya-sum-difference` | 17 | 0.10 MiB | `06b18e54` | `bundles/math-optimization-problems__c3b-kakeya-sum-difference.tar.gz` |
 | `math-optimization-problems/c9a-shannon-capacity-c7` | 17 | 0.13 MiB | `9094aa74` | `bundles/math-optimization-problems__c9a-shannon-capacity-c7.tar.gz` |
 | `mathdiscoveries/balanced-sequences-critical-exponent` | 17 | 0.10 MiB | `a74337cb` | `bundles/mathdiscoveries__balanced-sequences-critical-exponent.tar.gz` |
-| `mathdiscoveries/second-numerical-index-hilbert-function-spaces` | 17 | 0.25 MiB | `b67c44de` | `bundles/mathdiscoveries__second-numerical-index-hilbert-function-spaces.tar.gz` |
+| `mathdiscoveries/second-numerical-index-hilbert-function-spaces` | 17 | 0.25 MiB | `10875a34` | `bundles/mathdiscoveries__second-numerical-index-hilbert-function-spaces.tar.gz` |
 | `mgignoux/lean4-gl-coalgebras` | 17 | 0.07 MiB | `1faed382` | `bundles/mgignoux__lean4-gl-coalgebras.tar.gz` |
 | `mrdouglasny/hille-yosida` | 17 | 0.10 MiB | `680e9499` | `bundles/mrdouglasny__hille-yosida.tar.gz` |
 | `mseri/BET` | 17 | 0.05 MiB | `a2de170e` | `bundles/mseri__BET.tar.gz` |
@@ -5999,7 +5999,7 @@ git clone https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus.git
 | `robertbsmith/integral-box-uniqueness` | 7 | 0.02 MiB | `cd46b1f1` | `bundles/robertbsmith__integral-box-uniqueness.tar.gz` |
 | `rolottr/erdos-663-growing-k` | 7 | 0.02 MiB | `38f40f3a` | `bundles/rolottr__erdos-663-growing-k.tar.gz` |
 | `slappas94/Mirek-Thiele-local-tb` | 7 | 0.29 MiB | `939d7c25` | `bundles/slappas94__Mirek-Thiele-local-tb.tar.gz` |
-| `spacelibres/STKCraft-MathLib4` | 7 | 0.03 MiB | `e6747054` | `bundles/spacelibres__STKCraft-MathLib4.tar.gz` |
+| `spacelibres/STKCraft-MathLib4` | 7 | 0.03 MiB | `b67fa7d7` | `bundles/spacelibres__STKCraft-MathLib4.tar.gz` |
 | `spicylemonade/frontier_1` | 7 | 0.01 MiB | `3a1baeb8` | `bundles/spicylemonade__frontier_1.tar.gz` |
 | `ssomayyajula/linear` | 7 | 0.00 MiB | `dcf28df0` | `bundles/ssomayyajula__linear.tar.gz` |
 | `stalex444/werner-window` | 7 | 0.04 MiB | `81c70fe4` | `bundles/stalex444__werner-window.tar.gz` |
@@ -7072,7 +7072,7 @@ git clone https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus.git
 | `alok/ConvolutedProofs` | 1 | 0.01 MiB | `44733fbc` | `bundles/alok__ConvolutedProofs.tar.gz` |
 | `alok/NTSCDemodulator` | 1 | 0.00 MiB | `74b75e1e` | `bundles/alok__NTSCDemodulator.tar.gz` |
 | `andrejbauer/formalized-mathematics-in-lean` | 1 | 0.00 MiB | `eeb5dbcd` | `bundles/andrejbauer__formalized-mathematics-in-lean.tar.gz` |
-| `argmaxin/xrcu` | 1 | 0.02 MiB | `ec18930d` | `bundles/argmaxin__xrcu.tar.gz` |
+| `argmaxin/xrcu` | 1 | 0.02 MiB | `6b38905b` | `bundles/argmaxin__xrcu.tar.gz` |
 | `bio-ontology-research-group/FunEq` | 1 | 0.01 MiB | `a38d6dbe` | `bundles/bio-ontology-research-group__FunEq.tar.gz` |
 | `bollu/monodrone` | 1 | 0.00 MiB | `ab590ee4` | `bundles/bollu__monodrone.tar.gz` |
 | `byorgey/lean-core-dump` | 1 | 0.00 MiB | `3d3ae19f` | `bundles/byorgey__lean-core-dump.tar.gz` |
