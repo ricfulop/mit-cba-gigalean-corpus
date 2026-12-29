@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-29T18:36:31Z",
+  "updated_at_utc": "2026-12-29T18:36:40Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -50145,13 +50145,13 @@
     },
     "nnfrog/sumbasics": {
       "full_name": "nnfrog/sumbasics",
-      "head_sha": "c53dbd3110c14361e845a7c2a80c11a41323ef18",
+      "head_sha": "dda371600b00af723bef531cd924fe5c740882d0",
       "bundle": "bundles/nnfrog__sumbasics.tar.gz",
-      "bundle_bytes": 1635,
+      "bundle_bytes": 2281,
       "lean_files": 2,
-      "sha256": "c8ee61277616f37bc5934b11ffe9a22b3ff46d376d70c68cd6c405273e14bc10",
+      "sha256": "bb396d0ea3aaa2afb3a2f743ec4ec6629b629f77d39315cfb8928bd693c885b0",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T18:34:28Z"
+      "updated_at_utc": "2026-12-29T18:36:14Z"
     },
     "ibrahimmian36/palomar-decanus": {
       "full_name": "ibrahimmian36/palomar-decanus",
@@ -63785,13 +63785,13 @@
     },
     "limaries30/RLControlLib": {
       "full_name": "limaries30/RLControlLib",
-      "head_sha": "6a3963f6989f44a20f14ad76072b9b36905412c6",
+      "head_sha": "d69fcab75d44d55787ae8f3bcc76be88f251eb7c",
       "bundle": "bundles/limaries30__RLControlLib.tar.gz",
-      "bundle_bytes": 6628,
+      "bundle_bytes": 7030,
       "lean_files": 3,
-      "sha256": "f02fb797d240cc7a13912d131026f99d8f7ffbc2027ba1c49e77422a4eeb709c",
+      "sha256": "7e4d5642ac935b65acbcb0ea2401f73f5eb13b47a75a114798df28eedc4eebbf",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T12:38:26Z"
+      "updated_at_utc": "2026-12-29T18:36:15Z"
     },
     "adolfont/learning-lean": {
       "full_name": "adolfont/learning-lean",
@@ -71742,6 +71742,136 @@
       "sha256": "11cf149a86264731da9348f6318f27eeb36f7f2bc020598416655507d673d64c",
       "status": "updated",
       "updated_at_utc": "2026-12-29T18:36:12Z"
+    },
+    "somesh-jha/universal-tree-hard-instances": {
+      "full_name": "somesh-jha/universal-tree-hard-instances",
+      "head_sha": "51a4d56c424e474ec57f5ecc7f4646de67a1ce05",
+      "bundle": "bundles/somesh-jha__universal-tree-hard-instances.tar.gz",
+      "bundle_bytes": 50943,
+      "lean_files": 10,
+      "sha256": "a199c088f226dc9ea5c248ef4292f6733857193dc637f2d39df41be09dcf8810",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:12Z"
+    },
+    "tjmurff/palette-orders": {
+      "full_name": "tjmurff/palette-orders",
+      "head_sha": "54a134b55779d2e36c0e0e8d82de2e3c7cbac715",
+      "bundle": "bundles/tjmurff__palette-orders.tar.gz",
+      "bundle_bytes": 97024,
+      "lean_files": 18,
+      "sha256": "c8c99fcaae915a25587dc21431808e617299e2a80c6d43068855ff703b18b527",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:12Z"
+    },
+    "tobias-rothmann/AeneasCompPoly": {
+      "full_name": "tobias-rothmann/AeneasCompPoly",
+      "head_sha": "d7e26bb42feb80a1d96f904d3c14f85786751513",
+      "bundle": "bundles/tobias-rothmann__AeneasCompPoly.tar.gz",
+      "bundle_bytes": 97228,
+      "lean_files": 7,
+      "sha256": "bbc3d2930ca2ca35606efbd09158bdc1ddbd2ddacecbfe37eab4d21d6e646a72",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:12Z"
+    },
+    "trishullab/Fermat": {
+      "full_name": "trishullab/Fermat",
+      "head_sha": "43c4c8d48cb6bf52b6ccb25419b5e2548cba237a",
+      "bundle": "bundles/trishullab__Fermat.tar.gz",
+      "bundle_bytes": 7095,
+      "lean_files": 5,
+      "sha256": "32d660ef3170eb0bc53f0611224949b921b42c79b146e516c5da99a1a45b7535",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:13Z"
+    },
+    "uw-math-ai/OpenMath": {
+      "full_name": "uw-math-ai/OpenMath",
+      "head_sha": "912ac7e2d6cd1b8577355ae569aadfaa3c806c0c",
+      "bundle": "bundles/uw-math-ai__OpenMath.tar.gz",
+      "bundle_bytes": 1083574,
+      "lean_files": 153,
+      "sha256": "1bb7def441bae073b2b1d21fa6d7c65c9c40a8bf5663b318ffc2fd3fdc17fa3d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:13Z"
+    },
+    "tao3k/agent-semantic-protocols": {
+      "full_name": "tao3k/agent-semantic-protocols",
+      "head_sha": "c9ae47f650d70fb0b5f43de01e9025e45279cd71",
+      "bundle": "bundles/tao3k__agent-semantic-protocols.tar.gz",
+      "bundle_bytes": 735631,
+      "lean_files": 849,
+      "sha256": "272b54527c0bbaecccf326d3c2a347a95e07942c1a13559a581f3b63e9a92a76",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:13Z"
+    },
+    "swedishembedded/sven": {
+      "full_name": "swedishembedded/sven",
+      "head_sha": "5f292262bf880d4d5eebc54259e0b626904d8c0e",
+      "bundle": "bundles/swedishembedded__sven.tar.gz",
+      "bundle_bytes": 12299,
+      "lean_files": 4,
+      "sha256": "a3d5ee1a7a0d6be972699fd1dc3e7c231c83a008181d63dc8c95a5b861251e33",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:14Z"
+    },
+    "xiyuzhai-husky-lang/visored": {
+      "full_name": "xiyuzhai-husky-lang/visored",
+      "head_sha": "bb34321f1eacf13ea071e6f1b6b42868f44c2d09",
+      "bundle": "bundles/xiyuzhai-husky-lang__visored.tar.gz",
+      "bundle_bytes": 135670,
+      "lean_files": 30,
+      "sha256": "9a79cdedb79be68ad9cf659a79ec2f55144d8a52889dd14f71f19057b01a6a33",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:14Z"
+    },
+    "wurtylex/LeanECC": {
+      "full_name": "wurtylex/LeanECC",
+      "head_sha": "18ce580f5fa6a2175be9848bac290528f10cef16",
+      "bundle": "bundles/wurtylex__LeanECC.tar.gz",
+      "bundle_bytes": 15582,
+      "lean_files": 4,
+      "sha256": "8cbea7d339b0053d0b356ba124bd2ced4393996b12d459e65d3783f7df4708f8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:14Z"
+    },
+    "zaidmstrr/EDCA": {
+      "full_name": "zaidmstrr/EDCA",
+      "head_sha": "1fdc9ad96bfc0de2f6b8696fc3bc600da37da417",
+      "bundle": "bundles/zaidmstrr__EDCA.tar.gz",
+      "bundle_bytes": 10364,
+      "lean_files": 5,
+      "sha256": "891adc385608cf9e899fcdf6dd02dfdbd2e2299d159fe6394ca168616b581609",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:14Z"
+    },
+    "umpolungfish/mOMonadOS": {
+      "full_name": "umpolungfish/mOMonadOS",
+      "head_sha": "b66e80661c29d2983c4b665f0f72d0082de4f727",
+      "bundle": "bundles/umpolungfish__mOMonadOS.tar.gz",
+      "bundle_bytes": 3665368,
+      "lean_files": 2489,
+      "sha256": "3dc659703ef7ee20f8a525ed9f1d5bd19cc784a95581018a0855d960a8f9e7e3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:14Z"
+    },
+    "zksecurity/leanPython": {
+      "full_name": "zksecurity/leanPython",
+      "head_sha": "5f69e6481ac7d34174ee1f0b918e445f25105df7",
+      "bundle": "bundles/zksecurity__leanPython.tar.gz",
+      "bundle_bytes": 180954,
+      "lean_files": 60,
+      "sha256": "5b403f6865bf92f07e390a89f22b68b8a8a3a34333cebb2e542072ffc3e62aee",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:15Z"
+    },
+    "hieuminhvo250221-del/bernstein-cert": {
+      "full_name": "hieuminhvo250221-del/bernstein-cert",
+      "head_sha": "b1fb86c8bd003569d844445544051d44b6db66f4",
+      "bundle": "bundles/hieuminhvo250221-del__bernstein-cert.tar.gz",
+      "bundle_bytes": 8559,
+      "lean_files": 10,
+      "sha256": "1ad683a98f9d6273410d5f7e3ad781421d0892597aed1035b42c2a53dcc7f1b9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:15Z"
     }
   }
 }
