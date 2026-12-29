@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-29T06:45:40Z",
+  "updated_at_utc": "2026-12-29T06:46:10Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -4197,13 +4197,13 @@
     },
     "jimjamzola/RH-Alpoge-Reconstruction": {
       "full_name": "jimjamzola/RH-Alpoge-Reconstruction",
-      "head_sha": "ece067b7b686bf41c37d85db90d1317f2b287ecb",
+      "head_sha": "9375e884db999a1a31bc5d62e5597124d13d9179",
       "bundle": "bundles/jimjamzola__RH-Alpoge-Reconstruction.tar.gz",
-      "bundle_bytes": 61810,
-      "lean_files": 30,
-      "sha256": "d7b4eeb3fbd8153e77ec0f9f7083cf57dd5cb805b2a182613d6750233d913971",
+      "bundle_bytes": 63003,
+      "lean_files": 31,
+      "sha256": "af3347a4bb48b577281c512fdaeac60bd0507cc2648ae448ac8157ce086e804f",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:36:56Z"
+      "updated_at_utc": "2026-12-29T06:45:44Z"
     },
     "aquariuslab/aquarius": {
       "full_name": "aquariuslab/aquarius",
@@ -13855,13 +13855,13 @@
     },
     "wispiANt/lean-proofs": {
       "full_name": "wispiANt/lean-proofs",
-      "head_sha": "a20b216f3a21956ebabafc118227dd5b3ace5b8e",
+      "head_sha": "b69371785baa3823f46c8fb8cc584c3c501b9a66",
       "bundle": "bundles/wispiANt__lean-proofs.tar.gz",
-      "bundle_bytes": 78940215,
-      "lean_files": 12554,
-      "sha256": "7cd0f7baf81e709d2f0d00f317c82efc91ebdf0e76ae86afb2ede6ff04ca6a13",
+      "bundle_bytes": 122965524,
+      "lean_files": 19985,
+      "sha256": "4572c19a18b1e2a1c9f5315c5dee3206ae44ee905f949a22b9fbf120851a1bb9",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T06:51:21Z"
+      "updated_at_utc": "2026-12-29T06:46:05Z"
     },
     "xliu2022/singleton-transfer-lean": {
       "full_name": "xliu2022/singleton-transfer-lean",
@@ -21705,13 +21705,13 @@
     },
     "tom7/noperts": {
       "full_name": "tom7/noperts",
-      "head_sha": "df575cc1ba80616d9adc09bfce7f7c2aaedfc0c6",
+      "head_sha": "cc51706f071171686e1ce8ec340626c385b8327e",
       "bundle": "bundles/tom7__noperts.tar.gz",
-      "bundle_bytes": 14189066,
-      "lean_files": 2213,
-      "sha256": "d9bd0989b5a9481c01d344374f59e3bb0840b3d4551bb63db1daf3e538a63fdb",
+      "bundle_bytes": 14782572,
+      "lean_files": 2271,
+      "sha256": "572d431abe1f52647cc7fde5093fa94691e25b35046e6ea58153e9ffda622736",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T12:40:43Z"
+      "updated_at_utc": "2026-12-29T06:45:45Z"
     },
     "foundation-0/math0": {
       "full_name": "foundation-0/math0",
@@ -29275,13 +29275,13 @@
     },
     "kzhang66/witsenhausen-palomar": {
       "full_name": "kzhang66/witsenhausen-palomar",
-      "head_sha": "56254a96749f20567f0c9d244b46ca92f5553dde",
+      "head_sha": "e4ddee18f20b55c39490dfbc20b4ddb804a9140e",
       "bundle": "bundles/kzhang66__witsenhausen-palomar.tar.gz",
-      "bundle_bytes": 79055110,
-      "lean_files": 6232,
-      "sha256": "9742dc82d6af707a4221cb2939abeaba19685536602a46454ef723bbad04048e",
+      "bundle_bytes": 97814834,
+      "lean_files": 7488,
+      "sha256": "cf9adf24d4e9200e0218a7821308c8e261414a55e83629571b2178f4cc11aac7",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:37:30Z"
+      "updated_at_utc": "2026-12-29T06:45:56Z"
     },
     "david44hello/paper_nonequilibrium-mermin-wagner-dissipation-floor": {
       "full_name": "david44hello/paper_nonequilibrium-mermin-wagner-dissipation-floor",
@@ -53665,13 +53665,13 @@
     },
     "haraldschilly/austrian-law-lean": {
       "full_name": "haraldschilly/austrian-law-lean",
-      "head_sha": "95ed62f4198a0c9946007b3e67daa93ed46d5619",
+      "head_sha": "f78651bf348bdf9a13c3d4968375f6b55511f24e",
       "bundle": "bundles/haraldschilly__austrian-law-lean.tar.gz",
-      "bundle_bytes": 39763071,
-      "lean_files": 6665,
-      "sha256": "cf970c0c631ef6117d0f475e82aa5d3f2771c18ce91e0dde5ee333fa6662524d",
+      "bundle_bytes": 41507871,
+      "lean_files": 6996,
+      "sha256": "178f6c58fec3a2f7a3541a6ac19201b9191b001d9e3b9acd1cd557b27e7e0127",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T12:40:52Z"
+      "updated_at_utc": "2026-12-29T06:46:10Z"
     },
     "ethanwsussman/Yang--Mills-LLM-experiment": {
       "full_name": "ethanwsussman/Yang--Mills-LLM-experiment",
@@ -56475,13 +56475,13 @@
     },
     "FormalCommons/symplectic-geometry": {
       "full_name": "FormalCommons/symplectic-geometry",
-      "head_sha": "7db595df7c2f06d05c4f5255d0f009d31888d9e4",
+      "head_sha": "a214891f962ca00071f9f44973771d0c3c165d88",
       "bundle": "bundles/FormalCommons__symplectic-geometry.tar.gz",
-      "bundle_bytes": 15607927,
-      "lean_files": 4593,
-      "sha256": "bdeea1ec3b31909c20eea24b55245bff0719f9648e2282a9e7e0d337f6e5d116",
+      "bundle_bytes": 15797910,
+      "lean_files": 4674,
+      "sha256": "7b9fd2b0656a64abfc074d9b8b4956ccf42cd051fed2f4fece84d826e06aec2a",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T18:36:51Z"
+      "updated_at_utc": "2026-12-29T06:45:47Z"
     },
     "argotorg/solcore-rs": {
       "full_name": "argotorg/solcore-rs",
@@ -56515,13 +56515,13 @@
     },
     "vwulf/ettuge": {
       "full_name": "vwulf/ettuge",
-      "head_sha": "db271cb1737c2ae448dd3aabefa4f4fed9201bc3",
+      "head_sha": "164b54e04ccde90c5210135ea61ce7d39965f8ca",
       "bundle": "bundles/vwulf__ettuge.tar.gz",
-      "bundle_bytes": 1275581,
-      "lean_files": 485,
-      "sha256": "ccd313e50d369690e790770828802687075cf5a256dd6391e7bf58ae8bf69b24",
+      "bundle_bytes": 1393151,
+      "lean_files": 490,
+      "sha256": "89b7ae106086d48ea317597d5530871f3787e81dea187901a2d92d533e55ccf7",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:37:46Z"
+      "updated_at_utc": "2026-12-29T06:45:50Z"
     },
     "xaviercallens/SocrateAI-Scientific-Agora-LeanMaster": {
       "full_name": "xaviercallens/SocrateAI-Scientific-Agora-LeanMaster",
@@ -56555,13 +56555,13 @@
     },
     "BIOSxDELIRIUM/records-and-proofs": {
       "full_name": "BIOSxDELIRIUM/records-and-proofs",
-      "head_sha": "d572c56eb38b601abc2a7b3cebc0f34712a39d78",
+      "head_sha": "2a1ab88ed9be9398e008a029f28e55287bfed89d",
       "bundle": "bundles/BIOSxDELIRIUM__records-and-proofs.tar.gz",
-      "bundle_bytes": 582207,
-      "lean_files": 247,
-      "sha256": "7fc44b9c7bfb6a24e8526c70e5469ea37eec96f3da9cd1fbe3c8f8ce3901b5f1",
+      "bundle_bytes": 580037,
+      "lean_files": 246,
+      "sha256": "4d49eb188da4c640ed641c977866c70900cc99b67e1a137cf262fc38b4a0186f",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T18:36:55Z"
+      "updated_at_utc": "2026-12-29T06:45:53Z"
     },
     "EmergenceByDesign/The-Lambda-Principle-of-Irreducibility": {
       "full_name": "EmergenceByDesign/The-Lambda-Principle-of-Irreducibility",
@@ -56575,13 +56575,13 @@
     },
     "xaviercallens/SocrateAI-Scientific-Agora-RamanujanNeuroSymbolic": {
       "full_name": "xaviercallens/SocrateAI-Scientific-Agora-RamanujanNeuroSymbolic",
-      "head_sha": "583c0ac7fea1d278396aef117cd7a943e45f389a",
+      "head_sha": "91bdffbde1b9927dfa146477c4ac319816f5a574",
       "bundle": "bundles/xaviercallens__SocrateAI-Scientific-Agora-RamanujanNeuroSymbolic.tar.gz",
-      "bundle_bytes": 782487,
+      "bundle_bytes": 782488,
       "lean_files": 289,
-      "sha256": "b356816e0c2eff38de65247523524e54ecce84088337458a7d15298797716f3c",
+      "sha256": "68c3916cc86a695b0b7caa61d3392a09a495f03a16c5694bf3e54c8171362640",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T18:36:59Z"
+      "updated_at_utc": "2026-12-29T06:45:53Z"
     },
     "ai-native-research/OpenSciLang": {
       "full_name": "ai-native-research/OpenSciLang",
@@ -57125,13 +57125,13 @@
     },
     "Dugongue/MathProofs": {
       "full_name": "Dugongue/MathProofs",
-      "head_sha": "0f23414289e3187305018fac0a4ee5cb5d7bf7e3",
+      "head_sha": "4257da476d0cc712b6f70af62a153b4fb959fc4e",
       "bundle": "bundles/Dugongue__MathProofs.tar.gz",
-      "bundle_bytes": 23614942,
+      "bundle_bytes": 23618216,
       "lean_files": 3993,
-      "sha256": "5f255ca1dd063884d92239d132ece13532a33a1542849b7c8d9058f552284075",
+      "sha256": "5cbfc4454c86dc9e77f6bfcc63f1c8939804274d3e87c9aa4163341241d1c9b0",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T12:40:56Z"
+      "updated_at_utc": "2026-12-29T06:46:03Z"
     },
     "abderrahim-lectures/wilf-conjecture": {
       "full_name": "abderrahim-lectures/wilf-conjecture",
@@ -59635,13 +59635,13 @@
     },
     "9vhwud-max/ternary-double-covers": {
       "full_name": "9vhwud-max/ternary-double-covers",
-      "head_sha": "14e9332c0b26b19a42aa13c083c898a84c5d33cc",
+      "head_sha": "800e4cbda93dee2ba011c0e3b19feb839ae3f511",
       "bundle": "bundles/9vhwud-max__ternary-double-covers.tar.gz",
-      "bundle_bytes": 3267899,
-      "lean_files": 3382,
-      "sha256": "f64d2507cf08b697a21a8dbf9b8ec02cbc97540a07e01ec1e922073c34a621c1",
+      "bundle_bytes": 3572417,
+      "lean_files": 3938,
+      "sha256": "9c031a2c0a7e21d9a5f531d50107112025f031acbed9be11666db20f3b4a1324",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T18:36:45Z"
+      "updated_at_utc": "2026-12-29T06:45:46Z"
     },
     "jjam-de-boer/mathematical-inference": {
       "full_name": "jjam-de-boer/mathematical-inference",
@@ -62765,13 +62765,13 @@
     },
     "skoranne/VLSI_LAYOUT": {
       "full_name": "skoranne/VLSI_LAYOUT",
-      "head_sha": "a787d04be6ae0c7bec40ad805a4d8ba775f81b15",
+      "head_sha": "99b817edb98b8028f73b847296d71ae19918e20c",
       "bundle": "bundles/skoranne__VLSI_LAYOUT.tar.gz",
-      "bundle_bytes": 1344226,
+      "bundle_bytes": 1344227,
       "lean_files": 29,
-      "sha256": "073f74b67b2da5fc3fedca90f756903bee3cd96e1ecbc0c22747e86ba510f300",
+      "sha256": "aa2f8f40b45fe2ac5920393c8b510e3df0473b5732693f9f86b8e33fa234c5a9",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T06:51:31Z"
+      "updated_at_utc": "2026-12-29T06:45:55Z"
     },
     "AdaMartin18010/FormalScience": {
       "full_name": "AdaMartin18010/FormalScience",
@@ -65605,13 +65605,13 @@
     },
     "TOTOGT/geometry": {
       "full_name": "TOTOGT/geometry",
-      "head_sha": "7f75f728449b059acd74152dfa058fafdfeb8f78",
+      "head_sha": "4817dcb30e42bf39e425ea2ab1282a669d4a7513",
       "bundle": "bundles/TOTOGT__geometry.tar.gz",
-      "bundle_bytes": 457604,
+      "bundle_bytes": 457584,
       "lean_files": 245,
-      "sha256": "f42e6476f8e0d600a81ea1ca9f728946c83a1fa006cd4e60c4d3d65ce90b88fe",
+      "sha256": "d23f504ca8d6cb5519ffef95d5efda642759e685fd331d9d957e1c860f50d375",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T12:40:47Z"
+      "updated_at_utc": "2026-12-29T06:46:08Z"
     },
     "mfflanag1/bitsandpieces": {
       "full_name": "mfflanag1/bitsandpieces",
@@ -70752,6 +70752,26 @@
       "sha256": "de617d40a88498ad880ce978f5dfae0d165c8b9d153a89c6d42673b190e08bf0",
       "status": "updated",
       "updated_at_utc": "2026-12-29T06:45:34Z"
+    },
+    "mathlib-initiative/Etingof-RepresentationTheory-draft1": {
+      "full_name": "mathlib-initiative/Etingof-RepresentationTheory-draft1",
+      "head_sha": "9377f63e644f4853907e01692ddb50b19f020163",
+      "bundle": "bundles/mathlib-initiative__Etingof-RepresentationTheory-draft1.tar.gz",
+      "bundle_bytes": 10697610,
+      "lean_files": 3815,
+      "sha256": "5101e566859282c101056b72b9deef95e47bea2470a7ea6ededfb51b2bfc8278",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:45:42Z"
+    },
+    "frenzymath/PoincareConjecture": {
+      "full_name": "frenzymath/PoincareConjecture",
+      "head_sha": "62db01af9388dc1d9b56b66d6674f4c09b2318a2",
+      "bundle": "bundles/frenzymath__PoincareConjecture.tar.gz",
+      "bundle_bytes": 32136066,
+      "lean_files": 23560,
+      "sha256": "30c4b585c4c6c0b1f381fc5f5a71f6aaaec0a62c8ba510aa7e1c9d20393f857a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:45:43Z"
     }
   }
 }
