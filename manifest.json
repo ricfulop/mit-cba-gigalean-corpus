@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-29T06:42:34Z",
+  "updated_at_utc": "2026-12-29T06:42:40Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -68602,6 +68602,156 @@
       "sha256": "a55cdcccde4dbd53d1084f40df71fda81f870c40fccef82b4d7633fcf084cb3c",
       "status": "updated",
       "updated_at_utc": "2026-12-29T06:42:13Z"
+    },
+    "kim-em/lean-monadic-list": {
+      "full_name": "kim-em/lean-monadic-list",
+      "head_sha": "8dd9f417467b1f22b4d3d6c608ded5510ed465b9",
+      "bundle": "bundles/kim-em__lean-monadic-list.tar.gz",
+      "bundle_bytes": 5036,
+      "lean_files": 8,
+      "sha256": "bf43a2f6df459f3a0747fb8e35abaf1445ccf973c7bc6462e4f74ac84729982d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:13Z"
+    },
+    "kiranandcode/BetterFind.lean": {
+      "full_name": "kiranandcode/BetterFind.lean",
+      "head_sha": "da59d14246a804944bcb353bb7c36ae86b8aef4f",
+      "bundle": "bundles/kiranandcode__BetterFind.lean.tar.gz",
+      "bundle_bytes": 5620,
+      "lean_files": 10,
+      "sha256": "9036d8b55d5de2bcdbb4b4cd7e630e34459545339d7283b7d7c06e4578f1b8a8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:13Z"
+    },
+    "kmicinski/cis325-lean": {
+      "full_name": "kmicinski/cis325-lean",
+      "head_sha": "f647952a77bcfd0b66a5fa896fc8a7d8ca91db59",
+      "bundle": "bundles/kmicinski__cis325-lean.tar.gz",
+      "bundle_bytes": 6039,
+      "lean_files": 3,
+      "sha256": "29cc9ad42512d280f8e554ddf21907f39d541510d44578fa95eb9934d2573ec5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:13Z"
+    },
+    "markusdemedeiros/bias": {
+      "full_name": "markusdemedeiros/bias",
+      "head_sha": "108e4702ff079e3af8aad13509407fd59d663bf9",
+      "bundle": "bundles/markusdemedeiros__bias.tar.gz",
+      "bundle_bytes": 1591,
+      "lean_files": 2,
+      "sha256": "5f67212d8342f07e5d90c0be004b97cad12a1f4a4711bc1c3df554ddb6319064",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:13Z"
+    },
+    "nasqret/threecyclegen": {
+      "full_name": "nasqret/threecyclegen",
+      "head_sha": "e51bdc8041fdfe7cb4429a42d52782faf00ebb52",
+      "bundle": "bundles/nasqret__threecyclegen.tar.gz",
+      "bundle_bytes": 25209,
+      "lean_files": 1,
+      "sha256": "62f64f5aeb5bdcd7c4912b0b2c0e7e52af0f1dc7e693c033dbab9b27d73cd0a4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:13Z"
+    },
+    "michaelleejl/discrete-maths-lean": {
+      "full_name": "michaelleejl/discrete-maths-lean",
+      "head_sha": "961b654559470f84cffc3edbf821ec05b26d7637",
+      "bundle": "bundles/michaelleejl__discrete-maths-lean.tar.gz",
+      "bundle_bytes": 13538,
+      "lean_files": 3,
+      "sha256": "8e9339f57d91185c6232ed8df95de2962b96273769899edcaaca5b3ab46d309d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:13Z"
+    },
+    "project-numina/lean-exemples": {
+      "full_name": "project-numina/lean-exemples",
+      "head_sha": "5b00ca469464f7c228bcd7074661f114dac5457d",
+      "bundle": "bundles/project-numina__lean-exemples.tar.gz",
+      "bundle_bytes": 2381,
+      "lean_files": 3,
+      "sha256": "5a591fc14bb8ca73fc17c31803086e05a78f240c0edc2b27663273919ec177c4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:13Z"
+    },
+    "pitmonticone/SumsThreeSquares": {
+      "full_name": "pitmonticone/SumsThreeSquares",
+      "head_sha": "b2e98cd1585300cafcc237ab5daacde565089fba",
+      "bundle": "bundles/pitmonticone__SumsThreeSquares.tar.gz",
+      "bundle_bytes": 14687,
+      "lean_files": 3,
+      "sha256": "f5afe1f5b0924037f23f9694fc4ba9ef6bfaf1a5189ee0e99cf98f095258a171",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:14Z"
+    },
+    "schmittj/balanced-vectors-blueprint": {
+      "full_name": "schmittj/balanced-vectors-blueprint",
+      "head_sha": "f62342723789fc84192ef0615ce983007a4cf895",
+      "bundle": "bundles/schmittj__balanced-vectors-blueprint.tar.gz",
+      "bundle_bytes": 19025,
+      "lean_files": 2,
+      "sha256": "0e68d4df4a2094570c54626a9dd8784060b869a7fe75b95322acf74c22d34373",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:14Z"
+    },
+    "sjxer723/fair-division-lean": {
+      "full_name": "sjxer723/fair-division-lean",
+      "head_sha": "77b83e39d0312711d002f9900ad43d9862dbf6f5",
+      "bundle": "bundles/sjxer723__fair-division-lean.tar.gz",
+      "bundle_bytes": 12768,
+      "lean_files": 2,
+      "sha256": "d6a08cc333a6aa8c4eac4ab5ee1d679a9c1098278a63519ee3da4f875fbdee35",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:14Z"
+    },
+    "zksecurity/sumcheck-formalization": {
+      "full_name": "zksecurity/sumcheck-formalization",
+      "head_sha": "ad0e2f1640d60ad605d64a3123c3471721a593b1",
+      "bundle": "bundles/zksecurity__sumcheck-formalization.tar.gz",
+      "bundle_bytes": 12955,
+      "lean_files": 3,
+      "sha256": "281e12d097fbfbbb96fd156c08e3cccb33570658e5e52eeae05ab88fc251c82a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:14Z"
+    },
+    "alissa-tung/lc": {
+      "full_name": "alissa-tung/lc",
+      "head_sha": "44d6e41a05b852bdc295234d29a08feb17cde89d",
+      "bundle": "bundles/alissa-tung__lc.tar.gz",
+      "bundle_bytes": 1833,
+      "lean_files": 5,
+      "sha256": "7a4f45941a79b885ab2e0d84368b2415a2206475186d31ecc3635ebed0799004",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:14Z"
+    },
+    "znssong/lean-modal-logic": {
+      "full_name": "znssong/lean-modal-logic",
+      "head_sha": "e22d72d3eb4b58a52ff993aeee55c64f461252d4",
+      "bundle": "bundles/znssong__lean-modal-logic.tar.gz",
+      "bundle_bytes": 2784,
+      "lean_files": 1,
+      "sha256": "e416d2dccfd3bba9a373c865d6920855d00a75f4f7b475c73f2dbf2ef68757ee",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:14Z"
+    },
+    "alok/Comonad": {
+      "full_name": "alok/Comonad",
+      "head_sha": "b8dd359cf887352c6e7eea9104ffa5a5b6e375a7",
+      "bundle": "bundles/alok__Comonad.tar.gz",
+      "bundle_bytes": 6355,
+      "lean_files": 7,
+      "sha256": "8d09e31853fcf36934081eab80e445a00e8bd5fcadd3bfd26646d756f953f5bc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:14Z"
+    },
+    "opencompl/prover-shootout": {
+      "full_name": "opencompl/prover-shootout",
+      "head_sha": "7e10460abca1ba18d1cb2a009f71187f82b31869",
+      "bundle": "bundles/opencompl__prover-shootout.tar.gz",
+      "bundle_bytes": 5934,
+      "lean_files": 4,
+      "sha256": "d2f55cccafb85868bab95c964cf9c8bee524ea750e06f543d216e870fd8e899d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:15Z"
     }
   }
 }
