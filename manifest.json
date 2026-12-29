@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-29T06:42:03Z",
+  "updated_at_utc": "2026-12-29T06:42:09Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -67852,6 +67852,156 @@
       "sha256": "34564c0751feb4554c53a9ff2fe766d58120f60eae7aae8436e5f82dc02c7f62",
       "status": "updated",
       "updated_at_utc": "2026-12-29T06:42:03Z"
+    },
+    "Hilda-Hyh/lean-affine-curve-neighborhoods": {
+      "full_name": "Hilda-Hyh/lean-affine-curve-neighborhoods",
+      "head_sha": "249f8f2a6be1682ac02eaa796e866e7ccf5e849a",
+      "bundle": "bundles/Hilda-Hyh__lean-affine-curve-neighborhoods.tar.gz",
+      "bundle_bytes": 27803,
+      "lean_files": 14,
+      "sha256": "9b186016ddfe474bd63bd0e77a5e365af4b65eb846e9c12591f55621bfe50e4a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:03Z"
+    },
+    "JLimperg/artifact-aesop-forward": {
+      "full_name": "JLimperg/artifact-aesop-forward",
+      "head_sha": "8d4bf2c30dc0eb35e3dca613a9c0f701ea5ffcff",
+      "bundle": "bundles/JLimperg__artifact-aesop-forward.tar.gz",
+      "bundle_bytes": 19457,
+      "lean_files": 19,
+      "sha256": "87e0297ef2c9891e8c2f47668dc33efdb0f4e92b8bd2e1c67640ce5dfcaef484",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:04Z"
+    },
+    "Human-Oriented-ATP/lean-humanproof": {
+      "full_name": "Human-Oriented-ATP/lean-humanproof",
+      "head_sha": "96d26bfc494ca1d95e5f25eb1453d8767ff5e75d",
+      "bundle": "bundles/Human-Oriented-ATP__lean-humanproof.tar.gz",
+      "bundle_bytes": 80041,
+      "lean_files": 28,
+      "sha256": "88b83f3b79b07a764a74bf472973ebc94566cc22122878f244d61b737859930a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:04Z"
+    },
+    "IsaacLi74/Euler_Sieve": {
+      "full_name": "IsaacLi74/Euler_Sieve",
+      "head_sha": "e4084b099cb79b7507381f7fb6cbf968ca47b858",
+      "bundle": "bundles/IsaacLi74__Euler_Sieve.tar.gz",
+      "bundle_bytes": 8128,
+      "lean_files": 1,
+      "sha256": "a52e1c36f0caaeece7f7c112888c410ce1037acab6477b5f21319868ef5cdca1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:05Z"
+    },
+    "KentBeck/BPlusTree5": {
+      "full_name": "KentBeck/BPlusTree5",
+      "head_sha": "49b77cb3609525dcc31a0090fd12a1385a7fc470",
+      "bundle": "bundles/KentBeck__BPlusTree5.tar.gz",
+      "bundle_bytes": 125485,
+      "lean_files": 21,
+      "sha256": "53d38eaf7793c478b3c0226be2af9bb95ec3e703cab65d2e4835ac2d1dfd65e5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:05Z"
+    },
+    "QuixiAI/collatz": {
+      "full_name": "QuixiAI/collatz",
+      "head_sha": "937e7f7ccf737151db79fa01724db3a0af040895",
+      "bundle": "bundles/QuixiAI__collatz.tar.gz",
+      "bundle_bytes": 7233,
+      "lean_files": 3,
+      "sha256": "6baa8b7e3d6765edc010658a226d847ae9872b2a0e9cc425b9de408a49aad77b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:05Z"
+    },
+    "SnO2WMaN/provability-toy": {
+      "full_name": "SnO2WMaN/provability-toy",
+      "head_sha": "fdf51dd065fe60e3c6b60c49afffe5c395bcfb5f",
+      "bundle": "bundles/SnO2WMaN__provability-toy.tar.gz",
+      "bundle_bytes": 7681,
+      "lean_files": 1,
+      "sha256": "9bb7c7fec603754db7c7658f4f272d2558a1003942285e402f1ecebc99f74d05",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:05Z"
+    },
+    "YuzeHao2023/Havel-Hakimi-Therom-Proof": {
+      "full_name": "YuzeHao2023/Havel-Hakimi-Therom-Proof",
+      "head_sha": "80e86d1f54d642a6b877b35bb85e60d124a9bbd1",
+      "bundle": "bundles/YuzeHao2023__Havel-Hakimi-Therom-Proof.tar.gz",
+      "bundle_bytes": 4546,
+      "lean_files": 2,
+      "sha256": "7ce0b219a9fc8a0862d12d5e837dc2ee1e8aa494a7ed559e81238e6d08f5e1c3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:05Z"
+    },
+    "Suro-One/auro-zera_Erdos-Straus_proof": {
+      "full_name": "Suro-One/auro-zera_Erdos-Straus_proof",
+      "head_sha": "2ee8a7ea72f92a599ef19a90b98e74a1dfef8360",
+      "bundle": "bundles/Suro-One__auro-zera_Erdos-Straus_proof.tar.gz",
+      "bundle_bytes": 118915,
+      "lean_files": 2,
+      "sha256": "00da5c8fd8ead83675744afaa8208594a3e9a49b83ee3772dc42f85da384c24f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:05Z"
+    },
+    "alok/ForAdem": {
+      "full_name": "alok/ForAdem",
+      "head_sha": "560b2b6853cc61cb7a0bf6018827c9ce8be487cd",
+      "bundle": "bundles/alok__ForAdem.tar.gz",
+      "bundle_bytes": 5927,
+      "lean_files": 3,
+      "sha256": "dbba5608629d08ac2ac6044ecec839f25b23917831fb549778e072a10e164b4e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:06Z"
+    },
+    "alok/LeanPlusPlus": {
+      "full_name": "alok/LeanPlusPlus",
+      "head_sha": "fa14d37110410f82b9b09d61cca2a00cb437d7d7",
+      "bundle": "bundles/alok__LeanPlusPlus.tar.gz",
+      "bundle_bytes": 4920,
+      "lean_files": 3,
+      "sha256": "578fc3c39d7be6760dc769c561bc2afdeed40d82d0a735e6a618ee055dcb1c31",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:06Z"
+    },
+    "bjoernkjoshanssen/hypothesis": {
+      "full_name": "bjoernkjoshanssen/hypothesis",
+      "head_sha": "9d03ba566ca31b72a5d01abb4d8080b7fefee362",
+      "bundle": "bundles/bjoernkjoshanssen__hypothesis.tar.gz",
+      "bundle_bytes": 48147,
+      "lean_files": 23,
+      "sha256": "8da9fc3d723acc5cb0d63f81820ef9f441bfc35603a787fe1718a56d302b0634",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:06Z"
+    },
+    "bsubercaseaux/lean-proofs": {
+      "full_name": "bsubercaseaux/lean-proofs",
+      "head_sha": "9704f18ef1ec80c92d3b7464c4b8b12d650dbc22",
+      "bundle": "bundles/bsubercaseaux__lean-proofs.tar.gz",
+      "bundle_bytes": 4702,
+      "lean_files": 6,
+      "sha256": "c58b748baf507e8e5bd4eb20a2d3cd4ea63d372bc37e7c49a6355e86b35983f7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:06Z"
+    },
+    "bjoernkjoshanssen/wollic25": {
+      "full_name": "bjoernkjoshanssen/wollic25",
+      "head_sha": "dcac920c7afda999aac7968da35054608971db1c",
+      "bundle": "bundles/bjoernkjoshanssen__wollic25.tar.gz",
+      "bundle_bytes": 8619,
+      "lean_files": 2,
+      "sha256": "5173ca29daf9a29057e7ea4a9de058e18646abe0e9c4ab8f80b7642b7945afcd",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:06Z"
+    },
+    "JadeXie1205/FMC": {
+      "full_name": "JadeXie1205/FMC",
+      "head_sha": "f90714e8f3c5b150ffb8fb0234bbdc5b6f230cf3",
+      "bundle": "bundles/JadeXie1205__FMC.tar.gz",
+      "bundle_bytes": 15308140,
+      "lean_files": 4643,
+      "sha256": "61af8376464f353a009c1c4e32cd3b339dd5c371f23923766198bf49ce7fe791",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:07Z"
     }
   }
 }
