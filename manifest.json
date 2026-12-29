@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-29T06:42:40Z",
+  "updated_at_utc": "2026-12-29T06:42:45Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -22515,13 +22515,13 @@
     },
     "Miyukaze/who-is-born-first-lean": {
       "full_name": "Miyukaze/who-is-born-first-lean",
-      "head_sha": "e9418988ff3675a982a1e1dc0b3d1fe07d026e7d",
+      "head_sha": "ff6fb5735a092eac32a7883d8973c3169c547d68",
       "bundle": "bundles/Miyukaze__who-is-born-first-lean.tar.gz",
-      "bundle_bytes": 22308,
+      "bundle_bytes": 22305,
       "lean_files": 11,
-      "sha256": "9764477234ce6c24495acc2ee8346d811e0e0d8747a914021bcb98462fc48d12",
+      "sha256": "22f6913c1a3ac41e2c7db37304bf66b931d130df1ee31964e1488629ddaa81a5",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T18:34:10Z"
+      "updated_at_utc": "2026-12-29T06:42:16Z"
     },
     "TWildberger/oeis-a251758": {
       "full_name": "TWildberger/oeis-a251758",
@@ -68752,6 +68752,146 @@
       "sha256": "d2f55cccafb85868bab95c964cf9c8bee524ea750e06f543d216e870fd8e899d",
       "status": "updated",
       "updated_at_utc": "2026-12-29T06:42:15Z"
+    },
+    "XenoAmess/dicyclic-parity-normalization-palomar": {
+      "full_name": "XenoAmess/dicyclic-parity-normalization-palomar",
+      "head_sha": "4aae1cc37fa99494d49208defaf890622769908f",
+      "bundle": "bundles/XenoAmess__dicyclic-parity-normalization-palomar.tar.gz",
+      "bundle_bytes": 7745,
+      "lean_files": 2,
+      "sha256": "8b0dcc00a9d2fea225b5a8a0399ada31f3ff0013608021217bca5fd8d02268d7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:15Z"
+    },
+    "siddhartha-gadgil/LeanPanda": {
+      "full_name": "siddhartha-gadgil/LeanPanda",
+      "head_sha": "973200bcbd26153d0e1b0255bf61cf8cfc8f905b",
+      "bundle": "bundles/siddhartha-gadgil__LeanPanda.tar.gz",
+      "bundle_bytes": 6462,
+      "lean_files": 11,
+      "sha256": "75ec0a6c110a0179931ae6e3cea1046b3988eb2d391ac4f070dd1ed1c5b64f5d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:15Z"
+    },
+    "kavanaghpatrick/aristotle-math-problems": {
+      "full_name": "kavanaghpatrick/aristotle-math-problems",
+      "head_sha": "2425339a625bf9e9edef22efee04471db6562bcb",
+      "bundle": "bundles/kavanaghpatrick__aristotle-math-problems.tar.gz",
+      "bundle_bytes": 4353194,
+      "lean_files": 2414,
+      "sha256": "da665db532d60a96cc923950f6765ef1d152523937f42b1f7d4201f62ebf2545",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:15Z"
+    },
+    "aniruddhabora/HeatEnergyDecay_Lean": {
+      "full_name": "aniruddhabora/HeatEnergyDecay_Lean",
+      "head_sha": "5f72da4231b2abc116e7e0f699defa833ed71ed5",
+      "bundle": "bundles/aniruddhabora__HeatEnergyDecay_Lean.tar.gz",
+      "bundle_bytes": 2770,
+      "lean_files": 4,
+      "sha256": "367e2c3520bee3ec17d68e59991481858ac3888dc0a0644ff6dfe4edc8b8ce2d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:15Z"
+    },
+    "alok/scilean-extra": {
+      "full_name": "alok/scilean-extra",
+      "head_sha": "3c42f4a43d4047d7069ba427f0563712ef619c73",
+      "bundle": "bundles/alok__scilean-extra.tar.gz",
+      "bundle_bytes": 7697,
+      "lean_files": 4,
+      "sha256": "1d9ea9692e473d5fd961a0cab2bb260e27e727bcb03c527698a9c0115c7a7ce1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:15Z"
+    },
+    "scidonia/vericode": {
+      "full_name": "scidonia/vericode",
+      "head_sha": "5ecd4ccc09bb133f7c34a73264d9a2291a99fb22",
+      "bundle": "bundles/scidonia__vericode.tar.gz",
+      "bundle_bytes": 15137,
+      "lean_files": 10,
+      "sha256": "0ab54d7498c5c8d2535742ab3ff6fcfaed0c4f0875a0adb0e2847cd163654d8b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:15Z"
+    },
+    "arademaker/lean-prolog-demo": {
+      "full_name": "arademaker/lean-prolog-demo",
+      "head_sha": "e583bcdbfc3c536879a1f06a95d1640e13a6512b",
+      "bundle": "bundles/arademaker__lean-prolog-demo.tar.gz",
+      "bundle_bytes": 9763,
+      "lean_files": 4,
+      "sha256": "bdf5abae47b05f70e3a13075d17c9ccc39391ae4c271dd08afbbf277ff6825de",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:15Z"
+    },
+    "abap34/abstract-interpretation.lean": {
+      "full_name": "abap34/abstract-interpretation.lean",
+      "head_sha": "d6ca17b987b23ec01a1e0242e38f217a3a54eb5f",
+      "bundle": "bundles/abap34__abstract-interpretation.lean.tar.gz",
+      "bundle_bytes": 5644,
+      "lean_files": 6,
+      "sha256": "2b2c74a818c0fa08a0cb3a706dc6b0d0c2969dd8152258ccb813d85161098095",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:15Z"
+    },
+    "prathamesh-turaga/funk-tional-lean": {
+      "full_name": "prathamesh-turaga/funk-tional-lean",
+      "head_sha": "a861e1dd348f2cf1a469c55d74699f6aa318bae9",
+      "bundle": "bundles/prathamesh-turaga__funk-tional-lean.tar.gz",
+      "bundle_bytes": 15058,
+      "lean_files": 8,
+      "sha256": "6f87429a0cd205aaae832c37245c150584401196b3d12327af45ca2b2f5d7d77",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:15Z"
+    },
+    "algebraic-dev/parse-bench": {
+      "full_name": "algebraic-dev/parse-bench",
+      "head_sha": "f267666b6a1a4eb84305811e9d5abd5f16bb7164",
+      "bundle": "bundles/algebraic-dev__parse-bench.tar.gz",
+      "bundle_bytes": 3601,
+      "lean_files": 4,
+      "sha256": "a0d4e2513609f78d60291e95490590bb7ca6ad9264c412efb9dbead72d9bfffe",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:15Z"
+    },
+    "wpoverman/lean4-game-theory": {
+      "full_name": "wpoverman/lean4-game-theory",
+      "head_sha": "7651d270264ac042b312fb8b73b11a3f54b84319",
+      "bundle": "bundles/wpoverman__lean4-game-theory.tar.gz",
+      "bundle_bytes": 15277,
+      "lean_files": 13,
+      "sha256": "f954676cf7b03d1179a077db57bdf3f4efc86455ca73487a2e3960e62fb33f57",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:15Z"
+    },
+    "kkytola/Complex-analysis-course": {
+      "full_name": "kkytola/Complex-analysis-course",
+      "head_sha": "812f62e773fac58c4639214f1da0ed94634afa2b",
+      "bundle": "bundles/kkytola__Complex-analysis-course.tar.gz",
+      "bundle_bytes": 39336,
+      "lean_files": 17,
+      "sha256": "664dcf5471f3ea3dc3d9357ec21a9f4189fd78efb50a6344f1f99bd7fa21f4dc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:16Z"
+    },
+    "V-Sekai-fire/contract-tris-to-quads-guest": {
+      "full_name": "V-Sekai-fire/contract-tris-to-quads-guest",
+      "head_sha": "267bb6a07c7f843b5147d47d7c94893cc446ef40",
+      "bundle": "bundles/V-Sekai-fire__contract-tris-to-quads-guest.tar.gz",
+      "bundle_bytes": 8608,
+      "lean_files": 6,
+      "sha256": "2b36c80b8fbdf5cf46209a4f9ebb81126dc71014825df03da460320c55bb98b2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:16Z"
+    },
+    "timtiminhous/ContinuityEngine": {
+      "full_name": "timtiminhous/ContinuityEngine",
+      "head_sha": "76d1318d09893df35acb77972ad1ff2817814b8b",
+      "bundle": "bundles/timtiminhous__ContinuityEngine.tar.gz",
+      "bundle_bytes": 4059,
+      "lean_files": 6,
+      "sha256": "ec007766a0dd49eab336e42c4f24a8cbc412472f24f38cb84e9c04003ff90097",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:16Z"
     }
   }
 }
