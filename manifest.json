@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-29T06:42:09Z",
+  "updated_at_utc": "2026-12-29T06:42:14Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -68002,6 +68002,156 @@
       "sha256": "61af8376464f353a009c1c4e32cd3b339dd5c371f23923766198bf49ce7fe791",
       "status": "updated",
       "updated_at_utc": "2026-12-29T06:42:07Z"
+    },
+    "celsobonutti/tapl": {
+      "full_name": "celsobonutti/tapl",
+      "head_sha": "78fdb6d4eb31898c40d5aff83e489641a110a915",
+      "bundle": "bundles/celsobonutti__tapl.tar.gz",
+      "bundle_bytes": 6185,
+      "lean_files": 4,
+      "sha256": "1059883e7a6a45d11932ce79043a415a63ac96c1334d39c87a126f3cbcb89d73",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:07Z"
+    },
+    "Clickybunty/Collatz": {
+      "full_name": "Clickybunty/Collatz",
+      "head_sha": "6dadf2d44aed79ac3481f4619ef47103ff72f030",
+      "bundle": "bundles/Clickybunty__Collatz.tar.gz",
+      "bundle_bytes": 251183,
+      "lean_files": 164,
+      "sha256": "022f43d2b4a8addc8f413a19e15390db6e6df3992c79ed32a98e8faf53973d9f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:07Z"
+    },
+    "celsobonutti/theorem-proving-in-lean-4": {
+      "full_name": "celsobonutti/theorem-proving-in-lean-4",
+      "head_sha": "26a21f5016d8f82448c7da3ced5a9d65a2fca095",
+      "bundle": "bundles/celsobonutti__theorem-proving-in-lean-4.tar.gz",
+      "bundle_bytes": 6229,
+      "lean_files": 7,
+      "sha256": "c23677edd00e475fb84519211a8fe3174f78c44f0634ec3fcd3fecccd3f24d12",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:07Z"
+    },
+    "chenlingccll/a-lean4-formalisation-of-Hilbert-basis-theorem-for-power-series-ring": {
+      "full_name": "chenlingccll/a-lean4-formalisation-of-Hilbert-basis-theorem-for-power-series-ring",
+      "head_sha": "3599301fbaeb4fca4776ab9ae586af815610bbcf",
+      "bundle": "bundles/chenlingccll__a-lean4-formalisation-of-Hilbert-basis-theorem-for-power-series-ring.tar.gz",
+      "bundle_bytes": 14414,
+      "lean_files": 1,
+      "sha256": "c40919c0adaa997f13398b863a9100f9f1f4cd92d9f218d3b4aec56208595061",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:07Z"
+    },
+    "chluebi/lean-imp": {
+      "full_name": "chluebi/lean-imp",
+      "head_sha": "4807709c173e93f7ad92cb9df9d717515ad72072",
+      "bundle": "bundles/chluebi__lean-imp.tar.gz",
+      "bundle_bytes": 14791,
+      "lean_files": 13,
+      "sha256": "eafcc5a330f40e673066b54722fbfc9f93dc3e3201be8b43aa5c13555af416cc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:07Z"
+    },
+    "cymcymcymcym/ring_axioms_lean4": {
+      "full_name": "cymcymcymcym/ring_axioms_lean4",
+      "head_sha": "d4a89c05268c7741210c28e4052868e358552762",
+      "bundle": "bundles/cymcymcymcym__ring_axioms_lean4.tar.gz",
+      "bundle_bytes": 4103,
+      "lean_files": 2,
+      "sha256": "7c221b1af9400b4436f37dfcc311a2978294ae1a2de9b3b67591edb261ab940a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:07Z"
+    },
+    "csharpython/lean_theorems": {
+      "full_name": "csharpython/lean_theorems",
+      "head_sha": "7b24c7c8f7e9854d44aee5ec7d50ba6784afa845",
+      "bundle": "bundles/csharpython__lean_theorems.tar.gz",
+      "bundle_bytes": 2422,
+      "lean_files": 7,
+      "sha256": "fc40e7f1e57541436211b59b880c4160bc1b2e51b3f1bb8eb8bbaa70a18bd9c6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:07Z"
+    },
+    "cmu-l3/minicodeprops-eval": {
+      "full_name": "cmu-l3/minicodeprops-eval",
+      "head_sha": "58e3dd999e7d2dbdf09a39dba2f9bf97e457c7e8",
+      "bundle": "bundles/cmu-l3__minicodeprops-eval.tar.gz",
+      "bundle_bytes": 32570,
+      "lean_files": 31,
+      "sha256": "7054ae712d5ad8e567aa4b1bd5a0046c5e8c412efe0155924943ffb4fdc9623e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:07Z"
+    },
+    "d-xo/stack-lean": {
+      "full_name": "d-xo/stack-lean",
+      "head_sha": "4788a81294aa277960bf2d45db5eb99d4bfa91e5",
+      "bundle": "bundles/d-xo__stack-lean.tar.gz",
+      "bundle_bytes": 11430,
+      "lean_files": 8,
+      "sha256": "88823ea7d23fb81c5b22abfc97e1982daed7609cbf9e731c7cdd155dd14dddd1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:08Z"
+    },
+    "cymcymcymcym/well_ordered_ring": {
+      "full_name": "cymcymcymcym/well_ordered_ring",
+      "head_sha": "22f71d6674e6d91d4ebbcd2d1c21535a5f40d802",
+      "bundle": "bundles/cymcymcymcym__well_ordered_ring.tar.gz",
+      "bundle_bytes": 1966,
+      "lean_files": 2,
+      "sha256": "f4f85faffd6bc9cf07668ab40856f60df7088107fef45308cb8e68fb61f66a49",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:08Z"
+    },
+    "echoumcp1/verified_compiler": {
+      "full_name": "echoumcp1/verified_compiler",
+      "head_sha": "4ce4c05129788937c70831cfd2aaf123687fb055",
+      "bundle": "bundles/echoumcp1__verified_compiler.tar.gz",
+      "bundle_bytes": 5439,
+      "lean_files": 12,
+      "sha256": "297c0862018c1a81b2485f9506c5c62e5bfdb76b930cea456c015d9d33257756",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:08Z"
+    },
+    "dannypsnl/blackboard": {
+      "full_name": "dannypsnl/blackboard",
+      "head_sha": "e30d0809ff5bd9079e0e556e2636428ac673ebc6",
+      "bundle": "bundles/dannypsnl__blackboard.tar.gz",
+      "bundle_bytes": 28513,
+      "lean_files": 54,
+      "sha256": "54a8803227dd55b95a3a75a0613366c278f6244e6963640d3797076d333bc437",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:08Z"
+    },
+    "edusporto/lambda-lean": {
+      "full_name": "edusporto/lambda-lean",
+      "head_sha": "522702354bc7d9e81298a25cff83099b86117da9",
+      "bundle": "bundles/edusporto__lambda-lean.tar.gz",
+      "bundle_bytes": 2273,
+      "lean_files": 8,
+      "sha256": "6e6de0cd84abbba5d410aad27673c888ad33bb10898f5f3fa675a61149eba60a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:08Z"
+    },
+    "ehonda/TheoremsAboutAlgorithms": {
+      "full_name": "ehonda/TheoremsAboutAlgorithms",
+      "head_sha": "a8d8a946f0e34dd987996f1f7f209bf61a598a72",
+      "bundle": "bundles/ehonda__TheoremsAboutAlgorithms.tar.gz",
+      "bundle_bytes": 18421,
+      "lean_files": 13,
+      "sha256": "70047102d9fbd84c9f92ea21bd3ba118b6e4578b7a8cab00e329c13f2c2a9107",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:08Z"
+    },
+    "edlontech/einsof": {
+      "full_name": "edlontech/einsof",
+      "head_sha": "c697899ba2091de723cf9a25852e1d2c2d1f92d4",
+      "bundle": "bundles/edlontech__einsof.tar.gz",
+      "bundle_bytes": 239039,
+      "lean_files": 113,
+      "sha256": "d37d4b6cf11b09175d4703c30c2823aaf67db508b587e66c96e3d6f9272dff99",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:08Z"
     }
   }
 }
