@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-29T18:36:02Z",
+  "updated_at_utc": "2026-12-29T18:36:08Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -71142,6 +71142,156 @@
       "sha256": "cdd265f4350b28ecc90ad11e22eeccc4499b8e97e28b9f6a0124e481536856c7",
       "status": "updated",
       "updated_at_utc": "2026-12-29T18:36:02Z"
+    },
+    "Rodbourn/lean-assumptions": {
+      "full_name": "Rodbourn/lean-assumptions",
+      "head_sha": "e77f5f6549937a1cf1cd9de4991454eaddd4417d",
+      "bundle": "bundles/Rodbourn__lean-assumptions.tar.gz",
+      "bundle_bytes": 75176,
+      "lean_files": 45,
+      "sha256": "2879a45700cb923f78eb5ce756aaeb5aaa069221448a7013d97425d0ddcd9c46",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:02Z"
+    },
+    "RyanGibb/package-calculus": {
+      "full_name": "RyanGibb/package-calculus",
+      "head_sha": "16de14f9cca6d483af835c1b3d273cad5678afcd",
+      "bundle": "bundles/RyanGibb__package-calculus.tar.gz",
+      "bundle_bytes": 120266,
+      "lean_files": 79,
+      "sha256": "6f282ed034be310863bbec38d4d075b6d1b2cba962343ab04bf210898cb8eab2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:02Z"
+    },
+    "SamuelSchlesinger/turing-machines": {
+      "full_name": "SamuelSchlesinger/turing-machines",
+      "head_sha": "c56e1c60fd97595518e52e5ca83b0dbfed7dc371",
+      "bundle": "bundles/SamuelSchlesinger__turing-machines.tar.gz",
+      "bundle_bytes": 4157,
+      "lean_files": 2,
+      "sha256": "254130a20b32c29148b00c9411c6052f798799c2a98e04a0a81dfd45016f390b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:02Z"
+    },
+    "SamuelSchlesinger/category-theory": {
+      "full_name": "SamuelSchlesinger/category-theory",
+      "head_sha": "02386f03d738d74e8f5ab0caffcc5bdb9295d17a",
+      "bundle": "bundles/SamuelSchlesinger__category-theory.tar.gz",
+      "bundle_bytes": 5515,
+      "lean_files": 2,
+      "sha256": "cb3f8d67a27593fd13d5d454ecdd5a40af787e478ce380465feaaf929be54d26",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:02Z"
+    },
+    "Timeroot/Z80Emu": {
+      "full_name": "Timeroot/Z80Emu",
+      "head_sha": "fc531c4fb19b9a7c5129914a22be1e8475b9052d",
+      "bundle": "bundles/Timeroot__Z80Emu.tar.gz",
+      "bundle_bytes": 66189,
+      "lean_files": 29,
+      "sha256": "a482b731a352d2b1deb16836598661283e38e42f56693ed63c13fb9524c1e56f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:02Z"
+    },
+    "Tomodovodoo/Erdos_1197": {
+      "full_name": "Tomodovodoo/Erdos_1197",
+      "head_sha": "158f83062ced47e2665780f2811c825f8b9fae0b",
+      "bundle": "bundles/Tomodovodoo__Erdos_1197.tar.gz",
+      "bundle_bytes": 28881,
+      "lean_files": 6,
+      "sha256": "f7f68e2920cfce5f43196ca424084c7de7edf92dd60e626fee7bc6f52751e7b9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:02Z"
+    },
+    "UdaraJay/Maths": {
+      "full_name": "UdaraJay/Maths",
+      "head_sha": "458114d93fe27892eecdb372addc77af22e4a6d0",
+      "bundle": "bundles/UdaraJay__Maths.tar.gz",
+      "bundle_bytes": 3101,
+      "lean_files": 9,
+      "sha256": "ab893940475ebada388a2aa5adb44d0fc7fae6d991d51f7898b26f125752b8dc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:03Z"
+    },
+    "TiruArt/Pedigree-Polytopes-Lean4": {
+      "full_name": "TiruArt/Pedigree-Polytopes-Lean4",
+      "head_sha": "c50be42874ed70f6b0230cab6211ac0a93567f51",
+      "bundle": "bundles/TiruArt__Pedigree-Polytopes-Lean4.tar.gz",
+      "bundle_bytes": 372079,
+      "lean_files": 215,
+      "sha256": "6a600af7c2ca7188dac433b7cb176dbb6812403310269288cc6d99b7406a66cc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:03Z"
+    },
+    "alejandrozu/Single_Operator_Formalization": {
+      "full_name": "alejandrozu/Single_Operator_Formalization",
+      "head_sha": "5d575fc1d2f03e2273fe0ee723b58bf9e4a522ca",
+      "bundle": "bundles/alejandrozu__Single_Operator_Formalization.tar.gz",
+      "bundle_bytes": 5479,
+      "lean_files": 3,
+      "sha256": "3c028f9b5391781e46c442ae332627339661c34cf43e74d29c635b48b9499f90",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:03Z"
+    },
+    "andremiguelc/ephemaral": {
+      "full_name": "andremiguelc/ephemaral",
+      "head_sha": "26ca72e1ebc4a6ca90bdf0ca01e1e0b4843d92f4",
+      "bundle": "bundles/andremiguelc__ephemaral.tar.gz",
+      "bundle_bytes": 46396,
+      "lean_files": 22,
+      "sha256": "b710b8a51590202181f5e27cc8c473988d6eac20c3f4a06fe77e7bb7e3cb0461",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:03Z"
+    },
+    "ashvin-swaminathan/quartic-invariant": {
+      "full_name": "ashvin-swaminathan/quartic-invariant",
+      "head_sha": "d11afe74c2cb688c48aa490a57efe7910c3eb5a7",
+      "bundle": "bundles/ashvin-swaminathan__quartic-invariant.tar.gz",
+      "bundle_bytes": 170761,
+      "lean_files": 26,
+      "sha256": "fb446bfea0ef2b64cf5377ce2fa243422a76f08dfa6b38dc46a86246017a2b18",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:03Z"
+    },
+    "bergmannjg/lean4-parser-lemmas": {
+      "full_name": "bergmannjg/lean4-parser-lemmas",
+      "head_sha": "aea203c281c102c9e7aeb0358125745cf712bbd3",
+      "bundle": "bundles/bergmannjg__lean4-parser-lemmas.tar.gz",
+      "bundle_bytes": 14231,
+      "lean_files": 11,
+      "sha256": "9686cf950116b5a6875c62d6423edb360143506852c08f573bbba4bceb67c36d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:03Z"
+    },
+    "WenkunHe/weak-nets-lean": {
+      "full_name": "WenkunHe/weak-nets-lean",
+      "head_sha": "e4268630708ec9ccaa4409751c54934c93bc7a77",
+      "bundle": "bundles/WenkunHe__weak-nets-lean.tar.gz",
+      "bundle_bytes": 4033421,
+      "lean_files": 35,
+      "sha256": "b7b8df3e67dde44d46f1a601657ace44dab86ba163e84371658948bcfa76d03f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:04Z"
+    },
+    "bridgekat/claude-formalizer": {
+      "full_name": "bridgekat/claude-formalizer",
+      "head_sha": "1f2f5c60a277a4861e447676eb97c2c35083c811",
+      "bundle": "bundles/bridgekat__claude-formalizer.tar.gz",
+      "bundle_bytes": 31168,
+      "lean_files": 9,
+      "sha256": "e29fb958ba90d7db3b987539e474553ca44b56b4ec5ff223dacca5d0b96bcd4b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:04Z"
+    },
+    "bksaiki/mpfx-lean": {
+      "full_name": "bksaiki/mpfx-lean",
+      "head_sha": "efabc7128dd4afbe42550205c17520c86e5b3249",
+      "bundle": "bundles/bksaiki__mpfx-lean.tar.gz",
+      "bundle_bytes": 285153,
+      "lean_files": 74,
+      "sha256": "401e90406826aa51b47c6ac3034c4392538f4bcd01f2979d85577eef4e24b558",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:04Z"
     }
   }
 }
