@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-29T06:43:38Z",
+  "updated_at_utc": "2026-12-29T06:43:42Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -20815,13 +20815,13 @@
     },
     "miolini/tlean": {
       "full_name": "miolini/tlean",
-      "head_sha": "687179a671a10fd0e9937a40004ccc07113a1a07",
+      "head_sha": "cc42007b4b117a904a2b6389d07c8b36e934d609",
       "bundle": "bundles/miolini__tlean.tar.gz",
-      "bundle_bytes": 579426,
-      "lean_files": 183,
-      "sha256": "9de0f82a1e1b98f2928411d8471226928cc8b818a328da7521dcdd2d870c821b",
+      "bundle_bytes": 861078,
+      "lean_files": 825,
+      "sha256": "8c5cf9b2d7d4817931e06f214fd880db408ce431d440cfc87de87ddb1543c7b3",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T06:41:54Z"
+      "updated_at_utc": "2026-12-29T06:42:32Z"
     },
     "macgregor-sudo/projective-face-lattices": {
       "full_name": "macgregor-sudo/projective-face-lattices",
@@ -24005,13 +24005,13 @@
     },
     "1-13rm0d/sublemma": {
       "full_name": "1-13rm0d/sublemma",
-      "head_sha": "f504b9c587ded9a2e75463f3fa9b098f651d7df4",
+      "head_sha": "6e835541f3054ce88570306796b6ae17fdf14a74",
       "bundle": "bundles/1-13rm0d__sublemma.tar.gz",
-      "bundle_bytes": 852526,
-      "lean_files": 54,
-      "sha256": "809b7a6bbb1e3ba7dffa6e27a931b9986cf3a7741a4ab9ad889d426ef8513968",
+      "bundle_bytes": 853771,
+      "lean_files": 60,
+      "sha256": "cc0527881d22a2656014e7eb55d4f1b7ef44199cee73c9f70ceec5e6e90341dd",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T06:49:30Z"
+      "updated_at_utc": "2026-12-29T06:42:31Z"
     },
     "VanGogh7777/c201-lean": {
       "full_name": "VanGogh7777/c201-lean",
@@ -52535,13 +52535,13 @@
     },
     "david44hello/paper_almost_every_metric_distinct_minimal_submanifold_areas": {
       "full_name": "david44hello/paper_almost_every_metric_distinct_minimal_submanifold_areas",
-      "head_sha": "ef2387517ad2d35e143588632d8c4cfae5de9b7b",
+      "head_sha": "451e2ff58692286941245e3e1a3f3f80c104bec9",
       "bundle": "bundles/david44hello__paper_almost_every_metric_distinct_minimal_submanifold_areas.tar.gz",
-      "bundle_bytes": 868832,
+      "bundle_bytes": 867718,
       "lean_files": 182,
-      "sha256": "62c0d61028081b3a4758c13e35b3bb406c8694840f1709572f15ac4c6bcafc47",
+      "sha256": "b8def4a7eac1400d8b3604bef10a488f3b6444604141c82fa30f1b785f599b01",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T12:35:17Z"
+      "updated_at_utc": "2026-12-29T06:42:32Z"
     },
     "shaikidris/gallai-bowtie-removal": {
       "full_name": "shaikidris/gallai-bowtie-removal",
@@ -58255,13 +58255,13 @@
     },
     "GitHubAvailable/ProgramVerificationGame": {
       "full_name": "GitHubAvailable/ProgramVerificationGame",
-      "head_sha": "5d8643cc119746afffb479140bc3e5180b444adc",
+      "head_sha": "72f734655b932269d420f880ac64c0b4dc8fecc1",
       "bundle": "bundles/GitHubAvailable__ProgramVerificationGame.tar.gz",
-      "bundle_bytes": 80546,
+      "bundle_bytes": 81073,
       "lean_files": 69,
-      "sha256": "0ff1e7c375c3b45b0e41220fccf99535e4e96f4bbada3a72fea69b4c90d8e5f5",
+      "sha256": "d485917af51f40b20f2c29ef27b44a1a426d1c8ae7628ef6408420cc79a99c48",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T06:49:29Z"
+      "updated_at_utc": "2026-12-29T06:42:31Z"
     },
     "septract/lean-c-semantics": {
       "full_name": "septract/lean-c-semantics",
@@ -58365,13 +58365,13 @@
     },
     "hyperpolymath/jtv-lang": {
       "full_name": "hyperpolymath/jtv-lang",
-      "head_sha": "8c4f9fd7d956a4bdf82b88a2c7374f18d581693a",
+      "head_sha": "49872bfa5a2500c32bd5095689809ee4f3b56a9a",
       "bundle": "bundles/hyperpolymath__jtv-lang.tar.gz",
-      "bundle_bytes": 48819,
+      "bundle_bytes": 48822,
       "lean_files": 12,
-      "sha256": "2024adc1f9cfdbb3aeebeed12f11ac8b817f7b2c8df2dd629358a781397f39c2",
+      "sha256": "4f7d5b659f7c77700b1899e8ab428c3d7282a902cd1ec4664975e20d9a76fad0",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T00:48:43Z"
+      "updated_at_utc": "2026-12-29T06:42:31Z"
     },
     "opencompl/lean-mlir-old": {
       "full_name": "opencompl/lean-mlir-old",
@@ -61425,13 +61425,13 @@
     },
     "Runitupshawty/matchmark": {
       "full_name": "Runitupshawty/matchmark",
-      "head_sha": "c62e9386958ef47c1f838d4650067a6daf1566cb",
+      "head_sha": "984c5509c46f6afeede46dcf63a7363ff63bf0a2",
       "bundle": "bundles/Runitupshawty__matchmark.tar.gz",
-      "bundle_bytes": 235977,
-      "lean_files": 80,
-      "sha256": "0108dcf6b40bf4081e31582ab34f70b4c3cc0fa3fde59879167d36e49e403447",
+      "bundle_bytes": 346549,
+      "lean_files": 93,
+      "sha256": "46597427053d990fb6c0a5b6d682ab4a44a82e8b75d210b87f1b5c10abccfcdf",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T12:38:48Z"
+      "updated_at_utc": "2026-12-29T06:42:32Z"
     },
     "JamesKane/Vestra": {
       "full_name": "JamesKane/Vestra",
@@ -64975,13 +64975,13 @@
     },
     "sthubbar/lean-lab-preprints": {
       "full_name": "sthubbar/lean-lab-preprints",
-      "head_sha": "4725e52e3f0680a1a6ef31f4d53eb9771cbe1f88",
+      "head_sha": "6f0dec3b8915d6679b4201d3e74e4fa6408465d6",
       "bundle": "bundles/sthubbar__lean-lab-preprints.tar.gz",
-      "bundle_bytes": 2426913,
+      "bundle_bytes": 2426927,
       "lean_files": 543,
-      "sha256": "67731cbf932e65f70790203f48db81bb3705e21153aac98a036abd4a47111063",
+      "sha256": "c6b93c5b4b5b735e8f78df09c9c8aede94cfb2bc77efe7cedb9bdd365e5ca6c2",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T12:38:49Z"
+      "updated_at_utc": "2026-12-29T06:42:32Z"
     },
     "CeadeS/perm5": {
       "full_name": "CeadeS/perm5",
@@ -69862,6 +69862,86 @@
       "sha256": "acb7ffe9784cca1b15b311c55549b3cf73dd24ccf832c43916653ff1e4ceae11",
       "status": "updated",
       "updated_at_utc": "2026-12-29T06:42:30Z"
+    },
+    "posix4e/mailvault": {
+      "full_name": "posix4e/mailvault",
+      "head_sha": "b7a3de6cc93dd0043d2ed7320442630226562c75",
+      "bundle": "bundles/posix4e__mailvault.tar.gz",
+      "bundle_bytes": 395139,
+      "lean_files": 79,
+      "sha256": "36af6b3c5e6c2c46d73bb8e4255dd79037b0a8068d5835dda9d9cecd34eccc0c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:30Z"
+    },
+    "Lean-zh/IMO_2024": {
+      "full_name": "Lean-zh/IMO_2024",
+      "head_sha": "f6b98d178ac5ea8c665dc2d6f9ba4b0754fe697e",
+      "bundle": "bundles/Lean-zh__IMO_2024.tar.gz",
+      "bundle_bytes": 8634,
+      "lean_files": 7,
+      "sha256": "bbd862ab063c20dfef951ad3dfd7f8134a607ec40b2c4eff85fe930872731bd5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:31Z"
+    },
+    "seb488/LeanComplexAnalysis": {
+      "full_name": "seb488/LeanComplexAnalysis",
+      "head_sha": "266c59724ff6c44f18f0fcb167151ae7b69e4ded",
+      "bundle": "bundles/seb488__LeanComplexAnalysis.tar.gz",
+      "bundle_bytes": 529850,
+      "lean_files": 59,
+      "sha256": "cdd26a9ffe1f05a7d731e74e236bebc5da49bef600b28443189d31867de95c2b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:31Z"
+    },
+    "or4nge19/SpinGlass": {
+      "full_name": "or4nge19/SpinGlass",
+      "head_sha": "dc1d3820af6e443c09bd1177ec3e409cf0640d5c",
+      "bundle": "bundles/or4nge19__SpinGlass.tar.gz",
+      "bundle_bytes": 816852,
+      "lean_files": 218,
+      "sha256": "01f64ee4fa76966da1d8a6047e3552e35c1b3e8511b26d69bfec6001ba051839",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:31Z"
+    },
+    "verinncoq/mueps-robustness-proofs": {
+      "full_name": "verinncoq/mueps-robustness-proofs",
+      "head_sha": "0d30a4f642d207d1eef7870b9f19d7279f2cb67f",
+      "bundle": "bundles/verinncoq__mueps-robustness-proofs.tar.gz",
+      "bundle_bytes": 79193,
+      "lean_files": 92,
+      "sha256": "e8015d418d358294260658a3b1dec0ab17ed1b1b7f0cf9d37e657a6b1b3757a5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:31Z"
+    },
+    "Accident-Master/Argoism": {
+      "full_name": "Accident-Master/Argoism",
+      "head_sha": "f36ef97be58d96c9f9b1b3e1f0afa143ee0828c7",
+      "bundle": "bundles/Accident-Master__Argoism.tar.gz",
+      "bundle_bytes": 8228,
+      "lean_files": 2,
+      "sha256": "4aae101230cd70794f37c1d248e54b43a550a513090ba871e8e8b4d3f780d699",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:31Z"
+    },
+    "robin1409/checkerboard-lp": {
+      "full_name": "robin1409/checkerboard-lp",
+      "head_sha": "65a6d8a010341e43939f79529743edf98725158c",
+      "bundle": "bundles/robin1409__checkerboard-lp.tar.gz",
+      "bundle_bytes": 143902,
+      "lean_files": 105,
+      "sha256": "0cfa11c0e6cca644a5e6a0d2a097782f1f3c4a7e6f64fdba0214c0364da8635d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:32Z"
+    },
+    "david44hello/paper_confocal-conics-stationary-points": {
+      "full_name": "david44hello/paper_confocal-conics-stationary-points",
+      "head_sha": "da313f27d062e015a7c400f2c2a67d816681f354",
+      "bundle": "bundles/david44hello__paper_confocal-conics-stationary-points.tar.gz",
+      "bundle_bytes": 11093,
+      "lean_files": 12,
+      "sha256": "05892f1db5ee135b285dc88f83137e9e534df0974b1e1db39b0eb0fd1d68f70a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:32Z"
     }
   }
 }
