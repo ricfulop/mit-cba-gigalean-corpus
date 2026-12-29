@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-29T06:42:51Z",
+  "updated_at_utc": "2026-12-29T06:42:55Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -22555,13 +22555,13 @@
     },
     "mathdiscoveries/arxiv-1704-08455-digraph-pcp-kernel": {
       "full_name": "mathdiscoveries/arxiv-1704-08455-digraph-pcp-kernel",
-      "head_sha": "3fcd8e105faedb72825088616b2cb222203c5e84",
+      "head_sha": "fed4c35f0c8106db5e3d1f64d275b99ea2e5e38e",
       "bundle": "bundles/mathdiscoveries__arxiv-1704-08455-digraph-pcp-kernel.tar.gz",
-      "bundle_bytes": 18035,
+      "bundle_bytes": 18042,
       "lean_files": 7,
-      "sha256": "3b9c48b0977befc18f70859c95a1a2ba764fae8f958fa18b3b7e5ef447d51083",
+      "sha256": "c83a3bdce0d84edc118623b2711357ee047b638b3684f2a44e668ef1630d421c",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T12:38:28Z"
+      "updated_at_utc": "2026-12-29T06:42:17Z"
     },
     "hutchisonkim/quartic-subtraction-periods": {
       "full_name": "hutchisonkim/quartic-subtraction-periods",
@@ -23495,13 +23495,13 @@
     },
     "mathdiscoveries/arxiv-2103-17140-deeply-critical-oriented-clique": {
       "full_name": "mathdiscoveries/arxiv-2103-17140-deeply-critical-oriented-clique",
-      "head_sha": "2d3974c65b4c3551e18f20539cb6cde76f40414a",
+      "head_sha": "ba17a95ae55f47278936867a54e42131ea51d7ce",
       "bundle": "bundles/mathdiscoveries__arxiv-2103-17140-deeply-critical-oriented-clique.tar.gz",
-      "bundle_bytes": 26585,
+      "bundle_bytes": 26584,
       "lean_files": 7,
-      "sha256": "46654540fdb3062de5ed4b2b35e8d2952e5a5e722863cbbede7e44b44d095baf",
+      "sha256": "55c584fbe528a6c07b465090d9d12c9ddf468b4651f018f2b27bb8320a33133a",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T18:34:33Z"
+      "updated_at_utc": "2026-12-29T06:42:17Z"
     },
     "syzygy1/DoroLean": {
       "full_name": "syzygy1/DoroLean",
@@ -53825,13 +53825,13 @@
     },
     "Rageking8/lean-no-axiom-theorems": {
       "full_name": "Rageking8/lean-no-axiom-theorems",
-      "head_sha": "8b558866fd6e9aecbc505ae9901dfc4c79ce5e22",
+      "head_sha": "ab35cdb5bcb81d8f2b8c0d8404a92fd03b8ec4f4",
       "bundle": "bundles/Rageking8__lean-no-axiom-theorems.tar.gz",
-      "bundle_bytes": 36643,
-      "lean_files": 9,
-      "sha256": "a92fb8a6111ddc8fa8c816c00a67ee531651a6a458edadbec16577aee414ec40",
+      "bundle_bytes": 39558,
+      "lean_files": 15,
+      "sha256": "c07333d2554782cf10d28be379210aeffa2bd28512e0175cba3b67d4b7a64d1e",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:34:18Z"
+      "updated_at_utc": "2026-12-29T06:42:18Z"
     },
     "LeanMachineLearning/bridges": {
       "full_name": "LeanMachineLearning/bridges",
@@ -60485,13 +60485,13 @@
     },
     "nocaptheorem/TypeTheoryGym": {
       "full_name": "nocaptheorem/TypeTheoryGym",
-      "head_sha": "746922c3cbb76240701ef1e62fecd58d1a0b9657",
+      "head_sha": "cbc9c7248fd8d72c723174ed64a06bc0619edf8b",
       "bundle": "bundles/nocaptheorem__TypeTheoryGym.tar.gz",
-      "bundle_bytes": 31979,
+      "bundle_bytes": 56441,
       "lean_files": 3,
-      "sha256": "073bdcbabc012966567c491f662c8a1f6d493d587ee3f27bf15a18253c04fe1d",
+      "sha256": "5c1dbf32b4b3e70f6b6acb8abdbd302c23a015d1d1f9105924fab10c839457e2",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T06:49:20Z"
+      "updated_at_utc": "2026-12-29T06:42:17Z"
     },
     "artdol/FormalEthicsGame": {
       "full_name": "artdol/FormalEthicsGame",
@@ -63925,13 +63925,13 @@
     },
     "spacelibres/STKCraft-MathLib4": {
       "full_name": "spacelibres/STKCraft-MathLib4",
-      "head_sha": "5fb0b1ec9463e378f720fd3db3ac329f340e6336",
+      "head_sha": "e674705449358f94271885decc5628260205d15f",
       "bundle": "bundles/spacelibres__STKCraft-MathLib4.tar.gz",
-      "bundle_bytes": 19205,
-      "lean_files": 6,
-      "sha256": "bb9b502aaad03449bf85fada70683e0c6b098769c27e481f5227dc0b43787b35",
+      "bundle_bytes": 28181,
+      "lean_files": 7,
+      "sha256": "e47a6cd36d79f3bd9de5f0b3dee30c971f59b7a78e1c5b9f2ae267ecc7a4b9d5",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T12:38:28Z"
+      "updated_at_utc": "2026-12-29T06:42:18Z"
     },
     "haskell-spec/veriflex": {
       "full_name": "haskell-spec/veriflex",
@@ -69022,6 +69022,106 @@
       "sha256": "ac0ae46634eaf8917a7cb963ae1d96b261b6de00a0c537a215c9f9188f7265a1",
       "status": "updated",
       "updated_at_utc": "2026-12-29T06:42:17Z"
+    },
+    "stg-tud/daimpl-2025-testing": {
+      "full_name": "stg-tud/daimpl-2025-testing",
+      "head_sha": "9abdcfdac608bd21e1f6c69d2a861a6eb322c867",
+      "bundle": "bundles/stg-tud__daimpl-2025-testing.tar.gz",
+      "bundle_bytes": 14018,
+      "lean_files": 7,
+      "sha256": "f4a8af92b5b362a9fafc6d25fe593798bce0a218f234128f978b7181fad4f060",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:17Z"
+    },
+    "siddhartha-gadgil/LeanMetaCompute": {
+      "full_name": "siddhartha-gadgil/LeanMetaCompute",
+      "head_sha": "97f667fcc0488b4f3b251f0aa0a847b4ec458ea0",
+      "bundle": "bundles/siddhartha-gadgil__LeanMetaCompute.tar.gz",
+      "bundle_bytes": 9273,
+      "lean_files": 13,
+      "sha256": "8ca92fa0805bf8183e6f3e4ebdfc39d18c3fbdfb8215679155035913c9b8901f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:17Z"
+    },
+    "kuruczgy/lean-model-checking": {
+      "full_name": "kuruczgy/lean-model-checking",
+      "head_sha": "cc88c25b8ec40b4d22e4d9908c9e2f143d3123ad",
+      "bundle": "bundles/kuruczgy__lean-model-checking.tar.gz",
+      "bundle_bytes": 23502,
+      "lean_files": 9,
+      "sha256": "49c2e8ee96b01bde32f24a09699968127b74d9b290da5238b2ddf60507c0de83",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:17Z"
+    },
+    "belumume/proof-jenga": {
+      "full_name": "belumume/proof-jenga",
+      "head_sha": "b93c18c6dc406e5733bba9436f492191cc9e7d0f",
+      "bundle": "bundles/belumume__proof-jenga.tar.gz",
+      "bundle_bytes": 11872,
+      "lean_files": 10,
+      "sha256": "61dbb4a7b81f3bbbe9afe7539b9d2cdebb88adb2c1e73d145e369d8c431c3407",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:17Z"
+    },
+    "0xEndF/quiver": {
+      "full_name": "0xEndF/quiver",
+      "head_sha": "e61ee3060c89aed60ae05bec476a077955fcc87e",
+      "bundle": "bundles/0xEndF__quiver.tar.gz",
+      "bundle_bytes": 9893,
+      "lean_files": 43,
+      "sha256": "8db557ee39fd55ac42b10f195c0031161a3320ef4d2eb6a74cdaeadd55165247",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:17Z"
+    },
+    "SamuelSchlesinger/analysis-of-boolean-functions": {
+      "full_name": "SamuelSchlesinger/analysis-of-boolean-functions",
+      "head_sha": "8fcfb4c1c201c071930efb311ee7f9f00dcf23bd",
+      "bundle": "bundles/SamuelSchlesinger__analysis-of-boolean-functions.tar.gz",
+      "bundle_bytes": 18320,
+      "lean_files": 4,
+      "sha256": "7145cdc81bbd110b2cb33fceb2dda3115a965f62e5851bb3b0e5c5de2bc587f0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:17Z"
+    },
+    "pink10000/concrete-semantics-lean": {
+      "full_name": "pink10000/concrete-semantics-lean",
+      "head_sha": "14f54d3034478d9b1396b448ed1f6e21c90463fd",
+      "bundle": "bundles/pink10000__concrete-semantics-lean.tar.gz",
+      "bundle_bytes": 14238,
+      "lean_files": 10,
+      "sha256": "8f7a0c151048fbb6596e3a9194209b019f7781c67d2b83eac5f84f1a9238285a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:17Z"
+    },
+    "takschdube/formalizations": {
+      "full_name": "takschdube/formalizations",
+      "head_sha": "d6f8c7dbb4639b5e52a663be4a5f78a2a9675523",
+      "bundle": "bundles/takschdube__formalizations.tar.gz",
+      "bundle_bytes": 38280,
+      "lean_files": 10,
+      "sha256": "9450765e51142e980f72c6376001817109821e18ef40146da06db54a9af6fb6a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:18Z"
+    },
+    "18jesorkin/lean4-equiv-Rw": {
+      "full_name": "18jesorkin/lean4-equiv-Rw",
+      "head_sha": "ee235542e1ec91aa51da19facf95095286c3dfa6",
+      "bundle": "bundles/18jesorkin__lean4-equiv-Rw.tar.gz",
+      "bundle_bytes": 10575,
+      "lean_files": 12,
+      "sha256": "3df4b639ccf278e7b715cb1266d61ff391e46e666b2930a4f368938fe060d396",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:18Z"
+    },
+    "AviCraimer/lax-logic-in-lean": {
+      "full_name": "AviCraimer/lax-logic-in-lean",
+      "head_sha": "ccc49ef82deff7c3903c80971a1afc00edd58e91",
+      "bundle": "bundles/AviCraimer__lax-logic-in-lean.tar.gz",
+      "bundle_bytes": 9891,
+      "lean_files": 9,
+      "sha256": "26f3a56bec4e69b861a497774db249406cd0c2b2d1c182212980af6377369a7b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:18Z"
     }
   }
 }
