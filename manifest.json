@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-29T18:37:06Z",
+  "updated_at_utc": "2026-12-29T18:37:11Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -28705,13 +28705,13 @@
     },
     "mathdiscoveries/arxiv-2304-10407-adaptive-greedy-rejection-sampl-synthesis": {
       "full_name": "mathdiscoveries/arxiv-2304-10407-adaptive-greedy-rejection-sampl-synthesis",
-      "head_sha": "acd644009b3e9b62b7b8c28fe29eabe16228ad6f",
+      "head_sha": "98ec09a82fb518bac55c029a55eefaa9e1f9bd80",
       "bundle": "bundles/mathdiscoveries__arxiv-2304-10407-adaptive-greedy-rejection-sampl-synthesis.tar.gz",
-      "bundle_bytes": 232242,
+      "bundle_bytes": 232077,
       "lean_files": 15,
-      "sha256": "6b35738c029d38d40d7728da9ad9e3cee3e91baa9e32dfe83cc1760ca8acfa45",
+      "sha256": "2ecdceae68b0c97931f06dc4a959ab8347de15f3428201adec6de394a1155331",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:34:24Z"
+      "updated_at_utc": "2026-12-29T18:36:22Z"
     },
     "takkyu2/kitaev-gap-lean": {
       "full_name": "takkyu2/kitaev-gap-lean",
@@ -39235,13 +39235,13 @@
     },
     "mathdiscoveries/alon-korner-triangle-free-code-capacity": {
       "full_name": "mathdiscoveries/alon-korner-triangle-free-code-capacity",
-      "head_sha": "0d46a02bf0487b81b8a2896bcb483da1551aa79a",
+      "head_sha": "5afcfcb3a7ed76b1a32f73d14f3d28a99dabb245",
       "bundle": "bundles/mathdiscoveries__alon-korner-triangle-free-code-capacity.tar.gz",
-      "bundle_bytes": 161787,
+      "bundle_bytes": 163272,
       "lean_files": 18,
-      "sha256": "0215613d392e75bdcd8d1ce17631a439bae2c10beb6a2c7c849a1f949987387d",
+      "sha256": "5af7710383892a9e4e8b75db4b8d5cb7ca8f94c84ef4acb754561f9b0ad466f2",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:42:21Z"
+      "updated_at_utc": "2026-12-29T18:36:22Z"
     },
     "mathdiscoveries/pattern-poset-not-sperner": {
       "full_name": "mathdiscoveries/pattern-poset-not-sperner",
@@ -54175,13 +54175,13 @@
     },
     "GhoulRabbit/roots-measure-automorphisms": {
       "full_name": "GhoulRabbit/roots-measure-automorphisms",
-      "head_sha": "f5314808b45209d7ee20f30f59d5cd21e78d6083",
+      "head_sha": "f5768fa4c530664e7756199526e486a2bebbb5bd",
       "bundle": "bundles/GhoulRabbit__roots-measure-automorphisms.tar.gz",
-      "bundle_bytes": 28592,
+      "bundle_bytes": 28787,
       "lean_files": 1,
-      "sha256": "df5c596058325a8aad0fc6674e87c286327a82149df7bcf2e001193254afdd1f",
+      "sha256": "852903260edc5ff65cb022f28c91b75d48a005fbba2601ce64fe96e8075469d2",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:34:25Z"
+      "updated_at_utc": "2026-12-29T18:36:23Z"
     },
     "Grativy6/peer-review": {
       "full_name": "Grativy6/peer-review",
@@ -64455,13 +64455,13 @@
     },
     "GhoulRabbit/bounded-directed-spheres": {
       "full_name": "GhoulRabbit/bounded-directed-spheres",
-      "head_sha": "07a0f3e369b0fc1d97a547177a1e96b3d0cf64da",
+      "head_sha": "e032e00bef7d77711088dc1209eb5092c540724a",
       "bundle": "bundles/GhoulRabbit__bounded-directed-spheres.tar.gz",
-      "bundle_bytes": 23464,
+      "bundle_bytes": 23687,
       "lean_files": 20,
-      "sha256": "3172c3ec56e9e0183e6e76cc1d08e481077ff5c17692d71e83ffcb3c5253bfa5",
+      "sha256": "6b02224a32be7bfe17253616ca63267d5154b92d0efa25dca1ad17b486204ec3",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T12:38:38Z"
+      "updated_at_utc": "2026-12-29T18:36:23Z"
     },
     "jonaprieto/lean-argus": {
       "full_name": "jonaprieto/lean-argus",
@@ -64495,13 +64495,13 @@
     },
     "GhoulRabbit/profinite-integer-dimensions": {
       "full_name": "GhoulRabbit/profinite-integer-dimensions",
-      "head_sha": "95aa80dc0a2572e481da0bb87326840ce18771ce",
+      "head_sha": "fa31f077e17e47073a0a130c7857eeef5e97569a",
       "bundle": "bundles/GhoulRabbit__profinite-integer-dimensions.tar.gz",
-      "bundle_bytes": 16998,
+      "bundle_bytes": 17214,
       "lean_files": 25,
-      "sha256": "09ffdbd661fd47084a0069e322ffb4b5b5119d0a10851069e67733b78de1ff60",
+      "sha256": "19aa992f5355f157011e7c799c6296bd214f928bd2f1e78b11480241c959d4c3",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T12:38:39Z"
+      "updated_at_utc": "2026-12-29T18:36:23Z"
     },
     "lambdaclass/trust-lean": {
       "full_name": "lambdaclass/trust-lean",
@@ -72122,6 +72122,106 @@
       "sha256": "b3bb89065da836b3e7941454b7562ecc3f42aba4f0d8ddbcbda17e9600c80123",
       "status": "updated",
       "updated_at_utc": "2026-12-29T18:36:21Z"
+    },
+    "BenFrohman/FermatQuinticJacobian": {
+      "full_name": "BenFrohman/FermatQuinticJacobian",
+      "head_sha": "426d9d28936e378823495047a2a98f224748d1fe",
+      "bundle": "bundles/BenFrohman__FermatQuinticJacobian.tar.gz",
+      "bundle_bytes": 7003,
+      "lean_files": 2,
+      "sha256": "4a99a657563aee72cd0322e1fb6073a8cfd187f3ff888abc792a947800f5f8ae",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:22Z"
+    },
+    "GhoulRabbit/maximal-computable-towers": {
+      "full_name": "GhoulRabbit/maximal-computable-towers",
+      "head_sha": "aae5fda815c4ba63ec6c9d6ea63f9d447af42608",
+      "bundle": "bundles/GhoulRabbit__maximal-computable-towers.tar.gz",
+      "bundle_bytes": 21764,
+      "lean_files": 14,
+      "sha256": "1a23009e44081b65d6c804b4abc5eb7dba94e61096c98766ac2ab89c8f6d5b4f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:22Z"
+    },
+    "GhoulRabbit/co-hopfian-abelian-groups": {
+      "full_name": "GhoulRabbit/co-hopfian-abelian-groups",
+      "head_sha": "d4c24f21a2edc79d239f5fe52d01edc745b975ca",
+      "bundle": "bundles/GhoulRabbit__co-hopfian-abelian-groups.tar.gz",
+      "bundle_bytes": 22253,
+      "lean_files": 16,
+      "sha256": "22d51d4171fc60c0afcd9de28c97a45355c38cb12843cb985b4648c71a882c6d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:22Z"
+    },
+    "BenFrohman/Clay-CD-not-certified": {
+      "full_name": "BenFrohman/Clay-CD-not-certified",
+      "head_sha": "06ad7ec31e074decbcec71f35c63b314d6bc23dd",
+      "bundle": "bundles/BenFrohman__Clay-CD-not-certified.tar.gz",
+      "bundle_bytes": 9102,
+      "lean_files": 5,
+      "sha256": "c9cd2f581d5ce548d0e3e013ee74770a6a71a70a7111557fb3952815564a0d99",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:22Z"
+    },
+    "KhaiHoanMath/schinzel-specialization-lean": {
+      "full_name": "KhaiHoanMath/schinzel-specialization-lean",
+      "head_sha": "8b10fef32a23dc54743781ad00010da2edfb58a6",
+      "bundle": "bundles/KhaiHoanMath__schinzel-specialization-lean.tar.gz",
+      "bundle_bytes": 577065,
+      "lean_files": 222,
+      "sha256": "5ac1720e2a25fb6bb78f76e82295c4fb6d097e6f5a208afa108b339bf9d3a4f3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:23Z"
+    },
+    "AaronComo/Concentric-4D-Space-Hypothesis": {
+      "full_name": "AaronComo/Concentric-4D-Space-Hypothesis",
+      "head_sha": "028c90bc55776f5b969f9ca8b5c7bfcba2f75550",
+      "bundle": "bundles/AaronComo__Concentric-4D-Space-Hypothesis.tar.gz",
+      "bundle_bytes": 20477,
+      "lean_files": 17,
+      "sha256": "485ed12251550da253ae16bb3017a03f695f13abe3805082d322b331ad253359",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:23Z"
+    },
+    "KhaiHoanMath/parametric-dimension-lean": {
+      "full_name": "KhaiHoanMath/parametric-dimension-lean",
+      "head_sha": "e429879116daa1aba19d459c529997fd92b0e6ee",
+      "bundle": "bundles/KhaiHoanMath__parametric-dimension-lean.tar.gz",
+      "bundle_bytes": 1051297,
+      "lean_files": 309,
+      "sha256": "a081011f59fd7f3734fa5890728c39883fa9473d0f2c520a7a0b063acc896498",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:23Z"
+    },
+    "GhoulRabbit/eulerian-cycle-rank": {
+      "full_name": "GhoulRabbit/eulerian-cycle-rank",
+      "head_sha": "64daf93ad02a6bb3d8db1421f8e921a88d938ea2",
+      "bundle": "bundles/GhoulRabbit__eulerian-cycle-rank.tar.gz",
+      "bundle_bytes": 14936,
+      "lean_files": 21,
+      "sha256": "066da72c3cc0b250911e0721b2af7a0b05b1026d9ef26865bad46fc7a3bf4ddd",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:23Z"
+    },
+    "BenFrohman/collatz-teaming-lemma": {
+      "full_name": "BenFrohman/collatz-teaming-lemma",
+      "head_sha": "502759bb5134c7cc101499ab9a2cccfa6026723b",
+      "bundle": "bundles/BenFrohman__collatz-teaming-lemma.tar.gz",
+      "bundle_bytes": 22645,
+      "lean_files": 32,
+      "sha256": "30e14f47a35a602c00f715c3d1d22dacf5f7e504558ed61d61bbd91cd6dcd0c2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:23Z"
+    },
+    "GhoulRabbit/borel-pseudointersections": {
+      "full_name": "GhoulRabbit/borel-pseudointersections",
+      "head_sha": "dcb706e29eaa2e254706af5a8ccfcb08c930ee82",
+      "bundle": "bundles/GhoulRabbit__borel-pseudointersections.tar.gz",
+      "bundle_bytes": 22844,
+      "lean_files": 15,
+      "sha256": "59508b8a3fafb0d1b28e4e624dae23cc3e631c0a71c8deb6396d93653f2a5f6e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:23Z"
     }
   }
 }
