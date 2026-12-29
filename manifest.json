@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-29T12:54:49Z",
+  "updated_at_utc": "2026-12-29T18:36:02Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -70992,6 +70992,156 @@
       "sha256": "3176ba1186bf16fb78531762396a4e776fc644262a4b3172bf2aec5e7d52bcde",
       "status": "updated",
       "updated_at_utc": "2026-12-29T12:51:50Z"
+    },
+    "8vasu/SipHash": {
+      "full_name": "8vasu/SipHash",
+      "head_sha": "ca70e8dc55a82a002118f1317f3efe0e49fabc92",
+      "bundle": "bundles/8vasu__SipHash.tar.gz",
+      "bundle_bytes": 11150,
+      "lean_files": 3,
+      "sha256": "76594c66768e7283153cd07d0c74ee0bfcc4957c7399b2313efba2f4c0b196d7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:35:59Z"
+    },
+    "Bacon-labs/tamaswap": {
+      "full_name": "Bacon-labs/tamaswap",
+      "head_sha": "1777b7801562c8a734f675f60e387dc375d37439",
+      "bundle": "bundles/Bacon-labs__tamaswap.tar.gz",
+      "bundle_bytes": 166151,
+      "lean_files": 24,
+      "sha256": "fe943c1fd07318354ef5cf724983bacbe912d863914286fe22e6698ad346450d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:00Z"
+    },
+    "BasisResearch/VeriDNS": {
+      "full_name": "BasisResearch/VeriDNS",
+      "head_sha": "74bb5f3f1454a8de2744e69f8af18fe48e0e9f2e",
+      "bundle": "bundles/BasisResearch__VeriDNS.tar.gz",
+      "bundle_bytes": 753335,
+      "lean_files": 128,
+      "sha256": "feede9c46fd1bf8caaea2c600bc4983dfe02fed077afda86a0d228a76dd56b05",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:00Z"
+    },
+    "Blackfeather007/AI4Math-LeanSeminar": {
+      "full_name": "Blackfeather007/AI4Math-LeanSeminar",
+      "head_sha": "ff760e64b3d7837584b9f85a28d92a18f831cda1",
+      "bundle": "bundles/Blackfeather007__AI4Math-LeanSeminar.tar.gz",
+      "bundle_bytes": 4243,
+      "lean_files": 4,
+      "sha256": "f3dbcb5f894322f79d97c016384979af2e6cb1b7a1a679508d24644d22e91cfa",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:00Z"
+    },
+    "BuildCoherence/bfo-to-lean": {
+      "full_name": "BuildCoherence/bfo-to-lean",
+      "head_sha": "2c2e71b3342e9fc821ecd2ee286aa95c27f3c9ad",
+      "bundle": "bundles/BuildCoherence__bfo-to-lean.tar.gz",
+      "bundle_bytes": 37349,
+      "lean_files": 10,
+      "sha256": "eb36220bf569bf12481d594f1cdedb3275e2a36ee065e3fa866331f434adffb4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:00Z"
+    },
+    "Filipp-Druan/ftorlisp.lean": {
+      "full_name": "Filipp-Druan/ftorlisp.lean",
+      "head_sha": "ddc54fa3001e21bc35a2743e026a22d7b876d38b",
+      "bundle": "bundles/Filipp-Druan__ftorlisp.lean.tar.gz",
+      "bundle_bytes": 21603,
+      "lean_files": 16,
+      "sha256": "5b164656e05387029ac2b33a8ac09a2a038bfcb9a00082a7a9b98ab68cae562d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:00Z"
+    },
+    "Boyuan98/quadratic-bes-even-lean4": {
+      "full_name": "Boyuan98/quadratic-bes-even-lean4",
+      "head_sha": "66cf7f22cc5b56634f0e12ff27bc8b05fde9b310",
+      "bundle": "bundles/Boyuan98__quadratic-bes-even-lean4.tar.gz",
+      "bundle_bytes": 401565,
+      "lean_files": 271,
+      "sha256": "9b3b83a5f3e5da50e1ef779e8c2972486d1f984e9eabdc1f6b0382d50c9b7850",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:00Z"
+    },
+    "MixedMatched/juniper": {
+      "full_name": "MixedMatched/juniper",
+      "head_sha": "1488422522f6a7f9dcb0288f7e44d51c3d515a5d",
+      "bundle": "bundles/MixedMatched__juniper.tar.gz",
+      "bundle_bytes": 4187,
+      "lean_files": 3,
+      "sha256": "20d027ac13d639c13aaf63d9a0dabcc4dfa4072a51bc2e8a44270f5ea34022fd",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:01Z"
+    },
+    "KhaiHoanMath/uniform-thue-mahler-lean": {
+      "full_name": "KhaiHoanMath/uniform-thue-mahler-lean",
+      "head_sha": "a1717185afb6727277528d66c24b488c546c8818",
+      "bundle": "bundles/KhaiHoanMath__uniform-thue-mahler-lean.tar.gz",
+      "bundle_bytes": 410649,
+      "lean_files": 171,
+      "sha256": "d9255d0d5135d257d6b0d44b8584248380319dfb5d5c9383885503a5b8d42d01",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:01Z"
+    },
+    "GiacomOrtali/convexorthogonal": {
+      "full_name": "GiacomOrtali/convexorthogonal",
+      "head_sha": "f1343b61869fef4bab7456dce196a253a1c4394a",
+      "bundle": "bundles/GiacomOrtali__convexorthogonal.tar.gz",
+      "bundle_bytes": 938960,
+      "lean_files": 783,
+      "sha256": "15bd909821a1bb67ef50d2f9ab7d03d8aac52be9a4701f9816c3f5347f2e364d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:01Z"
+    },
+    "A-M-Berns/Formalized-Agent-Foundations": {
+      "full_name": "A-M-Berns/Formalized-Agent-Foundations",
+      "head_sha": "857e901dccf0021a7a0db9515caab76f3828c8f3",
+      "bundle": "bundles/A-M-Berns__Formalized-Agent-Foundations.tar.gz",
+      "bundle_bytes": 2688475,
+      "lean_files": 349,
+      "sha256": "586e81613d2b25cb72c13fec16cdaebf6ffa72408c7891294b148771a79b40f6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:01Z"
+    },
+    "Nakammura/spinoza-ethica-lean": {
+      "full_name": "Nakammura/spinoza-ethica-lean",
+      "head_sha": "6d4c0461265e50a3bbedb640fe60d9ad292b50a7",
+      "bundle": "bundles/Nakammura__spinoza-ethica-lean.tar.gz",
+      "bundle_bytes": 42588,
+      "lean_files": 10,
+      "sha256": "70cb2a65ba5181c216afb7cd01a372668c91e6b41c95aeb7addf0d835058713a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:01Z"
+    },
+    "NyxFoundation/formal-leanSpec": {
+      "full_name": "NyxFoundation/formal-leanSpec",
+      "head_sha": "ba7284513031eac5c66bfb8221d27b6154cf240b",
+      "bundle": "bundles/NyxFoundation__formal-leanSpec.tar.gz",
+      "bundle_bytes": 90018,
+      "lean_files": 41,
+      "sha256": "ff397d36824682fcbe7b70a02f0d06b326f1e60944c671e6f418646a7ae2a256",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:01Z"
+    },
+    "OpenBMB/MA-ProofBench": {
+      "full_name": "OpenBMB/MA-ProofBench",
+      "head_sha": "31bab4c78fd1b0c464e767d62e9202163d1e9029",
+      "bundle": "bundles/OpenBMB__MA-ProofBench.tar.gz",
+      "bundle_bytes": 43989,
+      "lean_files": 200,
+      "sha256": "36e942a05eeeb1a34f3e67abe9169e98e55c07b98ea1c0edd4bf38e2899e9baa",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:01Z"
+    },
+    "PieroBorgatta/CollatzShadowing": {
+      "full_name": "PieroBorgatta/CollatzShadowing",
+      "head_sha": "5b8ef1bf686d0c77fa6d7fb6548d31d09f95c846",
+      "bundle": "bundles/PieroBorgatta__CollatzShadowing.tar.gz",
+      "bundle_bytes": 592984,
+      "lean_files": 122,
+      "sha256": "cdd265f4350b28ecc90ad11e22eeccc4499b8e97e28b9f6a0124e481536856c7",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:02Z"
     }
   }
 }
