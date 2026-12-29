@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-29T12:38:17Z",
+  "updated_at_utc": "2026-12-29T12:38:36Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -11041,7 +11041,7 @@
       "lean_files": 2088,
       "sha256": "a0ec9294f75db7148b040d6f9a8a8c0b920edfe4ba17b34330ffdfe9e44e884a",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:44:42Z"
+      "updated_at_utc": "2026-12-29T12:38:25Z"
     },
     "elazarg/GameTheory": {
       "full_name": "elazarg/GameTheory",
@@ -15895,13 +15895,13 @@
     },
     "lukstafi/invargent": {
       "full_name": "lukstafi/invargent",
-      "head_sha": "6eca4c546b7796721e752fbd3e7b6d6839f52863",
+      "head_sha": "c0f8aaecae2b75120a49e661e58fe57055b97ebd",
       "bundle": "bundles/lukstafi__invargent.tar.gz",
-      "bundle_bytes": 2148094,
+      "bundle_bytes": 2148602,
       "lean_files": 2219,
-      "sha256": "b978533024f7db2e0326bca517a7372c057e23ee1f6c1b0f9f69dfe1956bfdc2",
+      "sha256": "8a466a487a1915abaeaaf941516b20eebc593fed9e3df0b404b324d7934c6c5e",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:44:50Z"
+      "updated_at_utc": "2026-12-29T12:38:30Z"
     },
     "vltanh/lean4-tic-tac-toe": {
       "full_name": "vltanh/lean4-tic-tac-toe",
@@ -56075,13 +56075,13 @@
     },
     "Cnoack3/RiemannResearch": {
       "full_name": "Cnoack3/RiemannResearch",
-      "head_sha": "310bbbed99e290769c442c6618af8090ce734307",
+      "head_sha": "c185d58305fbdfda6bf59826a98a6a286c3c8b79",
       "bundle": "bundles/Cnoack3__RiemannResearch.tar.gz",
-      "bundle_bytes": 20058430,
+      "bundle_bytes": 20074728,
       "lean_files": 9022,
-      "sha256": "ff44a761729ac9f1ca6b1f87f01a0211e50d4e47effd173e3b2cf16d8e026a8e",
+      "sha256": "5d01a724c9a5c2a2dcb270f3ecaf1557eec25c777758412dc6216aecfa6b0d11",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:44:40Z"
+      "updated_at_utc": "2026-12-29T12:38:24Z"
     },
     "maxtuno/riveros_obras_completas": {
       "full_name": "maxtuno/riveros_obras_completas",
@@ -56155,13 +56155,13 @@
     },
     "seven0070/noether": {
       "full_name": "seven0070/noether",
-      "head_sha": "abe07364139d348d4f1a6125b69c0c090a001a43",
+      "head_sha": "3f2b9ddb8aeb2e74b19022c889e297cc2244673e",
       "bundle": "bundles/seven0070__noether.tar.gz",
-      "bundle_bytes": 4253285,
+      "bundle_bytes": 4253371,
       "lean_files": 31,
-      "sha256": "ab4a2a4b44124b814c1d0e0ec8644c2e7ac79ce717fb9036d40724730892dadd",
+      "sha256": "222851eb2271c783cebe588c4e13f0ae8e53abf6b6c87f05d1a24b1b1e1b3083",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:44:39Z"
+      "updated_at_utc": "2026-12-29T12:38:23Z"
     },
     "ascrivener/jam-lean": {
       "full_name": "ascrivener/jam-lean",
@@ -56195,13 +56195,13 @@
     },
     "a16z/binary-jolt": {
       "full_name": "a16z/binary-jolt",
-      "head_sha": "89c6f288b81eb99ee7849b77d0c316b1352ba8a2",
+      "head_sha": "c4981d042efa4a914a29da02e9227950823f5f94",
       "bundle": "bundles/a16z__binary-jolt.tar.gz",
-      "bundle_bytes": 9532186,
+      "bundle_bytes": 9532570,
       "lean_files": 3069,
-      "sha256": "66c43fc0645706070d5ffa8972905a8753f3fbf28ccf4a07dbaeae763adcea9d",
+      "sha256": "9fbc22bb62b5a29ef79ba5280c77b682f6f56906a721316b824fdc508a01ef30",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:44:49Z"
+      "updated_at_utc": "2026-12-29T12:38:32Z"
     },
     "leonardopedro/timepiece": {
       "full_name": "leonardopedro/timepiece",
@@ -56251,7 +56251,7 @@
       "lean_files": 367,
       "sha256": "29d87996cdc2b9aabea9d18c9c52f4bf9c7c52d33bb9cb545936b1aa748ddce7",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:44:58Z"
+      "updated_at_utc": "2026-12-29T12:38:34Z"
     },
     "dufeteller/dufetelle-math": {
       "full_name": "dufeteller/dufetelle-math",
@@ -56281,7 +56281,7 @@
       "lean_files": 714,
       "sha256": "34509141494253b9a2df4ec69782e20c820d7a4db5f8e9c8719cb3fb2e1384a9",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:44:55Z"
+      "updated_at_utc": "2026-12-29T12:38:36Z"
     },
     "makai891124-prog/Xinghan-Project": {
       "full_name": "makai891124-prog/Xinghan-Project",
@@ -59575,13 +59575,13 @@
     },
     "fderuiter/quasiperfect": {
       "full_name": "fderuiter/quasiperfect",
-      "head_sha": "60eed4eaccd045ba0eb2dd0bc2fe381b8b8b509b",
+      "head_sha": "3b87a80f1f36704273f3f0f6b92da102989b0f51",
       "bundle": "bundles/fderuiter__quasiperfect.tar.gz",
-      "bundle_bytes": 3662813,
+      "bundle_bytes": 3682230,
       "lean_files": 1139,
-      "sha256": "c6c3dfb4335eab39789374c84318c2757d1a539c0d5cebdc89948284dc338a32",
+      "sha256": "8ff6f5976c93a369647fb78ce1a5a83c178f6e26cb5f5a3503e0426ee4b668b2",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:44:34Z"
+      "updated_at_utc": "2026-12-29T12:38:19Z"
     },
     "swva-technologies/Knomosis": {
       "full_name": "swva-technologies/Knomosis",
@@ -59591,7 +59591,7 @@
       "lean_files": 496,
       "sha256": "4351a4bc40c9cb0b32de92060705963e604d9342cc9be5c34e892131c2d9fb1c",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:44:34Z"
+      "updated_at_utc": "2026-12-29T12:38:18Z"
     },
     "xaviercallens/SocrateAI-Scientific-DualScaleSimulator": {
       "full_name": "xaviercallens/SocrateAI-Scientific-DualScaleSimulator",
@@ -59611,7 +59611,7 @@
       "lean_files": 403,
       "sha256": "c813e6026ef129d57ad31d59c9db87bb1afee8c45ba2edea77be73ff2c353c89",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:44:33Z"
+      "updated_at_utc": "2026-12-29T12:38:22Z"
     },
     "Rongjun-ANU/DeepSleep": {
       "full_name": "Rongjun-ANU/DeepSleep",
@@ -59645,13 +59645,13 @@
     },
     "jjam-de-boer/mathematical-inference": {
       "full_name": "jjam-de-boer/mathematical-inference",
-      "head_sha": "b8dacbfd6a6cbb009d00a949ccac79a49877f380",
+      "head_sha": "27be6263d8b2f7cfa906c3c270009f7367c1b6bc",
       "bundle": "bundles/jjam-de-boer__mathematical-inference.tar.gz",
-      "bundle_bytes": 5026476,
+      "bundle_bytes": 5058379,
       "lean_files": 2162,
-      "sha256": "111c1d4f07418c4bfebcf106956e3dd1238bf5b08ee1dbd157f10d2956b55f8f",
+      "sha256": "c0276719794d6d58d32be55267f62e64ad6b29bf31595f9e92136bab4baa98dd",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:44:45Z"
+      "updated_at_utc": "2026-12-29T12:38:27Z"
     },
     "agolkjaoi/no-three-in-line-lean": {
       "full_name": "agolkjaoi/no-three-in-line-lean",
@@ -59685,13 +59685,13 @@
     },
     "meganemura/sigfactory": {
       "full_name": "meganemura/sigfactory",
-      "head_sha": "02354ca4633b1088d00ce3a856940a9016535ad4",
+      "head_sha": "8e505a710d30bd1b53d9a20007c75c5e46b93744",
       "bundle": "bundles/meganemura__sigfactory.tar.gz",
-      "bundle_bytes": 436594,
+      "bundle_bytes": 436595,
       "lean_files": 409,
-      "sha256": "26b0ba00002213480c98df5a0bb320002cf9b1d25246e842b967b84a1c20fdcd",
+      "sha256": "eab0f1d0c61e0c4025e194f40c9bf92771c985d13faea23b8f96d25c9f7e08ae",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:44:43Z"
+      "updated_at_utc": "2026-12-29T12:38:24Z"
     },
     "trestoncuzzort/dawnr": {
       "full_name": "trestoncuzzort/dawnr",
@@ -62595,13 +62595,13 @@
     },
     "ShantiDraconis/M-Core": {
       "full_name": "ShantiDraconis/M-Core",
-      "head_sha": "50f2bd3440efca596cd3f97a0cf830e6f6c4eba3",
+      "head_sha": "a611c74faac3fa1214c13b1346a0cf23b1586cea",
       "bundle": "bundles/ShantiDraconis__M-Core.tar.gz",
-      "bundle_bytes": 4868422,
+      "bundle_bytes": 4876855,
       "lean_files": 3250,
-      "sha256": "06ab92527201afe466ff53c6a37c77569464b913caab987c44a1ea8cb6b490d2",
+      "sha256": "57341fdabdca3ca51e7e10bcd99433d62ab74878795676edb0ce144b173056d1",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:44:46Z"
+      "updated_at_utc": "2026-12-29T12:38:28Z"
     },
     "alejandrozarco/ramsey-cells": {
       "full_name": "alejandrozarco/ramsey-cells",
@@ -62661,7 +62661,7 @@
       "lean_files": 141,
       "sha256": "f73ed5289906028a6ec3d464c5415c1e8172b9b825945fb49333d7a6f13b9d97",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:45:03Z"
+      "updated_at_utc": "2026-12-29T12:38:35Z"
     },
     "ralfanop/Certifications_Eulerian_polar-curve_computations": {
       "full_name": "ralfanop/Certifications_Eulerian_polar-curve_computations",
@@ -65531,7 +65531,7 @@
       "lean_files": 2005,
       "sha256": "fd017728a6733fa90feaa63c1e1021b353b3c5ddba5a644b1d93481d11872d4b",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:44:52Z"
+      "updated_at_utc": "2026-12-29T12:38:33Z"
     },
     "CertiRisch/certirisch": {
       "full_name": "CertiRisch/certirisch",
