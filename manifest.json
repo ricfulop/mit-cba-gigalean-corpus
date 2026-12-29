@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-29T18:36:08Z",
+  "updated_at_utc": "2026-12-29T18:36:15Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -71292,6 +71292,156 @@
       "sha256": "401e90406826aa51b47c6ac3034c4392538f4bcd01f2979d85577eef4e24b558",
       "status": "updated",
       "updated_at_utc": "2026-12-29T18:36:04Z"
+    },
+    "Neuron-Group/lnmai-core": {
+      "full_name": "Neuron-Group/lnmai-core",
+      "head_sha": "f402042df7d44e8fdbd34c886c1e4b8c1bde7173",
+      "bundle": "bundles/Neuron-Group__lnmai-core.tar.gz",
+      "bundle_bytes": 167712,
+      "lean_files": 106,
+      "sha256": "0411927e881fdd8ff6387d8084fcf7d2ffdf539301df830583c5eaae2d4fd875",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:04Z"
+    },
+    "chantakan/verified-mbse": {
+      "full_name": "chantakan/verified-mbse",
+      "head_sha": "4503bbd1c9660b62765d746ece5189cc58cd161b",
+      "bundle": "bundles/chantakan__verified-mbse.tar.gz",
+      "bundle_bytes": 88749,
+      "lean_files": 50,
+      "sha256": "9d66ac36cd9ee36ebf6bb46dc69224cdd677b9d003e02a0b3e1b607ec0927dd5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:04Z"
+    },
+    "davidturturean/erdos-696": {
+      "full_name": "davidturturean/erdos-696",
+      "head_sha": "4fa1bf2c6ff6f2e0c7024f814614c7455404fdd3",
+      "bundle": "bundles/davidturturean__erdos-696.tar.gz",
+      "bundle_bytes": 259679,
+      "lean_files": 12,
+      "sha256": "6b846d82b1bbab9bd25907ac805a864d52073b0e194b88d25d9a1334acfa68a4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:04Z"
+    },
+    "delta-lab-ai/lean-refactor": {
+      "full_name": "delta-lab-ai/lean-refactor",
+      "head_sha": "a2372caad69ab61a42a0e997106b87e00d9d7d65",
+      "bundle": "bundles/delta-lab-ai__lean-refactor.tar.gz",
+      "bundle_bytes": 395913,
+      "lean_files": 133,
+      "sha256": "367d66fb16d670f68c04da48ca9a9ab787f8484f8499f4a7e8dfc5a4d9aa888e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:05Z"
+    },
+    "dlear1989/EASLean": {
+      "full_name": "dlear1989/EASLean",
+      "head_sha": "8e9037943a81aa699812ed973ba84c23546b3c2c",
+      "bundle": "bundles/dlear1989__EASLean.tar.gz",
+      "bundle_bytes": 696006,
+      "lean_files": 951,
+      "sha256": "2cd6a872a1a5ce9188fc6087277b64ff26506309ace0f890f641696408e1fa24",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:05Z"
+    },
+    "bsubercaseaux/EmptyHexagonLean": {
+      "full_name": "bsubercaseaux/EmptyHexagonLean",
+      "head_sha": "3073981d2aa5aa1e399b382e605c0ed12a0b69af",
+      "bundle": "bundles/bsubercaseaux__EmptyHexagonLean.tar.gz",
+      "bundle_bytes": 100924,
+      "lean_files": 59,
+      "sha256": "55e43d216cf6de795b5089bd95d2960a01f8c89e14dea8b903e4631e388c353c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:05Z"
+    },
+    "droidsaw/droidsaw-lean": {
+      "full_name": "droidsaw/droidsaw-lean",
+      "head_sha": "a8039680f51cf7eecd673609d6e0c103afb20201",
+      "bundle": "bundles/droidsaw__droidsaw-lean.tar.gz",
+      "bundle_bytes": 12121,
+      "lean_files": 9,
+      "sha256": "390c0ef3b37719e94bbae5d46d355704218ce739d979d5d23b8ed0a3fb70ac3c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:05Z"
+    },
+    "forgi86/control-theory-in-lean": {
+      "full_name": "forgi86/control-theory-in-lean",
+      "head_sha": "2b2c807622764d467009e7acca49a47093543fa4",
+      "bundle": "bundles/forgi86__control-theory-in-lean.tar.gz",
+      "bundle_bytes": 18382,
+      "lean_files": 7,
+      "sha256": "5ca023ee7310e812a0af33bc50beda52988436159ea9d73210e330aa8a6ad342",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:05Z"
+    },
+    "e6qu/rust-lean-aeneas": {
+      "full_name": "e6qu/rust-lean-aeneas",
+      "head_sha": "146e06a1a78cf580f430163633ae2e75ea022ca8",
+      "bundle": "bundles/e6qu__rust-lean-aeneas.tar.gz",
+      "bundle_bytes": 245756,
+      "lean_files": 133,
+      "sha256": "62ef1e7aa295a80b337d3e33eb2b47a6b7d2c8735bf629c72bdd5fdbbc394fa9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:05Z"
+    },
+    "epfl-lara/jordan-curve-theorem": {
+      "full_name": "epfl-lara/jordan-curve-theorem",
+      "head_sha": "e442525a662e9e3beb8205b9fa1fc99509076ded",
+      "bundle": "bundles/epfl-lara__jordan-curve-theorem.tar.gz",
+      "bundle_bytes": 456804,
+      "lean_files": 53,
+      "sha256": "c3165450dd23e76cbb4539a82d9a1a35af338fdb85d86c1a6de3d0462e556048",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:05Z"
+    },
+    "grievejia/FwPython": {
+      "full_name": "grievejia/FwPython",
+      "head_sha": "a27607d73b2a6fe66de813b9267262ff49410e9d",
+      "bundle": "bundles/grievejia__FwPython.tar.gz",
+      "bundle_bytes": 270839,
+      "lean_files": 147,
+      "sha256": "75e64eff35cfdda02da86107e54cb35ab572c7be0673f50dd85508353f99e42d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:06Z"
+    },
+    "isadofschi/relative-andrews-curtis": {
+      "full_name": "isadofschi/relative-andrews-curtis",
+      "head_sha": "18b5d9fef4b1962d5a04ef4d77ddcea88ee376ac",
+      "bundle": "bundles/isadofschi__relative-andrews-curtis.tar.gz",
+      "bundle_bytes": 175991,
+      "lean_files": 76,
+      "sha256": "bed8c07a23e711327380f95bd59960ece80485f100950d91b4010cdd29f1da1c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:06Z"
+    },
+    "hongxiangharry/mertens-lean-rh": {
+      "full_name": "hongxiangharry/mertens-lean-rh",
+      "head_sha": "71e0416635c3283161fa99436a2a89f5350acd92",
+      "bundle": "bundles/hongxiangharry__mertens-lean-rh.tar.gz",
+      "bundle_bytes": 2894033,
+      "lean_files": 730,
+      "sha256": "325efec29a5a27c56383fe78ba302d55a3444ff14c8b60e82114caab77fd9dec",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:07Z"
+    },
+    "jlebar/vir": {
+      "full_name": "jlebar/vir",
+      "head_sha": "c61e3517a12921395b3c043805844863901a0d60",
+      "bundle": "bundles/jlebar__vir.tar.gz",
+      "bundle_bytes": 30114,
+      "lean_files": 30,
+      "sha256": "94c93b5582494c29762f9ff69dbe6932f6f1bef830e40ccd6d068dea36f13a20",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:07Z"
+    },
+    "hanbunko223/VerImgCmp": {
+      "full_name": "hanbunko223/VerImgCmp",
+      "head_sha": "9cf8656bdf4cbaecc596c21ef7caa3c9061feee8",
+      "bundle": "bundles/hanbunko223__VerImgCmp.tar.gz",
+      "bundle_bytes": 2597426,
+      "lean_files": 299,
+      "sha256": "05e1d0855eeb60f5be6d25e27ed94f08228c8f3305451ada5524c184aa93ed5e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:07Z"
     }
   }
 }
