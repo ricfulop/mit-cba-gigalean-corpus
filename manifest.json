@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-29T06:42:20Z",
+  "updated_at_utc": "2026-12-29T06:42:27Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -68302,6 +68302,156 @@
       "sha256": "1fabb274b62501951209fe435e73bbe2106eaf98615eb521d89ed7a1718020fb",
       "status": "updated",
       "updated_at_utc": "2026-12-29T06:42:10Z"
+    },
+    "gregorycoppola/godel": {
+      "full_name": "gregorycoppola/godel",
+      "head_sha": "bc1d138f77a26bdb3ec0d18908bb73805aa13e89",
+      "bundle": "bundles/gregorycoppola__godel.tar.gz",
+      "bundle_bytes": 7473,
+      "lean_files": 6,
+      "sha256": "11eb73f80e0b3fe771d1c0d8775b9e0a902a0e01c0b6185c4e3e01d4767a4966",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:10Z"
+    },
+    "gmcninch-prof/VERSEIM-2025": {
+      "full_name": "gmcninch-prof/VERSEIM-2025",
+      "head_sha": "2ecece2f0d565de2ac8e07408ecb1d8e7c4cde7a",
+      "bundle": "bundles/gmcninch-prof__VERSEIM-2025.tar.gz",
+      "bundle_bytes": 235428,
+      "lean_files": 151,
+      "sha256": "a83ff905c1631b25db36b75d1a2c1167a598eae12193b41250f0a89023020cd3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:10Z"
+    },
+    "gregorycoppola/sigmoid-transformer-lean": {
+      "full_name": "gregorycoppola/sigmoid-transformer-lean",
+      "head_sha": "28e1918b14d0070f409a796dd36a328e112ed15d",
+      "bundle": "bundles/gregorycoppola__sigmoid-transformer-lean.tar.gz",
+      "bundle_bytes": 6568,
+      "lean_files": 11,
+      "sha256": "98cf69f104cd3f43acc5851e52809306dea3798c9e69054d31efbf52767eb2b4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:10Z"
+    },
+    "gterzian/lean_concurrency": {
+      "full_name": "gterzian/lean_concurrency",
+      "head_sha": "24b1f63e48d473fcd1af57e7294cc454bd281a4f",
+      "bundle": "bundles/gterzian__lean_concurrency.tar.gz",
+      "bundle_bytes": 5681,
+      "lean_files": 4,
+      "sha256": "3103f47c81072a0591f49b191494fa15d32d0324cdec53239665eaf2f147cbfe",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:10Z"
+    },
+    "gzakhour/union-find-lean": {
+      "full_name": "gzakhour/union-find-lean",
+      "head_sha": "30b10fced437377aa7498cc14ccb1d531acd4c32",
+      "bundle": "bundles/gzakhour__union-find-lean.tar.gz",
+      "bundle_bytes": 22333,
+      "lean_files": 4,
+      "sha256": "49b14e218ae0563a9893e1237acdcd0c9addce0fc0ad8597e3a5f98ed3429e04",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:10Z"
+    },
+    "hugh-fox/lean4beginners": {
+      "full_name": "hugh-fox/lean4beginners",
+      "head_sha": "7a1eb1a9cdfa11e91da541d46ba0a84043a787c6",
+      "bundle": "bundles/hugh-fox__lean4beginners.tar.gz",
+      "bundle_bytes": 11740,
+      "lean_files": 16,
+      "sha256": "bfcf3f7adaa1d14b27395806efc5994ea9d128ae8b230b2017725d4c1717b65b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:10Z"
+    },
+    "fairflow/lax-logic-in-lean": {
+      "full_name": "fairflow/lax-logic-in-lean",
+      "head_sha": "053e0ca19e9a80913579df8cd5db61556b113058",
+      "bundle": "bundles/fairflow__lax-logic-in-lean.tar.gz",
+      "bundle_bytes": 4736272,
+      "lean_files": 1423,
+      "sha256": "36adde984b9ee97996b0b577e3a0d56aad40645359d13dad060127ca2b65d1aa",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:11Z"
+    },
+    "imbrem/ln-ssa": {
+      "full_name": "imbrem/ln-ssa",
+      "head_sha": "2103dd46c188d32abbcd48b7311fd8ba8e7deddf",
+      "bundle": "bundles/imbrem__ln-ssa.tar.gz",
+      "bundle_bytes": 3646,
+      "lean_files": 2,
+      "sha256": "d32b7ba7cb44a598e5c76c36136db7f747726aab0c370bd689ab1e8d42cb3014",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:11Z"
+    },
+    "hxrts/ice-nine": {
+      "full_name": "hxrts/ice-nine",
+      "head_sha": "11097e0422518981f397c4d1b45001b8bc0062d9",
+      "bundle": "bundles/hxrts__ice-nine.tar.gz",
+      "bundle_bytes": 213217,
+      "lean_files": 74,
+      "sha256": "47b30aa3dbbbeea9f8981514ad37b04d853d9f4ad96293cea904a37966b02eaa",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:11Z"
+    },
+    "imbrem/ln-stlc": {
+      "full_name": "imbrem/ln-stlc",
+      "head_sha": "69075191d5145131204eed44a8d3e3a6befbee67",
+      "bundle": "bundles/imbrem__ln-stlc.tar.gz",
+      "bundle_bytes": 3378,
+      "lean_files": 3,
+      "sha256": "2e51ee2b68e659e87cff718e612263281c0c168b7ec3bdc3be089baba30294df",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:11Z"
+    },
+    "intgrah/ct": {
+      "full_name": "intgrah/ct",
+      "head_sha": "d3801261f1d49a760476256f51d6011059f4d9e5",
+      "bundle": "bundles/intgrah__ct.tar.gz",
+      "bundle_bytes": 21410,
+      "lean_files": 12,
+      "sha256": "5e3e8c373d3ee7ed17fad0812d29109d92e110ad4eac3ed8418c9290d9d92d40",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:11Z"
+    },
+    "hdmkindom/lean_poc_ex3": {
+      "full_name": "hdmkindom/lean_poc_ex3",
+      "head_sha": "69c4064816ba6f5dbeb2cddf75ee19d2c90a7460",
+      "bundle": "bundles/hdmkindom__lean_poc_ex3.tar.gz",
+      "bundle_bytes": 6315,
+      "lean_files": 2,
+      "sha256": "d295348955db9b8e4949bde06f51fbb4bcaa3f27d37375f151ea42b44e0c56d2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:11Z"
+    },
+    "intgrah/qdt-2": {
+      "full_name": "intgrah/qdt-2",
+      "head_sha": "8cc89df90826307d76d9d31957270d386788bc58",
+      "bundle": "bundles/intgrah__qdt-2.tar.gz",
+      "bundle_bytes": 44076,
+      "lean_files": 43,
+      "sha256": "8a8d7ba2cb65a430d8e61b2503a0ca19cac013439cc35ed8f25f1ef150b39b44",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:11Z"
+    },
+    "janmasrovira/group-theory": {
+      "full_name": "janmasrovira/group-theory",
+      "head_sha": "355b274fd36334d58841809e0a7b43b1a1fad82d",
+      "bundle": "bundles/janmasrovira__group-theory.tar.gz",
+      "bundle_bytes": 1367,
+      "lean_files": 1,
+      "sha256": "79809d8f228856debabaca126e9bf8c210635499d8890186ca76951f21ebe1f4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:11Z"
+    },
+    "jasondavies/floating-point-binary-gcd": {
+      "full_name": "jasondavies/floating-point-binary-gcd",
+      "head_sha": "6586d182e0737506f6ad7ba62e2d42de9ee79210",
+      "bundle": "bundles/jasondavies__floating-point-binary-gcd.tar.gz",
+      "bundle_bytes": 18363,
+      "lean_files": 2,
+      "sha256": "014e141b75cc08ff63571abb544f482936cffad0164c48257ea6362c724bb0c9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:11Z"
     }
   }
 }
