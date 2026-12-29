@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-29T18:36:47Z",
+  "updated_at_utc": "2026-12-29T18:36:54Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -18795,13 +18795,13 @@
     },
     "mathdiscoveries/three-vector-rademacher-complexity-bound": {
       "full_name": "mathdiscoveries/three-vector-rademacher-complexity-bound",
-      "head_sha": "94fca5a0bcc744d76dd5ed9ed0ea536700b1d315",
+      "head_sha": "a3cd6ade30db1ff135e1aba03e4ccb55ba71fccb",
       "bundle": "bundles/mathdiscoveries__three-vector-rademacher-complexity-bound.tar.gz",
-      "bundle_bytes": 27517,
+      "bundle_bytes": 27515,
       "lean_files": 7,
-      "sha256": "f95ef8a5509058463f07a5ba6621b8e05b1c5090539c3570b3a3b462c1263df6",
+      "sha256": "613884aa9ffbbdbe55fabb3830ad1624c17bd9fc4e6bad71fb2c2b2e0eb17231",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:34:19Z"
+      "updated_at_utc": "2026-12-29T18:36:16Z"
     },
     "math-optimization-problems/c49a-sunflower-capacity": {
       "full_name": "math-optimization-problems/c49a-sunflower-capacity",
@@ -19135,13 +19135,13 @@
     },
     "mathdiscoveries/exact-one-carry-pascal-cliques": {
       "full_name": "mathdiscoveries/exact-one-carry-pascal-cliques",
-      "head_sha": "5aa833abaacaea5d0aa55514c851f7a56bcc785d",
+      "head_sha": "77d5455f6654a0ca71f93931ff17461626662c64",
       "bundle": "bundles/mathdiscoveries__exact-one-carry-pascal-cliques.tar.gz",
-      "bundle_bytes": 41073,
+      "bundle_bytes": 41049,
       "lean_files": 18,
-      "sha256": "f75ea8e7219aa1ea405985a5e30153191893b8d3e49ff2a12a1209de1f3bfd95",
+      "sha256": "0612ffd0888ae3d93e0b376dd0491a3a1aff45ca8e9d8012595044413fd2134a",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:34:19Z"
+      "updated_at_utc": "2026-12-29T18:36:18Z"
     },
     "lowrank/square-root-boundary-lean": {
       "full_name": "lowrank/square-root-boundary-lean",
@@ -22005,13 +22005,13 @@
     },
     "mathdiscoveries/calibrated-pvg-refinement-paradox": {
       "full_name": "mathdiscoveries/calibrated-pvg-refinement-paradox",
-      "head_sha": "c297604e745e88619d4a2d1107c7b55d6654b58c",
+      "head_sha": "adcf7ea7e7315efc2092f0f52cf60513a54e8d4f",
       "bundle": "bundles/mathdiscoveries__calibrated-pvg-refinement-paradox.tar.gz",
-      "bundle_bytes": 66428,
+      "bundle_bytes": 66433,
       "lean_files": 10,
-      "sha256": "7ac0872f1716fc705883e563aff063ea09d5976e43a6c87cdd28d295c039bb88",
+      "sha256": "f350c7dd7cd41931c4ebe06492389fd4dba70dcb1e9013ef6e824c14875fa974",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T18:34:43Z"
+      "updated_at_utc": "2026-12-29T18:36:17Z"
     },
     "silverdavi/lonely-runner-beyond2k-palomar": {
       "full_name": "silverdavi/lonely-runner-beyond2k-palomar",
@@ -26965,13 +26965,13 @@
     },
     "mathdiscoveries/arxiv-1504-06239-corrales-valencia-conj-4-11": {
       "full_name": "mathdiscoveries/arxiv-1504-06239-corrales-valencia-conj-4-11",
-      "head_sha": "90181321de87b704a43c5de95b37219ef4cf18d7",
+      "head_sha": "c41f646a521902dd7529c2a22ecde19668e530a8",
       "bundle": "bundles/mathdiscoveries__arxiv-1504-06239-corrales-valencia-conj-4-11.tar.gz",
-      "bundle_bytes": 67643,
+      "bundle_bytes": 68009,
       "lean_files": 10,
-      "sha256": "0de3de74fccc288008bfab07604c4284d4b0767237741d70a97530f15dd912c3",
+      "sha256": "bea571fca87e4f9dbbed9c2d15dd41cb96b1a2e9e0fb663aa705f0cc3aad66aa",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T12:34:31Z"
+      "updated_at_utc": "2026-12-29T18:36:17Z"
     },
     "math-optimization-problems/c106a-cerny-reset-threshold": {
       "full_name": "math-optimization-problems/c106a-cerny-reset-threshold",
@@ -40675,13 +40675,13 @@
     },
     "mathdiscoveries/dobbins-lee-order-type-three-interior": {
       "full_name": "mathdiscoveries/dobbins-lee-order-type-three-interior",
-      "head_sha": "8187323fc03f2a059590dbfe27dcc6f8fb6ff5bd",
+      "head_sha": "183f2862af21098a9662cc237b8abe35fcf5cb33",
       "bundle": "bundles/mathdiscoveries__dobbins-lee-order-type-three-interior.tar.gz",
-      "bundle_bytes": 42159,
+      "bundle_bytes": 42170,
       "lean_files": 10,
-      "sha256": "f611820c7e2e6cd558382f69934d443a8a108457acfd6a8af9fdde87010e7d09",
+      "sha256": "585518f719376a0150c641edfffee025bb655b3805ad7e5349ab927c65d04d8b",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:42:18Z"
+      "updated_at_utc": "2026-12-29T18:36:17Z"
     },
     "Arthur742Ramos/quantitative-individual-sufficiency-lean": {
       "full_name": "Arthur742Ramos/quantitative-individual-sufficiency-lean",
@@ -40785,13 +40785,13 @@
     },
     "mathdiscoveries/fibonacci-sum-permutations": {
       "full_name": "mathdiscoveries/fibonacci-sum-permutations",
-      "head_sha": "3513495f1a08291ca813b5a4d570156914cd6d7c",
+      "head_sha": "5bca7c65af8d35eb01de19ad25716f8463711ec1",
       "bundle": "bundles/mathdiscoveries__fibonacci-sum-permutations.tar.gz",
-      "bundle_bytes": 41814,
+      "bundle_bytes": 41886,
       "lean_files": 10,
-      "sha256": "4a25e0c635be07b65d562d31749b4cffdbc676a8fa74ff18638dd55acc0b5fe8",
+      "sha256": "08c7e3c9faa578509f0a19b3bd4e9a975106b557406047c6c90314d999f34b1a",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:34:19Z"
+      "updated_at_utc": "2026-12-29T18:36:17Z"
     },
     "david44hello/paper_diameters-order-chain-polytopes": {
       "full_name": "david44hello/paper_diameters-order-chain-polytopes",
@@ -67015,13 +67015,13 @@
     },
     "TurbulenceChaos/lean4-note": {
       "full_name": "TurbulenceChaos/lean4-note",
-      "head_sha": "0dddf978d037b51fa42df475bbec19e179458e99",
+      "head_sha": "b13f7f6633e6de9aec20219fd224405b097cdd58",
       "bundle": "bundles/TurbulenceChaos__lean4-note.tar.gz",
-      "bundle_bytes": 30411,
+      "bundle_bytes": 31116,
       "lean_files": 9,
-      "sha256": "d5c99e141f0aca008e0c60369e0d7d328564712ea55a42f81861a5ffbd9a834b",
+      "sha256": "db8383b4a7b326c2f52ac414f0b81e36c3420353296e563804645eaa92aae6a4",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T18:34:43Z"
+      "updated_at_utc": "2026-12-29T18:36:17Z"
     },
     "mathdiscoveries/homometric-planar-lattice-convex-sets": {
       "full_name": "mathdiscoveries/homometric-planar-lattice-convex-sets",
@@ -71922,6 +71922,86 @@
       "sha256": "86254a1f58cb40bc2e2db4c3732c90ecf0d92c1535fc5a44c2b94a2e3a65d9d7",
       "status": "updated",
       "updated_at_utc": "2026-12-29T18:36:16Z"
+    },
+    "BenFrohman/r3-biot-savart-stream": {
+      "full_name": "BenFrohman/r3-biot-savart-stream",
+      "head_sha": "f6a90214002c4a2d3aad1bb068dd7b2b8c633dfd",
+      "bundle": "bundles/BenFrohman__r3-biot-savart-stream.tar.gz",
+      "bundle_bytes": 16813,
+      "lean_files": 7,
+      "sha256": "bdf77ede8d765e243ca26a187a7b0123fdcd278f581c77b96c936807b9173767",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:17Z"
+    },
+    "AIandLabor/formal-conjectures-lint": {
+      "full_name": "AIandLabor/formal-conjectures-lint",
+      "head_sha": "4880e74f4ba542704328a5b6d15562424d6824fa",
+      "bundle": "bundles/AIandLabor__formal-conjectures-lint.tar.gz",
+      "bundle_bytes": 6351,
+      "lean_files": 2,
+      "sha256": "73b6a58d974393bbd63c43d5efdfa9653ac98528433764d7eb62db2f50594973",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:17Z"
+    },
+    "BenFrohman/global-from-local-restart": {
+      "full_name": "BenFrohman/global-from-local-restart",
+      "head_sha": "4ee8bbe55b600412a8a2894c76f7868bd34067ea",
+      "bundle": "bundles/BenFrohman__global-from-local-restart.tar.gz",
+      "bundle_bytes": 6690,
+      "lean_files": 3,
+      "sha256": "9b28ff0148d1f4dfbaaa8cc3411068a807d414bc9d0b2de56c00b9758d0dc92b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:17Z"
+    },
+    "BenFrohman/collatz-terras-density": {
+      "full_name": "BenFrohman/collatz-terras-density",
+      "head_sha": "76ae5f369d094341b57f37db9a28cfdbfb1247c0",
+      "bundle": "bundles/BenFrohman__collatz-terras-density.tar.gz",
+      "bundle_bytes": 8488,
+      "lean_files": 8,
+      "sha256": "e976532c2d8902a702a591554720606a6e27a55b356f5f21f38a76e7df3eb51d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:17Z"
+    },
+    "BenFrohman/p2q-genus3-curve": {
+      "full_name": "BenFrohman/p2q-genus3-curve",
+      "head_sha": "5221a35a5804fe58241199d7a5cb73d1c2ffb518",
+      "bundle": "bundles/BenFrohman__p2q-genus3-curve.tar.gz",
+      "bundle_bytes": 27167,
+      "lean_files": 14,
+      "sha256": "7c1a83c09db33caf75ab93a1c54ecf4214e68488333ba398d4c210a335d6e3d3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:17Z"
+    },
+    "yuhangshi888/erdos-944-lean": {
+      "full_name": "yuhangshi888/erdos-944-lean",
+      "head_sha": "eafb444ee43d34b3b099873393c1d34381765029",
+      "bundle": "bundles/yuhangshi888__erdos-944-lean.tar.gz",
+      "bundle_bytes": 122480,
+      "lean_files": 81,
+      "sha256": "78ea2cf0d689807431e13e0c3ef5c33702308e26fb9c2758ae8c2e5db69ea3ee",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:18Z"
+    },
+    "dgjszy/polytope-spr-proof": {
+      "full_name": "dgjszy/polytope-spr-proof",
+      "head_sha": "1d77158034f4613432d0b1b1450ef7aaa4a94d09",
+      "bundle": "bundles/dgjszy__polytope-spr-proof.tar.gz",
+      "bundle_bytes": 165965,
+      "lean_files": 84,
+      "sha256": "a90997976f1f67cdc778af1a0f01447c6d3a40a272b6a1c06c9b05a164167af4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:18Z"
+    },
+    "cw-ggg/IBMS-BMS-Lean": {
+      "full_name": "cw-ggg/IBMS-BMS-Lean",
+      "head_sha": "0e31e95c57ca199f44b6ecd1f5b306e884c90cfc",
+      "bundle": "bundles/cw-ggg__IBMS-BMS-Lean.tar.gz",
+      "bundle_bytes": 177121,
+      "lean_files": 46,
+      "sha256": "67d73702ac5c8f8e6e2d45be1d2dac400119c755de9db5b8d7374f03b7deba89",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:18Z"
     }
   }
 }
