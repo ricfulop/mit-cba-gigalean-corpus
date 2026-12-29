@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-29T18:36:15Z",
+  "updated_at_utc": "2026-12-29T18:36:23Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -71442,6 +71442,156 @@
       "sha256": "05e1d0855eeb60f5be6d25e27ed94f08228c8f3305451ada5524c184aa93ed5e",
       "status": "updated",
       "updated_at_utc": "2026-12-29T18:36:07Z"
+    },
+    "kiranandcode/cleango": {
+      "full_name": "kiranandcode/cleango",
+      "head_sha": "da826f391551a99399b3ab49bda4a54e2f74cfbc",
+      "bundle": "bundles/kiranandcode__cleango.tar.gz",
+      "bundle_bytes": 16179,
+      "lean_files": 16,
+      "sha256": "5f6916ea0ea7d4a75934c6f53eab5f5115fe34f349537464e8b77c73f1501dc3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:07Z"
+    },
+    "junwei-lu/Lean-Asymptotic-Statistical-Theory": {
+      "full_name": "junwei-lu/Lean-Asymptotic-Statistical-Theory",
+      "head_sha": "8e7f22c88cc3280e898005b6445d94c581dd8b4d",
+      "bundle": "bundles/junwei-lu__Lean-Asymptotic-Statistical-Theory.tar.gz",
+      "bundle_bytes": 926469,
+      "lean_files": 154,
+      "sha256": "8eaac9b067eb536e6d71da3989019584a3cdfaacd50b454db0a35af6109888a3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:07Z"
+    },
+    "kiranandcode/lean-fuzz": {
+      "full_name": "kiranandcode/lean-fuzz",
+      "head_sha": "6d326a6a5ec0dc2d3dda0fcac46c8b72f062cf98",
+      "bundle": "bundles/kiranandcode__lean-fuzz.tar.gz",
+      "bundle_bytes": 28193,
+      "lean_files": 14,
+      "sha256": "c9135aab89bbf55511c66d0f64f357507888196ca149d32c164a93be963ca52f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:07Z"
+    },
+    "lefterislazar/EVMLean": {
+      "full_name": "lefterislazar/EVMLean",
+      "head_sha": "771bd5bfa1043f8bfec69bba2f6f4c71e12fdcc0",
+      "bundle": "bundles/lefterislazar__EVMLean.tar.gz",
+      "bundle_bytes": 237285,
+      "lean_files": 82,
+      "sha256": "12ca039aca0e92a630f4adc3992d99af404f9c8e8e137697b9b6f06f581e06ae",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:08Z"
+    },
+    "leodemoura/ETAPSTutorial2026": {
+      "full_name": "leodemoura/ETAPSTutorial2026",
+      "head_sha": "6390ca8c9aabe2c2b143ddaf4cf12a38689f3f06",
+      "bundle": "bundles/leodemoura__ETAPSTutorial2026.tar.gz",
+      "bundle_bytes": 24133,
+      "lean_files": 13,
+      "sha256": "d591aaef16827279258a2272e73c96d88db78cdb12ddbb4afb7383eeb757b63c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:08Z"
+    },
+    "gosuda/bitcoin-rs": {
+      "full_name": "gosuda/bitcoin-rs",
+      "head_sha": "5a50540dde24c03c346ccf0fcf7df83be5987a6d",
+      "bundle": "bundles/gosuda__bitcoin-rs.tar.gz",
+      "bundle_bytes": 80617,
+      "lean_files": 33,
+      "sha256": "e5c450f106bccc66d7a4ee6f75613f2fdc212968ac878e2e4e68a1ca19bbf045",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:08Z"
+    },
+    "liuchengwucn/discover-and-prove": {
+      "full_name": "liuchengwucn/discover-and-prove",
+      "head_sha": "6dd99de41d837426f67967cea5b667143414afc9",
+      "bundle": "bundles/liuchengwucn__discover-and-prove.tar.gz",
+      "bundle_bytes": 203137,
+      "lean_files": 760,
+      "sha256": "f7285b36199405ee126b0ba37dff85344059c73a17fed98147d8e3d6bf454d1a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:08Z"
+    },
+    "logsem/iris-tutorial-lean": {
+      "full_name": "logsem/iris-tutorial-lean",
+      "head_sha": "0b01b32632ece457dbe530672c2ea5cdff642103",
+      "bundle": "bundles/logsem__iris-tutorial-lean.tar.gz",
+      "bundle_bytes": 27205,
+      "lean_files": 25,
+      "sha256": "c327d03cd03956a691a42b0325c47a289cde26a93ec365bf639bf21a12bd5369",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:08Z"
+    },
+    "manman4/LeanMathAtlas": {
+      "full_name": "manman4/LeanMathAtlas",
+      "head_sha": "c6ec93594f406562eafe3a4a8d12b5006486ca78",
+      "bundle": "bundles/manman4__LeanMathAtlas.tar.gz",
+      "bundle_bytes": 42534,
+      "lean_files": 201,
+      "sha256": "bb1db46ed2de6aac48f67d38a230efcd096eb097aba329f4388306886216cf70",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:08Z"
+    },
+    "mathTensor/AI4Math-Putnam2025": {
+      "full_name": "mathTensor/AI4Math-Putnam2025",
+      "head_sha": "35279ef7f469f002aa2cbe90e8b3f7e5a849567b",
+      "bundle": "bundles/mathTensor__AI4Math-Putnam2025.tar.gz",
+      "bundle_bytes": 59107,
+      "lean_files": 25,
+      "sha256": "c32b4aea03338199ed6b5e76d40b260b306c33b5265041dd473e41361fa019a2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:09Z"
+    },
+    "mathlib-initiative/semantic_hash": {
+      "full_name": "mathlib-initiative/semantic_hash",
+      "head_sha": "0496f6d7b650cb03c9ffc61089ffd400dfd98564",
+      "bundle": "bundles/mathlib-initiative__semantic_hash.tar.gz",
+      "bundle_bytes": 47103,
+      "lean_files": 17,
+      "sha256": "36cd5c77ecd4cbbd26dc9cac1e92ac9e5848e4725fd611521cd81bb163b7314c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:09Z"
+    },
+    "kmehltretter82/foundations-of-computation-lean": {
+      "full_name": "kmehltretter82/foundations-of-computation-lean",
+      "head_sha": "ceb93565c627d762db760c64517628d2379d7c11",
+      "bundle": "bundles/kmehltretter82__foundations-of-computation-lean.tar.gz",
+      "bundle_bytes": 3014643,
+      "lean_files": 1078,
+      "sha256": "bd3de28680f8ad650e53b6effcab8069e37e4aad2bc4dfbb1481132c2c3ebf28",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:09Z"
+    },
+    "mathlib-initiative/sum_product": {
+      "full_name": "mathlib-initiative/sum_product",
+      "head_sha": "80e4127a67742659d521466204c6d2d7e0ca2b3f",
+      "bundle": "bundles/mathlib-initiative__sum_product.tar.gz",
+      "bundle_bytes": 267027,
+      "lean_files": 26,
+      "sha256": "ddbf0dd9f21db8580e8297cda39d947bc1baa05235f090f366607bde9e6c5f3b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:09Z"
+    },
+    "nishant7309/rich-lines": {
+      "full_name": "nishant7309/rich-lines",
+      "head_sha": "d007bb4a42d2ad2940bee53d7dbf1bebff004e71",
+      "bundle": "bundles/nishant7309__rich-lines.tar.gz",
+      "bundle_bytes": 490800,
+      "lean_files": 75,
+      "sha256": "e4c6e32846b07ab2b086e0fdc56e6bc412174eb00df289e100ec7bd325650f40",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:09Z"
+    },
+    "no-witness-labs/formal_verification_lean4_course": {
+      "full_name": "no-witness-labs/formal_verification_lean4_course",
+      "head_sha": "185c84665674bb49eba10291d55e27183c7fd42a",
+      "bundle": "bundles/no-witness-labs__formal_verification_lean4_course.tar.gz",
+      "bundle_bytes": 6071,
+      "lean_files": 9,
+      "sha256": "7a57e7bdfaeb3555440eaac535335035d703ca7d02a0d94a871e770d762e7f7e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T18:36:09Z"
     }
   }
 }
