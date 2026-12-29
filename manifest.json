@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-29T06:42:55Z",
+  "updated_at_utc": "2026-12-29T06:42:59Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -26175,13 +26175,13 @@
     },
     "mathdiscoveries/diameter-of-the-two-color-necklace-swap-graph": {
       "full_name": "mathdiscoveries/diameter-of-the-two-color-necklace-swap-graph",
-      "head_sha": "35a1b8fc6271a5acb2c9a133d51cbfac0140d1a8",
+      "head_sha": "a4d93f6382cefa1b84be523bb8e0ca1ca6a9ef80",
       "bundle": "bundles/mathdiscoveries__diameter-of-the-two-color-necklace-swap-graph.tar.gz",
-      "bundle_bytes": 32426,
+      "bundle_bytes": 33777,
       "lean_files": 21,
-      "sha256": "586bbdf232c3695a9a5bb35d0f9e3f1f0dc658cd8c7b8f1281b8ab7929da40b7",
+      "sha256": "018d9478d8c82bcef6a5ded0ea2b7f00bac471a3481143999b10f20774a0255b",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T12:38:31Z"
+      "updated_at_utc": "2026-12-29T06:42:18Z"
     },
     "patators-commits/erdos-30-sidon-5a-all-n": {
       "full_name": "patators-commits/erdos-30-sidon-5a-all-n",
@@ -28315,13 +28315,13 @@
     },
     "mathdiscoveries/matching-query-complexity-sharp-constants-converse": {
       "full_name": "mathdiscoveries/matching-query-complexity-sharp-constants-converse",
-      "head_sha": "1364d1a9f74fec5d3b5e3b1cabda91b695446584",
+      "head_sha": "26c6429b226698eb64d2eafb00df04bab8616dde",
       "bundle": "bundles/mathdiscoveries__matching-query-complexity-sharp-constants-converse.tar.gz",
-      "bundle_bytes": 72976,
+      "bundle_bytes": 72865,
       "lean_files": 11,
-      "sha256": "25c0d8e3c82096a838abd03d6b70828b4adc31dca7162954be6993fbd18ed103",
+      "sha256": "532855908a9400f9bf5c82deb1c8fbaefebab8e1104a67128428cfb729a58c73",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:34:18Z"
+      "updated_at_utc": "2026-12-29T06:42:18Z"
     },
     "mathdiscoveries/arxiv-1711-04292-cyclic-deficiency-graphs": {
       "full_name": "mathdiscoveries/arxiv-1711-04292-cyclic-deficiency-graphs",
@@ -35475,13 +35475,13 @@
     },
     "b-vignali/limits-linear-extensions-lean": {
       "full_name": "b-vignali/limits-linear-extensions-lean",
-      "head_sha": "8dddffcc03f7ce1e21b389aa9d379d6054812002",
+      "head_sha": "7de19a077ffeefa8f0d80e3da8ba57cef6ba9f48",
       "bundle": "bundles/b-vignali__limits-linear-extensions-lean.tar.gz",
-      "bundle_bytes": 101662,
+      "bundle_bytes": 101660,
       "lean_files": 26,
-      "sha256": "dc41fc247edb0d210df8c66c6bef29051d12bfab0f24ebe0e5dbadfceaa8c36f",
+      "sha256": "bf7b3d9e76d33bb9789ce1b0612ec974510b4d3e4657781e952f083dec2d3580",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:11Z"
+      "updated_at_utc": "2026-12-29T06:42:18Z"
     },
     "p-gourseaud/odd_perfect_top_primes": {
       "full_name": "p-gourseaud/odd_perfect_top_primes",
@@ -40675,13 +40675,13 @@
     },
     "mathdiscoveries/dobbins-lee-order-type-three-interior": {
       "full_name": "mathdiscoveries/dobbins-lee-order-type-three-interior",
-      "head_sha": "964a3b3db8733b4fca82dc426785c86ba03b61d6",
+      "head_sha": "8187323fc03f2a059590dbfe27dcc6f8fb6ff5bd",
       "bundle": "bundles/mathdiscoveries__dobbins-lee-order-type-three-interior.tar.gz",
-      "bundle_bytes": 42046,
+      "bundle_bytes": 42159,
       "lean_files": 10,
-      "sha256": "f64c02cc8ca626ba0221cebf1a0aad05ac7c78028349f05d72c68d2b29627755",
+      "sha256": "f611820c7e2e6cd558382f69934d443a8a108457acfd6a8af9fdde87010e7d09",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T06:49:22Z"
+      "updated_at_utc": "2026-12-29T06:42:18Z"
     },
     "Arthur742Ramos/quantitative-individual-sufficiency-lean": {
       "full_name": "Arthur742Ramos/quantitative-individual-sufficiency-lean",
@@ -57495,13 +57495,13 @@
     },
     "0xNyk/txv2-lean": {
       "full_name": "0xNyk/txv2-lean",
-      "head_sha": "44aa381ae3cabb84df9c0be1f7fc8726b8b2eab5",
+      "head_sha": "c72a0bb208eff48a8a869886e5276742ea204c51",
       "bundle": "bundles/0xNyk__txv2-lean.tar.gz",
-      "bundle_bytes": 33265,
+      "bundle_bytes": 33697,
       "lean_files": 7,
-      "sha256": "24d94b2dbb1d93078683d9ed39e95b8e43e08c0fd223682dc8abb549201b7b53",
+      "sha256": "3d2e849476c0139fd6f20356e5b477a352e8b24bbf2902f468e692bd1702bb68",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T00:48:30Z"
+      "updated_at_utc": "2026-12-29T06:42:18Z"
     },
     "leanprover-community/lean-sensitivity": {
       "full_name": "leanprover-community/lean-sensitivity",
@@ -69122,6 +69122,106 @@
       "sha256": "26f3a56bec4e69b861a497774db249406cd0c2b2d1c182212980af6377369a7b",
       "status": "updated",
       "updated_at_utc": "2026-12-29T06:42:18Z"
+    },
+    "lunar-starlight/triposes": {
+      "full_name": "lunar-starlight/triposes",
+      "head_sha": "b8757dc6e57879c34dbe68f91cd583ee695d4df0",
+      "bundle": "bundles/lunar-starlight__triposes.tar.gz",
+      "bundle_bytes": 14564,
+      "lean_files": 9,
+      "sha256": "9a924c2b453af114b74f56094891a6f8fa7b58320f45099c1ee35299bd8a4310",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:18Z"
+    },
+    "RaitoBezarius/avl-verification": {
+      "full_name": "RaitoBezarius/avl-verification",
+      "head_sha": "69e7653d313773304939de58c575595ece3aa034",
+      "bundle": "bundles/RaitoBezarius__avl-verification.tar.gz",
+      "bundle_bytes": 6511,
+      "lean_files": 10,
+      "sha256": "94d60def98d13918d869d6a3e92eae9bc6e5e675f60dee1e4c2d9f0a59b5f098",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:18Z"
+    },
+    "namin/LeanSketcher": {
+      "full_name": "namin/LeanSketcher",
+      "head_sha": "660e6cc85198571540907b796fad5022a93e9c14",
+      "bundle": "bundles/namin__LeanSketcher.tar.gz",
+      "bundle_bytes": 10857,
+      "lean_files": 11,
+      "sha256": "aece0600d86954a838cba3aeb28c287bda7618cf4e16cfbb78e7dd97768c337b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:18Z"
+    },
+    "brandonw3612/LeanZKCEC": {
+      "full_name": "brandonw3612/LeanZKCEC",
+      "head_sha": "bafa56ade0570f20c193685da2c6bd86bcc27ca0",
+      "bundle": "bundles/brandonw3612__LeanZKCEC.tar.gz",
+      "bundle_bytes": 45112,
+      "lean_files": 23,
+      "sha256": "7585dd07ac47947541d8917a2206a036c5ab3de061a4425934a47e7e140048c2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:18Z"
+    },
+    "leanprover/adt": {
+      "full_name": "leanprover/adt",
+      "head_sha": "0db873961f2a8b58bd77ff2bc9ae9656ad0da84a",
+      "bundle": "bundles/leanprover__adt.tar.gz",
+      "bundle_bytes": 44475,
+      "lean_files": 20,
+      "sha256": "7ea5ae5dc21653bc1b0f5d418d98a1e4ec8b4c1eee0b8f34bfbe83aa2b3ea4cb",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:18Z"
+    },
+    "nastyakrass/Lean": {
+      "full_name": "nastyakrass/Lean",
+      "head_sha": "45c80b8ed3cde91135b5213a8fcbc2bdb47b7d7e",
+      "bundle": "bundles/nastyakrass__Lean.tar.gz",
+      "bundle_bytes": 101623,
+      "lean_files": 42,
+      "sha256": "b985c8bd9bcf0b9f5d16e7ff5c647057140683c67ab50993ac777ede0ad26c79",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:19Z"
+    },
+    "wildwestrom/smoothstep-curve-proof": {
+      "full_name": "wildwestrom/smoothstep-curve-proof",
+      "head_sha": "f72cce80bc7f2914ff57b963d3388c478ca0b6f4",
+      "bundle": "bundles/wildwestrom__smoothstep-curve-proof.tar.gz",
+      "bundle_bytes": 21406,
+      "lean_files": 8,
+      "sha256": "5e1760cbe9094728d282fa2987e75eb8919f7a48b0a96c27bd5ade1cf946141f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:19Z"
+    },
+    "keithadler/lean-linter": {
+      "full_name": "keithadler/lean-linter",
+      "head_sha": "08c152c96f399edfd7abcec782406d6f535e7ea2",
+      "bundle": "bundles/keithadler__lean-linter.tar.gz",
+      "bundle_bytes": 36663,
+      "lean_files": 22,
+      "sha256": "3da72a95941b1394962d28d12358e63972c3ab65e51711b585b31c831a3999df",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:19Z"
+    },
+    "LeastAuthority/WHIR": {
+      "full_name": "LeastAuthority/WHIR",
+      "head_sha": "9600448dccea5c00489f864e063355b4fe54d7b4",
+      "bundle": "bundles/LeastAuthority__WHIR.tar.gz",
+      "bundle_bytes": 7660,
+      "lean_files": 9,
+      "sha256": "9948b112a41ff0fbc9bdd8c45e3a5d43e77776b2ef17ceb4baa9745bafc4df1d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:19Z"
+    },
+    "dkunert/three-gap-theorem-lean": {
+      "full_name": "dkunert/three-gap-theorem-lean",
+      "head_sha": "96e88a67b29a7ade8d4543a051979a0f7ad933df",
+      "bundle": "bundles/dkunert__three-gap-theorem-lean.tar.gz",
+      "bundle_bytes": 21537,
+      "lean_files": 1,
+      "sha256": "b3aefdf1c6a2c4c8b9856db6306dd202c3ad2517b9603a2fd39d51ce8001a535",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:19Z"
     }
   }
 }
