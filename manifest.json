@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-28T18:49:55Z",
+  "updated_at_utc": "2026-12-29T06:42:03Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -67702,6 +67702,156 @@
       "sha256": "2bad480b8cab1480642964e54f6ec864ab7451df4920ff7e0395be5c723c4e61",
       "status": "updated",
       "updated_at_utc": "2026-12-28T18:49:14Z"
+    },
+    "Abstract36/TASM-Chain-Core-Kernel": {
+      "full_name": "Abstract36/TASM-Chain-Core-Kernel",
+      "head_sha": "516856a2323eab1afde70012f7c7313125e791e8",
+      "bundle": "bundles/Abstract36__TASM-Chain-Core-Kernel.tar.gz",
+      "bundle_bytes": 4644,
+      "lean_files": 2,
+      "sha256": "a362b88c2014e133cb722fcff639ba265a2c2e88c8aaa9a94fcc1ab2c38af32c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:02Z"
+    },
+    "AxelDlv00/hgraph": {
+      "full_name": "AxelDlv00/hgraph",
+      "head_sha": "88e9c2877102b4984029874a8a51e37f9474dfa6",
+      "bundle": "bundles/AxelDlv00__hgraph.tar.gz",
+      "bundle_bytes": 10752,
+      "lean_files": 3,
+      "sha256": "6b013c885113598512fc9e754f01183390d9f6bfbab6d10f7819ee565214e5e2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:02Z"
+    },
+    "BlackHC/lean-codex-formalization": {
+      "full_name": "BlackHC/lean-codex-formalization",
+      "head_sha": "1fcb15cb69da5f2a69f6ce07a0c017a3e68cc7d6",
+      "bundle": "bundles/BlackHC__lean-codex-formalization.tar.gz",
+      "bundle_bytes": 24175,
+      "lean_files": 6,
+      "sha256": "a43ebe8bc83515523bdafd8a2d7e846b643e2ef99c82c91ede07ad5cb9a14357",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:02Z"
+    },
+    "Brian-Nugent/Nugent_Lean": {
+      "full_name": "Brian-Nugent/Nugent_Lean",
+      "head_sha": "5fe6e1667aa0f3d0484ce37fa7dba565ed44e12a",
+      "bundle": "bundles/Brian-Nugent__Nugent_Lean.tar.gz",
+      "bundle_bytes": 117644,
+      "lean_files": 88,
+      "sha256": "eed23917fc8b83ed960ad62b3919c5e51823963fdf19955c9fc63fc26e35ac73",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:02Z"
+    },
+    "ChihChengLiang/arrow": {
+      "full_name": "ChihChengLiang/arrow",
+      "head_sha": "758398779decc66d2830a70b02597b0f22030181",
+      "bundle": "bundles/ChihChengLiang__arrow.tar.gz",
+      "bundle_bytes": 15966,
+      "lean_files": 3,
+      "sha256": "dec2fa2579c25cfed583d2b7a03cf13f8dd87fc0949874467f6f037ee3982312",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:02Z"
+    },
+    "BryceT233/power-series-ring-is-noetherian-": {
+      "full_name": "BryceT233/power-series-ring-is-noetherian-",
+      "head_sha": "0a127777d6d463b970d7804cd2c951739397a5e1",
+      "bundle": "bundles/BryceT233__power-series-ring-is-noetherian-.tar.gz",
+      "bundle_bytes": 13310,
+      "lean_files": 3,
+      "sha256": "268e3d8870050641eade9f8ce9885a0ee28f5752708666d93a22e660a669e784",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:02Z"
+    },
+    "ClockworksCompute/ccc": {
+      "full_name": "ClockworksCompute/ccc",
+      "head_sha": "6a9d1a1eca80e15ba561184dca8f6f4a5eb6644d",
+      "bundle": "bundles/ClockworksCompute__ccc.tar.gz",
+      "bundle_bytes": 165125,
+      "lean_files": 61,
+      "sha256": "dfd42a4896b9708670ffa57eb25eee8bbbabeb65750be4dc605769123f08ec25",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:02Z"
+    },
+    "Communication-Complexity-Group-Project/communication-complexity-lean": {
+      "full_name": "Communication-Complexity-Group-Project/communication-complexity-lean",
+      "head_sha": "02942c34d9be493ac64037d2104dae9d5d09d0a3",
+      "bundle": "bundles/Communication-Complexity-Group-Project__communication-complexity-lean.tar.gz",
+      "bundle_bytes": 133627,
+      "lean_files": 47,
+      "sha256": "1a868790030fb2f619150be1d4f64851c554dceac857d49070185bce3b517ff8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:02Z"
+    },
+    "Commutator-IO/EulerArchivesProofs": {
+      "full_name": "Commutator-IO/EulerArchivesProofs",
+      "head_sha": "86565b4e0d1cc077ff5c708f9693710cb11503f4",
+      "bundle": "bundles/Commutator-IO__EulerArchivesProofs.tar.gz",
+      "bundle_bytes": 833895,
+      "lean_files": 315,
+      "sha256": "87a2434085ba31d0791625ba6b9c281bce7693e88c6bb2f4332a79d9eedb36fa",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:02Z"
+    },
+    "Dessertion/CO739-public": {
+      "full_name": "Dessertion/CO739-public",
+      "head_sha": "42fb6eac3017b1bbb40e424471d84900f807c0c6",
+      "bundle": "bundles/Dessertion__CO739-public.tar.gz",
+      "bundle_bytes": 19823,
+      "lean_files": 8,
+      "sha256": "8c581f23535b4481b23e353f479564c5dd1d6f8f002fc45bef64517dcb860f2e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:02Z"
+    },
+    "Fletterio/C-compiler": {
+      "full_name": "Fletterio/C-compiler",
+      "head_sha": "e2455cf0536660c64081a55421de9cf27b6bbc1f",
+      "bundle": "bundles/Fletterio__C-compiler.tar.gz",
+      "bundle_bytes": 155113,
+      "lean_files": 22,
+      "sha256": "adb1ce77aae1fb1613312f3a105e5cc7b1b2ebfce8b5c6888d7b53d6aa8909e1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:02Z"
+    },
+    "FordUniver/lean-comp-bench": {
+      "full_name": "FordUniver/lean-comp-bench",
+      "head_sha": "f0e3b8e92806569d12a5d1142c688ef6160a34b2",
+      "bundle": "bundles/FordUniver__lean-comp-bench.tar.gz",
+      "bundle_bytes": 8799,
+      "lean_files": 15,
+      "sha256": "58efb5d895f41ce3526f143e3177e5b02db0528b1851c7dbe78fb2e43b3f0b08",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:03Z"
+    },
+    "GihanMarasinghaOrg/modern-maths-game4": {
+      "full_name": "GihanMarasinghaOrg/modern-maths-game4",
+      "head_sha": "f0e1dfeb414f436659683721cc48fdef1b0b78c8",
+      "bundle": "bundles/GihanMarasinghaOrg__modern-maths-game4.tar.gz",
+      "bundle_bytes": 7737,
+      "lean_files": 18,
+      "sha256": "2557c404d75cc7c296dd15c2b35b4fe549580115a9dee15a3e1163244e6dc1a4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:03Z"
+    },
+    "Gusarich/erdos42": {
+      "full_name": "Gusarich/erdos42",
+      "head_sha": "90a26905eae2c7311fc44c3d1e31ccc8a3917d40",
+      "bundle": "bundles/Gusarich__erdos42.tar.gz",
+      "bundle_bytes": 101476,
+      "lean_files": 78,
+      "sha256": "91667d8fdf708331489d8a7cfc88c36a0864d12100c6254a090d8a55dc64fc85",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:03Z"
+    },
+    "FordUniver/LeanBlockCourse26": {
+      "full_name": "FordUniver/LeanBlockCourse26",
+      "head_sha": "11b3cf490d9839d71b25188c6f710cd663899af5",
+      "bundle": "bundles/FordUniver__LeanBlockCourse26.tar.gz",
+      "bundle_bytes": 61519,
+      "lean_files": 24,
+      "sha256": "34564c0751feb4554c53a9ff2fe766d58120f60eae7aae8436e5f82dc02c7f62",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:03Z"
     }
   }
 }
