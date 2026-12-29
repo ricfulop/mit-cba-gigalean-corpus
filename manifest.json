@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-29T06:43:30Z",
+  "updated_at_utc": "2026-12-29T06:43:34Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -4647,13 +4647,13 @@
     },
     "stefanpenner/git-mq": {
       "full_name": "stefanpenner/git-mq",
-      "head_sha": "18e878bf480be46053a33203630eda9a5c47fb5c",
+      "head_sha": "f0096a68a2bc5f470a73af02ed179961ff7fcf5b",
       "bundle": "bundles/stefanpenner__git-mq.tar.gz",
-      "bundle_bytes": 6540,
+      "bundle_bytes": 6600,
       "lean_files": 1,
-      "sha256": "6a7ec72c29b4105e3d786880809bacc91d415211c999ddded2eadcb77c3fab20",
+      "sha256": "fab0ee9bcecde2f61b4b9957dd8f876f89796baf71afd4ff161b1cdbdb522ce1",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:34:34Z"
+      "updated_at_utc": "2026-12-29T06:42:28Z"
     },
     "SamuelSchlesinger/shannon-1948-formalization": {
       "full_name": "SamuelSchlesinger/shannon-1948-formalization",
@@ -5757,13 +5757,13 @@
     },
     "YaelDillies/apap": {
       "full_name": "YaelDillies/apap",
-      "head_sha": "ca703d2781333f2896032807a09c42fd6d792430",
+      "head_sha": "04de0e7386c0cab0403ae00a1253f78f53b3d0e8",
       "bundle": "bundles/YaelDillies__apap.tar.gz",
-      "bundle_bytes": 77105,
-      "lean_files": 52,
-      "sha256": "aca3c4db8f417ec27ba4abe494d2838c44bfbe5da4d8a068fdabae17e50feee7",
+      "bundle_bytes": 76748,
+      "lean_files": 50,
+      "sha256": "e82cdc5b374286cdc6310f60d7debb6fa0ede1fd12f7c4724f799f9fc3df7318",
       "status": "updated",
-      "updated_at_utc": "2026-12-18T18:34:26Z"
+      "updated_at_utc": "2026-12-29T06:42:29Z"
     },
     "palladin/lean-linq": {
       "full_name": "palladin/lean-linq",
@@ -44275,13 +44275,13 @@
     },
     "david44hello/paper_stiffness_limit_of_matter": {
       "full_name": "david44hello/paper_stiffness_limit_of_matter",
-      "head_sha": "698c98219fbce252b24fdf84b128c3a7178070a8",
+      "head_sha": "5ec9fe74a396476d71a69f47a3bee55b1fa75dba",
       "bundle": "bundles/david44hello__paper_stiffness_limit_of_matter.tar.gz",
-      "bundle_bytes": 216923,
+      "bundle_bytes": 216908,
       "lean_files": 48,
-      "sha256": "30b8b6d9058c2de3d195170c32838d3399987e39c54ad57fd973bf7519860e16",
+      "sha256": "5ffbb6dc1fc8c65253946bef2bc214cda276ff5cb8416d9db3584eeeef22f1f9",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T00:44:35Z"
+      "updated_at_utc": "2026-12-29T06:42:28Z"
     },
     "jjtripodo-lgtm/symconf93-lean": {
       "full_name": "jjtripodo-lgtm/symconf93-lean",
@@ -54375,23 +54375,23 @@
     },
     "CreadevOrg/theorums": {
       "full_name": "CreadevOrg/theorums",
-      "head_sha": "f53999e7615b4ae9ed94a420e5c1dfa34f69e180",
+      "head_sha": "bdd45830f717d195e1007b70057e28a708562813",
       "bundle": "bundles/CreadevOrg__theorums.tar.gz",
-      "bundle_bytes": 135993,
+      "bundle_bytes": 135992,
       "lean_files": 78,
-      "sha256": "8702d6ab4cd63c89ccfae4b6152bbdb96b0bf57fbc27585fe091cc478c93490b",
+      "sha256": "9c21127174bdb49b0438333ffa163dd00c1913d128835cfff26e454d29bee869",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:34:30Z"
+      "updated_at_utc": "2026-12-29T06:42:27Z"
     },
     "jubnzv/Mutate.lean": {
       "full_name": "jubnzv/Mutate.lean",
-      "head_sha": "c408f8574b35b2a532fd64d578394ac353824f92",
+      "head_sha": "d5ac56b01e2663ab540d1eb96c430f7eef6c7838",
       "bundle": "bundles/jubnzv__Mutate.lean.tar.gz",
-      "bundle_bytes": 29052,
+      "bundle_bytes": 31278,
       "lean_files": 1,
-      "sha256": "7c3f363a33614f754bc20b4c0534c2cec02fcf3e3e68821ac41d5886aac6ce4d",
+      "sha256": "155df9ef318a637120ad7a4766cc8c43dd0d626f276347bbfafa7aefcf390951",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:34:30Z"
+      "updated_at_utc": "2026-12-29T06:42:28Z"
     },
     "SamuelSchlesinger/open-conjecture-formalizations": {
       "full_name": "SamuelSchlesinger/open-conjecture-formalizations",
@@ -54485,13 +54485,13 @@
     },
     "hzyhhzy/large-cardinal-research": {
       "full_name": "hzyhhzy/large-cardinal-research",
-      "head_sha": "b4c6050aba1519eddfade8d33d7ed37d01168889",
+      "head_sha": "0906c34a60117e56654210317da0b651b1c41416",
       "bundle": "bundles/hzyhhzy__large-cardinal-research.tar.gz",
-      "bundle_bytes": 66291,
+      "bundle_bytes": 67115,
       "lean_files": 39,
-      "sha256": "d80eb5c6cee0f65aebb04ffa5a69f82df7968ba9c1521b01d8257ccba960811b",
+      "sha256": "b6b4b7d7a76fc781cd9c9748f445c54f409aa9cf0f3e5ef67f7842f90789fb92",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:34:33Z"
+      "updated_at_utc": "2026-12-29T06:42:28Z"
     },
     "srghma/gemini-free-web-ai-chrome-extension": {
       "full_name": "srghma/gemini-free-web-ai-chrome-extension",
@@ -58155,13 +58155,13 @@
     },
     "pleblang/pleb": {
       "full_name": "pleblang/pleb",
-      "head_sha": "2472f3b7e0bd503139b7859c03fcf137e9251e03",
+      "head_sha": "f72d82ace1ef3691bba4aeda33e452df0c319674",
       "bundle": "bundles/pleblang__pleb.tar.gz",
-      "bundle_bytes": 146069,
+      "bundle_bytes": 144461,
       "lean_files": 16,
-      "sha256": "7556b93613d4bb5ed4908e690d59d20664b6bbbd6ebbd32b618142fe437e4212",
+      "sha256": "ca1e51a77c77a84fcf915e63a1648e4daf7d6d0d3a8dac719c0725358f34bad7",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T12:38:42Z"
+      "updated_at_utc": "2026-12-29T06:42:28Z"
     },
     "lean-ja/fp-lean-ja": {
       "full_name": "lean-ja/fp-lean-ja",
@@ -58205,13 +58205,13 @@
     },
     "libtmux/libtmux-lean": {
       "full_name": "libtmux/libtmux-lean",
-      "head_sha": "239e5d2854d84365c0b63bff3670fbbc4ef15958",
+      "head_sha": "befb182c9f461269ae260e8d035b34c0d836dce5",
       "bundle": "bundles/libtmux__libtmux-lean.tar.gz",
-      "bundle_bytes": 197889,
+      "bundle_bytes": 197912,
       "lean_files": 84,
-      "sha256": "93143811b34bc5ec3a6c6d61b52622def0b68505919eea14987efc5891165481",
+      "sha256": "b0ea11299de5a1ada86e4b6ce6745db049a256db9af116c3098726d4263e31b1",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T12:38:42Z"
+      "updated_at_utc": "2026-12-29T06:42:27Z"
     },
     "BenFrohman/p2q-regime2": {
       "full_name": "BenFrohman/p2q-regime2",
@@ -60845,13 +60845,13 @@
     },
     "SolanaPerc/perc": {
       "full_name": "SolanaPerc/perc",
-      "head_sha": "7da5edd8821dee6d78a4f0cb02b3d2c80b13457c",
+      "head_sha": "05b316feae0537d9c2d0cf19af99f8c5a4f6d816",
       "bundle": "bundles/SolanaPerc__perc.tar.gz",
-      "bundle_bytes": 65226,
-      "lean_files": 35,
-      "sha256": "a19ff4abc988a944038a40f0b57352f9fec3f74d9d55146d3840588e8a970a6a",
+      "bundle_bytes": 111443,
+      "lean_files": 53,
+      "sha256": "27c91ba74c5ba1b13d63e2fb8fd0129eb85b8f46bca2623b7b111c1bb1734171",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T18:34:47Z"
+      "updated_at_utc": "2026-12-29T06:42:28Z"
     },
     "tannerduve/computability": {
       "full_name": "tannerduve/computability",
@@ -61305,13 +61305,13 @@
     },
     "stormvg/slater-index": {
       "full_name": "stormvg/slater-index",
-      "head_sha": "da127fde555d2a07d0c3b3c0465acdd74f422468",
+      "head_sha": "5af9246541b25a9733d1eaae30a36f261940fea4",
       "bundle": "bundles/stormvg__slater-index.tar.gz",
-      "bundle_bytes": 67473,
+      "bundle_bytes": 67640,
       "lean_files": 24,
-      "sha256": "c81ec607bf96434ecda130c2fc031f60c4e8a152e876b625bde88b647d3127ab",
+      "sha256": "610a9baad44766b14ffa4e4b51433a17d4ba8ebaedfe1324bd534daac8383411",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T06:49:27Z"
+      "updated_at_utc": "2026-12-29T06:42:28Z"
     },
     "Deducteam/Lean4Less": {
       "full_name": "Deducteam/Lean4Less",
@@ -69742,6 +69742,56 @@
       "sha256": "60f2b6aed2b252e87509164107e4585144d55d6346ec7d1ac56e1f7998ed8397",
       "status": "updated",
       "updated_at_utc": "2026-12-29T06:42:27Z"
+    },
+    "HardMax71/vowfox": {
+      "full_name": "HardMax71/vowfox",
+      "head_sha": "b4db920fed6efdab995425366ae2d8ff35c3eba3",
+      "bundle": "bundles/HardMax71__vowfox.tar.gz",
+      "bundle_bytes": 403041,
+      "lean_files": 161,
+      "sha256": "80c6b8e8e416f43d3abbdda01aa373a3baf003ed8b2aa428012eb684c9f37041",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:28Z"
+    },
+    "LucDuponcheelAtGitHub/PSBP": {
+      "full_name": "LucDuponcheelAtGitHub/PSBP",
+      "head_sha": "54093e7e510a6b71738edcfeeadc1890eac058f3",
+      "bundle": "bundles/LucDuponcheelAtGitHub__PSBP.tar.gz",
+      "bundle_bytes": 36050,
+      "lean_files": 46,
+      "sha256": "328c4a91f6d81de38bee1a788ed7ad08b2cec892b23f813a7510f57b9aee7a4b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:28Z"
+    },
+    "bo198214/unique_recurrences": {
+      "full_name": "bo198214/unique_recurrences",
+      "head_sha": "d44081f7b177c7743d97c32d0e22b7edc8fb6972",
+      "bundle": "bundles/bo198214__unique_recurrences.tar.gz",
+      "bundle_bytes": 12894,
+      "lean_files": 4,
+      "sha256": "a4c2e8c91272bb06d6f76078078018b633fd2156b6df33962b8330c04b73faa6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:28Z"
+    },
+    "RiskAverseTech/assuming-rh": {
+      "full_name": "RiskAverseTech/assuming-rh",
+      "head_sha": "06daa4da700e0ae7fda1d15dbb737f4e621cf3d3",
+      "bundle": "bundles/RiskAverseTech__assuming-rh.tar.gz",
+      "bundle_bytes": 9813,
+      "lean_files": 11,
+      "sha256": "c7d4a5354767a75d24a0f022ab350b6aed1dd479403962af9003e46237007cb3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:29Z"
+    },
+    "hyperpolymath/absolute-zero": {
+      "full_name": "hyperpolymath/absolute-zero",
+      "head_sha": "8028a15b59012c6e1623971f29487bfe821e16ec",
+      "bundle": "bundles/hyperpolymath__absolute-zero.tar.gz",
+      "bundle_bytes": 33371,
+      "lean_files": 10,
+      "sha256": "83dca8529e8bf11b781b41b0819881b777257f6c1435c8aba8d9324cdd9e6ca9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:29Z"
     }
   }
 }
