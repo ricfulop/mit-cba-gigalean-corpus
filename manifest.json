@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-29T06:43:25Z",
+  "updated_at_utc": "2026-12-29T06:43:30Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -16335,13 +16335,13 @@
     },
     "mathdiscoveries/ouroboros-natural-density": {
       "full_name": "mathdiscoveries/ouroboros-natural-density",
-      "head_sha": "c00b7f76ba7abcfb354b40d2845b80409fc32178",
+      "head_sha": "61795aa378f5a715dfd2df322a11078671b820d1",
       "bundle": "bundles/mathdiscoveries__ouroboros-natural-density.tar.gz",
-      "bundle_bytes": 445467,
+      "bundle_bytes": 447085,
       "lean_files": 42,
-      "sha256": "48f6ee0fad7885c5d440c7ddfc699dd536334db9067e74023950afaa7794879c",
+      "sha256": "631b67898e975ea78d1445cf0bc2571c2dd1648b86aa13efb3a71282f0c416a0",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:35:18Z"
+      "updated_at_utc": "2026-12-29T06:42:27Z"
     },
     "odewit8/disorderLP": {
       "full_name": "odewit8/disorderLP",
@@ -19165,13 +19165,13 @@
     },
     "DatabaseTheory/DBLib": {
       "full_name": "DatabaseTheory/DBLib",
-      "head_sha": "4b04d6c07805f908fde4d130ffa6761c97915e3e",
+      "head_sha": "1b236f520073cff0229005b088b9249bebef0fa0",
       "bundle": "bundles/DatabaseTheory__DBLib.tar.gz",
-      "bundle_bytes": 292797,
-      "lean_files": 115,
-      "sha256": "5fcf2be3479f0418785bbd09fea4bd02bde0e164a69ecb737a78e5f1be9dec14",
+      "bundle_bytes": 289850,
+      "lean_files": 113,
+      "sha256": "e0e6f991278ed10e0d2d83180b7af0e18645d04a48402ebaabaf2eb3befa398c",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:34:30Z"
+      "updated_at_utc": "2026-12-29T06:42:27Z"
     },
     "david44hello/paper_non-periods": {
       "full_name": "david44hello/paper_non-periods",
@@ -22165,13 +22165,13 @@
     },
     "Verified-Superintelligence/math": {
       "full_name": "Verified-Superintelligence/math",
-      "head_sha": "06298bb1cef7bfac114b0f5375fe79f5bdc865af",
+      "head_sha": "f2b2b55cadc6ec3f2a9fabfd14f31aba5d4a9588",
       "bundle": "bundles/Verified-Superintelligence__math.tar.gz",
-      "bundle_bytes": 10784,
+      "bundle_bytes": 10903,
       "lean_files": 5,
-      "sha256": "7e52d4d405a9d674dd3b4d016df34e1c70c1215eb8769b6f53cf9ee88db1358e",
+      "sha256": "cbd8b9688646ecdf5b6e80394b08440f4ab08c971251c9b61d12792e858a29b0",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T12:33:51Z"
+      "updated_at_utc": "2026-12-29T06:42:26Z"
     },
     "methuku-git-hub/list-efl-lean": {
       "full_name": "methuku-git-hub/list-efl-lean",
@@ -25905,13 +25905,13 @@
     },
     "mathdiscoveries/consecutive-composites-perfect-power": {
       "full_name": "mathdiscoveries/consecutive-composites-perfect-power",
-      "head_sha": "b30e75630e3019aaf476e53f1ed8e306c06e30bc",
+      "head_sha": "0c5e32b669400e4c48b6495a333003414227cd0b",
       "bundle": "bundles/mathdiscoveries__consecutive-composites-perfect-power.tar.gz",
-      "bundle_bytes": 482126,
+      "bundle_bytes": 487464,
       "lean_files": 35,
-      "sha256": "fbf2ed55e245ccf11afa2b10125b7105e848587f98eeee1987f84fbec87470f3",
+      "sha256": "f00398cde5bf7acbbe86cd5b23a274769aed8d0bd74abb62dfc5e5579d5a9766",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:35:16Z"
+      "updated_at_utc": "2026-12-29T06:42:26Z"
     },
     "kpcpark/audited-persuasive-calibration": {
       "full_name": "kpcpark/audited-persuasive-calibration",
@@ -29015,13 +29015,13 @@
     },
     "b-vignali/entropic-time-lean": {
       "full_name": "b-vignali/entropic-time-lean",
-      "head_sha": "97461fb5e01bf8defc9e9372f1278bef5ead69dc",
+      "head_sha": "de86d3346e0334c26509c7a344f28f5a9089bf07",
       "bundle": "bundles/b-vignali__entropic-time-lean.tar.gz",
-      "bundle_bytes": 993308,
+      "bundle_bytes": 993289,
       "lean_files": 166,
-      "sha256": "a371d59beeb0faff60855b063f95ab4e40d2da50441a782c45e4f0b9b842ab03",
+      "sha256": "6727a0cfa476e2847b87f70bbbd3f78f3506386c0708d7b2197346a80bff4092",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:07Z"
+      "updated_at_utc": "2026-12-29T06:42:26Z"
     },
     "barislabs/vatter-unimodality": {
       "full_name": "barislabs/vatter-unimodality",
@@ -47985,13 +47985,13 @@
     },
     "gdahia/ChangFreimanRuzsa": {
       "full_name": "gdahia/ChangFreimanRuzsa",
-      "head_sha": "da628e51daae8e69d9b9801f6fac2e7d82350d18",
+      "head_sha": "b50d84673a7164364b9e988cd7b8d0e7651f2156",
       "bundle": "bundles/gdahia__ChangFreimanRuzsa.tar.gz",
-      "bundle_bytes": 93618,
-      "lean_files": 32,
-      "sha256": "ac002d221c9cbcf44e85c1ee4458c509a8274c1b901d174af5a48cfb95297ab4",
+      "bundle_bytes": 84546,
+      "lean_files": 26,
+      "sha256": "fd1f99fdffb71a0d2fc64ea78bce2128eecab8e411c491a3deb8b1683b53203f",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T12:34:49Z"
+      "updated_at_utc": "2026-12-29T06:42:26Z"
     },
     "tejasvi/lean4body-optimal-bound": {
       "full_name": "tejasvi/lean4body-optimal-bound",
@@ -58025,13 +58025,13 @@
     },
     "colonytech/glean": {
       "full_name": "colonytech/glean",
-      "head_sha": "effe42fb23e23048e4f527c3481a730fd4720de7",
+      "head_sha": "04cc04e3d161f578aa0adb9191c7166bd5ede0c6",
       "bundle": "bundles/colonytech__glean.tar.gz",
-      "bundle_bytes": 134154,
-      "lean_files": 56,
-      "sha256": "e75c945ce0f52ddca13cc8c4db63b4beac53f163fd706a2dd080043ac8e709a1",
+      "bundle_bytes": 166259,
+      "lean_files": 71,
+      "sha256": "7573f870d7daed2f83d443509374e221fdd0a6062967ca0ca45b329d94005d9e",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T00:48:37Z"
+      "updated_at_utc": "2026-12-29T06:42:27Z"
     },
     "structural-explainability/se-theory-neutral-substrate": {
       "full_name": "structural-explainability/se-theory-neutral-substrate",
@@ -58115,13 +58115,13 @@
     },
     "jakob-btc/lean-clarity": {
       "full_name": "jakob-btc/lean-clarity",
-      "head_sha": "9d1ebcaef1d66de1dbd6a9aa2def9f6f0f6f7aec",
+      "head_sha": "17243490cdd47fe592ceb7d57772963e10f175bf",
       "bundle": "bundles/jakob-btc__lean-clarity.tar.gz",
-      "bundle_bytes": 314730,
+      "bundle_bytes": 325320,
       "lean_files": 70,
-      "sha256": "ca2fa6680dece2e75f5b4c0ad1b977baf810b0772b89320108189de008277d36",
+      "sha256": "32c3f6a4b099c28d23605b46dae4a03e8a90e288c7c794e226c74be7f14bd03b",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T00:48:38Z"
+      "updated_at_utc": "2026-12-29T06:42:27Z"
     },
     "TwoFX/sudoku": {
       "full_name": "TwoFX/sudoku",
@@ -58195,13 +58195,13 @@
     },
     "ganjathang/perpup-labs": {
       "full_name": "ganjathang/perpup-labs",
-      "head_sha": "25b9c6478b09d03c8ed79c24c133d23242151a60",
+      "head_sha": "377a1fd9acf871d442b82315e300b71b735a0066",
       "bundle": "bundles/ganjathang__perpup-labs.tar.gz",
-      "bundle_bytes": 33747,
+      "bundle_bytes": 33745,
       "lean_files": 45,
-      "sha256": "f1c4c8d2520aeebe0336da35ed0abe4b5e3105a220dc251826bf4bb78edd1b8e",
+      "sha256": "77a2b9a96428948f963903b154ee28af52e820bcaacf9aa84f7619eb988894fa",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T00:48:39Z"
+      "updated_at_utc": "2026-12-29T06:42:27Z"
     },
     "libtmux/libtmux-lean": {
       "full_name": "libtmux/libtmux-lean",
@@ -69682,6 +69682,66 @@
       "sha256": "3c352610556db4ea06301ade3c8f6cf89eb3cfd8e33aee9754da9c20a07d3f90",
       "status": "updated",
       "updated_at_utc": "2026-12-29T06:42:26Z"
+    },
+    "adnathanail/splean": {
+      "full_name": "adnathanail/splean",
+      "head_sha": "f65fb7510fb45d4f8a3e0ddcddef93cf6f266ee7",
+      "bundle": "bundles/adnathanail__splean.tar.gz",
+      "bundle_bytes": 73917,
+      "lean_files": 89,
+      "sha256": "2da760713c8240bd245f5adcc4944ec6fbdd4a26a68a869b323553ce948396f2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:26Z"
+    },
+    "DGaiotto/HolomorphicTopological": {
+      "full_name": "DGaiotto/HolomorphicTopological",
+      "head_sha": "e663656e0ec96ced35d75e3ca65ae6db13894817",
+      "bundle": "bundles/DGaiotto__HolomorphicTopological.tar.gz",
+      "bundle_bytes": 973064,
+      "lean_files": 539,
+      "sha256": "03a4f1da905cbe990deeab3bf6a87e385ba287e6344931220fa67c44f11de4f8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:26Z"
+    },
+    "AydenLamp/FinDFA": {
+      "full_name": "AydenLamp/FinDFA",
+      "head_sha": "fd7594d565fc1c37b368558f99e945bbb1fab01c",
+      "bundle": "bundles/AydenLamp__FinDFA.tar.gz",
+      "bundle_bytes": 50984,
+      "lean_files": 12,
+      "sha256": "e0a9951eebb0be232be985b23783cb5fe79c8dc09890d504bd0640fb821274e1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:27Z"
+    },
+    "SalRS042/Transmon-Cubits": {
+      "full_name": "SalRS042/Transmon-Cubits",
+      "head_sha": "a27f6bc35257018e4ad0b2fc3914c267bbb21a61",
+      "bundle": "bundles/SalRS042__Transmon-Cubits.tar.gz",
+      "bundle_bytes": 36524,
+      "lean_files": 3,
+      "sha256": "ac679ca4028c4fba9d6dfdb8004e8bd51e7025a6a949b9fcc188519db6e7b5d8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:27Z"
+    },
+    "Neuron-Group/RudinAnalysis": {
+      "full_name": "Neuron-Group/RudinAnalysis",
+      "head_sha": "a54a65f57ea2bd77922bc7c9b55908e3db241aef",
+      "bundle": "bundles/Neuron-Group__RudinAnalysis.tar.gz",
+      "bundle_bytes": 48870,
+      "lean_files": 19,
+      "sha256": "b09e2abe6fcb464ebebaa7edb1e6fa12a8b8740a1ba39f06526326d2f09977be",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:27Z"
+    },
+    "Lucifer-St/goldbach-machine-lab": {
+      "full_name": "Lucifer-St/goldbach-machine-lab",
+      "head_sha": "600cda8a331133737603aea2c946cb6417185eeb",
+      "bundle": "bundles/Lucifer-St__goldbach-machine-lab.tar.gz",
+      "bundle_bytes": 78448,
+      "lean_files": 26,
+      "sha256": "60f2b6aed2b252e87509164107e4585144d55d6346ec7d1ac56e1f7998ed8397",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:27Z"
     }
   }
 }
