@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-29T12:37:12Z",
+  "updated_at_utc": "2026-12-29T12:37:17Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -15055,13 +15055,13 @@
     },
     "mathdiscoveries/optimal-frustration-free-gap-thresholds": {
       "full_name": "mathdiscoveries/optimal-frustration-free-gap-thresholds",
-      "head_sha": "fe63bec9c2508de6e34b5bcf05c54b3bf6d4d7de",
+      "head_sha": "3c1854c7d77062f42123ba0bce807498fd7934a1",
       "bundle": "bundles/mathdiscoveries__optimal-frustration-free-gap-thresholds.tar.gz",
-      "bundle_bytes": 97437,
+      "bundle_bytes": 97550,
       "lean_files": 11,
-      "sha256": "972ca43a444b6c049b784d40ac6470513a53f5b44396acd969dee3f6a76803c8",
+      "sha256": "0c075d1c645b18bc4b2f72f2f3967c5ca83496308680fd39d68aa50e9191b1da",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:42:25Z"
+      "updated_at_utc": "2026-12-29T12:37:13Z"
     },
     "bjoernkjoshanssen/martin": {
       "full_name": "bjoernkjoshanssen/martin",
@@ -16341,7 +16341,7 @@
       "lean_files": 42,
       "sha256": "631b67898e975ea78d1445cf0bc2571c2dd1648b86aa13efb3a71282f0c416a0",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:42:27Z"
+      "updated_at_utc": "2026-12-29T12:37:14Z"
     },
     "odewit8/disorderLP": {
       "full_name": "odewit8/disorderLP",
@@ -25911,7 +25911,7 @@
       "lean_files": 35,
       "sha256": "f00398cde5bf7acbbe86cd5b23a274769aed8d0bd74abb62dfc5e5579d5a9766",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:42:26Z"
+      "updated_at_utc": "2026-12-29T12:37:14Z"
     },
     "kpcpark/audited-persuasive-calibration": {
       "full_name": "kpcpark/audited-persuasive-calibration",
@@ -33441,7 +33441,7 @@
       "lean_files": 34,
       "sha256": "5d8b8e8ab89867686b62790606e2a5fb4140c2c1abd1b90e756daf3be5fbf8d4",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:42:24Z"
+      "updated_at_utc": "2026-12-29T12:37:13Z"
     },
     "a-dangelo/Lean-AG": {
       "full_name": "a-dangelo/Lean-AG",
@@ -36301,7 +36301,7 @@
       "lean_files": 72,
       "sha256": "b9234c41177aabcfe7734bb518271ba356d6d494ee3d9fda40976a558ec328e2",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:42:23Z"
+      "updated_at_utc": "2026-12-29T12:37:12Z"
     },
     "ad-he-nx/erdos-462-lean": {
       "full_name": "ad-he-nx/erdos-462-lean",
@@ -43965,13 +43965,13 @@
     },
     "mathdiscoveries/badkobeh-ochem-word-b5": {
       "full_name": "mathdiscoveries/badkobeh-ochem-word-b5",
-      "head_sha": "0a397abda415ed881585837d3be4abb07dc64b34",
+      "head_sha": "2ea1d9732cb02d6ff08f41306fc9c37119f60cb4",
       "bundle": "bundles/mathdiscoveries__badkobeh-ochem-word-b5.tar.gz",
-      "bundle_bytes": 174494,
+      "bundle_bytes": 175797,
       "lean_files": 13,
-      "sha256": "81e7293f799b08bbebfaa41c19c6c83e6899786e0500a31acfb22c6458ee6cdf",
+      "sha256": "5f9642573027e324c169d6191ab5611f92bd83e8b5fb0788d863b90241b8ad4e",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:42:24Z"
+      "updated_at_utc": "2026-12-29T12:37:13Z"
     },
     "ixixi/rational-floor-seven-fifths-lean": {
       "full_name": "ixixi/rational-floor-seven-fifths-lean",
@@ -43995,13 +43995,13 @@
     },
     "mathdiscoveries/polyomino-odd-order": {
       "full_name": "mathdiscoveries/polyomino-odd-order",
-      "head_sha": "c632cf17e67fa3f2c880f7ab762aa5546a5e2b0b",
+      "head_sha": "7b4f4435d9e0ff26c16cb5f8928163f21d3f3577",
       "bundle": "bundles/mathdiscoveries__polyomino-odd-order.tar.gz",
-      "bundle_bytes": 381934,
+      "bundle_bytes": 381935,
       "lean_files": 48,
-      "sha256": "1c224b04bb7ce59dd8712c348fd488ab0150536c16c0469445f052a0e8643dca",
+      "sha256": "5dc562f829d04b3045fd365fa96f55b5dab45642044ca66ec33a863f3fc314a3",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:42:26Z"
+      "updated_at_utc": "2026-12-29T12:37:14Z"
     },
     "haruhisa-enomoto/extriangulated-triangulated-embedding": {
       "full_name": "haruhisa-enomoto/extriangulated-triangulated-embedding",
@@ -54381,7 +54381,7 @@
       "lean_files": 78,
       "sha256": "9c21127174bdb49b0438333ffa163dd00c1913d128835cfff26e454d29bee869",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:42:27Z"
+      "updated_at_utc": "2026-12-29T12:37:15Z"
     },
     "jubnzv/Mutate.lean": {
       "full_name": "jubnzv/Mutate.lean",
@@ -54415,13 +54415,13 @@
     },
     "shivam88-lean/MPCClean": {
       "full_name": "shivam88-lean/MPCClean",
-      "head_sha": "6d4ae4df8fe15c6b3e6e0ea56466fb0ec7453431",
+      "head_sha": "80f65dd34449e4aab4ec1605b7eb6aeb423e7400",
       "bundle": "bundles/shivam88-lean__MPCClean.tar.gz",
-      "bundle_bytes": 491119,
+      "bundle_bytes": 497275,
       "lean_files": 89,
-      "sha256": "3057d247b8eddf76cd46b0bb7d917f91d33151c8a4f5d66c57b36c01e2e7163d",
+      "sha256": "871294ccd4ecced51399567ad12e425fd4eccb4e00a6e60a629fcb530e66a3ad",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:42:26Z"
+      "updated_at_utc": "2026-12-29T12:37:14Z"
     },
     "yuaolie-ai/local-complementation-reconstruction": {
       "full_name": "yuaolie-ai/local-complementation-reconstruction",
@@ -57861,7 +57861,7 @@
       "lean_files": 71,
       "sha256": "7c69d7439c340dd4d7f9f20ac7b257b939d8afccb89bb19ed9390bce123a343a",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:42:26Z"
+      "updated_at_utc": "2026-12-29T12:37:14Z"
     },
     "sgraf812/mpl": {
       "full_name": "sgraf812/mpl",
@@ -58005,13 +58005,13 @@
     },
     "shikaku-lang/shikaku": {
       "full_name": "shikaku-lang/shikaku",
-      "head_sha": "05be7f745026e697984f6654fb18e7b6cfc18515ad11f391e91c0b1656976e7d",
+      "head_sha": "c09115311308f632ea98d364b84f6b1d04a192b85fd53932f01a28a33d24fa00",
       "bundle": "bundles/shikaku-lang__shikaku.tar.gz",
-      "bundle_bytes": 197639,
+      "bundle_bytes": 206716,
       "lean_files": 47,
-      "sha256": "8332251333cd8d74814a68507f28b8e21b63467be89ca2c17761c33f1f105f3d",
+      "sha256": "9b8f338349c7559270636ee6c109b3db0da69c031c2a76333478733cb7650192",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:42:25Z"
+      "updated_at_utc": "2026-12-29T12:37:13Z"
     },
     "MarkClaf/wowii-results": {
       "full_name": "MarkClaf/wowii-results",
@@ -58121,7 +58121,7 @@
       "lean_files": 70,
       "sha256": "32c3f6a4b099c28d23605b46dae4a03e8a90e288c7c794e226c74be7f14bd03b",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:42:27Z"
+      "updated_at_utc": "2026-12-29T12:37:14Z"
     },
     "TwoFX/sudoku": {
       "full_name": "TwoFX/sudoku",
@@ -61055,13 +61055,13 @@
     },
     "dcgrosi/GroTeckMathe": {
       "full_name": "dcgrosi/GroTeckMathe",
-      "head_sha": "580f7d410188fcc52ba8c69298766cf3eae16642",
+      "head_sha": "115b8dd2f06828415e511590d5a5a03e6f67a71f",
       "bundle": "bundles/dcgrosi__GroTeckMathe.tar.gz",
-      "bundle_bytes": 46461,
+      "bundle_bytes": 46478,
       "lean_files": 23,
-      "sha256": "68f8cda047f134f919c8e0f6a6675dc2353b02d3fbf472ac3ba23447c20b2a5a",
+      "sha256": "222493a8d987e964ba253382dc48fbdf19693cbdde0d7c0f58ef24fe74bc3bb8",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:42:24Z"
+      "updated_at_utc": "2026-12-29T12:37:13Z"
     },
     "extism/lean4-sdk": {
       "full_name": "extism/lean4-sdk",
@@ -69471,7 +69471,7 @@
       "lean_files": 230,
       "sha256": "aa73310123caf759883519649c86727d1514aaca6874ba185370127d5a792239",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:42:23Z"
+      "updated_at_utc": "2026-12-29T12:37:12Z"
     },
     "ayhon/sha3.lean": {
       "full_name": "ayhon/sha3.lean",
@@ -69525,13 +69525,13 @@
     },
     "narumiruna/optimlib": {
       "full_name": "narumiruna/optimlib",
-      "head_sha": "7c0a6028bb03b97d0575788aa83c532307d2807b",
+      "head_sha": "2e5f9dad502143be73cd2f0030a26584b9c17c0d",
       "bundle": "bundles/narumiruna__optimlib.tar.gz",
-      "bundle_bytes": 337880,
+      "bundle_bytes": 760339,
       "lean_files": 59,
-      "sha256": "7d47bedb1d74027d5550f95506cb9590b18b40bf5da62a66c173f4bf11c69b7b",
+      "sha256": "d5f6d9a1d73fc11314818ed0b1c303043340127b54dbf42f863242724331b11f",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:42:24Z"
+      "updated_at_utc": "2026-12-29T12:37:13Z"
     },
     "iQua/li-li-conjecture": {
       "full_name": "iQua/li-li-conjecture",
