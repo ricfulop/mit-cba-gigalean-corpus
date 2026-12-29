@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-29T12:38:48Z",
+  "updated_at_utc": "2026-12-29T12:39:17Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -2413,7 +2413,7 @@
       "lean_files": 2920,
       "sha256": "ff9c50c649b28502930700edf2c322d04ca2f4bdb08d3a18ce59c754b8d1c69a",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:46:12Z"
+      "updated_at_utc": "2026-12-29T12:39:17Z"
     },
     "Verified-zkEVM/leanerVM": {
       "full_name": "Verified-zkEVM/leanerVM",
@@ -4167,13 +4167,13 @@
     },
     "Broyojo/python-formalization": {
       "full_name": "Broyojo/python-formalization",
-      "head_sha": "90e26c11136c395f672a5aef27975f8b8934a008",
+      "head_sha": "f0a206c4cfd461a916579b37f4dfb9d6e9a326c8",
       "bundle": "bundles/Broyojo__python-formalization.tar.gz",
-      "bundle_bytes": 23940015,
+      "bundle_bytes": 24452174,
       "lean_files": 4897,
-      "sha256": "59e29ebbdd8759e73daf42e64bd168be41eda2a581aec214fbda992094fc85eb",
+      "sha256": "30119abdd4997168f5d52062aab731bca6f52292d8344b04ae84c9631eb17aa0",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:45:26Z"
+      "updated_at_utc": "2026-12-29T12:38:57Z"
     },
     "leanprover/con-ron": {
       "full_name": "leanprover/con-ron",
@@ -21711,7 +21711,7 @@
       "lean_files": 2271,
       "sha256": "572d431abe1f52647cc7fde5093fa94691e25b35046e6ea58153e9ffda622736",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:45:45Z"
+      "updated_at_utc": "2026-12-29T12:39:08Z"
     },
     "foundation-0/math0": {
       "full_name": "foundation-0/math0",
@@ -55765,13 +55765,13 @@
     },
     "jiajunma/unipotentrepn": {
       "full_name": "jiajunma/unipotentrepn",
-      "head_sha": "0324c928ab830c62b2169b43aff337fe5e59da6f",
+      "head_sha": "6923bce0fb2fa1bec1df2e709921620c93f2d706",
       "bundle": "bundles/jiajunma__unipotentrepn.tar.gz",
-      "bundle_bytes": 7029700,
+      "bundle_bytes": 8229935,
       "lean_files": 7450,
-      "sha256": "e61d691b1a54addc4ee004a23d5fe6bd529fe4ffe5a2e55ab4e7b24b88be28f1",
+      "sha256": "f4d6da14c0b993234fbe3c9abd229c4ea09a44b8cd15ef9d7be3802c37041d28",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:45:40Z"
+      "updated_at_utc": "2026-12-29T12:39:05Z"
     },
     "KagamiChan/clannad.moe": {
       "full_name": "KagamiChan/clannad.moe",
@@ -56455,33 +56455,33 @@
     },
     "wasabipesto-bot/niceness-conjectures": {
       "full_name": "wasabipesto-bot/niceness-conjectures",
-      "head_sha": "99dd384bdb5df66e5b3ddc9132f0fcf7ecb01774",
+      "head_sha": "15f43b7c702c057a025c3247104765a0ecf1bbd0",
       "bundle": "bundles/wasabipesto-bot__niceness-conjectures.tar.gz",
-      "bundle_bytes": 12173428,
+      "bundle_bytes": 12202450,
       "lean_files": 2943,
-      "sha256": "d0622333c1b5e0c5ed759c6eb3a1c75df9ee641131dafc3b40e09fb582e059f5",
+      "sha256": "21a2a29a7de42294de1b590d1b26f4f18f3672de69d240f24e5534d2c1aa6bb6",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:45:32Z"
+      "updated_at_utc": "2026-12-29T12:39:00Z"
     },
     "ddanila/lefttosolve": {
       "full_name": "ddanila/lefttosolve",
-      "head_sha": "fb3bc456fe8d127f389e7ec9f84698099ec953c7",
+      "head_sha": "c0d39d5fd80c2a0d16baa11724a8309175c362f3",
       "bundle": "bundles/ddanila__lefttosolve.tar.gz",
-      "bundle_bytes": 49066192,
+      "bundle_bytes": 50862349,
       "lean_files": 2994,
-      "sha256": "264769d13c9d43d6619fee02e07007645c23fa0fbf020db507633cf80d1f9ea4",
+      "sha256": "192328676014c97e00ed1d3a7681cbf07fe77439b039705c0180b34dbb8a6168",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:45:37Z"
+      "updated_at_utc": "2026-12-29T12:39:05Z"
     },
     "FormalCommons/symplectic-geometry": {
       "full_name": "FormalCommons/symplectic-geometry",
-      "head_sha": "a214891f962ca00071f9f44973771d0c3c165d88",
+      "head_sha": "9420d9724f9dfcf0e6eb55a1a30348209e2a1eb9",
       "bundle": "bundles/FormalCommons__symplectic-geometry.tar.gz",
-      "bundle_bytes": 15797910,
+      "bundle_bytes": 15895272,
       "lean_files": 4674,
-      "sha256": "7b9fd2b0656a64abfc074d9b8b4956ccf42cd051fed2f4fece84d826e06aec2a",
+      "sha256": "1fec28a0f8af98567fef38e811f610260e2c3115713eae2b32112a64f4dedc18",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:45:47Z"
+      "updated_at_utc": "2026-12-29T12:39:13Z"
     },
     "argotorg/solcore-rs": {
       "full_name": "argotorg/solcore-rs",
@@ -56515,13 +56515,13 @@
     },
     "vwulf/ettuge": {
       "full_name": "vwulf/ettuge",
-      "head_sha": "164b54e04ccde90c5210135ea61ce7d39965f8ca",
+      "head_sha": "813609f9901240d69b15f995bd7d64cc9e2cca27",
       "bundle": "bundles/vwulf__ettuge.tar.gz",
-      "bundle_bytes": 1393151,
+      "bundle_bytes": 1489238,
       "lean_files": 490,
-      "sha256": "89b7ae106086d48ea317597d5530871f3787e81dea187901a2d92d533e55ccf7",
+      "sha256": "e6bdbc44b92ec085011292228b2a1b603a93c98fab7ccf6f9c241b047d62dbc6",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:45:50Z"
+      "updated_at_utc": "2026-12-29T12:39:11Z"
     },
     "xaviercallens/SocrateAI-Scientific-Agora-LeanMaster": {
       "full_name": "xaviercallens/SocrateAI-Scientific-Agora-LeanMaster",
@@ -56555,13 +56555,13 @@
     },
     "BIOSxDELIRIUM/records-and-proofs": {
       "full_name": "BIOSxDELIRIUM/records-and-proofs",
-      "head_sha": "2a1ab88ed9be9398e008a029f28e55287bfed89d",
+      "head_sha": "7f7edc0f5a7f5e99b4689994dba001ca45b49de3",
       "bundle": "bundles/BIOSxDELIRIUM__records-and-proofs.tar.gz",
-      "bundle_bytes": 580037,
+      "bundle_bytes": 580020,
       "lean_files": 246,
-      "sha256": "4d49eb188da4c640ed641c977866c70900cc99b67e1a137cf262fc38b4a0186f",
+      "sha256": "2247c0a951503eda1a2e35078fd70124cae1d2f83cbd6e00cb5ddb9ee75994da",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:45:53Z"
+      "updated_at_utc": "2026-12-29T12:39:12Z"
     },
     "EmergenceByDesign/The-Lambda-Principle-of-Irreducibility": {
       "full_name": "EmergenceByDesign/The-Lambda-Principle-of-Irreducibility",
@@ -56575,13 +56575,13 @@
     },
     "xaviercallens/SocrateAI-Scientific-Agora-RamanujanNeuroSymbolic": {
       "full_name": "xaviercallens/SocrateAI-Scientific-Agora-RamanujanNeuroSymbolic",
-      "head_sha": "91bdffbde1b9927dfa146477c4ac319816f5a574",
+      "head_sha": "7791dc5cad7d43e3eb3de6f03e993f624786b432",
       "bundle": "bundles/xaviercallens__SocrateAI-Scientific-Agora-RamanujanNeuroSymbolic.tar.gz",
-      "bundle_bytes": 782488,
+      "bundle_bytes": 782474,
       "lean_files": 289,
-      "sha256": "68c3916cc86a695b0b7caa61d3392a09a495f03a16c5694bf3e54c8171362640",
+      "sha256": "9e2f275249de83c4efafacaef27d9f1b02ce0859120651f681fc875f22bf232f",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:45:53Z"
+      "updated_at_utc": "2026-12-29T12:39:10Z"
     },
     "ai-native-research/OpenSciLang": {
       "full_name": "ai-native-research/OpenSciLang",
@@ -59635,13 +59635,13 @@
     },
     "9vhwud-max/ternary-double-covers": {
       "full_name": "9vhwud-max/ternary-double-covers",
-      "head_sha": "800e4cbda93dee2ba011c0e3b19feb839ae3f511",
+      "head_sha": "4d1546eb7b3993a2cfbcb91f78126825ebcd886d",
       "bundle": "bundles/9vhwud-max__ternary-double-covers.tar.gz",
-      "bundle_bytes": 3572417,
+      "bundle_bytes": 3722964,
       "lean_files": 3938,
-      "sha256": "9c031a2c0a7e21d9a5f531d50107112025f031acbed9be11666db20f3b4a1324",
+      "sha256": "755c597c8c594b604f23caf53827256aa5c3e7a21f9cd68e2778cf8632d7b03e",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:45:46Z"
+      "updated_at_utc": "2026-12-29T12:39:07Z"
     },
     "jjam-de-boer/mathematical-inference": {
       "full_name": "jjam-de-boer/mathematical-inference",
@@ -59715,13 +59715,13 @@
     },
     "leaderiop/tslean": {
       "full_name": "leaderiop/tslean",
-      "head_sha": "663fb05c98bc06b6c310f7409cdec462e9a088f7",
+      "head_sha": "73b59ea6f04f70d6bed8ce305c6e702bbb9847a6",
       "bundle": "bundles/leaderiop__tslean.tar.gz",
-      "bundle_bytes": 775335,
+      "bundle_bytes": 775447,
       "lean_files": 302,
-      "sha256": "8fee7e93523aa21c4c0e1128d260e4383741c2da1f65a3cb8179a5793137c685",
+      "sha256": "365c3804134b0bbf61df2f519f05b3c84f85ca6c7c338fc9a96fcabb0c09f801",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:45:36Z"
+      "updated_at_utc": "2026-12-29T12:39:02Z"
     },
     "scasella/hn-formal": {
       "full_name": "scasella/hn-formal",
@@ -59785,13 +59785,13 @@
     },
     "AFK-surf/beamc": {
       "full_name": "AFK-surf/beamc",
-      "head_sha": "f95da992e7bf4712986957b321db19708a0c02a9",
+      "head_sha": "0632de0e429d10e99446c9d884767070ebb59ee0",
       "bundle": "bundles/AFK-surf__beamc.tar.gz",
-      "bundle_bytes": 14692484,
+      "bundle_bytes": 14811922,
       "lean_files": 3835,
-      "sha256": "3b86a4147bae1df1f5f461c5c0b83bdca837b4e513fbe819a41ae6baa97d2c87",
+      "sha256": "0ddf76d52d1bc0671e557687f2e0ba049b3be8e42021910d9897d4f98e00164f",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:45:23Z"
+      "updated_at_utc": "2026-12-29T12:38:53Z"
     },
     "mizopl/we-star": {
       "full_name": "mizopl/we-star",
@@ -70735,13 +70735,13 @@
     },
     "LBrunswic/MathAtlas": {
       "full_name": "LBrunswic/MathAtlas",
-      "head_sha": "11aa9620316146f0c47ac4ec1380b62d52e6a880",
+      "head_sha": "ac7cda7c790c0244c364eb39a865afb4471a22ce",
       "bundle": "bundles/LBrunswic__MathAtlas.tar.gz",
-      "bundle_bytes": 19784138,
+      "bundle_bytes": 20210540,
       "lean_files": 2459,
-      "sha256": "ec5252d1d998d67f214b8a69c05fb9fb7d85a3d30d18ec0ed0ef99edda1ab65e",
+      "sha256": "e5b639cb46708b4993ba87538b08c46a173f487868d07975b6c372c38bc315ce",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:45:33Z"
+      "updated_at_utc": "2026-12-29T12:38:59Z"
     },
     "ladnir/spin_codes": {
       "full_name": "ladnir/spin_codes",
@@ -70751,7 +70751,7 @@
       "lean_files": 5815,
       "sha256": "de617d40a88498ad880ce978f5dfae0d165c8b9d153a89c6d42673b190e08bf0",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:45:34Z"
+      "updated_at_utc": "2026-12-29T12:39:06Z"
     },
     "mathlib-initiative/Etingof-RepresentationTheory-draft1": {
       "full_name": "mathlib-initiative/Etingof-RepresentationTheory-draft1",
