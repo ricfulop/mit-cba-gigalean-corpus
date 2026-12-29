@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-29T06:44:17Z",
+  "updated_at_utc": "2026-12-29T06:44:21Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -10365,13 +10365,13 @@
     },
     "provencraft/callcium": {
       "full_name": "provencraft/callcium",
-      "head_sha": "f1899cbe149e25fee1223deefb9175822b7559d3",
+      "head_sha": "fcf77abbe6ed07977067bfc79ab7f0034a01093e",
       "bundle": "bundles/provencraft__callcium.tar.gz",
-      "bundle_bytes": 150468,
-      "lean_files": 39,
-      "sha256": "ec95717002f1bece7899660558a91d751742286cda867ba5b1a1d32dff79091b",
+      "bundle_bytes": 120562,
+      "lean_files": 40,
+      "sha256": "049425810d9115f78665a8651d5fdd6ec3978b823ded20b79a4de944517044d3",
       "status": "updated",
-      "updated_at_utc": "2026-12-16T18:34:54Z"
+      "updated_at_utc": "2026-12-29T06:43:05Z"
     },
     "Bergschaf/banach-tarski": {
       "full_name": "Bergschaf/banach-tarski",
@@ -10425,13 +10425,13 @@
     },
     "mbrcic/ai-safety-formalization-atlas": {
       "full_name": "mbrcic/ai-safety-formalization-atlas",
-      "head_sha": "143fda519081a618a0edba50b51b8e31b65a4f86",
+      "head_sha": "9cd3a4129bc7323e9ef3537971e3a35afedd7118",
       "bundle": "bundles/mbrcic__ai-safety-formalization-atlas.tar.gz",
-      "bundle_bytes": 3588942,
-      "lean_files": 898,
-      "sha256": "4abb426d73483590aa143d5db576c92518a0f4ea5b81f28bd3c5032ea3aeacd5",
+      "bundle_bytes": 3750851,
+      "lean_files": 936,
+      "sha256": "b7ed7a4979b6b4de31883e7c1170884ce66e10e56c91e8aaa506c5a50af8f01a",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T06:39:46Z"
+      "updated_at_utc": "2026-12-29T06:43:01Z"
     },
     "Mnehmos/llm-driven-proof-search": {
       "full_name": "Mnehmos/llm-driven-proof-search",
@@ -18035,13 +18035,13 @@
     },
     "TheHugoHypothesis/sabrina-reasoner": {
       "full_name": "TheHugoHypothesis/sabrina-reasoner",
-      "head_sha": "8eb5dc00f0e96043fc142a2a77f0a4bbca75253b",
+      "head_sha": "8d9eccbc39ca489fad713a50fafdca124bded519",
       "bundle": "bundles/TheHugoHypothesis__sabrina-reasoner.tar.gz",
-      "bundle_bytes": 2800754,
-      "lean_files": 691,
-      "sha256": "65dca9c6139752a38d46256a4a02f0e443b6a39a0ae26ce03acf18798d250c97",
+      "bundle_bytes": 3164250,
+      "lean_files": 706,
+      "sha256": "f7a1b7f4b83f1437c0e81499034193437395a9830a8e15830a6aad0d179df2b6",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T12:39:06Z"
+      "updated_at_utc": "2026-12-29T06:43:04Z"
     },
     "leanEthereum/leanPCS": {
       "full_name": "leanEthereum/leanPCS",
@@ -19095,13 +19095,13 @@
     },
     "fgdorais/lean4-parseit": {
       "full_name": "fgdorais/lean4-parseit",
-      "head_sha": "ef1ef229e1bdf3d05afef26249dab75e4b840022",
+      "head_sha": "2a82a7870d698043364dfaa83c5ccc0fdee7505a",
       "bundle": "bundles/fgdorais__lean4-parseit.tar.gz",
-      "bundle_bytes": 34354,
-      "lean_files": 29,
-      "sha256": "62341675fb7d77d5ebf1149f147bee54ad2f9e1d9c209978175c0b2d588bd61f",
+      "bundle_bytes": 46224,
+      "lean_files": 35,
+      "sha256": "acdad58c88c069f5e568db1fd0ba3b4973d391d2930adee7a7663c60a476b257",
       "status": "updated",
-      "updated_at_utc": "2026-12-20T18:34:51Z"
+      "updated_at_utc": "2026-12-29T06:43:03Z"
     },
     "FireflySentinel/wp-open-math-problem-llm-experiment": {
       "full_name": "FireflySentinel/wp-open-math-problem-llm-experiment",
@@ -19505,13 +19505,13 @@
     },
     "mathdiscoveries/run-game-on-the-integers": {
       "full_name": "mathdiscoveries/run-game-on-the-integers",
-      "head_sha": "6a5ced7edf8e6040d5bdf36c3a82533d00639279",
+      "head_sha": "989241dbc70e36abc2c4ecc5dbe51213956ba69e",
       "bundle": "bundles/mathdiscoveries__run-game-on-the-integers.tar.gz",
-      "bundle_bytes": 10512243,
+      "bundle_bytes": 10512250,
       "lean_files": 735,
-      "sha256": "9097a3955e764506fbc226a478f7940c7cf34f088eb159da5dee22853fc01a07",
+      "sha256": "8bb4ada2ef4a245cf4794cd2665c31472c65b818e76b4cf932ecf302fe081c7c",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:35:40Z"
+      "updated_at_utc": "2026-12-29T06:43:04Z"
     },
     "lankp/Formalization-Project": {
       "full_name": "lankp/Formalization-Project",
@@ -54935,13 +54935,13 @@
     },
     "Theo7c/open-maths-results": {
       "full_name": "Theo7c/open-maths-results",
-      "head_sha": "0bb941d06e551a682926dbbaa633be93545ff892",
+      "head_sha": "af0b57582231b69a7c396df3c50551d9c662ad82",
       "bundle": "bundles/Theo7c__open-maths-results.tar.gz",
-      "bundle_bytes": 2593270,
-      "lean_files": 458,
-      "sha256": "7132f63c4fff709524e82473f181a4dcdd71ff77e08cd81e681b7709422b6d42",
+      "bundle_bytes": 3639680,
+      "lean_files": 1003,
+      "sha256": "32f57eb75635fa099e94ef619f605cc76bfd0059513cf25e85f15a4fe4152bef",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T18:35:02Z"
+      "updated_at_utc": "2026-12-29T06:43:05Z"
     },
     "haoyuzhao123/LeanIneqComp": {
       "full_name": "haoyuzhao123/LeanIneqComp",
@@ -55215,13 +55215,13 @@
     },
     "autoformalize-everything/afe-oss": {
       "full_name": "autoformalize-everything/afe-oss",
-      "head_sha": "c9d7fa1b806498e53e575ba6b1e0b500a2b8a98d",
+      "head_sha": "a8848afd625126c814ca2c6c065951c9601b1172",
       "bundle": "bundles/autoformalize-everything__afe-oss.tar.gz",
-      "bundle_bytes": 5095560,
-      "lean_files": 1500,
-      "sha256": "1b05b21795790a95b5a9a7d599ca21d2f3b7c60c7e87df71ad1bc0a0e38fb7d9",
+      "bundle_bytes": 5116572,
+      "lean_files": 1637,
+      "sha256": "8cef9e31b5275c7ea944fe348a76ab36ea068c694dc90d4423a73d3b079879aa",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T06:49:47Z"
+      "updated_at_utc": "2026-12-29T06:43:03Z"
     },
     "Jorge-Alda/leanhep": {
       "full_name": "Jorge-Alda/leanhep",
@@ -55255,23 +55255,23 @@
     },
     "Infinilux/xiaoti-kuangzuo": {
       "full_name": "Infinilux/xiaoti-kuangzuo",
-      "head_sha": "4a613572c9380fcad3ebca9dc18496bb3f19ac23",
+      "head_sha": "551d2d892619c8fef1f3d47bb7af6522f44b8aae",
       "bundle": "bundles/Infinilux__xiaoti-kuangzuo.tar.gz",
-      "bundle_bytes": 3606837,
-      "lean_files": 1359,
-      "sha256": "33ee608379a94c013fdc64fb486ff4bfec51ca06f0d03aba8c38c24a35a5f21c",
+      "bundle_bytes": 3956492,
+      "lean_files": 1807,
+      "sha256": "24abfa574d4ae55cd2e9f3c95fb820ac3aaef9e142c2d02264fafee41dea3325",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T18:35:20Z"
+      "updated_at_utc": "2026-12-29T06:43:01Z"
     },
     "rtynbirf/lean-canon": {
       "full_name": "rtynbirf/lean-canon",
-      "head_sha": "75e5c46ff88b9e4895dd616fc019505a1d9b2090",
+      "head_sha": "e61313f19d01c52c4a0ab554029444f864846fd8",
       "bundle": "bundles/rtynbirf__lean-canon.tar.gz",
-      "bundle_bytes": 845312,
+      "bundle_bytes": 845320,
       "lean_files": 434,
-      "sha256": "ca8ac4baa5dc5b048b6722c1fd7fe408ade93edf961d5b91b27f76d3bc54e00e",
+      "sha256": "3e34ce3945e66739f1d8172e06bf0019dd0fec9daa99b751a4b6ee1b7d8b4b50",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T18:35:15Z"
+      "updated_at_utc": "2026-12-29T06:43:05Z"
     },
     "brianrabern/bkdb": {
       "full_name": "brianrabern/bkdb",
@@ -59005,13 +59005,13 @@
     },
     "continuon-org/core": {
       "full_name": "continuon-org/core",
-      "head_sha": "a5a4a4e21e3ed7e938153797988c85af902c204c",
+      "head_sha": "8794b59c17c2f480bd4e3c6bf7c405b34b05d21e",
       "bundle": "bundles/continuon-org__core.tar.gz",
-      "bundle_bytes": 476070,
-      "lean_files": 153,
-      "sha256": "86fa04ae7b25700db443b52dd078ac0217f9e65db1ea64228a1340834e813a13",
+      "bundle_bytes": 529145,
+      "lean_files": 183,
+      "sha256": "da059f41ef5206259fe9aad5de95c2579b99dad8160aaafc5d49b5556b6dc634",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T12:39:00Z"
+      "updated_at_utc": "2026-12-29T06:43:02Z"
     },
     "bitminetech/x86lean": {
       "full_name": "bitminetech/x86lean",
@@ -65265,13 +65265,13 @@
     },
     "jkylearmstrong/mixed.sign.coxeter.systems": {
       "full_name": "jkylearmstrong/mixed.sign.coxeter.systems",
-      "head_sha": "1a6d34bf0cb7829f01b3290a7539bc4f9ec96b74",
+      "head_sha": "74e91d7273a267f19c54797b83927523162abd96",
       "bundle": "bundles/jkylearmstrong__mixed.sign.coxeter.systems.tar.gz",
-      "bundle_bytes": 346478,
+      "bundle_bytes": 349515,
       "lean_files": 52,
-      "sha256": "bc64953780f1a2317107a47246f9ee7e0595532643eed54f00d348afb098d522",
+      "sha256": "0518d55a46a3c5a76b6f50f29ea7072e6282dbed0989b9f4f3c7ab1153dea34d",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T12:39:01Z"
+      "updated_at_utc": "2026-12-29T06:43:02Z"
     },
     "kyoDralliam/model-theory-topos": {
       "full_name": "kyoDralliam/model-theory-topos",
@@ -70332,6 +70332,46 @@
       "sha256": "3aaeabc4e006462d20ceee53b059427ac4ac69522bd8b6b0b49d45714a8c6e13",
       "status": "updated",
       "updated_at_utc": "2026-12-29T06:43:00Z"
+    },
+    "V-Sekai-fire/interactor-taskweft-persona": {
+      "full_name": "V-Sekai-fire/interactor-taskweft-persona",
+      "head_sha": "ed9a3232665e40aedfe18c4827eb8f3b7d8c42df",
+      "bundle": "bundles/V-Sekai-fire__interactor-taskweft-persona.tar.gz",
+      "bundle_bytes": 108329,
+      "lean_files": 64,
+      "sha256": "4da59f0da4d2b032cfb1d3138ec5009b3c3ae38be12a8391b3d8d4d2ec73c195",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:43:01Z"
+    },
+    "keithadler/leanos": {
+      "full_name": "keithadler/leanos",
+      "head_sha": "45abc7d916db68fec1823bb9abd428fc8cb5b54e",
+      "bundle": "bundles/keithadler__leanos.tar.gz",
+      "bundle_bytes": 131078,
+      "lean_files": 18,
+      "sha256": "7516e27021976089d91a24847213c308434a3e57ad6e0a132e13789d7d3e0e49",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:43:03Z"
+    },
+    "deancureton/sphere-six-complex": {
+      "full_name": "deancureton/sphere-six-complex",
+      "head_sha": "b783b990d46c5f5ce02a4ecbbb2c02408b452cde",
+      "bundle": "bundles/deancureton__sphere-six-complex.tar.gz",
+      "bundle_bytes": 1381863,
+      "lean_files": 765,
+      "sha256": "03afd8329ba807a90218979b83c2b01a8e70ef4e82d0196e3316e15479388047",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:43:04Z"
+    },
+    "opencompl/sail-arm-lean": {
+      "full_name": "opencompl/sail-arm-lean",
+      "head_sha": "5654b38c3221311758140f8044708142c95bf9ee",
+      "bundle": "bundles/opencompl__sail-arm-lean.tar.gz",
+      "bundle_bytes": 12474,
+      "lean_files": 39,
+      "sha256": "f2f07dc4cb57546f12e83d5bf0ac63635c52dc9fd7166e08b5ab643616122b62",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:43:04Z"
     }
   }
 }
