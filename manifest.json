@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-29T06:42:14Z",
+  "updated_at_utc": "2026-12-29T06:42:20Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -68152,6 +68152,156 @@
       "sha256": "d37d4b6cf11b09175d4703c30c2823aaf67db508b587e66c96e3d6f9272dff99",
       "status": "updated",
       "updated_at_utc": "2026-12-29T06:42:08Z"
+    },
+    "ezhuchko/re-sharp-smt": {
+      "full_name": "ezhuchko/re-sharp-smt",
+      "head_sha": "aa38b5a7d0869a369f855ab9815c117b232cef80",
+      "bundle": "bundles/ezhuchko__re-sharp-smt.tar.gz",
+      "bundle_bytes": 17097,
+      "lean_files": 14,
+      "sha256": "0a774ff738e4aedf9000d1f28b176ca59066496417016e99167a6452bcb056d4",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:08Z"
+    },
+    "ericluap/OrderedSemigroups": {
+      "full_name": "ericluap/OrderedSemigroups",
+      "head_sha": "d63c01ebf25eb0918dd2967629eadb49fce17fe8",
+      "bundle": "bundles/ericluap__OrderedSemigroups.tar.gz",
+      "bundle_bytes": 28016,
+      "lean_files": 17,
+      "sha256": "98a84f6ce0c0dca666d0bac6ec47b1500aaa03991bd186ca8be456147211531c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:08Z"
+    },
+    "ejgallego/verso-noperthedron": {
+      "full_name": "ejgallego/verso-noperthedron",
+      "head_sha": "016d77c4783040567c46c72c9a12443f5dc09510",
+      "bundle": "bundles/ejgallego__verso-noperthedron.tar.gz",
+      "bundle_bytes": 26213,
+      "lean_files": 17,
+      "sha256": "47b16523135ebcefd7ab73c6cb1228a3833892da9689b0a4023317aa955d201a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:08Z"
+    },
+    "f-ttanaka/tapl-lean": {
+      "full_name": "f-ttanaka/tapl-lean",
+      "head_sha": "427d54e9d1770f79c6779364029a7cd7af6257eb",
+      "bundle": "bundles/f-ttanaka__tapl-lean.tar.gz",
+      "bundle_bytes": 9294,
+      "lean_files": 10,
+      "sha256": "acfc94d2ddf0be2246b134feefa8e84310b1d61f99a39243359241c273007eca",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:08Z"
+    },
+    "flux-rs/flux-to-lean-demo": {
+      "full_name": "flux-rs/flux-to-lean-demo",
+      "head_sha": "f8fae17bc142311ee4906bbe3672151c1e529767",
+      "bundle": "bundles/flux-rs__flux-to-lean-demo.tar.gz",
+      "bundle_bytes": 19811,
+      "lean_files": 63,
+      "sha256": "c00710ac504158f6a9fa62609a276b8e116b5601bd8be6b51a7a2124f8cf5983",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:08Z"
+    },
+    "franv314/non-euclidean-pid": {
+      "full_name": "franv314/non-euclidean-pid",
+      "head_sha": "087a99dc84ea7f0f70f614556f02111df63dd103",
+      "bundle": "bundles/franv314__non-euclidean-pid.tar.gz",
+      "bundle_bytes": 13176,
+      "lean_files": 5,
+      "sha256": "ebc01cb6c63658e3099e2e50bb33c962c45b3b937c512ec63deb25673106b4ea",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:09Z"
+    },
+    "fraware/lean-containers": {
+      "full_name": "fraware/lean-containers",
+      "head_sha": "888f6aff649c69367243d254877fd38f4fd349df",
+      "bundle": "bundles/fraware__lean-containers.tar.gz",
+      "bundle_bytes": 5150,
+      "lean_files": 6,
+      "sha256": "9bfc965398f0a243aef6882e39cba12c3bd0d585c50fd0e505b207614c05e1f6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:09Z"
+    },
+    "finegeometer/lean-circuits": {
+      "full_name": "finegeometer/lean-circuits",
+      "head_sha": "d2179eec1fe2cdc17e34ac536c8732907b5b2843",
+      "bundle": "bundles/finegeometer__lean-circuits.tar.gz",
+      "bundle_bytes": 14989,
+      "lean_files": 15,
+      "sha256": "d2db087cf0f7ed9b46e066e69c4df9cf759f2bd800e9ea94755f403da129f23c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:09Z"
+    },
+    "frenzymath/Archon-FirstProof-problem6-augmentation": {
+      "full_name": "frenzymath/Archon-FirstProof-problem6-augmentation",
+      "head_sha": "8070ba0088146093e5bb57cbddade9b55bf84e67",
+      "bundle": "bundles/frenzymath__Archon-FirstProof-problem6-augmentation.tar.gz",
+      "bundle_bytes": 79952,
+      "lean_files": 20,
+      "sha256": "e01314ad8d2673cb6fe3d350a11309d294f06d5e5671d199bf363f9eeeb89d57",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:09Z"
+    },
+    "frieszadam/formal-hdl": {
+      "full_name": "frieszadam/formal-hdl",
+      "head_sha": "3fa55e4cb47312fe6e9ad2cd00ae2932fef0cdac",
+      "bundle": "bundles/frieszadam__formal-hdl.tar.gz",
+      "bundle_bytes": 20412,
+      "lean_files": 7,
+      "sha256": "973f3f0fae511f9101605139c8670f8784deb2fa7596be8059af388edcb96ee9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:09Z"
+    },
+    "frenzymath/openai_client": {
+      "full_name": "frenzymath/openai_client",
+      "head_sha": "6c7ab00a4a3f55c6549219421f7bcec6c15ee40d",
+      "bundle": "bundles/frenzymath__openai_client.tar.gz",
+      "bundle_bytes": 5489,
+      "lean_files": 4,
+      "sha256": "8f710b07522ee9b44891e88ae24a0eda65bf8655418e61c801382b6d6fbb9611",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:09Z"
+    },
+    "gihanmarasingha/group-theory-lean4": {
+      "full_name": "gihanmarasingha/group-theory-lean4",
+      "head_sha": "3ec80839894db6c3fe285d872f633574ac302c01",
+      "bundle": "bundles/gihanmarasingha__group-theory-lean4.tar.gz",
+      "bundle_bytes": 5958,
+      "lean_files": 14,
+      "sha256": "4db386f677f8252b09c3ced112062cc96e892062c55f03254c7b3ea968265175",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:09Z"
+    },
+    "gaetanserre/LeanGO": {
+      "full_name": "gaetanserre/LeanGO",
+      "head_sha": "795e0ac21a379b6cb6ac96ca2473ce84d6a1a59e",
+      "bundle": "bundles/gaetanserre__LeanGO.tar.gz",
+      "bundle_bytes": 23644,
+      "lean_files": 23,
+      "sha256": "fa39ced1ded2cf678dedb2c83a17c2ebd94454a002d63cbfa5b7b773865ca931",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:09Z"
+    },
+    "gleachkr/lean-automation-showcase": {
+      "full_name": "gleachkr/lean-automation-showcase",
+      "head_sha": "305f4dd5aefb91be2c429b79129a14da20619eac",
+      "bundle": "bundles/gleachkr__lean-automation-showcase.tar.gz",
+      "bundle_bytes": 4941,
+      "lean_files": 3,
+      "sha256": "db02406f93a5fd884a0418bc26be0466db921a65f2c5da91e0fb4faacb1b644e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:10Z"
+    },
+    "gmntl/kenosis": {
+      "full_name": "gmntl/kenosis",
+      "head_sha": "a373ed1306741726fa93951faa64e717942f8e08",
+      "bundle": "bundles/gmntl__kenosis.tar.gz",
+      "bundle_bytes": 26746,
+      "lean_files": 15,
+      "sha256": "1fabb274b62501951209fe435e73bbe2106eaf98615eb521d89ed7a1718020fb",
+      "status": "updated",
+      "updated_at_utc": "2026-12-29T06:42:10Z"
     }
   }
 }
