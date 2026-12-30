@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-30T06:43:45Z",
+  "updated_at_utc": "2026-12-30T06:43:49Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -15825,13 +15825,13 @@
     },
     "dsanchezp18/leyes-ecuador-lean": {
       "full_name": "dsanchezp18/leyes-ecuador-lean",
-      "head_sha": "97af995c966a66ac3c10bfa4dccc82f26360023a",
+      "head_sha": "201e38386f065cacc82a5a738860b4e41cafa547",
       "bundle": "bundles/dsanchezp18__leyes-ecuador-lean.tar.gz",
-      "bundle_bytes": 1922394,
-      "lean_files": 555,
-      "sha256": "043c50efe659c44e6b7007dd8260502ea12f79efdcd114bbe830e9bea5e0b25b",
+      "bundle_bytes": 1995819,
+      "lean_files": 575,
+      "sha256": "e7c03da1802310d6827c7705c059820abcbfbdb9a3a710681289d9d1d5382ebd",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:34:55Z"
+      "updated_at_utc": "2026-12-30T06:43:04Z"
     },
     "intgrah/metalean": {
       "full_name": "intgrah/metalean",
@@ -25335,13 +25335,13 @@
     },
     "fritzo/hstar-lean": {
       "full_name": "fritzo/hstar-lean",
-      "head_sha": "4f2639ac923e1599b98e7136e5264488ebba55e2",
+      "head_sha": "4040146d5dbb0901fd24c5fa00d508174686ada6",
       "bundle": "bundles/fritzo__hstar-lean.tar.gz",
-      "bundle_bytes": 2810800,
-      "lean_files": 1062,
-      "sha256": "d90d94b1d0646c82364bd57eb9089860441dbbabaddc2592bdac61abccac45e2",
+      "bundle_bytes": 3039841,
+      "lean_files": 1142,
+      "sha256": "c6acc796fc141d48b5f1084586f28ffce4a3d79f4f15963a0e369c979f4f54f7",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T12:37:24Z"
+      "updated_at_utc": "2026-12-30T06:43:02Z"
     },
     "formal-js/lean262": {
       "full_name": "formal-js/lean262",
@@ -41685,13 +41685,13 @@
     },
     "kylamadrian-hub/ReactionDiffusionLib": {
       "full_name": "kylamadrian-hub/ReactionDiffusionLib",
-      "head_sha": "ab522c5ef0b02c2a7e42717965e55b2f9e085eb9",
+      "head_sha": "9d09fe3e666f94ffe9a9cc09356a0536e69cc1cf",
       "bundle": "bundles/kylamadrian-hub__ReactionDiffusionLib.tar.gz",
-      "bundle_bytes": 4195824,
-      "lean_files": 1093,
-      "sha256": "8d276859ee096e36f0cf7cb0c29e845f1adb706d1141a4314092524ad50cbedf",
+      "bundle_bytes": 4945220,
+      "lean_files": 1227,
+      "sha256": "d29033199074cd78f3c887bdd75779449d552fb9513d1a48153020d0e3b4e121",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:35:02Z"
+      "updated_at_utc": "2026-12-30T06:43:03Z"
     },
     "RoryStolzenberg/sausage-conjecture-palomar": {
       "full_name": "RoryStolzenberg/sausage-conjecture-palomar",
@@ -53105,13 +53105,13 @@
     },
     "rainshed/Lean4QIntegrability": {
       "full_name": "rainshed/Lean4QIntegrability",
-      "head_sha": "0617c9662b319fbe2816792c06381c79e98b1930",
+      "head_sha": "4247d8868ddfdda22a0fe7f7c50b9227c243e24a",
       "bundle": "bundles/rainshed__Lean4QIntegrability.tar.gz",
-      "bundle_bytes": 1016288,
-      "lean_files": 653,
-      "sha256": "af40c8a78c3967da49eed498fee094a30ac329be4c925862e402260365862288",
+      "bundle_bytes": 1105406,
+      "lean_files": 687,
+      "sha256": "7c9ad30eeeb7b0e6276ea886f2b056b203e597c5bb73494f5dadd3187cd5c444",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:42:54Z"
+      "updated_at_utc": "2026-12-30T06:43:02Z"
     },
     "jconorgrogan/prime-minor-arcs-2-15": {
       "full_name": "jconorgrogan/prime-minor-arcs-2-15",
@@ -54935,13 +54935,13 @@
     },
     "Theo7c/open-maths-results": {
       "full_name": "Theo7c/open-maths-results",
-      "head_sha": "30b609cba09ec671f1ecec780a38cb9a9c21ec5d",
+      "head_sha": "ba3d851bde8a2e23477fad27018fc2f099d20f92",
       "bundle": "bundles/Theo7c__open-maths-results.tar.gz",
-      "bundle_bytes": 3640368,
-      "lean_files": 1003,
-      "sha256": "a37ab8949c115c00b133db2d07634dffc14d61376292cbb82c498ce3ef997bb3",
+      "bundle_bytes": 3727606,
+      "lean_files": 1203,
+      "sha256": "16098c34ee8328856b2b13731313d1c48ed618bfedda5caedc0a4bd6a288ab34",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T12:37:29Z"
+      "updated_at_utc": "2026-12-30T06:43:05Z"
     },
     "haoyuzhao123/LeanIneqComp": {
       "full_name": "haoyuzhao123/LeanIneqComp",
@@ -55115,13 +55115,13 @@
     },
     "fortnow/AI-Papers": {
       "full_name": "fortnow/AI-Papers",
-      "head_sha": "3b952e26bcb282a028ad9944fb36fe566f49a77d",
+      "head_sha": "74295d825bc3804a472ced06411db48aa04148f5",
       "bundle": "bundles/fortnow__AI-Papers.tar.gz",
-      "bundle_bytes": 278822,
+      "bundle_bytes": 278929,
       "lean_files": 42,
-      "sha256": "d7baf706ac640b6f1523892119443158611db5feae9e459c64d6db9ee0518748",
+      "sha256": "25e5b451007ed59ea93ea06db4eb3a40286b997c2bfb41cc93074dba8deebb0d",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:42:55Z"
+      "updated_at_utc": "2026-12-30T06:43:03Z"
     },
     "keithadler/leanzempic": {
       "full_name": "keithadler/leanzempic",
@@ -55195,13 +55195,13 @@
     },
     "the-omega-institute/omegamath": {
       "full_name": "the-omega-institute/omegamath",
-      "head_sha": "0e7104104dfb4f9f58f3bc58075caa8e50ab1886",
+      "head_sha": "7d134706e65bff3e8bc337e61498bfc396d4e609",
       "bundle": "bundles/the-omega-institute__omegamath.tar.gz",
-      "bundle_bytes": 2529256,
-      "lean_files": 1312,
-      "sha256": "c80b5e4716b57adfd2e90130c56e7587629bb8b1d9f84e36b6e4711cc3638e57",
+      "bundle_bytes": 3461774,
+      "lean_files": 2503,
+      "sha256": "a02102b96a734a24c20d69d4accd05604b7d9fa74fd937658ef2bdc0867ee724",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T12:37:24Z"
+      "updated_at_utc": "2026-12-30T06:43:04Z"
     },
     "libdense/lifting-the-cat-publication": {
       "full_name": "libdense/lifting-the-cat-publication",
@@ -61985,13 +61985,13 @@
     },
     "John-Colvin/By-The-Numbers": {
       "full_name": "John-Colvin/By-The-Numbers",
-      "head_sha": "7c4959ee659de66ce75570e04fd2233bf93e01d6",
+      "head_sha": "8bca8f4bdcd59885a8fdf2ea84b7c7f40788aa31",
       "bundle": "bundles/John-Colvin__By-The-Numbers.tar.gz",
-      "bundle_bytes": 7727935,
-      "lean_files": 45,
-      "sha256": "4d71debfe82bb1ab2e990f0e0dd02e1b0cce164baae52d5e42545cad48740f5d",
+      "bundle_bytes": 7739746,
+      "lean_files": 46,
+      "sha256": "a6a522494cd134b921eba5f0b34b6f6426d47235a10a444959ab7f8df558f8a1",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:42:52Z"
+      "updated_at_utc": "2026-12-30T06:43:01Z"
     },
     "ryanmickler/StanleyConjecture": {
       "full_name": "ryanmickler/StanleyConjecture",
@@ -62105,13 +62105,13 @@
     },
     "taut-lang/kova": {
       "full_name": "taut-lang/kova",
-      "head_sha": "aa35096378d3605d01f0c988976cec88f4d03da9",
+      "head_sha": "e6bafc59938de98d9db99fafbbc11f69466e759e",
       "bundle": "bundles/taut-lang__kova.tar.gz",
-      "bundle_bytes": 214491,
-      "lean_files": 6,
-      "sha256": "cafee2d9436aeb2b6dfd274953902d1fe3be4c7625e4c233d4bfd23325ce6955",
+      "bundle_bytes": 297869,
+      "lean_files": 9,
+      "sha256": "5fa8795f0c65fa15f2776dd9692f5cf73f1837d0f6568a40506e336d9817d327",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:42:53Z"
+      "updated_at_utc": "2026-12-30T06:43:03Z"
     },
     "tzanis-anevlavis/evrostos": {
       "full_name": "tzanis-anevlavis/evrostos",
@@ -65225,13 +65225,13 @@
     },
     "tonyfettes/open-problems": {
       "full_name": "tonyfettes/open-problems",
-      "head_sha": "9b86292cf64fd86b3e716a715d657f2c4796ba38",
+      "head_sha": "72aeb33eac61fa0b56f9cccb6faed99fd698afc2",
       "bundle": "bundles/tonyfettes__open-problems.tar.gz",
-      "bundle_bytes": 409993,
+      "bundle_bytes": 410851,
       "lean_files": 56,
-      "sha256": "412218413835a2fb4972d8fc4a950f069b8f652b00c1154e0478593b8fe92832",
+      "sha256": "d52a6b74f608f6e6e5664ae1bc9875a0da28b2077f25c23e2f4543da23c6bc96",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:42:56Z"
+      "updated_at_utc": "2026-12-30T06:43:04Z"
     },
     "HYwooo/rough-logsv-conjecture45": {
       "full_name": "HYwooo/rough-logsv-conjecture45",
@@ -70205,13 +70205,13 @@
     },
     "xuyanwen2012/wmma-verify": {
       "full_name": "xuyanwen2012/wmma-verify",
-      "head_sha": "10fef662281a7e0676ae82bf48d2286b5f391f19",
+      "head_sha": "4d38b351c6a399d80976283472573744b4730ee0",
       "bundle": "bundles/xuyanwen2012__wmma-verify.tar.gz",
-      "bundle_bytes": 78258,
+      "bundle_bytes": 78257,
       "lean_files": 15,
-      "sha256": "d8f69db7983caa941539db3febb506dc69685d822d972f134dc0503a3861e6d6",
+      "sha256": "73be254f80cae48ec61e7494fe69fc6a85f71629ae20d16ffb2185ca505cc961",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:42:49Z"
+      "updated_at_utc": "2026-12-30T06:43:01Z"
     },
     "tytolabs/umst-formal": {
       "full_name": "tytolabs/umst-formal",
@@ -74042,6 +74042,46 @@
       "sha256": "4e00e51154568661432a216679aef5d9a188dbaa63990e220e8949efe1d799c3",
       "status": "updated",
       "updated_at_utc": "2026-12-30T06:43:00Z"
+    },
+    "danielpuri1901/erdos-lean-formalization": {
+      "full_name": "danielpuri1901/erdos-lean-formalization",
+      "head_sha": "9b3584844bbac040e3cfcf15f3bb628f88843e6f",
+      "bundle": "bundles/danielpuri1901__erdos-lean-formalization.tar.gz",
+      "bundle_bytes": 197692,
+      "lean_files": 94,
+      "sha256": "9dc157d7405016602e3e137020e7217b239bddbd4cd0d4339c7bff58acd72e16",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:43:01Z"
+    },
+    "jepatti/four-color": {
+      "full_name": "jepatti/four-color",
+      "head_sha": "742507a7ba90e485f460e605234aabf7944b6772",
+      "bundle": "bundles/jepatti__four-color.tar.gz",
+      "bundle_bytes": 5230535,
+      "lean_files": 3966,
+      "sha256": "82578ec5bda29d8339c78d81972050da4489d1b6facd14eca293391ca82862c9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:43:02Z"
+    },
+    "floration/QED": {
+      "full_name": "floration/QED",
+      "head_sha": "15f70977a05dd0b683796863b51ec7cb19a9e79d",
+      "bundle": "bundles/floration__QED.tar.gz",
+      "bundle_bytes": 591357,
+      "lean_files": 962,
+      "sha256": "bb8b8e7464fc1e62dc5ea8fe1397c79fbf86d3c8a913742dc66ba8c1c5e7258e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:43:03Z"
+    },
+    "Aviman96/coarse-q-learning-lean": {
+      "full_name": "Aviman96/coarse-q-learning-lean",
+      "head_sha": "306aaf1b6a088d97384936758946e392d487e7e6",
+      "bundle": "bundles/Aviman96__coarse-q-learning-lean.tar.gz",
+      "bundle_bytes": 1869610,
+      "lean_files": 1628,
+      "sha256": "6068e4a0881d13f9f9b8da400e95a5760164ec7c3f2f8ccc96e5d859a8c6052d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:43:04Z"
     }
   }
 }
