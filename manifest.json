@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-30T06:42:29Z",
+  "updated_at_utc": "2026-12-30T06:42:33Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -73032,6 +73032,156 @@
       "sha256": "11e87e60e4c5400d27ff09dcf1c05ada9c302a39ba55f33b2f0286813f494dbe",
       "status": "updated",
       "updated_at_utc": "2026-12-30T06:42:29Z"
+    },
+    "damek/counting_hadamard": {
+      "full_name": "damek/counting_hadamard",
+      "head_sha": "032556ce31f100c011448b6bb8241ce4e3592acc",
+      "bundle": "bundles/damek__counting_hadamard.tar.gz",
+      "bundle_bytes": 320991,
+      "lean_files": 22,
+      "sha256": "098878a17ce8ded35b5543215faad4aea177717bf812d736fa0253ee40173443",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:29Z"
+    },
+    "kim-em/lean-zip-common": {
+      "full_name": "kim-em/lean-zip-common",
+      "head_sha": "afc3568c2494cb54202baacd28e6bdfab34ebd27",
+      "bundle": "bundles/kim-em__lean-zip-common.tar.gz",
+      "bundle_bytes": 16599,
+      "lean_files": 12,
+      "sha256": "df807f3fd376eecf9b26584c7cd2496879603446da24fba4d1899ef6d38c2c3e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:29Z"
+    },
+    "lana-agents/belyi": {
+      "full_name": "lana-agents/belyi",
+      "head_sha": "8f87414de69a5b5a72b85a6d15d4e00d92f109b4",
+      "bundle": "bundles/lana-agents__belyi.tar.gz",
+      "bundle_bytes": 379448,
+      "lean_files": 157,
+      "sha256": "8b6767644713979d8ddea5c90f7e75979b4bb7a9badf1588676788175fba6c05",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:29Z"
+    },
+    "lana-agents/heights": {
+      "full_name": "lana-agents/heights",
+      "head_sha": "45f5cdc002c1032f17fce41aa25411ab6f04dc58",
+      "bundle": "bundles/lana-agents__heights.tar.gz",
+      "bundle_bytes": 210400,
+      "lean_files": 68,
+      "sha256": "6359d28a999377d2b5755547bdd34fd878fd5b55411b7856348880c95cb22a83",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:30Z"
+    },
+    "lana-agents/tate-curves-theta": {
+      "full_name": "lana-agents/tate-curves-theta",
+      "head_sha": "811ebd3a4cf08940aeccdb51ede5c84c8b2a4c2f",
+      "bundle": "bundles/lana-agents__tate-curves-theta.tar.gz",
+      "bundle_bytes": 268323,
+      "lean_files": 79,
+      "sha256": "235f4b183411e1e776cec664b70a299c349817109c9ef5e97b640febc73c9058",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:30Z"
+    },
+    "lana-agents/orbicurve-cores": {
+      "full_name": "lana-agents/orbicurve-cores",
+      "head_sha": "3b87316331fa6c62ce63539ab6fd892edb7cc18f",
+      "bundle": "bundles/lana-agents__orbicurve-cores.tar.gz",
+      "bundle_bytes": 400288,
+      "lean_files": 135,
+      "sha256": "fd6550978b6a2ec05066cdc97541af594593fd1d6239251116d7648092647364",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:30Z"
+    },
+    "leanprover/hex-bareiss-mathlib": {
+      "full_name": "leanprover/hex-bareiss-mathlib",
+      "head_sha": "a1cdd952d203cf8846b08a146a7dc0fef73c8c9b",
+      "bundle": "bundles/leanprover__hex-bareiss-mathlib.tar.gz",
+      "bundle_bytes": 37602,
+      "lean_files": 5,
+      "sha256": "5f30dede8381181474ca843fafc2f5ef4d0092436b1a1f439f526fb851ef0d7b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:30Z"
+    },
+    "leanprover/hex-determinant-mathlib": {
+      "full_name": "leanprover/hex-determinant-mathlib",
+      "head_sha": "1d41455aff315cf7fa0e26c33a76c7e6c258120a",
+      "bundle": "bundles/leanprover__hex-determinant-mathlib.tar.gz",
+      "bundle_bytes": 33287,
+      "lean_files": 5,
+      "sha256": "49c36cef92114782ab2aa32ca53fcbd2761c5f8418c3af1c44c933bba2377b55",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:30Z"
+    },
+    "lana-agents/elliptic-curves": {
+      "full_name": "lana-agents/elliptic-curves",
+      "head_sha": "e47e5b3349e4661e215265dd64c344cb2c6a9a3f",
+      "bundle": "bundles/lana-agents__elliptic-curves.tar.gz",
+      "bundle_bytes": 2535108,
+      "lean_files": 486,
+      "sha256": "186c3baff78a96d66d3df0a0bf3179a242f4d2e278001ebb14e1835284e1696e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:30Z"
+    },
+    "leanprover/hex-gram-schmidt-mathlib": {
+      "full_name": "leanprover/hex-gram-schmidt-mathlib",
+      "head_sha": "9c2cb554e0f2869956d3a6f8243c13974569baee",
+      "bundle": "bundles/leanprover__hex-gram-schmidt-mathlib.tar.gz",
+      "bundle_bytes": 61034,
+      "lean_files": 8,
+      "sha256": "ebf0ce2ac1125589815f8a9608b787ad5f282283ce3e2f81210daad928851311",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:30Z"
+    },
+    "leanprover/hex-matrix-mathlib": {
+      "full_name": "leanprover/hex-matrix-mathlib",
+      "head_sha": "3447f7e65c48e687ccc71a0dcb8ff8ef76236f86",
+      "bundle": "bundles/leanprover__hex-matrix-mathlib.tar.gz",
+      "bundle_bytes": 28714,
+      "lean_files": 13,
+      "sha256": "9948c6c4310fdaa7c01746d658af56e40802ed15c93873faa7f36a0233f0932b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:30Z"
+    },
+    "leanprover/hex-row-reduce-mathlib": {
+      "full_name": "leanprover/hex-row-reduce-mathlib",
+      "head_sha": "0b646a4886c045dbc6b4cde05cd9a370f3da3f31",
+      "bundle": "bundles/leanprover__hex-row-reduce-mathlib.tar.gz",
+      "bundle_bytes": 27287,
+      "lean_files": 6,
+      "sha256": "2935b2c7a2aa9fd167ac448b322a6330c19ef878881d822781844865bb3a96e1",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:30Z"
+    },
+    "lives-group/lean-ebpf": {
+      "full_name": "lives-group/lean-ebpf",
+      "head_sha": "c634d657538d00f3bf4ccaa2f7150a8301174f11",
+      "bundle": "bundles/lives-group__lean-ebpf.tar.gz",
+      "bundle_bytes": 40290,
+      "lean_files": 18,
+      "sha256": "ef16dd1f768cd766ee12d598a37b918918acb561a35a853867d908296a97c5e2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:31Z"
+    },
+    "leoveanv/lean-mode": {
+      "full_name": "leoveanv/lean-mode",
+      "head_sha": "0c1b07d91f5431f06c176b07683022a48e47cb43",
+      "bundle": "bundles/leoveanv__lean-mode.tar.gz",
+      "bundle_bytes": 14999,
+      "lean_files": 4,
+      "sha256": "60650e06e336d39ff74311104704c601edc2c69ecf9b481175069aaaa311584a",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:31Z"
+    },
+    "metareflection/vickrey": {
+      "full_name": "metareflection/vickrey",
+      "head_sha": "398e2988f57739ea200c6488275c35362d1a3725",
+      "bundle": "bundles/metareflection__vickrey.tar.gz",
+      "bundle_bytes": 5462,
+      "lean_files": 3,
+      "sha256": "944fbc8283ca66ff8e190fc11e9b905a19b43cd295abbd7eb98dd3ffcba36511",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:31Z"
     }
   }
 }
