@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-30T06:42:44Z",
+  "updated_at_utc": "2026-12-30T06:42:50Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -15435,13 +15435,13 @@
     },
     "mathdiscoveries/integral-box-uniqueness-refutation": {
       "full_name": "mathdiscoveries/integral-box-uniqueness-refutation",
-      "head_sha": "b5ce0d46f8a1f8f3490c096226d497abcd71a716",
+      "head_sha": "5a746b3654611f794b6b8f7010457d41291f6355",
       "bundle": "bundles/mathdiscoveries__integral-box-uniqueness-refutation.tar.gz",
-      "bundle_bytes": 47762,
+      "bundle_bytes": 48221,
       "lean_files": 9,
-      "sha256": "f2de727ed92a47520f1fe6591cbf9c3f069f17dd93a8fe529ffa405a1a49adf1",
+      "sha256": "8d17256fb1281bedc30004ccbe3d7d66bb7ad853b1857857bd6197e0e021a956",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T12:38:33Z"
+      "updated_at_utc": "2026-12-30T06:42:36Z"
     },
     "truth-mines/number-field-subexponential-abc": {
       "full_name": "truth-mines/number-field-subexponential-abc",
@@ -25065,13 +25065,13 @@
     },
     "pk2008uno-jpg/erdos-1088-polynomial-bound": {
       "full_name": "pk2008uno-jpg/erdos-1088-polynomial-bound",
-      "head_sha": "2630cfd8750e2f8b1b9e16499efa206fe06f1bfa",
+      "head_sha": "313394521acb5208a9f8bec28d50f8018e9f4ff7",
       "bundle": "bundles/pk2008uno-jpg__erdos-1088-polynomial-bound.tar.gz",
-      "bundle_bytes": 17726,
+      "bundle_bytes": 18404,
       "lean_files": 2,
-      "sha256": "853dcb78d010b7f2923af23abad8c083cf7f36e3c52cc0913ec3e514a6eff41c",
+      "sha256": "18a89d00acd2d6aae2e9f527e366f05dddea4a61d452dceaf386513998e74c56",
       "status": "updated",
-      "updated_at_utc": "2026-12-21T00:53:00Z"
+      "updated_at_utc": "2026-12-30T06:42:36Z"
     },
     "jgeneson/erdos-490-limit": {
       "full_name": "jgeneson/erdos-490-limit",
@@ -57681,7 +57681,7 @@
       "lean_files": 1,
       "sha256": "d06a920a85906040cbca330a359cca22ba0f70f197e2a322e15cf4222c88324d",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T00:45:16Z"
+      "updated_at_utc": "2026-12-30T06:42:36Z"
     },
     "Drodt/Rust-LAGC": {
       "full_name": "Drodt/Rust-LAGC",
@@ -60485,13 +60485,13 @@
     },
     "nocaptheorem/TypeTheoryGym": {
       "full_name": "nocaptheorem/TypeTheoryGym",
-      "head_sha": "cbc9c7248fd8d72c723174ed64a06bc0619edf8b",
+      "head_sha": "56ebfa7de00f7598cc6bca2f7c9f21300d88a60d",
       "bundle": "bundles/nocaptheorem__TypeTheoryGym.tar.gz",
-      "bundle_bytes": 56441,
-      "lean_files": 3,
-      "sha256": "5c1dbf32b4b3e70f6b6acb8abdbd302c23a015d1d1f9105924fab10c839457e2",
+      "bundle_bytes": 74475,
+      "lean_files": 5,
+      "sha256": "de0348940e3f122a1231fc10cdea69abd8a69837bd1c326becd53c21d0eb5d83",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T12:37:11Z"
+      "updated_at_utc": "2026-12-30T06:42:36Z"
     },
     "artdol/FormalEthicsGame": {
       "full_name": "artdol/FormalEthicsGame",
@@ -63925,13 +63925,13 @@
     },
     "spacelibres/STKCraft-MathLib4": {
       "full_name": "spacelibres/STKCraft-MathLib4",
-      "head_sha": "b67fa7d71c3d9affbc12aee6155659f6317b1977",
+      "head_sha": "98e4d3a6730adff2608dee5c23701f6da65f6e12",
       "bundle": "bundles/spacelibres__STKCraft-MathLib4.tar.gz",
-      "bundle_bytes": 30779,
-      "lean_files": 7,
-      "sha256": "da73ff76dbccea14ff47c10979e6aa266fed6c06351c116d9dacbca4e0fb718c",
+      "bundle_bytes": 39598,
+      "lean_files": 15,
+      "sha256": "58c3ba224ecdad71e49a0892486ae8dd2b5bef0404a58ee0fcf8a50806a05c52",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T12:37:11Z"
+      "updated_at_utc": "2026-12-30T06:42:36Z"
     },
     "haskell-spec/veriflex": {
       "full_name": "haskell-spec/veriflex",
@@ -69175,13 +69175,13 @@
     },
     "nastyakrass/Lean": {
       "full_name": "nastyakrass/Lean",
-      "head_sha": "45c80b8ed3cde91135b5213a8fcbc2bdb47b7d7e",
+      "head_sha": "e121aefdfb4f30586f4e8b442d0fb6f1a35fb362",
       "bundle": "bundles/nastyakrass__Lean.tar.gz",
-      "bundle_bytes": 101623,
+      "bundle_bytes": 101612,
       "lean_files": 42,
-      "sha256": "b985c8bd9bcf0b9f5d16e7ff5c647057140683c67ab50993ac777ede0ad26c79",
+      "sha256": "79d2542d6b1c2e498c2899777c5c98b0cae5ebd27b54a8e3efae36de83034442",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:42:19Z"
+      "updated_at_utc": "2026-12-30T06:42:36Z"
     },
     "wildwestrom/smoothstep-curve-proof": {
       "full_name": "wildwestrom/smoothstep-curve-proof",
@@ -69195,13 +69195,13 @@
     },
     "keithadler/lean-linter": {
       "full_name": "keithadler/lean-linter",
-      "head_sha": "08c152c96f399edfd7abcec782406d6f535e7ea2",
+      "head_sha": "8678312c81dc50003deb2ecefa9f8afee2619891",
       "bundle": "bundles/keithadler__lean-linter.tar.gz",
-      "bundle_bytes": 36663,
-      "lean_files": 22,
-      "sha256": "3da72a95941b1394962d28d12358e63972c3ab65e51711b585b31c831a3999df",
+      "bundle_bytes": 61110,
+      "lean_files": 25,
+      "sha256": "41fc28c44e6d774eb1d4836f4645c310258e0e37d37b5a56d02b0592a529b388",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T12:37:11Z"
+      "updated_at_utc": "2026-12-30T06:42:36Z"
     },
     "LeastAuthority/WHIR": {
       "full_name": "LeastAuthority/WHIR",
@@ -73392,6 +73392,86 @@
       "sha256": "5a91551d76b8dd62858e103dd51f0009a8d9a25bc3557dca3e92f10a8c1c072c",
       "status": "updated",
       "updated_at_utc": "2026-12-30T06:42:35Z"
+    },
+    "CARL-JOSEPH-LEE/helmholtz-superellipses": {
+      "full_name": "CARL-JOSEPH-LEE/helmholtz-superellipses",
+      "head_sha": "5dfd932e9187912799ef0d8a3fc73f80ed68e64f",
+      "bundle": "bundles/CARL-JOSEPH-LEE__helmholtz-superellipses.tar.gz",
+      "bundle_bytes": 30927,
+      "lean_files": 5,
+      "sha256": "7626def92622e569cf0a6b1a82c8b3fbcfd45c2e0087e524090a7bd69ae78938",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:36Z"
+    },
+    "leanprover/hex-arith": {
+      "full_name": "leanprover/hex-arith",
+      "head_sha": "a7bd1f33a36566c72287f23e7167966520e2b04a",
+      "bundle": "bundles/leanprover__hex-arith.tar.gz",
+      "bundle_bytes": 60423,
+      "lean_files": 20,
+      "sha256": "1cd8560bb9c402a766fc6a8189ea82b0d274adb71e2f0dc97517c43345363569",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:36Z"
+    },
+    "leanprover/hex-bareiss": {
+      "full_name": "leanprover/hex-bareiss",
+      "head_sha": "a5255ea55b0c658b522777b615c6f0b7846535ef",
+      "bundle": "bundles/leanprover__hex-bareiss.tar.gz",
+      "bundle_bytes": 29943,
+      "lean_files": 5,
+      "sha256": "22ccb0c85ec44f29f1e2686c432b165a7a827211498b1890acb7a829925a2c32",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:36Z"
+    },
+    "ftooling/fmath": {
+      "full_name": "ftooling/fmath",
+      "head_sha": "054996b0d2d16dca39094b863e9471e2caeb1088",
+      "bundle": "bundles/ftooling__fmath.tar.gz",
+      "bundle_bytes": 17533,
+      "lean_files": 1,
+      "sha256": "bdfdb85871a2b5ccb33dbe27cff1f2a484f27a491facd8e82f8fbc7c5b1371ce",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:36Z"
+    },
+    "yuiseki/LeanBayesianStatistics": {
+      "full_name": "yuiseki/LeanBayesianStatistics",
+      "head_sha": "fae07fac4b256621b2b25fd408dff4bbcad6d696",
+      "bundle": "bundles/yuiseki__LeanBayesianStatistics.tar.gz",
+      "bundle_bytes": 136412,
+      "lean_files": 57,
+      "sha256": "58b37d3b7bf1b96f126a65b88f7490c395d268b50bcee1c59972ec300547b9ec",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:36Z"
+    },
+    "drakestapleton/aether": {
+      "full_name": "drakestapleton/aether",
+      "head_sha": "d2de3ecfc27e92ced468bbda5fea3952c1734a54",
+      "bundle": "bundles/drakestapleton__aether.tar.gz",
+      "bundle_bytes": 47620,
+      "lean_files": 6,
+      "sha256": "a8f62af2fdd0d8a75960ffb2984bed7dd14121e28e3159083fc7568d22a3a661",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:36Z"
+    },
+    "leanprover/hex-lll-theory": {
+      "full_name": "leanprover/hex-lll-theory",
+      "head_sha": "34e8a81ceb6f45c81f8bf90c59bbe626a081fe50",
+      "bundle": "bundles/leanprover__hex-lll-theory.tar.gz",
+      "bundle_bytes": 52982,
+      "lean_files": 8,
+      "sha256": "a3952574f95f8f8beb88eba5ca494ef388e1d4d00a45e0f6a8a032e68ab2dbf2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:36Z"
+    },
+    "vicgalle/electro-lean": {
+      "full_name": "vicgalle/electro-lean",
+      "head_sha": "34967473f3570a1bcf51819d047ff6d9d34f60b8",
+      "bundle": "bundles/vicgalle__electro-lean.tar.gz",
+      "bundle_bytes": 172710,
+      "lean_files": 48,
+      "sha256": "251a547e2408a3e883b4f37418f233a9bcecf4f295fc9c9a38353f6ec2183c8d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:36Z"
     }
   }
 }
