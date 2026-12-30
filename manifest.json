@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-30T06:43:05Z",
+  "updated_at_utc": "2026-12-30T06:43:10Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -13155,13 +13155,13 @@
     },
     "mathdiscoveries/tuza-triangle-cover": {
       "full_name": "mathdiscoveries/tuza-triangle-cover",
-      "head_sha": "5717831d658b9246db7e25038eb2cc0674240a70",
+      "head_sha": "5fa6e6453370d73039facc36a12515e837561c83",
       "bundle": "bundles/mathdiscoveries__tuza-triangle-cover.tar.gz",
-      "bundle_bytes": 182355,
+      "bundle_bytes": 183216,
       "lean_files": 39,
-      "sha256": "3d760cc20b879a674a387e2b71e159f9d775f472628b78c3e7563c01ef25b58c",
+      "sha256": "6fcf360b1d6c5ec01821d20aaa7096ef470c40d68537c0527dbaf066644abdb2",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T18:36:25Z"
+      "updated_at_utc": "2026-12-30T06:42:41Z"
     },
     "vltanh/lean4-cube-regions": {
       "full_name": "vltanh/lean4-cube-regions",
@@ -54275,13 +54275,13 @@
     },
     "GhoulRabbit/sharp-nodal-length-lower-bound": {
       "full_name": "GhoulRabbit/sharp-nodal-length-lower-bound",
-      "head_sha": "b6a11312397eca292f58a7a1f64c297887315f7d",
+      "head_sha": "5f1fc2e2d4f392f2eedbea5b234d9e8a1030b0e2",
       "bundle": "bundles/GhoulRabbit__sharp-nodal-length-lower-bound.tar.gz",
-      "bundle_bytes": 139331,
+      "bundle_bytes": 140156,
       "lean_files": 116,
-      "sha256": "166b27dc4f9ab7c907f0511b3872b24a504bc06966fa101fafbffe8bfed475c7",
+      "sha256": "888b6d67b7ec90517e6abf8122d169cbe39cb4e9825ca5d4df603a8d99d2d362",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:34:27Z"
+      "updated_at_utc": "2026-12-30T06:42:40Z"
     },
     "tsherryyann/AIProofForSociety": {
       "full_name": "tsherryyann/AIProofForSociety",
@@ -54315,13 +54315,13 @@
     },
     "GhoulRabbit/sharp-neumann-eigenvalue-ratios": {
       "full_name": "GhoulRabbit/sharp-neumann-eigenvalue-ratios",
-      "head_sha": "b1477a088227ad802d1f5543287a1d7a6bffa74f",
+      "head_sha": "6cdce4c280813b92e2eaad91a32bfd7f9f3ae581",
       "bundle": "bundles/GhoulRabbit__sharp-neumann-eigenvalue-ratios.tar.gz",
-      "bundle_bytes": 179189,
+      "bundle_bytes": 179861,
       "lean_files": 63,
-      "sha256": "f895a91d89295850509d55487c2333ce72373deb47be972e18d1791da35e3843",
+      "sha256": "a1a12496d1f7ab08790907da381887c0517d22cd1b853dce46bb646ffb629229",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:34:28Z"
+      "updated_at_utc": "2026-12-30T06:42:40Z"
     },
     "davidmunozlahoz/banlat": {
       "full_name": "davidmunozlahoz/banlat",
@@ -57855,13 +57855,13 @@
     },
     "ruoso/lean-abstract-machine": {
       "full_name": "ruoso/lean-abstract-machine",
-      "head_sha": "4f17c11cf04c5c4417bab018a3b9e947bf9e79dd",
+      "head_sha": "4ef73f4f88d7d743ca9b9c36c732176adcbc9b76",
       "bundle": "bundles/ruoso__lean-abstract-machine.tar.gz",
-      "bundle_bytes": 192723,
+      "bundle_bytes": 193060,
       "lean_files": 71,
-      "sha256": "7c69d7439c340dd4d7f9f20ac7b257b939d8afccb89bb19ed9390bce123a343a",
+      "sha256": "45a18a3bd047bf9b886e0d066e83835e72368c089015c1dc2dce78dc0604f8d4",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T12:37:14Z"
+      "updated_at_utc": "2026-12-30T06:42:41Z"
     },
     "sgraf812/mpl": {
       "full_name": "sgraf812/mpl",
@@ -57965,13 +57965,13 @@
     },
     "structural-explainability/se-identity-ops": {
       "full_name": "structural-explainability/se-identity-ops",
-      "head_sha": "17bbc2b8add6a72c5a090b56bbfd554d9dc89323",
+      "head_sha": "6985a8200696b8307d72eb41ad10962c3a0ce95b",
       "bundle": "bundles/structural-explainability__se-identity-ops.tar.gz",
-      "bundle_bytes": 26345,
+      "bundle_bytes": 26584,
       "lean_files": 12,
-      "sha256": "1967f9250d1d5d4eedd34354f9d55fb04b2b076dc1e5a9467f8a65dc0487289e",
+      "sha256": "c18907342c03c365580dc93f2a6484d5bcdc8e83de8938a49dd4b7f31946a2fb",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T00:48:36Z"
+      "updated_at_utc": "2026-12-30T06:42:40Z"
     },
     "google/formal-ml": {
       "full_name": "google/formal-ml",
@@ -57985,13 +57985,13 @@
     },
     "rbeauchamp/hard-to-vary": {
       "full_name": "rbeauchamp/hard-to-vary",
-      "head_sha": "2eaa19334f28d3accbdd84a472bfdfe285520f7a",
+      "head_sha": "29e9a5eb23b7f80fb56aa545cd00ff34ab1730d4",
       "bundle": "bundles/rbeauchamp__hard-to-vary.tar.gz",
-      "bundle_bytes": 140158,
+      "bundle_bytes": 140162,
       "lean_files": 23,
-      "sha256": "b0f9932ef5a8598bc0e85b371fbe985a49188b21aa3b2b2b27bfced7f4da5c73",
+      "sha256": "e9e5778e4da697eabd4f4ecd820edea456b4f180ce7805e7f98d1a0887e07986",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:42:25Z"
+      "updated_at_utc": "2026-12-30T06:42:40Z"
     },
     "nkvlk/geometry": {
       "full_name": "nkvlk/geometry",
@@ -58005,13 +58005,13 @@
     },
     "shikaku-lang/shikaku": {
       "full_name": "shikaku-lang/shikaku",
-      "head_sha": "d1b42f0174b4625740a8576d60ae14e47df76fd3f6901ee5ffd1bb68a5b6ddb3",
+      "head_sha": "bb22d36ba9802026a1033d4e9a7e1c33fbf503aff23b1426b65539f6f11be66a",
       "bundle": "bundles/shikaku-lang__shikaku.tar.gz",
-      "bundle_bytes": 285762,
+      "bundle_bytes": 316605,
       "lean_files": 47,
-      "sha256": "596ab4c865dfbac288b5c80869918cf6e31973c4f1b61d486be48161cce87de1",
+      "sha256": "77f8538f50620b772608f8b132e885021a667718858eaed8d552cc67736faf22",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T00:45:18Z"
+      "updated_at_utc": "2026-12-30T06:42:40Z"
     },
     "MarkClaf/wowii-results": {
       "full_name": "MarkClaf/wowii-results",
@@ -58035,13 +58035,13 @@
     },
     "structural-explainability/se-theory-neutral-substrate": {
       "full_name": "structural-explainability/se-theory-neutral-substrate",
-      "head_sha": "38018de57a8842ba0cf804b020410d0c56c22441",
+      "head_sha": "1c19532fea5df8bfd6832c7030f0532aea25ff44",
       "bundle": "bundles/structural-explainability__se-theory-neutral-substrate.tar.gz",
-      "bundle_bytes": 54545,
+      "bundle_bytes": 54746,
       "lean_files": 96,
-      "sha256": "45cdb0a88a3bc73fb7d81c35078fda5041638c698def5f7fc2bd6ac75fa95c09",
+      "sha256": "95c8578541e959af77e1ea5f37743c53821b75d43f1e6514a9cacaa5557c69dd",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T00:48:37Z"
+      "updated_at_utc": "2026-12-30T06:42:40Z"
     },
     "zsc907/Borsuk_research": {
       "full_name": "zsc907/Borsuk_research",
@@ -64695,13 +64695,13 @@
     },
     "TearGosling/large_cardinal_openquestions": {
       "full_name": "TearGosling/large_cardinal_openquestions",
-      "head_sha": "16957db053e013429c140b02b21066c6ce738b13",
+      "head_sha": "2df8b2ae8349a63d5ee751324e70fbeff2bb50da",
       "bundle": "bundles/TearGosling__large_cardinal_openquestions.tar.gz",
-      "bundle_bytes": 759486,
+      "bundle_bytes": 759492,
       "lean_files": 49,
-      "sha256": "34edf976c267017e5749576f26676b21d70dc2a40762a2fab3d3af1733cb2882",
+      "sha256": "fb9f9d15192ad18b832eca6946a71b8f448866030b2ddceece2a44fcdde1426d",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T12:38:42Z"
+      "updated_at_utc": "2026-12-30T06:42:41Z"
     },
     "ravst/Hopscotch": {
       "full_name": "ravst/Hopscotch",
@@ -69535,13 +69535,13 @@
     },
     "iQua/li-li-conjecture": {
       "full_name": "iQua/li-li-conjecture",
-      "head_sha": "168c7ec2821bb94b27bae961f8c36a7b8369d033",
+      "head_sha": "d0589b62894ab723667c6cb43d18987c28aad98f",
       "bundle": "bundles/iQua__li-li-conjecture.tar.gz",
-      "bundle_bytes": 632840,
-      "lean_files": 402,
-      "sha256": "0d253110dfa0d91b7df5ea8d1b5e697607b9548f71fd542c5cb6cae44700a265",
+      "bundle_bytes": 841066,
+      "lean_files": 433,
+      "sha256": "32e7bc9f4b49a7ca17740214d3e208836e616c5e3c1b588afc06ec1ca84801bc",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:42:24Z"
+      "updated_at_utc": "2026-12-30T06:42:40Z"
     },
     "long-mathematics/zeta5-irrationality": {
       "full_name": "long-mathematics/zeta5-irrationality",
@@ -69645,13 +69645,13 @@
     },
     "Frontierz-AI/eureka-notes": {
       "full_name": "Frontierz-AI/eureka-notes",
-      "head_sha": "916679c521c9ba35981ebf57b305678e4bb1635a",
+      "head_sha": "db7487e659e538cb128594c00941e58acbe73261",
       "bundle": "bundles/Frontierz-AI__eureka-notes.tar.gz",
-      "bundle_bytes": 67599,
+      "bundle_bytes": 67879,
       "lean_files": 33,
-      "sha256": "6f3c9b483b48903e6ade74c7cd88e14c673f5f45b9bd7c48b2a33f948f9108fb",
+      "sha256": "98491e7574cc99a2ba900fc9a96aaf6e7ed9b8e471b891bba15c18bad1a339da",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:42:25Z"
+      "updated_at_utc": "2026-12-30T06:42:40Z"
     },
     "bwangpj/Moduli": {
       "full_name": "bwangpj/Moduli",
@@ -69665,13 +69665,13 @@
     },
     "Lemon4ksan/hiss": {
       "full_name": "Lemon4ksan/hiss",
-      "head_sha": "0d13400817fd490fa9ad8e45ecff225d1852a427",
+      "head_sha": "6077184dfcd9321cf22925b59f05652b2b894944",
       "bundle": "bundles/Lemon4ksan__hiss.tar.gz",
-      "bundle_bytes": 89942,
-      "lean_files": 37,
-      "sha256": "d8c4735cc13656aaf9877100ec51dac7e7516573c9dc25e6be8b62c6ae564dba",
+      "bundle_bytes": 93140,
+      "lean_files": 41,
+      "sha256": "c7d63bc815217f616f79d9676086b159ba0854a53eb4ad08aeac7de3bee7fed8",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T18:36:26Z"
+      "updated_at_utc": "2026-12-30T06:42:41Z"
     },
     "uef-saeonyx/uef-lean": {
       "full_name": "uef-saeonyx/uef-lean",
@@ -73632,6 +73632,36 @@
       "sha256": "eac89bb545234c2efd8d4828db2244d521f58d4ff3a925e2999440c2600cba8f",
       "status": "updated",
       "updated_at_utc": "2026-12-30T06:42:39Z"
+    },
+    "structural-explainability/se-theory-structural-assurability": {
+      "full_name": "structural-explainability/se-theory-structural-assurability",
+      "head_sha": "4abc0786cb7bc404f71d59dc5b6d9c16ca403b43",
+      "bundle": "bundles/structural-explainability__se-theory-structural-assurability.tar.gz",
+      "bundle_bytes": 59714,
+      "lean_files": 74,
+      "sha256": "5ccb374a21fab92bb68ad9e26c30ae6ce283cc38dc3f24c214f3ef0a723acf25",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:39Z"
+    },
+    "SMC17/logic-zig": {
+      "full_name": "SMC17/logic-zig",
+      "head_sha": "e470b0afa03b662fd842cb08dcda9837dbf21fb9",
+      "bundle": "bundles/SMC17__logic-zig.tar.gz",
+      "bundle_bytes": 8756,
+      "lean_files": 3,
+      "sha256": "3047e586d82ffb29e6296997757688820849a2124accdf1e72f09e1547d75fde",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:40Z"
+    },
+    "c4milo/oruga": {
+      "full_name": "c4milo/oruga",
+      "head_sha": "c98d146344406c15466c3a69c1c1390ed676dc9e",
+      "bundle": "bundles/c4milo__oruga.tar.gz",
+      "bundle_bytes": 26136,
+      "lean_files": 8,
+      "sha256": "6f3b42bb9e44f6a15dd2654a4e2b9ed9df75b3916fbd9b4b7d73da50f29461f2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:41Z"
     }
   }
 }
