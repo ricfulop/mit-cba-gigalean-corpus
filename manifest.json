@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-30T12:44:56Z",
+  "updated_at_utc": "2026-12-30T12:51:34Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -688,13 +688,13 @@
     },
     "TauCetiProject/TauCeti": {
       "full_name": "TauCetiProject/TauCeti",
-      "head_sha": "0b489ca4d4c3b3b23a5ae00c01836f9b31f255ba",
+      "head_sha": "2e8097d2d16d530eb1a2fa9bb49bb23b7007f055",
       "bundle": "bundles/TauCetiProject__TauCeti.tar.gz",
-      "bundle_bytes": 296071809,
+      "bundle_bytes": 298658516,
       "lean_files": 103354,
-      "sha256": "36cec311ef70cdf40384f101223a75327c4cce8d3e66c47ba748e69234ce6825",
+      "sha256": "a2aeb50bcefeb04ae1fc0abf6ae2d596ef0c4df43ff6d715208191c736ad75d1",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T06:58:02Z"
+      "updated_at_utc": "2026-12-30T12:47:28Z"
     },
     "google-deepmind/formal-papers-2025": {
       "full_name": "google-deepmind/formal-papers-2025",
@@ -2627,13 +2627,13 @@
     },
     "LeanPool/lean-pool": {
       "full_name": "LeanPool/lean-pool",
-      "head_sha": "16417efff650b687020d160fc979a3d9a302c598",
+      "head_sha": "996966269fa36194f9301ba88ae4894aba9193e3",
       "bundle": "bundles/LeanPool__lean-pool.tar.gz",
-      "bundle_bytes": 817443412,
+      "bundle_bytes": 817437031,
       "lean_files": 124178,
-      "sha256": "66de0c0d7bbd5273383fee82287b86ac238c90626afa29764ca0cb781f479db5",
+      "sha256": "eaba9c1b894ebdec86df4a88756432e72422ac98a7c9767da7f76bac87339b5d",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T06:57:15Z"
+      "updated_at_utc": "2026-12-30T12:46:29Z"
     },
     "openai/math": {
       "full_name": "openai/math",
@@ -4947,23 +4947,23 @@
     },
     "Sounio-lang/sounio": {
       "full_name": "Sounio-lang/sounio",
-      "head_sha": "41aa0cf2955e270ffb68063e0cc394a81cf24c3c",
+      "head_sha": "6ab72c7e3aa2bf1989cb0662c63d175b24117216",
       "bundle": "bundles/Sounio-lang__sounio.tar.gz",
-      "bundle_bytes": 13345338,
+      "bundle_bytes": 13346997,
       "lean_files": 562,
-      "sha256": "856ebe9db43e8df3271578e3079fd863163df81db4e36ef18e158de0d6f198fe",
+      "sha256": "f4dfeda8ec9d5e57a88e54b9d6130b3dd210b74208771c248336c7e578a3049b",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T06:57:46Z"
+      "updated_at_utc": "2026-12-30T12:47:00Z"
     },
     "the-omega-institute/trureturing": {
       "full_name": "the-omega-institute/trureturing",
-      "head_sha": "c05e89b797d9c4c6cf0bcadafa1def29be76b9b4",
+      "head_sha": "ea469f4de76a420818d96065c746f508163c6ea6",
       "bundle": "bundles/the-omega-institute__trureturing.tar.gz",
-      "bundle_bytes": 160145896,
+      "bundle_bytes": 160314263,
       "lean_files": 41669,
-      "sha256": "609eb3e4b35174e9501a8ee18afd5aa10a9868f9724b41bff82453dc679bb81f",
+      "sha256": "cea5b5c20162d9a14dd9c067024eee84931505833cbaf7ca2ef01332fd661792",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T07:00:05Z"
+      "updated_at_utc": "2026-12-30T12:49:39Z"
     },
     "lexifina/lean-us-law": {
       "full_name": "lexifina/lean-us-law",
@@ -19395,13 +19395,13 @@
     },
     "latticedefect/rh-lean": {
       "full_name": "latticedefect/rh-lean",
-      "head_sha": "3e50b83e5affd30a56b7900fab8760dd097f4415",
+      "head_sha": "84f460b99af927b9f60a55310cc57da761a5b39a",
       "bundle": "bundles/latticedefect__rh-lean.tar.gz",
-      "bundle_bytes": 272508889,
+      "bundle_bytes": 272640930,
       "lean_files": 122853,
-      "sha256": "58f50ccc14e329a1208597d11a8c46a4c6f5c25438cd063450c38103b5f1e53a",
+      "sha256": "714830a4f0e8540625f8cf2e894f5fb6769df06f391b8dce63cb95024880d20c",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T06:56:54Z"
+      "updated_at_utc": "2026-12-30T12:46:23Z"
     },
     "Stratum-Research-Group/0.LeanMathlibs_proofed": {
       "full_name": "Stratum-Research-Group/0.LeanMathlibs_proofed",
@@ -23265,13 +23265,13 @@
     },
     "dbccpage/omega_codex": {
       "full_name": "dbccpage/omega_codex",
-      "head_sha": "2ff5f71567429b04af9d45fb427965242d2bb6e2",
+      "head_sha": "a94a731b78c5f4d77f0ab65850186557315b7376",
       "bundle": "bundles/dbccpage__omega_codex.tar.gz",
-      "bundle_bytes": 521427003,
-      "lean_files": 228564,
-      "sha256": "c9f1e545d6cb5c110358905416f583f32ce5de6b2fe168def1d2183347b500f3",
+      "bundle_bytes": 521308464,
+      "lean_files": 230288,
+      "sha256": "43cae6f94793f714788a69341d4dd0951fe6c7cde1de0ada1509c38b66b3cb6c",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T12:51:57Z"
+      "updated_at_utc": "2026-12-30T12:50:35Z"
     },
     "linh-math-proofs/kolsch-polujan-extremal-linear-shifts": {
       "full_name": "linh-math-proofs/kolsch-polujan-extremal-linear-shifts",
@@ -26805,13 +26805,13 @@
     },
     "lizaixi01/paper-audit-desk": {
       "full_name": "lizaixi01/paper-audit-desk",
-      "head_sha": "2fee5b8f9fc25a15f79ab17a9ac36ccbe7412cc4",
+      "head_sha": "496279096287c1fb927577ee1c3367c6c56d4c84",
       "bundle": "bundles/lizaixi01__paper-audit-desk.tar.gz",
-      "bundle_bytes": 38263882,
+      "bundle_bytes": 38461621,
       "lean_files": 10679,
-      "sha256": "9d54d3c3cd743757bb2b888b7c4f6d002152dd0bc5437882fdf6f52abec405c2",
+      "sha256": "5208f8e1c151d6cd7dba6f12ada62ba6005655811a8c0341fb89d2054cbe112a",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T07:01:22Z"
+      "updated_at_utc": "2026-12-30T12:50:56Z"
     },
     "Quasimondo/Quasimondo-Lean": {
       "full_name": "Quasimondo/Quasimondo-Lean",
@@ -41855,13 +41855,13 @@
     },
     "lfglabs-dev/turbo-lean": {
       "full_name": "lfglabs-dev/turbo-lean",
-      "head_sha": "1c47bcf87284b07ca48c65721a97413142e0d491",
+      "head_sha": "57ef20e2ce72f4b410d382309bafd57e5ca41289",
       "bundle": "bundles/lfglabs-dev__turbo-lean.tar.gz",
-      "bundle_bytes": 271646,
+      "bundle_bytes": 271651,
       "lean_files": 55,
-      "sha256": "134b8bf1e771fc51805fcdfee6a447c7bcdb84ef6896fe39fdb8275d643b1c32",
+      "sha256": "0f780752e903da636ad18b344bef2634d5ca28596120abb610b63596ff10a152",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T06:56:56Z"
+      "updated_at_utc": "2026-12-30T12:46:26Z"
     },
     "duggiephresh/palomar-odd-length": {
       "full_name": "duggiephresh/palomar-odd-length",
@@ -57025,13 +57025,13 @@
     },
     "pannous/wax": {
       "full_name": "pannous/wax",
-      "head_sha": "1858f4ff9421deeb156bee0f4e0d9d2f4af9e82b",
+      "head_sha": "e135642df8836f7d09a14e5f80360374aa618bcd",
       "bundle": "bundles/pannous__wax.tar.gz",
-      "bundle_bytes": 1470595,
+      "bundle_bytes": 1470655,
       "lean_files": 382,
-      "sha256": "7a29ebfdfcfcdecad6315efd6fa734a4dd525b9333775ff7e4534784825e4ea5",
+      "sha256": "98e36689736be308f1b19c30d38859ee7d4691da5b7756a9b306b7ba5214774a",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T07:01:04Z"
+      "updated_at_utc": "2026-12-30T12:50:38Z"
     },
     "bigdegenenergy/solves": {
       "full_name": "bigdegenenergy/solves",
@@ -57255,13 +57255,13 @@
     },
     "nazeeh111/open-mathematics": {
       "full_name": "nazeeh111/open-mathematics",
-      "head_sha": "da57c359c5dfab4c4ecdb8cbce5b4f1b6bacece3",
+      "head_sha": "65295e468b4ef9b20ed167553c1c6568aebbc977",
       "bundle": "bundles/nazeeh111__open-mathematics.tar.gz",
-      "bundle_bytes": 20176889,
-      "lean_files": 3360,
-      "sha256": "3bd36953349da4d7b8a2a587b1b54602017e5927d913324ad1fa067f4f68e02c",
+      "bundle_bytes": 20411649,
+      "lean_files": 4001,
+      "sha256": "337c216b100dc2d1f54b433a12850c005d73847e7cb9b9d22edb22213fd83f55",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T12:51:23Z"
+      "updated_at_utc": "2026-12-30T12:51:34Z"
     },
     "frenzymath/lean_test_v4160": {
       "full_name": "frenzymath/lean_test_v4160",
@@ -60181,7 +60181,7 @@
       "lean_files": 180,
       "sha256": "c03290cda892073f0bdd5a367a874c587d743fae51e8167fdf1ee2996510e263",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T06:54:59Z"
+      "updated_at_utc": "2026-12-30T12:45:35Z"
     },
     "mizar/openai-math": {
       "full_name": "mizar/openai-math",
@@ -60205,13 +60205,13 @@
     },
     "birationalclass/shengmeng": {
       "full_name": "birationalclass/shengmeng",
-      "head_sha": "61b619bbfee33954901b7953b86cda57dc0992d6",
+      "head_sha": "8d9e6425975b3359d746231ac1a2a27234ca899d",
       "bundle": "bundles/birationalclass__shengmeng.tar.gz",
-      "bundle_bytes": 37746128,
+      "bundle_bytes": 37746010,
       "lean_files": 49931,
-      "sha256": "d903289aba191acd366008504eab398a81f52b1cb8c636366ea02d2d4367be81",
+      "sha256": "442e96c0caf9417dbe80d1c881a105d3f84c51e5b58f45a6e8a19711ee5e9a27",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T06:57:49Z"
+      "updated_at_utc": "2026-12-30T12:47:15Z"
     },
     "gormb/www.aigap.no": {
       "full_name": "gormb/www.aigap.no",
@@ -60221,7 +60221,7 @@
       "lean_files": 797,
       "sha256": "c92c6e0f483a84e4d5a313c7e0b300155d52f2415148021769f582ee9a767e3d",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T06:59:10Z"
+      "updated_at_utc": "2026-12-30T12:48:42Z"
     },
     "ooseven-zh2013/i55-verify-own": {
       "full_name": "ooseven-zh2013/i55-verify-own",
@@ -62985,13 +62985,13 @@
     },
     "blakestone-x/math": {
       "full_name": "blakestone-x/math",
-      "head_sha": "4c2e3100e24a4523a6a7be01837563b12ae6f3a2",
+      "head_sha": "d7598506c0485b73459a0bfde3aa97992b3649cd",
       "bundle": "bundles/blakestone-x__math.tar.gz",
-      "bundle_bytes": 6870813,
+      "bundle_bytes": 6987502,
       "lean_files": 3141,
-      "sha256": "edbae0e9c04f16973e144f81ada5e71319ef2f7e26bf9b92f59991adc15c6b06",
+      "sha256": "90cf7d9e51b5c76df1ce4a8b18e9bf5381cd23da4f26e22a814a682dd7e4c0b1",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T06:54:28Z"
+      "updated_at_utc": "2026-12-30T12:45:09Z"
     },
     "sebastienrousseau/sebastienrousseau.github.io": {
       "full_name": "sebastienrousseau/sebastienrousseau.github.io",
@@ -63021,7 +63021,7 @@
       "lean_files": 1,
       "sha256": "e7c0596bd2e145359145c3852d257603bcd8581e45979f4fde54e25ef54d3737",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T07:01:03Z"
+      "updated_at_utc": "2026-12-30T12:50:38Z"
     },
     "jsboige/CoursIA": {
       "full_name": "jsboige/CoursIA",
