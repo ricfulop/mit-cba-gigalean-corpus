@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-30T06:42:33Z",
+  "updated_at_utc": "2026-12-30T06:42:38Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -26365,13 +26365,13 @@
     },
     "AlexxRussell/erdos-436-parts-ii-palomar": {
       "full_name": "AlexxRussell/erdos-436-parts-ii-palomar",
-      "head_sha": "390af4092413f2f48b383e03a6c1e70369fdd96b",
+      "head_sha": "f61c6e67bb7e687b4c26cdc48766be287251e51b",
       "bundle": "bundles/AlexxRussell__erdos-436-parts-ii-palomar.tar.gz",
-      "bundle_bytes": 27372,
+      "bundle_bytes": 27371,
       "lean_files": 3,
-      "sha256": "0721cbce1ae016ccd1e5215d655255ecd82d41ac06ce0b2f64fb69d87a492884",
+      "sha256": "10a71a7d2c259fd62c599f0ff5eeb491289f0f95f699a3b9f637a48bd45fd9c9",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T06:40:49Z"
+      "updated_at_utc": "2026-12-30T06:42:34Z"
     },
     "skyho0526/skew-quaternary-conference-matrix-98": {
       "full_name": "skyho0526/skew-quaternary-conference-matrix-98",
@@ -71805,13 +71805,13 @@
     },
     "swedishembedded/sven": {
       "full_name": "swedishembedded/sven",
-      "head_sha": "5f292262bf880d4d5eebc54259e0b626904d8c0e",
+      "head_sha": "42853be41003252e3019ba40966cc05f6d78b52d",
       "bundle": "bundles/swedishembedded__sven.tar.gz",
-      "bundle_bytes": 12299,
+      "bundle_bytes": 13571,
       "lean_files": 4,
-      "sha256": "a3d5ee1a7a0d6be972699fd1dc3e7c231c83a008181d63dc8c95a5b861251e33",
+      "sha256": "1cbaf37ce79c78de9e4d3f6403f5d6d61358607f6554866aef43b8d5b1b06200",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T18:36:14Z"
+      "updated_at_utc": "2026-12-30T06:42:33Z"
     },
     "xiyuzhai-husky-lang/visored": {
       "full_name": "xiyuzhai-husky-lang/visored",
@@ -73182,6 +73182,136 @@
       "sha256": "944fbc8283ca66ff8e190fc11e9b905a19b43cd295abbd7eb98dd3ffcba36511",
       "status": "updated",
       "updated_at_utc": "2026-12-30T06:42:31Z"
+    },
+    "mrdouglasny/gaussian-hilbert": {
+      "full_name": "mrdouglasny/gaussian-hilbert",
+      "head_sha": "4d055b0bf3722c73bd6c327eeabd8a8a72ab4c7e",
+      "bundle": "bundles/mrdouglasny__gaussian-hilbert.tar.gz",
+      "bundle_bytes": 53603,
+      "lean_files": 7,
+      "sha256": "644898a0415ebdee66cda4dacec2660560c3677b0545798f972a99cbd5f00103",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:31Z"
+    },
+    "parabamoghv/ChessProver": {
+      "full_name": "parabamoghv/ChessProver",
+      "head_sha": "ba08fa4ebd2055c94b5b35a897693e897bbe4476",
+      "bundle": "bundles/parabamoghv__ChessProver.tar.gz",
+      "bundle_bytes": 68500,
+      "lean_files": 25,
+      "sha256": "0074b8d5c0e74c222df925121552c0b0ea837d1fa8a2bae6d81b519dd22824cc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:31Z"
+    },
+    "rkirov/companion-helper": {
+      "full_name": "rkirov/companion-helper",
+      "head_sha": "7cae4838bb7129a840cd2c530627995647e04ee3",
+      "bundle": "bundles/rkirov__companion-helper.tar.gz",
+      "bundle_bytes": 11112,
+      "lean_files": 4,
+      "sha256": "565d272faa09ea807ad337effc3f10f2af3cbfb957923bbb3fd74eb04f9eb1b9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:31Z"
+    },
+    "rollofthedice/modal-catuskoti-lean": {
+      "full_name": "rollofthedice/modal-catuskoti-lean",
+      "head_sha": "b1b6e8a451ffbbaf2717f492cd532841c59e53bb",
+      "bundle": "bundles/rollofthedice__modal-catuskoti-lean.tar.gz",
+      "bundle_bytes": 7282,
+      "lean_files": 1,
+      "sha256": "beba94fb5128f04c5aba3c2046a6ff67751572d688f1c346067d34e4123a169e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:31Z"
+    },
+    "lana-agents/tempered-fundamental-groups": {
+      "full_name": "lana-agents/tempered-fundamental-groups",
+      "head_sha": "1f3ea1cc64a2ba1c061b0a02fadb241770ce90ed",
+      "bundle": "bundles/lana-agents__tempered-fundamental-groups.tar.gz",
+      "bundle_bytes": 3601091,
+      "lean_files": 1106,
+      "sha256": "cdda08dbc7dcfaf216b9a9038f837469ecdec1dfb59ee709a5e5587d58f2dba8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:31Z"
+    },
+    "subfish-zhou/lean-tacticbook": {
+      "full_name": "subfish-zhou/lean-tacticbook",
+      "head_sha": "e778cbcccbf2317d1c301088d777f716d0260b04",
+      "bundle": "bundles/subfish-zhou__lean-tacticbook.tar.gz",
+      "bundle_bytes": 189733,
+      "lean_files": 46,
+      "sha256": "3d2d9a9ed5436787d8be80730f0f7491f18ad4d277c0257f6303e3da500f2a13",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:31Z"
+    },
+    "slef/lean-unfoldings": {
+      "full_name": "slef/lean-unfoldings",
+      "head_sha": "e3e744ae822369672adf779aad7b7ec2e4a43b3f",
+      "bundle": "bundles/slef__lean-unfoldings.tar.gz",
+      "bundle_bytes": 4043990,
+      "lean_files": 3499,
+      "sha256": "5974f711c95af3a376f7b907792aee6e42d13f77f843bc20acf34d64987a55cc",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:32Z"
+    },
+    "thevivekpandey/bipartite-matching-challenge": {
+      "full_name": "thevivekpandey/bipartite-matching-challenge",
+      "head_sha": "07b36ecc023d667aa2698c8d31daaec145b096d5",
+      "bundle": "bundles/thevivekpandey__bipartite-matching-challenge.tar.gz",
+      "bundle_bytes": 16397,
+      "lean_files": 5,
+      "sha256": "349e9ed896472d8d448eb7ea4b71e6a24cce6c933c592d94a6a364ab5ce72fca",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:32Z"
+    },
+    "tsolomon89/symbolic_necessity": {
+      "full_name": "tsolomon89/symbolic_necessity",
+      "head_sha": "ab6dfa281d2ed479189fefa127a0823c0bc307de",
+      "bundle": "bundles/tsolomon89__symbolic_necessity.tar.gz",
+      "bundle_bytes": 24903,
+      "lean_files": 3,
+      "sha256": "e6d3d84e1a0db17882f5540f5660243d0f31c40210c57e72d69d878578de7353",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:32Z"
+    },
+    "devan1997/odd-sum-check": {
+      "full_name": "devan1997/odd-sum-check",
+      "head_sha": "85de7b67233acdd1171e8d6551ab3e4aafab8053",
+      "bundle": "bundles/devan1997__odd-sum-check.tar.gz",
+      "bundle_bytes": 6787,
+      "lean_files": 2,
+      "sha256": "ab87e932bd990335172c0a1748b15caca0ebae5e630d4695d54a5b7ec005b12d",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:33Z"
+    },
+    "dradarshvp16-max/Sum-Free-3-GP-Free-Density-Conjecture-yta0005-": {
+      "full_name": "dradarshvp16-max/Sum-Free-3-GP-Free-Density-Conjecture-yta0005-",
+      "head_sha": "3ea019bd4b870a1489ab8d060f9fb1f08b3b5e09",
+      "bundle": "bundles/dradarshvp16-max__Sum-Free-3-GP-Free-Density-Conjecture-yta0005-.tar.gz",
+      "bundle_bytes": 15413,
+      "lean_files": 3,
+      "sha256": "0b6f9a9005a995799bd69709be486f337cfdf9567b4f1dcc302c0a540a1b71c9",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:34Z"
+    },
+    "psinary-sketch/SIDE-meta": {
+      "full_name": "psinary-sketch/SIDE-meta",
+      "head_sha": "7d4a13f07ed0b3357663bf5823c4e54e20af936c",
+      "bundle": "bundles/psinary-sketch__SIDE-meta.tar.gz",
+      "bundle_bytes": 8945,
+      "lean_files": 5,
+      "sha256": "864edda4c1fa399e812c9b08343d56589eac9e25f45f7abd30becae6a4181676",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:34Z"
+    },
+    "psinary-sketch/SIDE-cosmo": {
+      "full_name": "psinary-sketch/SIDE-cosmo",
+      "head_sha": "9be91120ffd5e93c7fdfc49553623a4d28b9fc5e",
+      "bundle": "bundles/psinary-sketch__SIDE-cosmo.tar.gz",
+      "bundle_bytes": 6196,
+      "lean_files": 7,
+      "sha256": "461f369b4c9957af0150dfc7a22248787006922d7e18a03a10558704fdb29ea6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:34Z"
     }
   }
 }
