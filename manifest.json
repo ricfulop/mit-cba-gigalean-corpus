@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-30T18:35:24Z",
+  "updated_at_utc": "2026-12-30T18:35:29Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -3323,7 +3323,7 @@
       "lean_files": 35,
       "sha256": "d8cac48d81401ead3aecb3f5190ec53cccdfde0534c3e7f23a5ebf10e5d7dcba",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T12:37:27Z"
+      "updated_at_utc": "2026-12-30T18:35:25Z"
     },
     "leanprover/lean-eval-leaderboard": {
       "full_name": "leanprover/lean-eval-leaderboard",
@@ -24005,13 +24005,13 @@
     },
     "1-13rm0d/sublemma": {
       "full_name": "1-13rm0d/sublemma",
-      "head_sha": "799f628fd3e01f784a255823bc070a7722a72552",
+      "head_sha": "2d93a873f5fd724ff866e0beb07653772e55ca53",
       "bundle": "bundles/1-13rm0d__sublemma.tar.gz",
-      "bundle_bytes": 853754,
+      "bundle_bytes": 853751,
       "lean_files": 60,
-      "sha256": "24d6730ae64d94b4cda0eae0254aa99ad1cba63d4aab37eb936b81c48828a4c7",
+      "sha256": "164f3053a67db9468b17eb55be4e109e434004e6478a4e5e59bdcf3f23d24eb8",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T12:37:28Z"
+      "updated_at_utc": "2026-12-30T18:35:25Z"
     },
     "VanGogh7777/c201-lean": {
       "full_name": "VanGogh7777/c201-lean",
@@ -44001,7 +44001,7 @@
       "lean_files": 48,
       "sha256": "9ff43ab4ed879ba73eeb864bf88728a49b69563145d0b30bb5f77392b265e140",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T12:37:27Z"
+      "updated_at_utc": "2026-12-30T18:35:24Z"
     },
     "haruhisa-enomoto/extriangulated-triangulated-embedding": {
       "full_name": "haruhisa-enomoto/extriangulated-triangulated-embedding",
@@ -58371,7 +58371,7 @@
       "lean_files": 12,
       "sha256": "f56ce5ef7be94270521793b16151acfbdbaddf7614fa6f2e3b4c600a1f76ec29",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T12:37:28Z"
+      "updated_at_utc": "2026-12-30T18:35:25Z"
     },
     "opencompl/lean-mlir-old": {
       "full_name": "opencompl/lean-mlir-old",
@@ -58421,7 +58421,7 @@
       "lean_files": 255,
       "sha256": "6ee3caa35dcd958292f900a71a028cc35870f3e248be5338ff95cb5ecea9927b",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T12:37:28Z"
+      "updated_at_utc": "2026-12-30T18:35:25Z"
     },
     "dmarzzz/zk-payments-confetti": {
       "full_name": "dmarzzz/zk-payments-confetti",
@@ -61055,13 +61055,13 @@
     },
     "dcgrosi/GroTeckMathe": {
       "full_name": "dcgrosi/GroTeckMathe",
-      "head_sha": "90a36a86d7307c1066d866b9ef5bb2d3c409651f",
+      "head_sha": "7eb75746ea9c2d7af084f856abcebc6079ac027e",
       "bundle": "bundles/dcgrosi__GroTeckMathe.tar.gz",
-      "bundle_bytes": 74362,
+      "bundle_bytes": 74361,
       "lean_files": 43,
-      "sha256": "b7f07a92a3edd9e779363cb6459c82b7979642df383f3031669659a9688b13ce",
+      "sha256": "f10b9c77130f6670bc1e7d6bf825d634fd39332452dbade9c0c4118ead048e6f",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T12:37:27Z"
+      "updated_at_utc": "2026-12-30T18:35:25Z"
     },
     "extism/lean4-sdk": {
       "full_name": "extism/lean4-sdk",
@@ -67151,7 +67151,7 @@
       "lean_files": 3,
       "sha256": "4a847fafe9142b73fd0ba65b96637434e97ab1f77ad2b48ddd33efb3e0f6d552",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T12:37:27Z"
+      "updated_at_utc": "2026-12-30T18:35:24Z"
     },
     "mengqilu26-ops/relativity-theorems-lean": {
       "full_name": "mengqilu26-ops/relativity-theorems-lean",
@@ -67281,7 +67281,7 @@
       "lean_files": 227,
       "sha256": "4fd31ac04446aa547af020bc5d595369d9813b1b41bc324b93da468f1d0a43f3",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T12:37:28Z"
+      "updated_at_utc": "2026-12-30T18:35:26Z"
     },
     "Liangebra/leanduet": {
       "full_name": "Liangebra/leanduet",
@@ -69531,7 +69531,7 @@
       "lean_files": 706,
       "sha256": "9d07450f16622a4339a2b39a72b287964922110efb42f721e5925ac5049f6d0b",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T12:37:28Z"
+      "updated_at_utc": "2026-12-30T18:35:26Z"
     },
     "iQua/li-li-conjecture": {
       "full_name": "iQua/li-li-conjecture",
@@ -69981,7 +69981,7 @@
       "lean_files": 114,
       "sha256": "9043780841d00f21592a8915f7e9cfbc2b52601cc035b58f267ecb967e3452cc",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T12:37:28Z"
+      "updated_at_utc": "2026-12-30T18:35:26Z"
     },
     "hexproofdev/coprime": {
       "full_name": "hexproofdev/coprime",
@@ -73731,7 +73731,7 @@
       "lean_files": 29,
       "sha256": "6f50674d73152c6ab103e04e793d105318c3ed51271eebcf3dac1663b4226078",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T12:37:27Z"
+      "updated_at_utc": "2026-12-30T18:35:24Z"
     },
     "richardsondx/lean-british-columbia-law": {
       "full_name": "richardsondx/lean-british-columbia-law",
@@ -73741,7 +73741,7 @@
       "lean_files": 41,
       "sha256": "dc0fcf704d9de25380f41588b27b11b5fe0111b03ef51caafcec7e24277882c8",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T12:37:27Z"
+      "updated_at_utc": "2026-12-30T18:35:25Z"
     },
     "inSeas0n/constellation-core": {
       "full_name": "inSeas0n/constellation-core",
@@ -73851,7 +73851,7 @@
       "lean_files": 68,
       "sha256": "c3ba60240a44e6b29344c5ef8c9ea231045d2a78ffb6aaa60f9b53a692f5b05a",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T12:37:29Z"
+      "updated_at_utc": "2026-12-30T18:35:26Z"
     },
     "zerc20io/zkLeanVM": {
       "full_name": "zerc20io/zkLeanVM",
@@ -73895,23 +73895,23 @@
     },
     "emberian/sinter": {
       "full_name": "emberian/sinter",
-      "head_sha": "31d5fe953c0042f6f3c77fc7e62e0a4929ce1748",
+      "head_sha": "68137031681278cabb2db3410957f54d79a5f259",
       "bundle": "bundles/emberian__sinter.tar.gz",
-      "bundle_bytes": 1586888,
+      "bundle_bytes": 1838539,
       "lean_files": 296,
-      "sha256": "90215d8d91e1be4e44fc6f92034c9b8d2d673ecaca1abce6d1fdbb6f36f9e36e",
+      "sha256": "2cd15338e65564f715aac9d21167b1fcb292cd5811b8a78239db6b697c1a466a",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T12:37:29Z"
+      "updated_at_utc": "2026-12-30T18:35:27Z"
     },
     "jdmarlow86/relatics": {
       "full_name": "jdmarlow86/relatics",
-      "head_sha": "d3af795a798c5696b085261a6e496544fcbd5314",
+      "head_sha": "42763abe7f897ef98a8cedd80dd87a426af72807",
       "bundle": "bundles/jdmarlow86__relatics.tar.gz",
-      "bundle_bytes": 48077,
+      "bundle_bytes": 50371,
       "lean_files": 3,
-      "sha256": "e2bbdcd16daa213ba6c395c47c527a0091019e608746dcd577bdb033591a94ed",
+      "sha256": "cbd07f331223f55f345f4a4be2a5acdd31f66598108d240f99d197ead65ec608",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T12:37:29Z"
+      "updated_at_utc": "2026-12-30T18:35:26Z"
     },
     "RFT-SIRM/RFT-P-vs-NP": {
       "full_name": "RFT-SIRM/RFT-P-vs-NP",
