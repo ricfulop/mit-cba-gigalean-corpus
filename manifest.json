@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-30T00:45:18Z",
+  "updated_at_utc": "2026-12-30T00:45:23Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -13401,7 +13401,7 @@
       "lean_files": 31,
       "sha256": "5e4cee8a5667817e551f92dd35e52d504f533f7e74cfcb211ceac732bed2500a",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T18:36:28Z"
+      "updated_at_utc": "2026-12-30T00:45:18Z"
     },
     "deancureton/TuringJump": {
       "full_name": "deancureton/TuringJump",
@@ -18651,7 +18651,7 @@
       "lean_files": 93,
       "sha256": "aeb98509fae12e13217e089f8e57f21c3d87b71ca125558bc44e891c93edac41",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T18:36:32Z"
+      "updated_at_utc": "2026-12-30T00:45:19Z"
     },
     "PianothShaveck/MetabelianBurnsideOrders": {
       "full_name": "PianothShaveck/MetabelianBurnsideOrders",
@@ -25261,7 +25261,7 @@
       "lean_files": 20,
       "sha256": "4d20439b4cc912b0ae82140972838a99089eb4c5eb7d55911f6939e72b922dbf",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T18:36:30Z"
+      "updated_at_utc": "2026-12-30T00:45:19Z"
     },
     "david44hello/paper_grh-elliptic-curves-totally-real-cm": {
       "full_name": "david44hello/paper_grh-elliptic-curves-totally-real-cm",
@@ -36801,7 +36801,7 @@
       "lean_files": 14,
       "sha256": "02295145869f9d0fb422f204a24ebbbfd26ce199e34e1308e72b10117f0b42d1",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T18:36:26Z"
+      "updated_at_utc": "2026-12-30T00:45:18Z"
     },
     "ad-he-nx/countable-universal-graphs-lean": {
       "full_name": "ad-he-nx/countable-universal-graphs-lean",
@@ -54355,13 +54355,13 @@
     },
     "fermix-lang/fermix-formal": {
       "full_name": "fermix-lang/fermix-formal",
-      "head_sha": "66b97f60653d00cd7b46de0dc726fd1c6976f71b",
+      "head_sha": "b52201ff28f709b4bac6a062c6d1ad42ab413815",
       "bundle": "bundles/fermix-lang__fermix-formal.tar.gz",
-      "bundle_bytes": 496438,
+      "bundle_bytes": 496443,
       "lean_files": 57,
-      "sha256": "b32fc51bd14b3adf2163ae30738eff56f89c78320dd8ec4914b9863c77f6b734",
+      "sha256": "152b8a715b7b45a6bc534ce90cb34d1f6aa07ca94b9ad3c0360b81d4e8a393e4",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T18:36:29Z"
+      "updated_at_utc": "2026-12-30T00:45:19Z"
     },
     "Takeo140/Mathematical-Medicine": {
       "full_name": "Takeo140/Mathematical-Medicine",
@@ -58085,13 +58085,13 @@
     },
     "zuhalsicim/sql-rewrite-scorecard": {
       "full_name": "zuhalsicim/sql-rewrite-scorecard",
-      "head_sha": "34ab89047303ae9864933d8005d85b2bf55d841f",
+      "head_sha": "121bbd5b2709b4b84559a5ab1e5929db95ada371",
       "bundle": "bundles/zuhalsicim__sql-rewrite-scorecard.tar.gz",
-      "bundle_bytes": 21817,
+      "bundle_bytes": 22122,
       "lean_files": 4,
-      "sha256": "341e2231affef3e7f16aca18d26cb96609d6ccf0e6076262febf5784a3f9f5a1",
+      "sha256": "d1da4bbfffe2ae9b194d0cd833aae0a24cad85aaa51351394f7fce3f5864d13c",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T18:36:27Z"
+      "updated_at_utc": "2026-12-30T00:45:18Z"
     },
     "leanprover/lake": {
       "full_name": "leanprover/lake",
@@ -58335,13 +58335,13 @@
     },
     "grok-rs/draughts": {
       "full_name": "grok-rs/draughts",
-      "head_sha": "678413b6a11b6ca7390b10143f72218d79d5d651",
+      "head_sha": "90d3e7128e0a80dd55ffa150797caae26b4ac369",
       "bundle": "bundles/grok-rs__draughts.tar.gz",
-      "bundle_bytes": 73079,
+      "bundle_bytes": 73099,
       "lean_files": 24,
-      "sha256": "e5ad131859d0be923dacfeb833c413a85f667b9621b6f17b7c6f77bb3060bcf8",
+      "sha256": "c432b9e61f53b5f29d9008aec8dc69d8f6c33f61feeecf615de3a65721f83e74",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T18:36:34Z"
+      "updated_at_utc": "2026-12-30T00:45:19Z"
     },
     "frstrtr/fv-harness": {
       "full_name": "frstrtr/fv-harness",
@@ -61055,13 +61055,13 @@
     },
     "dcgrosi/GroTeckMathe": {
       "full_name": "dcgrosi/GroTeckMathe",
-      "head_sha": "7e3dae5809c889f25174a35e4116962ea0af235a",
+      "head_sha": "c2d842817a3cdbd7bf094db6867d4c8c3a688edf",
       "bundle": "bundles/dcgrosi__GroTeckMathe.tar.gz",
-      "bundle_bytes": 52189,
+      "bundle_bytes": 59846,
       "lean_files": 23,
-      "sha256": "f21adf3b9241f20c468d6211a93c3566fca14001356cc669295beb7ed47eb7b7",
+      "sha256": "813a7eb2537e952009739f3f9a182904bb161064fa4ffa9369234338be741de8",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T18:36:28Z"
+      "updated_at_utc": "2026-12-30T00:45:18Z"
     },
     "extism/lean4-sdk": {
       "full_name": "extism/lean4-sdk",
@@ -67151,7 +67151,7 @@
       "lean_files": 2,
       "sha256": "b4f79af3893da6cb5c1edff4f70d997416352965e0fae737f7ab2c57f5ef0c2f",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T18:36:31Z"
+      "updated_at_utc": "2026-12-30T00:45:19Z"
     },
     "mengqilu26-ops/relativity-theorems-lean": {
       "full_name": "mengqilu26-ops/relativity-theorems-lean",
@@ -70041,7 +70041,7 @@
       "lean_files": 273,
       "sha256": "0efb4e8ab3e307c39d3745ddc192eee40281b1c53afbbd2f2cfbd9e91cbd24a2",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T18:36:36Z"
+      "updated_at_utc": "2026-12-30T00:45:20Z"
     },
     "Shashi456/atp-checkers": {
       "full_name": "Shashi456/atp-checkers",
@@ -72165,13 +72165,13 @@
     },
     "KhaiHoanMath/schinzel-specialization-lean": {
       "full_name": "KhaiHoanMath/schinzel-specialization-lean",
-      "head_sha": "8b10fef32a23dc54743781ad00010da2edfb58a6",
+      "head_sha": "f2ab9f9ef814f05a50570afe05ffd4c33dafc2b0",
       "bundle": "bundles/KhaiHoanMath__schinzel-specialization-lean.tar.gz",
-      "bundle_bytes": 577065,
+      "bundle_bytes": 592179,
       "lean_files": 222,
-      "sha256": "5ac1720e2a25fb6bb78f76e82295c4fb6d097e6f5a208afa108b339bf9d3a4f3",
+      "sha256": "404e6a27ecc4bea8a23eb825fc2722616a5c24e3b566055fdbb01d35315ba4e1",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T18:36:23Z"
+      "updated_at_utc": "2026-12-30T00:45:18Z"
     },
     "AaronComo/Concentric-4D-Space-Hypothesis": {
       "full_name": "AaronComo/Concentric-4D-Space-Hypothesis",
@@ -72351,7 +72351,7 @@
       "lean_files": 1,
       "sha256": "e9366571d4e105cf266bddbc8a98d2993ae099402de768322754609a212baed8",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T18:36:28Z"
+      "updated_at_utc": "2026-12-30T00:45:18Z"
     },
     "kortana78/axiom": {
       "full_name": "kortana78/axiom",
@@ -72395,23 +72395,23 @@
     },
     "cw-ggg/Weak-Omega-Y-BTBMS-3211": {
       "full_name": "cw-ggg/Weak-Omega-Y-BTBMS-3211",
-      "head_sha": "1ccb8ce4c512eb728b5f93168aedaed858f187f4",
+      "head_sha": "bfff7418e1027ebaf5d7a83d27a5678ed084ad73",
       "bundle": "bundles/cw-ggg__Weak-Omega-Y-BTBMS-3211.tar.gz",
-      "bundle_bytes": 1608639,
+      "bundle_bytes": 1624421,
       "lean_files": 820,
-      "sha256": "102d1ab34e9895852631d85188d91253038409477e206e6b19967553f065738f",
+      "sha256": "cf22148ffd89dd293234cf94d077555cbd6cdf58ba00a7e0065a92a5b2d8dcd3",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T18:36:31Z"
+      "updated_at_utc": "2026-12-30T00:45:19Z"
     },
     "lazabanma123/accord": {
       "full_name": "lazabanma123/accord",
-      "head_sha": "aa7c19339689fee079fc65237fc81edeba88ced9",
+      "head_sha": "7ced0717cc59b8472c000e2b48da71331fdc8be3",
       "bundle": "bundles/lazabanma123__accord.tar.gz",
-      "bundle_bytes": 1286579,
+      "bundle_bytes": 1286553,
       "lean_files": 428,
-      "sha256": "f3a2dbf78edb4c866d83441598bbcc5a53ac7ef4decb2b12524c81d7c5cfe538",
+      "sha256": "3db3598d01dd54f9a3d2a81cfac6be60dc970dff6a73b6b48cfb94236c707078",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T18:36:32Z"
+      "updated_at_utc": "2026-12-30T00:45:19Z"
     },
     "BenFrohman/uniruled-fourfolds": {
       "full_name": "BenFrohman/uniruled-fourfolds",
@@ -72445,13 +72445,13 @@
     },
     "KhaiHoanMath/mazur-twists-lean": {
       "full_name": "KhaiHoanMath/mazur-twists-lean",
-      "head_sha": "f4453083a9aa4c827e4d97bf4c5a3f4684b238d8",
+      "head_sha": "2efc48728f97fe497a555642003c4df7cc652272",
       "bundle": "bundles/KhaiHoanMath__mazur-twists-lean.tar.gz",
-      "bundle_bytes": 1033565,
+      "bundle_bytes": 1039316,
       "lean_files": 557,
-      "sha256": "0cd3279254191f5a6ac076d6809542aea7f020ad0de94e3d28d4d1244e128d2e",
+      "sha256": "7f6d715373b0c4e78c7fcf81fb2ecea7c5ffd0238b0e507dde0c608bb42adfcd",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T18:36:35Z"
+      "updated_at_utc": "2026-12-30T00:45:20Z"
     },
     "marcodelpin/tollens": {
       "full_name": "marcodelpin/tollens",
