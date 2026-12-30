@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-30T06:42:55Z",
+  "updated_at_utc": "2026-12-30T06:43:00Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -12505,13 +12505,13 @@
     },
     "DICTOR-Master/goldberg-revisited-lean": {
       "full_name": "DICTOR-Master/goldberg-revisited-lean",
-      "head_sha": "77ca5acbcf0065c3afd234f526382422fd0c87f1",
+      "head_sha": "70588cf3202d223eef2540ddc847f7e55285688b",
       "bundle": "bundles/DICTOR-Master__goldberg-revisited-lean.tar.gz",
-      "bundle_bytes": 105055,
-      "lean_files": 32,
-      "sha256": "ff6ef7d0fff885a1dd9f0c9f27c1767138d0ff84db57a6a5e096e1cb8bbccd71",
+      "bundle_bytes": 254563,
+      "lean_files": 67,
+      "sha256": "b9ffb84407816843b4f7f820dc3a2240a4f3a0eac5ac7172293138c24c7f4c2c",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T12:37:46Z"
+      "updated_at_utc": "2026-12-30T06:42:38Z"
     },
     "imperialsailren-netizen/erdos-161-lean": {
       "full_name": "imperialsailren-netizen/erdos-161-lean",
@@ -20075,13 +20075,13 @@
     },
     "ahmedmalaa/cmgp-lean": {
       "full_name": "ahmedmalaa/cmgp-lean",
-      "head_sha": "4ed6702d0f5ded3448829996484b63463e563323",
+      "head_sha": "5418c985a1b634a6db83938f44cf105f3d385fec",
       "bundle": "bundles/ahmedmalaa__cmgp-lean.tar.gz",
-      "bundle_bytes": 67295,
+      "bundle_bytes": 67273,
       "lean_files": 18,
-      "sha256": "01a2e0af545087982f14c843357fb3cabe2c11f0f77adcde6b1826d02e5b0c2d",
+      "sha256": "2c5f9a4fd7829d0e1f1ea4a9e129825fda071ced65f8663aa31f077c639cd4a9",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T18:34:33Z"
+      "updated_at_utc": "2026-12-30T06:42:37Z"
     },
     "igor-kortchemski/forest-correlations": {
       "full_name": "igor-kortchemski/forest-correlations",
@@ -36275,13 +36275,13 @@
     },
     "DICTOR-Master/goldberg-revisited-tetrahedra-lean": {
       "full_name": "DICTOR-Master/goldberg-revisited-tetrahedra-lean",
-      "head_sha": "244d2540178b986636eff72337a17432c13fd097",
+      "head_sha": "f82d591067ad78d0eb65e01f13eb798069219a52",
       "bundle": "bundles/DICTOR-Master__goldberg-revisited-tetrahedra-lean.tar.gz",
-      "bundle_bytes": 175328,
+      "bundle_bytes": 175929,
       "lean_files": 45,
-      "sha256": "9dc6e9fe17d3eb166da343f79977f9d2b9d40bcb326dbf80500c8dc19cf3e443",
+      "sha256": "b51101989cccbf25cdf3e1d4d8970af50c03239aa176eb093eeebb8e2ed01ba1",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:19Z"
+      "updated_at_utc": "2026-12-30T06:42:38Z"
     },
     "kyleglsn22-spec/Erdos757-palomar": {
       "full_name": "kyleglsn22-spec/Erdos757-palomar",
@@ -40965,13 +40965,13 @@
     },
     "mathdiscoveries/relu-simplex-conjecture-with-signed-weights": {
       "full_name": "mathdiscoveries/relu-simplex-conjecture-with-signed-weights",
-      "head_sha": "c79f6d793e47e037df5d77cbe7e0b2d55fbda294",
+      "head_sha": "1501766c80f78e39563d5567b07e427ebc6902f1",
       "bundle": "bundles/mathdiscoveries__relu-simplex-conjecture-with-signed-weights.tar.gz",
-      "bundle_bytes": 125057,
+      "bundle_bytes": 125067,
       "lean_files": 64,
-      "sha256": "5b766166ffa3959b6460fbe9bb314cc012f82a7da378f2fd0dd1be27051fd8e1",
+      "sha256": "c1a0f8f5c75c92fc71396827d4cbe75903af1bfb523f9140e4a3bfc314216dd3",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:42:22Z"
+      "updated_at_utc": "2026-12-30T06:42:38Z"
     },
     "p-form/wowii426-lean": {
       "full_name": "p-form/wowii426-lean",
@@ -57685,13 +57685,13 @@
     },
     "Drodt/Rust-LAGC": {
       "full_name": "Drodt/Rust-LAGC",
-      "head_sha": "f4e26a80284ad6b0b4527c5a3d1bbf264fca3fea",
+      "head_sha": "1b177a7743a71f5081f8ef889c263b411080ccfc",
       "bundle": "bundles/Drodt__Rust-LAGC.tar.gz",
-      "bundle_bytes": 107674,
+      "bundle_bytes": 109815,
       "lean_files": 27,
-      "sha256": "3797b7879746b4ac8953ded0ceaad6bfec8021ba727ff9268249ffdb6f5c8a18",
+      "sha256": "b9197fb2d477ab10448e1d7a44863606071109977361bccbe371ddcddd43cec0",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:42:22Z"
+      "updated_at_utc": "2026-12-30T06:42:38Z"
     },
     "joelriou/reedy": {
       "full_name": "joelriou/reedy",
@@ -57735,13 +57735,13 @@
     },
     "structural-explainability/se-theory-structural-explainability": {
       "full_name": "structural-explainability/se-theory-structural-explainability",
-      "head_sha": "aa7ef1bb2917560ec56a18c8afb75a319fdd56bb",
+      "head_sha": "fdad46a8b2e408690e73701a2c650e79f39aaf4e",
       "bundle": "bundles/structural-explainability__se-theory-structural-explainability.tar.gz",
-      "bundle_bytes": 12403,
-      "lean_files": 7,
-      "sha256": "7ae8240868e68d772932aa6af21f8107bef79a8b711a1a467bafcc1642f59bec",
+      "bundle_bytes": 18002,
+      "lean_files": 9,
+      "sha256": "24d02470cfdef08bacde416ecf17f6442e4e35be9aaf20dd94039b70d6391826",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T00:48:33Z"
+      "updated_at_utc": "2026-12-30T06:42:38Z"
     },
     "Souldssr/synthetic-riemann-roch-triangle": {
       "full_name": "Souldssr/synthetic-riemann-roch-triangle",
@@ -57795,13 +57795,13 @@
     },
     "structural-explainability/se-theory-common-ground": {
       "full_name": "structural-explainability/se-theory-common-ground",
-      "head_sha": "55afdfd0934610ae21bc9327a429e5b3d043d3d4",
+      "head_sha": "851091692fc78bca801644599a463e368a91a378",
       "bundle": "bundles/structural-explainability__se-theory-common-ground.tar.gz",
-      "bundle_bytes": 18386,
+      "bundle_bytes": 18651,
       "lean_files": 36,
-      "sha256": "b27d6e173851c130e55481177f04fbde0b398d740379db72c270fca5e768b045",
+      "sha256": "8b48a171aa251a4eba04bb2f8e9d140c0793df0ecce492d35e240ed8e0191d8d",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T00:48:33Z"
+      "updated_at_utc": "2026-12-30T06:42:38Z"
     },
     "structural-explainability/se-theory-transformation-persistence": {
       "full_name": "structural-explainability/se-theory-transformation-persistence",
@@ -57815,13 +57815,13 @@
     },
     "structural-explainability/se-theory-coreference": {
       "full_name": "structural-explainability/se-theory-coreference",
-      "head_sha": "c5537923dd545682a85ee26da5e7c5bf8e8815c9",
+      "head_sha": "f547eb2a39c86c09b071537fd88d72e2a0d05f64",
       "bundle": "bundles/structural-explainability__se-theory-coreference.tar.gz",
-      "bundle_bytes": 10589,
+      "bundle_bytes": 10791,
       "lean_files": 9,
-      "sha256": "79a2f61f86ead6fc28cfe99d7068b088b40a7b079b23fec22c89ad61a77234d9",
+      "sha256": "4969d869df43021490183b983ef86ccc449c9ebac330b948235dd033d237fc4a",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T00:48:34Z"
+      "updated_at_utc": "2026-12-30T06:42:38Z"
     },
     "NethermindEth/Clear": {
       "full_name": "NethermindEth/Clear",
@@ -73512,6 +73512,76 @@
       "sha256": "90d241a1e2269bbf7648da9bd8031c4e70690651f09fe3b602600be4477fd66f",
       "status": "updated",
       "updated_at_utc": "2026-12-30T06:42:37Z"
+    },
+    "leanprover/hex-gram-schmidt": {
+      "full_name": "leanprover/hex-gram-schmidt",
+      "head_sha": "53b7e171537661528d9c72450f7e9aa9b2f0ac22",
+      "bundle": "bundles/leanprover__hex-gram-schmidt.tar.gz",
+      "bundle_bytes": 120811,
+      "lean_files": 14,
+      "sha256": "5897f46fa079878d5c4b02bd7789c04d13806d09a01558fa71a721e8bb538ed2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:37Z"
+    },
+    "structural-explainability/se-theory-interpretive-kernel": {
+      "full_name": "structural-explainability/se-theory-interpretive-kernel",
+      "head_sha": "d4b45b1690d3a128ffe55b79a884dcf70f31f2f0",
+      "bundle": "bundles/structural-explainability__se-theory-interpretive-kernel.tar.gz",
+      "bundle_bytes": 25676,
+      "lean_files": 20,
+      "sha256": "361a7ead36603c2e395ca1cea57c351b096d56f2b4f39053b52020b3ac930df5",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:37Z"
+    },
+    "leanprover/hex-row-reduce": {
+      "full_name": "leanprover/hex-row-reduce",
+      "head_sha": "469149a56d850793b09387dc4f233a7c1f156654",
+      "bundle": "bundles/leanprover__hex-row-reduce.tar.gz",
+      "bundle_bytes": 47018,
+      "lean_files": 13,
+      "sha256": "958670d051ca3455915088b4a37c9f875b7d457be777dcfebb23f98626864166",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:38Z"
+    },
+    "Y0uYo-U/project-hypercube": {
+      "full_name": "Y0uYo-U/project-hypercube",
+      "head_sha": "a77333295f6d4651039e4134b836b5ba73a13a41",
+      "bundle": "bundles/Y0uYo-U__project-hypercube.tar.gz",
+      "bundle_bytes": 187188,
+      "lean_files": 150,
+      "sha256": "b5232b39f985fcfaa218f143b7dbfc6bf62764770e73d9b4e9c45c0cf693744b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:38Z"
+    },
+    "midspiral/lemmascript-validate": {
+      "full_name": "midspiral/lemmascript-validate",
+      "head_sha": "cfae30f5eca765499a691947ddb8bbf3180d3ec9",
+      "bundle": "bundles/midspiral__lemmascript-validate.tar.gz",
+      "bundle_bytes": 59995,
+      "lean_files": 24,
+      "sha256": "3666587191ca97bb97701dbd4b980ffc46fa59f754ff8b4d5a7dcdd0c4019fe0",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:38Z"
+    },
+    "SergiioB/kroq": {
+      "full_name": "SergiioB/kroq",
+      "head_sha": "31a8a8c34d29cbde01f55c7f561770905e1076f0",
+      "bundle": "bundles/SergiioB__kroq.tar.gz",
+      "bundle_bytes": 73035,
+      "lean_files": 5,
+      "sha256": "0520f7842d4eb44eac01387078a56028f3cf4f2714bedd7cc492a18fa2d53246",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:38Z"
+    },
+    "jamez243/thermal-light": {
+      "full_name": "jamez243/thermal-light",
+      "head_sha": "7f43e9a7fa0fb9182335462167d9fe78f9ccf8a8",
+      "bundle": "bundles/jamez243__thermal-light.tar.gz",
+      "bundle_bytes": 32230,
+      "lean_files": 14,
+      "sha256": "c9038fd36ff83b77aa9a4a6ca0f4d2534dfa2340eb3a9fbccc77db54211eb247",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:38Z"
     }
   }
 }
