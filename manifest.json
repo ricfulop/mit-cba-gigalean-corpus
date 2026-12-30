@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-30T06:43:18Z",
+  "updated_at_utc": "2026-12-30T06:43:22Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -3317,13 +3317,13 @@
     },
     "Halley-Lab/hee": {
       "full_name": "Halley-Lab/hee",
-      "head_sha": "2661746789ab3fea47660dba1b841b7172f59150",
+      "head_sha": "0a037611386ffb8987d8c380d99dac229f8cedd9",
       "bundle": "bundles/Halley-Lab__hee.tar.gz",
-      "bundle_bytes": 76746,
-      "lean_files": 34,
-      "sha256": "e72b81e39f80a4ad45e681ba237f728a32660ae421cd05ad37fcbc44ff268c6d",
+      "bundle_bytes": 97408,
+      "lean_files": 35,
+      "sha256": "d8cac48d81401ead3aecb3f5190ec53cccdfde0534c3e7f23a5ebf10e5d7dcba",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T12:37:16Z"
+      "updated_at_utc": "2026-12-30T06:42:46Z"
     },
     "leanprover/lean-eval-leaderboard": {
       "full_name": "leanprover/lean-eval-leaderboard",
@@ -6296,13 +6296,13 @@
     },
     "dg996/dvns-law": {
       "full_name": "dg996/dvns-law",
-      "head_sha": "1577cd52eff2397e4fcb31771f9d80cd75c99bdc",
+      "head_sha": "b1a128ad42a225a77526d459dbd4ffc7c5b31011",
       "bundle": "bundles/dg996__dvns-law.tar.gz",
-      "bundle_bytes": 158102,
+      "bundle_bytes": 158658,
       "lean_files": 20,
-      "sha256": "c7906d2ec2aa717b55e551f1102c83d4c54a38c30ff609e3a7bd3ff4bfd22329",
+      "sha256": "900bd9c76032236c924fec94f5e582b26acf6af2863fb3366d796c1518fda9bd",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:38Z"
+      "updated_at_utc": "2026-12-30T06:42:47Z"
     },
     "SamuelSchlesinger/leanlings": {
       "full_name": "SamuelSchlesinger/leanlings",
@@ -9356,13 +9356,13 @@
     },
     "atuzlak/kicad-splitplane": {
       "full_name": "atuzlak/kicad-splitplane",
-      "head_sha": "087c071f09442920547838c64f8a7d8c1906b860",
+      "head_sha": "d338150e86f69d9e2e3dece02d27016a8f0c1eb9",
       "bundle": "bundles/atuzlak__kicad-splitplane.tar.gz",
-      "bundle_bytes": 109405,
+      "bundle_bytes": 109398,
       "lean_files": 19,
-      "sha256": "00d13dccc2bde6cee65f80ac067b7a73040a092b883a94c44b009f4b66deea59",
+      "sha256": "69f35338fa8874325ae314229d48ecd255d9438c0b5cbf653ba3e75f35ff30d0",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:13Z"
+      "updated_at_utc": "2026-12-30T06:42:46Z"
     },
     "Arthur742Ramos/Metatheory": {
       "full_name": "Arthur742Ramos/Metatheory",
@@ -24005,13 +24005,13 @@
     },
     "1-13rm0d/sublemma": {
       "full_name": "1-13rm0d/sublemma",
-      "head_sha": "6e835541f3054ce88570306796b6ae17fdf14a74",
+      "head_sha": "799f628fd3e01f784a255823bc070a7722a72552",
       "bundle": "bundles/1-13rm0d__sublemma.tar.gz",
-      "bundle_bytes": 853771,
+      "bundle_bytes": 853754,
       "lean_files": 60,
-      "sha256": "cc0527881d22a2656014e7eb55d4f1b7ef44199cee73c9f70ceec5e6e90341dd",
+      "sha256": "24d6730ae64d94b4cda0eae0254aa99ad1cba63d4aab37eb936b81c48828a4c7",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T12:37:17Z"
+      "updated_at_utc": "2026-12-30T06:42:47Z"
     },
     "VanGogh7777/c201-lean": {
       "full_name": "VanGogh7777/c201-lean",
@@ -41425,13 +41425,13 @@
     },
     "lfglabs-dev/lean-infer": {
       "full_name": "lfglabs-dev/lean-infer",
-      "head_sha": "11a06599e1354d5118b57755de1c72f1fad5b71d",
+      "head_sha": "3e1e475e610df2058dab25d4dc1761a1fb560eda",
       "bundle": "bundles/lfglabs-dev__lean-infer.tar.gz",
-      "bundle_bytes": 309198,
-      "lean_files": 111,
-      "sha256": "d60290f43c5bf587255ec01cc1ac5cb2c6e7fe90a4fc40c98344d508fbc7ab09",
+      "bundle_bytes": 332441,
+      "lean_files": 115,
+      "sha256": "20cfe1c8c02a8962557ef4bb8509030d39e4f7e3670a411baf45b3d3b351f487",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T18:34:54Z"
+      "updated_at_utc": "2026-12-30T06:42:47Z"
     },
     "david44hello/paper_boyle-handelman-1993-generalized-spectral-conjecture": {
       "full_name": "david44hello/paper_boyle-handelman-1993-generalized-spectral-conjecture",
@@ -54405,13 +54405,13 @@
     },
     "glebourh-bzh/Morita-Equivalence": {
       "full_name": "glebourh-bzh/Morita-Equivalence",
-      "head_sha": "114417809e5497bb7a58f322751815edf21b2fb1",
+      "head_sha": "be7f8dfa009ad3700b9652cf99ac708262046cb0",
       "bundle": "bundles/glebourh-bzh__Morita-Equivalence.tar.gz",
-      "bundle_bytes": 73649,
-      "lean_files": 26,
-      "sha256": "8f7ff6cdefdc226996a35049aac1510a905a188e464e0d1f3dcdf83abe49a86d",
+      "bundle_bytes": 76452,
+      "lean_files": 28,
+      "sha256": "e3440bd62823d725369c2c90a1546e79cab11795a44c3b13cf232633f4dd6a0e",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T18:34:52Z"
+      "updated_at_utc": "2026-12-30T06:42:46Z"
     },
     "shivam88-lean/MPCClean": {
       "full_name": "shivam88-lean/MPCClean",
@@ -58155,13 +58155,13 @@
     },
     "pleblang/pleb": {
       "full_name": "pleblang/pleb",
-      "head_sha": "26d18bc1463bed6a9f0e112d8899f49f91ebbb5d",
+      "head_sha": "16c943c78f01b03d344fd88bc08f88ac84248206",
       "bundle": "bundles/pleblang__pleb.tar.gz",
-      "bundle_bytes": 144474,
+      "bundle_bytes": 144487,
       "lean_files": 16,
-      "sha256": "a7594281ae8e49b975486eeff0c2bbeaba6a0c3477ef107b696338a304432fa8",
+      "sha256": "b3407b3da41cf0600784211a2eea452b1369af93171dffbd94062c4b7964c6cb",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T12:37:15Z"
+      "updated_at_utc": "2026-12-30T06:42:47Z"
     },
     "lean-ja/fp-lean-ja": {
       "full_name": "lean-ja/fp-lean-ja",
@@ -61055,13 +61055,13 @@
     },
     "dcgrosi/GroTeckMathe": {
       "full_name": "dcgrosi/GroTeckMathe",
-      "head_sha": "c2d842817a3cdbd7bf094db6867d4c8c3a688edf",
+      "head_sha": "866d6faf1e1a5d385297dd213b69db0aa292b2e8",
       "bundle": "bundles/dcgrosi__GroTeckMathe.tar.gz",
-      "bundle_bytes": 59846,
-      "lean_files": 23,
-      "sha256": "813a7eb2537e952009739f3f9a182904bb161064fa4ffa9369234338be741de8",
+      "bundle_bytes": 67160,
+      "lean_files": 43,
+      "sha256": "f80cbba18baa3dc1a363b6d754fb7496567862fa2d49ed006028f4bad5ce9e91",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T00:45:18Z"
+      "updated_at_utc": "2026-12-30T06:42:46Z"
     },
     "extism/lean4-sdk": {
       "full_name": "extism/lean4-sdk",
@@ -69695,13 +69695,13 @@
     },
     "DGaiotto/HolomorphicTopological": {
       "full_name": "DGaiotto/HolomorphicTopological",
-      "head_sha": "e663656e0ec96ced35d75e3ca65ae6db13894817",
+      "head_sha": "4233ec05e111c3af9284bb406583d563b2464dde",
       "bundle": "bundles/DGaiotto__HolomorphicTopological.tar.gz",
-      "bundle_bytes": 973064,
-      "lean_files": 539,
-      "sha256": "03a4f1da905cbe990deeab3bf6a87e385ba287e6344931220fa67c44f11de4f8",
+      "bundle_bytes": 2703019,
+      "lean_files": 1427,
+      "sha256": "89fe4cc2e09d47811574ef7e60b19fb2688cfc839f774bca6f46ca187f7b4fff",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:42:26Z"
+      "updated_at_utc": "2026-12-30T06:42:47Z"
     },
     "AydenLamp/FinDFA": {
       "full_name": "AydenLamp/FinDFA",
@@ -73732,6 +73732,66 @@
       "sha256": "6f50674d73152c6ab103e04e793d105318c3ed51271eebcf3dac1663b4226078",
       "status": "updated",
       "updated_at_utc": "2026-12-30T06:42:45Z"
+    },
+    "richardsondx/lean-british-columbia-law": {
+      "full_name": "richardsondx/lean-british-columbia-law",
+      "head_sha": "03004597d3da3b48d6f5bb531d4ae134d6de5697",
+      "bundle": "bundles/richardsondx__lean-british-columbia-law.tar.gz",
+      "bundle_bytes": 1332826,
+      "lean_files": 41,
+      "sha256": "dc0fcf704d9de25380f41588b27b11b5fe0111b03ef51caafcec7e24277882c8",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:46Z"
+    },
+    "inSeas0n/constellation-core": {
+      "full_name": "inSeas0n/constellation-core",
+      "head_sha": "0861eced3813b57571c3e260a5342b8484fa847b",
+      "bundle": "bundles/inSeas0n__constellation-core.tar.gz",
+      "bundle_bytes": 1076399,
+      "lean_files": 241,
+      "sha256": "ec715c6fc82be2b99c6f6f4bb974f5516561ea04304c01fdd722317df21bb5ec",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:46Z"
+    },
+    "rudygt/leanboost": {
+      "full_name": "rudygt/leanboost",
+      "head_sha": "3b6a96f72332d380d11001e9e4473b8128afd4fe",
+      "bundle": "bundles/rudygt__leanboost.tar.gz",
+      "bundle_bytes": 54801,
+      "lean_files": 5,
+      "sha256": "3326bf2e4e6be72398bd3f206e5d6684de117496b5378684470fe2ecbe5f1926",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:46Z"
+    },
+    "machinefabric/lungo-rs": {
+      "full_name": "machinefabric/lungo-rs",
+      "head_sha": "40e902d4828627947858246b1c6d0894be86b722",
+      "bundle": "bundles/machinefabric__lungo-rs.tar.gz",
+      "bundle_bytes": 134803,
+      "lean_files": 106,
+      "sha256": "b796bfbfffe9ad6ce666a98e5047fa69e324331cbe2fe9a056d973bc55b79d04",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:46Z"
+    },
+    "etjoa002/QCALean": {
+      "full_name": "etjoa002/QCALean",
+      "head_sha": "33d0fd87804a5e405bfe1c0248342ce01d9dd407",
+      "bundle": "bundles/etjoa002__QCALean.tar.gz",
+      "bundle_bytes": 222532,
+      "lean_files": 34,
+      "sha256": "cdc64fadb2a7cc5debb8be1a2f736e12d1b9c536399b09eefc889e8fcf514033",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:46Z"
+    },
+    "tangentproofs/laptop": {
+      "full_name": "tangentproofs/laptop",
+      "head_sha": "46f836b57122883dcca16263a139a0426273c6fe",
+      "bundle": "bundles/tangentproofs__laptop.tar.gz",
+      "bundle_bytes": 852305,
+      "lean_files": 193,
+      "sha256": "54178d630de6d5816d76521f31f2ff1f0e4c72572a444375cdbc552c382c491e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:48Z"
     }
   }
 }
