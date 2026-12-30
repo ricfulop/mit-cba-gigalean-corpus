@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-30T00:45:23Z",
+  "updated_at_utc": "2026-12-30T00:45:28Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -3527,13 +3527,13 @@
     },
     "leanprover/lean-kernel-arena": {
       "full_name": "leanprover/lean-kernel-arena",
-      "head_sha": "e103a07f85ed2432c3706ed3f4de9bb93edf7f16",
+      "head_sha": "9672ea8d353d08dcb08c5d11d650f49afacaa5d2",
       "bundle": "bundles/leanprover__lean-kernel-arena.tar.gz",
-      "bundle_bytes": 117131,
+      "bundle_bytes": 117147,
       "lean_files": 137,
-      "sha256": "31e45fde29d1aac776263b67c44a9dac4d081f9ccc1fdad99281fb9fd5d36940",
+      "sha256": "7d879bf82dd96629365de7c5420419e70509bc0908898e5ac37c4a1823892042",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T18:36:38Z"
+      "updated_at_utc": "2026-12-30T00:45:21Z"
     },
     "ilyasergey/langlib": {
       "full_name": "ilyasergey/langlib",
@@ -20491,7 +20491,7 @@
       "lean_files": 5051,
       "sha256": "b24cd465f568780e3c6b1660c599fa64afb69ce187b8de68b6e0607014e2ea99",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T18:36:45Z"
+      "updated_at_utc": "2026-12-30T00:45:24Z"
     },
     "kosza123/flow-certificate-thresholds": {
       "full_name": "kosza123/flow-certificate-thresholds",
@@ -54665,13 +54665,13 @@
     },
     "cw-ggg/BTBMS-KP-Upper-Bound": {
       "full_name": "cw-ggg/BTBMS-KP-Upper-Bound",
-      "head_sha": "6183c05868c82f5d39a7eb92bc13ce3597719638",
+      "head_sha": "dfeba703f0859fced7a6eb07ee61d297f5922025",
       "bundle": "bundles/cw-ggg__BTBMS-KP-Upper-Bound.tar.gz",
-      "bundle_bytes": 2834050,
+      "bundle_bytes": 2834579,
       "lean_files": 1837,
-      "sha256": "faf77dfa858cb8dcb5dfb6017da541e6325ebabfab31dd475526477cb3e31686",
+      "sha256": "f000e3e5f0a58219fe3b8319e0376379717439cdd4821fa30063513ad6eb6b5c",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T18:36:39Z"
+      "updated_at_utc": "2026-12-30T00:45:22Z"
     },
     "JoeStrangeQ/ratum": {
       "full_name": "JoeStrangeQ/ratum",
@@ -55031,7 +55031,7 @@
       "lean_files": 696,
       "sha256": "9409b47fc71890b35787cf91aff5b3af3f015af473909f41ac706888b96c5de5",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T18:36:45Z"
+      "updated_at_utc": "2026-12-30T00:45:24Z"
     },
     "ANRGUSC/wasm2lean": {
       "full_name": "ANRGUSC/wasm2lean",
@@ -58601,7 +58601,7 @@
       "lean_files": 22,
       "sha256": "e1e0437f267d0c3b9d601cffb12e50390a897ffcd6aa1622e2b85ac7b7c249b1",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T18:36:39Z"
+      "updated_at_utc": "2026-12-30T00:45:21Z"
     },
     "alluckyone/Results": {
       "full_name": "alluckyone/Results",
@@ -58711,7 +58711,7 @@
       "lean_files": 21,
       "sha256": "c51e7bfada3f83dcccbb22f86ef8da575573dfdcaa2148bd372205d91e17ac1d",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T18:36:39Z"
+      "updated_at_utc": "2026-12-30T00:45:21Z"
     },
     "NJUWallSpider/RIFT": {
       "full_name": "NJUWallSpider/RIFT",
@@ -58741,7 +58741,7 @@
       "lean_files": 6,
       "sha256": "c15581942fe4e8f341d7fab232bcc5592bb51b6b51c313b7302fe82161e2b93d",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T18:36:43Z"
+      "updated_at_utc": "2026-12-30T00:45:22Z"
     },
     "Protonk/a-pulso": {
       "full_name": "Protonk/a-pulso",
@@ -58885,13 +58885,13 @@
     },
     "shnarazk/advent-of-code": {
       "full_name": "shnarazk/advent-of-code",
-      "head_sha": "a639c0499c4b29c1728fde7c22c4ea1a12dcc9d2",
+      "head_sha": "c417569234effc0734399838da4cbad99839276d",
       "bundle": "bundles/shnarazk__advent-of-code.tar.gz",
-      "bundle_bytes": 73085,
+      "bundle_bytes": 73089,
       "lean_files": 73,
-      "sha256": "6cf702627b0efa7d8ca59df697834e9091f233cecafb87d68969a9a5248439ef",
+      "sha256": "e4390d1e5e516fea7d27eb737265021ca49532dd5dd94a6f27e2ea68b225beb2",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T18:36:45Z"
+      "updated_at_utc": "2026-12-30T00:45:23Z"
     },
     "HemangKumawat/statera": {
       "full_name": "HemangKumawat/statera",
@@ -61205,13 +61205,13 @@
     },
     "henriquebalieiro/optical-orthogonal-codes": {
       "full_name": "henriquebalieiro/optical-orthogonal-codes",
-      "head_sha": "c5720a633054ef3d048b893a4bfc596d325d789f",
+      "head_sha": "55e8f4a9370da392e1510dd4c010d15da98fe3c1",
       "bundle": "bundles/henriquebalieiro__optical-orthogonal-codes.tar.gz",
-      "bundle_bytes": 124306,
+      "bundle_bytes": 124309,
       "lean_files": 32,
-      "sha256": "96e8838709973cb44a1e25d3618521d598ec4b7a520f0b20d29f463c86caa059",
+      "sha256": "8980833487dc692b511c96f1edc3f6d993d34cf18cb1395c905f1a94d52554d6",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T18:36:45Z"
+      "updated_at_utc": "2026-12-30T00:45:24Z"
     },
     "ywatanabex/bp-recovery-lean": {
       "full_name": "ywatanabex/bp-recovery-lean",
@@ -67241,7 +67241,7 @@
       "lean_files": 22,
       "sha256": "19644b1c49bd34f1467cd1261d22c432bc1175a0cb72b1b96f2954bf8e0ad2b2",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T18:36:38Z"
+      "updated_at_utc": "2026-12-30T00:45:21Z"
     },
     "ViruSkin/kilang": {
       "full_name": "ViruSkin/kilang",
@@ -67295,13 +67295,13 @@
     },
     "vjeux/lean-web": {
       "full_name": "vjeux/lean-web",
-      "head_sha": "8c3dbc53c0be20fed258843a29b01a9d3cc6abd8",
+      "head_sha": "2e0822f93009d0a114a653eb8e23eb19bf8f6619",
       "bundle": "bundles/vjeux__lean-web.tar.gz",
-      "bundle_bytes": 1490582,
+      "bundle_bytes": 1548960,
       "lean_files": 503,
-      "sha256": "7dcd78dc785983ccb8b9aada8cd272d30a05281120fc830ce0e648b4e195e595",
+      "sha256": "48fdb230d84b6c20c48c58d8328dbd2c77af89c69d50338a843b0e91d2b51da5",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T18:36:44Z"
+      "updated_at_utc": "2026-12-30T00:45:23Z"
     },
     "asterinas/vostd-machcsl": {
       "full_name": "asterinas/vostd-machcsl",
@@ -67325,13 +67325,13 @@
     },
     "e-wrks/cod": {
       "full_name": "e-wrks/cod",
-      "head_sha": "33e733c58246a21b82a1f3ef2d122cfe7306b6fb",
+      "head_sha": "db08a7845b017750b7679951f592b939baa06add",
       "bundle": "bundles/e-wrks__cod.tar.gz",
-      "bundle_bytes": 132777,
+      "bundle_bytes": 132256,
       "lean_files": 11,
-      "sha256": "dc20f382429a3744f5a44fb20cf801b0d9aa401def30b5b7159570bb4ded957e",
+      "sha256": "4ac102afd1c9bc3b1759b3f111efaca55b387487712d3e57d07643a14d480133",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T18:36:40Z"
+      "updated_at_utc": "2026-12-30T00:45:22Z"
     },
     "Beneficial-AI-Foundation/spqr-sm-bridge": {
       "full_name": "Beneficial-AI-Foundation/spqr-sm-bridge",
@@ -72441,7 +72441,7 @@
       "lean_files": 528,
       "sha256": "40ce0990c77665080c08a62c46ea819842414f9ca3aeb60ede0a9c3ab8d9a2a7",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T18:36:35Z"
+      "updated_at_utc": "2026-12-30T00:45:20Z"
     },
     "KhaiHoanMath/mazur-twists-lean": {
       "full_name": "KhaiHoanMath/mazur-twists-lean",
@@ -72525,13 +72525,13 @@
     },
     "stevenammer/routing-model-surgery": {
       "full_name": "stevenammer/routing-model-surgery",
-      "head_sha": "34024341d1fd1434ee42b8d7114f8f1b9cc5f47e",
+      "head_sha": "52e35b2cbfde6d30406adf84b800c2e83afdaee7",
       "bundle": "bundles/stevenammer__routing-model-surgery.tar.gz",
-      "bundle_bytes": 75640,
+      "bundle_bytes": 75774,
       "lean_files": 21,
-      "sha256": "6f7932d39649f6c27c2de321027e2bd29d2b3af0768793c1a64e151089e62d5e",
+      "sha256": "80813f89448e18bffb79313136381b1f9930f67ae25eaca884657282a5c26c8f",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T18:36:37Z"
+      "updated_at_utc": "2026-12-30T00:45:20Z"
     },
     "QwersykBot/barnes-wall-anomaly": {
       "full_name": "QwersykBot/barnes-wall-anomaly",
@@ -72551,7 +72551,7 @@
       "lean_files": 75,
       "sha256": "fbc98fbfd18380611302c9ce4ad1325240c9e4a426ccd312cb2422742543f9a3",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T18:36:41Z"
+      "updated_at_utc": "2026-12-30T00:45:23Z"
     },
     "esploro-group/lexcore": {
       "full_name": "esploro-group/lexcore",
