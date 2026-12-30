@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-30T00:45:28Z",
+  "updated_at_utc": "2026-12-30T00:45:32Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -3353,7 +3353,7 @@
       "lean_files": 18,
       "sha256": "35b448b4aac71a2e9297062d0540ee1438b60b476dacc82f67541a2a370605ff",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T18:36:52Z"
+      "updated_at_utc": "2026-12-30T00:45:26Z"
     },
     "leanprover/KLR": {
       "full_name": "leanprover/KLR",
@@ -3577,13 +3577,13 @@
     },
     "goldbach-proofs-resources/goldbach-grh-circle-toolkit": {
       "full_name": "goldbach-proofs-resources/goldbach-grh-circle-toolkit",
-      "head_sha": "8ae7765b5313f228f0a9037530cda591e1ce2bb5",
+      "head_sha": "05b62ead5d3c096d41a723fcfecebffb4baf7d56",
       "bundle": "bundles/goldbach-proofs-resources__goldbach-grh-circle-toolkit.tar.gz",
-      "bundle_bytes": 4260345,
+      "bundle_bytes": 4306061,
       "lean_files": 1350,
-      "sha256": "abe77ab144dbf2d45012dfd87c57df297344f8f17fb51c15286156fc5a38e06a",
+      "sha256": "9c7a681ab1c31bd47281c6fd413ac1c261452e2ecc809c0418ee5f8b293bb0c6",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T18:36:57Z"
+      "updated_at_utc": "2026-12-30T00:45:29Z"
     },
     "marcusrossel/lean-egg": {
       "full_name": "marcusrossel/lean-egg",
@@ -19511,7 +19511,7 @@
       "lean_files": 735,
       "sha256": "5c6a5a613dfd40c77fc6b65524555b295b50e264f936d64cd9bc9bffe33fbf3c",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T18:36:53Z"
+      "updated_at_utc": "2026-12-30T00:45:28Z"
     },
     "lankp/Formalization-Project": {
       "full_name": "lankp/Formalization-Project",
@@ -55155,13 +55155,13 @@
     },
     "Numenomics/pudding": {
       "full_name": "Numenomics/pudding",
-      "head_sha": "5a4ef44a5602f39cb1e41a0e1bfea51a87a16f42",
+      "head_sha": "974803344a5ab9dc806d395084672bf1218aca8e",
       "bundle": "bundles/Numenomics__pudding.tar.gz",
-      "bundle_bytes": 1390871,
+      "bundle_bytes": 1572372,
       "lean_files": 325,
-      "sha256": "fd0c2faeb19e2c167e7e18b7b59c2e245f1f6a9f89b94aa1b4b019cd184c6592",
+      "sha256": "7e073a57fcff5fe73e2a6d2ffebbb67e75a92e3293a27aee09d0bd8e534f2b93",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T18:36:48Z"
+      "updated_at_utc": "2026-12-30T00:45:24Z"
     },
     "shihangw/tolean": {
       "full_name": "shihangw/tolean",
@@ -55175,13 +55175,13 @@
     },
     "JosiahPark/steklov-lean": {
       "full_name": "JosiahPark/steklov-lean",
-      "head_sha": "ef1b9ad84670c7e9e185c8a4706fc77d0163e9c0",
+      "head_sha": "c562754adb8de91421cde8780b2874cb279fd396",
       "bundle": "bundles/JosiahPark__steklov-lean.tar.gz",
-      "bundle_bytes": 392628,
+      "bundle_bytes": 395082,
       "lean_files": 303,
-      "sha256": "78756a9c3b17a6a0846385f597585d848cce3d7ec0f73e4dc91729f66f8266ca",
+      "sha256": "44606f27234910535161f5847790f683f6f5cddd53960aaf2a0c47279d254fb8",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T18:36:48Z"
+      "updated_at_utc": "2026-12-30T00:45:25Z"
     },
     "kim-em/lean-crypto-hash": {
       "full_name": "kim-em/lean-crypto-hash",
@@ -55221,17 +55221,17 @@
       "lean_files": 1641,
       "sha256": "71dcaa900f6e021c3fcacd4c72f2c9efac0127f4cc966cbf91fcf31e57b25349",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T18:36:50Z"
+      "updated_at_utc": "2026-12-30T00:45:27Z"
     },
     "Jorge-Alda/leanhep": {
       "full_name": "Jorge-Alda/leanhep",
-      "head_sha": "17f8edebbd3d6b64b41d90c8272967ed9070f668",
+      "head_sha": "3a3f215e929914fdbb7a94ac8e0c7ca6ccb03aa7",
       "bundle": "bundles/Jorge-Alda__leanhep.tar.gz",
-      "bundle_bytes": 2777628,
+      "bundle_bytes": 2808679,
       "lean_files": 390,
-      "sha256": "d6b255f9080439aac37b9e772f9bb46636c83ceeecc1a4fa54c47fa3b0f55eeb",
+      "sha256": "28206b9486e0dc1f3913bc71e330181134347757b993d0db44af896dd9c34801",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T18:36:56Z"
+      "updated_at_utc": "2026-12-30T00:45:29Z"
     },
     "brielms/Directed-Arithmetic-Tensor-Geometry": {
       "full_name": "brielms/Directed-Arithmetic-Tensor-Geometry",
@@ -55255,13 +55255,13 @@
     },
     "Infinilux/xiaoti-kuangzuo": {
       "full_name": "Infinilux/xiaoti-kuangzuo",
-      "head_sha": "8d9a8fc93c7d78e1530d989d648a796f3352ccfc",
+      "head_sha": "6b241b86adf4f015fd0cc2fffcd7163a2a0b1561",
       "bundle": "bundles/Infinilux__xiaoti-kuangzuo.tar.gz",
-      "bundle_bytes": 4059727,
+      "bundle_bytes": 4059731,
       "lean_files": 1854,
-      "sha256": "be5c623389bde82f1df3545c9959895f856b80b51675ea72b152126dbade7bb5",
+      "sha256": "590d9e3a5628fb08bf341761fc09df7c22f7115e28b1ed354a6a41d0beb5efbe",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T18:36:55Z"
+      "updated_at_utc": "2026-12-30T00:45:29Z"
     },
     "rtynbirf/lean-canon": {
       "full_name": "rtynbirf/lean-canon",
@@ -58815,13 +58815,13 @@
     },
     "ldallolio/crosscheck": {
       "full_name": "ldallolio/crosscheck",
-      "head_sha": "71115765b4cbd440ebe1e3a6232c465bbf84737e",
+      "head_sha": "8d8f6c8a5e8f5509c1822e7618cc19139e8a56af",
       "bundle": "bundles/ldallolio__crosscheck.tar.gz",
-      "bundle_bytes": 372212,
+      "bundle_bytes": 372889,
       "lean_files": 55,
-      "sha256": "ff8428fa1ebc87850ea95dbfd46776b8ff3dc6cc667bb045a2cb3474a19b59fd",
+      "sha256": "e4319f912815ba0298104aca84a0b94d42652a06006dc5d6d054d8db0d463340",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T18:36:47Z"
+      "updated_at_utc": "2026-12-30T00:45:24Z"
     },
     "bshevchenko/neolution-ontology": {
       "full_name": "bshevchenko/neolution-ontology",
@@ -58975,13 +58975,13 @@
     },
     "nahatav/nontheorems": {
       "full_name": "nahatav/nontheorems",
-      "head_sha": "35e0e6ffe2794ac4fc81055976e4da20a303e26d",
+      "head_sha": "5fb777aa8c64c4966b193a8f42a1e1017e541a37",
       "bundle": "bundles/nahatav__nontheorems.tar.gz",
-      "bundle_bytes": 9330,
+      "bundle_bytes": 9412,
       "lean_files": 2,
-      "sha256": "4e7689b91c4e6d91523f1a07e6a665860635d82c052b5966b068c982a648bb6d",
+      "sha256": "a3e05a26a635d4884fe0f50dd7478557854075d470fcb785dc12e12e2a16eef6",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T18:36:50Z"
+      "updated_at_utc": "2026-12-30T00:45:25Z"
     },
     "FilipJaskovic/math": {
       "full_name": "FilipJaskovic/math",
@@ -59071,7 +59071,7 @@
       "lean_files": 4,
       "sha256": "c7ea70bd92616ccb0afd26cf0d632856c49b1e804d0d5733b00af0167df0ef89",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T18:36:52Z"
+      "updated_at_utc": "2026-12-30T00:45:27Z"
     },
     "jxi24/DISFact": {
       "full_name": "jxi24/DISFact",
@@ -65271,7 +65271,7 @@
       "lean_files": 60,
       "sha256": "d289371c0bff29e46ca49d414aa2a13ea7353a4753cfd52cd15bee8057322f6c",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T18:36:53Z"
+      "updated_at_utc": "2026-12-30T00:45:28Z"
     },
     "kyoDralliam/model-theory-topos": {
       "full_name": "kyoDralliam/model-theory-topos",
@@ -72555,13 +72555,13 @@
     },
     "esploro-group/lexcore": {
       "full_name": "esploro-group/lexcore",
-      "head_sha": "724830b36c0c70743ee9d97df77b38233cecbf58",
+      "head_sha": "e6d07b83ecfeb903380ed9581a4c3893f95d662d",
       "bundle": "bundles/esploro-group__lexcore.tar.gz",
-      "bundle_bytes": 2140119,
+      "bundle_bytes": 2140182,
       "lean_files": 82,
-      "sha256": "26168fd16d919f2507c4844c1f88f77a81d36d051b277d5f36af108f9ad7fbc7",
+      "sha256": "c1e2b9fb2257ef8f8dc94dc9ad9a449ba890267c6f2044adf6d3b9c9598f49b4",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T18:36:46Z"
+      "updated_at_utc": "2026-12-30T00:45:26Z"
     },
     "jiangxioabai/matrix-multiplication-complexity": {
       "full_name": "jiangxioabai/matrix-multiplication-complexity",
@@ -72611,17 +72611,17 @@
       "lean_files": 84,
       "sha256": "6c238a1689007913cbd61a4cf11e33358f705df12de5a2b3d9340d9b1a7ff3be",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T18:36:53Z"
+      "updated_at_utc": "2026-12-30T00:45:27Z"
     },
     "matthiasgoergens/linear-matroid": {
       "full_name": "matthiasgoergens/linear-matroid",
-      "head_sha": "ce69dbda03d3c1005add35e3d0e61c7e78891d8c",
+      "head_sha": "5384f46597d5572ef60ffb97dd5a3e8a29f850d3",
       "bundle": "bundles/matthiasgoergens__linear-matroid.tar.gz",
-      "bundle_bytes": 1727613,
+      "bundle_bytes": 1792831,
       "lean_files": 1197,
-      "sha256": "4bdabef7034900e1c4f586409ad1e8f07cabd0c83d11dd7d2bfae89cb3a19eb1",
+      "sha256": "e5fcc00a084c7205d5e9abd8172f858e0f3fbf8625ff10c8bec0fe1f006ef819",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T18:36:55Z"
+      "updated_at_utc": "2026-12-30T00:45:29Z"
     },
     "foldablezombie/REA-math": {
       "full_name": "foldablezombie/REA-math",
