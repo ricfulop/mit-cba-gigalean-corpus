@@ -2,10 +2,10 @@
 
 Full Lean 4 source archive (`.lean` files + `lean-toolchain` / `lakefile.*` / `formalization.yaml`) for the repositories indexed by **[MIT CBA GigaLean](https://github.com/ricfulop/mit-cba-gigalean)**.
 
-- **Updated UTC:** `2026-12-30T07:01:22Z`
+- **Updated UTC:** `2026-12-30T12:37:27Z`
 - **Mirrored Lean 4 Archives:** `7430` active bundles across `7438` Lean 4 repositories
 - **Indexed `.lean` Files:** `11,023,458`
-- **Total Compressed LFS Bundle Size:** `45267.24 MiB` (`44.21 GiB`)
+- **Total Compressed LFS Bundle Size:** `45267.25 MiB` (`44.21 GiB`)
 - **CBA Forgejo Pull-Mirror:** `https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus`
 
 ## Quick Usage
@@ -2702,7 +2702,7 @@ git clone https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus.git
 | `haoruilee/jsp-000568-lean` | 94 | 0.45 MiB | `dfd44ff0` | `bundles/haoruilee__jsp-000568-lean.tar.gz` |
 | `opencompl/EffectSSA` | 94 | 0.10 MiB | `f052cd99` | `bundles/opencompl__EffectSSA.tar.gz` |
 | `scottnarmstrong/DeGiorgi` | 94 | 0.45 MiB | `4c1b3077` | `bundles/scottnarmstrong__DeGiorgi.tar.gz` |
-| `shivam88-lean/MPCClean` | 94 | 0.50 MiB | `7916f465` | `bundles/shivam88-lean__MPCClean.tar.gz` |
+| `shivam88-lean/MPCClean` | 94 | 0.50 MiB | `015ce69b` | `bundles/shivam88-lean__MPCClean.tar.gz` |
 | `stalex444/pdt-hodge-lie-generation` | 94 | 0.17 MiB | `e2d8dde6` | `bundles/stalex444__pdt-hodge-lie-generation.tar.gz` |
 | `PUITAR/ulam-lsh-distortion` | 93 | 0.10 MiB | `374d2064` | `bundles/PUITAR__ulam-lsh-distortion.tar.gz` |
 | `ProtocolConvergence/periodic-domino-lean` | 93 | 0.13 MiB | `af6699cb` | `bundles/ProtocolConvergence__periodic-domino-lean.tar.gz` |
@@ -3265,7 +3265,7 @@ git clone https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus.git
 | `ecowan/erdos-700-lean` | 56 | 0.06 MiB | `877fc7ab` | `bundles/ecowan__erdos-700-lean.tar.gz` |
 | `itpplasma/global-stafford-formal` | 56 | 0.11 MiB | `71fc7dc7` | `bundles/itpplasma__global-stafford-formal.tar.gz` |
 | `jgeneson/erdos-490-limit` | 56 | 0.10 MiB | `767b27ec` | `bundles/jgeneson__erdos-490-limit.tar.gz` |
-| `kortana78/axiom` | 56 | 0.05 MiB | `4d167a47` | `bundles/kortana78__axiom.tar.gz` |
+| `kortana78/axiom` | 56 | 0.05 MiB | `e74f83ff` | `bundles/kortana78__axiom.tar.gz` |
 | `lean-forward/logical_verification_2026` | 56 | 0.09 MiB | `460f6be0` | `bundles/lean-forward__logical_verification_2026.tar.gz` |
 | `mischa-thisness/physproof-forge` | 56 | 0.06 MiB | `01a1eaa3` | `bundles/mischa-thisness__physproof-forge.tar.gz` |
 | `mtoohey31/tabular-types` | 56 | 0.18 MiB | `9e69b2ec` | `bundles/mtoohey31__tabular-types.tar.gz` |
@@ -7238,7 +7238,7 @@ git clone https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus.git
 | `danilkotelnikov/Arc-Science` | 2 | 0.01 MiB | `580c8c1a` | `bundles/danilkotelnikov__Arc-Science.tar.gz` |
 | `david-engelmann/paperproof` | 2 | 0.01 MiB | `05390e03` | `bundles/david-engelmann__paperproof.tar.gz` |
 | `deancureton/jacobian` | 2 | 0.00 MiB | `0d4a9212` | `bundles/deancureton__jacobian.tar.gz` |
-| `devan1997/odd-sum-check` | 2 | 0.01 MiB | `85de7b67` | `bundles/devan1997__odd-sum-check.tar.gz` |
+| `devan1997/odd-sum-check` | 2 | 0.01 MiB | `4d4a6147` | `bundles/devan1997__odd-sum-check.tar.gz` |
 | `divij-mot/erdos1173` | 2 | 0.01 MiB | `e4731859` | `bundles/divij-mot__erdos1173.tar.gz` |
 | `docxology/template_formal` | 2 | 0.01 MiB | `6b2f990d` | `bundles/docxology__template_formal.tar.gz` |
 | `dongdimianlyu/knsv-conjecture-8-1-counterexample` | 2 | 0.01 MiB | `b0d1e6b0` | `bundles/dongdimianlyu__knsv-conjecture-8-1-counterexample.tar.gz` |
