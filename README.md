@@ -2,7 +2,7 @@
 
 Full Lean 4 source archive (`.lean` files + `lean-toolchain` / `lakefile.*` / `formalization.yaml`) for the repositories indexed by **[MIT CBA GigaLean](https://github.com/ricfulop/mit-cba-gigalean)**.
 
-- **Updated UTC:** `2026-12-30T12:51:34Z`
+- **Updated UTC:** `2026-12-30T18:35:24Z`
 - **Mirrored Lean 4 Archives:** `7430` active bundles across `7438` Lean 4 repositories
 - **Indexed `.lean` Files:** `11,025,823`
 - **Total Compressed LFS Bundle Size:** `45289.98 MiB` (`44.23 GiB`)
@@ -3012,7 +3012,7 @@ git clone https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus.git
 | `leanprover-community/lftcm2020` | 71 | 0.13 MiB | `64d1861d` | `bundles/leanprover-community__lftcm2020.tar.gz` |
 | `localmotiveproofs/PTS-beta-eta` | 71 | 0.45 MiB | `9d0b54a7` | `bundles/localmotiveproofs__PTS-beta-eta.tar.gz` |
 | `p-gourseaud/odd_perfect_abc_finiteness` | 71 | 1.02 MiB | `4cdefc0d` | `bundles/p-gourseaud__odd_perfect_abc_finiteness.tar.gz` |
-| `ruoso/lean-abstract-machine` | 71 | 0.18 MiB | `4ef73f4f` | `bundles/ruoso__lean-abstract-machine.tar.gz` |
+| `ruoso/lean-abstract-machine` | 71 | 0.18 MiB | `e906c34a` | `bundles/ruoso__lean-abstract-machine.tar.gz` |
 | `ryzfsu/hayes-box-prime-sums-adjacent-degrees` | 71 | 0.24 MiB | `b2926a40` | `bundles/ryzfsu__hayes-box-prime-sums-adjacent-degrees.tar.gz` |
 | `serggasp/subexp-forest-deletion` | 71 | 0.41 MiB | `c46864be` | `bundles/serggasp__subexp-forest-deletion.tar.gz` |
 | `Global-128/weak-fivefold-lean` | 70 | 0.16 MiB | `5c44dbc3` | `bundles/Global-128__weak-fivefold-lean.tar.gz` |
@@ -3415,7 +3415,7 @@ git clone https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus.git
 | `AnirudhG07/LeanBWT-Bzip2` | 49 | 0.08 MiB | `743f3ad1` | `bundles/AnirudhG07__LeanBWT-Bzip2.tar.gz` |
 | `Arthur742Ramos/HowsonIntersectionTheorem` | 49 | 0.14 MiB | `19aa5cdf` | `bundles/Arthur742Ramos__HowsonIntersectionTheorem.tar.gz` |
 | `NPU-HanhanWang/sharp_psd_landscape` | 49 | 0.11 MiB | `e3a8a758` | `bundles/NPU-HanhanWang__sharp_psd_landscape.tar.gz` |
-| `TearGosling/large_cardinal_openquestions` | 49 | 0.72 MiB | `2df8b2ae` | `bundles/TearGosling__large_cardinal_openquestions.tar.gz` |
+| `TearGosling/large_cardinal_openquestions` | 49 | 0.72 MiB | `27ce1e62` | `bundles/TearGosling__large_cardinal_openquestions.tar.gz` |
 | `cryspen/hax-lean` | 49 | 0.13 MiB | `a604416f` | `bundles/cryspen__hax-lean.tar.gz` |
 | `david44hello/paper_rna-ensemble-shape-cone` | 49 | 0.14 MiB | `4fb5081a` | `bundles/david44hello__paper_rna-ensemble-shape-cone.tar.gz` |
 | `devskale/lean4austrianlaw` | 49 | 0.40 MiB | `79afa5d1` | `bundles/devskale__lean4austrianlaw.tar.gz` |
@@ -3496,7 +3496,7 @@ git clone https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus.git
 | `oryxonchain/lean-pqc` | 47 | 0.13 MiB | `2115ca21` | `bundles/oryxonchain__lean-pqc.tar.gz` |
 | `schildep/verified-polygon-intersection` | 47 | 0.39 MiB | `26f5110a` | `bundles/schildep__verified-polygon-intersection.tar.gz` |
 | `sfmqrb/lean-verifications-firstfit-intervals` | 47 | 0.07 MiB | `0e80e3e6` | `bundles/sfmqrb__lean-verifications-firstfit-intervals.tar.gz` |
-| `shikaku-lang/shikaku` | 47 | 0.30 MiB | `bb22d36b` | `bundles/shikaku-lang__shikaku.tar.gz` |
+| `shikaku-lang/shikaku` | 47 | 0.30 MiB | `e3637643` | `bundles/shikaku-lang__shikaku.tar.gz` |
 | `tani/mathling` | 47 | 0.26 MiB | `a0f084bd` | `bundles/tani__mathling.tar.gz` |
 | `tshasan/centroid-gap` | 47 | 0.17 MiB | `867340d9` | `bundles/tshasan__centroid-gap.tar.gz` |
 | `xroblot/SKW` | 47 | 0.16 MiB | `014eaea1` | `bundles/xroblot__SKW.tar.gz` |
@@ -7238,7 +7238,7 @@ git clone https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus.git
 | `danilkotelnikov/Arc-Science` | 2 | 0.01 MiB | `580c8c1a` | `bundles/danilkotelnikov__Arc-Science.tar.gz` |
 | `david-engelmann/paperproof` | 2 | 0.01 MiB | `05390e03` | `bundles/david-engelmann__paperproof.tar.gz` |
 | `deancureton/jacobian` | 2 | 0.00 MiB | `0d4a9212` | `bundles/deancureton__jacobian.tar.gz` |
-| `devan1997/odd-sum-check` | 2 | 0.01 MiB | `4d4a6147` | `bundles/devan1997__odd-sum-check.tar.gz` |
+| `devan1997/odd-sum-check` | 2 | 0.01 MiB | `73cd0ceb` | `bundles/devan1997__odd-sum-check.tar.gz` |
 | `divij-mot/erdos1173` | 2 | 0.01 MiB | `e4731859` | `bundles/divij-mot__erdos1173.tar.gz` |
 | `docxology/template_formal` | 2 | 0.01 MiB | `6b2f990d` | `bundles/docxology__template_formal.tar.gz` |
 | `dongdimianlyu/knsv-conjecture-8-1-counterexample` | 2 | 0.01 MiB | `b0d1e6b0` | `bundles/dongdimianlyu__knsv-conjecture-8-1-counterexample.tar.gz` |
