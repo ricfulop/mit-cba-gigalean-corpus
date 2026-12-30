@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-30T00:50:01Z",
+  "updated_at_utc": "2026-12-30T06:42:29Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -72882,6 +72882,156 @@
       "sha256": "93a3ddf0259173b603fe144266d7ce0665e36112229cdd889a2bd0081fc9bc87",
       "status": "updated",
       "updated_at_utc": "2026-12-29T18:46:24Z"
+    },
+    "Aaron1011/gromov": {
+      "full_name": "Aaron1011/gromov",
+      "head_sha": "8db79f13cf211b570e3116301d91379fbc01cf3e",
+      "bundle": "bundles/Aaron1011__gromov.tar.gz",
+      "bundle_bytes": 213968,
+      "lean_files": 75,
+      "sha256": "bb06705c9d24bdc818215c1dbf0338d33eaebe6be8d7140cc2eb8cc14e1399c6",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:26Z"
+    },
+    "BennyAvelin/AbsorptionCutoff": {
+      "full_name": "BennyAvelin/AbsorptionCutoff",
+      "head_sha": "0f4e03fb6c08abbf6464bdaa2de0210f71eb4483",
+      "bundle": "bundles/BennyAvelin__AbsorptionCutoff.tar.gz",
+      "bundle_bytes": 662511,
+      "lean_files": 102,
+      "sha256": "1071a8774731acd8406d2fd215f391aa15ce18825370ab156f6a7fa03a605d9e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:26Z"
+    },
+    "MultiplicityTheory/multiplicity": {
+      "full_name": "MultiplicityTheory/multiplicity",
+      "head_sha": "1478916fd626666e8f0d3523260a764fdf0a7577",
+      "bundle": "bundles/MultiplicityTheory__multiplicity.tar.gz",
+      "bundle_bytes": 235062,
+      "lean_files": 314,
+      "sha256": "bcb2d2b7d5129a0632c72489c7c68c291f0af39eeaeb92aba5cf2f398ccfbb33",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:26Z"
+    },
+    "NyxFoundation/consensus-ffi-poc": {
+      "full_name": "NyxFoundation/consensus-ffi-poc",
+      "head_sha": "375e5a1c19920db0aea809a9e05ab834a63ca532",
+      "bundle": "bundles/NyxFoundation__consensus-ffi-poc.tar.gz",
+      "bundle_bytes": 34934,
+      "lean_files": 14,
+      "sha256": "94f13a0c4c3603e8dc887751ed9a6a7c510f35c85fe6d556e255600859999bef",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:26Z"
+    },
+    "NyxFoundation/minimmit-fv": {
+      "full_name": "NyxFoundation/minimmit-fv",
+      "head_sha": "145f1089f3df1e9f0e0e373eab445d260e2d5061",
+      "bundle": "bundles/NyxFoundation__minimmit-fv.tar.gz",
+      "bundle_bytes": 41170,
+      "lean_files": 23,
+      "sha256": "d483e24c127927750f12faca883b3e7b439b0f2336c312f6d8422e193cc09f92",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:26Z"
+    },
+    "FujiHaruka/information-theory": {
+      "full_name": "FujiHaruka/information-theory",
+      "head_sha": "46d276387a1312859d3d5e25ce609305c9e21b9f",
+      "bundle": "bundles/FujiHaruka__information-theory.tar.gz",
+      "bundle_bytes": 2052508,
+      "lean_files": 425,
+      "sha256": "b957ade33d850d29c3c08099c4537ce6490c40acfa3360ab80af83f8babbf3eb",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:27Z"
+    },
+    "Project-Navi/takens-formalization": {
+      "full_name": "Project-Navi/takens-formalization",
+      "head_sha": "d05c1c0b20d916385059c8fbb9fd643bbaff0abf",
+      "bundle": "bundles/Project-Navi__takens-formalization.tar.gz",
+      "bundle_bytes": 181394,
+      "lean_files": 59,
+      "sha256": "777cd003562e0fbfe8183842b1baf62e8ca372c31597c4813df59b9d54bb8e36",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:28Z"
+    },
+    "PieroBorgatta/Collatz": {
+      "full_name": "PieroBorgatta/Collatz",
+      "head_sha": "e360b6c44dd64265d8db01078a754aacab26e4bd",
+      "bundle": "bundles/PieroBorgatta__Collatz.tar.gz",
+      "bundle_bytes": 868481,
+      "lean_files": 286,
+      "sha256": "27d0038333b9ca1d743697e99df7679445faf52aa97a6816cc3932d8c52b4215",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:28Z"
+    },
+    "SNAPKITTYWEST/the-49th-call": {
+      "full_name": "SNAPKITTYWEST/the-49th-call",
+      "head_sha": "91d23bd0626e260735191b92bdf2c0c0d5b59eb2",
+      "bundle": "bundles/SNAPKITTYWEST__the-49th-call.tar.gz",
+      "bundle_bytes": 30023,
+      "lean_files": 35,
+      "sha256": "32ce9f4e2d8759449e53de37a0907bab6df471414c8eeb2c64fa888887409957",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:28Z"
+    },
+    "TitiSkywalker/AutoSpec": {
+      "full_name": "TitiSkywalker/AutoSpec",
+      "head_sha": "95b398e52f8bc0f4726fe198d181cb44c53c4f16",
+      "bundle": "bundles/TitiSkywalker__AutoSpec.tar.gz",
+      "bundle_bytes": 541202,
+      "lean_files": 481,
+      "sha256": "aac4f8206d41b9fae8096d95a42e5d146e142116860c235cffed87b4f3195df2",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:28Z"
+    },
+    "archeart/parity-learning-lean": {
+      "full_name": "archeart/parity-learning-lean",
+      "head_sha": "2c4181819ca19d77a0571afa4f6b364c79fa9eb2",
+      "bundle": "bundles/archeart__parity-learning-lean.tar.gz",
+      "bundle_bytes": 42515,
+      "lean_files": 15,
+      "sha256": "ad1ab13ec05cf3ba43a990efe3dfd34441dbd2254364ae67ae9c53d856526684",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:28Z"
+    },
+    "alonamaloh/schoenflies-lean": {
+      "full_name": "alonamaloh/schoenflies-lean",
+      "head_sha": "05a43d29cde026618777db3d4e4316204ccca237",
+      "bundle": "bundles/alonamaloh__schoenflies-lean.tar.gz",
+      "bundle_bytes": 988215,
+      "lean_files": 133,
+      "sha256": "c98d31edd6503bb6fd44f18a632da97242e10640b027c9c8767bbbc9614fe63b",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:28Z"
+    },
+    "cgois/lean-agent": {
+      "full_name": "cgois/lean-agent",
+      "head_sha": "c91e9152f011de334eabd7ccccb429815e9be582",
+      "bundle": "bundles/cgois__lean-agent.tar.gz",
+      "bundle_bytes": 1719,
+      "lean_files": 2,
+      "sha256": "f8eb6626b2e864722a223edce74ce8221161d56dad8fb4fc2e13395007f1cf02",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:28Z"
+    },
+    "chriseth/yulopt": {
+      "full_name": "chriseth/yulopt",
+      "head_sha": "be0cde9bcc142ae6acaab979876c2d2676eea25c",
+      "bundle": "bundles/chriseth__yulopt.tar.gz",
+      "bundle_bytes": 31342,
+      "lean_files": 43,
+      "sha256": "23fe6fa242b7485fe9f2f97def333ce68668c1a0e0023c717a633af0bd533d1f",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:29Z"
+    },
+    "KitaKen1/finite-simple-groups-lean": {
+      "full_name": "KitaKen1/finite-simple-groups-lean",
+      "head_sha": "7f09e33a9ceef6b59ce03e34cd4f0558c763e325",
+      "bundle": "bundles/KitaKen1__finite-simple-groups-lean.tar.gz",
+      "bundle_bytes": 9701636,
+      "lean_files": 4016,
+      "sha256": "11e87e60e4c5400d27ff09dcf1c05ada9c302a39ba55f33b2f0286813f494dbe",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:29Z"
     }
   }
 }
