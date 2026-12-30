@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-30T06:42:38Z",
+  "updated_at_utc": "2026-12-30T06:42:44Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -16255,13 +16255,13 @@
     },
     "ahmedmalaa/conformal-metalearners-lean": {
       "full_name": "ahmedmalaa/conformal-metalearners-lean",
-      "head_sha": "a14b0d50582d7242353788efdf30543de0ef6819",
+      "head_sha": "d6b1209a6b9e0348136cac1a11edda5a0b6bbba4",
       "bundle": "bundles/ahmedmalaa__conformal-metalearners-lean.tar.gz",
-      "bundle_bytes": 69998,
+      "bundle_bytes": 70001,
       "lean_files": 4,
-      "sha256": "b30e9494f3b0f5d6e4619c6eb20cddb8d0d22ce565f165007e312d19ac9193cd",
+      "sha256": "cfa907c3df7ae213a32a0d35cea459cd5c8c37fb6e302adeb9af734eb7240982",
       "status": "updated",
-      "updated_at_utc": "2026-12-17T18:34:43Z"
+      "updated_at_utc": "2026-12-30T06:42:35Z"
     },
     "cybergenesis621/erdos-c89b-k5-ramsey-lean4": {
       "full_name": "cybergenesis621/erdos-c89b-k5-ramsey-lean4",
@@ -18795,13 +18795,13 @@
     },
     "mathdiscoveries/three-vector-rademacher-complexity-bound": {
       "full_name": "mathdiscoveries/three-vector-rademacher-complexity-bound",
-      "head_sha": "a3cd6ade30db1ff135e1aba03e4ccb55ba71fccb",
+      "head_sha": "35c492114e411fb787941f818872520636ccc300",
       "bundle": "bundles/mathdiscoveries__three-vector-rademacher-complexity-bound.tar.gz",
-      "bundle_bytes": 27515,
+      "bundle_bytes": 28285,
       "lean_files": 7,
-      "sha256": "613884aa9ffbbdbe55fabb3830ad1624c17bd9fc4e6bad71fb2c2b2e0eb17231",
+      "sha256": "87c763edf3c1bdd43c17803922c85dc68ea95ef8f686b63278acd9acdac1b97b",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T18:36:16Z"
+      "updated_at_utc": "2026-12-30T06:42:35Z"
     },
     "math-optimization-problems/c49a-sunflower-capacity": {
       "full_name": "math-optimization-problems/c49a-sunflower-capacity",
@@ -21895,13 +21895,13 @@
     },
     "mathdiscoveries/diophantine-graph-hamiltonian-obstruction": {
       "full_name": "mathdiscoveries/diophantine-graph-hamiltonian-obstruction",
-      "head_sha": "b64e7d694bdc9e7737853a7cb4369db51d4374e7",
+      "head_sha": "49def737896815d0431f15abe39be37e86b7857b",
       "bundle": "bundles/mathdiscoveries__diophantine-graph-hamiltonian-obstruction.tar.gz",
-      "bundle_bytes": 20153,
+      "bundle_bytes": 20420,
       "lean_files": 7,
-      "sha256": "d4f2cbbdeb19132db1e37ccc2c86742729ddb9dbe7e3cf42bda53f161146c0f7",
+      "sha256": "edf96c21da0045bd8be47da5cecc3264eb68a9f5ed58dcd87dbae579dd93a039",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:42:17Z"
+      "updated_at_utc": "2026-12-30T06:42:35Z"
     },
     "recurshawn/hat-guessing-hourglass": {
       "full_name": "recurshawn/hat-guessing-hourglass",
@@ -26175,13 +26175,13 @@
     },
     "mathdiscoveries/diameter-of-the-two-color-necklace-swap-graph": {
       "full_name": "mathdiscoveries/diameter-of-the-two-color-necklace-swap-graph",
-      "head_sha": "a4d93f6382cefa1b84be523bb8e0ca1ca6a9ef80",
+      "head_sha": "aadd23b648792d5d13e397805ae738a8d1e97445",
       "bundle": "bundles/mathdiscoveries__diameter-of-the-two-color-necklace-swap-graph.tar.gz",
-      "bundle_bytes": 33777,
+      "bundle_bytes": 35766,
       "lean_files": 21,
-      "sha256": "018d9478d8c82bcef6a5ded0ea2b7f00bac471a3481143999b10f20774a0255b",
+      "sha256": "8d18e1ac8573dc8df3a9dd5b5728b15c72512fdf40eecbe0d3ad464c5bc2a9bf",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:42:18Z"
+      "updated_at_utc": "2026-12-30T06:42:35Z"
     },
     "patators-commits/erdos-30-sidon-5a-all-n": {
       "full_name": "patators-commits/erdos-30-sidon-5a-all-n",
@@ -27355,13 +27355,13 @@
     },
     "ahmedmalaa/causal-influence-functions-lean": {
       "full_name": "ahmedmalaa/causal-influence-functions-lean",
-      "head_sha": "43248975857d869c1a49d174b3e2627ddec945c8",
+      "head_sha": "32d21093a1fc9e95c19aa80ac96c093461ef1050",
       "bundle": "bundles/ahmedmalaa__causal-influence-functions-lean.tar.gz",
-      "bundle_bytes": 43488,
+      "bundle_bytes": 43456,
       "lean_files": 11,
-      "sha256": "6cc61b49d0a92ca8892046e2f068d8a44b36a0bf6141a2e25ce2017958e102f2",
+      "sha256": "34464eb0879d38b209f4ed89c16a43f6834fda0fa33ac044890b5a0f93902405",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T18:34:32Z"
+      "updated_at_utc": "2026-12-30T06:42:35Z"
     },
     "patators-commits/nikiforov-blowup-one-third": {
       "full_name": "patators-commits/nikiforov-blowup-one-third",
@@ -35325,13 +35325,13 @@
     },
     "mathdiscoveries/odd-length-rim-hook-game-the-grundy-value-is-lam": {
       "full_name": "mathdiscoveries/odd-length-rim-hook-game-the-grundy-value-is-lam",
-      "head_sha": "17f825b8eea1c921e9035eb6b1bdfdc0784bf96f",
+      "head_sha": "c6dc3d8e5b4eb3c17a8d23a91c80d441e87286c0",
       "bundle": "bundles/mathdiscoveries__odd-length-rim-hook-game-the-grundy-value-is-lam.tar.gz",
-      "bundle_bytes": 36297,
+      "bundle_bytes": 37375,
       "lean_files": 10,
-      "sha256": "61128aae57b8fa424835a4bad849caaef7a64898a268989329bc1ebfd9f3d82b",
+      "sha256": "791cf025224e385d9bff43feedaecc4f0059041eef808e5ef7180173fd602eec",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T18:36:16Z"
+      "updated_at_utc": "2026-12-30T06:42:35Z"
     },
     "rolottr/erdos-699-binomial-gcd": {
       "full_name": "rolottr/erdos-699-binomial-gcd",
@@ -39255,13 +39255,13 @@
     },
     "mathdiscoveries/unimodular-traffic-budgets-for-exact-repair": {
       "full_name": "mathdiscoveries/unimodular-traffic-budgets-for-exact-repair",
-      "head_sha": "07d66de2febb86d5c7f27f62e01c2f40762d4fba",
+      "head_sha": "b329267f5792f0cf5709fb3a7d5cb19eaae68217",
       "bundle": "bundles/mathdiscoveries__unimodular-traffic-budgets-for-exact-repair.tar.gz",
-      "bundle_bytes": 52199,
+      "bundle_bytes": 54233,
       "lean_files": 14,
-      "sha256": "23fdceb661a092f7ed9ffdd83b9d7d5a12e0739d51d9a5dfd1a8cf25b4704d28",
+      "sha256": "a741ee8ab7c9fe229ded32968c5b02ac14735f8cfef155650d9db42e66b744fa",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T18:34:36Z"
+      "updated_at_utc": "2026-12-30T06:42:35Z"
     },
     "oluceps/restricted-triple-sumset-spectrum-over-z": {
       "full_name": "oluceps/restricted-triple-sumset-spectrum-over-z",
@@ -73312,6 +73312,86 @@
       "sha256": "461f369b4c9957af0150dfc7a22248787006922d7e18a03a10558704fdb29ea6",
       "status": "updated",
       "updated_at_utc": "2026-12-30T06:42:34Z"
+    },
+    "squishytiramisu/distributed-kalman-lean": {
+      "full_name": "squishytiramisu/distributed-kalman-lean",
+      "head_sha": "fa4ea890b628bea1c717f20d967a1e8356e46965",
+      "bundle": "bundles/squishytiramisu__distributed-kalman-lean.tar.gz",
+      "bundle_bytes": 20866,
+      "lean_files": 10,
+      "sha256": "657cf74a36de16a98f5f72e9f09b46b6cc3642123baf6cce5b26c9f4f9a33418",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:34Z"
+    },
+    "thatnealpatel/proofs": {
+      "full_name": "thatnealpatel/proofs",
+      "head_sha": "523bc69e76a9b500ea3fc45731b69bb0474a4dba",
+      "bundle": "bundles/thatnealpatel__proofs.tar.gz",
+      "bundle_bytes": 7208569,
+      "lean_files": 1922,
+      "sha256": "5620c606398745ffe32d243b3910cbd0ac1021c0a51c292467a03778ed8ec863",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:34Z"
+    },
+    "littlefs-project/littlefs-proofs": {
+      "full_name": "littlefs-project/littlefs-proofs",
+      "head_sha": "c60642f5a66c1fe2990a2ee083a06cd5c2aec058",
+      "bundle": "bundles/littlefs-project__littlefs-proofs.tar.gz",
+      "bundle_bytes": 18759,
+      "lean_files": 3,
+      "sha256": "a600950170eb54751a087e04135fc3ed19c5ed3be8c731ef80cf3713a2bf167e",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:35Z"
+    },
+    "leanprover/hex-basic": {
+      "full_name": "leanprover/hex-basic",
+      "head_sha": "7ed79ac92e4296dd43dd9f8ee989b8e719372464",
+      "bundle": "bundles/leanprover__hex-basic.tar.gz",
+      "bundle_bytes": 26395,
+      "lean_files": 14,
+      "sha256": "dea2546b0596a7d21b725612b3042e24ea286f29dced16390ff4f44e93cecf30",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:35Z"
+    },
+    "yuiseki/LeanStateEstimation": {
+      "full_name": "yuiseki/LeanStateEstimation",
+      "head_sha": "2ef0221069fb93cee2e836a6dfab6e88cd63d75f",
+      "bundle": "bundles/yuiseki__LeanStateEstimation.tar.gz",
+      "bundle_bytes": 56780,
+      "lean_files": 24,
+      "sha256": "9c227d71575df240dbfc059369d5674bd8525c1908716483222670f05b1ce8d3",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:35Z"
+    },
+    "worldfnd/BEEP": {
+      "full_name": "worldfnd/BEEP",
+      "head_sha": "dc27243db6f5f8cb98005a5f33d8821751b20467",
+      "bundle": "bundles/worldfnd__BEEP.tar.gz",
+      "bundle_bytes": 295627,
+      "lean_files": 15,
+      "sha256": "70c95348e77b5cedb18cbdcb8f0244f0beb2210399ad91ad7fb85457e922d181",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:35Z"
+    },
+    "fgdorais/lean4-unicode-extra": {
+      "full_name": "fgdorais/lean4-unicode-extra",
+      "head_sha": "2a22228f070e204ac43a16c0a56c9260f51ac7f5",
+      "bundle": "bundles/fgdorais__lean4-unicode-extra.tar.gz",
+      "bundle_bytes": 26934,
+      "lean_files": 19,
+      "sha256": "93c761c24e32d9a4cb681d1e5eff80310f57f73572646216b137c8e0b02f3268",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:35Z"
+    },
+    "mathlib-mini/mathlib-mini": {
+      "full_name": "mathlib-mini/mathlib-mini",
+      "head_sha": "00ff8d3cd74c4274e05e1f893725ee35818d926a",
+      "bundle": "bundles/mathlib-mini__mathlib-mini.tar.gz",
+      "bundle_bytes": 14347,
+      "lean_files": 18,
+      "sha256": "5a91551d76b8dd62858e103dd51f0009a8d9a25bc3557dca3e92f10a8c1c072c",
+      "status": "updated",
+      "updated_at_utc": "2026-12-30T06:42:35Z"
     }
   }
 }
