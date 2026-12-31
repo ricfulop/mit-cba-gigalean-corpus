@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-31T00:42:55Z",
+  "updated_at_utc": "2026-12-31T00:42:59Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -3493,7 +3493,7 @@
       "lean_files": 7,
       "sha256": "7d59b10934d41e5690d49eeed888180e469e695557530a3e5366d2c256c1ace6",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T18:35:29Z"
+      "updated_at_utc": "2026-12-31T00:42:54Z"
     },
     "rzrn/ground_zero": {
       "full_name": "rzrn/ground_zero",
@@ -16445,13 +16445,13 @@
     },
     "physlib-community/PhyslibFrontier_mirror": {
       "full_name": "physlib-community/PhyslibFrontier_mirror",
-      "head_sha": "7846188d6e4acd4d19c2ef9d8727be23fc9773dc",
+      "head_sha": "d13546784993d4ad1c0f46d1761a856eaa89da92",
       "bundle": "bundles/physlib-community__PhyslibFrontier_mirror.tar.gz",
-      "bundle_bytes": 1346795,
+      "bundle_bytes": 1420938,
       "lean_files": 646,
-      "sha256": "b9cfcc92b68d07e2dde68eb9a7c965ce242051ffdae66ae10a58c5d13e676f86",
+      "sha256": "dd6caaf8adc3277661f81998520aa21702d26e355dec50318f3ccb5ec02a0b34",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T18:35:28Z"
+      "updated_at_utc": "2026-12-31T00:42:53Z"
     },
     "8xp4jtb47i5h/cube-dismantling-lean": {
       "full_name": "8xp4jtb47i5h/cube-dismantling-lean",
@@ -54191,7 +54191,7 @@
       "lean_files": 348,
       "sha256": "5716f16e5c6cb3b63299352ad432133a505dd7670832807f7247e5d58450899b",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T18:35:27Z"
+      "updated_at_utc": "2026-12-31T00:42:52Z"
     },
     "lacker/kata": {
       "full_name": "lacker/kata",
@@ -54655,13 +54655,13 @@
     },
     "ishanpakuwal/open-math-proofs": {
       "full_name": "ishanpakuwal/open-math-proofs",
-      "head_sha": "27dc43f2afa79e693a627cf2146a1589f9b95b7a",
+      "head_sha": "67e4f2d37862fb4272eedd65f5c5a9be816f3128",
       "bundle": "bundles/ishanpakuwal__open-math-proofs.tar.gz",
-      "bundle_bytes": 2727141,
+      "bundle_bytes": 3481964,
       "lean_files": 315,
-      "sha256": "fdc6c55cd2270b9c7e44d5544202f307f63f040ed70aebf9dd40d0b369d54553",
+      "sha256": "5de433a5c05ab720fd1fa4b5711bb31b2974017e56388b08b08410d5ae377548",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T18:35:30Z"
+      "updated_at_utc": "2026-12-31T00:42:54Z"
     },
     "cw-ggg/BTBMS-KP-Upper-Bound": {
       "full_name": "cw-ggg/BTBMS-KP-Upper-Bound",
@@ -54895,13 +54895,13 @@
     },
     "ChristianFranchi/Brahman": {
       "full_name": "ChristianFranchi/Brahman",
-      "head_sha": "936bdb7c0276765e0ae7023601700d54772ee4aa",
+      "head_sha": "de7034be9e0ff5cac30d70c1af1fda6d57c8d6ce",
       "bundle": "bundles/ChristianFranchi__Brahman.tar.gz",
-      "bundle_bytes": 8493,
+      "bundle_bytes": 8487,
       "lean_files": 6,
-      "sha256": "5240e63437be2bec541a5c2f576fa0b5b10c7a64827cc846e2e41d927df2ce08",
+      "sha256": "2dcd846dda3044aacc4388839dbd67d1919eab7f6fba0e982033d4dc0e04bb4c",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T18:35:27Z"
+      "updated_at_utc": "2026-12-31T00:42:53Z"
     },
     "HanielUlises/Possible-World-Semantics": {
       "full_name": "HanielUlises/Possible-World-Semantics",
@@ -55045,13 +55045,13 @@
     },
     "IQuestLab/reap": {
       "full_name": "IQuestLab/reap",
-      "head_sha": "7655f36840ddbf9a603eacd8d2e38cdbf370547d",
+      "head_sha": "4105e0bfb062d65e41422de68032d4b31c8b81b3",
       "bundle": "bundles/IQuestLab__reap.tar.gz",
-      "bundle_bytes": 28758,
+      "bundle_bytes": 28759,
       "lean_files": 20,
-      "sha256": "faca82b1d13ec1ee94221c91311df38b5a7fa2764552bf179a4e36b76b8a69c1",
+      "sha256": "d51cb38239881e12c84d7738dbbaa2ebaf927ea6b936511889b9d847f4ee4686",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T18:35:29Z"
+      "updated_at_utc": "2026-12-31T00:42:54Z"
     },
     "izulin/rectmatmul": {
       "full_name": "izulin/rectmatmul",
@@ -58711,7 +58711,7 @@
       "lean_files": 21,
       "sha256": "c51e7bfada3f83dcccbb22f86ef8da575573dfdcaa2148bd372205d91e17ac1d",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T18:35:28Z"
+      "updated_at_utc": "2026-12-31T00:42:53Z"
     },
     "NJUWallSpider/RIFT": {
       "full_name": "NJUWallSpider/RIFT",
@@ -58721,7 +58721,7 @@
       "lean_files": 28,
       "sha256": "af7c6a1209396d676d242632eabd25f59f4e735c6d833b384ccadfee2f5f4600",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T18:35:28Z"
+      "updated_at_utc": "2026-12-31T00:42:53Z"
     },
     "debe/recon_conjecture": {
       "full_name": "debe/recon_conjecture",
@@ -61431,17 +61431,17 @@
       "lean_files": 145,
       "sha256": "0305774e362031ddbb4729ce146d108e375e2580ebb5e11ba5d0e56320d7bc7f",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T18:35:27Z"
+      "updated_at_utc": "2026-12-31T00:42:52Z"
     },
     "JamesKane/Vestra": {
       "full_name": "JamesKane/Vestra",
-      "head_sha": "2224998d703a471708140203820eadac0adac17b",
+      "head_sha": "32403fa845d1a4195ba0956f28549fde847e3ec4",
       "bundle": "bundles/JamesKane__Vestra.tar.gz",
-      "bundle_bytes": 158066,
+      "bundle_bytes": 158043,
       "lean_files": 27,
-      "sha256": "cbf39136871f0ebe27bf34772298a464691d96a864b35c7f668ea9d5bca01891",
+      "sha256": "5149c72f256e1c1aa38fa419281737322e0f98065c018aa3735a7c9a2ca936a2",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T18:35:28Z"
+      "updated_at_utc": "2026-12-31T00:42:53Z"
     },
     "feixukeji/crystals-three-dimensions": {
       "full_name": "feixukeji/crystals-three-dimensions",
@@ -61751,7 +61751,7 @@
       "lean_files": 11,
       "sha256": "745f9b0bfffd8ba82ebbc2ef3a0af12b99a95e4c1463464938740d4a92833f20",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T18:35:27Z"
+      "updated_at_utc": "2026-12-31T00:42:53Z"
     },
     "aarontrowbridge/ImpurityComplexity": {
       "full_name": "aarontrowbridge/ImpurityComplexity",
@@ -67245,13 +67245,13 @@
     },
     "ViruSkin/kilang": {
       "full_name": "ViruSkin/kilang",
-      "head_sha": "43271db80ad78ff0421c4aee06f75046be55e7a5",
+      "head_sha": "7bb7ff87e176c852ff0facb4b89f2f10cabfc836",
       "bundle": "bundles/ViruSkin__kilang.tar.gz",
-      "bundle_bytes": 606248,
+      "bundle_bytes": 646437,
       "lean_files": 75,
-      "sha256": "bcf7de905be4ab54ec63b4bf6d1cc5bf178b1566103db1330b91dd6521286455",
+      "sha256": "a0b9e797520887c08d10e1a1f246bd2989b330b5220eab58d625987afb15ff72",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T18:35:27Z"
+      "updated_at_utc": "2026-12-31T00:42:52Z"
     },
     "crabsatellite/gray-code-evolution": {
       "full_name": "crabsatellite/gray-code-evolution",
@@ -67291,7 +67291,7 @@
       "lean_files": 15,
       "sha256": "53e7ebac82d4aace5ac3bf61c045adbf31b27a4690122aa64195ad5c98657f47",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T18:35:28Z"
+      "updated_at_utc": "2026-12-31T00:42:53Z"
     },
     "vjeux/lean-web": {
       "full_name": "vjeux/lean-web",
@@ -73951,7 +73951,7 @@
       "lean_files": 174,
       "sha256": "819b4181aeeac73b7f95885ff34cbcfbb6ce09dab99168586901842f5263f214",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T18:35:27Z"
+      "updated_at_utc": "2026-12-31T00:42:53Z"
     },
     "Isabelle9999/c-to-rust-check": {
       "full_name": "Isabelle9999/c-to-rust-check",
@@ -74041,7 +74041,7 @@
       "lean_files": 31,
       "sha256": "4e00e51154568661432a216679aef5d9a188dbaa63990e220e8949efe1d799c3",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T18:35:29Z"
+      "updated_at_utc": "2026-12-31T00:42:54Z"
     },
     "danielpuri1901/erdos-lean-formalization": {
       "full_name": "danielpuri1901/erdos-lean-formalization",

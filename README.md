@@ -2,10 +2,10 @@
 
 Full Lean 4 source archive (`.lean` files + `lean-toolchain` / `lakefile.*` / `formalization.yaml`) for the repositories indexed by **[MIT CBA GigaLean](https://github.com/ricfulop/mit-cba-gigalean)**.
 
-- **Updated UTC:** `2026-12-31T00:42:55Z`
+- **Updated UTC:** `2026-12-31T00:42:59Z`
 - **Mirrored Lean 4 Archives:** `7430` active bundles across `7438` Lean 4 repositories
 - **Indexed `.lean` Files:** `11,025,823`
-- **Total Compressed LFS Bundle Size:** `45548.50 MiB` (`44.48 GiB`)
+- **Total Compressed LFS Bundle Size:** `45549.33 MiB` (`44.48 GiB`)
 - **CBA Forgejo Pull-Mirror:** `https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus`
 
 ## Quick Usage
@@ -1146,7 +1146,7 @@ git clone https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus.git
 | `ElVec1o/pythagorean-reflection-sequence` | 647 | 1.80 MiB | `437b8e5b` | `bundles/ElVec1o__pythagorean-reflection-sequence.tar.gz` |
 | `graydon/millipede` | 647 | 3.38 MiB | `22957797` | `bundles/graydon__millipede.tar.gz` |
 | `nicholaskouns-create/Identity` | 646 | 1.22 MiB | `e2a4be07` | `bundles/nicholaskouns-create__Identity.tar.gz` |
-| `physlib-community/PhyslibFrontier_mirror` | 646 | 1.28 MiB | `7846188d` | `bundles/physlib-community__PhyslibFrontier_mirror.tar.gz` |
+| `physlib-community/PhyslibFrontier_mirror` | 646 | 1.36 MiB | `d1354678` | `bundles/physlib-community__PhyslibFrontier_mirror.tar.gz` |
 | `pmaronow/ccv-palomar` | 645 | 1.08 MiB | `f3ef2ef3` | `bundles/pmaronow__ccv-palomar.tar.gz` |
 | `anthropics/rattle` | 643 | 1.22 MiB | `3237c149` | `bundles/anthropics__rattle.tar.gz` |
 | `dxogrp/morew` | 642 | 0.87 MiB | `8ab1bfe5` | `bundles/dxogrp__morew.tar.gz` |
@@ -1637,7 +1637,7 @@ git clone https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus.git
 | `roed-math/gq2-lean` | 316 | 1.53 MiB | `3c7b1aba` | `bundles/roed-math__gq2-lean.tar.gz` |
 | `Commutator-IO/EulerArchivesProofs` | 315 | 0.80 MiB | `86565b4e` | `bundles/Commutator-IO__EulerArchivesProofs.tar.gz` |
 | `david44hello/paper_spherical-crystallization` | 315 | 2.65 MiB | `c94436b3` | `bundles/david44hello__paper_spherical-crystallization.tar.gz` |
-| `ishanpakuwal/open-math-proofs` | 315 | 2.60 MiB | `27dc43f2` | `bundles/ishanpakuwal__open-math-proofs.tar.gz` |
+| `ishanpakuwal/open-math-proofs` | 315 | 3.32 MiB | `67e4f2d3` | `bundles/ishanpakuwal__open-math-proofs.tar.gz` |
 | `joangorting/ainders-marton-pfr-18a-palomar` | 315 | 40.02 MiB | `a00dbb02` | `bundles/joangorting__ainders-marton-pfr-18a-palomar.tar.gz` |
 | `pragyaangaur/discrete-geometry` | 315 | 0.67 MiB | `ba472bf6` | `bundles/pragyaangaur__discrete-geometry.tar.gz` |
 | `MultiplicityTheory/multiplicity` | 314 | 0.22 MiB | `1478916f` | `bundles/MultiplicityTheory__multiplicity.tar.gz` |
@@ -2934,7 +2934,7 @@ git clone https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus.git
 | `Aaron1011/gromov` | 75 | 0.20 MiB | `8db79f13` | `bundles/Aaron1011__gromov.tar.gz` |
 | `IgnatiusPang/tao2022-remark116-natural-density` | 75 | 0.46 MiB | `1ed23873` | `bundles/IgnatiusPang__tao2022-remark116-natural-density.tar.gz` |
 | `TanmayPatil-1/math-research-records` | 75 | 1.02 MiB | `5568879c` | `bundles/TanmayPatil-1__math-research-records.tar.gz` |
-| `ViruSkin/kilang` | 75 | 0.58 MiB | `43271db8` | `bundles/ViruSkin__kilang.tar.gz` |
+| `ViruSkin/kilang` | 75 | 0.62 MiB | `7bb7ff87` | `bundles/ViruSkin__kilang.tar.gz` |
 | `abhisaha-git/fourier-jacobi-core-evaluation` | 75 | 0.13 MiB | `fb2b788d` | `bundles/abhisaha-git__fourier-jacobi-core-evaluation.tar.gz` |
 | `auto-mobile-oss/simee` | 75 | 0.28 MiB | `2a63188f` | `bundles/auto-mobile-oss__simee.tar.gz` |
 | `chrisflav/diff-reviewer` | 75 | 0.81 MiB | `f1df2312` | `bundles/chrisflav__diff-reviewer.tar.gz` |
@@ -4214,7 +4214,7 @@ git clone https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus.git
 | `Govindest/gowers-long-fixed-width` | 27 | 0.06 MiB | `94ca0beb` | `bundles/Govindest__gowers-long-fixed-width.tar.gz` |
 | `Human-Oriented-ATP/automatic-proof-generalization` | 27 | 0.03 MiB | `0a900628` | `bundles/Human-Oriented-ATP__automatic-proof-generalization.tar.gz` |
 | `ImperialCollegeLondon/complex-number-game` | 27 | 0.02 MiB | `49d6ca66` | `bundles/ImperialCollegeLondon__complex-number-game.tar.gz` |
-| `JamesKane/Vestra` | 27 | 0.15 MiB | `2224998d` | `bundles/JamesKane__Vestra.tar.gz` |
+| `JamesKane/Vestra` | 27 | 0.15 MiB | `32403fa8` | `bundles/JamesKane__Vestra.tar.gz` |
 | `Kuprel/oqm-e18` | 27 | 0.08 MiB | `5866391b` | `bundles/Kuprel__oqm-e18.tar.gz` |
 | `Paul-Lez/Stacks-project` | 27 | 0.06 MiB | `86c62bf1` | `bundles/Paul-Lez__Stacks-project.tar.gz` |
 | `RoaminS/oqp35-universal-bounds-lean4` | 27 | 0.04 MiB | `04b7261a` | `bundles/RoaminS__oqp35-universal-bounds-lean4.tar.gz` |
@@ -4641,7 +4641,7 @@ git clone https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus.git
 | `CAIMEOX/json-schema-lean` | 20 | 0.02 MiB | `5396be85` | `bundles/CAIMEOX__json-schema-lean.tar.gz` |
 | `Dishah3241/FKSProblem2` | 20 | 0.04 MiB | `119781a5` | `bundles/Dishah3241__FKSProblem2.tar.gz` |
 | `GhoulRabbit/bounded-directed-spheres` | 20 | 0.02 MiB | `e032e00b` | `bundles/GhoulRabbit__bounded-directed-spheres.tar.gz` |
-| `IQuestLab/reap` | 20 | 0.03 MiB | `7655f368` | `bundles/IQuestLab__reap.tar.gz` |
+| `IQuestLab/reap` | 20 | 0.03 MiB | `4105e0bf` | `bundles/IQuestLab__reap.tar.gz` |
 | `JD-Jones-ASES/crystallographic-restriction-lean` | 20 | 0.05 MiB | `fc03fa9a` | `bundles/JD-Jones-ASES__crystallographic-restriction-lean.tar.gz` |
 | `JD-Jones-ASES/hk-heterogeneous-lean` | 20 | 0.05 MiB | `c2d4c0b7` | `bundles/JD-Jones-ASES__hk-heterogeneous-lean.tar.gz` |
 | `JD-Jones-ASES/ob-lean` | 20 | 0.03 MiB | `7826a8c0` | `bundles/JD-Jones-ASES__ob-lean.tar.gz` |
@@ -6314,7 +6314,7 @@ git clone https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus.git
 | `BenFrohman/uniruled-fourfolds` | 6 | 0.02 MiB | `39864cf2` | `bundles/BenFrohman__uniruled-fourfolds.tar.gz` |
 | `Bergschaf/lean-banach-tarski` | 6 | 0.00 MiB | `1c6bf6ed` | `bundles/Bergschaf__lean-banach-tarski.tar.gz` |
 | `BlackHC/lean-codex-formalization` | 6 | 0.02 MiB | `1fcb15cb` | `bundles/BlackHC__lean-codex-formalization.tar.gz` |
-| `ChristianFranchi/Brahman` | 6 | 0.01 MiB | `936bdb7c` | `bundles/ChristianFranchi__Brahman.tar.gz` |
+| `ChristianFranchi/Brahman` | 6 | 0.01 MiB | `de7034be` | `bundles/ChristianFranchi__Brahman.tar.gz` |
 | `FrontierCS/FrontierSmith` | 6 | 0.01 MiB | `881d6691` | `bundles/FrontierCS__FrontierSmith.tar.gz` |
 | `Govindest/erdos-340-cubic-bound` | 6 | 0.02 MiB | `d90a27f1` | `bundles/Govindest__erdos-340-cubic-bound.tar.gz` |
 | `Guilhermefds/gieseking-transcendence` | 6 | 0.01 MiB | `4993e4ce` | `bundles/Guilhermefds__gieseking-transcendence.tar.gz` |
