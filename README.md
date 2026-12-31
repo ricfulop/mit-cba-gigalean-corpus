@@ -2,10 +2,10 @@
 
 Full Lean 4 source archive (`.lean` files + `lean-toolchain` / `lakefile.*` / `formalization.yaml`) for the repositories indexed by **[MIT CBA GigaLean](https://github.com/ricfulop/mit-cba-gigalean)**.
 
-- **Updated UTC:** `2026-12-31T06:58:59Z`
+- **Updated UTC:** `2026-12-31T12:36:44Z`
 - **Mirrored Lean 4 Archives:** `7430` active bundles across `7438` Lean 4 repositories
 - **Indexed `.lean` Files:** `11,025,823`
-- **Total Compressed LFS Bundle Size:** `46026.16 MiB` (`44.95 GiB`)
+- **Total Compressed LFS Bundle Size:** `46026.17 MiB` (`44.95 GiB`)
 - **CBA Forgejo Pull-Mirror:** `https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus`
 
 ## Quick Usage
@@ -2702,7 +2702,7 @@ git clone https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus.git
 | `haoruilee/jsp-000568-lean` | 94 | 0.45 MiB | `dfd44ff0` | `bundles/haoruilee__jsp-000568-lean.tar.gz` |
 | `opencompl/EffectSSA` | 94 | 0.10 MiB | `f052cd99` | `bundles/opencompl__EffectSSA.tar.gz` |
 | `scottnarmstrong/DeGiorgi` | 94 | 0.45 MiB | `4c1b3077` | `bundles/scottnarmstrong__DeGiorgi.tar.gz` |
-| `shivam88-lean/MPCClean` | 94 | 0.52 MiB | `4485711c` | `bundles/shivam88-lean__MPCClean.tar.gz` |
+| `shivam88-lean/MPCClean` | 94 | 0.53 MiB | `a3b14e2a` | `bundles/shivam88-lean__MPCClean.tar.gz` |
 | `stalex444/pdt-hodge-lie-generation` | 94 | 0.17 MiB | `e2d8dde6` | `bundles/stalex444__pdt-hodge-lie-generation.tar.gz` |
 | `PUITAR/ulam-lsh-distortion` | 93 | 0.10 MiB | `374d2064` | `bundles/PUITAR__ulam-lsh-distortion.tar.gz` |
 | `ProtocolConvergence/periodic-domino-lean` | 93 | 0.13 MiB | `af6699cb` | `bundles/ProtocolConvergence__periodic-domino-lean.tar.gz` |
@@ -3265,7 +3265,7 @@ git clone https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus.git
 | `ecowan/erdos-700-lean` | 56 | 0.06 MiB | `877fc7ab` | `bundles/ecowan__erdos-700-lean.tar.gz` |
 | `itpplasma/global-stafford-formal` | 56 | 0.11 MiB | `71fc7dc7` | `bundles/itpplasma__global-stafford-formal.tar.gz` |
 | `jgeneson/erdos-490-limit` | 56 | 0.10 MiB | `767b27ec` | `bundles/jgeneson__erdos-490-limit.tar.gz` |
-| `kortana78/axiom` | 56 | 0.05 MiB | `d212ef41` | `bundles/kortana78__axiom.tar.gz` |
+| `kortana78/axiom` | 56 | 0.05 MiB | `2373b6f9` | `bundles/kortana78__axiom.tar.gz` |
 | `lean-forward/logical_verification_2026` | 56 | 0.09 MiB | `460f6be0` | `bundles/lean-forward__logical_verification_2026.tar.gz` |
 | `mischa-thisness/physproof-forge` | 56 | 0.06 MiB | `01a1eaa3` | `bundles/mischa-thisness__physproof-forge.tar.gz` |
 | `mtoohey31/tabular-types` | 56 | 0.18 MiB | `9e69b2ec` | `bundles/mtoohey31__tabular-types.tar.gz` |
@@ -3848,7 +3848,7 @@ git clone https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus.git
 | `optsuite/lean-tools-mcp` | 36 | 0.18 MiB | `f18fc1b1` | `bundles/optsuite__lean-tools-mcp.tar.gz` |
 | `rmorleysmith/palomar-ingham` | 36 | 0.16 MiB | `3c9f5b40` | `bundles/rmorleysmith__palomar-ingham.tar.gz` |
 | `rolottr/erdos-719` | 36 | 0.44 MiB | `643ae84e` | `bundles/rolottr__erdos-719.tar.gz` |
-| `structural-explainability/se-theory-common-ground` | 36 | 0.02 MiB | `85109169` | `bundles/structural-explainability__se-theory-common-ground.tar.gz` |
+| `structural-explainability/se-theory-common-ground` | 36 | 0.02 MiB | `930b70aa` | `bundles/structural-explainability__se-theory-common-ground.tar.gz` |
 | `truth-mines/abc-spectrum-lower-bounds` | 36 | 0.06 MiB | `6f5c2422` | `bundles/truth-mines__abc-spectrum-lower-bounds.tar.gz` |
 | `truth-mines/nearly-trivial-group-actions` | 36 | 0.10 MiB | `0466b577` | `bundles/truth-mines__nearly-trivial-group-actions.tar.gz` |
 | `tsnl/glean` | 36 | 0.09 MiB | `f31e9f5b` | `bundles/tsnl__glean.tar.gz` |
@@ -4625,7 +4625,7 @@ git clone https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus.git
 | `smithian/atg` | 21 | 0.25 MiB | `d3627dc4` | `bundles/smithian__atg.tar.gz` |
 | `stalex444/pdt-metric-pfaffian-hodge-stabilizers` | 21 | 0.06 MiB | `0e436b9e` | `bundles/stalex444__pdt-metric-pfaffian-hodge-stabilizers.tar.gz` |
 | `stevenammer/routing-model-surgery` | 21 | 0.07 MiB | `52e35b2c` | `bundles/stevenammer__routing-model-surgery.tar.gz` |
-| `structural-explainability/se-theory-operational-identity` | 21 | 0.03 MiB | `ba19e283` | `bundles/structural-explainability__se-theory-operational-identity.tar.gz` |
+| `structural-explainability/se-theory-operational-identity` | 21 | 0.03 MiB | `5f4302e9` | `bundles/structural-explainability__se-theory-operational-identity.tar.gz` |
 | `theoriclabs/leanhttp` | 21 | 0.04 MiB | `0adc6e29` | `bundles/theoriclabs__leanhttp.tar.gz` |
 | `truth-mines/rado-unit-ball-covering` | 21 | 0.11 MiB | `ea28bfdc` | `bundles/truth-mines__rado-unit-ball-covering.tar.gz` |
 | `utopia-group/VeriSoftBench` | 21 | 0.05 MiB | `8f5e8b36` | `bundles/utopia-group__VeriSoftBench.tar.gz` |
@@ -5960,7 +5960,7 @@ git clone https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus.git
 | `stalex444/pdt-quartic-gate-hardy-optimum` | 9 | 0.01 MiB | `f429c1ae` | `bundles/stalex444__pdt-quartic-gate-hardy-optimum.tar.gz` |
 | `stalex444/stalex444-star-tree-coxeter-ladders` | 9 | 0.04 MiB | `2c5c42fc` | `bundles/stalex444__stalex444-star-tree-coxeter-ladders.tar.gz` |
 | `structural-explainability/se-theory-coreference` | 9 | 0.01 MiB | `f547eb2a` | `bundles/structural-explainability__se-theory-coreference.tar.gz` |
-| `structural-explainability/se-theory-structural-explainability` | 9 | 0.02 MiB | `fdad46a8` | `bundles/structural-explainability__se-theory-structural-explainability.tar.gz` |
+| `structural-explainability/se-theory-structural-explainability` | 9 | 0.02 MiB | `53bb2e5c` | `bundles/structural-explainability__se-theory-structural-explainability.tar.gz` |
 | `syz51/hardy-h6-backward-shift-norm-palomar` | 9 | 0.05 MiB | `dc75552f` | `bundles/syz51__hardy-h6-backward-shift-norm-palomar.tar.gz` |
 | `taut-lang/kova` | 9 | 0.35 MiB | `e1105929` | `bundles/taut-lang__kova.tar.gz` |
 | `tim-br/LeanTest` | 9 | 0.01 MiB | `33873b9d` | `bundles/tim-br__LeanTest.tar.gz` |

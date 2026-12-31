@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-31T06:58:59Z",
+  "updated_at_utc": "2026-12-31T12:36:44Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -54415,13 +54415,13 @@
     },
     "shivam88-lean/MPCClean": {
       "full_name": "shivam88-lean/MPCClean",
-      "head_sha": "4485711c2fec7ef9a791b5f66ab2129cf94766a3",
+      "head_sha": "a3b14e2a256a0add6628db2ec4dfe1fa8671d754",
       "bundle": "bundles/shivam88-lean__MPCClean.tar.gz",
-      "bundle_bytes": 548241,
+      "bundle_bytes": 555722,
       "lean_files": 94,
-      "sha256": "4dcf4dc77f7ba7dfc5f6955d5d3d5199d4fce6ac1da3b94b0a44a681b0c75663",
+      "sha256": "dde9e638fd05bfa4a22f4260367a4c9416238f6027a85e6394151f3f1c9ca5d4",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T06:42:40Z"
+      "updated_at_utc": "2026-12-31T12:36:44Z"
     },
     "yuaolie-ai/local-complementation-reconstruction": {
       "full_name": "yuaolie-ai/local-complementation-reconstruction",
@@ -57681,7 +57681,7 @@
       "lean_files": 1,
       "sha256": "d06a920a85906040cbca330a359cca22ba0f70f197e2a322e15cf4222c88324d",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T06:42:39Z"
+      "updated_at_utc": "2026-12-31T12:36:43Z"
     },
     "Drodt/Rust-LAGC": {
       "full_name": "Drodt/Rust-LAGC",
@@ -57735,13 +57735,13 @@
     },
     "structural-explainability/se-theory-structural-explainability": {
       "full_name": "structural-explainability/se-theory-structural-explainability",
-      "head_sha": "fdad46a8b2e408690e73701a2c650e79f39aaf4e",
+      "head_sha": "53bb2e5c332eb2bd72d897bd4f41486b2fad74a0",
       "bundle": "bundles/structural-explainability__se-theory-structural-explainability.tar.gz",
-      "bundle_bytes": 18002,
+      "bundle_bytes": 17996,
       "lean_files": 9,
-      "sha256": "24d02470cfdef08bacde416ecf17f6442e4e35be9aaf20dd94039b70d6391826",
+      "sha256": "5e77e5ba13f516dc3aa88fcc9591303bb812bed3130379ea4b9abfde4eae5600",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T06:42:39Z"
+      "updated_at_utc": "2026-12-31T12:36:43Z"
     },
     "Souldssr/synthetic-riemann-roch-triangle": {
       "full_name": "Souldssr/synthetic-riemann-roch-triangle",
@@ -57785,23 +57785,23 @@
     },
     "structural-explainability/se-theory-operational-identity": {
       "full_name": "structural-explainability/se-theory-operational-identity",
-      "head_sha": "ba19e283573557811746d201b3fec7bc1155b0af",
+      "head_sha": "5f4302e9e96169faeab0cffca401375fe604473f",
       "bundle": "bundles/structural-explainability__se-theory-operational-identity.tar.gz",
-      "bundle_bytes": 31993,
+      "bundle_bytes": 31987,
       "lean_files": 21,
-      "sha256": "db370f4a5ad5cd1f9a40153d836ab3b7facc617a92638a578ef38cf263897010",
+      "sha256": "0fa85d32a3e0e4bbe91090ad3734106428145e50931194aa1f1a365cd73e29a6",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T06:42:39Z"
+      "updated_at_utc": "2026-12-31T12:36:43Z"
     },
     "structural-explainability/se-theory-common-ground": {
       "full_name": "structural-explainability/se-theory-common-ground",
-      "head_sha": "851091692fc78bca801644599a463e368a91a378",
+      "head_sha": "930b70aa90df297631d77b25267a439103631d63",
       "bundle": "bundles/structural-explainability__se-theory-common-ground.tar.gz",
-      "bundle_bytes": 18651,
+      "bundle_bytes": 18647,
       "lean_files": 36,
-      "sha256": "8b48a171aa251a4eba04bb2f8e9d140c0793df0ecce492d35e240ed8e0191d8d",
+      "sha256": "192033d5a66ee1c4a9a117711dcf3b1e9c2537c5dd2debe7fd96ee3f335191f3",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T06:42:39Z"
+      "updated_at_utc": "2026-12-31T12:36:43Z"
     },
     "structural-explainability/se-theory-transformation-persistence": {
       "full_name": "structural-explainability/se-theory-transformation-persistence",
@@ -57861,7 +57861,7 @@
       "lean_files": 71,
       "sha256": "050463a90971d3d6fc44f0fbe32ee646b1852c746a976b0e38d773253744a0bb",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T06:42:39Z"
+      "updated_at_utc": "2026-12-31T12:36:44Z"
     },
     "sgraf812/mpl": {
       "full_name": "sgraf812/mpl",
@@ -58011,7 +58011,7 @@
       "lean_files": 47,
       "sha256": "02156e6f1c0c99e7202f65aad9b72161fd06ced0bf22a5570d54cc496a8176c0",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T06:42:39Z"
+      "updated_at_utc": "2026-12-31T12:36:44Z"
     },
     "MarkClaf/wowii-results": {
       "full_name": "MarkClaf/wowii-results",
@@ -60491,7 +60491,7 @@
       "lean_files": 5,
       "sha256": "6257d8b10babe772bb427033fdb4bdbc04556190f30d683f7c29257870bdeb66",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T06:42:39Z"
+      "updated_at_utc": "2026-12-31T12:36:43Z"
     },
     "artdol/FormalEthicsGame": {
       "full_name": "artdol/FormalEthicsGame",
@@ -64701,7 +64701,7 @@
       "lean_files": 49,
       "sha256": "708b623a72bb52679824899deccc3aee11a2892749eba6fc4060729fb4e96843",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T06:42:40Z"
+      "updated_at_utc": "2026-12-31T12:36:44Z"
     },
     "ravst/Hopscotch": {
       "full_name": "ravst/Hopscotch",
@@ -69201,7 +69201,7 @@
       "lean_files": 25,
       "sha256": "41fc28c44e6d774eb1d4836f4645c310258e0e37d37b5a56d02b0592a529b388",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T06:42:39Z"
+      "updated_at_utc": "2026-12-31T12:36:43Z"
     },
     "LeastAuthority/WHIR": {
       "full_name": "LeastAuthority/WHIR",
@@ -69541,7 +69541,7 @@
       "lean_files": 433,
       "sha256": "32e7bc9f4b49a7ca17740214d3e208836e616c5e3c1b588afc06ec1ca84801bc",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T06:42:40Z"
+      "updated_at_utc": "2026-12-31T12:36:44Z"
     },
     "long-mathematics/zeta5-irrationality": {
       "full_name": "long-mathematics/zeta5-irrationality",
@@ -69651,7 +69651,7 @@
       "lean_files": 33,
       "sha256": "98491e7574cc99a2ba900fc9a96aaf6e7ed9b8e471b891bba15c18bad1a339da",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T06:42:39Z"
+      "updated_at_utc": "2026-12-31T12:36:44Z"
     },
     "bwangpj/Moduli": {
       "full_name": "bwangpj/Moduli",
@@ -72355,13 +72355,13 @@
     },
     "kortana78/axiom": {
       "full_name": "kortana78/axiom",
-      "head_sha": "d212ef418bbf2d9da7b29dd5da447350a5d33302",
+      "head_sha": "2373b6f9e2b875a90b9a42584fcab23582af0aa7",
       "bundle": "bundles/kortana78__axiom.tar.gz",
-      "bundle_bytes": 55808,
+      "bundle_bytes": 56325,
       "lean_files": 56,
-      "sha256": "080f95960bc48d34a893d83c657ddbfe555c13ca8ea89fd94f15ccb40384fd07",
+      "sha256": "11da1730951263fd9b22ac52f6118f976bebc79e6886fd2b598123f4f05a4f51",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T06:42:40Z"
+      "updated_at_utc": "2026-12-31T12:36:44Z"
     },
     "BenFrohman/Clay-": {
       "full_name": "BenFrohman/Clay-",
@@ -73281,7 +73281,7 @@
       "lean_files": 2,
       "sha256": "51922c490bec744305fcdcbae9898d836260ec23114c262e9b4cabb001992943",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T06:42:39Z"
+      "updated_at_utc": "2026-12-31T12:36:43Z"
     },
     "dradarshvp16-max/Sum-Free-3-GP-Free-Density-Conjecture-yta0005-": {
       "full_name": "dradarshvp16-max/Sum-Free-3-GP-Free-Density-Conjecture-yta0005-",
@@ -73631,7 +73631,7 @@
       "lean_files": 48,
       "sha256": "eac89bb545234c2efd8d4828db2244d521f58d4ff3a925e2999440c2600cba8f",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T06:42:39Z"
+      "updated_at_utc": "2026-12-31T12:36:43Z"
     },
     "structural-explainability/se-theory-structural-assurability": {
       "full_name": "structural-explainability/se-theory-structural-assurability",
