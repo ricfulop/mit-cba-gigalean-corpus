@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-31T12:37:05Z",
+  "updated_at_utc": "2026-12-31T12:37:10Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -525,7 +525,7 @@
       "lean_files": 3037,
       "sha256": "854acfea298c23a41d23df3a6946953bed65437e138dcde9a78695989f1f0042",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T06:42:59Z"
+      "updated_at_utc": "2026-12-31T12:37:06Z"
     },
     "teorth/erdosproblems": {
       "full_name": "teorth/erdosproblems",
@@ -3257,13 +3257,13 @@
     },
     "aeyakovenko/lean-svm": {
       "full_name": "aeyakovenko/lean-svm",
-      "head_sha": "0b32dc0c09d5f5ec51a697dd24cb2e4e4bb0a116",
+      "head_sha": "39bf361a3a6c39699d25656029aae15d30f15fa4",
       "bundle": "bundles/aeyakovenko__lean-svm.tar.gz",
-      "bundle_bytes": 4860677,
+      "bundle_bytes": 4861704,
       "lean_files": 864,
-      "sha256": "3e14180c999697017b5ce90373e2aabec3af20a4efd4ae4393c238266bae702b",
+      "sha256": "6181f95848add54d109e352cef4a98297a4e5a3ce04660ba1d83b61d9cd5fe7d",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T06:42:56Z"
+      "updated_at_utc": "2026-12-31T12:37:03Z"
     },
     "mo271/FormalBook": {
       "full_name": "mo271/FormalBook",
@@ -55395,13 +55395,13 @@
     },
     "prevostad/Incognita": {
       "full_name": "prevostad/Incognita",
-      "head_sha": "6d8b50576df1b2942cb14dc203c449fb0718ba49",
+      "head_sha": "7fc4e4fc2a88bc733d739b59287d743e3b88ac71",
       "bundle": "bundles/prevostad__Incognita.tar.gz",
-      "bundle_bytes": 4334411,
+      "bundle_bytes": 4410247,
       "lean_files": 1831,
-      "sha256": "ba57edaac3c611cfac6b865a252a8e8d888fc158a4f085dde4b1248b1a9c36e5",
+      "sha256": "b53f66de0fb1f33efc009bb972c3599cffe9d2bb81c88017c87415ba5b4d7359",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T06:42:55Z"
+      "updated_at_utc": "2026-12-31T12:37:02Z"
     },
     "rajveersinh-is-dev/ProofGen": {
       "full_name": "rajveersinh-is-dev/ProofGen",
@@ -55555,13 +55555,13 @@
     },
     "BasisResearch/mochi": {
       "full_name": "BasisResearch/mochi",
-      "head_sha": "d41d63b9ef727f3d6e3e0fec9c7ca99e888020cf",
+      "head_sha": "3d560326f2353859318337c0b6b82e3aafac426b",
       "bundle": "bundles/BasisResearch__mochi.tar.gz",
-      "bundle_bytes": 5046903,
+      "bundle_bytes": 4944502,
       "lean_files": 2709,
-      "sha256": "29b3e68fe7133ecb9d6dd9ba1c8cdeea7d42720bdaf6f727f322311af64f2ca0",
+      "sha256": "a0c11bf291102ecc830050e1156b951e08d1057eb0a65dc9e215b2eb451f61aa",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T06:42:57Z"
+      "updated_at_utc": "2026-12-31T12:37:04Z"
     },
     "emad-ii/chirality-standard-model": {
       "full_name": "emad-ii/chirality-standard-model",
@@ -55611,7 +55611,7 @@
       "lean_files": 1134,
       "sha256": "2d6f297a2ee0cc852487e7cd42eb5c1b4a0eef462142450c86c27f3a9bafb066",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T06:43:00Z"
+      "updated_at_utc": "2026-12-31T12:37:08Z"
     },
     "fgdorais/batteries-blas": {
       "full_name": "fgdorais/batteries-blas",
@@ -59025,13 +59025,13 @@
     },
     "bwesterb/ks": {
       "full_name": "bwesterb/ks",
-      "head_sha": "fc643c9bff2ede85dbea3c751d5b6224357bb236",
+      "head_sha": "5bce2ef46b90c3f070ea9432872775b1942cc033",
       "bundle": "bundles/bwesterb__ks.tar.gz",
-      "bundle_bytes": 12264602,
+      "bundle_bytes": 18441785,
       "lean_files": 239,
-      "sha256": "c9e975a5d14022c28213442188c8871f588b2597a732df8e6e18637e917f0635",
+      "sha256": "92c7eb2aba55cda24bf88f20e9ddbdb886fa29fcd21b31d5914cfa1fe659d208",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T06:42:56Z"
+      "updated_at_utc": "2026-12-31T12:37:03Z"
     },
     "Mega-Therion/RYTT-Sovereign-Semiotics": {
       "full_name": "Mega-Therion/RYTT-Sovereign-Semiotics",
@@ -59045,13 +59045,13 @@
     },
     "nagisanzenin/nagi-quant": {
       "full_name": "nagisanzenin/nagi-quant",
-      "head_sha": "3b0e84f85fedb1b7d25e1e117c6b61027997f969",
+      "head_sha": "27d58face1e75f5b13055891990790fcae86bc74",
       "bundle": "bundles/nagisanzenin__nagi-quant.tar.gz",
-      "bundle_bytes": 528423,
+      "bundle_bytes": 528434,
       "lean_files": 23,
-      "sha256": "a5c3a230b7f8c87712947a3d523c89e744424c345e8e57fb143631dff2bdfb9d",
+      "sha256": "93cee3e524ee06e02caed8b99de81c24f56d3334af26f000b2ffb0381aacf7f2",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T06:42:59Z"
+      "updated_at_utc": "2026-12-31T12:37:06Z"
     },
     "aripiprazole/rinha": {
       "full_name": "aripiprazole/rinha",
@@ -59081,7 +59081,7 @@
       "lean_files": 821,
       "sha256": "c1a7fd9f049f7e7bdaa4625f9c2eb2f2bafcb707a8c0d4161182467233493cd8",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T06:42:59Z"
+      "updated_at_utc": "2026-12-31T12:37:06Z"
     },
     "xiaowang52421/block-sieve": {
       "full_name": "xiaowang52421/block-sieve",
@@ -59241,7 +59241,7 @@
       "lean_files": 25,
       "sha256": "3e35d74b25d65dc9bc52803589cf45bcb82ac9125ac54bc466e69f304f433cd4",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T06:42:56Z"
+      "updated_at_utc": "2026-12-31T12:37:04Z"
     },
     "leanEthereum/leanVM-b": {
       "full_name": "leanEthereum/leanVM-b",
@@ -59261,7 +59261,7 @@
       "lean_files": 116,
       "sha256": "149d2f99302a5ba6173796366fdf05c95c19c8e26d579e378fd144c67034f7c6",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T06:42:57Z"
+      "updated_at_utc": "2026-12-31T12:37:04Z"
     },
     "Toolbloxindex/OpenStriker": {
       "full_name": "Toolbloxindex/OpenStriker",
@@ -62051,7 +62051,7 @@
       "lean_files": 116,
       "sha256": "e7d0999af128678577e711631f6a411cf42ff249cec73b14c24350c7fd535dc0",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T06:42:59Z"
+      "updated_at_utc": "2026-12-31T12:37:07Z"
     },
     "Cyphrme/factoring-trust": {
       "full_name": "Cyphrme/factoring-trust",
@@ -62265,13 +62265,13 @@
     },
     "TankTechnology/CLRS-Lean": {
       "full_name": "TankTechnology/CLRS-Lean",
-      "head_sha": "445584c67da4e644ac33e802186b103b910d2e3a",
+      "head_sha": "ee132af25445d4abc24043892f539253b9f5dc21",
       "bundle": "bundles/TankTechnology__CLRS-Lean.tar.gz",
-      "bundle_bytes": 4221316,
+      "bundle_bytes": 4255654,
       "lean_files": 3194,
-      "sha256": "dca455a64db1d389a0298357334a89be8be607e75ebc4b3f56c3c7a1c415564e",
+      "sha256": "c2159d47c6db5204100c229c004a5d1035fab8b22edd20f17f72ed5b2fa470b2",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T06:42:57Z"
+      "updated_at_utc": "2026-12-31T12:37:03Z"
     },
     "kitimark/mitos": {
       "full_name": "kitimark/mitos",
@@ -65365,13 +65365,13 @@
     },
     "meta-r0ze/physicslib": {
       "full_name": "meta-r0ze/physicslib",
-      "head_sha": "703e5a8c13ef87d159ce0dacb5cb1910cc2e0d9b",
+      "head_sha": "4677c8f137ed4f89cf46d83c29567bd9f734ca56",
       "bundle": "bundles/meta-r0ze__physicslib.tar.gz",
-      "bundle_bytes": 3373703,
+      "bundle_bytes": 3394009,
       "lean_files": 1552,
-      "sha256": "445f7d747d59178d352c7bf7c8d4b663e86e5e6646c2238c93e3da53d02bc324",
+      "sha256": "fc14136f9bb63bc9885bbf6f765e13cb3d339e91533bf0ff673cac565d3069eb",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T06:42:59Z"
+      "updated_at_utc": "2026-12-31T12:37:06Z"
     },
     "xiyin137/OSreconstruction": {
       "full_name": "xiyin137/OSreconstruction",
@@ -67501,7 +67501,7 @@
       "lean_files": 14,
       "sha256": "3e598a6dc6d6bbbb201c7f2d11940007bae148fb992f86f3a8bafd52e324c3e7",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T06:42:58Z"
+      "updated_at_utc": "2026-12-31T12:37:05Z"
     },
     "rasmushjulskov/erdos-matching-conjecture": {
       "full_name": "rasmushjulskov/erdos-matching-conjecture",
@@ -70415,13 +70415,13 @@
     },
     "veriformatics/fvdep": {
       "full_name": "veriformatics/fvdep",
-      "head_sha": "9f15ad37c82b9b753edd5063f292efbb7a675574",
+      "head_sha": "8483923fa84c8a4091b483fa8a6f7557493c5085",
       "bundle": "bundles/veriformatics__fvdep.tar.gz",
-      "bundle_bytes": 2662316,
+      "bundle_bytes": 2662305,
       "lean_files": 968,
-      "sha256": "f7c8d3797ef251526a26998332d2b26b4a454902787c76fcd82c9964ff1c1b9f",
+      "sha256": "c516850d8c054feba53a2860fa9f10637b1b07f30d07ffe0b42f2adef3277ec3",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T06:42:58Z"
+      "updated_at_utc": "2026-12-31T12:37:05Z"
     },
     "gpt-cmdr/floodproofs": {
       "full_name": "gpt-cmdr/floodproofs",
