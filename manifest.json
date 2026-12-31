@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-31T18:34:21Z",
+  "updated_at_utc": "2026-12-31T18:34:25Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -3487,13 +3487,13 @@
     },
     "Qedium/lean-init-ide": {
       "full_name": "Qedium/lean-init-ide",
-      "head_sha": "13574dc798a366ce8b9b1f34829115a66c4862fc",
+      "head_sha": "46e8208d02d3c52c0fa4cd5359878c769f648336",
       "bundle": "bundles/Qedium__lean-init-ide.tar.gz",
       "bundle_bytes": 35382,
       "lean_files": 7,
-      "sha256": "dc6e0f0e065b5e39b9995269771ac3938a1f7062a68c9ddcf072b849fe257873",
+      "sha256": "2e9024005a4de727b6fbb66dd072af82d22a6dd450c04a55a69602119a6e197c",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T12:36:49Z"
+      "updated_at_utc": "2026-12-31T18:34:21Z"
     },
     "rzrn/ground_zero": {
       "full_name": "rzrn/ground_zero",
@@ -9036,13 +9036,13 @@
     },
     "kitproj/go2lean": {
       "full_name": "kitproj/go2lean",
-      "head_sha": "2906200f00d3d9863db5dd72e1cf8d175e418b28",
+      "head_sha": "11ac4f8c315ff7790054a97bd844bbbd2a3a64a9",
       "bundle": "bundles/kitproj__go2lean.tar.gz",
-      "bundle_bytes": 1145359,
+      "bundle_bytes": 1160227,
       "lean_files": 600,
-      "sha256": "34563358d519220b4f521ac12aca9006860a905bfe3b1c5a4bded4b3271ce2ed",
+      "sha256": "6809901798fc015002c42e9966cd5073fab7cfe7c13efa9eb123862aac53b314",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T12:36:50Z"
+      "updated_at_utc": "2026-12-31T18:34:22Z"
     },
     "z-tech/z-lean": {
       "full_name": "z-tech/z-lean",
@@ -16445,13 +16445,13 @@
     },
     "physlib-community/PhyslibFrontier_mirror": {
       "full_name": "physlib-community/PhyslibFrontier_mirror",
-      "head_sha": "ed834e1297f11b7655c95013c80cd7e56cbaaddb",
+      "head_sha": "06aaaf96ec9ff01a7c5fa04fa066d4f15ced6db4",
       "bundle": "bundles/physlib-community__PhyslibFrontier_mirror.tar.gz",
-      "bundle_bytes": 1596607,
+      "bundle_bytes": 1599504,
       "lean_files": 646,
-      "sha256": "02ea2b5cdc27535b36dff41c95367cc4bf0358daea1692b8cc0139e5cdba2f58",
+      "sha256": "22bd97644f3d8425001f8c0111a3d75005fbc4527ed2d2990662eb119fc0c2f8",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T12:36:48Z"
+      "updated_at_utc": "2026-12-31T18:34:21Z"
     },
     "8xp4jtb47i5h/cube-dismantling-lean": {
       "full_name": "8xp4jtb47i5h/cube-dismantling-lean",
@@ -54191,7 +54191,7 @@
       "lean_files": 348,
       "sha256": "5716f16e5c6cb3b63299352ad432133a505dd7670832807f7247e5d58450899b",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T12:36:47Z"
+      "updated_at_utc": "2026-12-31T18:34:20Z"
     },
     "lacker/kata": {
       "full_name": "lacker/kata",
@@ -54901,7 +54901,7 @@
       "lean_files": 6,
       "sha256": "f4b1fdf5b26714c9a85291e4a53d6abfa3f6f1ad0a96e479804b5ae170927b97",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T12:36:47Z"
+      "updated_at_utc": "2026-12-31T18:34:20Z"
     },
     "HanielUlises/Possible-World-Semantics": {
       "full_name": "HanielUlises/Possible-World-Semantics",
@@ -55045,13 +55045,13 @@
     },
     "IQuestLab/reap": {
       "full_name": "IQuestLab/reap",
-      "head_sha": "75f029ec7fc381e047333acae6ac58c15af2d1b9",
+      "head_sha": "8458cfa3ce1cd63a7f3f0921c11a231a6c6c9b0c",
       "bundle": "bundles/IQuestLab__reap.tar.gz",
-      "bundle_bytes": 28759,
+      "bundle_bytes": 28758,
       "lean_files": 20,
-      "sha256": "67c3419a600edd6e9a0edd19210f26662ab962ca3662e0a9a06cbe4c76152df9",
+      "sha256": "62f94a483cf10feaaa742932e71ec421efe7fa2bcf9958cde9060374a3873015",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T12:36:49Z"
+      "updated_at_utc": "2026-12-31T18:34:21Z"
     },
     "izulin/rectmatmul": {
       "full_name": "izulin/rectmatmul",
@@ -58711,7 +58711,7 @@
       "lean_files": 21,
       "sha256": "c51e7bfada3f83dcccbb22f86ef8da575573dfdcaa2148bd372205d91e17ac1d",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T12:36:48Z"
+      "updated_at_utc": "2026-12-31T18:34:21Z"
     },
     "NJUWallSpider/RIFT": {
       "full_name": "NJUWallSpider/RIFT",
@@ -58721,7 +58721,7 @@
       "lean_files": 28,
       "sha256": "af7c6a1209396d676d242632eabd25f59f4e735c6d833b384ccadfee2f5f4600",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T12:36:48Z"
+      "updated_at_utc": "2026-12-31T18:34:20Z"
     },
     "debe/recon_conjecture": {
       "full_name": "debe/recon_conjecture",
@@ -61431,17 +61431,17 @@
       "lean_files": 145,
       "sha256": "0305774e362031ddbb4729ce146d108e375e2580ebb5e11ba5d0e56320d7bc7f",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T12:36:47Z"
+      "updated_at_utc": "2026-12-31T18:34:20Z"
     },
     "JamesKane/Vestra": {
       "full_name": "JamesKane/Vestra",
-      "head_sha": "25757e857598c722093ff68dc07f7e347a1be754",
+      "head_sha": "b0072c67c27420ae5cc284de80199cc2c28cc670",
       "bundle": "bundles/JamesKane__Vestra.tar.gz",
-      "bundle_bytes": 158062,
+      "bundle_bytes": 158056,
       "lean_files": 27,
-      "sha256": "6587c336906bdbbd28ff125de81a9eaa113d8d6c75c4241f1c003272a8d3ab8b",
+      "sha256": "b1b5d3fba3697cde98b9cd388a9f9f8877dbd98b9bd64ecf7c5658c7dc10b5ea",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T12:36:48Z"
+      "updated_at_utc": "2026-12-31T18:34:21Z"
     },
     "feixukeji/crystals-three-dimensions": {
       "full_name": "feixukeji/crystals-three-dimensions",
@@ -61745,13 +61745,13 @@
     },
     "sw1sh/vibe-proof": {
       "full_name": "sw1sh/vibe-proof",
-      "head_sha": "a5bca6977c1d81b47e4999f174872d256ab3b87f",
+      "head_sha": "b88977b68f25c4e0fc9bfe02e97150ec1971c702",
       "bundle": "bundles/sw1sh__vibe-proof.tar.gz",
-      "bundle_bytes": 20401,
+      "bundle_bytes": 20394,
       "lean_files": 11,
-      "sha256": "7b825b29dea6a8fc831cc7410c1d96c78d443a6be68cd66486784ca87cf79d8c",
+      "sha256": "397cc05167b771a4e94370395c07233f6be9652f40cf3505e722bea1d0e81eea",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T12:36:47Z"
+      "updated_at_utc": "2026-12-31T18:34:20Z"
     },
     "aarontrowbridge/ImpurityComplexity": {
       "full_name": "aarontrowbridge/ImpurityComplexity",
@@ -67285,13 +67285,13 @@
     },
     "Liangebra/leanduet": {
       "full_name": "Liangebra/leanduet",
-      "head_sha": "0693b632618cc833178226d17d2f4979e3a323b9",
+      "head_sha": "415104e2c1d86f65c5add98809825487d58b4013",
       "bundle": "bundles/Liangebra__leanduet.tar.gz",
-      "bundle_bytes": 49329,
+      "bundle_bytes": 49487,
       "lean_files": 15,
-      "sha256": "a698367dd91688f71db5ce1547f3ff5837f8a241b0d61e8a4a25e41a2e2c4ad9",
+      "sha256": "2882dcca2e456058d503bb4529b969b4b2d56c01638f78a2c4bd9e5d861eeba1",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T12:36:48Z"
+      "updated_at_utc": "2026-12-31T18:34:20Z"
     },
     "vjeux/lean-web": {
       "full_name": "vjeux/lean-web",
@@ -73895,13 +73895,13 @@
     },
     "emberian/sinter": {
       "full_name": "emberian/sinter",
-      "head_sha": "e66b3fd85d0a8f5e18b9f4ee125a9e72f15e278d",
+      "head_sha": "899e0644d3cb1f06288dc3ec3244b30aab17c05d",
       "bundle": "bundles/emberian__sinter.tar.gz",
-      "bundle_bytes": 3224158,
+      "bundle_bytes": 3347737,
       "lean_files": 296,
-      "sha256": "8d0fa06c4ab5b6057bcc1e8c2a8f8f0949acd47d7486a421bb47018fc16c4831",
+      "sha256": "550f3726349c12f299d93c6e71999b92035815aed554258297049b08b535327b",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T12:36:47Z"
+      "updated_at_utc": "2026-12-31T18:34:20Z"
     },
     "jdmarlow86/relatics": {
       "full_name": "jdmarlow86/relatics",
@@ -73951,7 +73951,7 @@
       "lean_files": 174,
       "sha256": "819b4181aeeac73b7f95885ff34cbcfbb6ce09dab99168586901842f5263f214",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T12:36:48Z"
+      "updated_at_utc": "2026-12-31T18:34:20Z"
     },
     "Isabelle9999/c-to-rust-check": {
       "full_name": "Isabelle9999/c-to-rust-check",
@@ -74041,7 +74041,7 @@
       "lean_files": 31,
       "sha256": "4e00e51154568661432a216679aef5d9a188dbaa63990e220e8949efe1d799c3",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T12:36:49Z"
+      "updated_at_utc": "2026-12-31T18:34:21Z"
     },
     "danielpuri1901/erdos-lean-formalization": {
       "full_name": "danielpuri1901/erdos-lean-formalization",
