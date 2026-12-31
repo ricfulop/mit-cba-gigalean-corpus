@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-31T12:37:01Z",
+  "updated_at_utc": "2026-12-31T12:37:05Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -1933,7 +1933,7 @@
       "lean_files": 1172,
       "sha256": "3a45c8ec4802e10914cee8aae10d90b692c02b76fff13adc878f3d82d7d2a2a1",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T06:42:49Z"
+      "updated_at_utc": "2026-12-31T12:36:55Z"
     },
     "lecopivo/SciLean": {
       "full_name": "lecopivo/SciLean",
@@ -3787,13 +3787,13 @@
     },
     "leanprover/verso-blueprint": {
       "full_name": "leanprover/verso-blueprint",
-      "head_sha": "913c30a79225e16626ffa3dcf2fb4fd7203fb8d9",
+      "head_sha": "270c625955ee7ebc7e2ba86e7a2228d9f9d8e6e0",
       "bundle": "bundles/leanprover__verso-blueprint.tar.gz",
-      "bundle_bytes": 1227728,
+      "bundle_bytes": 1231048,
       "lean_files": 545,
-      "sha256": "db5df7e3bd4ba3fe3ce9cf8928d558d2621611a7f2f8c1478dbcf7625fffd486",
+      "sha256": "38c22940bf4823c865b5bb2e162609a01926a931963d06e830f65608756a1208",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T06:42:52Z"
+      "updated_at_utc": "2026-12-31T12:36:58Z"
     },
     "input-output-hk/Lean-blaster": {
       "full_name": "input-output-hk/Lean-blaster",
@@ -18041,7 +18041,7 @@
       "lean_files": 713,
       "sha256": "d6c07cf4ccda8487f22d6d1ea3994b8f2e7c1fec1da9f14120ea78f2c5b6fff6",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T06:42:51Z"
+      "updated_at_utc": "2026-12-31T12:36:57Z"
     },
     "leanEthereum/leanPCS": {
       "full_name": "leanEthereum/leanPCS",
@@ -55255,13 +55255,13 @@
     },
     "Infinilux/xiaoti-kuangzuo": {
       "full_name": "Infinilux/xiaoti-kuangzuo",
-      "head_sha": "3f5ed93611b1c3c2dfbe7ba28a63a75c3e3f6529",
+      "head_sha": "6a99bcdf000eb98e2750fcce0470aed210073946",
       "bundle": "bundles/Infinilux__xiaoti-kuangzuo.tar.gz",
-      "bundle_bytes": 5120620,
+      "bundle_bytes": 5429006,
       "lean_files": 1854,
-      "sha256": "2530f9502ad6e8248558ef26b1292d87b6303815f408b23dad6aa6102b6a6dc6",
+      "sha256": "c9a8d2aeefaff05f51da5d3843fceee720aeb1e118ce8b450bbfe105085d2eb7",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T06:42:52Z"
+      "updated_at_utc": "2026-12-31T12:36:58Z"
     },
     "rtynbirf/lean-canon": {
       "full_name": "rtynbirf/lean-canon",
@@ -55365,13 +55365,13 @@
     },
     "phase-theory/phase-theory-draft": {
       "full_name": "phase-theory/phase-theory-draft",
-      "head_sha": "777f9a209be25f3d520591497e63c44c1e04983d",
+      "head_sha": "6e987134c7fc12536d3864828fc71e2129858656",
       "bundle": "bundles/phase-theory__phase-theory-draft.tar.gz",
       "bundle_bytes": 44164,
       "lean_files": 17,
-      "sha256": "47bd136acea9854f4f5d426ff5074b39ef6251272d28cd5302f9fb5e4ed8e476",
+      "sha256": "34b53fa871d9b39382763d2471501abc45517fadd11389bb255d566921c63f29",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T06:42:52Z"
+      "updated_at_utc": "2026-12-31T12:36:59Z"
     },
     "mkutay/libafl-llm": {
       "full_name": "mkutay/libafl-llm",
@@ -58745,13 +58745,13 @@
     },
     "Protonk/a-pulso": {
       "full_name": "Protonk/a-pulso",
-      "head_sha": "39af071b3055c7d08c318fa8e137ed20301d8334",
+      "head_sha": "f3168d3868f05e1a1895dcfffe8cd66ccb286160",
       "bundle": "bundles/Protonk__a-pulso.tar.gz",
-      "bundle_bytes": 1539699,
+      "bundle_bytes": 1540974,
       "lean_files": 854,
-      "sha256": "744cdc19e47ba91a8bf7ccb3627df5243f2f38d3629cd70320a3cdf5384a9a93",
+      "sha256": "6f9fd246546606086c727c6ee8fd767820472df49c031967d0b3b3d022821bb1",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T06:42:53Z"
+      "updated_at_utc": "2026-12-31T12:37:00Z"
     },
     "higher-category-formalization/lean-formalizations": {
       "full_name": "higher-category-formalization/lean-formalizations",
@@ -59161,7 +59161,7 @@
       "lean_files": 16,
       "sha256": "9f94e8fb49799f4f4f491f14e99e9d941a38314cd46ce1a05e697ec6a81d86e8",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T06:42:53Z"
+      "updated_at_utc": "2026-12-31T12:36:59Z"
     },
     "Isaac-Kwon/lawlean": {
       "full_name": "Isaac-Kwon/lawlean",
@@ -59201,7 +59201,7 @@
       "lean_files": 23,
       "sha256": "a80275f81a7fbead5f909d856cc4a054ab13c838934a6068ece1675aab6e9386",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T06:42:55Z"
+      "updated_at_utc": "2026-12-31T12:37:01Z"
     },
     "awkronos/navier": {
       "full_name": "awkronos/navier",
@@ -62085,13 +62085,13 @@
     },
     "irinayar/MyPseudotopology-Lean": {
       "full_name": "irinayar/MyPseudotopology-Lean",
-      "head_sha": "74083f45b77d783d9c8a9c46032ce3aeabb5ddcb",
+      "head_sha": "0d79cdf2af15bd0fa5815b693e4cf9151ab8f263",
       "bundle": "bundles/irinayar__MyPseudotopology-Lean.tar.gz",
-      "bundle_bytes": 4281038,
+      "bundle_bytes": 4283011,
       "lean_files": 1394,
-      "sha256": "c81c77fb6fe835a81b5a0e8c715ed3c744dd3d11c87e6e4db00c94a5f783ac92",
+      "sha256": "8b44c84e3f0a0f2aca433bcbf9d28b3500979b7d3235dbe919fd0e961a4fff06",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T06:42:51Z"
+      "updated_at_utc": "2026-12-31T12:36:57Z"
     },
     "AHMADALIPARR/sovereign-finance": {
       "full_name": "AHMADALIPARR/sovereign-finance",
@@ -67295,13 +67295,13 @@
     },
     "vjeux/lean-web": {
       "full_name": "vjeux/lean-web",
-      "head_sha": "576b60982842d395bb44ff1b51a9b7df3c187cc2",
+      "head_sha": "d9c2c001a45a9e5b57b04d9b40b42d04360c9241",
       "bundle": "bundles/vjeux__lean-web.tar.gz",
-      "bundle_bytes": 9761411,
+      "bundle_bytes": 10421924,
       "lean_files": 571,
-      "sha256": "db193bbb7b070b0692c24b25c1fd456d4a01532f290042eef51c1d0613b7d94f",
+      "sha256": "b2fed717785ff78db3307636febb1ef3ba909b42478b33a5aaa562e7fe6de8ba",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T06:42:50Z"
+      "updated_at_utc": "2026-12-31T12:36:56Z"
     },
     "asterinas/vostd-machcsl": {
       "full_name": "asterinas/vostd-machcsl",
@@ -67325,13 +67325,13 @@
     },
     "e-wrks/cod": {
       "full_name": "e-wrks/cod",
-      "head_sha": "83c96dd481711e054b1d71083b35efa3cfa13039",
+      "head_sha": "298588bee83e2f58aadb35ed7545b1d1923f9550",
       "bundle": "bundles/e-wrks__cod.tar.gz",
-      "bundle_bytes": 136819,
+      "bundle_bytes": 136838,
       "lean_files": 11,
-      "sha256": "f5019ce01644283fc9541feb3f9e9869634ef20d9b36f6608755ea94930ae07e",
+      "sha256": "6c986fbba618bd87591ec3ff82e0e0e110aafab314fe586fa95c66a972f50a60",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T06:42:51Z"
+      "updated_at_utc": "2026-12-31T12:36:57Z"
     },
     "Beneficial-AI-Foundation/spqr-sm-bridge": {
       "full_name": "Beneficial-AI-Foundation/spqr-sm-bridge",
@@ -72621,7 +72621,7 @@
       "lean_files": 1299,
       "sha256": "dbe5a6e9a345d671c32c2339730e0b94658e9cd24a6f7bc5955dd189ba394955",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T06:42:54Z"
+      "updated_at_utc": "2026-12-31T12:37:01Z"
     },
     "foldablezombie/REA-math": {
       "full_name": "foldablezombie/REA-math",
@@ -74111,7 +74111,7 @@
       "lean_files": 46,
       "sha256": "e154a03883dc1c51f36ab9b893e3ea364860fa7b5a92790e12cb6edb44f83669",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T06:42:50Z"
+      "updated_at_utc": "2026-12-31T12:36:55Z"
     },
     "alpha-squared-labs/Lean-Atiyah-Singer": {
       "full_name": "alpha-squared-labs/Lean-Atiyah-Singer",
@@ -74125,13 +74125,13 @@
     },
     "emberian/spliff": {
       "full_name": "emberian/spliff",
-      "head_sha": "d10316dc8b95d75246c1706cd6091945e676a218",
+      "head_sha": "888327097d70c647dcc0c77c9469401648ab65cd",
       "bundle": "bundles/emberian__spliff.tar.gz",
-      "bundle_bytes": 1582459,
+      "bundle_bytes": 1699348,
       "lean_files": 52,
-      "sha256": "c9b3dfc8c0e14c95a47f0ce6c3c9ab5c39562b6b2e99c549f6eef67ea9d52987",
+      "sha256": "851fc2c285132001da279aca363dcf449eadb8671ebc15a1026c0e41e72f901b",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T06:42:51Z"
+      "updated_at_utc": "2026-12-31T12:36:57Z"
     },
     "roiban1344/112-dimensional-extremal-even-unimodular-lattice": {
       "full_name": "roiban1344/112-dimensional-extremal-even-unimodular-lattice",
@@ -74201,7 +74201,7 @@
       "lean_files": 1048,
       "sha256": "bdc05d7003dbe22ad2c6127bba85a60c0a2acc25317479dd8a8968455e27db13",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T06:42:54Z"
+      "updated_at_utc": "2026-12-31T12:37:00Z"
     },
     "ehsanmok/flare": {
       "full_name": "ehsanmok/flare",
