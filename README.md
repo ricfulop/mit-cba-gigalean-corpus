@@ -2,10 +2,10 @@
 
 Full Lean 4 source archive (`.lean` files + `lean-toolchain` / `lakefile.*` / `formalization.yaml`) for the repositories indexed by **[MIT CBA GigaLean](https://github.com/ricfulop/mit-cba-gigalean)**.
 
-- **Updated UTC:** `2026-12-31T00:58:10Z`
+- **Updated UTC:** `2026-12-31T06:42:40Z`
 - **Mirrored Lean 4 Archives:** `7430` active bundles across `7438` Lean 4 repositories
 - **Indexed `.lean` Files:** `11,025,823`
-- **Total Compressed LFS Bundle Size:** `46002.17 MiB` (`44.92 GiB`)
+- **Total Compressed LFS Bundle Size:** `46002.19 MiB` (`44.92 GiB`)
 - **CBA Forgejo Pull-Mirror:** `https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus`
 
 ## Quick Usage
@@ -2702,7 +2702,7 @@ git clone https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus.git
 | `haoruilee/jsp-000568-lean` | 94 | 0.45 MiB | `dfd44ff0` | `bundles/haoruilee__jsp-000568-lean.tar.gz` |
 | `opencompl/EffectSSA` | 94 | 0.10 MiB | `f052cd99` | `bundles/opencompl__EffectSSA.tar.gz` |
 | `scottnarmstrong/DeGiorgi` | 94 | 0.45 MiB | `4c1b3077` | `bundles/scottnarmstrong__DeGiorgi.tar.gz` |
-| `shivam88-lean/MPCClean` | 94 | 0.52 MiB | `67d2d667` | `bundles/shivam88-lean__MPCClean.tar.gz` |
+| `shivam88-lean/MPCClean` | 94 | 0.52 MiB | `4485711c` | `bundles/shivam88-lean__MPCClean.tar.gz` |
 | `stalex444/pdt-hodge-lie-generation` | 94 | 0.17 MiB | `e2d8dde6` | `bundles/stalex444__pdt-hodge-lie-generation.tar.gz` |
 | `PUITAR/ulam-lsh-distortion` | 93 | 0.10 MiB | `374d2064` | `bundles/PUITAR__ulam-lsh-distortion.tar.gz` |
 | `ProtocolConvergence/periodic-domino-lean` | 93 | 0.13 MiB | `af6699cb` | `bundles/ProtocolConvergence__periodic-domino-lean.tar.gz` |
@@ -3265,7 +3265,7 @@ git clone https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus.git
 | `ecowan/erdos-700-lean` | 56 | 0.06 MiB | `877fc7ab` | `bundles/ecowan__erdos-700-lean.tar.gz` |
 | `itpplasma/global-stafford-formal` | 56 | 0.11 MiB | `71fc7dc7` | `bundles/itpplasma__global-stafford-formal.tar.gz` |
 | `jgeneson/erdos-490-limit` | 56 | 0.10 MiB | `767b27ec` | `bundles/jgeneson__erdos-490-limit.tar.gz` |
-| `kortana78/axiom` | 56 | 0.05 MiB | `4d7bb662` | `bundles/kortana78__axiom.tar.gz` |
+| `kortana78/axiom` | 56 | 0.05 MiB | `d212ef41` | `bundles/kortana78__axiom.tar.gz` |
 | `lean-forward/logical_verification_2026` | 56 | 0.09 MiB | `460f6be0` | `bundles/lean-forward__logical_verification_2026.tar.gz` |
 | `mischa-thisness/physproof-forge` | 56 | 0.06 MiB | `01a1eaa3` | `bundles/mischa-thisness__physproof-forge.tar.gz` |
 | `mtoohey31/tabular-types` | 56 | 0.18 MiB | `9e69b2ec` | `bundles/mtoohey31__tabular-types.tar.gz` |
@@ -3415,7 +3415,7 @@ git clone https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus.git
 | `AnirudhG07/LeanBWT-Bzip2` | 49 | 0.08 MiB | `743f3ad1` | `bundles/AnirudhG07__LeanBWT-Bzip2.tar.gz` |
 | `Arthur742Ramos/HowsonIntersectionTheorem` | 49 | 0.14 MiB | `19aa5cdf` | `bundles/Arthur742Ramos__HowsonIntersectionTheorem.tar.gz` |
 | `NPU-HanhanWang/sharp_psd_landscape` | 49 | 0.11 MiB | `e3a8a758` | `bundles/NPU-HanhanWang__sharp_psd_landscape.tar.gz` |
-| `TearGosling/large_cardinal_openquestions` | 49 | 0.72 MiB | `27ce1e62` | `bundles/TearGosling__large_cardinal_openquestions.tar.gz` |
+| `TearGosling/large_cardinal_openquestions` | 49 | 0.72 MiB | `ded60102` | `bundles/TearGosling__large_cardinal_openquestions.tar.gz` |
 | `cryspen/hax-lean` | 49 | 0.13 MiB | `a604416f` | `bundles/cryspen__hax-lean.tar.gz` |
 | `david44hello/paper_rna-ensemble-shape-cone` | 49 | 0.14 MiB | `4fb5081a` | `bundles/david44hello__paper_rna-ensemble-shape-cone.tar.gz` |
 | `devskale/lean4austrianlaw` | 49 | 0.40 MiB | `79afa5d1` | `bundles/devskale__lean4austrianlaw.tar.gz` |
@@ -3496,7 +3496,7 @@ git clone https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus.git
 | `oryxonchain/lean-pqc` | 47 | 0.13 MiB | `2115ca21` | `bundles/oryxonchain__lean-pqc.tar.gz` |
 | `schildep/verified-polygon-intersection` | 47 | 0.39 MiB | `26f5110a` | `bundles/schildep__verified-polygon-intersection.tar.gz` |
 | `sfmqrb/lean-verifications-firstfit-intervals` | 47 | 0.07 MiB | `0e80e3e6` | `bundles/sfmqrb__lean-verifications-firstfit-intervals.tar.gz` |
-| `shikaku-lang/shikaku` | 47 | 0.31 MiB | `ceb8544c` | `bundles/shikaku-lang__shikaku.tar.gz` |
+| `shikaku-lang/shikaku` | 47 | 0.32 MiB | `e750e89c` | `bundles/shikaku-lang__shikaku.tar.gz` |
 | `tani/mathling` | 47 | 0.26 MiB | `a0f084bd` | `bundles/tani__mathling.tar.gz` |
 | `tshasan/centroid-gap` | 47 | 0.17 MiB | `867340d9` | `bundles/tshasan__centroid-gap.tar.gz` |
 | `xroblot/SKW` | 47 | 0.16 MiB | `014eaea1` | `bundles/xroblot__SKW.tar.gz` |
