@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-31T18:35:02Z",
+  "updated_at_utc": "2026-12-31T18:35:16Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -4487,13 +4487,13 @@
     },
     "lfglabs-dev/verity": {
       "full_name": "lfglabs-dev/verity",
-      "head_sha": "1ed6b81cf0aff90005f657c32fcbebd4586088b2",
+      "head_sha": "70a12c3a6c209dbed2bc86c9037994861e08090a",
       "bundle": "bundles/lfglabs-dev__verity.tar.gz",
-      "bundle_bytes": 4844635,
+      "bundle_bytes": 4851731,
       "lean_files": 1495,
-      "sha256": "22dc1e0998e1a17aa0e2731f4ff2e36dac84d7c9865815d4cefeb41820636a4c",
+      "sha256": "0715091812ee6def044999c0c1dcdbe6bb9d1e2e3e21c8c2f7467ecadb3937d0",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T12:37:33Z"
+      "updated_at_utc": "2026-12-31T18:35:11Z"
     },
     "cristianoc/TScert": {
       "full_name": "cristianoc/TScert",
@@ -11041,7 +11041,7 @@
       "lean_files": 2440,
       "sha256": "71b7c5db84f99590e03b5a1620d5887784d2d7109ac1bc057fe0c78aab613c02",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T12:37:38Z"
+      "updated_at_utc": "2026-12-31T18:35:16Z"
     },
     "elazarg/GameTheory": {
       "full_name": "elazarg/GameTheory",
@@ -11225,13 +11225,13 @@
     },
     "thomasnormal/proglib": {
       "full_name": "thomasnormal/proglib",
-      "head_sha": "643e3eacaf6ad78f76decac67ca1ed0fde971da5",
+      "head_sha": "59ceb722b0ff273185ce973ffbbc39c2a8c61e01",
       "bundle": "bundles/thomasnormal__proglib.tar.gz",
-      "bundle_bytes": 4931359,
+      "bundle_bytes": 4932006,
       "lean_files": 2247,
-      "sha256": "7886aba66c350c51f18ed5f3e4d22575762340befb74eb42677f8239b03d9f7b",
+      "sha256": "ac9f2b8dae38119740c8dc0888b98f96dea1644fff8499457dd6446cc92e73db",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T12:37:33Z"
+      "updated_at_utc": "2026-12-31T18:35:10Z"
     },
     "CloK-Lab/OpenGA": {
       "full_name": "CloK-Lab/OpenGA",
@@ -14041,7 +14041,7 @@
       "lean_files": 596,
       "sha256": "213f1d32bbda00868e3559a0332ab03e3f8e95037bfad60122bd648153f13e68",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T12:37:31Z"
+      "updated_at_utc": "2026-12-31T18:35:09Z"
     },
     "emad-ii/tfp": {
       "full_name": "emad-ii/tfp",
@@ -15895,13 +15895,13 @@
     },
     "lukstafi/invargent": {
       "full_name": "lukstafi/invargent",
-      "head_sha": "14f598c8a4584d1d82ee096091ce691bb744bc49",
+      "head_sha": "6ac5b054abbdc1939f81224b77a395fdcf48aaeb",
       "bundle": "bundles/lukstafi__invargent.tar.gz",
-      "bundle_bytes": 2151137,
+      "bundle_bytes": 2151928,
       "lean_files": 2219,
-      "sha256": "2dda59702d90b720493aa360888440661678a1f5f3822c4c91db2ba3b2dbca8f",
+      "sha256": "d15473cf6066b2f76609484697e0eee0fb8fb311db4f22d2c734be1d3455baf0",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T12:37:36Z"
+      "updated_at_utc": "2026-12-31T18:35:13Z"
     },
     "vltanh/lean4-tic-tac-toe": {
       "full_name": "vltanh/lean4-tic-tac-toe",
@@ -18071,7 +18071,7 @@
       "lean_files": 6,
       "sha256": "bce64ad0a67ed8270bc5679e3f9ac59fe979b58a9c2f7a4684a2f15397ac0ab3",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T12:37:29Z"
+      "updated_at_utc": "2026-12-31T18:35:05Z"
     },
     "vexpaer/justsomepaper": {
       "full_name": "vexpaer/justsomepaper",
@@ -20561,7 +20561,7 @@
       "lean_files": 9,
       "sha256": "fe91045517c057b0a455b83477b5ba3fb9e584fc465562d8b0139fe20b1cdf42",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T12:37:29Z"
+      "updated_at_utc": "2026-12-31T18:35:05Z"
     },
     "QuanyuTang-alt/hilbert-irreducibility-grh-lean": {
       "full_name": "QuanyuTang-alt/hilbert-irreducibility-grh-lean",
@@ -56055,13 +56055,13 @@
     },
     "Layr-Labs/commit.golf": {
       "full_name": "Layr-Labs/commit.golf",
-      "head_sha": "4f1900978975d0e6385f51b31ceecd258f9fe9f7",
+      "head_sha": "6ea0685bfbe9cde7c23ce848dbb0842ef249f6b8",
       "bundle": "bundles/Layr-Labs__commit.golf.tar.gz",
-      "bundle_bytes": 5891604,
+      "bundle_bytes": 5902552,
       "lean_files": 2103,
-      "sha256": "b0f913743641edc282ffd6e35136a354715bf3937c9f9ead06b47f606de82f15",
+      "sha256": "e1ac96359feb5795317a9c009f63ee2d5e938056564b09879111b1053117e8fd",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T12:37:29Z"
+      "updated_at_utc": "2026-12-31T18:35:04Z"
     },
     "LFDT-Nightstream/Nightstream": {
       "full_name": "LFDT-Nightstream/Nightstream",
@@ -56105,13 +56105,13 @@
     },
     "PerAlexandersson/RealRooted": {
       "full_name": "PerAlexandersson/RealRooted",
-      "head_sha": "a9bddb2cd1b4b301a45bfb52ba08fe0b3df86230",
+      "head_sha": "99b66123265a216937f22cefc2daaef092ca031b",
       "bundle": "bundles/PerAlexandersson__RealRooted.tar.gz",
-      "bundle_bytes": 8099090,
+      "bundle_bytes": 8087542,
       "lean_files": 3491,
-      "sha256": "504272f303695f7991d4d810af4d91aaddcff35872b930289b2d00b2a86a9c46",
+      "sha256": "32afddeb1a02148c0dc5b51356129fd980a7b1b8429acfa5c5724d84e4e42d99",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T12:37:28Z"
+      "updated_at_utc": "2026-12-31T18:35:03Z"
     },
     "thepok/PI": {
       "full_name": "thepok/PI",
@@ -56135,13 +56135,13 @@
     },
     "CrocSwap/CertiFFI": {
       "full_name": "CrocSwap/CertiFFI",
-      "head_sha": "3d260fc9d1bd9ab5f28ddd40328f474db38975a9",
+      "head_sha": "42a0fa0a6f32d038fd8c8c6049276f966e8bec1d",
       "bundle": "bundles/CrocSwap__CertiFFI.tar.gz",
-      "bundle_bytes": 6012374,
+      "bundle_bytes": 6023821,
       "lean_files": 3531,
-      "sha256": "505bea050a00c9802c1008c03ecdb79be2f0de065469eef34268c284cb8d7d37",
+      "sha256": "fdc7c7c7256e846db3e881cc4db33557d35b4acab0feacaf3bc97f2463397780",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T12:37:28Z"
+      "updated_at_utc": "2026-12-31T18:35:04Z"
     },
     "theironchef/cads-last-stand": {
       "full_name": "theironchef/cads-last-stand",
@@ -56161,7 +56161,7 @@
       "lean_files": 33,
       "sha256": "782aa49025c55624a462030fa4deb377ff8840aefe4d4bf78a5dfb5dfc238e81",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T12:37:31Z"
+      "updated_at_utc": "2026-12-31T18:35:08Z"
     },
     "ascrivener/jam-lean": {
       "full_name": "ascrivener/jam-lean",
@@ -59575,13 +59575,13 @@
     },
     "fderuiter/quasiperfect": {
       "full_name": "fderuiter/quasiperfect",
-      "head_sha": "07547a9f3e6393c5ebf4de5bc61df8cdc965d199",
+      "head_sha": "bf850394610f0b003853197d69e031dbe63119af",
       "bundle": "bundles/fderuiter__quasiperfect.tar.gz",
-      "bundle_bytes": 3705666,
+      "bundle_bytes": 3711453,
       "lean_files": 1167,
-      "sha256": "29fad956ab11f7447d49890d97414166177f6f3035666c022648452cf8027fda",
+      "sha256": "3f6d9a9f9c8a446ffcb41a4c62a90b2b98a9e88c822bad6b384d50a9364ad388",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T12:37:30Z"
+      "updated_at_utc": "2026-12-31T18:35:07Z"
     },
     "swva-technologies/Knomosis": {
       "full_name": "swva-technologies/Knomosis",
@@ -59685,13 +59685,13 @@
     },
     "meganemura/sigfactory": {
       "full_name": "meganemura/sigfactory",
-      "head_sha": "decd255eeace9d170b23dbe8047b10e891ec9861",
+      "head_sha": "07a9864e17016b393767eb92b88330da7707d576",
       "bundle": "bundles/meganemura__sigfactory.tar.gz",
-      "bundle_bytes": 462437,
+      "bundle_bytes": 482216,
       "lean_files": 420,
-      "sha256": "8d0535c7e77a3b6042ad64848bfe45e4b2c8f56b79a26277b1b416f6707ef418",
+      "sha256": "a90100fd7f4e95352966b843c9d30d239540b3d0316ae80e1859caae3aa04942",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T12:37:34Z"
+      "updated_at_utc": "2026-12-31T18:35:12Z"
     },
     "trestoncuzzort/dawnr": {
       "full_name": "trestoncuzzort/dawnr",
@@ -62575,13 +62575,13 @@
     },
     "bitminetech/asm-crypto": {
       "full_name": "bitminetech/asm-crypto",
-      "head_sha": "04c8339ea2a44a400bece3bdbc520bdad910957f",
+      "head_sha": "7d177453bafc9fc194b8c10ea70d35477967f727",
       "bundle": "bundles/bitminetech__asm-crypto.tar.gz",
-      "bundle_bytes": 36439034,
+      "bundle_bytes": 36438844,
       "lean_files": 35059,
-      "sha256": "f1c4b0aee55c6e3628b9d18ad10934d9c01f1a1c5ec7aea2cf888ceaf72de519",
+      "sha256": "7f08e851dbfcce064492c0016df8bf11a34c059eb9b28fb42139e65a1b813069",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T12:37:33Z"
+      "updated_at_utc": "2026-12-31T18:35:10Z"
     },
     "Arnav-M10/conjectures": {
       "full_name": "Arnav-M10/conjectures",
@@ -70711,7 +70711,7 @@
       "lean_files": 2,
       "sha256": "37819946553c35e3ca2d8d1165326fb189fa5b75ac5d1e4816f902fd45131705",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T12:37:34Z"
+      "updated_at_utc": "2026-12-31T18:35:11Z"
     },
     "vaibhavkarve/axiomatic-geometry": {
       "full_name": "vaibhavkarve/axiomatic-geometry",
