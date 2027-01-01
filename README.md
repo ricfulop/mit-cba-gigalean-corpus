@@ -2,10 +2,10 @@
 
 Full Lean 4 source archive (`.lean` files + `lean-toolchain` / `lakefile.*` / `formalization.yaml`) for the repositories indexed by **[MIT CBA GigaLean](https://github.com/ricfulop/mit-cba-gigalean)**.
 
-- **Updated UTC:** `2027-01-01T18:39:49Z`
+- **Updated UTC:** `2027-01-01T18:40:23Z`
 - **Mirrored Lean 4 Archives:** `7430` active bundles across `7438` Lean 4 repositories
 - **Indexed `.lean` Files:** `11,025,823`
-- **Total Compressed LFS Bundle Size:** `46139.63 MiB` (`45.06 GiB`)
+- **Total Compressed LFS Bundle Size:** `46140.31 MiB` (`45.06 GiB`)
 - **CBA Forgejo Pull-Mirror:** `https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus`
 
 ## Quick Usage
@@ -41,7 +41,7 @@ git clone https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus.git
 | `CocoSgt/riemann-hypothesis-lean` | 174,793 | 224.24 MiB | `7cbf7a0c` | `bundles/CocoSgt__riemann-hypothesis-lean.tar.gz` |
 | `lefttosolve2/open-math-agents` | 171,870 | 1287.83 MiB | `3d0a19af` | `bundles/lefttosolve2__open-math-agents.tar.gz` |
 | `anthropics/crypto-notes` | 139,383 | 328.80 MiB | `a9d52cd5` | `bundles/anthropics__crypto-notes.tar.gz` |
-| `math-yiluo/Langlands-lib` | 131,665 | 242.43 MiB | `fd8e04b2` | `bundles/math-yiluo__Langlands-lib.tar.gz` |
+| `math-yiluo/Langlands-lib` | 131,665 | 243.11 MiB | `7253f078` | `bundles/math-yiluo__Langlands-lib.tar.gz` |
 | `constantterm/gln` | 129,497 | 291.42 MiB | `9924a353` | `bundles/constantterm__gln.tar.gz` |
 | `LeanPool/lean-pool` | 124,178 | 782.78 MiB | `a861f6d2` | `bundles/LeanPool__lean-pool.tar.gz` |
 | `latticedefect/rh-lean` | 122,853 | 288.07 MiB | `69e32fe2` | `bundles/latticedefect__rh-lean.tar.gz` |

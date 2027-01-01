@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2027-01-01T18:39:49Z",
+  "updated_at_utc": "2027-01-01T18:40:23Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -16215,13 +16215,13 @@
     },
     "math-yiluo/Langlands-lib": {
       "full_name": "math-yiluo/Langlands-lib",
-      "head_sha": "fd8e04b2baeb0f3d8b71f3b6213dc34abb6f738d",
+      "head_sha": "7253f078777c0731697de8c061ba073a2f6b37fb",
       "bundle": "bundles/math-yiluo__Langlands-lib.tar.gz",
-      "bundle_bytes": 254203752,
+      "bundle_bytes": 254917301,
       "lean_files": 131665,
-      "sha256": "127a3666661e1955b2bd9ab3dcc4934f1e360f7fdd68129f51aa2f489f9652b4",
+      "sha256": "3967f13344895d9ebbf1af763a503137c32bfdcaeab2cd3443ce083fb6f26d6c",
       "status": "updated",
-      "updated_at_utc": "2027-01-01T12:43:00Z"
+      "updated_at_utc": "2027-01-01T18:40:23Z"
     },
     "michael-haufschild-gib/hgt": {
       "full_name": "michael-haufschild-gib/hgt",
