@@ -2,7 +2,7 @@
 
 Full Lean 4 source archive (`.lean` files + `lean-toolchain` / `lakefile.*` / `formalization.yaml`) for the repositories indexed by **[MIT CBA GigaLean](https://github.com/ricfulop/mit-cba-gigalean)**.
 
-- **Updated UTC:** `2027-01-01T18:34:11Z`
+- **Updated UTC:** `2027-01-01T18:34:16Z`
 - **Mirrored Lean 4 Archives:** `7430` active bundles across `7438` Lean 4 repositories
 - **Indexed `.lean` Files:** `11,025,823`
 - **Total Compressed LFS Bundle Size:** `46127.78 MiB` (`45.05 GiB`)
@@ -1794,7 +1794,7 @@ git clone https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus.git
 | `CoolRmal/transitive-operators` | 255 | 0.84 MiB | `b53ef42e` | `bundles/CoolRmal__transitive-operators.tar.gz` |
 | `HYwooo/rough-logsv-conjecture45` | 255 | 0.40 MiB | `ca63d407` | `bundles/HYwooo__rough-logsv-conjecture45.tar.gz` |
 | `Svyable/unsolved-math-lab` | 255 | 0.62 MiB | `ea0c406c` | `bundles/Svyable__unsolved-math-lab.tar.gz` |
-| `ethereum/eth-xmss-vrf` | 255 | 0.64 MiB | `f5935cff` | `bundles/ethereum__eth-xmss-vrf.tar.gz` |
+| `ethereum/eth-xmss-vrf` | 255 | 0.64 MiB | `d646cf99` | `bundles/ethereum__eth-xmss-vrf.tar.gz` |
 | `etheorem/leanp2p` | 254 | 0.68 MiB | `f7ea7f19` | `bundles/etheorem__leanp2p.tar.gz` |
 | `h-lu/critical-excitation-ratio` | 254 | 0.31 MiB | `8a24d6e8` | `bundles/h-lu__critical-excitation-ratio.tar.gz` |
 | `marcodelpin/tollens` | 254 | 0.47 MiB | `c2f1d1a7` | `bundles/marcodelpin__tollens.tar.gz` |
@@ -3188,7 +3188,7 @@ git clone https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus.git
 | `jt496/UCLMATH0109` | 61 | 0.06 MiB | `6b43f753` | `bundles/jt496__UCLMATH0109.tar.gz` |
 | `jtraverso/overfull-critical-graphs` | 61 | 0.13 MiB | `b85da9ac` | `bundles/jtraverso__overfull-critical-graphs.tar.gz` |
 | `patators-commits/erdos-128-constant-40` | 61 | 7.43 MiB | `0d509c59` | `bundles/patators-commits__erdos-128-constant-40.tar.gz` |
-| `1-13rm0d/sublemma` | 60 | 0.81 MiB | `7509d21b` | `bundles/1-13rm0d__sublemma.tar.gz` |
+| `1-13rm0d/sublemma` | 60 | 0.81 MiB | `8066e507` | `bundles/1-13rm0d__sublemma.tar.gz` |
 | `BoltonBailey/formal-snarks-project` | 60 | 0.12 MiB | `4661ae3b` | `bundles/BoltonBailey__formal-snarks-project.tar.gz` |
 | `HemangKumawat/statera` | 60 | 0.11 MiB | `17fc80d8` | `bundles/HemangKumawat__statera.tar.gz` |
 | `ImperialCollegeLondon/M1F-explained` | 60 | 0.04 MiB | `10bdd7ff` | `bundles/ImperialCollegeLondon__M1F-explained.tar.gz` |
@@ -3593,7 +3593,7 @@ git clone https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus.git
 | `dagurtomas/LeanCondensed` | 43 | 0.16 MiB | `339ecc99` | `bundles/dagurtomas__LeanCondensed.tar.gz` |
 | `david44hello/paper_solar-mhs-virial-free-energy` | 43 | 0.25 MiB | `af4e3995` | `bundles/david44hello__paper_solar-mhs-virial-free-energy.tar.gz` |
 | `davidmunozlahoz/lean-course` | 43 | 0.08 MiB | `53f21bc8` | `bundles/davidmunozlahoz__lean-course.tar.gz` |
-| `dcgrosi/GroTeckMathe` | 43 | 0.07 MiB | `1413c561` | `bundles/dcgrosi__GroTeckMathe.tar.gz` |
+| `dcgrosi/GroTeckMathe` | 43 | 0.07 MiB | `04b29616` | `bundles/dcgrosi__GroTeckMathe.tar.gz` |
 | `dkrenn/singularity-analysis-lean` | 43 | 0.18 MiB | `98d94e1e` | `bundles/dkrenn__singularity-analysis-lean.tar.gz` |
 | `dtarkent2-sys/gaussian-mixture-modes-direct-sum` | 43 | 0.12 MiB | `ab3621e2` | `bundles/dtarkent2-sys__gaussian-mixture-modes-direct-sum.tar.gz` |
 | `formal-audit/lean4-numpy-hypergeometric` | 43 | 0.07 MiB | `d4faf80a` | `bundles/formal-audit__lean4-numpy-hypergeometric.tar.gz` |
