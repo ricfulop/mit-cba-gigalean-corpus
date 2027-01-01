@@ -2,7 +2,7 @@
 
 Full Lean 4 source archive (`.lean` files + `lean-toolchain` / `lakefile.*` / `formalization.yaml`) for the repositories indexed by **[MIT CBA GigaLean](https://github.com/ricfulop/mit-cba-gigalean)**.
 
-- **Updated UTC:** `2027-01-01T01:07:26Z`
+- **Updated UTC:** `2027-01-01T06:42:20Z`
 - **Mirrored Lean 4 Archives:** `7430` active bundles across `7438` Lean 4 repositories
 - **Indexed `.lean` Files:** `11,025,823`
 - **Total Compressed LFS Bundle Size:** `46095.55 MiB` (`45.02 GiB`)
@@ -2702,7 +2702,7 @@ git clone https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus.git
 | `haoruilee/jsp-000568-lean` | 94 | 0.45 MiB | `dfd44ff0` | `bundles/haoruilee__jsp-000568-lean.tar.gz` |
 | `opencompl/EffectSSA` | 94 | 0.10 MiB | `f052cd99` | `bundles/opencompl__EffectSSA.tar.gz` |
 | `scottnarmstrong/DeGiorgi` | 94 | 0.45 MiB | `4c1b3077` | `bundles/scottnarmstrong__DeGiorgi.tar.gz` |
-| `shivam88-lean/MPCClean` | 94 | 0.54 MiB | `51e0b7ba` | `bundles/shivam88-lean__MPCClean.tar.gz` |
+| `shivam88-lean/MPCClean` | 94 | 0.54 MiB | `e974b7a2` | `bundles/shivam88-lean__MPCClean.tar.gz` |
 | `stalex444/pdt-hodge-lie-generation` | 94 | 0.17 MiB | `e2d8dde6` | `bundles/stalex444__pdt-hodge-lie-generation.tar.gz` |
 | `PUITAR/ulam-lsh-distortion` | 93 | 0.10 MiB | `374d2064` | `bundles/PUITAR__ulam-lsh-distortion.tar.gz` |
 | `ProtocolConvergence/periodic-domino-lean` | 93 | 0.13 MiB | `af6699cb` | `bundles/ProtocolConvergence__periodic-domino-lean.tar.gz` |
@@ -6629,7 +6629,7 @@ git clone https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus.git
 | `mnn31/erdos-675-twelve-palomar` | 5 | 0.01 MiB | `618b79fd` | `bundles/mnn31__erdos-675-twelve-palomar.tar.gz` |
 | `mnn31/erdos-836-palomar` | 5 | 0.01 MiB | `9636c2a0` | `bundles/mnn31__erdos-836-palomar.tar.gz` |
 | `napkin-community/proofs` | 5 | 0.02 MiB | `bc79c9ee` | `bundles/napkin-community__proofs.tar.gz` |
-| `nocaptheorem/TypeTheoryGym` | 5 | 0.07 MiB | `3010751b` | `bundles/nocaptheorem__TypeTheoryGym.tar.gz` |
+| `nocaptheorem/TypeTheoryGym` | 5 | 0.07 MiB | `2a2d58d2` | `bundles/nocaptheorem__TypeTheoryGym.tar.gz` |
 | `nyapicom/erdos116-log` | 5 | 0.05 MiB | `0db82ced` | `bundles/nyapicom__erdos116-log.tar.gz` |
 | `nyapicom/erdos30-sidon-bounds` | 5 | 0.02 MiB | `6b66ea7f` | `bundles/nyapicom__erdos30-sidon-bounds.tar.gz` |
 | `nyapicom/erdos59-efr` | 5 | 0.02 MiB | `54ba523f` | `bundles/nyapicom__erdos59-efr.tar.gz` |
