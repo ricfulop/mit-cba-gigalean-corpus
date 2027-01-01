@@ -2,10 +2,10 @@
 
 Full Lean 4 source archive (`.lean` files + `lean-toolchain` / `lakefile.*` / `formalization.yaml`) for the repositories indexed by **[MIT CBA GigaLean](https://github.com/ricfulop/mit-cba-gigalean)**.
 
-- **Updated UTC:** `2027-01-01T12:37:12Z`
+- **Updated UTC:** `2027-01-01T12:37:16Z`
 - **Mirrored Lean 4 Archives:** `7430` active bundles across `7438` Lean 4 repositories
 - **Indexed `.lean` Files:** `11,025,823`
-- **Total Compressed LFS Bundle Size:** `46115.53 MiB` (`45.03 GiB`)
+- **Total Compressed LFS Bundle Size:** `46115.58 MiB` (`45.03 GiB`)
 - **CBA Forgejo Pull-Mirror:** `https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus`
 
 ## Quick Usage
@@ -1096,7 +1096,7 @@ git clone https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus.git
 | `twinheterodox/number-fields-and-arithmetic-geometry` | 709 | 0.74 MiB | `a11580dd` | `bundles/twinheterodox__number-fields-and-arithmetic-geometry.tar.gz` |
 | `JosephKeir/QML` | 707 | 3.98 MiB | `017b63e9` | `bundles/JosephKeir__QML.tar.gz` |
 | `hodge-computer/sextics` | 707 | 1.33 MiB | `8d14c89b` | `bundles/hodge-computer__sextics.tar.gz` |
-| `narumiruna/optimlib` | 706 | 1.28 MiB | `329db877` | `bundles/narumiruna__optimlib.tar.gz` |
+| `narumiruna/optimlib` | 706 | 1.32 MiB | `aef088a0` | `bundles/narumiruna__optimlib.tar.gz` |
 | `debe/libpetri` | 704 | 3.92 MiB | `97913ba8` | `bundles/debe__libpetri.tar.gz` |
 | `conao3/lean-leanfran` | 702 | 1.13 MiB | `d61fbcf4` | `bundles/conao3__lean-leanfran.tar.gz` |
 | `isitsolved/journal` | 700 | 0.96 MiB | `a2bc91a4` | `bundles/isitsolved__journal.tar.gz` |
@@ -3593,7 +3593,7 @@ git clone https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus.git
 | `dagurtomas/LeanCondensed` | 43 | 0.16 MiB | `339ecc99` | `bundles/dagurtomas__LeanCondensed.tar.gz` |
 | `david44hello/paper_solar-mhs-virial-free-energy` | 43 | 0.25 MiB | `af4e3995` | `bundles/david44hello__paper_solar-mhs-virial-free-energy.tar.gz` |
 | `davidmunozlahoz/lean-course` | 43 | 0.08 MiB | `53f21bc8` | `bundles/davidmunozlahoz__lean-course.tar.gz` |
-| `dcgrosi/GroTeckMathe` | 43 | 0.07 MiB | `0a3d7785` | `bundles/dcgrosi__GroTeckMathe.tar.gz` |
+| `dcgrosi/GroTeckMathe` | 43 | 0.07 MiB | `1413c561` | `bundles/dcgrosi__GroTeckMathe.tar.gz` |
 | `dkrenn/singularity-analysis-lean` | 43 | 0.18 MiB | `98d94e1e` | `bundles/dkrenn__singularity-analysis-lean.tar.gz` |
 | `dtarkent2-sys/gaussian-mixture-modes-direct-sum` | 43 | 0.12 MiB | `ab3621e2` | `bundles/dtarkent2-sys__gaussian-mixture-modes-direct-sum.tar.gz` |
 | `formal-audit/lean4-numpy-hypergeometric` | 43 | 0.07 MiB | `d4faf80a` | `bundles/formal-audit__lean4-numpy-hypergeometric.tar.gz` |
