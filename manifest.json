@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2027-01-01T00:49:15Z",
+  "updated_at_utc": "2027-01-01T00:49:21Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -3323,7 +3323,7 @@
       "lean_files": 35,
       "sha256": "d8cac48d81401ead3aecb3f5190ec53cccdfde0534c3e7f23a5ebf10e5d7dcba",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T18:34:17Z"
+      "updated_at_utc": "2027-01-01T00:49:16Z"
     },
     "leanprover/lean-eval-leaderboard": {
       "full_name": "leanprover/lean-eval-leaderboard",
@@ -24005,13 +24005,13 @@
     },
     "1-13rm0d/sublemma": {
       "full_name": "1-13rm0d/sublemma",
-      "head_sha": "acdf3b497f6bdbf4f665d623b90a85e126c406a6",
+      "head_sha": "fd6e0adf7f3b0d28e5ae892f7bb2c9dea702afb9",
       "bundle": "bundles/1-13rm0d__sublemma.tar.gz",
-      "bundle_bytes": 853756,
+      "bundle_bytes": 853767,
       "lean_files": 60,
-      "sha256": "4e13f2a451a5a8d6c9d664195701ff41a96c31593da28b165b61b759d8e503a7",
+      "sha256": "3e6e75ddaad121afbc1b81ff2762b29cb356a16c57e454cd8ec1dd77b80a11a2",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T18:34:18Z"
+      "updated_at_utc": "2027-01-01T00:49:17Z"
     },
     "VanGogh7777/c201-lean": {
       "full_name": "VanGogh7777/c201-lean",
@@ -44001,7 +44001,7 @@
       "lean_files": 48,
       "sha256": "2241bbf10183b02ebee82fe4c9dd66a8f5736dd789bf217b204a5502d4fa42f8",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T18:34:17Z"
+      "updated_at_utc": "2027-01-01T00:49:15Z"
     },
     "haruhisa-enomoto/extriangulated-triangulated-embedding": {
       "full_name": "haruhisa-enomoto/extriangulated-triangulated-embedding",
@@ -54185,13 +54185,13 @@
     },
     "Grativy6/peer-review": {
       "full_name": "Grativy6/peer-review",
-      "head_sha": "5d9460b10f67be3fe848e0f3b538a772537f622b",
+      "head_sha": "6c62f917101663851d4679e0620a3c8dbc549912",
       "bundle": "bundles/Grativy6__peer-review.tar.gz",
-      "bundle_bytes": 518296,
+      "bundle_bytes": 527584,
       "lean_files": 348,
-      "sha256": "5716f16e5c6cb3b63299352ad432133a505dd7670832807f7247e5d58450899b",
+      "sha256": "260a1987c40eee5b2a40ea7699e671bd49f50c5d18eb7e905774a04cebdc5fbb",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T18:34:20Z"
+      "updated_at_utc": "2027-01-01T00:49:19Z"
     },
     "lacker/kata": {
       "full_name": "lacker/kata",
@@ -58365,13 +58365,13 @@
     },
     "hyperpolymath/jtv-lang": {
       "full_name": "hyperpolymath/jtv-lang",
-      "head_sha": "539754391400161612d932c191fdb426607c1847",
+      "head_sha": "7d6825918ac6378f8595cecd1612c5290cf0531d",
       "bundle": "bundles/hyperpolymath__jtv-lang.tar.gz",
-      "bundle_bytes": 48816,
+      "bundle_bytes": 48817,
       "lean_files": 12,
-      "sha256": "dedccbdd9b19f8d7dcac096e3dc2853e2fb3389b10c6382a23808fa6397ef45b",
+      "sha256": "79d56a3a00099f295e323de730fd224c9d6a4404fb5dd8935113d58ade3f2ed4",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T18:34:18Z"
+      "updated_at_utc": "2027-01-01T00:49:17Z"
     },
     "opencompl/lean-mlir-old": {
       "full_name": "opencompl/lean-mlir-old",
@@ -58415,13 +58415,13 @@
     },
     "ethereum/eth-xmss-vrf": {
       "full_name": "ethereum/eth-xmss-vrf",
-      "head_sha": "9fecc3ce987f890132b48a9708e29dfa5fb3d0dd",
+      "head_sha": "f5935cff2d0be92a35721a4c8ebf5487c7758dcf",
       "bundle": "bundles/ethereum__eth-xmss-vrf.tar.gz",
-      "bundle_bytes": 675784,
+      "bundle_bytes": 675800,
       "lean_files": 255,
-      "sha256": "6a1bd36d390aa45d985f3b3fa161b3cf11ea2dc5c81301ec33a22a0b27b4ddeb",
+      "sha256": "8e78ecb6c4b5b17cc8b746603ab8f12479f8bf245b1e21fab41cd8b1e02e9aff",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T18:34:18Z"
+      "updated_at_utc": "2027-01-01T00:49:17Z"
     },
     "dmarzzz/zk-payments-confetti": {
       "full_name": "dmarzzz/zk-payments-confetti",
@@ -61055,13 +61055,13 @@
     },
     "dcgrosi/GroTeckMathe": {
       "full_name": "dcgrosi/GroTeckMathe",
-      "head_sha": "00186656411efed42cf30faf6bc86c3e26584d4f",
+      "head_sha": "37efe0349f72c3b17a07eb2d139fc408010cada6",
       "bundle": "bundles/dcgrosi__GroTeckMathe.tar.gz",
-      "bundle_bytes": 73365,
+      "bundle_bytes": 73369,
       "lean_files": 43,
-      "sha256": "869d4dae878ed8ffc05e015b1dd44a7afdad855e7eecfe06a6d5575afed65604",
+      "sha256": "d543b28a01e2a162b717f7a218b86fa32648a6c80b0f3dee4d5b074d104afaf0",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T18:34:17Z"
+      "updated_at_utc": "2027-01-01T00:49:16Z"
     },
     "extism/lean4-sdk": {
       "full_name": "extism/lean4-sdk",
@@ -67151,7 +67151,7 @@
       "lean_files": 3,
       "sha256": "d0bcbb6be47c873fab777704b3c19eb5ea73f8c123a7b21fcdfbe8da2495d7e1",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T18:34:17Z"
+      "updated_at_utc": "2027-01-01T00:49:16Z"
     },
     "mengqilu26-ops/relativity-theorems-lean": {
       "full_name": "mengqilu26-ops/relativity-theorems-lean",
@@ -67281,7 +67281,7 @@
       "lean_files": 227,
       "sha256": "61c1955817067fd3d60e1904fc0258b9ed3020d1db93f6c16ec2c32758a60dc9",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T18:34:18Z"
+      "updated_at_utc": "2027-01-01T00:49:17Z"
     },
     "Liangebra/leanduet": {
       "full_name": "Liangebra/leanduet",
@@ -69525,13 +69525,13 @@
     },
     "narumiruna/optimlib": {
       "full_name": "narumiruna/optimlib",
-      "head_sha": "cbb2b4af418fd7c03b92ddd0ebbb9acd14f22eed",
+      "head_sha": "a02f2e6af114c648842afe59e2c9fce98b2cbbb9",
       "bundle": "bundles/narumiruna__optimlib.tar.gz",
-      "bundle_bytes": 1262406,
+      "bundle_bytes": 1264126,
       "lean_files": 706,
-      "sha256": "282aa3c9681138fe1c21aa88747a7965d622c66471a0e3ce6a8c8d4da7f472e1",
+      "sha256": "ffc8fc15df63352514138f056b5d204710558dfabe914bc1ada4ca819ccf52e4",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T18:34:18Z"
+      "updated_at_utc": "2027-01-01T00:49:17Z"
     },
     "iQua/li-li-conjecture": {
       "full_name": "iQua/li-li-conjecture",
@@ -69981,7 +69981,7 @@
       "lean_files": 114,
       "sha256": "63d790d46cfa087bcefd61fdb6422640d90a52176fab51a53a7b83b6fb1d9678",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T18:34:18Z"
+      "updated_at_utc": "2027-01-01T00:49:17Z"
     },
     "hexproofdev/coprime": {
       "full_name": "hexproofdev/coprime",
@@ -73731,7 +73731,7 @@
       "lean_files": 29,
       "sha256": "6f50674d73152c6ab103e04e793d105318c3ed51271eebcf3dac1663b4226078",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T18:34:17Z"
+      "updated_at_utc": "2027-01-01T00:49:16Z"
     },
     "richardsondx/lean-british-columbia-law": {
       "full_name": "richardsondx/lean-british-columbia-law",
@@ -73741,7 +73741,7 @@
       "lean_files": 41,
       "sha256": "dc0fcf704d9de25380f41588b27b11b5fe0111b03ef51caafcec7e24277882c8",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T18:34:17Z"
+      "updated_at_utc": "2027-01-01T00:49:16Z"
     },
     "inSeas0n/constellation-core": {
       "full_name": "inSeas0n/constellation-core",
@@ -73851,7 +73851,7 @@
       "lean_files": 68,
       "sha256": "c3ba60240a44e6b29344c5ef8c9ea231045d2a78ffb6aaa60f9b53a692f5b05a",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T18:34:19Z"
+      "updated_at_utc": "2027-01-01T00:49:18Z"
     },
     "zerc20io/zkLeanVM": {
       "full_name": "zerc20io/zkLeanVM",
@@ -73905,13 +73905,13 @@
     },
     "jdmarlow86/relatics": {
       "full_name": "jdmarlow86/relatics",
-      "head_sha": "4e0f44fac836f0966abb68d8f469b3c1395c47b8",
+      "head_sha": "c0e0e02a9acad636d0d004078a29e9ef1030cddf",
       "bundle": "bundles/jdmarlow86__relatics.tar.gz",
-      "bundle_bytes": 55330,
+      "bundle_bytes": 57593,
       "lean_files": 3,
-      "sha256": "c5b69859d36f9cda05611709779b9647753a34386941769abaa67cafd0569401",
+      "sha256": "0c00af6bb6c086d97f35be0ae3220ad11581d5a4fd23488674851457b3e188c8",
       "status": "updated",
-      "updated_at_utc": "2026-12-31T18:34:19Z"
+      "updated_at_utc": "2027-01-01T00:49:18Z"
     },
     "RFT-SIRM/RFT-P-vs-NP": {
       "full_name": "RFT-SIRM/RFT-P-vs-NP",
