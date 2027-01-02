@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2027-01-02T06:41:15Z",
+  "updated_at_utc": "2027-01-02T06:41:20Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -28545,13 +28545,13 @@
     },
     "mathdiscoveries/indefinite-symmetric-rlct": {
       "full_name": "mathdiscoveries/indefinite-symmetric-rlct",
-      "head_sha": "1b5150fadb54f9ded30ac372d145ec651006f250",
+      "head_sha": "33528453c1441eab9bf841d78cf315a4cee20bd4",
       "bundle": "bundles/mathdiscoveries__indefinite-symmetric-rlct.tar.gz",
-      "bundle_bytes": 171357,
+      "bundle_bytes": 171414,
       "lean_files": 14,
-      "sha256": "5399fc5a2eab15badfd5a9d0a17cd90a6ae4cd0356878587ddeec271bd12f322",
+      "sha256": "68d1494f78d22313e0edc0539c5442f316506d550285213b387d64d36695a282",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:42:21Z"
+      "updated_at_utc": "2027-01-02T06:39:48Z"
     },
     "joangorting/ainders-chvatal-sankoff-31b-palomar": {
       "full_name": "joangorting/ainders-chvatal-sankoff-31b-palomar",
@@ -33165,13 +33165,13 @@
     },
     "mathdiscoveries/finite-rank-c0-subspaces-norm-attaining": {
       "full_name": "mathdiscoveries/finite-rank-c0-subspaces-norm-attaining",
-      "head_sha": "73a49581c325cf0b77c781e588307c7a042cc682",
+      "head_sha": "0074d300beff15ac516cfda9b40d587923faca55",
       "bundle": "bundles/mathdiscoveries__finite-rank-c0-subspaces-norm-attaining.tar.gz",
-      "bundle_bytes": 246473,
+      "bundle_bytes": 246445,
       "lean_files": 26,
-      "sha256": "f3af0b359d42c3ce7f5370f23ece0abe25187627120888442a0c4b5b38fb76f8",
+      "sha256": "7d5773bae811ff99683855baab49268bb497c882633d84bb43bf3eee34f6aa24",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T18:36:21Z"
+      "updated_at_utc": "2027-01-02T06:39:50Z"
     },
     "JJYYY-JJY/lean-normal-forms": {
       "full_name": "JJYYY-JJY/lean-normal-forms",
@@ -36005,13 +36005,13 @@
     },
     "mathdiscoveries/finite-dim-spaces-with-index-zero-and-second-index-one": {
       "full_name": "mathdiscoveries/finite-dim-spaces-with-index-zero-and-second-index-one",
-      "head_sha": "6309b52e579dd52e4b235ff604225063a61807f1",
+      "head_sha": "3a9170bab7abccb0520cc2b3bdd034c013346a67",
       "bundle": "bundles/mathdiscoveries__finite-dim-spaces-with-index-zero-and-second-index-one.tar.gz",
-      "bundle_bytes": 79039,
+      "bundle_bytes": 79049,
       "lean_files": 29,
-      "sha256": "d78820b58726510e36c1be122e0e8fe90e0e84219d1bd60aba073d54ce1db4e5",
+      "sha256": "bf92a9d67e03a9a86189b7d07643549797353026b1e31384f2177743f384a181",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T12:37:11Z"
+      "updated_at_utc": "2027-01-02T06:39:48Z"
     },
     "mathdiscoveries/arxiv-2102-04957-turan-problems-for-k-geodetic-synthesis": {
       "full_name": "mathdiscoveries/arxiv-2102-04957-turan-problems-for-k-geodetic-synthesis",
@@ -36195,13 +36195,13 @@
     },
     "mathdiscoveries/ew-tableaux-zero-columns": {
       "full_name": "mathdiscoveries/ew-tableaux-zero-columns",
-      "head_sha": "c0a75446362d97ad89d8e81a0b571ff352b75dbe",
+      "head_sha": "dd8629536a2f0c2e7207562ca90df8b043432fc9",
       "bundle": "bundles/mathdiscoveries__ew-tableaux-zero-columns.tar.gz",
-      "bundle_bytes": 125065,
+      "bundle_bytes": 125685,
       "lean_files": 10,
-      "sha256": "0ea26a80d239d0161bb043be20afd8653b00b32cfc45b50f9f7f23a155e967ba",
+      "sha256": "56df48e3f36115510b835fcf9d86be6a71e10c871c1fb400eece8d84dd81177b",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T18:36:21Z"
+      "updated_at_utc": "2027-01-02T06:39:49Z"
     },
     "ehrlich-b/euclidean-jordan": {
       "full_name": "ehrlich-b/euclidean-jordan",
@@ -47295,13 +47295,13 @@
     },
     "mysticflounder/schur-centred-bound": {
       "full_name": "mysticflounder/schur-centred-bound",
-      "head_sha": "bc0038409fccc33e9bc94a1f241781cb85b9a70c",
+      "head_sha": "0d8ba9edae7721e168c2b131e53184b743afb853",
       "bundle": "bundles/mysticflounder__schur-centred-bound.tar.gz",
-      "bundle_bytes": 24376,
+      "bundle_bytes": 24378,
       "lean_files": 7,
-      "sha256": "a1af3e3358442403055d0e9b9c280d972bd0cd568411d22c9c3244eb4ef57b86",
+      "sha256": "7d5206af0f0ecd63ef35534f31ef04b82c6a611412874f07ee24bae9bdbc91d9",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T12:34:39Z"
+      "updated_at_utc": "2027-01-02T06:39:49Z"
     },
     "AItoBit/continuum-hypothesis-lean4": {
       "full_name": "AItoBit/continuum-hypothesis-lean4",
@@ -64295,13 +64295,13 @@
     },
     "grenadeComing/formal-conjectures-proofs": {
       "full_name": "grenadeComing/formal-conjectures-proofs",
-      "head_sha": "e6100be5dce70fb05c78ad538aff86c937123d81",
+      "head_sha": "d0e1279f131b347954ec83166be8147f1d17f272",
       "bundle": "bundles/grenadeComing__formal-conjectures-proofs.tar.gz",
-      "bundle_bytes": 229027,
-      "lean_files": 39,
-      "sha256": "635c3e690305e9d76a874fe68e7ca6edc6182aee5e0ecb3ce27101f20e7093be",
+      "bundle_bytes": 286029,
+      "lean_files": 46,
+      "sha256": "5ffa6819f4c2be63c8cd32042e2d88ef868f81983763233bea524c73d4b87029",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T12:38:35Z"
+      "updated_at_utc": "2027-01-02T06:39:49Z"
     },
     "qedcheck/qedcheck": {
       "full_name": "qedcheck/qedcheck",
@@ -75532,6 +75532,96 @@
       "sha256": "a2e113449fe52d0048f3625854f842456493a1f85fb25e8f75eddd407e2e8a77",
       "status": "updated",
       "updated_at_utc": "2027-01-02T06:39:48Z"
+    },
+    "mathdiscoveries/extremal-cyclic-orders-2-2-matrix-products": {
+      "full_name": "mathdiscoveries/extremal-cyclic-orders-2-2-matrix-products",
+      "head_sha": "61c1c87ab7247346592de7326784d3082d085bcd",
+      "bundle": "bundles/mathdiscoveries__extremal-cyclic-orders-2-2-matrix-products.tar.gz",
+      "bundle_bytes": 110088,
+      "lean_files": 21,
+      "sha256": "77bac4eacea97109e589b6cd427209b311fb64c6826ac78ff94f9d6b608e7864",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:48Z"
+    },
+    "luizbizzio/covering-papers": {
+      "full_name": "luizbizzio/covering-papers",
+      "head_sha": "92048e7a666e1892b7b6c5c625ace144f2bf50b4",
+      "bundle": "bundles/luizbizzio__covering-papers.tar.gz",
+      "bundle_bytes": 44501,
+      "lean_files": 24,
+      "sha256": "8d7c7af8e5f294cceb8147fd30ec921eefc021cec7dffa7771f4a35fb448a642",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:48Z"
+    },
+    "carlok/moebius-transcendental-lean": {
+      "full_name": "carlok/moebius-transcendental-lean",
+      "head_sha": "a356490e0d09cfb061f21793242c086a5979568a",
+      "bundle": "bundles/carlok__moebius-transcendental-lean.tar.gz",
+      "bundle_bytes": 13842,
+      "lean_files": 6,
+      "sha256": "8fbf773c09a90d4f279fbc3a6e99403c74a08dcd8465e8acdcdf4f821cbb14a1",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:49Z"
+    },
+    "ad-he-nx/symmetric-rendezvous-lean": {
+      "full_name": "ad-he-nx/symmetric-rendezvous-lean",
+      "head_sha": "e92ad7039fd290e1ec249712407384f43b60b9f2",
+      "bundle": "bundles/ad-he-nx__symmetric-rendezvous-lean.tar.gz",
+      "bundle_bytes": 33762,
+      "lean_files": 6,
+      "sha256": "e9916551505479423a424cdbce2a73aca86ce5c1d10d6b81ffd7ee24c7780544",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:49Z"
+    },
+    "0thernes/erdos-142-odd-cycle-infinite-family": {
+      "full_name": "0thernes/erdos-142-odd-cycle-infinite-family",
+      "head_sha": "23820f8ac766a0b7acc12786d09a3b7a3bdef124",
+      "bundle": "bundles/0thernes__erdos-142-odd-cycle-infinite-family.tar.gz",
+      "bundle_bytes": 88761,
+      "lean_files": 12,
+      "sha256": "9915677d9d7e80885c860bf4b1b653f257869cfa4492875a5a768ce0cee12b7b",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:49Z"
+    },
+    "paiml/aprender-lean": {
+      "full_name": "paiml/aprender-lean",
+      "head_sha": "8a15b708b2401171c6e6565b5db9f61bca6e4bdd",
+      "bundle": "bundles/paiml__aprender-lean.tar.gz",
+      "bundle_bytes": 90567,
+      "lean_files": 66,
+      "sha256": "85bdbdfe02b4fc7f463b9c4117866c823fefc0ba8e93042b98b8b01f71dcaa7f",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:49Z"
+    },
+    "0thernes/erdos-142-planar-notch-obstruction": {
+      "full_name": "0thernes/erdos-142-planar-notch-obstruction",
+      "head_sha": "b080f13d7d2ae02e0fc2ddd4fe5762d6230ee771",
+      "bundle": "bundles/0thernes__erdos-142-planar-notch-obstruction.tar.gz",
+      "bundle_bytes": 43417,
+      "lean_files": 13,
+      "sha256": "ce7609c7e7bfe1118964f53fb9b280bd47bb9226173237384f784ae1700c16ac",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:49Z"
+    },
+    "0thernes/erdos-142-behrend-4c-world-record": {
+      "full_name": "0thernes/erdos-142-behrend-4c-world-record",
+      "head_sha": "52d3cfa9d90fc1fc72af65f3c2335e0ef2fe7cd3",
+      "bundle": "bundles/0thernes__erdos-142-behrend-4c-world-record.tar.gz",
+      "bundle_bytes": 15647,
+      "lean_files": 9,
+      "sha256": "d35a7fa8dab747f744eae740a84bc5dcc37a9fb9e4fe7e293828f921d5d213ef",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:49Z"
+    },
+    "mathdiscoveries/exact-loss-rate-exercise-dates-chosen-one-time": {
+      "full_name": "mathdiscoveries/exact-loss-rate-exercise-dates-chosen-one-time",
+      "head_sha": "7c3ed3e437aceb47656846fd8339d06e7e5173bc",
+      "bundle": "bundles/mathdiscoveries__exact-loss-rate-exercise-dates-chosen-one-time.tar.gz",
+      "bundle_bytes": 172759,
+      "lean_files": 57,
+      "sha256": "f182616a93bba7ca91828c0981b76a5251705634f1e487a6b57c1a7c199dc571",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:49Z"
     }
   }
 }
