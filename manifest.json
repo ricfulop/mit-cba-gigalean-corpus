@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2027-01-02T06:39:27Z",
+  "updated_at_utc": "2027-01-02T06:39:32Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -17415,13 +17415,13 @@
     },
     "rbethencourt/wowii-434d-proof": {
       "full_name": "rbethencourt/wowii-434d-proof",
-      "head_sha": "7331f349f784468c793ece40770215d3821a7b3f",
+      "head_sha": "1d8920ab8d814fbdaffc02a2361532d153c931bb",
       "bundle": "bundles/rbethencourt__wowii-434d-proof.tar.gz",
-      "bundle_bytes": 14055,
+      "bundle_bytes": 14051,
       "lean_files": 5,
-      "sha256": "b134ad6535c749b0747fe6803f9aa938ab0d7d755826d839df8d47fc4a293dbb",
+      "sha256": "64bcc9ddf62365328b86be7a428451ca1b73eaa1384afbd776d8f32b98552453",
       "status": "updated",
-      "updated_at_utc": "2026-12-15T00:55:25Z"
+      "updated_at_utc": "2027-01-02T06:39:28Z"
     },
     "mimaowang/knuth-minimum-proposals": {
       "full_name": "mimaowang/knuth-minimum-proposals",
@@ -63785,13 +63785,13 @@
     },
     "limaries30/RLControlLib": {
       "full_name": "limaries30/RLControlLib",
-      "head_sha": "d69fcab75d44d55787ae8f3bcc76be88f251eb7c",
+      "head_sha": "87f9348bf24ee028a09fac141db46e5703e81838",
       "bundle": "bundles/limaries30__RLControlLib.tar.gz",
-      "bundle_bytes": 7030,
-      "lean_files": 3,
-      "sha256": "7e4d5642ac935b65acbcb0ea2401f73f5eb13b47a75a114798df28eedc4eebbf",
+      "bundle_bytes": 8485,
+      "lean_files": 6,
+      "sha256": "64ec5f285e526028a5b741ff19d484633cb00253b4171557e9ab3a4c69c7ed8d",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T18:36:15Z"
+      "updated_at_utc": "2027-01-02T06:39:27Z"
     },
     "adolfont/learning-lean": {
       "full_name": "adolfont/learning-lean",
@@ -74492,6 +74492,136 @@
       "sha256": "d355b36523427f7170149c31c80ea3188e4715317b87cbc75f7e74e96cda6aa5",
       "status": "updated",
       "updated_at_utc": "2027-01-02T06:39:27Z"
+    },
+    "theslyprofessor/palomar-c3c-v3": {
+      "full_name": "theslyprofessor/palomar-c3c-v3",
+      "head_sha": "398b748ab52b2d16d60cb726159ca4822c4a4b17",
+      "bundle": "bundles/theslyprofessor__palomar-c3c-v3.tar.gz",
+      "bundle_bytes": 33710,
+      "lean_files": 2,
+      "sha256": "d81dd4df24c2a36d3eaa702416decc914e89e91052be675c705bb2fa9ebd9212",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:27Z"
+    },
+    "liuhua3251/diophantine-1-3-8-unique": {
+      "full_name": "liuhua3251/diophantine-1-3-8-unique",
+      "head_sha": "a8429e67897024d8b0a89c6e64be144e969c1e0f",
+      "bundle": "bundles/liuhua3251__diophantine-1-3-8-unique.tar.gz",
+      "bundle_bytes": 20121,
+      "lean_files": 7,
+      "sha256": "9cf4e0106d9bb952be1b9dc6c98998f908297dea48c5133428d29ecc46e613c8",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:27Z"
+    },
+    "ValentinStrach/latin-transversals-covers": {
+      "full_name": "ValentinStrach/latin-transversals-covers",
+      "head_sha": "cd3eba8550fbce5de70161fd24348e756d1b3f55",
+      "bundle": "bundles/ValentinStrach__latin-transversals-covers.tar.gz",
+      "bundle_bytes": 17611,
+      "lean_files": 4,
+      "sha256": "f78bb1f23355fe4fa5bc59b8737ebab3fe40d0d623b0516cb8053804dd7f1cac",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:27Z"
+    },
+    "Javilop/erdos-142-six-term-profile": {
+      "full_name": "Javilop/erdos-142-six-term-profile",
+      "head_sha": "6b5cf1e67d5a1fb7c8d60fb0bce87c1126ab6881",
+      "bundle": "bundles/Javilop__erdos-142-six-term-profile.tar.gz",
+      "bundle_bytes": 12896,
+      "lean_files": 5,
+      "sha256": "8f5f9cd7c660848bfff88fe1e9363170382938345e2c7ea27ef2967b589b7a57",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:27Z"
+    },
+    "ValentinStrach/inverting-distances": {
+      "full_name": "ValentinStrach/inverting-distances",
+      "head_sha": "a416b5befbda6def3e3d665432efc5aa2b2d5abd",
+      "bundle": "bundles/ValentinStrach__inverting-distances.tar.gz",
+      "bundle_bytes": 17475,
+      "lean_files": 4,
+      "sha256": "3497487f448a7d6946224be19b492c2d70bb4b0ffc4655e46e8502834d426e61",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:28Z"
+    },
+    "hbghlyj/hall-coordinatization": {
+      "full_name": "hbghlyj/hall-coordinatization",
+      "head_sha": "b6bf1b7b1e997f7bd40f245351d794c617410b14",
+      "bundle": "bundles/hbghlyj__hall-coordinatization.tar.gz",
+      "bundle_bytes": 16707,
+      "lean_files": 5,
+      "sha256": "367e576413765226dbb874a6aae8648c1aae1d3d0e09f5f4f111d03702d764bc",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:28Z"
+    },
+    "Javilop/erdos-332-four-bit-windows": {
+      "full_name": "Javilop/erdos-332-four-bit-windows",
+      "head_sha": "b663e737b0a943bc45b75295255a36c733765cea",
+      "bundle": "bundles/Javilop__erdos-332-four-bit-windows.tar.gz",
+      "bundle_bytes": 20947,
+      "lean_files": 3,
+      "sha256": "34885e2c4216b52eda1a55db7567414ed593d1a531c6a3536e958952090d2e13",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:28Z"
+    },
+    "ValentinStrach/hexagon-half-size-covers": {
+      "full_name": "ValentinStrach/hexagon-half-size-covers",
+      "head_sha": "6a779f79057c18d42cb38f3292403d8b051ffd43",
+      "bundle": "bundles/ValentinStrach__hexagon-half-size-covers.tar.gz",
+      "bundle_bytes": 12216,
+      "lean_files": 3,
+      "sha256": "7fae7591910078da7b1979b2cfb91d5111287388bdf66b4b2ffdd5b5e4064644",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:28Z"
+    },
+    "ValentinStrach/rainbow-rectangles": {
+      "full_name": "ValentinStrach/rainbow-rectangles",
+      "head_sha": "b7ac09f9fb1770b72fd82b93ef7845ebc8231a09",
+      "bundle": "bundles/ValentinStrach__rainbow-rectangles.tar.gz",
+      "bundle_bytes": 15629,
+      "lean_files": 4,
+      "sha256": "4bd66e4c142ecca9bf6b6583a99cd763ee21e8bd3498be91d5bab6e9200def93",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:28Z"
+    },
+    "liuhua3251/descartes-cubefree-lt-seven": {
+      "full_name": "liuhua3251/descartes-cubefree-lt-seven",
+      "head_sha": "f914877114834cd3b2b057bcdb76b49145ca2d31",
+      "bundle": "bundles/liuhua3251__descartes-cubefree-lt-seven.tar.gz",
+      "bundle_bytes": 22323,
+      "lean_files": 8,
+      "sha256": "cd1dde2227456234f5cf9398ebee6b3d87511ce6f82c7cf906681a43f653e4cf",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:28Z"
+    },
+    "ValentinStrach/toroidal-queens": {
+      "full_name": "ValentinStrach/toroidal-queens",
+      "head_sha": "c4a0b39991b3c6780ed83407851a8405b563b074",
+      "bundle": "bundles/ValentinStrach__toroidal-queens.tar.gz",
+      "bundle_bytes": 11835,
+      "lean_files": 4,
+      "sha256": "f79045aaa39cd41405ef5ef86eb6b51a98c7cd03ee25427c5c2dbd436e102656",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:28Z"
+    },
+    "nakanoh/wowii-180-bipartite": {
+      "full_name": "nakanoh/wowii-180-bipartite",
+      "head_sha": "ff3c5a7cd07d2891c0f455463a7b695501a0315b",
+      "bundle": "bundles/nakanoh__wowii-180-bipartite.tar.gz",
+      "bundle_bytes": 15460,
+      "lean_files": 2,
+      "sha256": "849aee8057ec6d5a8fd7ddbea90fb83a07e94122e3e33491ffeb42427254ce2b",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:28Z"
+    },
+    "nakanoh/green-open-problems-lean": {
+      "full_name": "nakanoh/green-open-problems-lean",
+      "head_sha": "bbcbe7a486774e120732aa4537b5a02e9e7b36d5",
+      "bundle": "bundles/nakanoh__green-open-problems-lean.tar.gz",
+      "bundle_bytes": 11163,
+      "lean_files": 2,
+      "sha256": "d8de838376885b0df15acfe1a3e21b21dcbb763c7693f52bd4d12ff282401abc",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:28Z"
     }
   }
 }
