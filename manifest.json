@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2027-01-02T06:41:20Z",
+  "updated_at_utc": "2027-01-02T06:41:25Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -12505,13 +12505,13 @@
     },
     "DICTOR-Master/goldberg-revisited-lean": {
       "full_name": "DICTOR-Master/goldberg-revisited-lean",
-      "head_sha": "70588cf3202d223eef2540ddc847f7e55285688b",
+      "head_sha": "3f21f16ee46a950372e2105702f3dd59f3a65201",
       "bundle": "bundles/DICTOR-Master__goldberg-revisited-lean.tar.gz",
-      "bundle_bytes": 254563,
+      "bundle_bytes": 254627,
       "lean_files": 67,
-      "sha256": "b9ffb84407816843b4f7f820dc3a2240a4f3a0eac5ac7172293138c24c7f4c2c",
+      "sha256": "1af1b288cdc2c2c69180a3b30b86d0102ef690f8bb9125e7f85fea1bdf79a333",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T06:42:38Z"
+      "updated_at_utc": "2027-01-02T06:39:51Z"
     },
     "imperialsailren-netizen/erdos-161-lean": {
       "full_name": "imperialsailren-netizen/erdos-161-lean",
@@ -20125,13 +20125,13 @@
     },
     "DICTOR-Master/dicto-heptahedra-networks-lean": {
       "full_name": "DICTOR-Master/dicto-heptahedra-networks-lean",
-      "head_sha": "15764f30d15e59541bfb04a646fc45c2cb0d798e",
+      "head_sha": "d2aa2ad3949dde6cd5a919487343b4184ebe4b46",
       "bundle": "bundles/DICTOR-Master__dicto-heptahedra-networks-lean.tar.gz",
-      "bundle_bytes": 106950,
+      "bundle_bytes": 107034,
       "lean_files": 24,
-      "sha256": "52f4ab21118c69f7819472e397f731a28cf98e87c2f73690267bdbea9361dd33",
+      "sha256": "481eb408d63319bbcb2d0d212584ae669a8eeb545fdf5ba1cbc4f244b20e2410",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:01Z"
+      "updated_at_utc": "2027-01-02T06:39:50Z"
     },
     "atp89/williamson-bazavov-order-transfer": {
       "full_name": "atp89/williamson-bazavov-order-transfer",
@@ -26145,13 +26145,13 @@
     },
     "DICTOR-Master/held-by-shape-lean": {
       "full_name": "DICTOR-Master/held-by-shape-lean",
-      "head_sha": "02c8f177552e6f87da65ae8a6b16f092b4fdbf1b",
+      "head_sha": "24e75e77bc7ead2fcf771b78660609c6f694edcc",
       "bundle": "bundles/DICTOR-Master__held-by-shape-lean.tar.gz",
-      "bundle_bytes": 196491,
+      "bundle_bytes": 196557,
       "lean_files": 38,
-      "sha256": "386c55bf71761f5978ba564efe33206977febf7df21afd6031967981391c29e8",
+      "sha256": "3989b655f62c86d388ab8858f4fa0c8cedfc18a1c4aae24ea60223e95d0e0f56",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:18Z"
+      "updated_at_utc": "2027-01-02T06:39:51Z"
     },
     "TWildberger/jsp-000657-erdos800": {
       "full_name": "TWildberger/jsp-000657-erdos800",
@@ -36015,13 +36015,13 @@
     },
     "mathdiscoveries/arxiv-2102-04957-turan-problems-for-k-geodetic-synthesis": {
       "full_name": "mathdiscoveries/arxiv-2102-04957-turan-problems-for-k-geodetic-synthesis",
-      "head_sha": "c889b0f08ae8b1ce7cecce94d8e5d7ebe328214f",
+      "head_sha": "7b599e3b7069f4570c820fea358eab14ef20c5c5",
       "bundle": "bundles/mathdiscoveries__arxiv-2102-04957-turan-problems-for-k-geodetic-synthesis.tar.gz",
-      "bundle_bytes": 181083,
+      "bundle_bytes": 181194,
       "lean_files": 15,
-      "sha256": "136ffe392ee847e5a22f7d0d48b0151a1ad172576e26de3ebe692cb898f2afcf",
+      "sha256": "caca49766e38fdd0b5bef2429e93221ebd5642cb2a0b2c2538b43c18c6e9081e",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T18:36:21Z"
+      "updated_at_utc": "2027-01-02T06:39:50Z"
     },
     "aniket-basu-roy/coloring-rectangles-lean": {
       "full_name": "aniket-basu-roy/coloring-rectangles-lean",
@@ -36275,13 +36275,13 @@
     },
     "DICTOR-Master/goldberg-revisited-tetrahedra-lean": {
       "full_name": "DICTOR-Master/goldberg-revisited-tetrahedra-lean",
-      "head_sha": "f82d591067ad78d0eb65e01f13eb798069219a52",
+      "head_sha": "c059d9c818a7e7b648df66ce539014684844c4cb",
       "bundle": "bundles/DICTOR-Master__goldberg-revisited-tetrahedra-lean.tar.gz",
-      "bundle_bytes": 175929,
+      "bundle_bytes": 175973,
       "lean_files": 45,
-      "sha256": "b51101989cccbf25cdf3e1d4d8970af50c03239aa176eb093eeebb8e2ed01ba1",
+      "sha256": "4b3c11446c5291fa93ead5b381243d2d970d97421fc763545bb2547128c06080",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T06:42:38Z"
+      "updated_at_utc": "2027-01-02T06:39:51Z"
     },
     "kyleglsn22-spec/Erdos757-palomar": {
       "full_name": "kyleglsn22-spec/Erdos757-palomar",
@@ -43685,13 +43685,13 @@
     },
     "DICTOR-Master/dehn-packets-lean": {
       "full_name": "DICTOR-Master/dehn-packets-lean",
-      "head_sha": "e8339f0e7cea6cb5ae0cdb199702e5b43b302e06",
+      "head_sha": "6398731c54e171376425e3694f56e8aa3d05c7c8",
       "bundle": "bundles/DICTOR-Master__dehn-packets-lean.tar.gz",
-      "bundle_bytes": 203318,
+      "bundle_bytes": 203381,
       "lean_files": 48,
-      "sha256": "4f7593d5095db9777765f0edc72f3436edbba725a850d2f34d164c60b3381fa8",
+      "sha256": "e5b267d5c9bad1bd6736ba9f4c5e990906ff71191fa4cdc0183b8069a4e1e4ef",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T00:44:31Z"
+      "updated_at_utc": "2027-01-02T06:39:50Z"
     },
     "roos-j/lean-twisted": {
       "full_name": "roos-j/lean-twisted",
@@ -54105,13 +54105,13 @@
     },
     "hyperpolymath/gnpl": {
       "full_name": "hyperpolymath/gnpl",
-      "head_sha": "a9a32ecb085ab45689a5b108bdd51f567bdd60f6",
+      "head_sha": "fcc6f40ae9ea02fb396274330c446b3a59cac69b",
       "bundle": "bundles/hyperpolymath__gnpl.tar.gz",
-      "bundle_bytes": 90600,
+      "bundle_bytes": 90611,
       "lean_files": 48,
-      "sha256": "70572ede8bd735e0228112296f8645c0673fd6683fd3398a4dbb984b17c54f31",
+      "sha256": "a82275438f4f964ac9c710cee6488300b8eb91af73a7efe726c1dd9a9b938895",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:42:22Z"
+      "updated_at_utc": "2027-01-02T06:39:51Z"
     },
     "KhaiHoanMath/hasse-power-bases-lean": {
       "full_name": "KhaiHoanMath/hasse-power-bases-lean",
@@ -72025,13 +72025,13 @@
     },
     "darshi1337/leaventex": {
       "full_name": "darshi1337/leaventex",
-      "head_sha": "51aae9eef32f81404c5558b8738f80e674c359dc",
+      "head_sha": "33d3c801ef11f06ecb75876e68aeefe156807572",
       "bundle": "bundles/darshi1337__leaventex.tar.gz",
-      "bundle_bytes": 21800,
-      "lean_files": 19,
-      "sha256": "6ae1ba999302d320040e6c20d89cb5bfcd00a5a18d21eb9233ac74aac153609a",
+      "bundle_bytes": 25948,
+      "lean_files": 20,
+      "sha256": "7676dd0712055bc92e7c6c076393341e720f251aa077ffaefc2432dd5fb720cf",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T18:36:19Z"
+      "updated_at_utc": "2027-01-02T06:39:50Z"
     },
     "BenFrohman/FermatPlanes": {
       "full_name": "BenFrohman/FermatPlanes",
@@ -72095,23 +72095,23 @@
     },
     "mathdiscoveries/doc-quantum-channels-envelope-ppt-squared": {
       "full_name": "mathdiscoveries/doc-quantum-channels-envelope-ppt-squared",
-      "head_sha": "2fc0d2ea4e6f6bf8c218bd0a500faf53e4ede68a",
+      "head_sha": "6575c37376aa5dba2cfd3c497a3438fc84091ea9",
       "bundle": "bundles/mathdiscoveries__doc-quantum-channels-envelope-ppt-squared.tar.gz",
-      "bundle_bytes": 69697,
+      "bundle_bytes": 70549,
       "lean_files": 10,
-      "sha256": "c1401b8bf001ba5bd40dfa0c2ab44414d9133a218bdbc4eb1165fbd522b09e65",
+      "sha256": "21e59324f6d312fe42c162e7e7e1eea9e4f00615e3af98f6bdb7d0c27d27a9c2",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T18:36:21Z"
+      "updated_at_utc": "2027-01-02T06:39:50Z"
     },
     "AbhinavNigam123/finite-gabor-windows": {
       "full_name": "AbhinavNigam123/finite-gabor-windows",
-      "head_sha": "fd12b5fae25b277a72771661ce313354102c2236",
+      "head_sha": "ca244166395602a34cc733a997dd2760b08e20b0",
       "bundle": "bundles/AbhinavNigam123__finite-gabor-windows.tar.gz",
-      "bundle_bytes": 29027,
+      "bundle_bytes": 29022,
       "lean_files": 14,
-      "sha256": "e54e0e78a211250457c72889877801e7d65998c3948ccac5c38fcad800f9906b",
+      "sha256": "c8a44677502ab0145a65a4706fcfaaf87e21dc529caa6cbaf6913f2c4b805ad1",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T18:36:21Z"
+      "updated_at_utc": "2027-01-02T06:39:50Z"
     },
     "TPColor/categorical-local-langlands-conjecture": {
       "full_name": "TPColor/categorical-local-langlands-conjecture",
@@ -75622,6 +75622,56 @@
       "sha256": "f182616a93bba7ca91828c0981b76a5251705634f1e487a6b57c1a7c199dc571",
       "status": "updated",
       "updated_at_utc": "2027-01-02T06:39:49Z"
+    },
+    "mathdiscoveries/bounded-strips-wythoff-games-deleted-diagonals": {
+      "full_name": "mathdiscoveries/bounded-strips-wythoff-games-deleted-diagonals",
+      "head_sha": "218b4b7fd24890aa208947b5e26b3d6b04fcdfa8",
+      "bundle": "bundles/mathdiscoveries__bounded-strips-wythoff-games-deleted-diagonals.tar.gz",
+      "bundle_bytes": 117778,
+      "lean_files": 33,
+      "sha256": "cd4e2fa2e663b5755af29613c98a0445aa1fa69a1ee69508a89f6d33acef59a6",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:50Z"
+    },
+    "takkyu2/master-pinch-lean": {
+      "full_name": "takkyu2/master-pinch-lean",
+      "head_sha": "20fd154cb557b593debcce1eb170e9a7cfb291b9",
+      "bundle": "bundles/takkyu2__master-pinch-lean.tar.gz",
+      "bundle_bytes": 242746,
+      "lean_files": 136,
+      "sha256": "f55964d71cff1b08c33c51ac0195491decee83fd1ffac6954791d1022bb840b0",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:51Z"
+    },
+    "ad-he-nx/shelah-universality-spectrum-lean": {
+      "full_name": "ad-he-nx/shelah-universality-spectrum-lean",
+      "head_sha": "b7efb19dd7229bfbf69f111c9ed550941a4f0fc2",
+      "bundle": "bundles/ad-he-nx__shelah-universality-spectrum-lean.tar.gz",
+      "bundle_bytes": 67450,
+      "lean_files": 6,
+      "sha256": "0297591b8b0e554c8d0b84661d0f583403494306f848c2b516eb06a66e683b2e",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:51Z"
+    },
+    "ixixi/polynomial-degree-gaps": {
+      "full_name": "ixixi/polynomial-degree-gaps",
+      "head_sha": "46523b82ad3c72ede0f441c503b6c83483ebb2fd",
+      "bundle": "bundles/ixixi__polynomial-degree-gaps.tar.gz",
+      "bundle_bytes": 43183,
+      "lean_files": 25,
+      "sha256": "e2d703958b9ee74d23669a0928e2905d90e932e1379a1f18a0184184f1da0da7",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:51Z"
+    },
+    "Javilop/erdos-598-lean": {
+      "full_name": "Javilop/erdos-598-lean",
+      "head_sha": "0341b2858c4f7f65f1b69a4446e00ac727f377fd",
+      "bundle": "bundles/Javilop__erdos-598-lean.tar.gz",
+      "bundle_bytes": 396118,
+      "lean_files": 94,
+      "sha256": "2b35189dfc352e4c848586b1db5a5ffdcdc98b0986cdc5a0a5de25c9b44c0f7e",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:51Z"
     }
   }
 }
