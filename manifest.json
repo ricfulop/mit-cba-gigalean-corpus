@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2027-01-02T06:41:53Z",
+  "updated_at_utc": "2027-01-02T06:41:59Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -5617,13 +5617,13 @@
     },
     "stat-lib/statlib": {
       "full_name": "stat-lib/statlib",
-      "head_sha": "2f95b5d2b171874fe9bf89cf9c003a7c09289fee",
+      "head_sha": "4a1ab5a3212488cbfaed59a4caf14cb8a53b02d0",
       "bundle": "bundles/stat-lib__statlib.tar.gz",
-      "bundle_bytes": 381613,
+      "bundle_bytes": 381691,
       "lean_files": 161,
-      "sha256": "dde7c1f4f5b8c8097693a3677e88724f12077bc4d5f1b62da1ccd781b8ebea10",
+      "sha256": "8c826590bbfdc63ffeb4d605c50f9af380abf7cbf3c9a4e18cc5760f1555fc6b",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T18:34:49Z"
+      "updated_at_utc": "2027-01-02T06:40:01Z"
     },
     "KislyjKisel/Raylib.lean": {
       "full_name": "KislyjKisel/Raylib.lean",
@@ -15055,13 +15055,13 @@
     },
     "mathdiscoveries/optimal-frustration-free-gap-thresholds": {
       "full_name": "mathdiscoveries/optimal-frustration-free-gap-thresholds",
-      "head_sha": "3c1854c7d77062f42123ba0bce807498fd7934a1",
+      "head_sha": "9311e7c7a8e4e734e1eea47482d3b6295c11e9d4",
       "bundle": "bundles/mathdiscoveries__optimal-frustration-free-gap-thresholds.tar.gz",
-      "bundle_bytes": 97550,
+      "bundle_bytes": 97525,
       "lean_files": 11,
-      "sha256": "0c075d1c645b18bc4b2f72f2f3967c5ca83496308680fd39d68aa50e9191b1da",
+      "sha256": "3afe8e3b4462405d3fea1bddf5b58b80b99cfb5a70601b3384d21b7339396831",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T12:37:13Z"
+      "updated_at_utc": "2027-01-02T06:40:02Z"
     },
     "bjoernkjoshanssen/martin": {
       "full_name": "bjoernkjoshanssen/martin",
@@ -36545,13 +36545,13 @@
     },
     "mathdiscoveries/roudneff-conjecture-in-dimension-five": {
       "full_name": "mathdiscoveries/roudneff-conjecture-in-dimension-five",
-      "head_sha": "7326ce386aea1169a4768cff37c9f38d92ae9c8f",
+      "head_sha": "b7260f37e7dafbc656511141c754e99b1ea4ea58",
       "bundle": "bundles/mathdiscoveries__roudneff-conjecture-in-dimension-five.tar.gz",
-      "bundle_bytes": 466874,
+      "bundle_bytes": 467218,
       "lean_files": 68,
-      "sha256": "f21b914171a76d885820ed872260bee462916d3d8078bd5763107b574c25fa42",
+      "sha256": "582710b236dfa6932cbc7b197d95e0d975c2c7d595875126c8ae9206428eb997",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T18:34:48Z"
+      "updated_at_utc": "2027-01-02T06:40:00Z"
     },
     "VanGogh7777/c183-lean": {
       "full_name": "VanGogh7777/c183-lean",
@@ -43965,13 +43965,13 @@
     },
     "mathdiscoveries/badkobeh-ochem-word-b5": {
       "full_name": "mathdiscoveries/badkobeh-ochem-word-b5",
-      "head_sha": "2ea1d9732cb02d6ff08f41306fc9c37119f60cb4",
+      "head_sha": "d46c546a961f9c1be6ba63d11f7bc503498afda2",
       "bundle": "bundles/mathdiscoveries__badkobeh-ochem-word-b5.tar.gz",
-      "bundle_bytes": 175797,
+      "bundle_bytes": 177712,
       "lean_files": 13,
-      "sha256": "5f9642573027e324c169d6191ab5611f92bd83e8b5fb0788d863b90241b8ad4e",
+      "sha256": "39c127ec03ba1b776670e7da9ea198d26879f5aa36b82dca16dbdc0157adc4e1",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T12:37:13Z"
+      "updated_at_utc": "2027-01-02T06:40:01Z"
     },
     "ixixi/rational-floor-seven-fifths-lean": {
       "full_name": "ixixi/rational-floor-seven-fifths-lean",
@@ -52005,13 +52005,13 @@
     },
     "nouar-nour-eddine/fourth-moment-lean4": {
       "full_name": "nouar-nour-eddine/fourth-moment-lean4",
-      "head_sha": "98e1be19106dd8b1c0604b7e16c8eba3c9e119b9",
+      "head_sha": "41649ed17f43918da259c3051f44bad560f30f1e",
       "bundle": "bundles/nouar-nour-eddine__fourth-moment-lean4.tar.gz",
-      "bundle_bytes": 270511,
+      "bundle_bytes": 270542,
       "lean_files": 13,
-      "sha256": "e7e8f5f18e76b390f2a80ea329b6dfd43edeaaffee6dcaa130560e154fec22a4",
+      "sha256": "58bb982a710686e58d987383a42030854b3808f3fc70b7e3b590fc807ea5ba37",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T18:34:49Z"
+      "updated_at_utc": "2027-01-02T06:40:02Z"
     },
     "vlad902/left-pci-v-domain-not-right-pci-v-domain": {
       "full_name": "vlad902/left-pci-v-domain-not-right-pci-v-domain",
@@ -57945,13 +57945,13 @@
     },
     "kazah-png/athanor": {
       "full_name": "kazah-png/athanor",
-      "head_sha": "8a63547f76229e05868d8b3b43d2e9770b4d67a7",
+      "head_sha": "340ccf74b55e11829a12a58be04c1a325ea7c8fa",
       "bundle": "bundles/kazah-png__athanor.tar.gz",
-      "bundle_bytes": 18423,
+      "bundle_bytes": 18617,
       "lean_files": 9,
-      "sha256": "fa5db3e39d9bab1eab47c6d016aa11cd0474c7e9ec72cee7cf5c645e6a412a30",
+      "sha256": "c91da75d2af8cace93435a576d272adebadb90ea44a19d8e282f954fada52830",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T06:42:39Z"
+      "updated_at_utc": "2027-01-02T06:40:01Z"
     },
     "kim-em/lean-tidy": {
       "full_name": "kim-em/lean-tidy",
@@ -57985,13 +57985,13 @@
     },
     "rbeauchamp/hard-to-vary": {
       "full_name": "rbeauchamp/hard-to-vary",
-      "head_sha": "29e9a5eb23b7f80fb56aa545cd00ff34ab1730d4",
+      "head_sha": "115c7c43e931aec90d93e7ed05183367f2cc51ab",
       "bundle": "bundles/rbeauchamp__hard-to-vary.tar.gz",
-      "bundle_bytes": 140162,
+      "bundle_bytes": 140179,
       "lean_files": 23,
-      "sha256": "e9e5778e4da697eabd4f4ecd820edea456b4f180ce7805e7f98d1a0887e07986",
+      "sha256": "ee6ecdc1c5f0c842248b14741761b52c8c5b4623761aadda113f4de30b720f4b",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T06:42:40Z"
+      "updated_at_utc": "2027-01-02T06:40:02Z"
     },
     "nkvlk/geometry": {
       "full_name": "nkvlk/geometry",
@@ -61155,13 +61155,13 @@
     },
     "Infinitespacemechanic/Laakkonen-Paradox": {
       "full_name": "Infinitespacemechanic/Laakkonen-Paradox",
-      "head_sha": "4e8de0534047b465330a78de6cae234756705bc6",
+      "head_sha": "3da48f8dea28b37002ca09dcf80b047fc10d07b6",
       "bundle": "bundles/Infinitespacemechanic__Laakkonen-Paradox.tar.gz",
-      "bundle_bytes": 4782,
+      "bundle_bytes": 5441,
       "lean_files": 5,
-      "sha256": "9c894574f73120b962a8dba0cd224178c301287776533c47b63b4f752b6158d2",
+      "sha256": "fdac75f6c0d61a980f41d79269130b091f665a7683cae7826c0f2896cfc6185c",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T06:49:26Z"
+      "updated_at_utc": "2027-01-02T06:40:01Z"
     },
     "cornell-pl/wnetkat-lean": {
       "full_name": "cornell-pl/wnetkat-lean",
@@ -73635,13 +73635,13 @@
     },
     "structural-explainability/se-theory-structural-assurability": {
       "full_name": "structural-explainability/se-theory-structural-assurability",
-      "head_sha": "4abc0786cb7bc404f71d59dc5b6d9c16ca403b43",
+      "head_sha": "151770efe651bced84ca886845602b18f0a9a3ad",
       "bundle": "bundles/structural-explainability__se-theory-structural-assurability.tar.gz",
-      "bundle_bytes": 59714,
+      "bundle_bytes": 59708,
       "lean_files": 74,
-      "sha256": "5ccb374a21fab92bb68ad9e26c30ae6ce283cc38dc3f24c214f3ef0a723acf25",
+      "sha256": "869f85e6fdf7a662baef1f5d354b22ea0dfa70cac780b227a64a1046b20780e1",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T06:42:39Z"
+      "updated_at_utc": "2027-01-02T06:40:01Z"
     },
     "SMC17/logic-zig": {
       "full_name": "SMC17/logic-zig",
@@ -75942,6 +75942,66 @@
       "sha256": "ac281f9e670d77c5433addd2f04d80d6e386593fde60f9d3d2637aba1e3d0e31",
       "status": "updated",
       "updated_at_utc": "2027-01-02T06:40:00Z"
+    },
+    "SalienceCassandra/palomar-binary-covers": {
+      "full_name": "SalienceCassandra/palomar-binary-covers",
+      "head_sha": "91d7925e6c017c4670df21fba011316ad1f3e56b",
+      "bundle": "bundles/SalienceCassandra__palomar-binary-covers.tar.gz",
+      "bundle_bytes": 12764,
+      "lean_files": 2,
+      "sha256": "48e579d3c3294d988085ac58155574dcc8bf0f18ceb988981aeb11dee99fa7c1",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:40:01Z"
+    },
+    "kmehltretter82/minimal_logic": {
+      "full_name": "kmehltretter82/minimal_logic",
+      "head_sha": "f78df4f3d7a563704fceff095002f19bebcce867",
+      "bundle": "bundles/kmehltretter82__minimal_logic.tar.gz",
+      "bundle_bytes": 870594,
+      "lean_files": 169,
+      "sha256": "00e1a5af991cac284628ac30c185b4370d2e9774dcae7879697c161208c11057",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:40:01Z"
+    },
+    "eunomia-bpf/bash-lean": {
+      "full_name": "eunomia-bpf/bash-lean",
+      "head_sha": "c474e462e44d97d8553316b6c7b8351bcb8abb22",
+      "bundle": "bundles/eunomia-bpf__bash-lean.tar.gz",
+      "bundle_bytes": 281911,
+      "lean_files": 66,
+      "sha256": "71340bb785d077a6f4e49cf1e68df66322d7615976f58b50d88c88280171f784",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:40:01Z"
+    },
+    "cslib-community/CSwL": {
+      "full_name": "cslib-community/CSwL",
+      "head_sha": "bc1056afcc5136265cdb8849d0d67e4e4f389fd1",
+      "bundle": "bundles/cslib-community__CSwL.tar.gz",
+      "bundle_bytes": 233258,
+      "lean_files": 53,
+      "sha256": "962fb4ea9f196a3ec8ff42e8b7f7244982d1592fb59f171eb2604e1d81325364",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:40:02Z"
+    },
+    "Vexpatrix/recovering-oriented-window-counts": {
+      "full_name": "Vexpatrix/recovering-oriented-window-counts",
+      "head_sha": "9303a97d728665a2b69fb7c0e37904a1135945c2",
+      "bundle": "bundles/Vexpatrix__recovering-oriented-window-counts.tar.gz",
+      "bundle_bytes": 113788,
+      "lean_files": 48,
+      "sha256": "b21abab82a3f7c5488804bee07aed6622d3683dff595f59d23daba6915401884",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:40:02Z"
+    },
+    "jjtripodo-lgtm/erdos-670-r5": {
+      "full_name": "jjtripodo-lgtm/erdos-670-r5",
+      "head_sha": "694d1f8407608c76b7c72d14aba8b0679d0e30cf",
+      "bundle": "bundles/jjtripodo-lgtm__erdos-670-r5.tar.gz",
+      "bundle_bytes": 114378,
+      "lean_files": 65,
+      "sha256": "c692bda794249af093676ffb16a65b4a7a52a29f25c608ae415cf7754164fbad",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:40:02Z"
     }
   }
 }
