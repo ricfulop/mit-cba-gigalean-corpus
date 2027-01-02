@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2027-01-02T00:43:39Z",
+  "updated_at_utc": "2027-01-02T00:43:43Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -4573,7 +4573,7 @@
       "lean_files": 598,
       "sha256": "d1ceffa0e50f09c7bdc0145292880ca1f1b6a8b129084172c0bc1725e924626b",
       "status": "updated",
-      "updated_at_utc": "2027-01-01T18:34:22Z"
+      "updated_at_utc": "2027-01-02T00:43:40Z"
     },
     "icellan/runar": {
       "full_name": "icellan/runar",
@@ -9036,13 +9036,13 @@
     },
     "kitproj/go2lean": {
       "full_name": "kitproj/go2lean",
-      "head_sha": "2b045f1e0250dca760ebf71857396bf762287352",
+      "head_sha": "170675c029dd85a1743fc7af429a76de78bc5ec4",
       "bundle": "bundles/kitproj__go2lean.tar.gz",
-      "bundle_bytes": 1243341,
+      "bundle_bytes": 1279896,
       "lean_files": 600,
-      "sha256": "b09cb330617f9e5dc3b35f5d5b3be63d7bb039105152de4085c3389d351d4edc",
+      "sha256": "f47025f6922f7b8883ed6b920c45b3c59f6f252f1cb5fac733c2c36639b217a2",
       "status": "updated",
-      "updated_at_utc": "2027-01-01T18:34:17Z"
+      "updated_at_utc": "2027-01-02T00:43:35Z"
     },
     "z-tech/z-lean": {
       "full_name": "z-tech/z-lean",
@@ -25335,13 +25335,13 @@
     },
     "fritzo/hstar-lean": {
       "full_name": "fritzo/hstar-lean",
-      "head_sha": "b1756f707e3f7c3e2b3333fb77fc84a7b6e85401",
+      "head_sha": "ebf9a3b1c826b80bd39dcaae30ad940ea71badce",
       "bundle": "bundles/fritzo__hstar-lean.tar.gz",
-      "bundle_bytes": 4256513,
+      "bundle_bytes": 4337452,
       "lean_files": 1142,
-      "sha256": "f5ef001033c063da674a4e4a0d001884cfc99fbf3fb520085d7a3dbeb6647639",
+      "sha256": "ffb6e882234232305a17a2483f3918a653f66841a21c68ea8b2892e572acede1",
       "status": "updated",
-      "updated_at_utc": "2027-01-01T18:34:18Z"
+      "updated_at_utc": "2027-01-02T00:43:36Z"
     },
     "formal-js/lean262": {
       "full_name": "formal-js/lean262",
@@ -41685,13 +41685,13 @@
     },
     "kylamadrian-hub/ReactionDiffusionLib": {
       "full_name": "kylamadrian-hub/ReactionDiffusionLib",
-      "head_sha": "5e262dcd154f9d0f01f05e5fd6b4c495e09e7c50",
+      "head_sha": "389ff89cb891a2595096638f96c266ef3b8b0527",
       "bundle": "bundles/kylamadrian-hub__ReactionDiffusionLib.tar.gz",
-      "bundle_bytes": 7089608,
+      "bundle_bytes": 7089427,
       "lean_files": 1227,
-      "sha256": "99e9a269fb3a44b577c79b845cc399456a45b69d526693ab0b7115f158e0b758",
+      "sha256": "a7ec7ec4da5b6f160abc633109d239b7a9668b917135b4248f22ade076f3731a",
       "status": "updated",
-      "updated_at_utc": "2027-01-01T18:34:19Z"
+      "updated_at_utc": "2027-01-02T00:43:37Z"
     },
     "RoryStolzenberg/sausage-conjecture-palomar": {
       "full_name": "RoryStolzenberg/sausage-conjecture-palomar",
@@ -53105,13 +53105,13 @@
     },
     "rainshed/Lean4QIntegrability": {
       "full_name": "rainshed/Lean4QIntegrability",
-      "head_sha": "c9f06f01766d84d2cdd19cf84cd3f558202cfeb7",
+      "head_sha": "0cc381e1f501a0a02a19f92d1cf94d3ace8f0a11",
       "bundle": "bundles/rainshed__Lean4QIntegrability.tar.gz",
-      "bundle_bytes": 1188348,
+      "bundle_bytes": 1188361,
       "lean_files": 687,
-      "sha256": "5fbfd83e8113b9f00e6f7bd332198e6182f32fdb6ebcb6a928ab58d2fcb73d67",
+      "sha256": "6eec242430b4823372b0f143a84e9101fbee5648bb134e525dd39345b5659178",
       "status": "updated",
-      "updated_at_utc": "2027-01-01T18:34:18Z"
+      "updated_at_utc": "2027-01-02T00:43:37Z"
     },
     "jconorgrogan/prime-minor-arcs-2-15": {
       "full_name": "jconorgrogan/prime-minor-arcs-2-15",
@@ -54941,7 +54941,7 @@
       "lean_files": 1203,
       "sha256": "75ec619c043803acf9303b6ba8eb445b568cf176ce11494a956eeadb3b94ddb2",
       "status": "updated",
-      "updated_at_utc": "2027-01-01T18:34:20Z"
+      "updated_at_utc": "2027-01-02T00:43:38Z"
     },
     "haoyuzhao123/LeanIneqComp": {
       "full_name": "haoyuzhao123/LeanIneqComp",
@@ -55155,13 +55155,13 @@
     },
     "Numenomics/pudding": {
       "full_name": "Numenomics/pudding",
-      "head_sha": "2735718c65cf4c8e98b74a5dd4c43b469a4dd5b5",
+      "head_sha": "88edf3dc085efce05a1614b6c8d6e758d3f665cc",
       "bundle": "bundles/Numenomics__pudding.tar.gz",
-      "bundle_bytes": 1927538,
+      "bundle_bytes": 1950375,
       "lean_files": 346,
-      "sha256": "c83afd2bde3841faa184332ae9bb6b467bc88249b5d9a400448ba14cdf39dc44",
+      "sha256": "cd5c80620ef53b42e024453d9b958e11144900710fadcca0be41465288f7bce9",
       "status": "updated",
-      "updated_at_utc": "2027-01-01T18:34:21Z"
+      "updated_at_utc": "2027-01-02T00:43:39Z"
     },
     "shihangw/tolean": {
       "full_name": "shihangw/tolean",
@@ -55195,13 +55195,13 @@
     },
     "the-omega-institute/omegamath": {
       "full_name": "the-omega-institute/omegamath",
-      "head_sha": "3aa567d5c0505ffb00028d098e02d961c949f652",
+      "head_sha": "6e4daa4a2f3f3488f54b70626157a31d78855366",
       "bundle": "bundles/the-omega-institute__omegamath.tar.gz",
-      "bundle_bytes": 3544993,
+      "bundle_bytes": 3801400,
       "lean_files": 2503,
-      "sha256": "b33ff987b9b7003b1f3310293e149a695017e8c7c4c1ce597677858b59e428f3",
+      "sha256": "ca3794be9c85fb8ee9696f308ce3ecf0de120fa12c204691df120d743598b611",
       "status": "updated",
-      "updated_at_utc": "2027-01-01T18:34:20Z"
+      "updated_at_utc": "2027-01-02T00:43:38Z"
     },
     "libdense/lifting-the-cat-publication": {
       "full_name": "libdense/lifting-the-cat-publication",
@@ -55251,7 +55251,7 @@
       "lean_files": 268,
       "sha256": "446f3a7413efdc87f684cb71345a8064cd78c5eddd450d21c432b9617bca443d",
       "status": "updated",
-      "updated_at_utc": "2027-01-01T18:34:23Z"
+      "updated_at_utc": "2027-01-02T00:43:41Z"
     },
     "Infinilux/xiaoti-kuangzuo": {
       "full_name": "Infinilux/xiaoti-kuangzuo",
@@ -58321,7 +58321,7 @@
       "lean_files": 3470,
       "sha256": "742e05a610a4415eb28bda61c81545bc7d2b58318639f0c58e4e8eda41048daa",
       "status": "updated",
-      "updated_at_utc": "2027-01-01T18:34:21Z"
+      "updated_at_utc": "2027-01-02T00:43:39Z"
     },
     "NON-OS/ggfat": {
       "full_name": "NON-OS/ggfat",
@@ -58981,7 +58981,7 @@
       "lean_files": 2,
       "sha256": "6696f9c02045a1470b487d11d559d9da0cfc4dea35f357982d866aa6e442439f",
       "status": "updated",
-      "updated_at_utc": "2027-01-01T18:34:21Z"
+      "updated_at_utc": "2027-01-02T00:43:39Z"
     },
     "FilipJaskovic/math": {
       "full_name": "FilipJaskovic/math",
@@ -62001,7 +62001,7 @@
       "lean_files": 1903,
       "sha256": "03dd18a836d5dcc4a7fb0a11d3db007ba9c8f7556a2df6d32ff86e28fe5fa5dd",
       "status": "updated",
-      "updated_at_utc": "2027-01-01T18:34:23Z"
+      "updated_at_utc": "2027-01-02T00:43:41Z"
     },
     "guyz/papers": {
       "full_name": "guyz/papers",
@@ -62111,7 +62111,7 @@
       "lean_files": 9,
       "sha256": "9b14e0a30242a3b727f0fe2131ae3c734873403fc284f86aa5240acc12c86444",
       "status": "updated",
-      "updated_at_utc": "2027-01-01T18:34:19Z"
+      "updated_at_utc": "2027-01-02T00:43:37Z"
     },
     "tzanis-anevlavis/evrostos": {
       "full_name": "tzanis-anevlavis/evrostos",
@@ -65225,13 +65225,13 @@
     },
     "tonyfettes/open-problems": {
       "full_name": "tonyfettes/open-problems",
-      "head_sha": "992f1e5979ab7059338c43916d03523d6efe6177",
+      "head_sha": "d32ff86d06a3994cf523b48382ce01055c8d4875",
       "bundle": "bundles/tonyfettes__open-problems.tar.gz",
-      "bundle_bytes": 426356,
+      "bundle_bytes": 426347,
       "lean_files": 56,
-      "sha256": "fe402a1504806dd7bb8c0917e7594b23d18babde96c89dec0ae7a3cc3a26a875",
+      "sha256": "92092c17dbe65b4cb79e3a1371056c738f2f7e0ddbdbb42abafb135c8b78fc78",
       "status": "updated",
-      "updated_at_utc": "2027-01-01T18:34:19Z"
+      "updated_at_utc": "2027-01-02T00:43:37Z"
     },
     "HYwooo/rough-logsv-conjecture45": {
       "full_name": "HYwooo/rough-logsv-conjecture45",
@@ -74101,7 +74101,7 @@
       "lean_files": 2,
       "sha256": "ca2a50bd02f51eca0afa25ba00b88271e0059a65158a7eff02b632c04b866bd8",
       "status": "updated",
-      "updated_at_utc": "2027-01-01T18:34:22Z"
+      "updated_at_utc": "2027-01-02T00:43:40Z"
     },
     "cedrati/golden-heart-theorem": {
       "full_name": "cedrati/golden-heart-theorem",
