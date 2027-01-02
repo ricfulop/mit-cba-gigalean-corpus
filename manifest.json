@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2027-01-02T06:41:25Z",
+  "updated_at_utc": "2027-01-02T06:41:30Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -8286,13 +8286,13 @@
     },
     "cryspen/hax-lean": {
       "full_name": "cryspen/hax-lean",
-      "head_sha": "a604416f77101dbccf470ee5bd767eba7dd5caf2",
+      "head_sha": "006ca19a61fd46b50d67075d007bdb4ceab8a7ec",
       "bundle": "bundles/cryspen__hax-lean.tar.gz",
-      "bundle_bytes": 137380,
+      "bundle_bytes": 137394,
       "lean_files": 49,
-      "sha256": "4a829fe1743f3fd00b9547c7d8e9fccc04596fb140006f9fd6cd3c750b19153e",
+      "sha256": "d11a12070d21859254b0369732a87e77f7ad149d7548894e653c5a01e826e4c2",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:01Z"
+      "updated_at_utc": "2027-01-02T06:39:53Z"
     },
     "dannypsnl/violet-legacy": {
       "full_name": "dannypsnl/violet-legacy",
@@ -20755,13 +20755,13 @@
     },
     "paulbutcher/lean-markdown": {
       "full_name": "paulbutcher/lean-markdown",
-      "head_sha": "075d577b537bdf194eb05bab92792f528091aec5",
+      "head_sha": "4ddcd8ae1537861206df505c6e5f63e533597205",
       "bundle": "bundles/paulbutcher__lean-markdown.tar.gz",
-      "bundle_bytes": 124320,
-      "lean_files": 48,
-      "sha256": "b071e926ef4adeb89755814b234961507247081bb5c2badd073c1fc3ee527aee",
+      "bundle_bytes": 126418,
+      "lean_files": 50,
+      "sha256": "ffea00bd36bbd90a01517b1f90b517bd97d50d8b09a1b2bf582cc72019d1a64b",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T00:42:21Z"
+      "updated_at_utc": "2027-01-02T06:39:52Z"
     },
     "tonerio/brouwer_a_39_12_7": {
       "full_name": "tonerio/brouwer_a_39_12_7",
@@ -25885,13 +25885,13 @@
     },
     "DICTOR-Master/reading-the-voids-lean": {
       "full_name": "DICTOR-Master/reading-the-voids-lean",
-      "head_sha": "f7b774c4f1228a84d46cb8a86158a54e8d53379f",
+      "head_sha": "5b489b50d6bbd7b131556a4838272913d8bbda35",
       "bundle": "bundles/DICTOR-Master__reading-the-voids-lean.tar.gz",
-      "bundle_bytes": 309665,
+      "bundle_bytes": 309711,
       "lean_files": 46,
-      "sha256": "db067e2f1877d6ae8d6ceec247dce5fdf5684297bb7aafa03d7c5ce2dad423ad",
+      "sha256": "0c85dc29566713bd13cc5216a987d486b9d2d2c3c76b25d079bde307f6d3ec27",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T06:41:42Z"
+      "updated_at_utc": "2027-01-02T06:39:52Z"
     },
     "mbucic4/polynomial-diameter-palomar": {
       "full_name": "mbucic4/polynomial-diameter-palomar",
@@ -51625,13 +51625,13 @@
     },
     "lcy005sp/continuous-cognition": {
       "full_name": "lcy005sp/continuous-cognition",
-      "head_sha": "766bbb04d15c793a7e2e0a0b166b3eb5702065c8",
+      "head_sha": "571931845c4bbfe9c05c342096b5afd732908221",
       "bundle": "bundles/lcy005sp__continuous-cognition.tar.gz",
-      "bundle_bytes": 52122,
+      "bundle_bytes": 52487,
       "lean_files": 20,
-      "sha256": "05556b306bcaf6a3ac23680adee6b75f2062e1f3ed665d54d1d6446614dd7d98",
+      "sha256": "dd73f795caf32e67e78978e660ce4bf85060aeea360dd0501da167eaa84962b0",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T18:34:45Z"
+      "updated_at_utc": "2027-01-02T06:39:53Z"
     },
     "petergpt/lean-3d-game-axiom": {
       "full_name": "petergpt/lean-3d-game-axiom",
@@ -54085,13 +54085,13 @@
     },
     "Takeo140/Meta-Axiom": {
       "full_name": "Takeo140/Meta-Axiom",
-      "head_sha": "5ca488cc49b22348c06688a9e014da71a782198e",
+      "head_sha": "3dbbe98945b360823bc51402e5103c9fe864dd39",
       "bundle": "bundles/Takeo140__Meta-Axiom.tar.gz",
-      "bundle_bytes": 113659,
-      "lean_files": 54,
-      "sha256": "253e69f1e173b90b04da5e0b366171565a27cddec771502c083bb3c9bfddfaf2",
+      "bundle_bytes": 129644,
+      "lean_files": 59,
+      "sha256": "a171ffd9e5f4cab72b90f6f932bd011f276280154f7917af733fe8d87710a7a2",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T18:34:44Z"
+      "updated_at_utc": "2027-01-02T06:39:52Z"
     },
     "cmu-21-321/project-girsanov-theorem": {
       "full_name": "cmu-21-321/project-girsanov-theorem",
@@ -57475,13 +57475,13 @@
     },
     "discrete-conformal/DiscreteWeyl": {
       "full_name": "discrete-conformal/DiscreteWeyl",
-      "head_sha": "7b4c754b37be14b29899134ce93814188cae2588",
+      "head_sha": "6267da58c513557f0c080bc4040f780c700febca",
       "bundle": "bundles/discrete-conformal__DiscreteWeyl.tar.gz",
-      "bundle_bytes": 26973,
-      "lean_files": 15,
-      "sha256": "24da6e39f4acf6364ffb95fedbe56ae744542df2cacd297fdd6b683d322e2f87",
+      "bundle_bytes": 47867,
+      "lean_files": 24,
+      "sha256": "8a5cc1c00538d84af328d5c733a0f468b0342e9eef2319044f124dc4082573c7",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T06:42:37Z"
+      "updated_at_utc": "2027-01-02T06:39:52Z"
     },
     "smorel394/AbstractSimplicialComplex": {
       "full_name": "smorel394/AbstractSimplicialComplex",
@@ -57805,23 +57805,23 @@
     },
     "structural-explainability/se-theory-transformation-persistence": {
       "full_name": "structural-explainability/se-theory-transformation-persistence",
-      "head_sha": "66b424999d893db49080382b298eaa25d60c78dd",
+      "head_sha": "0653e3ad109952e3a3832f1b41a9524017b56b83",
       "bundle": "bundles/structural-explainability__se-theory-transformation-persistence.tar.gz",
-      "bundle_bytes": 21237,
+      "bundle_bytes": 21233,
       "lean_files": 15,
-      "sha256": "d3cef6607b9477f5ea5e536a4c4af529c42529eeecd8b154d993faafc9e5969d",
+      "sha256": "da77ffe8062a7f864cf4c4a4f0081d1e7264659ae8cd14c1e61ce7cb56eab398",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T06:42:38Z"
+      "updated_at_utc": "2027-01-02T06:39:52Z"
     },
     "structural-explainability/se-theory-coreference": {
       "full_name": "structural-explainability/se-theory-coreference",
-      "head_sha": "f547eb2a39c86c09b071537fd88d72e2a0d05f64",
+      "head_sha": "c05acfeed53dadaaa5055932a494743ffcebb9f5",
       "bundle": "bundles/structural-explainability__se-theory-coreference.tar.gz",
-      "bundle_bytes": 10791,
+      "bundle_bytes": 10789,
       "lean_files": 9,
-      "sha256": "4969d869df43021490183b983ef86ccc449c9ebac330b948235dd033d237fc4a",
+      "sha256": "890d129bdad33f733c029c856e2c7663c322ecc74c5446e645624528530b26ec",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T06:42:38Z"
+      "updated_at_utc": "2027-01-02T06:39:52Z"
     },
     "NethermindEth/Clear": {
       "full_name": "NethermindEth/Clear",
@@ -64395,13 +64395,13 @@
     },
     "conao3/lean-leanact": {
       "full_name": "conao3/lean-leanact",
-      "head_sha": "ffae01a8ffd302e002dacecadd6159ca698d4f54",
+      "head_sha": "b3450ca5926e9c47dd4f5f427021638d5de9ef14",
       "bundle": "bundles/conao3__lean-leanact.tar.gz",
-      "bundle_bytes": 25015,
+      "bundle_bytes": 25813,
       "lean_files": 10,
-      "sha256": "5bd3b9c1b88c15dc8bcf14f7c1f6547c47df3d1fcb80074a45ed22ae476ef60f",
+      "sha256": "b90645b4ba81e2497f7b6171ded8c3e79dff9e6abeca8b089b77e70ee7049e14",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T12:38:37Z"
+      "updated_at_utc": "2027-01-02T06:39:53Z"
     },
     "suns1232023/HTSIE-Research-Program": {
       "full_name": "suns1232023/HTSIE-Research-Program",
@@ -67005,13 +67005,13 @@
     },
     "verse-lab/bobbin": {
       "full_name": "verse-lab/bobbin",
-      "head_sha": "02ee9dee853eeebfc961c42d59e2084d147497d7",
+      "head_sha": "aac0f180788ec58e49543db98299ae5d9408d06f",
       "bundle": "bundles/verse-lab__bobbin.tar.gz",
-      "bundle_bytes": 70796,
-      "lean_files": 36,
-      "sha256": "00fa471607c47c86274279cdb160583b11a2299769a3f22cc3be91a95e817485",
+      "bundle_bytes": 114884,
+      "lean_files": 55,
+      "sha256": "86285aa8060ec55292b98166df8af57970d2b24b950d5c185e26de252fa71060",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T18:34:43Z"
+      "updated_at_utc": "2027-01-02T06:39:52Z"
     },
     "TurbulenceChaos/lean4-note": {
       "full_name": "TurbulenceChaos/lean4-note",
@@ -67045,13 +67045,13 @@
     },
     "bemanproject/gates": {
       "full_name": "bemanproject/gates",
-      "head_sha": "192bfb3ace9c78555b5138921e1108ed31fb7ca7",
+      "head_sha": "d27d6b0f3a0e3f404bf8d5badfe265d5d15a46f3",
       "bundle": "bundles/bemanproject__gates.tar.gz",
-      "bundle_bytes": 64440,
+      "bundle_bytes": 64441,
       "lean_files": 23,
-      "sha256": "012082ed77b5c884e5d2ecf1eeed4b4541036bdbb55f96cf9276ed14f6562498",
+      "sha256": "00895d76c4fb29c5bdcb6160ddf4e4379454cc8e1c47d0b72a84ca9c88b77eea",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T18:34:45Z"
+      "updated_at_utc": "2027-01-02T06:39:51Z"
     },
     "joewatt95/leanplayground": {
       "full_name": "joewatt95/leanplayground",
@@ -75672,6 +75672,46 @@
       "sha256": "2b35189dfc352e4c848586b1db5a5ffdcdc98b0986cdc5a0a5de25c9b44c0f7e",
       "status": "updated",
       "updated_at_utc": "2027-01-02T06:39:51Z"
+    },
+    "btc-99/Ramanujan-1103-series": {
+      "full_name": "btc-99/Ramanujan-1103-series",
+      "head_sha": "52ddefa3994434915f75524b469f523801bd75fb",
+      "bundle": "bundles/btc-99__Ramanujan-1103-series.tar.gz",
+      "bundle_bytes": 37871,
+      "lean_files": 26,
+      "sha256": "56637c6106b9ff2609f2e56bb17143221a39345963727be4da4765b0b68cb6f8",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:52Z"
+    },
+    "WarpRomo/agentic-compute-proofs": {
+      "full_name": "WarpRomo/agentic-compute-proofs",
+      "head_sha": "9c4e215dfce959710e420cbb473ebac66e48d8af",
+      "bundle": "bundles/WarpRomo__agentic-compute-proofs.tar.gz",
+      "bundle_bytes": 97734,
+      "lean_files": 79,
+      "sha256": "187fadfb88f3e432f2bbbd765e84af3c16307031f5cca962c542a29321b1631f",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:52Z"
+    },
+    "0thernes/erdos142-sherali-adams-hierarchy": {
+      "full_name": "0thernes/erdos142-sherali-adams-hierarchy",
+      "head_sha": "71adfcbaaa8242a0097d7303ad81b0589a51ba03",
+      "bundle": "bundles/0thernes__erdos142-sherali-adams-hierarchy.tar.gz",
+      "bundle_bytes": 49763,
+      "lean_files": 7,
+      "sha256": "122248bdccdd69b6d8e1d75829c5cb82175603b5a93625e0b0fc4466de6a040c",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:53Z"
+    },
+    "aaslyan/kleene-kreisel-lean": {
+      "full_name": "aaslyan/kleene-kreisel-lean",
+      "head_sha": "8ed4d349c67c06b2917000c58ec2fdb1fca52030",
+      "bundle": "bundles/aaslyan__kleene-kreisel-lean.tar.gz",
+      "bundle_bytes": 59421,
+      "lean_files": 28,
+      "sha256": "d7d4018d618fdc3aedee61f858f1f5ca68e3569814dffb0374bcf4b05aa13801",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:53Z"
     }
   }
 }
