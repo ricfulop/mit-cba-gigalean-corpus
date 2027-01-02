@@ -2,7 +2,7 @@
 
 Full Lean 4 source archive (`.lean` files + `lean-toolchain` / `lakefile.*` / `formalization.yaml`) for the repositories indexed by **[MIT CBA GigaLean](https://github.com/ricfulop/mit-cba-gigalean)**.
 
-- **Updated UTC:** `2027-01-01T18:50:32Z`
+- **Updated UTC:** `2027-01-02T00:43:29Z`
 - **Mirrored Lean 4 Archives:** `7430` active bundles across `7438` Lean 4 repositories
 - **Indexed `.lean` Files:** `11,026,482`
 - **Total Compressed LFS Bundle Size:** `46167.69 MiB` (`45.09 GiB`)
@@ -3265,7 +3265,7 @@ git clone https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus.git
 | `ecowan/erdos-700-lean` | 56 | 0.06 MiB | `877fc7ab` | `bundles/ecowan__erdos-700-lean.tar.gz` |
 | `itpplasma/global-stafford-formal` | 56 | 0.11 MiB | `71fc7dc7` | `bundles/itpplasma__global-stafford-formal.tar.gz` |
 | `jgeneson/erdos-490-limit` | 56 | 0.10 MiB | `767b27ec` | `bundles/jgeneson__erdos-490-limit.tar.gz` |
-| `kortana78/axiom` | 56 | 0.05 MiB | `af57b005` | `bundles/kortana78__axiom.tar.gz` |
+| `kortana78/axiom` | 56 | 0.06 MiB | `ccabe95a` | `bundles/kortana78__axiom.tar.gz` |
 | `lean-forward/logical_verification_2026` | 56 | 0.09 MiB | `460f6be0` | `bundles/lean-forward__logical_verification_2026.tar.gz` |
 | `mischa-thisness/physproof-forge` | 56 | 0.06 MiB | `01a1eaa3` | `bundles/mischa-thisness__physproof-forge.tar.gz` |
 | `mtoohey31/tabular-types` | 56 | 0.18 MiB | `9e69b2ec` | `bundles/mtoohey31__tabular-types.tar.gz` |
@@ -3935,7 +3935,7 @@ git clone https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean-corpus.git
 | `2540825244/m2r-group-7` | 33 | 0.14 MiB | `0dc9c363` | `bundles/2540825244__m2r-group-7.tar.gz` |
 | `8lall0/honk` | 33 | 0.30 MiB | `4db181eb` | `bundles/8lall0__honk.tar.gz` |
 | `Apsiape/undecidable-quantum-storage` | 33 | 0.10 MiB | `ebad30d0` | `bundles/Apsiape__undecidable-quantum-storage.tar.gz` |
-| `Frontierz-AI/eureka-notes` | 33 | 0.06 MiB | `db7487e6` | `bundles/Frontierz-AI__eureka-notes.tar.gz` |
+| `Frontierz-AI/eureka-notes` | 33 | 0.07 MiB | `1320684c` | `bundles/Frontierz-AI__eureka-notes.tar.gz` |
 | `JD-Jones-ASES/finite-quantum-designs-lean` | 33 | 0.10 MiB | `5938504e` | `bundles/JD-Jones-ASES__finite-quantum-designs-lean.tar.gz` |
 | `JadAbouHawili/Raymond-Smullyan-KnightsAndKnaves` | 33 | 0.03 MiB | `be909528` | `bundles/JadAbouHawili__Raymond-Smullyan-KnightsAndKnaves.tar.gz` |
 | `JokerXin2025/Calculus_21` | 33 | 0.04 MiB | `a4ca5ad2` | `bundles/JokerXin2025__Calculus_21.tar.gz` |
