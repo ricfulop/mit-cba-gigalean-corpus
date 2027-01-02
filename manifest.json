@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2027-01-02T06:40:36Z",
+  "updated_at_utc": "2027-01-02T06:40:43Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -5217,13 +5217,13 @@
     },
     "jsm28/IMOLean": {
       "full_name": "jsm28/IMOLean",
-      "head_sha": "b15bcf31e3efdca6c62c8e10297d1c419b038957",
+      "head_sha": "a36549bb6044aea14d237ee88fab7f90b96a9fed",
       "bundle": "bundles/jsm28__IMOLean.tar.gz",
-      "bundle_bytes": 32544,
+      "bundle_bytes": 32481,
       "lean_files": 39,
-      "sha256": "9c65ba7bde13d867d9d47546e16e6f6284f4d1d848ef0e36c946ad2312871288",
+      "sha256": "c1543466d1cd205ec158690454bbabd72b4d6d00917b530a0abab4600a966ac7",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:34:56Z"
+      "updated_at_utc": "2027-01-02T06:39:39Z"
     },
     "palladin/lean-eff": {
       "full_name": "palladin/lean-eff",
@@ -18795,13 +18795,13 @@
     },
     "mathdiscoveries/three-vector-rademacher-complexity-bound": {
       "full_name": "mathdiscoveries/three-vector-rademacher-complexity-bound",
-      "head_sha": "35c492114e411fb787941f818872520636ccc300",
+      "head_sha": "b83b5acc7a7925c3651891ac30f9d14f5e91ca9e",
       "bundle": "bundles/mathdiscoveries__three-vector-rademacher-complexity-bound.tar.gz",
-      "bundle_bytes": 28285,
+      "bundle_bytes": 28277,
       "lean_files": 7,
-      "sha256": "87c763edf3c1bdd43c17803922c85dc68ea95ef8f686b63278acd9acdac1b97b",
+      "sha256": "533e7db42a197183e4c999787b9f59d4b61248a72c5813d9c90b66ca332b625b",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T06:42:35Z"
+      "updated_at_utc": "2027-01-02T06:39:40Z"
     },
     "math-optimization-problems/c49a-sunflower-capacity": {
       "full_name": "math-optimization-problems/c49a-sunflower-capacity",
@@ -25775,13 +25775,13 @@
     },
     "mathdiscoveries/gcd-omega-graph-nested-colourings-threshold": {
       "full_name": "mathdiscoveries/gcd-omega-graph-nested-colourings-threshold",
-      "head_sha": "2d0fb1292602e1d082e918dcb9e3a82284466b20",
+      "head_sha": "ce108f8ae6b19edc0f2aa23b0dcd3c5bfab3fbfb",
       "bundle": "bundles/mathdiscoveries__gcd-omega-graph-nested-colourings-threshold.tar.gz",
-      "bundle_bytes": 33208,
+      "bundle_bytes": 34243,
       "lean_files": 11,
-      "sha256": "2518f881d5cfc73bbb6b747e2073b65c5fb1a8db6668358d97d9358e9fa2764d",
+      "sha256": "97d1f3a30604bb79e44bbb9a712381025677afb8b52be175f050ab49cdeffb3b",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T18:34:43Z"
+      "updated_at_utc": "2027-01-02T06:39:40Z"
     },
     "zblore/oqp34-lean": {
       "full_name": "zblore/oqp34-lean",
@@ -35525,13 +35525,13 @@
     },
     "mathdiscoveries/arxiv-1712-08910-walrasian-dynamics-in-multi-uni-synthesis": {
       "full_name": "mathdiscoveries/arxiv-1712-08910-walrasian-dynamics-in-multi-uni-synthesis",
-      "head_sha": "d0583a00e664d9a4cd0bf6df7b3e529a86d7767c",
+      "head_sha": "88a9979da9cd79aaf472bf0b9e10b0856be85f3d",
       "bundle": "bundles/mathdiscoveries__arxiv-1712-08910-walrasian-dynamics-in-multi-uni-synthesis.tar.gz",
-      "bundle_bytes": 78364,
+      "bundle_bytes": 78455,
       "lean_files": 11,
-      "sha256": "dcdcd300702d13b3fc2f63eb1a698de2fcdaf44e45f5d2c72f77e42050bc909a",
+      "sha256": "0f0d8a155b98a9a6626d02d4578aa4eb7579828229235a3f2fef2d4f41757eae",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:42:19Z"
+      "updated_at_utc": "2027-01-02T06:39:40Z"
     },
     "saiarung27/branch-number-separation": {
       "full_name": "saiarung27/branch-number-separation",
@@ -40755,13 +40755,13 @@
     },
     "cheolminkimresearch86/ep1-lower-bound": {
       "full_name": "cheolminkimresearch86/ep1-lower-bound",
-      "head_sha": "b8fc22f48081bdc0f6ae2c0e6ac9f29c9fabaa4f",
+      "head_sha": "191eb1a44370dbc338b47e26e86c2527b09c60eb",
       "bundle": "bundles/cheolminkimresearch86__ep1-lower-bound.tar.gz",
-      "bundle_bytes": 77688,
+      "bundle_bytes": 78234,
       "lean_files": 82,
-      "sha256": "00f4f66e3c81d79d6468f92cb7e804326bdd76c82e69033e9c8bbe24991214cb",
+      "sha256": "5e761ce94c5540daff190e03ea3adb0b60c4c9592d8aa8d7fbe4249fc8b9240a",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:35:08Z"
+      "updated_at_utc": "2027-01-02T06:39:40Z"
     },
     "benkeene/determine-a217990-correction-dimension": {
       "full_name": "benkeene/determine-a217990-correction-dimension",
@@ -43105,13 +43105,13 @@
     },
     "DICTOR-Master/dehn-hadwiger-4d-lean": {
       "full_name": "DICTOR-Master/dehn-hadwiger-4d-lean",
-      "head_sha": "5a2cf4ca1b3a5f14f9e2cfd5596189219bdd31e9",
+      "head_sha": "a439ca14bd0f7737586e645233aadc43644f367d",
       "bundle": "bundles/DICTOR-Master__dehn-hadwiger-4d-lean.tar.gz",
-      "bundle_bytes": 121995,
+      "bundle_bytes": 122077,
       "lean_files": 30,
-      "sha256": "b7d49474a47dc88c417bdd340512b43d6f71cfabffeb02840a84d1838f214497",
+      "sha256": "810a3ec53264b00f7fcb6ff6f81d2cf5f8efb7632e50dec6f10ab135917969db",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T00:44:27Z"
+      "updated_at_utc": "2027-01-02T06:39:39Z"
     },
     "ronak14p/delavina-waller-equality-radius-three-lean": {
       "full_name": "ronak14p/delavina-waller-equality-radius-three-lean",
@@ -43185,13 +43185,13 @@
     },
     "DICTOR-Master/grunbaum-k10-lean": {
       "full_name": "DICTOR-Master/grunbaum-k10-lean",
-      "head_sha": "82d48c405748e029d0e33113f8414fccaa01feb8",
+      "head_sha": "062d0b15665fd4a509e4265e44b51d7df7ad4908",
       "bundle": "bundles/DICTOR-Master__grunbaum-k10-lean.tar.gz",
-      "bundle_bytes": 81530,
+      "bundle_bytes": 81567,
       "lean_files": 42,
-      "sha256": "e35c1156d9504367b0a92575e014f9f73222b1e4ae01415c1939b275691263ed",
+      "sha256": "1668f55b92c0de0695f37ab59985628a076e0c0e320080e7b1323a26418665ad",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T00:44:28Z"
+      "updated_at_utc": "2027-01-02T06:39:40Z"
     },
     "RBarish-UTokyo/FastGaussianElimination-Lean4": {
       "full_name": "RBarish-UTokyo/FastGaussianElimination-Lean4",
@@ -67015,13 +67015,13 @@
     },
     "TurbulenceChaos/lean4-note": {
       "full_name": "TurbulenceChaos/lean4-note",
-      "head_sha": "b13f7f6633e6de9aec20219fd224405b097cdd58",
+      "head_sha": "1c3d9c9f50abcee14bb3486c55da01a5145af31d",
       "bundle": "bundles/TurbulenceChaos__lean4-note.tar.gz",
-      "bundle_bytes": 31116,
-      "lean_files": 9,
-      "sha256": "db8383b4a7b326c2f52ac414f0b81e36c3420353296e563804645eaa92aae6a4",
+      "bundle_bytes": 31843,
+      "lean_files": 11,
+      "sha256": "8b68d0bbb68ef3c306b1daf1360190ff99b10e5dd325a646f299d515bab055dc",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T18:36:17Z"
+      "updated_at_utc": "2027-01-02T06:39:39Z"
     },
     "mathdiscoveries/homometric-planar-lattice-convex-sets": {
       "full_name": "mathdiscoveries/homometric-planar-lattice-convex-sets",
@@ -75192,6 +75192,76 @@
       "sha256": "f8a9542032a0bbd464ca754f60b6928dcea4333d71ecad6675a1f9dbdf4ad96f",
       "status": "updated",
       "updated_at_utc": "2027-01-02T06:39:38Z"
+    },
+    "carlok/small-square-configurations-palomar": {
+      "full_name": "carlok/small-square-configurations-palomar",
+      "head_sha": "67650dad764f0a14e08b48a58977ba783c222ac8",
+      "bundle": "bundles/carlok__small-square-configurations-palomar.tar.gz",
+      "bundle_bytes": 69740,
+      "lean_files": 53,
+      "sha256": "3dc7316c1916f45f3bb089688296ec0c11f956368be563641c41ae1449237ee1",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:39Z"
+    },
+    "ad-he-nx/ten-term-counterexample-lean": {
+      "full_name": "ad-he-nx/ten-term-counterexample-lean",
+      "head_sha": "b31f3003acad8c33f53b4bc5dbae7a23c08a5a82",
+      "bundle": "bundles/ad-he-nx__ten-term-counterexample-lean.tar.gz",
+      "bundle_bytes": 23011,
+      "lean_files": 8,
+      "sha256": "6b9e57e7f1e8f61da279bca633cb897977ecf0c8db42880a5a21b5dcf1d25613",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:39Z"
+    },
+    "jtraverso/two-precolored-stars-lean": {
+      "full_name": "jtraverso/two-precolored-stars-lean",
+      "head_sha": "528536f4338d88be5468394401bcb981fd2f3142",
+      "bundle": "bundles/jtraverso__two-precolored-stars-lean.tar.gz",
+      "bundle_bytes": 98794,
+      "lean_files": 95,
+      "sha256": "b1a4546d399dae3e2cddeb1d1a0fd1c1e3f3ad80eafc9ac4a64b85d93c05e882",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:39Z"
+    },
+    "mathdiscoveries/age-based-investing-for-regular-savers": {
+      "full_name": "mathdiscoveries/age-based-investing-for-regular-savers",
+      "head_sha": "9a16189d523cb2f4c9450726ef24531589197631",
+      "bundle": "bundles/mathdiscoveries__age-based-investing-for-regular-savers.tar.gz",
+      "bundle_bytes": 71732,
+      "lean_files": 22,
+      "sha256": "a8b614f1a95f9499f537656fa093d9bde1d66024ae288b094fc0be08dbca0356",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:39Z"
+    },
+    "formal-network-science/lean4-karrer2011": {
+      "full_name": "formal-network-science/lean4-karrer2011",
+      "head_sha": "49b6db4f07d7e5cf987405ce556b7ab96bc603a2",
+      "bundle": "bundles/formal-network-science__lean4-karrer2011.tar.gz",
+      "bundle_bytes": 64958,
+      "lean_files": 19,
+      "sha256": "2ba21f6f5533ab99f5dcb93262e67e0f9217334c8fc45db51378fc36a3226173",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:39Z"
+    },
+    "Julian/lean-process": {
+      "full_name": "Julian/lean-process",
+      "head_sha": "c51b323f3a5911924faab80bd5ee7b5a21d1ab6c",
+      "bundle": "bundles/Julian__lean-process.tar.gz",
+      "bundle_bytes": 52352,
+      "lean_files": 17,
+      "sha256": "34ad97fa7cfe46daae1e0ae45babafa8952cd053a0657b117787ac555055e942",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:39Z"
+    },
+    "DilermandoQueiroz/Cowboy": {
+      "full_name": "DilermandoQueiroz/Cowboy",
+      "head_sha": "a026c4c08cefea8fd3fd80ab46309d47737a7fe4",
+      "bundle": "bundles/DilermandoQueiroz__Cowboy.tar.gz",
+      "bundle_bytes": 16312,
+      "lean_files": 10,
+      "sha256": "bb79c4ae6e06f210a1b0a0c79ac0cfe0b8c949c4bac728b639138e35d4b26bfd",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:40Z"
     }
   }
 }
