@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2027-01-02T06:42:41Z",
+  "updated_at_utc": "2027-01-02T06:42:46Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -13375,13 +13375,13 @@
     },
     "lykahb/math": {
       "full_name": "lykahb/math",
-      "head_sha": "3d79a3b8cd05a3268bd1cf45f731d5ddfd3c9cdf",
+      "head_sha": "4e0734564bfec05741de4620401d3ff9f290af45",
       "bundle": "bundles/lykahb__math.tar.gz",
-      "bundle_bytes": 225365,
-      "lean_files": 39,
-      "sha256": "c7186570ff4a948ecd12ef6ee885c494ce777a18f4a9f13a4cd2bc0dfc7c83b7",
+      "bundle_bytes": 230273,
+      "lean_files": 43,
+      "sha256": "6f78c6c27843acf0c81b7fab1218274df824063dc4158f1804017ee07f1a95de",
       "status": "updated",
-      "updated_at_utc": "2026-12-11T00:55:44Z"
+      "updated_at_utc": "2027-01-02T06:40:20Z"
     },
     "richardsondx/lean-alberta-law": {
       "full_name": "richardsondx/lean-alberta-law",
@@ -19685,13 +19685,13 @@
     },
     "shaikidris/prime-shift-covering-palomar": {
       "full_name": "shaikidris/prime-shift-covering-palomar",
-      "head_sha": "25cdef31d6e39a31c82ca3fc18b50f07826dfc97",
+      "head_sha": "8e4bcf33e2ceeaeca43cfce263a0ab61868eca24",
       "bundle": "bundles/shaikidris__prime-shift-covering-palomar.tar.gz",
-      "bundle_bytes": 100551,
-      "lean_files": 70,
-      "sha256": "b7f6563e4cbbda74e968dffc599bd4166937fc11762753f5ed317d9682a05fe1",
+      "bundle_bytes": 1164510,
+      "lean_files": 1419,
+      "sha256": "c100c4d9c4ef08064ad0888f6a0d113bbb296c6675cc984e59f8eda35cd7c31d",
       "status": "updated",
-      "updated_at_utc": "2026-12-18T12:36:37Z"
+      "updated_at_utc": "2027-01-02T06:40:20Z"
     },
     "david44hello/paper_deligne-absolute-hodge-conjecture": {
       "full_name": "david44hello/paper_deligne-absolute-hodge-conjecture",
@@ -20345,13 +20345,13 @@
     },
     "tokengr1nder/Erdos588": {
       "full_name": "tokengr1nder/Erdos588",
-      "head_sha": "b89ccc79836e967d0941ebc96a7d52ea11cf3a4d",
+      "head_sha": "fd23a9a4241c63dcce13d1600b72813aa842b30d",
       "bundle": "bundles/tokengr1nder__Erdos588.tar.gz",
-      "bundle_bytes": 651786,
+      "bundle_bytes": 665840,
       "lean_files": 91,
-      "sha256": "90df4317a05b136b11735aa4ac8ba0af933cdc83e710c3d468b4ab4be9211814",
+      "sha256": "38a6a9f4b2869d08a138297caa8c8fc4383a2b369772cded690b479511d4a361",
       "status": "updated",
-      "updated_at_utc": "2026-12-18T18:34:26Z"
+      "updated_at_utc": "2027-01-02T06:40:19Z"
     },
     "lflowers01/cycles-weight-divisible-by-k": {
       "full_name": "lflowers01/cycles-weight-divisible-by-k",
@@ -24815,13 +24815,13 @@
     },
     "mathdiscoveries/moore-graph-57": {
       "full_name": "mathdiscoveries/moore-graph-57",
-      "head_sha": "e76e52736f6667014c6059b42a3674417615c46f",
+      "head_sha": "cd797d21a74ca6f774fb6c13e32e5014046cc7a6",
       "bundle": "bundles/mathdiscoveries__moore-graph-57.tar.gz",
-      "bundle_bytes": 208473,
+      "bundle_bytes": 209745,
       "lean_files": 18,
-      "sha256": "6f7632b487f7c898d3cd34076e3e5f3dbaf8f6811ccf9318b9fad7358a984821",
+      "sha256": "943cd8eaa54ae78543d9f5503d3cf6d12d894af84b0536c454fdec22f31906ed",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T18:34:59Z"
+      "updated_at_utc": "2027-01-02T06:40:20Z"
     },
     "parasxos/2-coloring-1-round-optimum": {
       "full_name": "parasxos/2-coloring-1-round-optimum",
@@ -25985,13 +25985,13 @@
     },
     "evgobmm/asm-clt": {
       "full_name": "evgobmm/asm-clt",
-      "head_sha": "aadcde72ddbdae28aef7c105f5d1705ebbf64e0a",
+      "head_sha": "09cf34dde04ce8600b4370fadbee2909c36e2fab",
       "bundle": "bundles/evgobmm__asm-clt.tar.gz",
-      "bundle_bytes": 1673364,
+      "bundle_bytes": 1673463,
       "lean_files": 619,
-      "sha256": "591f87bed00ba76f2bd1b65104755512d6d89ec94d0448a23769a6279e74d928",
+      "sha256": "083841fb142785b6ca31f567008be073ba0e99bdaa8ec13ede0db779e768f8e4",
       "status": "updated",
-      "updated_at_utc": "2026-12-21T12:37:50Z"
+      "updated_at_utc": "2027-01-02T06:40:21Z"
     },
     "david44hello/paper_boundary-insensitivity-quantum-thermalization": {
       "full_name": "david44hello/paper_boundary-insensitivity-quantum-thermalization",
@@ -33705,13 +33705,13 @@
     },
     "ixixi/mills-analytic-rigidity": {
       "full_name": "ixixi/mills-analytic-rigidity",
-      "head_sha": "9b6270e9a9e5e735c9a9412dcc568919135c2e03",
+      "head_sha": "07495fb0538c733be13a1a6548284faea5bc8f0a",
       "bundle": "bundles/ixixi__mills-analytic-rigidity.tar.gz",
-      "bundle_bytes": 70684,
+      "bundle_bytes": 71353,
       "lean_files": 35,
-      "sha256": "44eb4ea6548ad812b25d8c4da2918dee469827e3bb1687cb0414cbe67acec94f",
+      "sha256": "2eebe872b3d20d5ec67c3e367aefd639963ab56db62a856a26a10e0cda76a402",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T18:34:46Z"
+      "updated_at_utc": "2027-01-02T06:40:19Z"
     },
     "aliromman/math": {
       "full_name": "aliromman/math",
@@ -58205,13 +58205,13 @@
     },
     "libtmux/libtmux-lean": {
       "full_name": "libtmux/libtmux-lean",
-      "head_sha": "04cdec6918da889b75a49dc7f2ad66a2dad705d3",
+      "head_sha": "dc074dc57ff1942049d28973da289e2805e39a09",
       "bundle": "bundles/libtmux__libtmux-lean.tar.gz",
-      "bundle_bytes": 197915,
+      "bundle_bytes": 197906,
       "lean_files": 84,
-      "sha256": "1197840e76fa728a47c8bc82f8c3ea698d073fdc974aac335f830181668051d3",
+      "sha256": "9532bcb33c3ae9b44982074aa872d0a20571aad4d87e3b6e1b6c057d0204e87d",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T12:37:15Z"
+      "updated_at_utc": "2027-01-02T06:40:21Z"
     },
     "BenFrohman/p2q-regime2": {
       "full_name": "BenFrohman/p2q-regime2",
@@ -58385,13 +58385,13 @@
     },
     "nionsisre/akwaba-id": {
       "full_name": "nionsisre/akwaba-id",
-      "head_sha": "32c82475f5c8c4477617897a218f85196cd94840",
+      "head_sha": "2fd0e4559a46ab7c6db381afe6dd029815d1aaa5",
       "bundle": "bundles/nionsisre__akwaba-id.tar.gz",
-      "bundle_bytes": 31823,
+      "bundle_bytes": 31818,
       "lean_files": 7,
-      "sha256": "ae5ab993adebf2f59c10328cfd8f3f1b137f3506002e65b76604c15864826701",
+      "sha256": "6f63e827e9611f9de160d4d2b5a19cef110575c74a402b6921dff412cd86ab31",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:42:29Z"
+      "updated_at_utc": "2027-01-02T06:40:21Z"
     },
     "Kha/electrolysis": {
       "full_name": "Kha/electrolysis",
@@ -64825,13 +64825,13 @@
     },
     "Infinitespacemechanic/BSD-earth-analog": {
       "full_name": "Infinitespacemechanic/BSD-earth-analog",
-      "head_sha": "4c619b69cea078b231ebee307bb4a72d68a58709",
+      "head_sha": "5112a0ef34e65cddf3f68cc1fea5364cf8c01dbf",
       "bundle": "bundles/Infinitespacemechanic__BSD-earth-analog.tar.gz",
-      "bundle_bytes": 2678,
-      "lean_files": 3,
-      "sha256": "3206446ba9bf2f383247078432a02bfd6607c557501cc7cf2c5ea129b302c4e4",
+      "bundle_bytes": 4926,
+      "lean_files": 4,
+      "sha256": "13d365e32ad33c3f929b3f8774b46285bf30e04deb3e960041f4499c1a196378",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T12:38:45Z"
+      "updated_at_utc": "2027-01-02T06:40:20Z"
     },
     "aaslyan/cic-cubical-translation": {
       "full_name": "aaslyan/cic-cubical-translation",
@@ -64855,13 +64855,13 @@
     },
     "hyperpolymath/betlang": {
       "full_name": "hyperpolymath/betlang",
-      "head_sha": "1d95561ea31376ad355d3013488a92599317a0d6",
+      "head_sha": "aa5cfac5033f2ad0c26414f9ced0289c921d735e",
       "bundle": "bundles/hyperpolymath__betlang.tar.gz",
-      "bundle_bytes": 17720,
+      "bundle_bytes": 17716,
       "lean_files": 2,
-      "sha256": "e4f2622325f03e1b798b8ac75b6f7dd5bffcb7ac0cc9b90670152d0b556ab29a",
+      "sha256": "1744164857878c321de128ac4eddda20b2de644f7c47a9218d2f2e966d902d88",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T12:38:46Z"
+      "updated_at_utc": "2027-01-02T06:40:21Z"
     },
     "BenFrohman/HODGE-DISPROOF": {
       "full_name": "BenFrohman/HODGE-DISPROOF",
@@ -76342,6 +76342,56 @@
       "sha256": "5ebf8c3f4d2966dad7f8d63ba91e7534d3334ff418a00a41cb9abe6a43b2e517",
       "status": "updated",
       "updated_at_utc": "2027-01-02T06:40:19Z"
+    },
+    "Sudo-RR/Socrates": {
+      "full_name": "Sudo-RR/Socrates",
+      "head_sha": "7b51237540f3b323a97b7b7cf6d7ade88c19a50d",
+      "bundle": "bundles/Sudo-RR__Socrates.tar.gz",
+      "bundle_bytes": 9913,
+      "lean_files": 6,
+      "sha256": "87cc9e7a9884ebef9715b913df41063ff5c6437ebfacc7edd1046121aa71fdab",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:40:20Z"
+    },
+    "pCwOrM/niemeier-a8-umbral-moonshine": {
+      "full_name": "pCwOrM/niemeier-a8-umbral-moonshine",
+      "head_sha": "466c7eee4f4fae8f1ad9a056535d6b8a879cabd3",
+      "bundle": "bundles/pCwOrM__niemeier-a8-umbral-moonshine.tar.gz",
+      "bundle_bytes": 15835,
+      "lean_files": 1,
+      "sha256": "ce709693579fa006cc56dcaab0b2fb5d0e8ee8464112e65e051d9341f80124bc",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:40:20Z"
+    },
+    "heartpunk/formalized-papers": {
+      "full_name": "heartpunk/formalized-papers",
+      "head_sha": "8e83561cdafc31bc3a4213dae46872b6ba5ff128",
+      "bundle": "bundles/heartpunk__formalized-papers.tar.gz",
+      "bundle_bytes": 714692,
+      "lean_files": 383,
+      "sha256": "a2a09d4bf232524debbada7d95e5c9d173da45b96174118190a2a2bbed5877cb",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:40:20Z"
+    },
+    "ad-he-nx/mersenne-poisson-lean": {
+      "full_name": "ad-he-nx/mersenne-poisson-lean",
+      "head_sha": "bd77337d22e10bf2df58ccddf82b9294f4040fef",
+      "bundle": "bundles/ad-he-nx__mersenne-poisson-lean.tar.gz",
+      "bundle_bytes": 223589,
+      "lean_files": 78,
+      "sha256": "b28f922d8d8bbdb9daa160af37e290108447e050ec843e3b25b6b79d5b9a5638",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:40:21Z"
+    },
+    "BenFrohman/HODGE": {
+      "full_name": "BenFrohman/HODGE",
+      "head_sha": "9ce2c885b7749312ccb0b415bbe282aa475ac19a",
+      "bundle": "bundles/BenFrohman__HODGE.tar.gz",
+      "bundle_bytes": 144704,
+      "lean_files": 91,
+      "sha256": "d28988cd8d035c190ea11a80c2920a41c87689146482e0c6fa3d73f160c7b579",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:40:21Z"
     }
   }
 }
