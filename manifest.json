@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2027-01-02T06:47:19Z",
+  "updated_at_utc": "2027-01-02T06:48:07Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -4877,13 +4877,13 @@
     },
     "Uncharted-Intelligence/leaner": {
       "full_name": "Uncharted-Intelligence/leaner",
-      "head_sha": "73098b0e1685e8f178775e0c2ae681f750b53b05",
+      "head_sha": "3245d0257a9c3c49442c5a01f3e3734012e120c9",
       "bundle": "bundles/Uncharted-Intelligence__leaner.tar.gz",
-      "bundle_bytes": 8814478,
-      "lean_files": 7443,
-      "sha256": "e7a0dbc61d68ddcd57ec25d8ed22bad30e3421df4b7d4e37319ebaf60c2d4ab1",
+      "bundle_bytes": 8814189,
+      "lean_files": 7441,
+      "sha256": "4629e242f1656535cdb0ede4bd2dd52e6e3c33f76a42fdb240b2ea35823df889",
       "status": "updated",
-      "updated_at_utc": "2026-12-09T06:49:08Z"
+      "updated_at_utc": "2027-01-02T06:47:58Z"
     },
     "jameshaydon/lawvere": {
       "full_name": "jameshaydon/lawvere",
@@ -14655,13 +14655,13 @@
     },
     "Lixiaoyiao/learning-theory-lean": {
       "full_name": "Lixiaoyiao/learning-theory-lean",
-      "head_sha": "b8fa69814fe4b49fb7a5795e247aec2e554878a1",
+      "head_sha": "db37ce0059df11ec874ec4cff878ef4dc1ab075d",
       "bundle": "bundles/Lixiaoyiao__learning-theory-lean.tar.gz",
-      "bundle_bytes": 3302582,
+      "bundle_bytes": 3315015,
       "lean_files": 1901,
-      "sha256": "4419fc6b0b04fb46d0ffddc3f4fcc971204bc9be99a546fe9835d187d40cda73",
+      "sha256": "187a956242d492b35e1cf2b6099c1ba7bb473a6ae3c1bdd4b6c856db18bceefb",
       "status": "updated",
-      "updated_at_utc": "2026-12-22T12:37:28Z"
+      "updated_at_utc": "2027-01-02T06:47:32Z"
     },
     "FalkorDB/FalkorDB": {
       "full_name": "FalkorDB/FalkorDB",
@@ -16165,13 +16165,13 @@
     },
     "Layr-Labs/evm.fast": {
       "full_name": "Layr-Labs/evm.fast",
-      "head_sha": "b7428a208f0cf5872ef1c6f797bac1f0810e6c24",
+      "head_sha": "38e87f0c722273ac27a10e111687621305f70eaf",
       "bundle": "bundles/Layr-Labs__evm.fast.tar.gz",
-      "bundle_bytes": 139917854,
-      "lean_files": 59787,
-      "sha256": "399cb341b907df34c083c13bdccb30e3a9f6f3e7d0a4d0a10d021f2aa8c69e3e",
+      "bundle_bytes": 140023643,
+      "lean_files": 59810,
+      "sha256": "0f138c3c5e62c1eb91e917f20bf72dbc54ec970796aeacbe57bf27c4241c05ee",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T12:41:33Z"
+      "updated_at_utc": "2027-01-02T06:47:42Z"
     },
     "math-proof/lemma": {
       "full_name": "math-proof/lemma",
@@ -50055,13 +50055,13 @@
     },
     "catskillsresearch/nowakowska1982": {
       "full_name": "catskillsresearch/nowakowska1982",
-      "head_sha": "83fe769ba959a99c69820f34d085e18ae3bfec63",
+      "head_sha": "2cdb461e9065476990a0c5da68749d4ef95905f2",
       "bundle": "bundles/catskillsresearch__nowakowska1982.tar.gz",
-      "bundle_bytes": 55142,
+      "bundle_bytes": 55177,
       "lean_files": 47,
-      "sha256": "faa4ad370c75cfeb214fe13c0c4b590cf2ac666b47600873307522f4b02b750f",
+      "sha256": "52b4a6a25aec269c6b2b0cc5856b1d3f3ccd564e5bea95dc15c8db64ad497731",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T06:46:07Z"
+      "updated_at_utc": "2027-01-02T06:47:23Z"
     },
     "catskillsresearch/DomainTheory": {
       "full_name": "catskillsresearch/DomainTheory",
@@ -56415,13 +56415,13 @@
     },
     "mischa-thisness/PhysProof": {
       "full_name": "mischa-thisness/PhysProof",
-      "head_sha": "1ab3fce0f79c294402562f657bef16579d23e6bf",
+      "head_sha": "90de6405601c5717e3fb417d909177d0f6cf4fde",
       "bundle": "bundles/mischa-thisness__PhysProof.tar.gz",
-      "bundle_bytes": 36209396,
-      "lean_files": 11954,
-      "sha256": "eaefeae988c7b9a540d0563c2abd5c0191f3536e7ea23ded867791d1c455bf9c",
+      "bundle_bytes": 78609914,
+      "lean_files": 17860,
+      "sha256": "0914b092d0afe8fb088e1572902bcd9efb14e321dfbdc4696d138589ed3dcbdc",
       "status": "updated",
-      "updated_at_utc": "2027-01-02T00:44:43Z"
+      "updated_at_utc": "2027-01-02T06:47:40Z"
     },
     "Argus-AiTeam/argus-mathematics": {
       "full_name": "Argus-AiTeam/argus-mathematics",
@@ -56495,13 +56495,13 @@
     },
     "dozreg-toplud/ska": {
       "full_name": "dozreg-toplud/ska",
-      "head_sha": "46c6c94d383df78488326f9ba8363edaea8d498a",
+      "head_sha": "57baf230394dedb8c92b9275648492e52e424c8a",
       "bundle": "bundles/dozreg-toplud__ska.tar.gz",
-      "bundle_bytes": 12778332,
-      "lean_files": 3298,
-      "sha256": "713b61e22adfb1f7ea6912bc7f9fe7553f7f10918f9eb07193b47f3ae9edec67",
+      "bundle_bytes": 12829806,
+      "lean_files": 3330,
+      "sha256": "f5e819d46e4bfbdc6bb856b83861c35e3e69bcbf449240a58e0a302363a94759",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T06:46:03Z"
+      "updated_at_utc": "2027-01-02T06:47:29Z"
     },
     "bigospeedrun/verifier": {
       "full_name": "bigospeedrun/verifier",
@@ -59555,13 +59555,13 @@
     },
     "supermaxlol/Lean-verified-equilibrium-existence-for-interest-free-ownership-economies": {
       "full_name": "supermaxlol/Lean-verified-equilibrium-existence-for-interest-free-ownership-economies",
-      "head_sha": "ee2526d922f9234d9992de14aeef4bcaa99fc0c8",
+      "head_sha": "33a4da360f3c1953f619c7d5d9495530aa6ed481",
       "bundle": "bundles/supermaxlol__Lean-verified-equilibrium-existence-for-interest-free-ownership-economies.tar.gz",
-      "bundle_bytes": 9754800,
-      "lean_files": 2347,
-      "sha256": "7472963deaef7f75f02700bf7c0b6bb7179d5769b8edfd9226025f7233056314",
+      "bundle_bytes": 10051102,
+      "lean_files": 2366,
+      "sha256": "cf4b574f0079688bb01e90fa1363856a1f97fed22e7b8428213063b09a279a7d",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T00:45:50Z"
+      "updated_at_utc": "2027-01-02T06:47:59Z"
     },
     "IlPreteRosso/RadiiPolynomial": {
       "full_name": "IlPreteRosso/RadiiPolynomial",
@@ -59825,13 +59825,13 @@
     },
     "sunke251127-debug/solved-math-problems": {
       "full_name": "sunke251127-debug/solved-math-problems",
-      "head_sha": "e226c2e95f380e206cdf9f3807c6ef190f7c3fd8",
+      "head_sha": "fe46fd54c9b2c34a11d7597be86d15884fba8257",
       "bundle": "bundles/sunke251127-debug__solved-math-problems.tar.gz",
-      "bundle_bytes": 8929182,
-      "lean_files": 5209,
-      "sha256": "3c486070969f223597537e26952910003fb1f5495844669688ba636fb59e297a",
+      "bundle_bytes": 15968159,
+      "lean_files": 11374,
+      "sha256": "6edd60e6ce75fdee5a7ac619bb51d25432295c74a6d797aac5d18df40397bd21",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T18:38:36Z"
+      "updated_at_utc": "2027-01-02T06:47:34Z"
     },
     "HenryHe520/a177356-rumor-sequence-lean4": {
       "full_name": "HenryHe520/a177356-rumor-sequence-lean4",
@@ -59865,13 +59865,13 @@
     },
     "glenzli/math-library": {
       "full_name": "glenzli/math-library",
-      "head_sha": "62d4a8d36c3a80ee4cd777b3bcf6d0e2c4514d3a",
+      "head_sha": "3b9ca978b1e77ae14faa30695883ab5f8083675e",
       "bundle": "bundles/glenzli__math-library.tar.gz",
-      "bundle_bytes": 9041206,
-      "lean_files": 3430,
-      "sha256": "a7b6ee67225a97fb51311c6286d21e22386a99f73b0bf8b769a5a5f66ac4992a",
+      "bundle_bytes": 12553497,
+      "lean_files": 4955,
+      "sha256": "123e06ffbb40924517e871e4436aa23b5d04f7d536d6b1de45c67a90b7a7ff03",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T06:46:10Z"
+      "updated_at_utc": "2027-01-02T06:47:40Z"
     },
     "6/clank-lab": {
       "full_name": "6/clank-lab",
@@ -62815,13 +62815,13 @@
     },
     "obartra/proof-reducer": {
       "full_name": "obartra/proof-reducer",
-      "head_sha": "c6152cacbc485d5403c29d4462ba422032fad276",
+      "head_sha": "49b0682fb8bfa70e83a10bf52c5a1b1523a42c21",
       "bundle": "bundles/obartra__proof-reducer.tar.gz",
-      "bundle_bytes": 22056,
+      "bundle_bytes": 25521,
       "lean_files": 13,
-      "sha256": "69ede2ff9d58ea86ca6d4b5caba51b2327fd08279be723a65e679c77e1fbd58e",
+      "sha256": "77eaf1f2d9b8409accdd234cc78b21b3a5c7e85190daa8fe0a67068c3a8d23a2",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T06:46:09Z"
+      "updated_at_utc": "2027-01-02T06:47:25Z"
     },
     "ByteDance-Seed/EdgeBench": {
       "full_name": "ByteDance-Seed/EdgeBench",
@@ -67605,13 +67605,13 @@
     },
     "Phylliida/quiver": {
       "full_name": "Phylliida/quiver",
-      "head_sha": "f9a1f328608da485dc158f013a1a2c09b71ef896",
+      "head_sha": "f2fb99b3408bfb30ad5300a006111a0ad9b08f4e",
       "bundle": "bundles/Phylliida__quiver.tar.gz",
-      "bundle_bytes": 17657013,
-      "lean_files": 5507,
-      "sha256": "ec1f31e832602211e26027438661d762ab2ac760ad49d37cd03ba088b2eea425",
+      "bundle_bytes": 21175548,
+      "lean_files": 7349,
+      "sha256": "7ceac5e119a11edddaef1aa52e4b41b259f0a8e2af5274dac5af4c3dd4b583bd",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T06:46:20Z"
+      "updated_at_utc": "2027-01-02T06:47:54Z"
     },
     "MarkoKarbevski/skips_fix_gauges": {
       "full_name": "MarkoKarbevski/skips_fix_gauges",
@@ -70795,13 +70795,13 @@
     },
     "brando90/trustworthy-theorem-judges": {
       "full_name": "brando90/trustworthy-theorem-judges",
-      "head_sha": "27773588d0285615b91596a74e9c5373f1281214",
+      "head_sha": "f621ec0304b46a668c019905ee0aea5c34d5702b",
       "bundle": "bundles/brando90__trustworthy-theorem-judges.tar.gz",
-      "bundle_bytes": 8980593,
-      "lean_files": 5210,
-      "sha256": "57bb44621fbfab92fc2c59dddc3590c7219ab35d5bee627ff154ac322b49dbfe",
+      "bundle_bytes": 8985959,
+      "lean_files": 5212,
+      "sha256": "5b2a945b1ba15ece9151a02ab9cc6ba3e55f16465417b62169788ff7454651cd",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T06:46:23Z"
+      "updated_at_utc": "2027-01-02T06:48:07Z"
     },
     "hyperpolymath/valence-shell": {
       "full_name": "hyperpolymath/valence-shell",
@@ -77552,6 +77552,36 @@
       "sha256": "c77348deaa37b1fe0779082c60d583ab9a28f2db92c0a4f0aa82ed7e6f0f30e5",
       "status": "updated",
       "updated_at_utc": "2027-01-02T06:46:05Z"
+    },
+    "neopunisher/texas-law-lean": {
+      "full_name": "neopunisher/texas-law-lean",
+      "head_sha": "2bf607ad2121091e1481b32c45376016a7a22d51",
+      "bundle": "bundles/neopunisher__texas-law-lean.tar.gz",
+      "bundle_bytes": 13461218,
+      "lean_files": 2078,
+      "sha256": "34f98d903e0fc29a7239b4083bc1baf2086f5f325b21c7b1df8e620dba14b866",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:47:20Z"
+    },
+    "sidra-lang/sidra.sdr": {
+      "full_name": "sidra-lang/sidra.sdr",
+      "head_sha": "78da1b886770ab400f17c226692d5352a060c221",
+      "bundle": "bundles/sidra-lang__sidra.sdr.tar.gz",
+      "bundle_bytes": 624243,
+      "lean_files": 27,
+      "sha256": "f394803cd8209223e1f00f9e9f063dad1c66694e8cbbeedfa9c87ede098d6c1b",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:47:24Z"
+    },
+    "lispc/kepler-lean4": {
+      "full_name": "lispc/kepler-lean4",
+      "head_sha": "d1c3b0ca4e583865b459d7af33e25c4efef34ff6",
+      "bundle": "bundles/lispc__kepler-lean4.tar.gz",
+      "bundle_bytes": 57135285,
+      "lean_files": 2661,
+      "sha256": "374dbe610adf37919c839c3105eb9a9675d3886edaf9fd4aadf40783675debb8",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:47:47Z"
     }
   }
 }
