@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2027-01-02T06:43:26Z",
+  "updated_at_utc": "2027-01-02T06:43:30Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -1727,13 +1727,13 @@
     },
     "vihdzp/combinatorial-games": {
       "full_name": "vihdzp/combinatorial-games",
-      "head_sha": "4cb9c9b8e7f8ad3548cef17f984a87d52ef3280b",
+      "head_sha": "7e3c85f4f679e8e9835b98143f32560004e6a375",
       "bundle": "bundles/vihdzp__combinatorial-games.tar.gz",
-      "bundle_bytes": 275618,
-      "lean_files": 78,
-      "sha256": "45e9e43dd27c498dc19444a17e48766300a44fd05c7e9ae597e478b3cc28d3f4",
+      "bundle_bytes": 280628,
+      "lean_files": 79,
+      "sha256": "c45980fe4dd8750025c317f545965aebd82487d958d6a1089d894607b9f96310",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T06:42:03Z"
+      "updated_at_utc": "2027-01-02T06:40:43Z"
     },
     "AxiomMath/Weil": {
       "full_name": "AxiomMath/Weil",
@@ -19245,13 +19245,13 @@
     },
     "scilean/NumLeanAD": {
       "full_name": "scilean/NumLeanAD",
-      "head_sha": "03f8477e0a99fe973ae4e5e2e2696a3fcca9bfd0",
+      "head_sha": "36d86ddbad3fdaf38dc3e83f6bbb972a2c1a03bc",
       "bundle": "bundles/scilean__NumLeanAD.tar.gz",
-      "bundle_bytes": 829843,
-      "lean_files": 301,
-      "sha256": "079989a69fd7338eede897fc432ef852f27108e1ba53edfffcafd38aefa3e864",
+      "bundle_bytes": 859629,
+      "lean_files": 313,
+      "sha256": "83a5157bf38d54772a3db33246dcfd11bb6e91f1aaf3941c1d652c07a16be7b8",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T18:34:52Z"
+      "updated_at_utc": "2027-01-02T06:40:45Z"
     },
     "scilean/SciLean": {
       "full_name": "scilean/SciLean",
@@ -29465,13 +29465,13 @@
     },
     "david44hello/paper_negative-spatial-curvature-cosmic-acceleration": {
       "full_name": "david44hello/paper_negative-spatial-curvature-cosmic-acceleration",
-      "head_sha": "f9a3b6fe8a2b3420ad2a64ea155d489df9edbf5e",
+      "head_sha": "7578180d1fff51e1958b7977460ccbf5ced42da3",
       "bundle": "bundles/david44hello__paper_negative-spatial-curvature-cosmic-acceleration.tar.gz",
-      "bundle_bytes": 1069595,
+      "bundle_bytes": 1069091,
       "lean_files": 470,
-      "sha256": "fffdb4a5fc02d61d4df22edc221a5b1df8a6e8bb3428cb751c94bbd170956e21",
+      "sha256": "463ff6f767bbe7f21f312bded2350139b5e7da0bb75fd7606c0a7d9cad809c69",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:45Z"
+      "updated_at_utc": "2027-01-02T06:40:45Z"
     },
     "david44hello/paper_2d-bose-gas-bkt-superfluid-transition": {
       "full_name": "david44hello/paper_2d-bose-gas-bkt-superfluid-transition",
@@ -33755,13 +33755,13 @@
     },
     "ogmutlu/cpslib": {
       "full_name": "ogmutlu/cpslib",
-      "head_sha": "9bb7477bbe0076cecab8cf21363ba81302aa8f4a",
+      "head_sha": "319a46166432b38ce1a2809ec75af7c416523627",
       "bundle": "bundles/ogmutlu__cpslib.tar.gz",
-      "bundle_bytes": 551312,
-      "lean_files": 134,
-      "sha256": "49bb1d44081662efcb96dee66d871da34055e9d7ad882af5aafd1cee5c1888d2",
+      "bundle_bytes": 804797,
+      "lean_files": 235,
+      "sha256": "f18fc4735784214e1ad77e932a737864ca5080b7021dc967c107a4d6700a95f9",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T18:34:46Z"
+      "updated_at_utc": "2027-01-02T06:40:44Z"
     },
     "Sinity/connected-squares": {
       "full_name": "Sinity/connected-squares",
@@ -33965,13 +33965,13 @@
     },
     "david44hello/paper_3d-ising-stable-particles-scattering": {
       "full_name": "david44hello/paper_3d-ising-stable-particles-scattering",
-      "head_sha": "f9a33f0ee2afd05abb91bc6321e4316b9b5675c2",
+      "head_sha": "0ce5af3351272d61fccbd4eb0cae00fdfd69ffb6",
       "bundle": "bundles/david44hello__paper_3d-ising-stable-particles-scattering.tar.gz",
-      "bundle_bytes": 1848721,
+      "bundle_bytes": 1848826,
       "lean_files": 114,
-      "sha256": "48400e22a338f8cc959dd644525c7ddedc79f56aced8dbe3fead8a897b49d0cf",
+      "sha256": "314d919ebe7bdb4e1635fa9153a705fa64dead8b355064ffbded911da3d8ba5a",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:34:47Z"
+      "updated_at_utc": "2027-01-02T06:40:45Z"
     },
     "YijunYuan/HarderNarasimhan": {
       "full_name": "YijunYuan/HarderNarasimhan",
@@ -37995,13 +37995,13 @@
     },
     "h-lu/quadratic-hamiltonian-double-saddle": {
       "full_name": "h-lu/quadratic-hamiltonian-double-saddle",
-      "head_sha": "18969ad3a69659cf81b990a78ec7a8d701fa1dfd",
+      "head_sha": "2ba332155124b963b3f6412c40595a94a8d1b21e",
       "bundle": "bundles/h-lu__quadratic-hamiltonian-double-saddle.tar.gz",
-      "bundle_bytes": 766099,
+      "bundle_bytes": 769999,
       "lean_files": 18,
-      "sha256": "d652a7f00ea195265838531070be6f6ee2631ca47b0aa79e418e93e7be079e9b",
+      "sha256": "a40e7040a380d9bf8eb4e4a9613dabc52345adef41ce3df3bc70f62ba324e262",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:50Z"
+      "updated_at_utc": "2027-01-02T06:40:44Z"
     },
     "shaikidris/priority-controller-phase1": {
       "full_name": "shaikidris/priority-controller-phase1",
@@ -49055,13 +49055,13 @@
     },
     "alejandro-soto-franco/EllipticPDE": {
       "full_name": "alejandro-soto-franco/EllipticPDE",
-      "head_sha": "43ba7950b76c08fbfe1803773fe89d9be0a2702e",
+      "head_sha": "1e51b3838f329d2e556ca8c2ccab35986d49eda5",
       "bundle": "bundles/alejandro-soto-franco__EllipticPDE.tar.gz",
-      "bundle_bytes": 924986,
+      "bundle_bytes": 925438,
       "lean_files": 321,
-      "sha256": "7326e74a844d7267a7c75507eeffbf349f34880e9620bac5cb664e514e4e0d7a",
+      "sha256": "8e25112e80cffcb803b2d962d5edc20035ae5262278833eb37e8a9036f91e1b6",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T12:35:10Z"
+      "updated_at_utc": "2027-01-02T06:40:43Z"
     },
     "jfairfaxball-348/Inverse-Zero-Sum-Research": {
       "full_name": "jfairfaxball-348/Inverse-Zero-Sum-Research",
@@ -54465,13 +54465,13 @@
     },
     "vinicius-pi/212-Mathematics": {
       "full_name": "vinicius-pi/212-Mathematics",
-      "head_sha": "70d66f30ecb073e8de2d91917effef1cb0994f48",
+      "head_sha": "078388b98e2250e9ae05d3d0888c26a6c8a2d83f",
       "bundle": "bundles/vinicius-pi__212-Mathematics.tar.gz",
-      "bundle_bytes": 124066,
-      "lean_files": 50,
-      "sha256": "c6619e695ef8729f86060172a345aab9174e58f31dd3b31587c2cd165a463b4c",
+      "bundle_bytes": 200893,
+      "lean_files": 42,
+      "sha256": "29afb7e37ceb7d06fd7630246958ea8205cc37df20d8673f48cc47055775374f",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T12:38:43Z"
+      "updated_at_utc": "2027-01-02T06:40:46Z"
     },
     "0xekez/Uxn-Lean": {
       "full_name": "0xekez/Uxn-Lean",
@@ -54815,13 +54815,13 @@
     },
     "leanprover/distillery": {
       "full_name": "leanprover/distillery",
-      "head_sha": "7f7bf11010bae331dff011027f3a8577590836f9",
+      "head_sha": "b5038f459293f8903f56f3eac02159da50049106",
       "bundle": "bundles/leanprover__distillery.tar.gz",
-      "bundle_bytes": 344271,
-      "lean_files": 258,
-      "sha256": "128092f80c9217ad2bb2f0ca19f6cf8b1992220ef8a7159656585eeba72f3e16",
+      "bundle_bytes": 382002,
+      "lean_files": 290,
+      "sha256": "ffd02aa4647b9b753b43768b99ed7917a42d5583243aa84582fdcab702d2f1fd",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T06:42:53Z"
+      "updated_at_utc": "2027-01-02T06:40:45Z"
     },
     "MatthewHT/Vaughts-conjecture": {
       "full_name": "MatthewHT/Vaughts-conjecture",
@@ -70085,13 +70085,13 @@
     },
     "anotb/collatz-density": {
       "full_name": "anotb/collatz-density",
-      "head_sha": "39759688d4c4f57379b428cb8ebfd3b9c6ab52e1",
+      "head_sha": "24bc3bccdbac9e0c14bf589fcfff15445b2264cb",
       "bundle": "bundles/anotb__collatz-density.tar.gz",
-      "bundle_bytes": 777419,
+      "bundle_bytes": 777411,
       "lean_files": 170,
-      "sha256": "a375040de1d41e2062f59b24d6530d096f24d170a2d0fe6fb204a338433561a7",
+      "sha256": "c303c8eca26cd3c9b28c8c2db5408da19655b4cbf3dc5abcb35365cc5c49ed9f",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:42:41Z"
+      "updated_at_utc": "2027-01-02T06:40:45Z"
     },
     "dodoturkoz/lean-atolyesi": {
       "full_name": "dodoturkoz/lean-atolyesi",
@@ -72405,13 +72405,13 @@
     },
     "lazabanma123/accord": {
       "full_name": "lazabanma123/accord",
-      "head_sha": "7ced0717cc59b8472c000e2b48da71331fdc8be3",
+      "head_sha": "524b89e91d4ce2a79bd48ebb9cf1944222fd796e",
       "bundle": "bundles/lazabanma123__accord.tar.gz",
-      "bundle_bytes": 1286553,
-      "lean_files": 428,
-      "sha256": "3db3598d01dd54f9a3d2a81cfac6be60dc970dff6a73b6b48cfb94236c707078",
+      "bundle_bytes": 1644866,
+      "lean_files": 622,
+      "sha256": "92f763224b2403cc5c273c1c6f36e7948d02d3eb5a5e9ecd6067210da1e93033",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T00:45:19Z"
+      "updated_at_utc": "2027-01-02T06:40:46Z"
     },
     "BenFrohman/uniruled-fourfolds": {
       "full_name": "BenFrohman/uniruled-fourfolds",
@@ -73865,13 +73865,13 @@
     },
     "NinTobias/crisis-paper": {
       "full_name": "NinTobias/crisis-paper",
-      "head_sha": "907dea4c0f62027e2384062eb1a9d3b4118f33db",
+      "head_sha": "4dc7f4e0224fb7697080d151cbf376fe26505c35",
       "bundle": "bundles/NinTobias__crisis-paper.tar.gz",
-      "bundle_bytes": 158885,
-      "lean_files": 35,
-      "sha256": "f314e46de4bb3eb91ca2594d9eb26844153455983464291d77f5ec564e412094",
+      "bundle_bytes": 175078,
+      "lean_files": 39,
+      "sha256": "67a4dd1c81c42c04ebd6474accbfb3ec8ebfb836b877b7d1592a1b73836015a5",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T06:42:51Z"
+      "updated_at_utc": "2027-01-02T06:40:43Z"
     },
     "rbeauchamp/lean-intent": {
       "full_name": "rbeauchamp/lean-intent",
@@ -73885,13 +73885,13 @@
     },
     "vitaut/zmij": {
       "full_name": "vitaut/zmij",
-      "head_sha": "4287ea92df0a8b205f51011b545573d718aca304",
+      "head_sha": "23ce2446c34d72656515890cb99656d6d7788754",
       "bundle": "bundles/vitaut__zmij.tar.gz",
-      "bundle_bytes": 81962,
+      "bundle_bytes": 82032,
       "lean_files": 6,
-      "sha256": "7fc42ac22a4161959a3d4575e9c4aa59fed83525421b234328e0133e29ca5c9c",
+      "sha256": "f595383c99a2d13866ec21de5e82d55f8b7b80696020718127d7d48666bb4d10",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T06:42:53Z"
+      "updated_at_utc": "2027-01-02T06:40:44Z"
     },
     "emberian/sinter": {
       "full_name": "emberian/sinter",
@@ -76792,6 +76792,26 @@
       "sha256": "60878c5631529b518b94b9346e0d9ebeae7347c6376b0dada161959c77c7cf55",
       "status": "updated",
       "updated_at_utc": "2027-01-02T06:40:43Z"
+    },
+    "david44hello/paper_de-guzman-halo-conjecture-false": {
+      "full_name": "david44hello/paper_de-guzman-halo-conjecture-false",
+      "head_sha": "e86041b2fb3d5510da50252005aa29c1150c013b",
+      "bundle": "bundles/david44hello__paper_de-guzman-halo-conjecture-false.tar.gz",
+      "bundle_bytes": 475545,
+      "lean_files": 28,
+      "sha256": "aef1883a21ae8347455a225a188a34a150227d64aa4f329b4b93b2ed7573788e",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:40:44Z"
+    },
+    "ANRGUSC/rv2lean": {
+      "full_name": "ANRGUSC/rv2lean",
+      "head_sha": "137474564a2852bd8c5148bfb0427fad7b383243",
+      "bundle": "bundles/ANRGUSC__rv2lean.tar.gz",
+      "bundle_bytes": 732149,
+      "lean_files": 235,
+      "sha256": "f4bedec5cc93604327db59f4063c404ff0d724a7a73bb413d10f49253d4700b3",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:40:44Z"
     }
   }
 }
