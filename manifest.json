@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2027-01-02T06:41:30Z",
+  "updated_at_utc": "2027-01-02T06:41:35Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -12815,13 +12815,13 @@
     },
     "mathdiscoveries/gcd-omega-graph-chromatic-number": {
       "full_name": "mathdiscoveries/gcd-omega-graph-chromatic-number",
-      "head_sha": "a8ebc7f7753f9b18b8654feed3566e9ce98678f0",
+      "head_sha": "0c346db7d9a06eb53873957b494c91d2d5134295",
       "bundle": "bundles/mathdiscoveries__gcd-omega-graph-chromatic-number.tar.gz",
-      "bundle_bytes": 422879,
+      "bundle_bytes": 422934,
       "lean_files": 42,
-      "sha256": "6979bfc3898b3571ee5c0f5718765584d20d896ffa9b08635adbd6b00db4cc51",
+      "sha256": "8713519eb730bfc747e1f572334b50138c86272e3da7dc50dbf279ace332603b",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T00:45:17Z"
+      "updated_at_utc": "2027-01-02T06:39:55Z"
     },
     "ankpradh/maxlat-inexpressibility": {
       "full_name": "ankpradh/maxlat-inexpressibility",
@@ -13065,13 +13065,13 @@
     },
     "mathdiscoveries/lychrel-base10-4run": {
       "full_name": "mathdiscoveries/lychrel-base10-4run",
-      "head_sha": "b9b52a9cc21655f59ae1a54dfced48fa816fe5a4",
+      "head_sha": "d34702f3574e4b2183015a99ebfa9b8bad72c3ce",
       "bundle": "bundles/mathdiscoveries__lychrel-base10-4run.tar.gz",
-      "bundle_bytes": 156322,
+      "bundle_bytes": 159956,
       "lean_files": 11,
-      "sha256": "9d245b925deba28ddf68555fe32e4b1d6be20cb84ee574d00419aca454a83853",
+      "sha256": "3c97c311fe438a664149ec6285cd4448548fb12684d8f3e069500ff981454fc1",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T18:34:45Z"
+      "updated_at_utc": "2027-01-02T06:39:55Z"
     },
     "gaearon/gonshor-birthday": {
       "full_name": "gaearon/gonshor-birthday",
@@ -27495,13 +27495,13 @@
     },
     "h-lu/minimum-dwell-time-periodic-stability": {
       "full_name": "h-lu/minimum-dwell-time-periodic-stability",
-      "head_sha": "ec80426dbd90a621a0610ecab25266c3996e7394",
+      "head_sha": "f3791023e1d38cc76e06eaf888f2dfeca878f7a1",
       "bundle": "bundles/h-lu__minimum-dwell-time-periodic-stability.tar.gz",
-      "bundle_bytes": 71977,
+      "bundle_bytes": 75861,
       "lean_files": 38,
-      "sha256": "068154a4d6f3b03810e66248eaaf00dafece181633fc38e1bf2d619d19b6ddc6",
+      "sha256": "2f839d2dac66b978304a1bfb313595f25d49726ff2778335cc867bdba7a60cbd",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:01Z"
+      "updated_at_utc": "2027-01-02T06:39:54Z"
     },
     "igor-kortchemski/critical-cauchy-condensation": {
       "full_name": "igor-kortchemski/critical-cauchy-condensation",
@@ -36085,13 +36085,13 @@
     },
     "mathdiscoveries/chordal-toughness-under-edge-deletions": {
       "full_name": "mathdiscoveries/chordal-toughness-under-edge-deletions",
-      "head_sha": "1ce1d70044272ebdb3d5c7fdd209a369f23532b4",
+      "head_sha": "94d06528d3dc42ebaaec089bfc078d79bff01143",
       "bundle": "bundles/mathdiscoveries__chordal-toughness-under-edge-deletions.tar.gz",
-      "bundle_bytes": 167241,
+      "bundle_bytes": 167176,
       "lean_files": 35,
-      "sha256": "3f527b6c7dbe90ea78b1e8dc19b96531aa42ef0911369d33666f43ef6a05a37f",
+      "sha256": "6ade9f170ef274fe24fe644d6eca671d6b5b8faa8de043422d9c5e9802aa0146",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T06:42:37Z"
+      "updated_at_utc": "2027-01-02T06:39:55Z"
     },
     "jkfarland-bot/BandIndex": {
       "full_name": "jkfarland-bot/BandIndex",
@@ -36265,13 +36265,13 @@
     },
     "jtraverso/multipartite-clique-decompositions": {
       "full_name": "jtraverso/multipartite-clique-decompositions",
-      "head_sha": "9151e9d6aedda016cecd0919cba8ca103e4c724e",
+      "head_sha": "4ebc36c4a66699b976eef5c6396c952aa8f27b27",
       "bundle": "bundles/jtraverso__multipartite-clique-decompositions.tar.gz",
-      "bundle_bytes": 282497,
-      "lean_files": 82,
-      "sha256": "33e35eb5c4892db47a05b10b7cb032380b458f5b114e6eb68953340f64d1c601",
+      "bundle_bytes": 321176,
+      "lean_files": 96,
+      "sha256": "e7c478764e2f3b0a51dbddd16e66d0726d1718a38b8fbaa92ae83522adf8af0c",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:19Z"
+      "updated_at_utc": "2027-01-02T06:39:54Z"
     },
     "DICTOR-Master/goldberg-revisited-tetrahedra-lean": {
       "full_name": "DICTOR-Master/goldberg-revisited-tetrahedra-lean",
@@ -40965,13 +40965,13 @@
     },
     "mathdiscoveries/relu-simplex-conjecture-with-signed-weights": {
       "full_name": "mathdiscoveries/relu-simplex-conjecture-with-signed-weights",
-      "head_sha": "1501766c80f78e39563d5567b07e427ebc6902f1",
+      "head_sha": "50f3c240559a3a46bd554b36ccde1c5767201e48",
       "bundle": "bundles/mathdiscoveries__relu-simplex-conjecture-with-signed-weights.tar.gz",
-      "bundle_bytes": 125067,
+      "bundle_bytes": 125813,
       "lean_files": 64,
-      "sha256": "c1a0f8f5c75c92fc71396827d4cbe75903af1bfb523f9140e4a3bfc314216dd3",
+      "sha256": "0c1290c479d7c9fd6f56f86cc97727c7104b551b11b39e483ff99b7ed60ee4d9",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T06:42:38Z"
+      "updated_at_utc": "2027-01-02T06:39:54Z"
     },
     "p-form/wowii426-lean": {
       "full_name": "p-form/wowii426-lean",
@@ -51235,13 +51235,13 @@
     },
     "nouar-nour-eddine/sums-of-fractions-lean4": {
       "full_name": "nouar-nour-eddine/sums-of-fractions-lean4",
-      "head_sha": "cfaaadec2631aacdb27637a8641ded56d2c2eab4",
+      "head_sha": "1d72ffedc5ab5cef0a8266422b75c4c11ca244fd",
       "bundle": "bundles/nouar-nour-eddine__sums-of-fractions-lean4.tar.gz",
-      "bundle_bytes": 157315,
+      "bundle_bytes": 157378,
       "lean_files": 10,
-      "sha256": "97469422a26819195b717172ed82845ddd26daf18dcf1a884131d7e1fe64cc5c",
+      "sha256": "2f48a87773227d47c46d3bfa45066e262bc92f942661b1961d2f6442749ea94c",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T06:42:39Z"
+      "updated_at_utc": "2027-01-02T06:39:54Z"
     },
     "JD-Jones-ASES/gnm-lean": {
       "full_name": "JD-Jones-ASES/gnm-lean",
@@ -53935,13 +53935,13 @@
     },
     "Takeo140/F-Theory_Cosmological_Physics": {
       "full_name": "Takeo140/F-Theory_Cosmological_Physics",
-      "head_sha": "faa1fd9180b59bef0fe189c67da4c48d2ec2a480",
+      "head_sha": "bb8e78ee9dea03be6a7376a447fc12995036f293",
       "bundle": "bundles/Takeo140__F-Theory_Cosmological_Physics.tar.gz",
-      "bundle_bytes": 67848,
-      "lean_files": 32,
-      "sha256": "c922e1b0aabcd9fb8ad74cc9e0159d74de767fecfc8793800f1d8c9962e15d60",
+      "bundle_bytes": 163262,
+      "lean_files": 60,
+      "sha256": "d21e2b1e57a796750af4e52eeb64e8e5c57f6b2db9cc1783bcce25784bba0475",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T06:42:37Z"
+      "updated_at_utc": "2027-01-02T06:39:54Z"
     },
     "konnov/leanda": {
       "full_name": "konnov/leanda",
@@ -61005,13 +61005,13 @@
     },
     "k1ngmang/ixion-verifier": {
       "full_name": "k1ngmang/ixion-verifier",
-      "head_sha": "deec05eda7ef039f0af76850afff93f90f131624",
+      "head_sha": "37a167d56574dd381aa1b8455f5740428e4e78e0",
       "bundle": "bundles/k1ngmang__ixion-verifier.tar.gz",
-      "bundle_bytes": 26379,
-      "lean_files": 12,
-      "sha256": "a489d58707120676ad247ae6a30030320611de0edc7eb1be72795c5ddcddc374",
+      "bundle_bytes": 27621,
+      "lean_files": 13,
+      "sha256": "945ac6e82a2e2cc6c6d351987daa2e028da7aa37a6171321c324b11926c172c0",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T06:42:38Z"
+      "updated_at_utc": "2027-01-02T06:39:53Z"
     },
     "youngkunko/dynamic-range-parity-lean": {
       "full_name": "youngkunko/dynamic-range-parity-lean",
@@ -61025,13 +61025,13 @@
     },
     "pragyaangaur/bns-lean-check": {
       "full_name": "pragyaangaur/bns-lean-check",
-      "head_sha": "3fb10d6a6f2ee44c9fda630d5ca7ad92860c853d",
+      "head_sha": "3b9b270f9d28550641b9704f059bca452f899c0d",
       "bundle": "bundles/pragyaangaur__bns-lean-check.tar.gz",
       "bundle_bytes": 133166,
       "lean_files": 8,
-      "sha256": "3c5ecbd99ba368057098b14105e75a038a646630c95f66ceb76a2708847b8140",
+      "sha256": "07d9f58f99ff41ef042b6f12654650f92834cfed6e110b3e3ed02f057cf51891",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:42:23Z"
+      "updated_at_utc": "2027-01-02T06:39:54Z"
     },
     "PUITAR/ulam-lsh-distortion": {
       "full_name": "PUITAR/ulam-lsh-distortion",
@@ -75712,6 +75712,56 @@
       "sha256": "d7d4018d618fdc3aedee61f858f1f5ca68e3569814dffb0374bcf4b05aa13801",
       "status": "updated",
       "updated_at_utc": "2027-01-02T06:39:53Z"
+    },
+    "0thernes/erdos-142-all-order-lasserre": {
+      "full_name": "0thernes/erdos-142-all-order-lasserre",
+      "head_sha": "4c7f9c650db745ead2881513ac53db84c21f9e34",
+      "bundle": "bundles/0thernes__erdos-142-all-order-lasserre.tar.gz",
+      "bundle_bytes": 254112,
+      "lean_files": 17,
+      "sha256": "af223ef75d5b8184eb3db170ab9da22b280f52871479381947b3f21a54233c5c",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:53Z"
+    },
+    "carlok/leaf-connectedness": {
+      "full_name": "carlok/leaf-connectedness",
+      "head_sha": "e42cb0d983e7c00f96ba9543a5ef35c38c1ce842",
+      "bundle": "bundles/carlok__leaf-connectedness.tar.gz",
+      "bundle_bytes": 314696,
+      "lean_files": 46,
+      "sha256": "dd02e36f6ddc283b04a43fb171de0f84429e6e83cfade2ca380c68c189e7bae6",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:53Z"
+    },
+    "Vulkin-prog/cubic-divisors-lean": {
+      "full_name": "Vulkin-prog/cubic-divisors-lean",
+      "head_sha": "bd8330ff26157037eddb259d5561adfaf1957d46",
+      "bundle": "bundles/Vulkin-prog__cubic-divisors-lean.tar.gz",
+      "bundle_bytes": 220320,
+      "lean_files": 231,
+      "sha256": "d854a5d439864315e884efef590a24b183c53658a4bf4b5f6120de61c0a8ca8d",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:54Z"
+    },
+    "mathdiscoveries/what-one-price-history-can-guarantee": {
+      "full_name": "mathdiscoveries/what-one-price-history-can-guarantee",
+      "head_sha": "40f0236891ba83bcba89b691a40e1c96028aae44",
+      "bundle": "bundles/mathdiscoveries__what-one-price-history-can-guarantee.tar.gz",
+      "bundle_bytes": 252544,
+      "lean_files": 65,
+      "sha256": "cdb922f8794e9bf5102bee9c9913d6afc8442f8bccba8cb634c0c4c17f624a6f",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:54Z"
+    },
+    "carlok/cyclic-flats-lean": {
+      "full_name": "carlok/cyclic-flats-lean",
+      "head_sha": "ebf177e07f27f8d26984116c2ed4354690ade2fa",
+      "bundle": "bundles/carlok__cyclic-flats-lean.tar.gz",
+      "bundle_bytes": 59842,
+      "lean_files": 14,
+      "sha256": "34e624a4f409680eb1a7d24df38a7c06011d0254ff503b133a62e49adaa406d0",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:54Z"
     }
   }
 }
