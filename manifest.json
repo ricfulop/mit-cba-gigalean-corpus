@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2027-01-02T06:40:19Z",
+  "updated_at_utc": "2027-01-02T06:40:28Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -15585,13 +15585,13 @@
     },
     "ricfulop/gigalean-vscode": {
       "full_name": "ricfulop/gigalean-vscode",
-      "head_sha": "ede184095fac7092e17231643005df35583fcf15",
+      "head_sha": "682befa884df8de1d14842a51ad1357ec75bcc10",
       "bundle": "bundles/ricfulop__gigalean-vscode.tar.gz",
-      "bundle_bytes": 6606,
+      "bundle_bytes": 7094,
       "lean_files": 1,
-      "sha256": "be3a9fc889dab3263e04d1edc08b21e3ae7c62a46a2221767559d0d7f10e04d0",
+      "sha256": "b3d33951d68cfab08593cd541533aa5e8fb446479a58f60787e24bb76028fa85",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:34:54Z"
+      "updated_at_utc": "2027-01-02T06:39:37Z"
     },
     "Ranbaixin/mo-516332": {
       "full_name": "Ranbaixin/mo-516332",
@@ -18585,13 +18585,13 @@
     },
     "abdulrahimiqbal/erdos338-bounded-by-order": {
       "full_name": "abdulrahimiqbal/erdos338-bounded-by-order",
-      "head_sha": "1aa21c48cee8ebe107b54f60bb3f3fc4fdf931a0",
+      "head_sha": "a4240d4d3f5b113ade3c985a682a354d375683d4",
       "bundle": "bundles/abdulrahimiqbal__erdos338-bounded-by-order.tar.gz",
-      "bundle_bytes": 89883,
+      "bundle_bytes": 89995,
       "lean_files": 11,
-      "sha256": "cb1cf55765d226e4f063ec075f0a143d49c5e332c4754af6e1cc23bdc8a568ad",
+      "sha256": "d5b9e60cd0b53616f59f0cb25657ce1433a92256acc831a0095317b00b65317b",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T18:34:13Z"
+      "updated_at_utc": "2027-01-02T06:39:37Z"
     },
     "math-optimization-problems/c3a-ghr-constant": {
       "full_name": "math-optimization-problems/c3a-ghr-constant",
@@ -23495,13 +23495,13 @@
     },
     "mathdiscoveries/arxiv-2103-17140-deeply-critical-oriented-clique": {
       "full_name": "mathdiscoveries/arxiv-2103-17140-deeply-critical-oriented-clique",
-      "head_sha": "e60692be836e98e921eb3ee7e4122b7c00dff1b7",
+      "head_sha": "a96ffd00ea201b17c29fb7244600a528c526b099",
       "bundle": "bundles/mathdiscoveries__arxiv-2103-17140-deeply-critical-oriented-clique.tar.gz",
-      "bundle_bytes": 28056,
+      "bundle_bytes": 28052,
       "lean_files": 7,
-      "sha256": "3de304e01deae3dbb7be6612032fd08db27a9cb8a44c8ebf23d06ab099299307",
+      "sha256": "037cafec0c609fab67da39321a19d566f296d0dc6b1390e92568501cdd520567",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T18:36:16Z"
+      "updated_at_utc": "2027-01-02T06:39:36Z"
     },
     "syzygy1/DoroLean": {
       "full_name": "syzygy1/DoroLean",
@@ -25475,13 +25475,13 @@
     },
     "patators-commits/erdos-64-extremal-records": {
       "full_name": "patators-commits/erdos-64-extremal-records",
-      "head_sha": "1a66b6f6e0c617c89d548b64c8b04855d80f3dc5",
+      "head_sha": "8ca809d4dbd63a1220c6cede092a33f44aea0735",
       "bundle": "bundles/patators-commits__erdos-64-extremal-records.tar.gz",
-      "bundle_bytes": 113322,
+      "bundle_bytes": 113364,
       "lean_files": 33,
-      "sha256": "f2cdb30a14a067dd16ac8e0f7d64dca127a1153a49a0031838553f9ed20d44e7",
+      "sha256": "f673555ea0e6241f2f5b9ffdb715536f631819ed8fa719f3e0cad4bb5f324f6f",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T00:44:27Z"
+      "updated_at_utc": "2027-01-02T06:39:37Z"
     },
     "truth-mines/power-transitive-operators": {
       "full_name": "truth-mines/power-transitive-operators",
@@ -27365,13 +27365,13 @@
     },
     "patators-commits/nikiforov-blowup-one-third": {
       "full_name": "patators-commits/nikiforov-blowup-one-third",
-      "head_sha": "4e18c80c7c6cadd82ed574e38d66dfec2b570589",
+      "head_sha": "f88c10399f122d64ef9bb9a561ab393351b3dff8",
       "bundle": "bundles/patators-commits__nikiforov-blowup-one-third.tar.gz",
-      "bundle_bytes": 75706,
+      "bundle_bytes": 75747,
       "lean_files": 9,
-      "sha256": "46130c5f4313aa84a56773960077bc0139b9b0c7566e877887929c5dbde174ff",
+      "sha256": "7f30ed3520c45d1ac7371e9374edd23d5236b1fb75948a6079553802d84b32d1",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T00:44:27Z"
+      "updated_at_utc": "2027-01-02T06:39:36Z"
     },
     "convarianceco-create/shifted-factorials-lean": {
       "full_name": "convarianceco-create/shifted-factorials-lean",
@@ -35325,13 +35325,13 @@
     },
     "mathdiscoveries/odd-length-rim-hook-game-the-grundy-value-is-lam": {
       "full_name": "mathdiscoveries/odd-length-rim-hook-game-the-grundy-value-is-lam",
-      "head_sha": "c6dc3d8e5b4eb3c17a8d23a91c80d441e87286c0",
+      "head_sha": "81d0cad6d359627e631af7a40fa571837cda87d5",
       "bundle": "bundles/mathdiscoveries__odd-length-rim-hook-game-the-grundy-value-is-lam.tar.gz",
-      "bundle_bytes": 37375,
+      "bundle_bytes": 38236,
       "lean_files": 10,
-      "sha256": "791cf025224e385d9bff43feedaecc4f0059041eef808e5ef7180173fd602eec",
+      "sha256": "104ee9d19208f80cfd31398d070d7cd6842f59c9e909bd4d8f58cf2881674951",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T06:42:35Z"
+      "updated_at_utc": "2027-01-02T06:39:37Z"
     },
     "rolottr/erdos-699-binomial-gcd": {
       "full_name": "rolottr/erdos-699-binomial-gcd",
@@ -73355,13 +73355,13 @@
     },
     "yuiseki/LeanStateEstimation": {
       "full_name": "yuiseki/LeanStateEstimation",
-      "head_sha": "2ef0221069fb93cee2e836a6dfab6e88cd63d75f",
+      "head_sha": "e36e8873d0f00f51a132677533ca938cda925236",
       "bundle": "bundles/yuiseki__LeanStateEstimation.tar.gz",
-      "bundle_bytes": 56780,
-      "lean_files": 24,
-      "sha256": "9c227d71575df240dbfc059369d5674bd8525c1908716483222670f05b1ce8d3",
+      "bundle_bytes": 64297,
+      "lean_files": 28,
+      "sha256": "27a2030e43320a7e52a4ff9800823d555973483c893cdfa8e4cd4bf299b25394",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T06:42:35Z"
+      "updated_at_utc": "2027-01-02T06:39:36Z"
     },
     "worldfnd/BEEP": {
       "full_name": "worldfnd/BEEP",
@@ -75062,6 +75062,86 @@
       "sha256": "6528e3d1e1ad9100282ec43a55f87dd130bf2b9d1eebafdbc8f96c6bd2ee3e9c",
       "status": "updated",
       "updated_at_utc": "2027-01-02T06:39:36Z"
+    },
+    "math-optimization-problems/c109a-planar-emst-constant": {
+      "full_name": "math-optimization-problems/c109a-planar-emst-constant",
+      "head_sha": "ac6eac1371c3a1c9f4e427c74feb2123bdd3d17e",
+      "bundle": "bundles/math-optimization-problems__c109a-planar-emst-constant.tar.gz",
+      "bundle_bytes": 94028,
+      "lean_files": 16,
+      "sha256": "3a8d810ef79fdc0e85be201fe217bb653ce45840fd03f0ca97f23fc793e4175d",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:36Z"
+    },
+    "CoderofTheWest/erdos-699-triangle-closure": {
+      "full_name": "CoderofTheWest/erdos-699-triangle-closure",
+      "head_sha": "7c25f81fdf2bc100b5e9272652d9c422b6cafcbb",
+      "bundle": "bundles/CoderofTheWest__erdos-699-triangle-closure.tar.gz",
+      "bundle_bytes": 102202,
+      "lean_files": 7,
+      "sha256": "402d796a2cf26c8c296bbecb890da858ed40cf9acdce10ae47ad422b711eda9e",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:36Z"
+    },
+    "bocowgill/stable-count-separation": {
+      "full_name": "bocowgill/stable-count-separation",
+      "head_sha": "cb6dd110e10a6287ee4b71d5e081d5c2bdecf48d",
+      "bundle": "bundles/bocowgill__stable-count-separation.tar.gz",
+      "bundle_bytes": 71717,
+      "lean_files": 39,
+      "sha256": "37529fb92c5d3584e516298c853e43d1537c68de05ba0c67c14020796c1993a4",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:36Z"
+    },
+    "patators-commits/charpenay-zero-error-relative-capacity": {
+      "full_name": "patators-commits/charpenay-zero-error-relative-capacity",
+      "head_sha": "025eb5df7e8db5279e18d1b300e9692062431234",
+      "bundle": "bundles/patators-commits__charpenay-zero-error-relative-capacity.tar.gz",
+      "bundle_bytes": 37294,
+      "lean_files": 5,
+      "sha256": "ae74b8486a131f4c21d9e645f83d25aa7d47f15ee8c33120e19aaa4cb8e94bc2",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:36Z"
+    },
+    "Dragons382/erdos338-complete-lean": {
+      "full_name": "Dragons382/erdos338-complete-lean",
+      "head_sha": "fe139daca0e26e1434db9c06c1fbe2db63e5a9b2",
+      "bundle": "bundles/Dragons382__erdos338-complete-lean.tar.gz",
+      "bundle_bytes": 99803,
+      "lean_files": 10,
+      "sha256": "dadb6766f24ce7b4cb8265c4335bdd9d7f3800c197af186eb4647f14d38285d2",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:36Z"
+    },
+    "kecim/treewidth-labelling": {
+      "full_name": "kecim/treewidth-labelling",
+      "head_sha": "5070c9209e11e41cb2372347fad5401b69f1a1a6",
+      "bundle": "bundles/kecim__treewidth-labelling.tar.gz",
+      "bundle_bytes": 75749,
+      "lean_files": 42,
+      "sha256": "2e318f3a0308a75816570ce1a2b0949343ba5bc22d72fabfdeae62790e9bb51d",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:36Z"
+    },
+    "dumbjack/erdos-642-lean": {
+      "full_name": "dumbjack/erdos-642-lean",
+      "head_sha": "308a758bd489c308a11844dfb30e9c2629cf8048",
+      "bundle": "bundles/dumbjack__erdos-642-lean.tar.gz",
+      "bundle_bytes": 93838,
+      "lean_files": 7,
+      "sha256": "8043ce48370a8b23f01d8591770c900525ffea045dbac2a873e6f803a149db7f",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:37Z"
+    },
+    "sqla-native/queryspy-proofs": {
+      "full_name": "sqla-native/queryspy-proofs",
+      "head_sha": "c30519fc5b2d7427674c82f084a9a992f29d801e",
+      "bundle": "bundles/sqla-native__queryspy-proofs.tar.gz",
+      "bundle_bytes": 39163,
+      "lean_files": 20,
+      "sha256": "2429381f392e85e51ba1b105f0cf84c6e013f2835be9274b927bacc0aa07a361",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:37Z"
     }
   }
 }
