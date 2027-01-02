@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2027-01-02T06:39:40Z",
+  "updated_at_utc": "2027-01-02T06:39:49Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -17895,13 +17895,13 @@
     },
     "rbethencourt/wowii-434e-proof": {
       "full_name": "rbethencourt/wowii-434e-proof",
-      "head_sha": "bf04eac8937773b4198b4bff72ac0db134525e5b",
+      "head_sha": "6f2cb101655617b28e373558d15154c7e07db7c8",
       "bundle": "bundles/rbethencourt__wowii-434e-proof.tar.gz",
-      "bundle_bytes": 38466,
+      "bundle_bytes": 38467,
       "lean_files": 10,
-      "sha256": "18c46cbc5b6aa383a31ce74b423b27fa218073b4ef7a55bc02b06616838d1d0a",
+      "sha256": "2aac69c9f917e5805d7b8597c3869ae09acefa477ed65e4d2d5b94cde0faae65",
       "status": "updated",
-      "updated_at_utc": "2026-12-15T12:43:38Z"
+      "updated_at_utc": "2027-01-02T06:39:30Z"
     },
     "lixiviant-ai/palomar-one-dollo": {
       "full_name": "lixiviant-ai/palomar-one-dollo",
@@ -18565,13 +18565,13 @@
     },
     "rbethencourt/erdos-1085-unit-distances-proof": {
       "full_name": "rbethencourt/erdos-1085-unit-distances-proof",
-      "head_sha": "4b7cb0ba0856dcfec5817d2fc30ac48b666b3968",
+      "head_sha": "981e608fec085658e6584b9912f22794cf642a2c",
       "bundle": "bundles/rbethencourt__erdos-1085-unit-distances-proof.tar.gz",
-      "bundle_bytes": 44383,
+      "bundle_bytes": 44376,
       "lean_files": 8,
-      "sha256": "14bad5a505a46b26e5601532e0c79dbfcd75dbf24cf24cb7487c97b3aa87ccca",
+      "sha256": "5e6e6ef676aa380c1ee3bb69b6c3bff8aa76cac67f0b114b5ca501f6adaec27a",
       "status": "updated",
-      "updated_at_utc": "2026-12-16T06:39:15Z"
+      "updated_at_utc": "2027-01-02T06:39:31Z"
     },
     "nyapicom/erdos80-books": {
       "full_name": "nyapicom/erdos80-books",
@@ -23435,13 +23435,13 @@
     },
     "mathdiscoveries/arxiv-1901-07502-palindromic-subseq-no-triple": {
       "full_name": "mathdiscoveries/arxiv-1901-07502-palindromic-subseq-no-triple",
-      "head_sha": "4e93a55142e3055080403dcb6591db217fcb7cdd",
+      "head_sha": "ca4fa13d682ab85ac0d6b93d8d40ecfc16d18a57",
       "bundle": "bundles/mathdiscoveries__arxiv-1901-07502-palindromic-subseq-no-triple.tar.gz",
-      "bundle_bytes": 14182,
+      "bundle_bytes": 14186,
       "lean_files": 9,
-      "sha256": "8ce3075ff47db91f77efa19e386327f3d564025c4d2d6642c56c293364786d30",
+      "sha256": "b7e8f99efe22076ce82ae2a6f27579abc0141708d8abfe24550a38aef4038ab4",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T18:36:15Z"
+      "updated_at_utc": "2027-01-02T06:39:30Z"
     },
     "liuhua3251/erdos-1127-davies": {
       "full_name": "liuhua3251/erdos-1127-davies",
@@ -40495,13 +40495,13 @@
     },
     "rexhaxyz/erdos-574-lean4": {
       "full_name": "rexhaxyz/erdos-574-lean4",
-      "head_sha": "3d44c34983b509b89719930b425b249ef9649135",
+      "head_sha": "e42e2ee615116c10098f082548eeeb56fda018ca",
       "bundle": "bundles/rexhaxyz__erdos-574-lean4.tar.gz",
-      "bundle_bytes": 11412,
+      "bundle_bytes": 11258,
       "lean_files": 2,
-      "sha256": "8df81332a40c875808f61b097cabe28b75663b557f515e8da7bc380affda2fcf",
+      "sha256": "d3d87087b1ed041bbed5e358136ce2e93d360189b849ca48e06e17da0133e95f",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:35:04Z"
+      "updated_at_utc": "2027-01-02T06:39:31Z"
     },
     "Kuprel/oqm-e32": {
       "full_name": "Kuprel/oqm-e32",
@@ -42415,13 +42415,13 @@
     },
     "alpalbayrak91-boop/erdos642-ces": {
       "full_name": "alpalbayrak91-boop/erdos642-ces",
-      "head_sha": "a5bea2d6b8ac24548291ab5f0967ee026575c3cb",
+      "head_sha": "4eec84ba0b26285327afac3e599a36bcd37f71e4",
       "bundle": "bundles/alpalbayrak91-boop__erdos642-ces.tar.gz",
-      "bundle_bytes": 15733,
+      "bundle_bytes": 15729,
       "lean_files": 6,
-      "sha256": "28c9e009e51fc846ad2b3a5cf30e86ef41d8d11471c50dc5e12cefa69290d65e",
+      "sha256": "6696628d2a6e4f5594707369477b6c849dec62cb9bcb540da9054b9c2727751a",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T00:44:24Z"
+      "updated_at_utc": "2027-01-02T06:39:30Z"
     },
     "zblore/eastin-knill-lean": {
       "full_name": "zblore/eastin-knill-lean",
@@ -42435,13 +42435,13 @@
     },
     "patators-commits/rotge-tenenbaum-box-nonuniqueness": {
       "full_name": "patators-commits/rotge-tenenbaum-box-nonuniqueness",
-      "head_sha": "9a4bfcf56ea7a775c70da5b9b58a8f718646f832",
+      "head_sha": "4029c4a7f05086aa2590cd7c7b0bfbece95cb60f",
       "bundle": "bundles/patators-commits__rotge-tenenbaum-box-nonuniqueness.tar.gz",
-      "bundle_bytes": 19839,
+      "bundle_bytes": 19882,
       "lean_files": 5,
-      "sha256": "18d6458e7f10ade0a9e5bfdce65ebb3b343d583afc6a8939cd6a4ccbd3c52794",
+      "sha256": "5cd72085f677c7d0d8da20e6cf3749ba3517cb43e2a219df2af9ad1b254a570e",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T00:44:24Z"
+      "updated_at_utc": "2027-01-02T06:39:30Z"
     },
     "rivkalipko/erdos-878-cofactor-asymptotic": {
       "full_name": "rivkalipko/erdos-878-cofactor-asymptotic",
@@ -45895,13 +45895,13 @@
     },
     "Arthur742Ramos/falmagne-block-marschak-lean": {
       "full_name": "Arthur742Ramos/falmagne-block-marschak-lean",
-      "head_sha": "e6078b9b11af9010386207890fb79b792617e65e",
+      "head_sha": "ddd07e83b6a2ca93c0a0e4f0b47764c0763ab919",
       "bundle": "bundles/Arthur742Ramos__falmagne-block-marschak-lean.tar.gz",
-      "bundle_bytes": 29777,
+      "bundle_bytes": 30001,
       "lean_files": 13,
-      "sha256": "e60a6014b494b8a50967c6c0441b6ca24b36d1923af6cab40bde9503515e1835",
+      "sha256": "8c1f89c5f606892afa9ee23d94d9ed1dc481dcec9f644e6d58e4ece5dd1e0da2",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T12:34:22Z"
+      "updated_at_utc": "2027-01-02T06:39:30Z"
     },
     "jtraverso/asymptotic-one-factorization": {
       "full_name": "jtraverso/asymptotic-one-factorization",
@@ -74722,6 +74722,86 @@
       "sha256": "aa82f8dfd53c0b169b29108232856d0085a9ffcd2c8093db998a597b7e4501bd",
       "status": "updated",
       "updated_at_utc": "2027-01-02T06:39:30Z"
+    },
+    "bocowgill/clique-transfer": {
+      "full_name": "bocowgill/clique-transfer",
+      "head_sha": "70f40624cd4cacd98ba8ed31d17e47b498009186",
+      "bundle": "bundles/bocowgill__clique-transfer.tar.gz",
+      "bundle_bytes": 36536,
+      "lean_files": 20,
+      "sha256": "77e0057f4f4dec3b017532b04cd7489ceb65414e952f19fdb12690164dcb7665",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:30Z"
+    },
+    "fstepho/stress-flex-lean": {
+      "full_name": "fstepho/stress-flex-lean",
+      "head_sha": "62b6d1f122fd0a7485b4d3615e1c4ce50aede6e6",
+      "bundle": "bundles/fstepho__stress-flex-lean.tar.gz",
+      "bundle_bytes": 39247,
+      "lean_files": 17,
+      "sha256": "2cbbfccf2b3bcdde9e4b2a784e756170a576d20090a1d3a7cefb0e8d1946e133",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:30Z"
+    },
+    "b-vignali/homogeneous-cones-random-orders-lean": {
+      "full_name": "b-vignali/homogeneous-cones-random-orders-lean",
+      "head_sha": "35a04697032b4ce3a5dd3a462d19ec47becfd347",
+      "bundle": "bundles/b-vignali__homogeneous-cones-random-orders-lean.tar.gz",
+      "bundle_bytes": 42991,
+      "lean_files": 13,
+      "sha256": "5fcd4fb38efc11b26a1adb001c931f1b090c32cc45d90ce57c0aa0a1e89ffc01",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:30Z"
+    },
+    "paglijoh-code/kolakoski-palomar": {
+      "full_name": "paglijoh-code/kolakoski-palomar",
+      "head_sha": "80056a0e95aec693048b9e78021072e623e02be8",
+      "bundle": "bundles/paglijoh-code__kolakoski-palomar.tar.gz",
+      "bundle_bytes": 32739,
+      "lean_files": 13,
+      "sha256": "90be152f41373a6e03f02ce535eeb285ce21fbf2379ce6cdb9f4bf52c3aa67a6",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:31Z"
+    },
+    "TWildberger/kourovka-20-49-and-green-44-asymptotic": {
+      "full_name": "TWildberger/kourovka-20-49-and-green-44-asymptotic",
+      "head_sha": "f10f3d114b39d2e37417b1eafb6ca1d4f1dd57d0",
+      "bundle": "bundles/TWildberger__kourovka-20-49-and-green-44-asymptotic.tar.gz",
+      "bundle_bytes": 52662,
+      "lean_files": 7,
+      "sha256": "ed172dcce4b0aafe99e7375607e962905088935c227e0beb0ca301d126e7e383",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:31Z"
+    },
+    "TWildberger/erdos-151-and-835-johnson-large-sets": {
+      "full_name": "TWildberger/erdos-151-and-835-johnson-large-sets",
+      "head_sha": "0f30aed78a6b548b009bbd22ec6cf6c9de984df3",
+      "bundle": "bundles/TWildberger__erdos-151-and-835-johnson-large-sets.tar.gz",
+      "bundle_bytes": 52308,
+      "lean_files": 11,
+      "sha256": "e5903bbca29fee8a970dac6b5327475e9e83d66b4e1af6f70305c80c5dfabd76",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:31Z"
+    },
+    "aaslyan/kepler": {
+      "full_name": "aaslyan/kepler",
+      "head_sha": "0e20d2d7c58a7eb4b430507228e47b65864c58eb",
+      "bundle": "bundles/aaslyan__kepler.tar.gz",
+      "bundle_bytes": 50903,
+      "lean_files": 9,
+      "sha256": "43edd82653a8fbab3fdd5ea63ef52493a070f479a366438ad75b770f1af98986",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:31Z"
+    },
+    "TWildberger/kourovka-20-76-and-uniform-forests": {
+      "full_name": "TWildberger/kourovka-20-76-and-uniform-forests",
+      "head_sha": "5976a97142a4d3ca9382f54ab9cb9cd3be5e4b19",
+      "bundle": "bundles/TWildberger__kourovka-20-76-and-uniform-forests.tar.gz",
+      "bundle_bytes": 39314,
+      "lean_files": 5,
+      "sha256": "83cd2140940be6b49822c19c57fdfac9e4bc6ae22c2f5423419a79e48faa40e4",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:31Z"
     }
   }
 }
