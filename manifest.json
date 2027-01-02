@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2027-01-02T06:42:50Z",
+  "updated_at_utc": "2027-01-02T06:42:55Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -4447,13 +4447,13 @@
     },
     "nakanoasaservice/uuid58": {
       "full_name": "nakanoasaservice/uuid58",
-      "head_sha": "6a3fedaa1d3823385540cc490e8c85a1b10f1039",
+      "head_sha": "bbaa8be5edccbbc3d4bc2b6cee2ce0208f313413",
       "bundle": "bundles/nakanoasaservice__uuid58.tar.gz",
-      "bundle_bytes": 69079,
+      "bundle_bytes": 69075,
       "lean_files": 25,
-      "sha256": "451d3a4c274e5ef97b30ee977380a8a1e69834db2f3d0b7c5639bd8d1b5bef8b",
+      "sha256": "854a5e258dc94c9dba4296efabbd97675065863ac036c67efab78e5801b936e6",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T06:49:30Z"
+      "updated_at_utc": "2027-01-02T06:40:25Z"
     },
     "scidonia/leanin": {
       "full_name": "scidonia/leanin",
@@ -24825,13 +24825,13 @@
     },
     "parasxos/2-coloring-1-round-optimum": {
       "full_name": "parasxos/2-coloring-1-round-optimum",
-      "head_sha": "d4a385543e7ee36b06181e7f90313e3204eef455",
+      "head_sha": "f235fe2e2afe39c432b171662f8bd772c5ecf338",
       "bundle": "bundles/parasxos__2-coloring-1-round-optimum.tar.gz",
-      "bundle_bytes": 1356585,
+      "bundle_bytes": 1356878,
       "lean_files": 1498,
-      "sha256": "ee1b7fe967b0eb40354d5ee2916c519876fc26f1702720416404004ed98d0319",
+      "sha256": "25540a061eb256a6910bcb807d7942b1bb4b6a7eec8e5078e53bba28ebf54700",
       "status": "updated",
-      "updated_at_utc": "2026-12-20T18:34:46Z"
+      "updated_at_utc": "2027-01-02T06:40:25Z"
     },
     "PerAlexandersson/AFPublic": {
       "full_name": "PerAlexandersson/AFPublic",
@@ -25255,13 +25255,13 @@
     },
     "mathdiscoveries/sendov-critical-gap": {
       "full_name": "mathdiscoveries/sendov-critical-gap",
-      "head_sha": "3324fa148907a2abe86577d1735cc9bfdb750bb3",
+      "head_sha": "7887c345df25b08a1c0ba57dbb64d4f5fca3abc6",
       "bundle": "bundles/mathdiscoveries__sendov-critical-gap.tar.gz",
-      "bundle_bytes": 512690,
+      "bundle_bytes": 516804,
       "lean_files": 20,
-      "sha256": "4d20439b4cc912b0ae82140972838a99089eb4c5eb7d55911f6939e72b922dbf",
+      "sha256": "70c9450ba75760eb82a84258ee3872069791a9a6f934fda7091cc96100a7ec44",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T00:45:19Z"
+      "updated_at_utc": "2027-01-02T06:40:26Z"
     },
     "david44hello/paper_grh-elliptic-curves-totally-real-cm": {
       "full_name": "david44hello/paper_grh-elliptic-curves-totally-real-cm",
@@ -33805,13 +33805,13 @@
     },
     "ixixi/cantor-irrationality-spectrum": {
       "full_name": "ixixi/cantor-irrationality-spectrum",
-      "head_sha": "b91e6b8a8318f489f8dbe651aa44572bccb6ec0a",
+      "head_sha": "99adbec34c84cc78b949efddfe41b8de2415a8d8",
       "bundle": "bundles/ixixi__cantor-irrationality-spectrum.tar.gz",
-      "bundle_bytes": 119284,
+      "bundle_bytes": 119707,
       "lean_files": 58,
-      "sha256": "57611ad3c854f14c6f74a1ff140a0e7b77c8c1cac9e298301a13493f288fc9dd",
+      "sha256": "5880e9f2ade8af5b0f83d8671fd5206d0b42e09106774d4b72a309e0e8f14475",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T18:34:47Z"
+      "updated_at_utc": "2027-01-02T06:40:24Z"
     },
     "magnusmhalldorsson/ArrayPCP-Hardness": {
       "full_name": "magnusmhalldorsson/ArrayPCP-Hardness",
@@ -37405,13 +37405,13 @@
     },
     "mathdiscoveries/microtransitive-banach-spaces-are-hilbert": {
       "full_name": "mathdiscoveries/microtransitive-banach-spaces-are-hilbert",
-      "head_sha": "554fd486a39fbeadf7d34dc7e96e41c282587ca4",
+      "head_sha": "8a9f12e9faf25a5bc4069f66f1385a6ffd3f6448",
       "bundle": "bundles/mathdiscoveries__microtransitive-banach-spaces-are-hilbert.tar.gz",
-      "bundle_bytes": 1268606,
+      "bundle_bytes": 1268515,
       "lean_files": 93,
-      "sha256": "1f6326f3c18d81c674382e7dc9dc1897e2363b07d0a3546db5123bd924f1f6eb",
+      "sha256": "69e09267a1fe029076be7b7879898396f2145ca2e0ccbed38c90162b5570b13c",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T18:36:33Z"
+      "updated_at_utc": "2027-01-02T06:40:26Z"
     },
     "seabiscs/FatSingularSets": {
       "full_name": "seabiscs/FatSingularSets",
@@ -54725,13 +54725,13 @@
     },
     "agentum-cloud/z0-laws": {
       "full_name": "agentum-cloud/z0-laws",
-      "head_sha": "2e19f7b63df90e82b64dd0bb4ef6f481bd5da51b",
+      "head_sha": "bc428d03bda98a696a3808e26a09beafe183f535",
       "bundle": "bundles/agentum-cloud__z0-laws.tar.gz",
-      "bundle_bytes": 1881892,
-      "lean_files": 112,
-      "sha256": "36f2202613e6b96625e2c24916bb71f9ea747352f8c5ebae6b3a82c2580c45ef",
+      "bundle_bytes": 1926441,
+      "lean_files": 116,
+      "sha256": "6d07460f08c7c744594004642849ffe640bdc59b4e8e9c6166322bf100638b91",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T12:37:18Z"
+      "updated_at_utc": "2027-01-02T06:40:25Z"
     },
     "oumuamua-labs/heka": {
       "full_name": "oumuamua-labs/heka",
@@ -76462,6 +76462,96 @@
       "sha256": "ff5c975c5258a6cac6b25ee893502c470ad88c8638c45573fdbdd1bcdd6c75f8",
       "status": "updated",
       "updated_at_utc": "2027-01-02T06:40:24Z"
+    },
+    "math-optimization-problems/c33a-binary-ihara-constant": {
+      "full_name": "math-optimization-problems/c33a-binary-ihara-constant",
+      "head_sha": "0daead994a5315307ae481a8df917beb95cb090e",
+      "bundle": "bundles/math-optimization-problems__c33a-binary-ihara-constant.tar.gz",
+      "bundle_bytes": 2033570,
+      "lean_files": 860,
+      "sha256": "5e6e13a3964612822213ec9a9e97a3fdc23e2589e2a39a8ea8561d363dcff735",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:40:24Z"
+    },
+    "anar-bastanov/turing-zip": {
+      "full_name": "anar-bastanov/turing-zip",
+      "head_sha": "4d42e075dcb80ea98b977dbd65b112cac0d5d549",
+      "bundle": "bundles/anar-bastanov__turing-zip.tar.gz",
+      "bundle_bytes": 252052,
+      "lean_files": 83,
+      "sha256": "b5820eaaa6d710dcd40796fe5803670af31c065286ec756476b5edc8b23fc842",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:40:24Z"
+    },
+    "david44hello/paper_ding-clutter-3ideal-order11": {
+      "full_name": "david44hello/paper_ding-clutter-3ideal-order11",
+      "head_sha": "3074570732de8a377e1c9d3c741e904bc7ebe9b2",
+      "bundle": "bundles/david44hello__paper_ding-clutter-3ideal-order11.tar.gz",
+      "bundle_bytes": 45319,
+      "lean_files": 27,
+      "sha256": "3bb243194265a09a79718fbea7aed4441f5448557f59887f2287976cd3f8fe33",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:40:24Z"
+    },
+    "WorldianAI/math-contributions": {
+      "full_name": "WorldianAI/math-contributions",
+      "head_sha": "78e2b0483c262ddc8cb40680172d831af7e5e5f2",
+      "bundle": "bundles/WorldianAI__math-contributions.tar.gz",
+      "bundle_bytes": 2024967,
+      "lean_files": 1224,
+      "sha256": "4829450a34df50a7a2c8bccf51ed3ca67e58204991ae911c1ca494b00b62b567",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:40:25Z"
+    },
+    "kimjooyoon/blood-lean": {
+      "full_name": "kimjooyoon/blood-lean",
+      "head_sha": "7543ab73bfc8fc7561cfc3a54942bd414767056b",
+      "bundle": "bundles/kimjooyoon__blood-lean.tar.gz",
+      "bundle_bytes": 47002,
+      "lean_files": 23,
+      "sha256": "9469764f1a84cea317709231783f1e714e682c033dc5def62340509509c83753",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:40:25Z"
+    },
+    "carlok/e-values-lean": {
+      "full_name": "carlok/e-values-lean",
+      "head_sha": "6e324adafe67e9d0b2f16320b2e187921a1e216d",
+      "bundle": "bundles/carlok__e-values-lean.tar.gz",
+      "bundle_bytes": 1090156,
+      "lean_files": 1083,
+      "sha256": "46c209ad6a9ea191e311beed9598cc26fecf4e943afc62ddbc8629973b8f62cc",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:40:25Z"
+    },
+    "Thraetaona/rudolph-1976-lean": {
+      "full_name": "Thraetaona/rudolph-1976-lean",
+      "head_sha": "d44c8b3b6b34e790af84d36f56b541c925eb3a5ec034b61413ed825ceb5043f8",
+      "bundle": "bundles/Thraetaona__rudolph-1976-lean.tar.gz",
+      "bundle_bytes": 1917234,
+      "lean_files": 1327,
+      "sha256": "9cdd466f54fbc13c891c97536dbbf9e92ce124056866c01fda8c5d6366cd5bc8",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:40:26Z"
+    },
+    "david44hello/paper_polya-conjecture-dirichlet-eigenvalue-sums": {
+      "full_name": "david44hello/paper_polya-conjecture-dirichlet-eigenvalue-sums",
+      "head_sha": "235abcba84b8c7b74e35f937a65e626cf8c86654",
+      "bundle": "bundles/david44hello__paper_polya-conjecture-dirichlet-eigenvalue-sums.tar.gz",
+      "bundle_bytes": 336201,
+      "lean_files": 20,
+      "sha256": "6e04dbc1477743b08745619cf1691f91ebae6fe87fd35d949b0300b986148a4e",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:40:26Z"
+    },
+    "jonoak/minimal-riemann-hypothesis": {
+      "full_name": "jonoak/minimal-riemann-hypothesis",
+      "head_sha": "7542aa90ec0957438b8f50b5b23d30e4ecbbc90d",
+      "bundle": "bundles/jonoak__minimal-riemann-hypothesis.tar.gz",
+      "bundle_bytes": 1632874,
+      "lean_files": 664,
+      "sha256": "a8f627d539b345162ae2e075dfc6724c784b49fd3f544aaa85d9ff8119d9754e",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:40:26Z"
     }
   }
 }
