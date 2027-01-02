@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2027-01-02T06:44:59Z",
+  "updated_at_utc": "2027-01-02T06:45:05Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -529,12 +529,12 @@
     },
     "teorth/erdosproblems": {
       "full_name": "teorth/erdosproblems",
-      "head_sha": "b3337ebac10945fd38acbd00db8a40ec67a26244",
+      "head_sha": "56ea6c9180c52f1b1091e53790cd2a4947bbad97",
       "bundle": null,
       "bundle_bytes": 0,
       "lean_files": 0,
       "status": "empty_no_lean",
-      "updated_at_utc": "2026-12-30T06:43:30Z"
+      "updated_at_utc": "2027-01-02T06:42:11Z"
     },
     "leanprover-community/physlib": {
       "full_name": "leanprover-community/physlib",
@@ -13685,13 +13685,13 @@
     },
     "benblackthorn/formalizations": {
       "full_name": "benblackthorn/formalizations",
-      "head_sha": "8153daab45c0d25560f20140251815013f5c895b",
+      "head_sha": "733d2233260fddcca0141156f6588b416f7ec5cb",
       "bundle": "bundles/benblackthorn__formalizations.tar.gz",
-      "bundle_bytes": 16138898,
-      "lean_files": 15309,
-      "sha256": "af8e31408e6184486060a3b1c048e022872e7187b1d173040e54349ec3c36180",
+      "bundle_bytes": 16152488,
+      "lean_files": 15312,
+      "sha256": "a43d1c63229ad2f7b956bcb14ef65ea037e238251f239b80facb95ada3eb83af",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T06:43:29Z"
+      "updated_at_utc": "2027-01-02T06:42:12Z"
     },
     "david44hello/paper_mps-horseshoe-conjecture": {
       "full_name": "david44hello/paper_mps-horseshoe-conjecture",
@@ -15515,13 +15515,13 @@
     },
     "reowszer/hong-kong-law-lean": {
       "full_name": "reowszer/hong-kong-law-lean",
-      "head_sha": "7f22dd4cbad59a8f6f40a533d84a59fc29cca3cd",
+      "head_sha": "bc686a9114afd97a083dc20900109f74da049f37",
       "bundle": "bundles/reowszer__hong-kong-law-lean.tar.gz",
-      "bundle_bytes": 2188566,
-      "lean_files": 91,
-      "sha256": "1a4c49ae80e03d17df85e6c70fcff15161edd57487a468967047802883b2a3db",
+      "bundle_bytes": 2300181,
+      "lean_files": 145,
+      "sha256": "040839bd63779c2cb79de24f6974f887a2b4ceb02fbd6c7da725157888978097",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T12:37:39Z"
+      "updated_at_utc": "2027-01-02T06:42:11Z"
     },
     "LimLi0930/posets-and-topologies-21": {
       "full_name": "LimLi0930/posets-and-topologies-21",
@@ -29615,13 +29615,13 @@
     },
     "ricfulop/mit-cba-vbm": {
       "full_name": "ricfulop/mit-cba-vbm",
-      "head_sha": "c41428d9cc4ada3cb68df439674b7bab28e06e3a",
+      "head_sha": "be43b17d3d856a94e6d7230669363361c991f21b",
       "bundle": "bundles/ricfulop__mit-cba-vbm.tar.gz",
-      "bundle_bytes": 102255,
-      "lean_files": 96,
-      "sha256": "bda8f7a0db3c7111d71f683e6fde4d2623ae88b10dba23a61aaca0077a111e59",
+      "bundle_bytes": 109128,
+      "lean_files": 102,
+      "sha256": "6b32757fe25621536faabf925cd0a372d657936c82c4080dd24b2ab41f4f1e47",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T06:39:47Z"
+      "updated_at_utc": "2027-01-02T06:42:10Z"
     },
     "kim-em/five-minus-epsilon": {
       "full_name": "kim-em/five-minus-epsilon",
@@ -34215,13 +34215,13 @@
     },
     "theorem-press/imprimatur": {
       "full_name": "theorem-press/imprimatur",
-      "head_sha": "9668a74e1c3dd06cbddd23bf80f5321a14cc2c1e",
+      "head_sha": "d4e677c5e8aab6d09ad1ad6eb86ce04f6eb1c2ea",
       "bundle": "bundles/theorem-press__imprimatur.tar.gz",
-      "bundle_bytes": 690984,
-      "lean_files": 214,
-      "sha256": "34b368dd754d986c51f715ac95f6527ef70f5630bb06ca917800934e9138967f",
+      "bundle_bytes": 811591,
+      "lean_files": 240,
+      "sha256": "79c6f94ea4058b6e952145caec01d30af5ada30208076bf57235ec5a031b061f",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T00:45:32Z"
+      "updated_at_utc": "2027-01-02T06:42:13Z"
     },
     "73is37backwards/loose-ends": {
       "full_name": "73is37backwards/loose-ends",
@@ -55665,23 +55665,23 @@
     },
     "Grativy6/rh_proof_redteam": {
       "full_name": "Grativy6/rh_proof_redteam",
-      "head_sha": "d68debfd48ce67bdaf03eb0a256198c9a7b9f82d",
+      "head_sha": "371254d883c14609752d7efbd186a8f75c83f62b",
       "bundle": "bundles/Grativy6__rh_proof_redteam.tar.gz",
-      "bundle_bytes": 399336,
+      "bundle_bytes": 399594,
       "lean_files": 186,
-      "sha256": "956d73b9a9568f124dcc0372bc3632953412cc0475c058ecc4ec3f3b56396924",
+      "sha256": "c1fcdd0b2b36b36d3594ce3639424abf7b9cdddf49399ee4a8bf7fe88d02ea93",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:35:37Z"
+      "updated_at_utc": "2027-01-02T06:42:12Z"
     },
     "bio-ontology-research-group/lean-semantic-web": {
       "full_name": "bio-ontology-research-group/lean-semantic-web",
-      "head_sha": "1f18584874b4cd5256baf3263b8eeef5383c4d37",
+      "head_sha": "89bc7f9a3d11374ea809d43512c6191b94fab4d6",
       "bundle": "bundles/bio-ontology-research-group__lean-semantic-web.tar.gz",
-      "bundle_bytes": 5946914,
-      "lean_files": 1408,
-      "sha256": "7e886a17c064870d60f64a09a5b701bd3903699ea7e1290bea2bb27619b092b0",
+      "bundle_bytes": 5952169,
+      "lean_files": 1409,
+      "sha256": "9402b7402c791eb7bd902abcd9d132c8e8d40471961a7fdccaf287ae0ab40893",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:35:38Z"
+      "updated_at_utc": "2027-01-02T06:42:14Z"
     },
     "Proektsoft-EOOD/ModAB-Root-Finding": {
       "full_name": "Proektsoft-EOOD/ModAB-Root-Finding",
@@ -55855,13 +55855,13 @@
     },
     "Layr-Labs/shor-ecdlp-lean": {
       "full_name": "Layr-Labs/shor-ecdlp-lean",
-      "head_sha": "65cb6d30aa7662861692a6026661d91028bcd5f9",
+      "head_sha": "8bc71b8646aa67a2e67b4f1c468546b98be6c9aa",
       "bundle": "bundles/Layr-Labs__shor-ecdlp-lean.tar.gz",
-      "bundle_bytes": 3259263,
+      "bundle_bytes": 3281174,
       "lean_files": 658,
-      "sha256": "1d503b618c6f9863f30b270385e820f750b5d331405ff4ed57fc7b518b8e993c",
+      "sha256": "108ae7720a67e6d3de86e1e1a1f338bb491282d2f31597464c82153a8e6a401e",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T06:43:27Z"
+      "updated_at_utc": "2027-01-02T06:42:14Z"
     },
     "kumori-ai/sparebrains": {
       "full_name": "kumori-ai/sparebrains",
@@ -59355,13 +59355,13 @@
     },
     "gpartin/LeanDiracDerivation": {
       "full_name": "gpartin/LeanDiracDerivation",
-      "head_sha": "6658231bc769bf31956f6f0f41c3eba37e3aa76e",
+      "head_sha": "e9790fb49bdc4075f1af374918e24476be59d853",
       "bundle": "bundles/gpartin__LeanDiracDerivation.tar.gz",
-      "bundle_bytes": 155966,
-      "lean_files": 99,
-      "sha256": "a344b5c0b7e62e7b3ce912b3f93af6cc0ae4a9f9e820d081acc39db39b0d5a34",
+      "bundle_bytes": 174404,
+      "lean_files": 105,
+      "sha256": "7872a6e5f079c0b93d5cdfa7c90965778fe869cd53d5dbfa1e395c1526cb11aa",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T00:49:20Z"
+      "updated_at_utc": "2027-01-02T06:42:15Z"
     },
     "vincentqb/linger": {
       "full_name": "vincentqb/linger",
@@ -61205,13 +61205,13 @@
     },
     "henriquebalieiro/optical-orthogonal-codes": {
       "full_name": "henriquebalieiro/optical-orthogonal-codes",
-      "head_sha": "55e8f4a9370da392e1510dd4c010d15da98fe3c1",
+      "head_sha": "10a69e331a09d523cce2983320bc55583456c37d",
       "bundle": "bundles/henriquebalieiro__optical-orthogonal-codes.tar.gz",
-      "bundle_bytes": 124309,
+      "bundle_bytes": 124453,
       "lean_files": 32,
-      "sha256": "8980833487dc692b511c96f1edc3f6d993d34cf18cb1395c905f1a94d52554d6",
+      "sha256": "586873641e246a890007a7aaeda1e776a4295cde494164b86bf623533a425f3a",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T00:45:24Z"
+      "updated_at_utc": "2027-01-02T06:42:11Z"
     },
     "ywatanabex/bp-recovery-lean": {
       "full_name": "ywatanabex/bp-recovery-lean",
@@ -67395,13 +67395,13 @@
     },
     "synomeai/yuta": {
       "full_name": "synomeai/yuta",
-      "head_sha": "9b5595514d7bca8d9ca4082c973ff49d0d3cf242",
+      "head_sha": "fcc00bc104162186ec0a3c2664c08a3a664b16ab",
       "bundle": "bundles/synomeai__yuta.tar.gz",
-      "bundle_bytes": 1964172,
-      "lean_files": 912,
-      "sha256": "67917ae55f113afd07491e6e7e3b79ede538c007dc95a0254fa01b2dd6d979a4",
+      "bundle_bytes": 2875258,
+      "lean_files": 1172,
+      "sha256": "e649327db5278f46932fff402b71b505d42dd4f853aac7f32e6a2b4074a4cfa9",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T06:43:11Z"
+      "updated_at_utc": "2027-01-02T06:42:13Z"
     },
     "OpenPhysicsForum/null-cone-QG": {
       "full_name": "OpenPhysicsForum/null-cone-QG",
@@ -70525,13 +70525,13 @@
     },
     "DavidFox998/p-vs-np": {
       "full_name": "DavidFox998/p-vs-np",
-      "head_sha": "e4bcbb184e4cb803fe532b4e17b6f04570627cfc",
+      "head_sha": "cb8906235fbc732d5c0ee43f27e99773698fb2da",
       "bundle": "bundles/DavidFox998__p-vs-np.tar.gz",
-      "bundle_bytes": 6707168,
-      "lean_files": 340,
-      "sha256": "d5e2a38b6b38881ea4d96e63d04b731d4790931e3ca7163573a8640ed0074edb",
+      "bundle_bytes": 6707859,
+      "lean_files": 341,
+      "sha256": "9378b7a5c6b32dfb9cba279738fe9867ba113cebcde653421babda3c466635e7",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T00:45:41Z"
+      "updated_at_utc": "2027-01-02T06:42:15Z"
     },
     "wbrassem/standing-wave-spacetime": {
       "full_name": "wbrassem/standing-wave-spacetime",
@@ -72705,13 +72705,13 @@
     },
     "wooloo26/Ril": {
       "full_name": "wooloo26/Ril",
-      "head_sha": "10d57a23782f08be56008a5c42d8b6f4d3e6eeb5",
+      "head_sha": "124dc160228b59f29bff7f24b119bcc23b48d7ec",
       "bundle": "bundles/wooloo26__Ril.tar.gz",
-      "bundle_bytes": 174151,
-      "lean_files": 67,
-      "sha256": "73a51e5019fcc7269341445a621ece30a9b37c5771a519b6dab228e32b302af2",
+      "bundle_bytes": 195744,
+      "lean_files": 72,
+      "sha256": "6f2fab08fd26fdf8a631ad4a072aa5175d6f307e9dc8a870d7f82ce08ea5cfd1",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T00:45:36Z"
+      "updated_at_utc": "2027-01-02T06:42:13Z"
     },
     "witt3rd/prospecta": {
       "full_name": "witt3rd/prospecta",
@@ -74155,13 +74155,13 @@
     },
     "jawest/langlands-atg": {
       "full_name": "jawest/langlands-atg",
-      "head_sha": "0adeb47043695139f0f2d31f07bfdb6b3f96026b",
+      "head_sha": "96f3e918e02cf157de01e98490de0dbfaf4c0814",
       "bundle": "bundles/jawest__langlands-atg.tar.gz",
-      "bundle_bytes": 50354,
-      "lean_files": 27,
-      "sha256": "3dea27b289559c56f8a1fbbff74176810828655dc8b55b6b2c06028df18e39c9",
+      "bundle_bytes": 134423,
+      "lean_files": 62,
+      "sha256": "0d979b8f80e5f1f9e74c5b41f300f3ba0148f6c615876b5c31028d0a489fc137",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T06:43:13Z"
+      "updated_at_utc": "2027-01-02T06:42:11Z"
     },
     "c4milo/cocuyo": {
       "full_name": "c4milo/cocuyo",
@@ -77142,6 +77142,16 @@
       "sha256": "72784822dae651cae6616743bfca91f13a0655c8fbdcb219838bf42df2992590",
       "status": "updated",
       "updated_at_utc": "2027-01-02T06:42:02Z"
+    },
+    "faltz009/geometrical-theory-of-communication": {
+      "full_name": "faltz009/geometrical-theory-of-communication",
+      "head_sha": "64fd2d818b966b5c49f78dee916252226686bf89",
+      "bundle": "bundles/faltz009__geometrical-theory-of-communication.tar.gz",
+      "bundle_bytes": 149716,
+      "lean_files": 11,
+      "sha256": "6fe119b07c6d10871c90cd5ee55125e51a1cde6ee8e7fa3d1364bbf4928c2f43",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:42:15Z"
     }
   }
 }
