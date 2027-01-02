@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2027-01-02T06:40:49Z",
+  "updated_at_utc": "2027-01-02T06:40:56Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -25815,13 +25815,13 @@
     },
     "mathdiscoveries/k-player-war-smallest-cycle-and-period": {
       "full_name": "mathdiscoveries/k-player-war-smallest-cycle-and-period",
-      "head_sha": "212970c389d6b0c1e1a006e02f4028b596b18323",
+      "head_sha": "f3b0dcdf527d4e47edef0b9773e58d341424d8ff",
       "bundle": "bundles/mathdiscoveries__k-player-war-smallest-cycle-and-period.tar.gz",
-      "bundle_bytes": 71305,
+      "bundle_bytes": 71303,
       "lean_files": 16,
-      "sha256": "f18bc12471541a1dc62f128f0c66b9dd40272de216c5ff2df226241b2a6a1017",
+      "sha256": "90f2ebfd8817d3db00fe5abbe4119fa73b2b43969672807dbe8cfefb99c3ee4d",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T12:38:33Z"
+      "updated_at_utc": "2027-01-02T06:39:42Z"
     },
     "rolottr/erdos-151-clique-transversals-cap16": {
       "full_name": "rolottr/erdos-151-clique-transversals-cap16",
@@ -27425,13 +27425,13 @@
     },
     "mathdiscoveries/arxiv-1612-09045-krishnapur-sarkar-anticoncentration": {
       "full_name": "mathdiscoveries/arxiv-1612-09045-krishnapur-sarkar-anticoncentration",
-      "head_sha": "8f0569ce38dc36b122f98b04cab07cb7597966d8",
+      "head_sha": "ac4864a6f02c06e5d32469bcf8002a60bdca3647",
       "bundle": "bundles/mathdiscoveries__arxiv-1612-09045-krishnapur-sarkar-anticoncentration.tar.gz",
-      "bundle_bytes": 63192,
+      "bundle_bytes": 63238,
       "lean_files": 11,
-      "sha256": "1c26defcb8816e8fc71cf317e9dd76f066117939c52283c530cc3c37d6f501f2",
+      "sha256": "1c4b27f12690226b433fb7f81dfe919340738c7655f270c7fdcf914816fb1ebf",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T06:49:23Z"
+      "updated_at_utc": "2027-01-02T06:39:43Z"
     },
     "kenatiod/PellPrimeCoverage": {
       "full_name": "kenatiod/PellPrimeCoverage",
@@ -28325,13 +28325,13 @@
     },
     "mathdiscoveries/arxiv-1711-04292-cyclic-deficiency-graphs": {
       "full_name": "mathdiscoveries/arxiv-1711-04292-cyclic-deficiency-graphs",
-      "head_sha": "56d83eb2392a9dc92404fba0c189dc1de1ce4817",
+      "head_sha": "bfacf581f7e0a9cb6fc981c3f152d0eff2bdc86f",
       "bundle": "bundles/mathdiscoveries__arxiv-1711-04292-cyclic-deficiency-graphs.tar.gz",
-      "bundle_bytes": 67574,
+      "bundle_bytes": 67636,
       "lean_files": 11,
-      "sha256": "a4c11a5cb43f3bfeba56043dffa1985b3ceaafccd3fe9eec74c435f790bccd52",
+      "sha256": "397c4757687b87208a065d33bfb56cbabcaf486efef5a20d7e2e1a1baab95ff4",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:42:20Z"
+      "updated_at_utc": "2027-01-02T06:39:43Z"
     },
     "joangorting/ainders-korenblum-68a-palomar": {
       "full_name": "joangorting/ainders-korenblum-68a-palomar",
@@ -35075,13 +35075,13 @@
     },
     "n1ghtr1der365/partitions_e3": {
       "full_name": "n1ghtr1der365/partitions_e3",
-      "head_sha": "7bc1f48bf41604544b508baf97a96b9c31b5e3ee",
+      "head_sha": "1134350391f51edde119b067497149c811cd71ed",
       "bundle": "bundles/n1ghtr1der365__partitions_e3.tar.gz",
-      "bundle_bytes": 101826,
+      "bundle_bytes": 101820,
       "lean_files": 12,
-      "sha256": "4a84e4d61e18be63595df5a49bc74e4a50f625ba58bf600587afc6959a28560e",
+      "sha256": "ef62fddc099b966291606accebb9059688ddebaf97193488a1edf6f81374584d",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T12:34:31Z"
+      "updated_at_utc": "2027-01-02T06:39:42Z"
     },
     "truth-mines/kriesell-minimally-tough": {
       "full_name": "truth-mines/kriesell-minimally-tough",
@@ -35335,13 +35335,13 @@
     },
     "rolottr/erdos-699-binomial-gcd": {
       "full_name": "rolottr/erdos-699-binomial-gcd",
-      "head_sha": "255cacfac9b689398ca11098fa3a5b2fd1861937",
+      "head_sha": "9a5927d9ec86b20e010c2ddee7917298523cbb11",
       "bundle": "bundles/rolottr__erdos-699-binomial-gcd.tar.gz",
-      "bundle_bytes": 105738,
-      "lean_files": 13,
-      "sha256": "fa05b00d0bedf6c167acd8e71c61210ed1cc0973202e9e422c2201112e887608",
+      "bundle_bytes": 125530,
+      "lean_files": 14,
+      "sha256": "75bcb8c475d913fac8016b041e1e10bba9b340cd529a5364be5f51b26cf9cf5e",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T12:34:34Z"
+      "updated_at_utc": "2027-01-02T06:39:42Z"
     },
     "rolottr/erdos-1183-sublattice-bounds": {
       "full_name": "rolottr/erdos-1183-sublattice-bounds",
@@ -35765,13 +35765,13 @@
     },
     "abdulrahimiqbal/erdos338-complete": {
       "full_name": "abdulrahimiqbal/erdos338-complete",
-      "head_sha": "273725271181b225c6d1444d6fb1d506866706a1",
+      "head_sha": "2e4d36f8106103b6d8f13017382e97b083da24e3",
       "bundle": "bundles/abdulrahimiqbal__erdos338-complete.tar.gz",
-      "bundle_bytes": 106534,
+      "bundle_bytes": 106610,
       "lean_files": 14,
-      "sha256": "63f6690f1ae8c0c1fcc223e8760231a7b8b2f4e65d5907019b338f544e632726",
+      "sha256": "2090747c0cf93a3ce2af579c9c08a53b44c8d1d3474fdccef2dfc369646e96cb",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:35:10Z"
+      "updated_at_utc": "2027-01-02T06:39:42Z"
     },
     "vltanh/lean4-schwarz1978": {
       "full_name": "vltanh/lean4-schwarz1978",
@@ -35865,13 +35865,13 @@
     },
     "abdulrahimiqbal/vizing-bound": {
       "full_name": "abdulrahimiqbal/vizing-bound",
-      "head_sha": "4bc1268255d943218c12e9ed02b821b6ea7e24d0",
+      "head_sha": "a6bf7f349fe0cf191d5d5031f4427ded5d942e0b",
       "bundle": "bundles/abdulrahimiqbal__vizing-bound.tar.gz",
-      "bundle_bytes": 51287,
+      "bundle_bytes": 51374,
       "lean_files": 10,
-      "sha256": "a32be14c6d31db2bb01fb455114f1b19527739ace09410a58b4daafc76376999",
+      "sha256": "aaed334971d9016e77aea74c10dec9857445bc4aac96dfd6d126559930508fa5",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:35:10Z"
+      "updated_at_utc": "2027-01-02T06:39:43Z"
     },
     "truth-mines/bondy-longest-cycle": {
       "full_name": "truth-mines/bondy-longest-cycle",
@@ -40895,13 +40895,13 @@
     },
     "mathdiscoveries/arxiv-2102-04417-identifiability-of-linear-compa-prove": {
       "full_name": "mathdiscoveries/arxiv-2102-04417-identifiability-of-linear-compa-prove",
-      "head_sha": "037428557cf41e7dd123003ea313df181c1d795d",
+      "head_sha": "b05f4e8df806fb7c2510f0259a117e9f428a77dd",
       "bundle": "bundles/mathdiscoveries__arxiv-2102-04417-identifiability-of-linear-compa-prove.tar.gz",
-      "bundle_bytes": 154987,
+      "bundle_bytes": 154941,
       "lean_files": 11,
-      "sha256": "962a210f49046b9b1d52390765059138dcef89b3f0ff8ce35efcee8edb52d780",
+      "sha256": "367b20afe456414d54862b3c69f48dad87f2b8af904196dfe2c6db0bb3ecf813",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:35:10Z"
+      "updated_at_utc": "2027-01-02T06:39:43Z"
     },
     "mathdiscoveries/every-integer-substitution-matrix-has-p-th-power": {
       "full_name": "mathdiscoveries/every-integer-substitution-matrix-has-p-th-power",
@@ -43255,13 +43255,13 @@
     },
     "mathdiscoveries/balanced-sequences-critical-exponent": {
       "full_name": "mathdiscoveries/balanced-sequences-critical-exponent",
-      "head_sha": "a74337cbe66b90789d9aa117f685a742b64f89bb",
+      "head_sha": "cfba22f29d14a2053a5c9d111340bea0cde63f99",
       "bundle": "bundles/mathdiscoveries__balanced-sequences-critical-exponent.tar.gz",
-      "bundle_bytes": 101548,
+      "bundle_bytes": 101549,
       "lean_files": 17,
-      "sha256": "23c26c5c067f82be9f19a3d79f60693b00c025e1b3d7d2b44a6be230c34f3809",
+      "sha256": "ae3b39cb8c2f03fcee7b23ea108b734946a9864a03314e8fb598b743c66aa439",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:42:19Z"
+      "updated_at_utc": "2027-01-02T06:39:42Z"
     },
     "Kuprel/oqm-f17": {
       "full_name": "Kuprel/oqm-f17",
@@ -46945,13 +46945,13 @@
     },
     "jtraverso/erdos81-optimal-clique-partitions": {
       "full_name": "jtraverso/erdos81-optimal-clique-partitions",
-      "head_sha": "719e39baf9d0e356a13f6bfe36b60b4ad5e910d6",
+      "head_sha": "c01104b743f1c01013e13be9e6685bf65b1b4d5a",
       "bundle": "bundles/jtraverso__erdos81-optimal-clique-partitions.tar.gz",
-      "bundle_bytes": 158134,
+      "bundle_bytes": 159301,
       "lean_files": 76,
-      "sha256": "784c004bc6972e6f0700aa1cf858ff8142bd1045ec3fabb17e19f5f9a941b631",
+      "sha256": "d03de3fe0d39070b3e5e55d030f88a32d2d5164788c019b34bf3cdc9970be0a0",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T12:34:34Z"
+      "updated_at_utc": "2027-01-02T06:39:43Z"
     },
     "wstrinz/mobius-ramsey": {
       "full_name": "wstrinz/mobius-ramsey",
@@ -73435,13 +73435,13 @@
     },
     "yuiseki/LeanBayesianStatistics": {
       "full_name": "yuiseki/LeanBayesianStatistics",
-      "head_sha": "fae07fac4b256621b2b25fd408dff4bbcad6d696",
+      "head_sha": "04f6ae476468cec8902cd7fce372eca0fc4f45b1",
       "bundle": "bundles/yuiseki__LeanBayesianStatistics.tar.gz",
-      "bundle_bytes": 136412,
-      "lean_files": 57,
-      "sha256": "58b37d3b7bf1b96f126a65b88f7490c395d268b50bcee1c59972ec300547b9ec",
+      "bundle_bytes": 144608,
+      "lean_files": 60,
+      "sha256": "38b9bfcd4426cd49b88f60e9a9b436fa354b38ae3313e26d074f65ee333ecf6c",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T06:42:36Z"
+      "updated_at_utc": "2027-01-02T06:39:43Z"
     },
     "drakestapleton/aether": {
       "full_name": "drakestapleton/aether",
@@ -75342,6 +75342,46 @@
       "sha256": "d731068256ee0b52b31d9bcd102ed31ab07499f08214ae81d65c25a2aa466c15",
       "status": "updated",
       "updated_at_utc": "2027-01-02T06:39:42Z"
+    },
+    "jjtripodo-lgtm/causal-helly-de-sitter-lean": {
+      "full_name": "jjtripodo-lgtm/causal-helly-de-sitter-lean",
+      "head_sha": "72d4eab2dd28ffd5cb67c9cc3ef3b385cd45e9d3",
+      "bundle": "bundles/jjtripodo-lgtm__causal-helly-de-sitter-lean.tar.gz",
+      "bundle_bytes": 135627,
+      "lean_files": 34,
+      "sha256": "c534e85bbe581081490c12de9814f6afd2481b75a71cfb1846c552f75afde0ee",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:42Z"
+    },
+    "bocowgill/newtonian-six-body-encounters": {
+      "full_name": "bocowgill/newtonian-six-body-encounters",
+      "head_sha": "1da199e966e170256bd6ae3da49761a2ddc4b14f",
+      "bundle": "bundles/bocowgill__newtonian-six-body-encounters.tar.gz",
+      "bundle_bytes": 139216,
+      "lean_files": 78,
+      "sha256": "f4a10cddb532e2e68c17fe8aff3d02a4ff23bac7c4f4ab752172766f67f7e533",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:42Z"
+    },
+    "0thernes/erdos142-pentagon198-torus-packing": {
+      "full_name": "0thernes/erdos142-pentagon198-torus-packing",
+      "head_sha": "01c67ce2c7712f47fd6969862b5cfc2bbbc97863",
+      "bundle": "bundles/0thernes__erdos142-pentagon198-torus-packing.tar.gz",
+      "bundle_bytes": 39165,
+      "lean_files": 7,
+      "sha256": "be5b107c4a073e1b8ac546ef07a8b29cf24b8622c1d43a1228fb3266d632ce76",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:43Z"
+    },
+    "AnthonyCouthures/lean-paper-audit": {
+      "full_name": "AnthonyCouthures/lean-paper-audit",
+      "head_sha": "2b8d9008cc3b688484549a9f977e3c95ba9753ac",
+      "bundle": "bundles/AnthonyCouthures__lean-paper-audit.tar.gz",
+      "bundle_bytes": 11570,
+      "lean_files": 5,
+      "sha256": "405a0ed6aa836fe8e6fdbda749151589b8456e3634ac33ccca0b196af7c75243",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:43Z"
     }
   }
 }
