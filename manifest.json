@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2027-01-02T06:42:14Z",
+  "updated_at_utc": "2027-01-02T06:42:19Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -19165,13 +19165,13 @@
     },
     "DatabaseTheory/DBLib": {
       "full_name": "DatabaseTheory/DBLib",
-      "head_sha": "1b236f520073cff0229005b088b9249bebef0fa0",
+      "head_sha": "f4991d7dc4b122129b78b7a0ea7089fcdbcd7c50",
       "bundle": "bundles/DatabaseTheory__DBLib.tar.gz",
-      "bundle_bytes": 289850,
-      "lean_files": 113,
-      "sha256": "e0e6f991278ed10e0d2d83180b7af0e18645d04a48402ebaabaf2eb3befa398c",
+      "bundle_bytes": 301126,
+      "lean_files": 120,
+      "sha256": "44fdea22849ec6fd4052932c31faf2a928b058d6db5b8ecff65571c9d3cbaf3b",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:42:27Z"
+      "updated_at_utc": "2027-01-02T06:40:09Z"
     },
     "david44hello/paper_non-periods": {
       "full_name": "david44hello/paper_non-periods",
@@ -24695,13 +24695,13 @@
     },
     "ymontenegro/formal-conjectures-palomar": {
       "full_name": "ymontenegro/formal-conjectures-palomar",
-      "head_sha": "23aaa4c1118f73240c1f1ed3d3891c3bf3c43331",
+      "head_sha": "eefeff127782e07df333522aa9c04deeac4e1d55",
       "bundle": "bundles/ymontenegro__formal-conjectures-palomar.tar.gz",
-      "bundle_bytes": 510433,
-      "lean_files": 234,
-      "sha256": "d396c624f7483288a6f70ca5bc4070464e1303274637fdf797c3b33e0710e7dd",
+      "bundle_bytes": 1140466,
+      "lean_files": 379,
+      "sha256": "4bed4a723a33b35c951ffaf41780fd67de262a44153880a855174f6f7b69a1f4",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T18:34:46Z"
+      "updated_at_utc": "2027-01-02T06:40:09Z"
     },
     "Ranbaixin/tribonacci-shift-complexity": {
       "full_name": "Ranbaixin/tribonacci-shift-complexity",
@@ -36945,13 +36945,13 @@
     },
     "yxchen-leo/record-lattice-triangles": {
       "full_name": "yxchen-leo/record-lattice-triangles",
-      "head_sha": "eb32235f2c5a20902144b18bc46c94df85a2ec28",
+      "head_sha": "cea7abecfdf0b2a5207992ad0538e8ed734e4020",
       "bundle": "bundles/yxchen-leo__record-lattice-triangles.tar.gz",
-      "bundle_bytes": 183258,
-      "lean_files": 129,
-      "sha256": "206c699204dc2e9a1c064945a5d9c6ccd8a69da5cb71b0fbd8492e4eedf60181",
+      "bundle_bytes": 215704,
+      "lean_files": 141,
+      "sha256": "8d5ac6647af03d9fe00011e344d510d975c51294ccf92d3daa27bacf9823982e",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:28Z"
+      "updated_at_utc": "2027-01-02T06:40:10Z"
     },
     "Nicholas-Amirsoleimani/vertex-guards-polygons-holes": {
       "full_name": "Nicholas-Amirsoleimani/vertex-guards-polygons-holes",
@@ -37055,13 +37055,13 @@
     },
     "ixixi/floor-product-approximation": {
       "full_name": "ixixi/floor-product-approximation",
-      "head_sha": "dee0957c50df7843bdb6ecf100c6eeaabc9961dc",
+      "head_sha": "27bcab63f34a17fae5d8efd1058a655d5d7ebae1",
       "bundle": "bundles/ixixi__floor-product-approximation.tar.gz",
-      "bundle_bytes": 163198,
-      "lean_files": 103,
-      "sha256": "34125a7f884360adaf3a8e93876bd9cc20c0daa3c3dec6f28594e3293252e3d1",
+      "bundle_bytes": 168228,
+      "lean_files": 105,
+      "sha256": "6f9a2d2d65e97281c9bbdfea6fd975bbacc93efe2f4de8c0c409e0900d452ed8",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:30Z"
+      "updated_at_utc": "2027-01-02T06:40:10Z"
     },
     "DICTOR-Master/heptahedra-carbon-cages-lean": {
       "full_name": "DICTOR-Master/heptahedra-carbon-cages-lean",
@@ -41915,13 +41915,13 @@
     },
     "ehrlich-b/palomar": {
       "full_name": "ehrlich-b/palomar",
-      "head_sha": "d458f5ce654ab2d4c9d6e4169494cbb906acc54a",
+      "head_sha": "0c890ec861a683e42733518de692b12385bcdda2",
       "bundle": "bundles/ehrlich-b__palomar.tar.gz",
-      "bundle_bytes": 8746,
-      "lean_files": 3,
-      "sha256": "0ce15aecc5bba708e12a2053b44f99449d1640ce3d40f6e94fc7187d68c70e44",
+      "bundle_bytes": 1093143,
+      "lean_files": 351,
+      "sha256": "31a42e32e6f6713630a409dba7915325ecada1f33b48a3b85d0387c90fa7b408",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T00:44:21Z"
+      "updated_at_utc": "2027-01-02T06:40:10Z"
     },
     "liuhua3251/erdos-834-hypergraph-critical": {
       "full_name": "liuhua3251/erdos-834-hypergraph-critical",
@@ -58085,13 +58085,13 @@
     },
     "zuhalsicim/sql-rewrite-scorecard": {
       "full_name": "zuhalsicim/sql-rewrite-scorecard",
-      "head_sha": "121bbd5b2709b4b84559a5ab1e5929db95ada371",
+      "head_sha": "0e04134d0ce659c7e3395be155c59a5dbc458a09",
       "bundle": "bundles/zuhalsicim__sql-rewrite-scorecard.tar.gz",
-      "bundle_bytes": 22122,
+      "bundle_bytes": 22162,
       "lean_files": 4,
-      "sha256": "d1da4bbfffe2ae9b194d0cd833aae0a24cad85aaa51351394f7fce3f5864d13c",
+      "sha256": "d697b10bff5cfa07e2e50da33dc2da9363e344735c7c75e52a61c5bb2a5c664a",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T00:45:18Z"
+      "updated_at_utc": "2027-01-02T06:40:09Z"
     },
     "leanprover/lake": {
       "full_name": "leanprover/lake",
@@ -69345,13 +69345,13 @@
     },
     "MilesCranmer/julia2lean": {
       "full_name": "MilesCranmer/julia2lean",
-      "head_sha": "fbfb6b847a0b3c1146cda8b5802da1c3a890713f",
+      "head_sha": "e8b2f3943382e0028a304d38178a53aae2366210",
       "bundle": "bundles/MilesCranmer__julia2lean.tar.gz",
-      "bundle_bytes": 319012,
-      "lean_files": 80,
-      "sha256": "b0bf81871df35a0c2bd1608c9fee21127ccfa73e2733d77687b78576f2f3ce6a",
+      "bundle_bytes": 813601,
+      "lean_files": 147,
+      "sha256": "36a515e5063d87f57e8a54c3d872aea54c5447e2020ceb467f79ee90a3cb6e40",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T06:42:39Z"
+      "updated_at_utc": "2027-01-02T06:40:09Z"
     },
     "kory33/kripke-game-analysis": {
       "full_name": "kory33/kripke-game-analysis",
@@ -69715,13 +69715,13 @@
     },
     "SalRS042/Transmon-Cubits": {
       "full_name": "SalRS042/Transmon-Cubits",
-      "head_sha": "f27fa043a740199500f637dad9eeb86797285c13",
+      "head_sha": "424827b2c9b85840c44edff83e47b12488d289b1",
       "bundle": "bundles/SalRS042__Transmon-Cubits.tar.gz",
-      "bundle_bytes": 40153,
+      "bundle_bytes": 40916,
       "lean_files": 3,
-      "sha256": "d26757f318b549eee24e66b148fa87b6832ad4cd1dbdcfa41c6f1d9d9cb6f42e",
+      "sha256": "9739f9fe19d0585c238f07ef740c8ac98e314aa0d0efddfa54c16a4b21c8b3a7",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T06:42:42Z"
+      "updated_at_utc": "2027-01-02T06:40:10Z"
     },
     "Neuron-Group/RudinAnalysis": {
       "full_name": "Neuron-Group/RudinAnalysis",
@@ -69865,13 +69865,13 @@
     },
     "posix4e/mailvault": {
       "full_name": "posix4e/mailvault",
-      "head_sha": "b7a3de6cc93dd0043d2ed7320442630226562c75",
+      "head_sha": "7916abc8a1528412693bc86499cbcaced618f16b",
       "bundle": "bundles/posix4e__mailvault.tar.gz",
-      "bundle_bytes": 395139,
-      "lean_files": 79,
-      "sha256": "36af6b3c5e6c2c46d73bb8e4255dd79037b0a8068d5835dda9d9cecd34eccc0c",
+      "bundle_bytes": 425506,
+      "lean_files": 83,
+      "sha256": "3f88bf09e227223e4f81b5b70ce5bbd8c78745ca3ef129db2a26d308a4a419f7",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:42:30Z"
+      "updated_at_utc": "2027-01-02T06:40:09Z"
     },
     "Lean-zh/IMO_2024": {
       "full_name": "Lean-zh/IMO_2024",
@@ -76082,6 +76082,66 @@
       "sha256": "7aa3d7ed916c8e7557daaa00abbd7599f93f9eda484160ded87ac5714fb1589f",
       "status": "updated",
       "updated_at_utc": "2027-01-02T06:40:08Z"
+    },
+    "bjoernkjoshanssen/lattice-initial-segments": {
+      "full_name": "bjoernkjoshanssen/lattice-initial-segments",
+      "head_sha": "305e59dc6badb6d264df33ca7e9694fe972d4586",
+      "bundle": "bundles/bjoernkjoshanssen__lattice-initial-segments.tar.gz",
+      "bundle_bytes": 366971,
+      "lean_files": 245,
+      "sha256": "e555faf46373c61eadfbf305a76024d59ac8a0119908ef562e87a7eab22fb6e0",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:40:09Z"
+    },
+    "carlok/exponential-escape-speed": {
+      "full_name": "carlok/exponential-escape-speed",
+      "head_sha": "a87f25d5fa171ce26bf7c29182a91ee2dd2bb097",
+      "bundle": "bundles/carlok__exponential-escape-speed.tar.gz",
+      "bundle_bytes": 221012,
+      "lean_files": 57,
+      "sha256": "517ed74bf166380e99db1d02b9b2f6a362bdedb881c6477f6fa7f710d5fb70e1",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:40:09Z"
+    },
+    "ginkos-01/a399138-dual-bounds": {
+      "full_name": "ginkos-01/a399138-dual-bounds",
+      "head_sha": "923c5a61b00c989ef488ba5e182e5c27b9988900",
+      "bundle": "bundles/ginkos-01__a399138-dual-bounds.tar.gz",
+      "bundle_bytes": 63104,
+      "lean_files": 7,
+      "sha256": "a4acc3721ce86476d9d49ae8751ff03b6b05497579a593b33c7089175a7b9949",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:40:09Z"
+    },
+    "math-optimization-problems/c102f-tetrahedron-packing": {
+      "full_name": "math-optimization-problems/c102f-tetrahedron-packing",
+      "head_sha": "51ae0b7dd6e69ead77ee57e65be6edfd90b90268",
+      "bundle": "bundles/math-optimization-problems__c102f-tetrahedron-packing.tar.gz",
+      "bundle_bytes": 1268569,
+      "lean_files": 62,
+      "sha256": "e5212ea9ddd838757a6ab481e45d60c770742a1181665933a4ae09ebb1896f24",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:40:10Z"
+    },
+    "vjeux/lean-react-compiler": {
+      "full_name": "vjeux/lean-react-compiler",
+      "head_sha": "f137f71cb49a75255e4d56b4c3df9cc39ffb39e4",
+      "bundle": "bundles/vjeux__lean-react-compiler.tar.gz",
+      "bundle_bytes": 606588,
+      "lean_files": 168,
+      "sha256": "466e773c933d0f84e31c2379406e7dd98ddb45dde224dd163045fcb247fbc0a0",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:40:10Z"
+    },
+    "mathdiscoveries/arxiv-2102-04348-semi-streaming-algorithms-for-s-synthesis": {
+      "full_name": "mathdiscoveries/arxiv-2102-04348-semi-streaming-algorithms-for-s-synthesis",
+      "head_sha": "db8a687e8dc3c00f005a6dd37bf13586e0b1b4a0",
+      "bundle": "bundles/mathdiscoveries__arxiv-2102-04348-semi-streaming-algorithms-for-s-synthesis.tar.gz",
+      "bundle_bytes": 157122,
+      "lean_files": 12,
+      "sha256": "f944960e22466c42d16c6ebabeda4575baa74a5261325893c6b22c843fbe56eb",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:40:10Z"
     }
   }
 }
