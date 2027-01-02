@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2027-01-02T06:44:44Z",
+  "updated_at_utc": "2027-01-02T06:44:48Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -509,13 +509,13 @@
     },
     "leanprover/cslib": {
       "full_name": "leanprover/cslib",
-      "head_sha": "7bd014c3103a415f912e34115e3ca4faf79ba952",
+      "head_sha": "604e012ebd73d70e22e0dcfb9f1b7caa834d974f",
       "bundle": "bundles/leanprover__cslib.tar.gz",
-      "bundle_bytes": 669108,
-      "lean_files": 415,
-      "sha256": "87e180169d1e7f61621e0daaf315ecfbed40a86fae138d2529e66e8ec80091f0",
+      "bundle_bytes": 669512,
+      "lean_files": 419,
+      "sha256": "adc06b10eceee93f3f7198492cec11c68a47022dc7c5e99002af67be3b98a80f",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T06:43:18Z"
+      "updated_at_utc": "2027-01-02T06:41:46Z"
     },
     "google-deepmind/formal-conjectures": {
       "full_name": "google-deepmind/formal-conjectures",
@@ -10325,13 +10325,13 @@
     },
     "aurora-silicon/vane": {
       "full_name": "aurora-silicon/vane",
-      "head_sha": "37e7cf4fb2c13c84e09c4e83b116c1bdaf71b638",
+      "head_sha": "591e40ffa853327b1c0971af4a7ea58edf38858b",
       "bundle": "bundles/aurora-silicon__vane.tar.gz",
-      "bundle_bytes": 3876836,
-      "lean_files": 542,
-      "sha256": "cee49ebd7d4bc4b89260f249951a459100e128424e7ede8005f9160646b518b0",
+      "bundle_bytes": 4114167,
+      "lean_files": 605,
+      "sha256": "672d92240c3e6ee31e37ce117ad68127be2cc413944a1b89a4d8da3dcb87c78d",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T06:43:14Z"
+      "updated_at_utc": "2027-01-02T06:41:51Z"
     },
     "Pengbinghui/pipeline-math": {
       "full_name": "Pengbinghui/pipeline-math",
@@ -10425,13 +10425,13 @@
     },
     "mbrcic/ai-safety-formalization-atlas": {
       "full_name": "mbrcic/ai-safety-formalization-atlas",
-      "head_sha": "0b17007c057c97a5aa3f0835c4a5ac82dad45e66",
+      "head_sha": "f5c73f3815e9725fee27f633f326f4f345069788",
       "bundle": "bundles/mbrcic__ai-safety-formalization-atlas.tar.gz",
-      "bundle_bytes": 4074028,
-      "lean_files": 1032,
-      "sha256": "bba5a6424e2d5ad4e25908a04ab0a4d7e1adc317b8f049a595041bd1ede18897",
+      "bundle_bytes": 6274441,
+      "lean_files": 1304,
+      "sha256": "d48c45bc159dac1eb01d8b6d98a2fca505aa43895e0d71677fbdcef2fffc6dde",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T06:43:08Z"
+      "updated_at_utc": "2027-01-02T06:41:47Z"
     },
     "Mnehmos/llm-driven-proof-search": {
       "full_name": "Mnehmos/llm-driven-proof-search",
@@ -21665,13 +21665,13 @@
     },
     "TaifengYi/Finite-Simple-Automorphic-Loops": {
       "full_name": "TaifengYi/Finite-Simple-Automorphic-Loops",
-      "head_sha": "10519ecd142fba056c6e414672b583f1904097c8",
+      "head_sha": "0c3c457424c229fb102b897adee5216e7f1b673b",
       "bundle": "bundles/TaifengYi__Finite-Simple-Automorphic-Loops.tar.gz",
-      "bundle_bytes": 4528705,
+      "bundle_bytes": 4529066,
       "lean_files": 1866,
-      "sha256": "c4bbcc31103ec4a29b4ca6356509288aea5158634bd40a68b431523d53883b50",
+      "sha256": "9af5fc4aa39525ae2de34984f7f983648c8236a1c04fd62e44895f094e31b388",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:35:44Z"
+      "updated_at_utc": "2027-01-02T06:41:52Z"
     },
     "spiderduckpig/planar-unit-distances": {
       "full_name": "spiderduckpig/planar-unit-distances",
@@ -21685,13 +21685,13 @@
     },
     "twinheterodox/lambert-series-and-recurrences": {
       "full_name": "twinheterodox/lambert-series-and-recurrences",
-      "head_sha": "ebd85677f2cb997f12c9ba948b7a64b1b637853e",
+      "head_sha": "781f20013f39e4b555a6c149bf0c1b9a08699960",
       "bundle": "bundles/twinheterodox__lambert-series-and-recurrences.tar.gz",
-      "bundle_bytes": 2493864,
-      "lean_files": 2150,
-      "sha256": "93f9d4119c3a8830b235ff94e146da8d0390cbccfce8c268df1809a81500b481",
+      "bundle_bytes": 2810548,
+      "lean_files": 2277,
+      "sha256": "6eb0f79aa3422e3a719f72186abebe62bb6fdc3c163c6514a2a92c4b38f707ed",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T06:49:55Z"
+      "updated_at_utc": "2027-01-02T06:41:49Z"
     },
     "anoma/geb": {
       "full_name": "anoma/geb",
@@ -24875,13 +24875,13 @@
     },
     "akopjan/math": {
       "full_name": "akopjan/math",
-      "head_sha": "9073ca8642e762212bc749ae4e065d549c2ebb4d",
+      "head_sha": "e3acd86549c2a6d1c1d026d8222ded47dad8e43a",
       "bundle": "bundles/akopjan__math.tar.gz",
-      "bundle_bytes": 9530255,
-      "lean_files": 2224,
-      "sha256": "8e5ac3017ed27157551a96962f311bb7d7f06b3ae8a54b0a37d98cba09ecbb79",
+      "bundle_bytes": 9675810,
+      "lean_files": 2291,
+      "sha256": "65a7e377d959c3967f5427cab2d6f77c83d11c941a499e93c3a1febc1650bdc8",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:42:23Z"
+      "updated_at_utc": "2027-01-02T06:41:51Z"
     },
     "jon-hartley/brocard-ramanujan-erdos393": {
       "full_name": "jon-hartley/brocard-ramanujan-erdos393",
@@ -34175,13 +34175,13 @@
     },
     "rbeauchamp/regula": {
       "full_name": "rbeauchamp/regula",
-      "head_sha": "0d5dfd55a7bddd9decbe0c85f2737a2e0ce8b83c",
+      "head_sha": "b48f2161e41cac2b0a47e809fd869c5a1b0dfaa4",
       "bundle": "bundles/rbeauchamp__regula.tar.gz",
-      "bundle_bytes": 412939,
+      "bundle_bytes": 413044,
       "lean_files": 99,
-      "sha256": "6db3b235e2f091a89ed1fa02acac4700cf8453734d49301eb69d2a2033a613d1",
+      "sha256": "3739b46eee5943238b226ae350c45223355adf360a6f1bb6bb534af14067bc69",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T06:43:17Z"
+      "updated_at_utc": "2027-01-02T06:41:48Z"
     },
     "NYULean26/Lectures": {
       "full_name": "NYULean26/Lectures",
@@ -55225,13 +55225,13 @@
     },
     "Jorge-Alda/leanhep": {
       "full_name": "Jorge-Alda/leanhep",
-      "head_sha": "3a3f215e929914fdbb7a94ac8e0c7ca6ccb03aa7",
+      "head_sha": "d39900123e1370efe48f0a49305409f785ef9138",
       "bundle": "bundles/Jorge-Alda__leanhep.tar.gz",
-      "bundle_bytes": 2808679,
-      "lean_files": 390,
-      "sha256": "28206b9486e0dc1f3913bc71e330181134347757b993d0db44af896dd9c34801",
+      "bundle_bytes": 3460012,
+      "lean_files": 496,
+      "sha256": "e6fdd5c9869a20a749a1d4e846dc680261de7a0acf205ccaccdfe525cf13927f",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T00:45:29Z"
+      "updated_at_utc": "2027-01-02T06:41:50Z"
     },
     "brielms/Directed-Arithmetic-Tensor-Geometry": {
       "full_name": "brielms/Directed-Arithmetic-Tensor-Geometry",
@@ -55535,13 +55535,13 @@
     },
     "alexanderlhicks/leanerSTFSpec": {
       "full_name": "alexanderlhicks/leanerSTFSpec",
-      "head_sha": "5197c3668bcc80cbacd53754efae3ebaf86b607d",
+      "head_sha": "3b9900387f62cf18485f86fb5f5ae45f7914d5e5",
       "bundle": "bundles/alexanderlhicks__leanerSTFSpec.tar.gz",
-      "bundle_bytes": 2322270,
-      "lean_files": 976,
-      "sha256": "2c2cb4b6bb57968f069e161aa886e9b49f5413eea713494570d497d0d3cb99ab",
+      "bundle_bytes": 2339813,
+      "lean_files": 977,
+      "sha256": "75e71103dbed64253db543cdc86239b04a786aa97cdc43076c1699f309e86ec2",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T06:43:23Z"
+      "updated_at_utc": "2027-01-02T06:41:48Z"
     },
     "hol-light-family/HolLean": {
       "full_name": "hol-light-family/HolLean",
@@ -62055,13 +62055,13 @@
     },
     "Cyphrme/factoring-trust": {
       "full_name": "Cyphrme/factoring-trust",
-      "head_sha": "6d4a9286c5654efc96dae335b502561681cbed73",
+      "head_sha": "09af7ebe570e523303ea79afab73958c2399ef94",
       "bundle": "bundles/Cyphrme__factoring-trust.tar.gz",
-      "bundle_bytes": 449129,
+      "bundle_bytes": 456257,
       "lean_files": 77,
-      "sha256": "ee573baa0489f2a33fb5f360961071d32c5b28d6628661471c30f7a23b3214d2",
+      "sha256": "66c0e38f82786229616b5da3723b4ad55d3999c9aa2e94ce4b6008cc0b4d5a25",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T06:49:44Z"
+      "updated_at_utc": "2027-01-02T06:41:47Z"
     },
     "rickyjreyes/PVNP": {
       "full_name": "rickyjreyes/PVNP",
@@ -62225,13 +62225,13 @@
     },
     "loretoparisi/riemann-test-py": {
       "full_name": "loretoparisi/riemann-test-py",
-      "head_sha": "f5adcc2381e0b8bc1e5feb649c74924231c04b51",
+      "head_sha": "8e0b610aba05371fac21536451255dca31da8ae0",
       "bundle": "bundles/loretoparisi__riemann-test-py.tar.gz",
-      "bundle_bytes": 1092619,
-      "lean_files": 798,
-      "sha256": "79d1c70d56b7aeb19b9ff67c982f157615790be9268aa207630aa62509ea9e62",
+      "bundle_bytes": 1233030,
+      "lean_files": 852,
+      "sha256": "7397e7ac0b53ae2674d429ccdaf86307a3a81051542ad9bbdcbf5312d81a8a7d",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T06:43:18Z"
+      "updated_at_utc": "2027-01-02T06:41:47Z"
     },
     "emberian/dwwn": {
       "full_name": "emberian/dwwn",
@@ -67455,13 +67455,13 @@
     },
     "GoldenPhysicsProject/GPPVerify": {
       "full_name": "GoldenPhysicsProject/GPPVerify",
-      "head_sha": "e43cff2ffcb180aafb93fbc4d6b2cd33d7ba43c5",
+      "head_sha": "7743ddd9a1b48dcac1037987c9f6705b7d16e492",
       "bundle": "bundles/GoldenPhysicsProject__GPPVerify.tar.gz",
-      "bundle_bytes": 5127506,
-      "lean_files": 1963,
-      "sha256": "52255c6b6127086247f1554e3566464bcd275f467095ae94c20015d1ff09a695",
+      "bundle_bytes": 5211034,
+      "lean_files": 2081,
+      "sha256": "d29280d3edd86e53b51fd6e8371b68bbecaf2706c536c117448fe04841c30385",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T00:45:31Z"
+      "updated_at_utc": "2027-01-02T06:41:50Z"
     },
     "e8latticesingularity/E8-IVM-7.5-Verification": {
       "full_name": "e8latticesingularity/E8-IVM-7.5-Verification",
@@ -72615,13 +72615,13 @@
     },
     "matthiasgoergens/linear-matroid": {
       "full_name": "matthiasgoergens/linear-matroid",
-      "head_sha": "246592d165fc7bf7fa03d7c274c71c3bbf32eba7",
+      "head_sha": "9102d9c237729ac8d8f76d910041255f08f144b7",
       "bundle": "bundles/matthiasgoergens__linear-matroid.tar.gz",
-      "bundle_bytes": 2021701,
-      "lean_files": 1299,
-      "sha256": "67191877e8e8f36532bc5e5a4ed8dfb518d4fd4a0a0fc256f2b27b2a14b5738f",
+      "bundle_bytes": 2081926,
+      "lean_files": 1515,
+      "sha256": "420536921a98e3d9fc3ea0c4ee5e59f24a256e061a64133358bf85b67717593f",
       "status": "updated",
-      "updated_at_utc": "2027-01-02T00:43:50Z"
+      "updated_at_utc": "2027-01-02T06:41:49Z"
     },
     "foldablezombie/REA-math": {
       "full_name": "foldablezombie/REA-math",
@@ -74185,13 +74185,13 @@
     },
     "diffblue/hw-cbmc": {
       "full_name": "diffblue/hw-cbmc",
-      "head_sha": "c2ac05865b300fb5ffbbfd0100173e23a7b1137e",
+      "head_sha": "746b93e222967a51b80def34796e1dd8c38e8d8d",
       "bundle": "bundles/diffblue__hw-cbmc.tar.gz",
-      "bundle_bytes": 1215062,
-      "lean_files": 297,
-      "sha256": "8b12163fe5ed9c0c997338c7aa4b35601274fea118277cfafbfde2126d7fc9b7",
+      "bundle_bytes": 1237725,
+      "lean_files": 300,
+      "sha256": "18e4effded30315fbc7c55c0c3cedf410c8ec42a210b6210e3f7e0e2c2de34db",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T06:43:17Z"
+      "updated_at_utc": "2027-01-02T06:41:51Z"
     },
     "hhaa0716/dual-feedback-bimatrix-games": {
       "full_name": "hhaa0716/dual-feedback-bimatrix-games",
@@ -74205,13 +74205,13 @@
     },
     "ehsanmok/flare": {
       "full_name": "ehsanmok/flare",
-      "head_sha": "1d3406f40d58998e6c432d25032a29e66380c720",
+      "head_sha": "0394fbb30ccf821b4a3d2d386ee345cb51ba14e5",
       "bundle": "bundles/ehsanmok__flare.tar.gz",
-      "bundle_bytes": 691072,
+      "bundle_bytes": 691048,
       "lean_files": 195,
-      "sha256": "454ef300e3eae99eb31e3842ffb5cb69f32e7908ce0ed459cbb84c54127690eb",
+      "sha256": "86231726edb618ef3f627386235c72b6a982eac5f5b98807a1b36f2cbf9dccbd",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T06:43:19Z"
+      "updated_at_utc": "2027-01-02T06:41:51Z"
     },
     "Foundation-0/definition": {
       "full_name": "Foundation-0/definition",
