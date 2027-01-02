@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2027-01-02T06:43:11Z",
+  "updated_at_utc": "2027-01-02T06:43:15Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -4607,13 +4607,13 @@
     },
     "trishullab/PutnamBench": {
       "full_name": "trishullab/PutnamBench",
-      "head_sha": "d409f06a0cac987f60c4b03e7aa86a6729a54ac3",
+      "head_sha": "cbcedd2a36b97184efacf7cac67de23da60628d6",
       "bundle": "bundles/trishullab__PutnamBench.tar.gz",
-      "bundle_bytes": 174180,
+      "bundle_bytes": 174579,
       "lean_files": 686,
-      "sha256": "f30cf902a3263aeb54cc733865d525bb0af78ac3ce1f28a0214f3d88ba8f1d15",
+      "sha256": "24d56a8e6bafba3d4321706de25e8641495e587472dfd08463c42e2d9444e91f",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T00:48:46Z"
+      "updated_at_utc": "2027-01-02T06:40:34Z"
     },
     "AxiomMath/CollatzPositiveDensity": {
       "full_name": "AxiomMath/CollatzPositiveDensity",
@@ -13435,13 +13435,13 @@
     },
     "david44hello/paper_boyle-handelman-spectral-conjecture": {
       "full_name": "david44hello/paper_boyle-handelman-spectral-conjecture",
-      "head_sha": "622aac7cbbefa6e4b171347f8d288d7293e51a15",
+      "head_sha": "9a2d787a67de4a212e228c82d50ac3aba5cd58ba",
       "bundle": "bundles/david44hello__paper_boyle-handelman-spectral-conjecture.tar.gz",
-      "bundle_bytes": 322425,
+      "bundle_bytes": 322809,
       "lean_files": 28,
-      "sha256": "e82573c6b69d37a08308c4da213302a2c6f141b5a74826ff4ad556cb8cab3950",
+      "sha256": "dccadf7bfba45e77afa86077c645c957ad35f56bfb0b4ac473581b615f7ba127",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:43Z"
+      "updated_at_utc": "2027-01-02T06:40:36Z"
     },
     "VanGogh7777/c153-lean": {
       "full_name": "VanGogh7777/c153-lean",
@@ -16375,13 +16375,13 @@
     },
     "dsteele3141/Dynamic-Theory-YM": {
       "full_name": "dsteele3141/Dynamic-Theory-YM",
-      "head_sha": "0289807de97375dd391282427ce444b39f2e3908",
+      "head_sha": "02a6c3696ab55f47e12b311410586eff5807b3c4",
       "bundle": "bundles/dsteele3141__Dynamic-Theory-YM.tar.gz",
-      "bundle_bytes": 238465,
+      "bundle_bytes": 238448,
       "lean_files": 69,
-      "sha256": "4dc56ca8a38770b9bb469356c18f75186aa6f86ef201b8d4eab2a1782724ac76",
+      "sha256": "c4547cef7f1489f6e4c1cfb0079329c40a25685b6930778043235172c39434cb",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:34:50Z"
+      "updated_at_utc": "2027-01-02T06:40:36Z"
     },
     "anotb/collatz-density-local": {
       "full_name": "anotb/collatz-density-local",
@@ -27715,13 +27715,13 @@
     },
     "kylamadrian-hub/Dockery_LamYan": {
       "full_name": "kylamadrian-hub/Dockery_LamYan",
-      "head_sha": "e8fa5d8843cad01471251f6fddbcf286f5e2930f",
+      "head_sha": "78f37698513d0176cb965ce15ea1a08a2e3926ca",
       "bundle": "bundles/kylamadrian-hub__Dockery_LamYan.tar.gz",
-      "bundle_bytes": 531414,
-      "lean_files": 215,
-      "sha256": "62a87faed1c85e70991b534474ae85114a363f99c9ed2f215184f95b6b10caa9",
+      "bundle_bytes": 662070,
+      "lean_files": 260,
+      "sha256": "e09ba803eb39cfa3221d1062f9d535cf07b83d84e426d1fc6ec41354a2325a2e",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T06:42:51Z"
+      "updated_at_utc": "2027-01-02T06:40:36Z"
     },
     "vltanh/lean4-lru": {
       "full_name": "vltanh/lean4-lru",
@@ -29265,13 +29265,13 @@
     },
     "david44hello/paper_bridson-conjecture-seifert-profinite-genus": {
       "full_name": "david44hello/paper_bridson-conjecture-seifert-profinite-genus",
-      "head_sha": "9e29a8f340add2cccdec0b29c40baeb3b0b3a0e5",
+      "head_sha": "eb4c1fabe4c43bc019cfc9464a23cbeb7f1998c2",
       "bundle": "bundles/david44hello__paper_bridson-conjecture-seifert-profinite-genus.tar.gz",
-      "bundle_bytes": 563482,
+      "bundle_bytes": 563611,
       "lean_files": 70,
-      "sha256": "6087ea8cd16865cfd57e5fbdcd865b9385773e487989f4a71523a97e194b3e33",
+      "sha256": "1fff7b6039b6130b57ef9faf5cea1316a27eb6e19b824aad9acc9592cbd8cc80",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T12:38:51Z"
+      "updated_at_utc": "2027-01-02T06:40:36Z"
     },
     "kzhang66/witsenhausen-palomar": {
       "full_name": "kzhang66/witsenhausen-palomar",
@@ -33865,13 +33865,13 @@
     },
     "david44hello/paper_yau-nodal-conjecture-surfaces-boundary": {
       "full_name": "david44hello/paper_yau-nodal-conjecture-surfaces-boundary",
-      "head_sha": "11412db9149e88240b964226c06562d59dfd1b82",
+      "head_sha": "5e50f1315f35314141a4fcde7cddae82dd7719fa",
       "bundle": "bundles/david44hello__paper_yau-nodal-conjecture-surfaces-boundary.tar.gz",
-      "bundle_bytes": 706699,
+      "bundle_bytes": 706709,
       "lean_files": 150,
-      "sha256": "4833f1c9ba24975b5c46b0ab6b30b1654fa9c68bb945ccf96b7b3eff2ab4b9b5",
+      "sha256": "b7c6a55ba5df03d557ccae1271c4acae05e968c3566558a8a184292c73f88028",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:34:43Z"
+      "updated_at_utc": "2027-01-02T06:40:35Z"
     },
     "cameronfreer/vaught-conjecture-palomar": {
       "full_name": "cameronfreer/vaught-conjecture-palomar",
@@ -37045,13 +37045,13 @@
     },
     "david44hello/paper_dirichlet-optimal-shapes-converge-to-ball": {
       "full_name": "david44hello/paper_dirichlet-optimal-shapes-converge-to-ball",
-      "head_sha": "1fb23e32d9ca755a54c89cd7ad0f792005f3442b",
+      "head_sha": "eb7df0dd01ef1a624974a6887cdb48e3c7b84b5d",
       "bundle": "bundles/david44hello__paper_dirichlet-optimal-shapes-converge-to-ball.tar.gz",
-      "bundle_bytes": 348919,
+      "bundle_bytes": 348959,
       "lean_files": 46,
-      "sha256": "676e5b6934033c04c9793f4151f244fbb750d6a0ba71eaf2b125ebe0306448f2",
+      "sha256": "c3766d0b1ea6c0bd050d3cd7e3067c9691401f56deb5df890397f6147c4d3d60",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:30Z"
+      "updated_at_utc": "2027-01-02T06:40:37Z"
     },
     "ixixi/floor-product-approximation": {
       "full_name": "ixixi/floor-product-approximation",
@@ -37595,13 +37595,13 @@
     },
     "mathdiscoveries/capped-red-and-black": {
       "full_name": "mathdiscoveries/capped-red-and-black",
-      "head_sha": "f12d242b157231cb4330a7179cfd19667dd4a5c9",
+      "head_sha": "43d97ad5e775a744bdb993bed5052874aabaf75e",
       "bundle": "bundles/mathdiscoveries__capped-red-and-black.tar.gz",
-      "bundle_bytes": 1252861,
+      "bundle_bytes": 1254609,
       "lean_files": 156,
-      "sha256": "2a6fdd09954086fc97576bb71bb668dbadbc531aed12d83c10dbfc706c0f7f60",
+      "sha256": "c6bbfb6553e206734fed7b0b370bb2814d85afbc7eea6d5dacddacdb0e7b3d7e",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T18:36:34Z"
+      "updated_at_utc": "2027-01-02T06:40:35Z"
     },
     "ehrlich-b/sequential-products-lean": {
       "full_name": "ehrlich-b/sequential-products-lean",
@@ -44145,13 +44145,13 @@
     },
     "david44hello/paper_free-fermion-entanglement-two-balls": {
       "full_name": "david44hello/paper_free-fermion-entanglement-two-balls",
-      "head_sha": "babb4eb2d8ba3619c969133b345605a8b6edec70",
+      "head_sha": "314c9ac671712061a50a27703a6ef3ccc6d0a52a",
       "bundle": "bundles/david44hello__paper_free-fermion-entanglement-two-balls.tar.gz",
-      "bundle_bytes": 144029,
+      "bundle_bytes": 144214,
       "lean_files": 26,
-      "sha256": "da0ff5ee15cca13b2042ae3a10c4948bb8a032ab6c022f5af772250c22eb686d",
+      "sha256": "3875587a1eb176de0963aca1da3bea35b2b0b19c8fe5039a7d0fbf5d352a46d0",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:34:30Z"
+      "updated_at_utc": "2027-01-02T06:40:36Z"
     },
     "LucDuponcheelAtGitHub/coendoyoneda-and-purity": {
       "full_name": "LucDuponcheelAtGitHub/coendoyoneda-and-purity",
@@ -44425,13 +44425,13 @@
     },
     "tokengr1nder/Erdos1172": {
       "full_name": "tokengr1nder/Erdos1172",
-      "head_sha": "7f82f613ec0489ed3e73282f3bfe75edddb037aa",
+      "head_sha": "3d6e66b8c8dc7b89d17bc5399d44ce0ed3b7ead0",
       "bundle": "bundles/tokengr1nder__Erdos1172.tar.gz",
-      "bundle_bytes": 1048337,
+      "bundle_bytes": 1057573,
       "lean_files": 649,
-      "sha256": "dbb108bd7e2a07fa21627247443053e7a320bc2510ceb3b1fc969cb6e124c2a0",
+      "sha256": "83afe4c37e220b7e58187a5fa045c97d2020142da910733fbeccf7105a350a92",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T00:44:38Z"
+      "updated_at_utc": "2027-01-02T06:40:36Z"
     },
     "Ye-Chern/sharp-L1-interpolation": {
       "full_name": "Ye-Chern/sharp-L1-interpolation",
@@ -54735,13 +54735,13 @@
     },
     "oumuamua-labs/heka": {
       "full_name": "oumuamua-labs/heka",
-      "head_sha": "c1797c755d5ae37c425b7b50568d52718dc39eb3",
+      "head_sha": "c90b30134670815b2946fbf0673e7113262dec8e",
       "bundle": "bundles/oumuamua-labs__heka.tar.gz",
-      "bundle_bytes": 874063,
+      "bundle_bytes": 874395,
       "lean_files": 117,
-      "sha256": "bce95723950cd1acf5f3b3691f2b85ea68c5fb9dd1448c24b86e0c737d45f795",
+      "sha256": "a30894ba7b0359f69f350f8810a9d9b516e1d9c39724653a803a07422d5a30d9",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T18:34:57Z"
+      "updated_at_utc": "2027-01-02T06:40:35Z"
     },
     "mfornet/busybeaver": {
       "full_name": "mfornet/busybeaver",
@@ -61675,13 +61675,13 @@
     },
     "inaciovasquez2020/poincare-new-derivation": {
       "full_name": "inaciovasquez2020/poincare-new-derivation",
-      "head_sha": "b3797595ef519f587f730c62f302d7a23ca26581",
+      "head_sha": "4bf2d65b22afb6d4e43776dc632e97631348fc84",
       "bundle": "bundles/inaciovasquez2020__poincare-new-derivation.tar.gz",
-      "bundle_bytes": 603096,
-      "lean_files": 527,
-      "sha256": "461dfc677d387b6c004f78c4755fd071e50874ab15e0825e0abcd55e0d536c12",
+      "bundle_bytes": 615814,
+      "lean_files": 532,
+      "sha256": "7c92516f39c08e4482f31b49030158fa28db90873216e7a92ba3c986d753ef4c",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T06:49:33Z"
+      "updated_at_utc": "2027-01-02T06:40:37Z"
     },
     "blanchette/interactive_theorem_proving_2025": {
       "full_name": "blanchette/interactive_theorem_proving_2025",
@@ -65035,13 +65035,13 @@
     },
     "gijzelaerr/s7-lean": {
       "full_name": "gijzelaerr/s7-lean",
-      "head_sha": "919743b5c7b8c4715f170775058383c160ff5fcf",
+      "head_sha": "86cc530126eb570886c517dce45b18d25fcef2a3",
       "bundle": "bundles/gijzelaerr__s7-lean.tar.gz",
-      "bundle_bytes": 444342,
-      "lean_files": 137,
-      "sha256": "d9b4441263035fdb631b7ab50c81705fe38daa2ff4d6c683715d868aa2a4663b",
+      "bundle_bytes": 488596,
+      "lean_files": 144,
+      "sha256": "5a1739929e3dd8711ccaa408d22077a4a749e48ac9c17848200821b048e75123",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T06:42:52Z"
+      "updated_at_utc": "2027-01-02T06:40:37Z"
     },
     "neelsomani/gpt-erdos": {
       "full_name": "neelsomani/gpt-erdos",
@@ -72435,13 +72435,13 @@
     },
     "Deicyde/Langlands": {
       "full_name": "Deicyde/Langlands",
-      "head_sha": "5c54330916602eecde2fa325ef16cfac3ec98c66",
+      "head_sha": "f87adee19535a35624028a8eb037f29617cfff54",
       "bundle": "bundles/Deicyde__Langlands.tar.gz",
-      "bundle_bytes": 2277122,
-      "lean_files": 528,
-      "sha256": "40ce0990c77665080c08a62c46ea819842414f9ca3aeb60ede0a9c3ab8d9a2a7",
+      "bundle_bytes": 2277291,
+      "lean_files": 604,
+      "sha256": "336b8cc325c6e6eb39816e009df6cdf8ff1f7df7a7d0f41669c07c058ede8fe8",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T00:45:20Z"
+      "updated_at_utc": "2027-01-02T06:40:35Z"
     },
     "KhaiHoanMath/mazur-twists-lean": {
       "full_name": "KhaiHoanMath/mazur-twists-lean",
@@ -76692,6 +76692,16 @@
       "sha256": "451e120b244906031a8197fb986f8ca067bf3e1a5323710f336f7a93d6fecf88",
       "status": "updated",
       "updated_at_utc": "2027-01-02T06:40:34Z"
+    },
+    "math-optimization-problems/c96a-caccetta-haggkvist-constant": {
+      "full_name": "math-optimization-problems/c96a-caccetta-haggkvist-constant",
+      "head_sha": "7d4247fc1c86f6dc53899c9f058d0fda0fc15c0b",
+      "bundle": "bundles/math-optimization-problems__c96a-caccetta-haggkvist-constant.tar.gz",
+      "bundle_bytes": 3368888,
+      "lean_files": 122,
+      "sha256": "29dd9b81045739c90eff387d39f8ed17642f12bb873b74b3ccac7798cd2974e3",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:40:36Z"
     }
   }
 }
