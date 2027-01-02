@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2027-01-02T06:39:49Z",
+  "updated_at_utc": "2027-01-02T06:39:59Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -22555,13 +22555,13 @@
     },
     "mathdiscoveries/arxiv-1704-08455-digraph-pcp-kernel": {
       "full_name": "mathdiscoveries/arxiv-1704-08455-digraph-pcp-kernel",
-      "head_sha": "fed4c35f0c8106db5e3d1f64d275b99ea2e5e38e",
+      "head_sha": "bc114b4fd073a09bab82e5114892430839f2a791",
       "bundle": "bundles/mathdiscoveries__arxiv-1704-08455-digraph-pcp-kernel.tar.gz",
-      "bundle_bytes": 18042,
+      "bundle_bytes": 18096,
       "lean_files": 7,
-      "sha256": "c83a3bdce0d84edc118623b2711357ee047b638b3684f2a44e668ef1630d421c",
+      "sha256": "2bc92065d689f5a52f261a8c2a6afbd1049285854c22970f67eef69894718d2c",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T12:37:11Z"
+      "updated_at_utc": "2027-01-02T06:39:32Z"
     },
     "hutchisonkim/quartic-subtraction-periods": {
       "full_name": "hutchisonkim/quartic-subtraction-periods",
@@ -25465,13 +25465,13 @@
     },
     "patators-commits/erdos-64-structural": {
       "full_name": "patators-commits/erdos-64-structural",
-      "head_sha": "5443455d87cd42661b4bdc5cafab33bfc4748441",
+      "head_sha": "1cf3709d131b6e4c4da730236200352539e19b38",
       "bundle": "bundles/patators-commits__erdos-64-structural.tar.gz",
-      "bundle_bytes": 45916,
+      "bundle_bytes": 45958,
       "lean_files": 8,
-      "sha256": "4a1a430f31095306dc6cc11fe0a73bde9d0eff61f96ef5349ca8261a5454abc8",
+      "sha256": "9ec71ef88e90f2ec1e8f9c338db263f9607a599ccc2b93c8889557c4ae6b6d8c",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T00:44:24Z"
+      "updated_at_utc": "2027-01-02T06:39:31Z"
     },
     "patators-commits/erdos-64-extremal-records": {
       "full_name": "patators-commits/erdos-64-extremal-records",
@@ -28205,13 +28205,13 @@
     },
     "DICTOR-Master/spheroid-13-rd-lean": {
       "full_name": "DICTOR-Master/spheroid-13-rd-lean",
-      "head_sha": "084e93cb96e4796b13406544f1702b0b289fa165",
+      "head_sha": "5304dce30775678d18a7bb76da7f7484f99dc406",
       "bundle": "bundles/DICTOR-Master__spheroid-13-rd-lean.tar.gz",
-      "bundle_bytes": 48231,
+      "bundle_bytes": 48301,
       "lean_files": 8,
-      "sha256": "b39eb84d0f3c8fc823fefc98fd747ed030a69f67fd56b8d503410aff4e801da1",
+      "sha256": "0041a555b3c63e79f815bee51f3348e7323250cb4edd6f3f2bae2729dc661246",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:34:55Z"
+      "updated_at_utc": "2027-01-02T06:39:32Z"
     },
     "rexhaxyz/erdos-574-palomar": {
       "full_name": "rexhaxyz/erdos-574-palomar",
@@ -32565,13 +32565,13 @@
     },
     "ProjectThreefold/ErdosStrausEquivalence": {
       "full_name": "ProjectThreefold/ErdosStrausEquivalence",
-      "head_sha": "8df70bd1964a2c29b498a476f07954a7df0bf063",
+      "head_sha": "09fa8406d793ec1f348282516e0de0a3ab5cdf1d",
       "bundle": "bundles/ProjectThreefold__ErdosStrausEquivalence.tar.gz",
-      "bundle_bytes": 15497,
+      "bundle_bytes": 15564,
       "lean_files": 4,
-      "sha256": "de471443bc746aeb18d6c7efea9b849c27150bd32d1bdbe002db503d96f77932",
+      "sha256": "61141e8b2253dbe705b558da40373ef6f46b81aab04b274b6d0400db032547ef",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T18:34:31Z"
+      "updated_at_utc": "2027-01-02T06:39:33Z"
     },
     "thearn/collatz-algebraic-cycle-obstructions": {
       "full_name": "thearn/collatz-algebraic-cycle-obstructions",
@@ -42605,13 +42605,13 @@
     },
     "DICTOR-Master/fair-dice-lean": {
       "full_name": "DICTOR-Master/fair-dice-lean",
-      "head_sha": "af49befcc923fb48bfce6b62320e053a61ee9703",
+      "head_sha": "b03f0f7666539d69643a9f02dfdd4f37ff3c52ac",
       "bundle": "bundles/DICTOR-Master__fair-dice-lean.tar.gz",
-      "bundle_bytes": 39069,
+      "bundle_bytes": 39152,
       "lean_files": 19,
-      "sha256": "37d6366d14074311e67eaec590afd302bf648d8316075858bb2567bb91d646c5",
+      "sha256": "10acf833d8b6693d4051612af6508dad5321f947a8d167ab3776a1eb05c84e28",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T00:44:25Z"
+      "updated_at_utc": "2027-01-02T06:39:31Z"
     },
     "jkfarland-bot/MeanPowerResidue": {
       "full_name": "jkfarland-bot/MeanPowerResidue",
@@ -45985,13 +45985,13 @@
     },
     "shaikidris/kkp-connected-spectral-counterexamples": {
       "full_name": "shaikidris/kkp-connected-spectral-counterexamples",
-      "head_sha": "79d22c592972472c9982d185d1a28328523a2d1b",
+      "head_sha": "861937817150bf699d65a6496cb4944808032970",
       "bundle": "bundles/shaikidris__kkp-connected-spectral-counterexamples.tar.gz",
-      "bundle_bytes": 28998,
+      "bundle_bytes": 29178,
       "lean_files": 13,
-      "sha256": "c54fd5478a831b8ec0a57a49ed53d01c481790685eabb9980804e9b6a698b429",
+      "sha256": "db7f21782bd34948bf5fde88440d0f59773d7c0aaadc3040902ccbf7dc22b121",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T12:34:23Z"
+      "updated_at_utc": "2027-01-02T06:39:32Z"
     },
     "jtraverso/hadwiger-mader": {
       "full_name": "jtraverso/hadwiger-mader",
@@ -74802,6 +74802,96 @@
       "sha256": "83cd2140940be6b49822c19c57fdfac9e4bc6ae22c2f5423419a79e48faa40e4",
       "status": "updated",
       "updated_at_utc": "2027-01-02T06:39:31Z"
+    },
+    "tenache/hcn-rank-records": {
+      "full_name": "tenache/hcn-rank-records",
+      "head_sha": "ca1742bf4d1bfe57b2597e1698a5eacb1918b351",
+      "bundle": "bundles/tenache__hcn-rank-records.tar.gz",
+      "bundle_bytes": 33526,
+      "lean_files": 14,
+      "sha256": "4d081f78c99358ef9792572b9281bf970fcf229c0aa18921247ebb5d0d05f5de",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:31Z"
+    },
+    "jtraverso/klo-hamilton-packings": {
+      "full_name": "jtraverso/klo-hamilton-packings",
+      "head_sha": "856a0ae99430bfaf0cf733dd69612bc0d45b069b",
+      "bundle": "bundles/jtraverso__klo-hamilton-packings.tar.gz",
+      "bundle_bytes": 46367,
+      "lean_files": 17,
+      "sha256": "00e3624ce6782648d3dc9c94553c71c6479f79c5062c7b17460380fa569e8635",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:31Z"
+    },
+    "Javilop/erdos-332-gap-threshold": {
+      "full_name": "Javilop/erdos-332-gap-threshold",
+      "head_sha": "0616501c394dd300006487097ff008dacd9a5594",
+      "bundle": "bundles/Javilop__erdos-332-gap-threshold.tar.gz",
+      "bundle_bytes": 40961,
+      "lean_files": 24,
+      "sha256": "335de383bf7e784adbce05365a718ef45dafb4aaa466b1161a387548398e0d7c",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:31Z"
+    },
+    "alislille/alemetria-b2-network-capacity": {
+      "full_name": "alislille/alemetria-b2-network-capacity",
+      "head_sha": "0e9796fe4563c1a6709d5bdb652f78b944a4db6a",
+      "bundle": "bundles/alislille__alemetria-b2-network-capacity.tar.gz",
+      "bundle_bytes": 30327,
+      "lean_files": 11,
+      "sha256": "0675503e3fd06e6e25528cefe63c0d5e1c9d8c7117fad13d19aa510421204c56",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:32Z"
+    },
+    "rkielgpt-creator/toeplitz-real-rootedness-lean": {
+      "full_name": "rkielgpt-creator/toeplitz-real-rootedness-lean",
+      "head_sha": "61d53d69faa555ecdfb2f6de5da1ddb073d875e1",
+      "bundle": "bundles/rkielgpt-creator__toeplitz-real-rootedness-lean.tar.gz",
+      "bundle_bytes": 22859,
+      "lean_files": 8,
+      "sha256": "a203fab77cea1917d058c3b8702ca02d2d5f8b0324844fdcc47f3d1c3fba3522",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:32Z"
+    },
+    "seryn33/palomar-life-box55": {
+      "full_name": "seryn33/palomar-life-box55",
+      "head_sha": "e45fc66627573acaf113b905d0372c66b600a8af",
+      "bundle": "bundles/seryn33__palomar-life-box55.tar.gz",
+      "bundle_bytes": 33829,
+      "lean_files": 23,
+      "sha256": "7813bf8f89d709fb6f51e965ab21db43a760b8624d7dfe5c72003366716ec123",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:32Z"
+    },
+    "TWildberger/jsp-000388-erdos477-poly-tiling": {
+      "full_name": "TWildberger/jsp-000388-erdos477-poly-tiling",
+      "head_sha": "75444a97e90eb7867fd552a72f155ca7efa43b84",
+      "bundle": "bundles/TWildberger__jsp-000388-erdos477-poly-tiling.tar.gz",
+      "bundle_bytes": 55672,
+      "lean_files": 9,
+      "sha256": "74d13b74ddac5b725b427a3d35c9423a1e029a27a5635b444134eea842888b32",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:32Z"
+    },
+    "Tyorden/trial-design-tables-lean": {
+      "full_name": "Tyorden/trial-design-tables-lean",
+      "head_sha": "d35b274ad9a31c8399691282141028833c13bc67",
+      "bundle": "bundles/Tyorden__trial-design-tables-lean.tar.gz",
+      "bundle_bytes": 51277,
+      "lean_files": 13,
+      "sha256": "0ac49a96957c2b67e17008e614cecdfbb936d8b206d65061992e3f6a6217ddf0",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:32Z"
+    },
+    "alislille/alemetria-conclusions-under-data-errors": {
+      "full_name": "alislille/alemetria-conclusions-under-data-errors",
+      "head_sha": "f5cdf9f4fa79ae0d473edda037de959c2f2a7541",
+      "bundle": "bundles/alislille__alemetria-conclusions-under-data-errors.tar.gz",
+      "bundle_bytes": 40723,
+      "lean_files": 12,
+      "sha256": "5a6f01fdcc9781142e7daaf79f799b3f4b8c7ac58e9f42c88fb2a8aa2ce7f07f",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:32Z"
     }
   }
 }
