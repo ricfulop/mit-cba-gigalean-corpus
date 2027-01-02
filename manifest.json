@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2027-01-02T06:40:43Z",
+  "updated_at_utc": "2027-01-02T06:40:49Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -24445,13 +24445,13 @@
     },
     "DICTOR-Master/white-red-queens-lean": {
       "full_name": "DICTOR-Master/white-red-queens-lean",
-      "head_sha": "4fce017596e802fdb57836368b1f520ab184b4c3",
+      "head_sha": "d525e80e4ab86d9e93a132292f8daa332d52efe1",
       "bundle": "bundles/DICTOR-Master__white-red-queens-lean.tar.gz",
-      "bundle_bytes": 94621,
+      "bundle_bytes": 94678,
       "lean_files": 55,
-      "sha256": "5f88dd467e337737cb45df37cddceee91c39287a542d5173fa27945b1ef1ff90",
+      "sha256": "f20d0cdf7785ab4b6794b9c13711cb90feeb7df5f033e072877624e1bfa29257",
       "status": "updated",
-      "updated_at_utc": "2026-12-20T12:36:06Z"
+      "updated_at_utc": "2027-01-02T06:39:41Z"
     },
     "truth-mines/common-two-queue": {
       "full_name": "truth-mines/common-two-queue",
@@ -26965,13 +26965,13 @@
     },
     "mathdiscoveries/arxiv-1504-06239-corrales-valencia-conj-4-11": {
       "full_name": "mathdiscoveries/arxiv-1504-06239-corrales-valencia-conj-4-11",
-      "head_sha": "c41f646a521902dd7529c2a22ecde19668e530a8",
+      "head_sha": "5dfeb512040aaebd31ada2d3f0fef21081f5fb6c",
       "bundle": "bundles/mathdiscoveries__arxiv-1504-06239-corrales-valencia-conj-4-11.tar.gz",
-      "bundle_bytes": 68009,
+      "bundle_bytes": 68005,
       "lean_files": 10,
-      "sha256": "bea571fca87e4f9dbbed9c2d15dd41cb96b1a2e9e0fb663aa705f0cc3aad66aa",
+      "sha256": "435a4eed48bfbf3ed04f7633eb68e1e20c703f775eea8705fe4aeaeefa2c5b43",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T18:36:17Z"
+      "updated_at_utc": "2027-01-02T06:39:41Z"
     },
     "math-optimization-problems/c106a-cerny-reset-threshold": {
       "full_name": "math-optimization-problems/c106a-cerny-reset-threshold",
@@ -30595,13 +30595,13 @@
     },
     "qualgebra/LeanToolkit": {
       "full_name": "qualgebra/LeanToolkit",
-      "head_sha": "7eb676861c8768a62b031a5dc5494d7713085a26",
+      "head_sha": "7b2d043cc1d09e152d74f587f27f535cc0fe42ac",
       "bundle": "bundles/qualgebra__LeanToolkit.tar.gz",
-      "bundle_bytes": 39470,
+      "bundle_bytes": 39476,
       "lean_files": 35,
-      "sha256": "0c43dc2c75a72d1d905ded39ae8e207c83fdf4b3d794d68c576e92f37414ace9",
+      "sha256": "f8890ac84ea74d1156dadaccf692557ea29fd523f6c716ad7302f1c52431f0fa",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T06:41:36Z"
+      "updated_at_utc": "2027-01-02T06:39:41Z"
     },
     "riccardobrasca/kaplanski4": {
       "full_name": "riccardobrasca/kaplanski4",
@@ -32845,13 +32845,13 @@
     },
     "fgdorais/batteries-finite-streams": {
       "full_name": "fgdorais/batteries-finite-streams",
-      "head_sha": "2111bb576955f4f62df4dee9b1ecc61720e4f6c0",
+      "head_sha": "6ab1f7830dc02b4575ef73c6a4c9602bcc423fbf",
       "bundle": "bundles/fgdorais__batteries-finite-streams.tar.gz",
       "bundle_bytes": 18112,
       "lean_files": 10,
-      "sha256": "2a73a8d4e6c1182a4755e9623aa2a28b02e0199021315ff24e10a94ad0624c10",
+      "sha256": "068b7cd4b88cf19c15983a63ca067ce3bdfd2ad1a3282a5d15400d50af450e7f",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:42:19Z"
+      "updated_at_utc": "2027-01-02T06:39:40Z"
     },
     "tdzl2003/LeanEuclid": {
       "full_name": "tdzl2003/LeanEuclid",
@@ -53825,13 +53825,13 @@
     },
     "Rageking8/lean-no-axiom-theorems": {
       "full_name": "Rageking8/lean-no-axiom-theorems",
-      "head_sha": "2bb4fe7f326c3b566c17b10f7f62fe86826fb6d2",
+      "head_sha": "31e59b25aaaa5fafb99b676a2169eae665dfd564",
       "bundle": "bundles/Rageking8__lean-no-axiom-theorems.tar.gz",
-      "bundle_bytes": 37584,
-      "lean_files": 17,
-      "sha256": "b13e890f9007c7d106b66a0b914b43e099b4ddab4cfef8b3d9be3014e60d8330",
+      "bundle_bytes": 63398,
+      "lean_files": 23,
+      "sha256": "1c6c809fc8d8cef3278b4303c8c5499e7e92efbce600f56b77b04969e812e7a7",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T00:45:15Z"
+      "updated_at_utc": "2027-01-02T06:39:41Z"
     },
     "LeanMachineLearning/bridges": {
       "full_name": "LeanMachineLearning/bridges",
@@ -73395,13 +73395,13 @@
     },
     "CARL-JOSEPH-LEE/helmholtz-superellipses": {
       "full_name": "CARL-JOSEPH-LEE/helmholtz-superellipses",
-      "head_sha": "5dfd932e9187912799ef0d8a3fc73f80ed68e64f",
+      "head_sha": "e7e1699ba7cd11580157cecd79fb91e8cb459296",
       "bundle": "bundles/CARL-JOSEPH-LEE__helmholtz-superellipses.tar.gz",
-      "bundle_bytes": 30927,
+      "bundle_bytes": 31073,
       "lean_files": 5,
-      "sha256": "7626def92622e569cf0a6b1a82c8b3fbcfd45c2e0087e524090a7bd69ae78938",
+      "sha256": "56458eaa350d0afdc326010143d10764af220edb30601bbdacc028127211f1cc",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T06:42:36Z"
+      "updated_at_utc": "2027-01-02T06:39:41Z"
     },
     "leanprover/hex-arith": {
       "full_name": "leanprover/hex-arith",
@@ -73425,13 +73425,13 @@
     },
     "ftooling/fmath": {
       "full_name": "ftooling/fmath",
-      "head_sha": "054996b0d2d16dca39094b863e9471e2caeb1088",
+      "head_sha": "69cdc7380923c8c02a0a23ee5f8b4fd73eb2ca62",
       "bundle": "bundles/ftooling__fmath.tar.gz",
       "bundle_bytes": 17533,
       "lean_files": 1,
-      "sha256": "bdfdb85871a2b5ccb33dbe27cff1f2a484f27a491facd8e82f8fbc7c5b1371ce",
+      "sha256": "1dbe13d739ca35ce06097e9eb6638a488c4725df1550d66368a1b3ba5c051844",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T06:42:36Z"
+      "updated_at_utc": "2027-01-02T06:39:41Z"
     },
     "yuiseki/LeanBayesianStatistics": {
       "full_name": "yuiseki/LeanBayesianStatistics",
@@ -75262,6 +75262,86 @@
       "sha256": "bb79c4ae6e06f210a1b0a0c79ac0cfe0b8c949c4bac728b639138e35d4b26bfd",
       "status": "updated",
       "updated_at_utc": "2027-01-02T06:39:40Z"
+    },
+    "math-optimization-problems/c68a-korenblum-constant": {
+      "full_name": "math-optimization-problems/c68a-korenblum-constant",
+      "head_sha": "073c11775a3e01ac4216ab690fa23b5cb12dd77b",
+      "bundle": "bundles/math-optimization-problems__c68a-korenblum-constant.tar.gz",
+      "bundle_bytes": 156808,
+      "lean_files": 17,
+      "sha256": "fc25d21eba3ede6251580a332c76b413268e68c52556de3012c13934f91951c8",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:40Z"
+    },
+    "mathdiscoveries/when-can-an-asset-re-enter-an-optimal-portfolio": {
+      "full_name": "mathdiscoveries/when-can-an-asset-re-enter-an-optimal-portfolio",
+      "head_sha": "0d67d623cd887d554380d28467ff75aaf2f812f3",
+      "bundle": "bundles/mathdiscoveries__when-can-an-asset-re-enter-an-optimal-portfolio.tar.gz",
+      "bundle_bytes": 72214,
+      "lean_files": 20,
+      "sha256": "05186cfc5c227c252adbd663aefe2aa6f9b8f1c794f84b5c91e28e189e063d12",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:40Z"
+    },
+    "AccessNotEssence/Woodin-Mouse": {
+      "full_name": "AccessNotEssence/Woodin-Mouse",
+      "head_sha": "7ea407c04cc5216d93d66f37273841cf9cdaafa1",
+      "bundle": "bundles/AccessNotEssence__Woodin-Mouse.tar.gz",
+      "bundle_bytes": 31647,
+      "lean_files": 9,
+      "sha256": "e7baba831b13f6bfb6a38c0f86d59417de0502a07ec7c97a6949618932b1807a",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:41Z"
+    },
+    "mjarret/products-of-unitaries-lean": {
+      "full_name": "mjarret/products-of-unitaries-lean",
+      "head_sha": "1091e7d0d5b1782d254662cbcaf6599bca0421bf",
+      "bundle": "bundles/mjarret__products-of-unitaries-lean.tar.gz",
+      "bundle_bytes": 139120,
+      "lean_files": 48,
+      "sha256": "3e05f45ba496b5f934652cda2999bac38dd2d80e50090982faf005fc578fa277",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:41Z"
+    },
+    "aaslyan/Adian-Rabin": {
+      "full_name": "aaslyan/Adian-Rabin",
+      "head_sha": "afbc975697e5ad18304550d63d56406c7103e478",
+      "bundle": "bundles/aaslyan__Adian-Rabin.tar.gz",
+      "bundle_bytes": 84193,
+      "lean_files": 12,
+      "sha256": "ca81d6966da09dce2b3a5233bdb4764c35239a798379cb25355e4cd55210037f",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:41Z"
+    },
+    "matthiasgoergens/Div7": {
+      "full_name": "matthiasgoergens/Div7",
+      "head_sha": "44b0111fb9b1f58888026ce27dcb2356bef496c6",
+      "bundle": "bundles/matthiasgoergens__Div7.tar.gz",
+      "bundle_bytes": 72898,
+      "lean_files": 18,
+      "sha256": "5c5324a8cd367b9c057adae418ad0756fee027c405b5aa7ad7730da2f72bb55a",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:41Z"
+    },
+    "bocowgill/jecker-universal-amplifier": {
+      "full_name": "bocowgill/jecker-universal-amplifier",
+      "head_sha": "66b4a6fec67ced1252cacaf69dfcec2c1029418b",
+      "bundle": "bundles/bocowgill__jecker-universal-amplifier.tar.gz",
+      "bundle_bytes": 12494,
+      "lean_files": 2,
+      "sha256": "83ae3727e92eb06a8e95acf7d8c6566687ec08560a464bfe99d09234beb1d870",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:41Z"
+    },
+    "pirapira/lean-tally": {
+      "full_name": "pirapira/lean-tally",
+      "head_sha": "f1c60f293ae780d65358fcdc1428cd701fb458e5",
+      "bundle": "bundles/pirapira__lean-tally.tar.gz",
+      "bundle_bytes": 132487,
+      "lean_files": 48,
+      "sha256": "d731068256ee0b52b31d9bcd102ed31ab07499f08214ae81d65c25a2aa466c15",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:42Z"
     }
   }
 }
