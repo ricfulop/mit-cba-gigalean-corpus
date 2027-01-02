@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2027-01-02T06:41:46Z",
+  "updated_at_utc": "2027-01-02T06:41:53Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -8736,13 +8736,13 @@
     },
     "djvelleman/STG4": {
       "full_name": "djvelleman/STG4",
-      "head_sha": "29b4c68a2ea075b2d685d31dd24580afc8b59500",
+      "head_sha": "4e2c59e01f274545821876663f9bd107757e51fa",
       "bundle": "bundles/djvelleman__STG4.tar.gz",
-      "bundle_bytes": 47943,
+      "bundle_bytes": 48020,
       "lean_files": 65,
-      "sha256": "cd5c36fc9d01d9106525fe55035fe0c0830e950724744c0ae1ebaf303520f667",
+      "sha256": "9aefb6fdb2b8b1653c1c92f621b374a6c888900ff2c41f4a96049ceaeb5cc36a",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:34:27Z"
+      "updated_at_utc": "2027-01-02T06:40:00Z"
     },
     "or4nge19/NeuralNetworks": {
       "full_name": "or4nge19/NeuralNetworks",
@@ -26135,13 +26135,13 @@
     },
     "TomaszHoogendijk/palomar-proofs": {
       "full_name": "TomaszHoogendijk/palomar-proofs",
-      "head_sha": "7ff07eda718d56f2667b9cd3df2cafd5b8aad7e0",
+      "head_sha": "188b6e90902a8be6f0cc319cef3f32c52d0daace",
       "bundle": "bundles/TomaszHoogendijk__palomar-proofs.tar.gz",
-      "bundle_bytes": 482894,
-      "lean_files": 78,
-      "sha256": "b72fec8cc6a2757ec799892f8653340573b9306784b123d9c69b91c2fda87a6b",
+      "bundle_bytes": 482966,
+      "lean_files": 180,
+      "sha256": "3da7f951b28a5f0b3e0a239f625753b9da4d353c7bd7ef986b2dad70a29acae0",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:35:12Z"
+      "updated_at_utc": "2027-01-02T06:40:00Z"
     },
     "DICTOR-Master/held-by-shape-lean": {
       "full_name": "DICTOR-Master/held-by-shape-lean",
@@ -27465,13 +27465,13 @@
     },
     "mathdiscoveries/second-numerical-index-hilbert-function-spaces": {
       "full_name": "mathdiscoveries/second-numerical-index-hilbert-function-spaces",
-      "head_sha": "10875a34a571613da1bb0c308f328ab1a926fbd1",
+      "head_sha": "e6dfff5db6b95092b9d0b352cc0076d447000be5",
       "bundle": "bundles/mathdiscoveries__second-numerical-index-hilbert-function-spaces.tar.gz",
-      "bundle_bytes": 266243,
+      "bundle_bytes": 266561,
       "lean_files": 17,
-      "sha256": "61df03a87a3d6b6b32d2e8912effcd46033fccfa4e8c2766dc2c68ebfb2bb1c4",
+      "sha256": "9f50fb050ed6fdba6745fa8be72aa3da534ba520fa9a5b3cd50328f050445a02",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T12:37:12Z"
+      "updated_at_utc": "2027-01-02T06:40:00Z"
     },
     "igor-kortchemski/self-similar-markov-chains": {
       "full_name": "igor-kortchemski/self-similar-markov-chains",
@@ -28875,13 +28875,13 @@
     },
     "DICTOR-Master/hecatogdoecontahedron-lean": {
       "full_name": "DICTOR-Master/hecatogdoecontahedron-lean",
-      "head_sha": "5964ed46dd0e92d0465540df5479d48be4ae77af",
+      "head_sha": "a7d616b6d31b5e3b9910128d2a1cd24467d45443",
       "bundle": "bundles/DICTOR-Master__hecatogdoecontahedron-lean.tar.gz",
-      "bundle_bytes": 101635,
+      "bundle_bytes": 101706,
       "lean_files": 29,
-      "sha256": "581f1af50583dc5c992f2057399582a14c8d8c8d0b33af5ea0d9e71ba1934b48",
+      "sha256": "7ff8d875ba689a7d2b64c6c776c08642ca817d0542427352257fd133b467a471",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:35:04Z"
+      "updated_at_utc": "2027-01-02T06:40:00Z"
     },
     "linh-math-proofs/krapivin-przybocki-subercaseaux-2603-28954-gen": {
       "full_name": "linh-math-proofs/krapivin-przybocki-subercaseaux-2603-28954-gen",
@@ -32775,13 +32775,13 @@
     },
     "rolottr/erdos-307-four-odd-side": {
       "full_name": "rolottr/erdos-307-four-odd-side",
-      "head_sha": "ae6c845b36e9b7c120945ca633b43d6b72211929",
+      "head_sha": "17bd79d13a4078a85145e9ca2fb92743a4291323",
       "bundle": "bundles/rolottr__erdos-307-four-odd-side.tar.gz",
-      "bundle_bytes": 328943,
-      "lean_files": 18,
-      "sha256": "812babbf776bb074f380db19323ac988ad8457684b7c166bd530db35bdc31d40",
+      "bundle_bytes": 332931,
+      "lean_files": 19,
+      "sha256": "88653c3410376b8668988c8dd0af686f796d9a598639a357e3efaa34f6484255",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:23Z"
+      "updated_at_utc": "2027-01-02T06:39:59Z"
     },
     "mathdiscoveries/finite-rank-complex-hardy-quotient": {
       "full_name": "mathdiscoveries/finite-rank-complex-hardy-quotient",
@@ -41195,13 +41195,13 @@
     },
     "cheolminkimresearch86/ep1-upper-bound": {
       "full_name": "cheolminkimresearch86/ep1-upper-bound",
-      "head_sha": "ad04520bb8a70795c480197c07c9dd8fd3c363bd",
+      "head_sha": "83234e81c58b0808f41d2f68905ed00249cc15af",
       "bundle": "bundles/cheolminkimresearch86__ep1-upper-bound.tar.gz",
-      "bundle_bytes": 523101,
+      "bundle_bytes": 523467,
       "lean_files": 85,
-      "sha256": "2cd939a5842f56834fc533786d55c760c1a182b4365ff2d189dc145ccaacecff",
+      "sha256": "3af34be81f4392b76b7dfd50da77cbf4f2379a40566b6cc8807d9eefc6ec38df",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:35:15Z"
+      "updated_at_utc": "2027-01-02T06:40:00Z"
     },
     "l-oksanen/lorentzian-calderon-lean": {
       "full_name": "l-oksanen/lorentzian-calderon-lean",
@@ -57725,13 +57725,13 @@
     },
     "gpartin/C19FieldSectors": {
       "full_name": "gpartin/C19FieldSectors",
-      "head_sha": "2e6bac75768b01ad52540dac407f0a2122edbffd",
+      "head_sha": "9ce60bf34ba70cedf385eb24b9fa91f74fc22159",
       "bundle": "bundles/gpartin__C19FieldSectors.tar.gz",
-      "bundle_bytes": 12299,
+      "bundle_bytes": 12300,
       "lean_files": 39,
-      "sha256": "bd813cf506a62443fa7f59a5645e4f96bb833a41c4fe2cf44625fef514180c63",
+      "sha256": "a14daf5954d57ebc344b62b0f73b10b329f84614df93e2b27ea3b1a3e4d6711f",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T06:42:37Z"
+      "updated_at_utc": "2027-01-02T06:39:59Z"
     },
     "structural-explainability/se-theory-structural-explainability": {
       "full_name": "structural-explainability/se-theory-structural-explainability",
@@ -57885,13 +57885,13 @@
     },
     "structural-explainability/se-theory-persistence": {
       "full_name": "structural-explainability/se-theory-persistence",
-      "head_sha": "fdb410a6fc9f06e19ccdbaaf5008b590f8f33d5d",
+      "head_sha": "4135cc2f91313a7cadedf3e135ef1b4d872dd586",
       "bundle": "bundles/structural-explainability__se-theory-persistence.tar.gz",
-      "bundle_bytes": 51309,
+      "bundle_bytes": 51304,
       "lean_files": 42,
-      "sha256": "5c88357b4be1167b09da2f494139fa01429e03001f4c397035cc681e739dd903",
+      "sha256": "9b1baa4bfbfba3414e71b6c88b3ceb0ca6e0da20ad689940a3b9a005e896d7d7",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T06:42:39Z"
+      "updated_at_utc": "2027-01-02T06:39:59Z"
     },
     "opencompl/valaig": {
       "full_name": "opencompl/valaig",
@@ -57925,13 +57925,13 @@
     },
     "gpartin/LeanLorentzInvariance": {
       "full_name": "gpartin/LeanLorentzInvariance",
-      "head_sha": "d2cea3b95044102b065f4b05084300adc4433340",
+      "head_sha": "6c9fce7d30f3fd5416afb0c83cbcd71982434ed6",
       "bundle": "bundles/gpartin__LeanLorentzInvariance.tar.gz",
-      "bundle_bytes": 79050,
-      "lean_files": 51,
-      "sha256": "79991b2fbf5f9031c197c99b03fee77bb069ee28e26b8e53252ffb6b4de51d88",
+      "bundle_bytes": 87270,
+      "lean_files": 54,
+      "sha256": "d733505c48f19a977d8b1d7e6f2027f6b861537b2d5f5e199068630199864249",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T00:48:35Z"
+      "updated_at_utc": "2027-01-02T06:39:58Z"
     },
     "yxchen-leo/trace-tilting-inequality": {
       "full_name": "yxchen-leo/trace-tilting-inequality",
@@ -73485,13 +73485,13 @@
     },
     "Vibin6up/QCPF": {
       "full_name": "Vibin6up/QCPF",
-      "head_sha": "e2e0b244818e0e0b027c13df7e2f50cb7d6e6388",
+      "head_sha": "9621d57ca4ffa8529b9bccb547aab5099c3be8b1",
       "bundle": "bundles/Vibin6up__QCPF.tar.gz",
-      "bundle_bytes": 72193,
-      "lean_files": 20,
-      "sha256": "994b824f790e3d9882cfa48380b8fb5a0f85a0f04689a77c73b24737d6801fbb",
+      "bundle_bytes": 131259,
+      "lean_files": 28,
+      "sha256": "286cd73fc169e70fd828629d82eba012872c4dd16bf36fdc84c21c7a12a1f673",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T06:42:37Z"
+      "updated_at_utc": "2027-01-02T06:39:58Z"
     },
     "CARL-JOSEPH-LEE/nyikos-perfect-maps": {
       "full_name": "CARL-JOSEPH-LEE/nyikos-perfect-maps",
@@ -75892,6 +75892,56 @@
       "sha256": "f23a0b0c898b0602301a43a039f523c9592b91d4e354ccbbb0aa75fc047f5d87",
       "status": "updated",
       "updated_at_utc": "2027-01-02T06:39:58Z"
+    },
+    "lm1909/global-markov-gibbs-lean": {
+      "full_name": "lm1909/global-markov-gibbs-lean",
+      "head_sha": "c159df9b58d968143190e1c4f052f6ab9b36608e",
+      "bundle": "bundles/lm1909__global-markov-gibbs-lean.tar.gz",
+      "bundle_bytes": 578553,
+      "lean_files": 121,
+      "sha256": "e9d4cce047f798c96f4ca81d7272d2a2478d9e2e32bbd8ab2980a18a40d731fb",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:59Z"
+    },
+    "Vulkin-prog/modular-fractions-axes-lean": {
+      "full_name": "Vulkin-prog/modular-fractions-axes-lean",
+      "head_sha": "813a02651954290c6993ccd6d7569afbfae0ba89",
+      "bundle": "bundles/Vulkin-prog__modular-fractions-axes-lean.tar.gz",
+      "bundle_bytes": 382129,
+      "lean_files": 262,
+      "sha256": "d6a8f3fba75cefd002d54ead52acc7ec6f3ea03cc75a58888e8f8fd429838d96",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:59Z"
+    },
+    "luizbizzio/strength-four-coverings-pg4q": {
+      "full_name": "luizbizzio/strength-four-coverings-pg4q",
+      "head_sha": "64e875e1f10bca882f4e2b5bfe0acb80a6c275f0",
+      "bundle": "bundles/luizbizzio__strength-four-coverings-pg4q.tar.gz",
+      "bundle_bytes": 341451,
+      "lean_files": 304,
+      "sha256": "a16d73bcd0e77df7d82d15352bd6256d634f98620d388997ba569c68b23c363a",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:40:00Z"
+    },
+    "Vulkin-prog/bilinear-sampling-lean": {
+      "full_name": "Vulkin-prog/bilinear-sampling-lean",
+      "head_sha": "b788cebedaa93babd3470b3bc3673326d4ae47e9",
+      "bundle": "bundles/Vulkin-prog__bilinear-sampling-lean.tar.gz",
+      "bundle_bytes": 294867,
+      "lean_files": 273,
+      "sha256": "aa767762315c861716353aed84282fcef942fa6a1915dd4b4b1be9b842d64edf",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:40:00Z"
+    },
+    "ixixi/sign-matrix-thresholds": {
+      "full_name": "ixixi/sign-matrix-thresholds",
+      "head_sha": "4b2f175c75c8c95d31003e93c133a4d468a00f14",
+      "bundle": "bundles/ixixi__sign-matrix-thresholds.tar.gz",
+      "bundle_bytes": 115640,
+      "lean_files": 63,
+      "sha256": "ac281f9e670d77c5433addd2f04d80d6e386593fde60f9d3d2637aba1e3d0e31",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:40:00Z"
     }
   }
 }
