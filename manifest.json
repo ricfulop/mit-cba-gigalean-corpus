@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2027-01-02T06:39:32Z",
+  "updated_at_utc": "2027-01-02T06:39:40Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -17195,13 +17195,13 @@
     },
     "rbethencourt/wowii-418b-proof": {
       "full_name": "rbethencourt/wowii-418b-proof",
-      "head_sha": "dfb137bf1997e9b6ba1ee612df46cea4e6fb566d",
+      "head_sha": "a1948e8f68cc254d235da070d287ed9cf933e682",
       "bundle": "bundles/rbethencourt__wowii-418b-proof.tar.gz",
-      "bundle_bytes": 19150,
+      "bundle_bytes": 19153,
       "lean_files": 5,
-      "sha256": "b274438c5c484c2f950eb8a6b85541718a01d4c1afe4dcceb36a657f5847299f",
+      "sha256": "9216d129a1138523fdd390a37dc51be0b589554046561979bb205016c10d71eb",
       "status": "updated",
-      "updated_at_utc": "2026-12-14T18:40:47Z"
+      "updated_at_utc": "2027-01-02T06:39:29Z"
     },
     "ahaytoumi97/palomar-erdos-264-ko-tao-pos": {
       "full_name": "ahaytoumi97/palomar-erdos-264-ko-tao-pos",
@@ -18095,13 +18095,13 @@
     },
     "rbethencourt/wowii-356-proof": {
       "full_name": "rbethencourt/wowii-356-proof",
-      "head_sha": "92723545ce2a4837fcbaf2ce90881f03accd5fb3",
+      "head_sha": "c067773ffecfbd3a9187f690fd62ac0c516383e0",
       "bundle": "bundles/rbethencourt__wowii-356-proof.tar.gz",
-      "bundle_bytes": 21721,
+      "bundle_bytes": 21722,
       "lean_files": 5,
-      "sha256": "d08f598a6c0ae96408430bf031d5cd997aa800b5e0ce1927ca6a22651df4ed32",
+      "sha256": "5a8caa4679edbf49c67228e7dfc52bb06b54862309fe54db39382e75ef963aaf",
       "status": "updated",
-      "updated_at_utc": "2026-12-15T18:42:23Z"
+      "updated_at_utc": "2027-01-02T06:39:29Z"
     },
     "XLHsy/palomar-lane-7": {
       "full_name": "XLHsy/palomar-lane-7",
@@ -18285,13 +18285,13 @@
     },
     "rbethencourt/erdos-64-proof": {
       "full_name": "rbethencourt/erdos-64-proof",
-      "head_sha": "14039366b41cd0bf4e2955d953e550e2911fdc7a",
+      "head_sha": "021694bb4416cbdd62f2878df5d308ac55e4fa01",
       "bundle": "bundles/rbethencourt__erdos-64-proof.tar.gz",
-      "bundle_bytes": 29994,
+      "bundle_bytes": 29996,
       "lean_files": 6,
-      "sha256": "a0b6f7dda29e46caae43c8ebd35cb0a8362ddbf7791d7e4dfab19b3ab3006d06",
+      "sha256": "87799f8b33500f640a129595ecfb9554edd098ecf0f48ee0dd0c1bb5f18c3177",
       "status": "updated",
-      "updated_at_utc": "2026-12-16T00:46:43Z"
+      "updated_at_utc": "2027-01-02T06:39:29Z"
     },
     "skyho0526/perfect-mondrian-partition": {
       "full_name": "skyho0526/perfect-mondrian-partition",
@@ -20635,13 +20635,13 @@
     },
     "bocowgill/fictitious-play-irrationality": {
       "full_name": "bocowgill/fictitious-play-irrationality",
-      "head_sha": "4cf67ab704f3e2c033f64e8660308d52b4ccd4af",
+      "head_sha": "0c0e00d2d117a1ee69aa1bf412f4ae014c8e8c1c",
       "bundle": "bundles/bocowgill__fictitious-play-irrationality.tar.gz",
-      "bundle_bytes": 26524,
-      "lean_files": 2,
-      "sha256": "38c53e0ab6d0af75d007a6b55d1202f5394ec2cbe9470b481994666f9190aa72",
+      "bundle_bytes": 33545,
+      "lean_files": 4,
+      "sha256": "635217adb10b5503fcd9145f82221f3db9ce8ce7687bddfb45bc69ecbac6c377",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T00:42:20Z"
+      "updated_at_utc": "2027-01-02T06:39:29Z"
     },
     "mathdiscoveries/additive-carry-kleitman-popcount-three": {
       "full_name": "mathdiscoveries/additive-carry-kleitman-popcount-three",
@@ -27285,13 +27285,13 @@
     },
     "Paulee314/oeis-a338483-lean": {
       "full_name": "Paulee314/oeis-a338483-lean",
-      "head_sha": "873767ba147f2f6a4f3d1a59bd515b9c4a11fc5a",
+      "head_sha": "6232b86abf16ad5041c295f8ce0c5add373683e2",
       "bundle": "bundles/Paulee314__oeis-a338483-lean.tar.gz",
       "bundle_bytes": 20790,
       "lean_files": 6,
-      "sha256": "9d488861369904d1a35f7298817426c3037b264e479e567b4c31d17a6ab674fb",
+      "sha256": "94b2339b849ff962ad4f867b562bd85871ff8348d20146f652e9fce7577e4d5c",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:34:17Z"
+      "updated_at_utc": "2027-01-02T06:39:29Z"
     },
     "barislabs/waring-repeated-blocks": {
       "full_name": "barislabs/waring-repeated-blocks",
@@ -74622,6 +74622,106 @@
       "sha256": "d8de838376885b0df15acfe1a3e21b21dcbb763c7693f52bd4d12ff282401abc",
       "status": "updated",
       "updated_at_utc": "2027-01-02T06:39:28Z"
+    },
+    "ValentinStrach/plain-groups": {
+      "full_name": "ValentinStrach/plain-groups",
+      "head_sha": "388c7197e418cc7e1ddcfa8148e70b1bb550969f",
+      "bundle": "bundles/ValentinStrach__plain-groups.tar.gz",
+      "bundle_bytes": 17828,
+      "lean_files": 6,
+      "sha256": "0ef83ff9a0819879560564169a7389426fe06d0bdbe02b977502accc07b61109",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:28Z"
+    },
+    "patators-commits/line-all-even-r3-record-38": {
+      "full_name": "patators-commits/line-all-even-r3-record-38",
+      "head_sha": "e006342e049332748266f7b0e52d94326af371ec",
+      "bundle": "bundles/patators-commits__line-all-even-r3-record-38.tar.gz",
+      "bundle_bytes": 11647,
+      "lean_files": 5,
+      "sha256": "233740614022dbfdf7db17112fe63d4ec104027e0582e02035db0e1bf14f5a6a",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:28Z"
+    },
+    "patators-commits/ring-loading-c95a-nine-eighths": {
+      "full_name": "patators-commits/ring-loading-c95a-nine-eighths",
+      "head_sha": "4b35c5f65e576de376c5cf203edac47c997d5bc4",
+      "bundle": "bundles/patators-commits__ring-loading-c95a-nine-eighths.tar.gz",
+      "bundle_bytes": 11976,
+      "lean_files": 4,
+      "sha256": "dfb020ffe23a9e1618bc0d28536894d254a8bae2febb454bfa3891abe7f595a1",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:29Z"
+    },
+    "TWildberger/oqp-18-two-qubit-binegativity": {
+      "full_name": "TWildberger/oqp-18-two-qubit-binegativity",
+      "head_sha": "2de995c6c933931897f7e8569bf0fc8ab76f8554",
+      "bundle": "bundles/TWildberger__oqp-18-two-qubit-binegativity.tar.gz",
+      "bundle_bytes": 29271,
+      "lean_files": 4,
+      "sha256": "f28c9688333d354831439d5becddb3318e1b0e3607be07aebb565aedf53b2799",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:29Z"
+    },
+    "dumbjack/erdos778-clique-lean": {
+      "full_name": "dumbjack/erdos778-clique-lean",
+      "head_sha": "ab5ce3f562a3c8522d2f53501319cb705eab0848",
+      "bundle": "bundles/dumbjack__erdos778-clique-lean.tar.gz",
+      "bundle_bytes": 31000,
+      "lean_files": 8,
+      "sha256": "44931340b2c588439cfa8deba13b1c1ba070c25a181adbcb8e0c326f472e2d33",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:29Z"
+    },
+    "TWildberger/oeis-palindromes-sun-permanent-pentanacci": {
+      "full_name": "TWildberger/oeis-palindromes-sun-permanent-pentanacci",
+      "head_sha": "ea533bfb163e76604c327a9b60b17ca85a33da99",
+      "bundle": "bundles/TWildberger__oeis-palindromes-sun-permanent-pentanacci.tar.gz",
+      "bundle_bytes": 29127,
+      "lean_files": 5,
+      "sha256": "28599aa1216c7e80716b3fca69cd5ba6ad026a3e0a078b34ca4bf0dff2d6a54a",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:29Z"
+    },
+    "dumbjack/erdos-1032-lean": {
+      "full_name": "dumbjack/erdos-1032-lean",
+      "head_sha": "bc9423dc7c7dd9459e7ab7c7313a20857513e349",
+      "bundle": "bundles/dumbjack__erdos-1032-lean.tar.gz",
+      "bundle_bytes": 21655,
+      "lean_files": 5,
+      "sha256": "5ebf9465e95dc569553467e30495d84eebaab7334b9eb036df06ddfa3e08bb7f",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:29Z"
+    },
+    "liuhua3251/erdos-348-complete-deletion": {
+      "full_name": "liuhua3251/erdos-348-complete-deletion",
+      "head_sha": "53a4106c6dc319bf231c6b9bd29fbb3f17fcf4f4",
+      "bundle": "bundles/liuhua3251__erdos-348-complete-deletion.tar.gz",
+      "bundle_bytes": 34227,
+      "lean_files": 7,
+      "sha256": "f78bef2ba802064ec5048bf00f606e0d4fb0d60a56f90e856a633911be9dbacf",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:29Z"
+    },
+    "truth-mines/simkin-queenon-closure": {
+      "full_name": "truth-mines/simkin-queenon-closure",
+      "head_sha": "2a89840385be7f7d2eb3b0b66ca018e6d0d87d9d",
+      "bundle": "bundles/truth-mines__simkin-queenon-closure.tar.gz",
+      "bundle_bytes": 43942,
+      "lean_files": 7,
+      "sha256": "d9f7e27689387501620f2771957193e8908df51d840f0d2433bb0fdececf606d",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:29Z"
+    },
+    "aaslyan/goodstein-hydra-lean": {
+      "full_name": "aaslyan/goodstein-hydra-lean",
+      "head_sha": "1c5d0b15edb2c892d7ac688fe894a64ebce3d807",
+      "bundle": "bundles/aaslyan__goodstein-hydra-lean.tar.gz",
+      "bundle_bytes": 42945,
+      "lean_files": 10,
+      "sha256": "aa82f8dfd53c0b169b29108232856d0085a9ffcd2c8093db998a597b7e4501bd",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:30Z"
     }
   }
 }
