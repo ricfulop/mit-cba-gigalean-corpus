@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2027-01-02T06:41:02Z",
+  "updated_at_utc": "2027-01-02T06:41:08Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -7256,13 +7256,13 @@
     },
     "tomdif/eml-lean": {
       "full_name": "tomdif/eml-lean",
-      "head_sha": "72bfdee3487e9705c58afef21bdfd384c22354e3",
+      "head_sha": "622cbcd2b1deb0db762b2977de15a235a2c144f3",
       "bundle": "bundles/tomdif__eml-lean.tar.gz",
-      "bundle_bytes": 63539,
+      "bundle_bytes": 64264,
       "lean_files": 33,
-      "sha256": "0f23d6db84870f98f3b4ba2b0a62c10f842f2d8400aa9b7b6b09be3eb24c9170",
+      "sha256": "13c2e2ee15b565213e4020cd2acad4207675a78fa9de0f4ded06a7782cbf6845",
       "status": "updated",
-      "updated_at_utc": "2026-12-10T06:49:14Z"
+      "updated_at_utc": "2027-01-02T06:39:45Z"
     },
     "lecopivo/LeanBLAS": {
       "full_name": "lecopivo/LeanBLAS",
@@ -15765,13 +15765,13 @@
     },
     "mathdiscoveries/disjoint-golomb-rulers-refutation": {
       "full_name": "mathdiscoveries/disjoint-golomb-rulers-refutation",
-      "head_sha": "338c31d7e6381c5430e6aaec3cdbb41d3aaef79e",
+      "head_sha": "70f35f4bf1f447938b8be003df4b4fd31a76a673",
       "bundle": "bundles/mathdiscoveries__disjoint-golomb-rulers-refutation.tar.gz",
-      "bundle_bytes": 54268,
+      "bundle_bytes": 54326,
       "lean_files": 95,
-      "sha256": "e55ad25e4a19a8a70b16991b142ea9cd44776c67068b6acd87ffdfca3344d97e",
+      "sha256": "d4ff0e69c33a50dec04ee79f920f21dfbc74d7564f28ae1ac73b7a813321dd3c",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:42:20Z"
+      "updated_at_utc": "2027-01-02T06:39:46Z"
     },
     "truth-mines/unit-distance-density-7d-11d": {
       "full_name": "truth-mines/unit-distance-density-7d-11d",
@@ -25495,13 +25495,13 @@
     },
     "mathdiscoveries/line-graph-perfect-matchings": {
       "full_name": "mathdiscoveries/line-graph-perfect-matchings",
-      "head_sha": "141c37a354e02296f190949c382a43c3636a61cb",
+      "head_sha": "203d2963a9cd85529ab6ec4dd6ff7c13fc2dcb5d",
       "bundle": "bundles/mathdiscoveries__line-graph-perfect-matchings.tar.gz",
-      "bundle_bytes": 174958,
-      "lean_files": 14,
-      "sha256": "655384cd9f9c8487f99bd9842728834e2beca43659086eaa0a2becb682f04c94",
+      "bundle_bytes": 181186,
+      "lean_files": 15,
+      "sha256": "d8c5b4ffaaba95cac298f2875fe27a3aa7295c7023f08b8293c00dc85d726735",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:42:20Z"
+      "updated_at_utc": "2027-01-02T06:39:46Z"
     },
     "mcdoll/DynamicalSystems": {
       "full_name": "mcdoll/DynamicalSystems",
@@ -26215,13 +26215,13 @@
     },
     "mathdiscoveries/cubic-gonality-gap-4-5": {
       "full_name": "mathdiscoveries/cubic-gonality-gap-4-5",
-      "head_sha": "7106c38a998250a56cd83a450aed441068410af6",
+      "head_sha": "2defb2197e4ed7ffd84828da0f61437e13eb610c",
       "bundle": "bundles/mathdiscoveries__cubic-gonality-gap-4-5.tar.gz",
-      "bundle_bytes": 144843,
+      "bundle_bytes": 146293,
       "lean_files": 13,
-      "sha256": "6b927cec50dbc8a2962c5b98ec26384a3f4bed237a0121f79a9b76265394024e",
+      "sha256": "d351d6f63e7a7b40427167fca9faf7b96811af0b6e2df370111a8b3d81b14a40",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T12:38:36Z"
+      "updated_at_utc": "2027-01-02T06:39:46Z"
     },
     "TWildberger/jsp-000315-erdos381": {
       "full_name": "TWildberger/jsp-000315-erdos381",
@@ -35785,13 +35785,13 @@
     },
     "rolottr/erdos-149-strong-chromatic-six": {
       "full_name": "rolottr/erdos-149-strong-chromatic-six",
-      "head_sha": "68a49deabb34279fd381d1d7277e1a04991b02a7",
+      "head_sha": "d0b3e41dbe76d8c56f5c2f71b4c16fa2038a46a9",
       "bundle": "bundles/rolottr__erdos-149-strong-chromatic-six.tar.gz",
-      "bundle_bytes": 86824,
-      "lean_files": 31,
-      "sha256": "292fca7214494c763631c551a171af4c820fb4cd165ad0345f3e075cd8b33b1e",
+      "bundle_bytes": 103139,
+      "lean_files": 36,
+      "sha256": "4ed91e92db980689b39ad3ebf998371a9beb1e1ecb3da972392aea3ebcfea4c2",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T18:35:10Z"
+      "updated_at_utc": "2027-01-02T06:39:45Z"
     },
     "dwijm12/erdos-132": {
       "full_name": "dwijm12/erdos-132",
@@ -40905,13 +40905,13 @@
     },
     "mathdiscoveries/every-integer-substitution-matrix-has-p-th-power": {
       "full_name": "mathdiscoveries/every-integer-substitution-matrix-has-p-th-power",
-      "head_sha": "32bc1131d8ea6eed0dd9ca9eeb395e0bc3d8beb2",
+      "head_sha": "1de53e345797d849dd7eb46296d0d5a6b37c1662",
       "bundle": "bundles/mathdiscoveries__every-integer-substitution-matrix-has-p-th-power.tar.gz",
-      "bundle_bytes": 112386,
+      "bundle_bytes": 112383,
       "lean_files": 49,
-      "sha256": "d42a41f9268501e22ff543a3b4461466930406d600562c322c376939e205fc1b",
+      "sha256": "ffa8da746b0129145d473fdb6355c72b39b72a59d5519c3a52d3b22e518b279a",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T18:36:18Z"
+      "updated_at_utc": "2027-01-02T06:39:46Z"
     },
     "mathdiscoveries/spsp-psi20": {
       "full_name": "mathdiscoveries/spsp-psi20",
@@ -43495,13 +43495,13 @@
     },
     "mathdiscoveries/hypercube-edge-bounds": {
       "full_name": "mathdiscoveries/hypercube-edge-bounds",
-      "head_sha": "f82ca2db0644bc4a77e581cc48f14a973852667a",
+      "head_sha": "e980372af40145f5c4f99be6bb3dbcc16e73350a",
       "bundle": "bundles/mathdiscoveries__hypercube-edge-bounds.tar.gz",
-      "bundle_bytes": 101155,
+      "bundle_bytes": 105096,
       "lean_files": 12,
-      "sha256": "eafa3f8a6e717916c474df0a97ff54281706faa26f0ff713b477d08bd173716d",
+      "sha256": "7866d027b50fa9120d5193051f6b0d98d4322dae4568e7455634955989945ad4",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T06:42:37Z"
+      "updated_at_utc": "2027-01-02T06:39:45Z"
     },
     "RBarish-UTokyo/MuchaSankowski-PerfectAndMaximumMatching-WordRAM-Lean4": {
       "full_name": "RBarish-UTokyo/MuchaSankowski-PerfectAndMaximumMatching-WordRAM-Lean4",
@@ -53925,13 +53925,13 @@
     },
     "fgdorais/batteries-complex-float": {
       "full_name": "fgdorais/batteries-complex-float",
-      "head_sha": "4056e6c64ac18cba28392015b7a5801223aff2c6",
+      "head_sha": "1fc4fef6d2708e821ac54a5ca355ce25a0ae9a95",
       "bundle": "bundles/fgdorais__batteries-complex-float.tar.gz",
-      "bundle_bytes": 48435,
+      "bundle_bytes": 48426,
       "lean_files": 32,
-      "sha256": "a6ac7e4bc77ab893624f8ddd5144a20ca91cc81504f483a7d91e500359d78b99",
+      "sha256": "03997b4a787fd293e0e17da2cb047c0bedf5f71e507c6fc17a715e8cc64d9306",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:42:20Z"
+      "updated_at_utc": "2027-01-02T06:39:45Z"
     },
     "Takeo140/F-Theory_Cosmological_Physics": {
       "full_name": "Takeo140/F-Theory_Cosmological_Physics",
@@ -67025,13 +67025,13 @@
     },
     "mathdiscoveries/homometric-planar-lattice-convex-sets": {
       "full_name": "mathdiscoveries/homometric-planar-lattice-convex-sets",
-      "head_sha": "6f763e1f232d4fdadd9ed81398eb03e2c21c0c07",
+      "head_sha": "7264ea53aa24101e9d2b3b858346bf31fe2b0add",
       "bundle": "bundles/mathdiscoveries__homometric-planar-lattice-convex-sets.tar.gz",
-      "bundle_bytes": 129621,
+      "bundle_bytes": 129607,
       "lean_files": 29,
-      "sha256": "640eed8d854b709d73ec42a1951e9ae0ed0d39855aa662bf6562dc9ebd66e0b8",
+      "sha256": "1a001714304ca2a688c3ba3e7b620ee419d08af6c5d8b771e80a0136891ebc2a",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T18:36:19Z"
+      "updated_at_utc": "2027-01-02T06:39:46Z"
     },
     "moreal/lean-korean-wordle-solver": {
       "full_name": "moreal/lean-korean-wordle-solver",
@@ -73495,13 +73495,13 @@
     },
     "CARL-JOSEPH-LEE/nyikos-perfect-maps": {
       "full_name": "CARL-JOSEPH-LEE/nyikos-perfect-maps",
-      "head_sha": "ebd8a9e9e822ecfe27dee76942081b799ca62dc2",
+      "head_sha": "2ccc62a5d4d6e4d49ee3eaca0100c3b29cb41ee5",
       "bundle": "bundles/CARL-JOSEPH-LEE__nyikos-perfect-maps.tar.gz",
-      "bundle_bytes": 30503,
+      "bundle_bytes": 30683,
       "lean_files": 7,
-      "sha256": "421cb61897f490884e1cf7a4e9ddd7f19d291d7dda9c51b64fdf45a8fa6f153f",
+      "sha256": "bb1ffae9e52f8bb43870ad6a8f5800a0a9247e0cf386125ee0dd015881b5cab9",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T06:42:37Z"
+      "updated_at_utc": "2027-01-02T06:39:46Z"
     },
     "betalyra/felsen": {
       "full_name": "betalyra/felsen",
@@ -75442,6 +75442,56 @@
       "sha256": "2fedec516156704db6de94324593809fa7b7f9e4ba49e412aec8ac3efad76276",
       "status": "updated",
       "updated_at_utc": "2027-01-02T06:39:45Z"
+    },
+    "lenis2000/littlewood-pfaffian-lean": {
+      "full_name": "lenis2000/littlewood-pfaffian-lean",
+      "head_sha": "1bd158117c781b154c30a96c9d61f50f94ac1355",
+      "bundle": "bundles/lenis2000__littlewood-pfaffian-lean.tar.gz",
+      "bundle_bytes": 159298,
+      "lean_files": 104,
+      "sha256": "5a0e621c3ba9681fedcfd3604b684b9a945e323fd932cdf57e390debddf7d0aa",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:45Z"
+    },
+    "davidfgarcia/lean-hermite-birkhoff": {
+      "full_name": "davidfgarcia/lean-hermite-birkhoff",
+      "head_sha": "5c1962bb3d707a81f87dc68bddb914f49ff04ed3",
+      "bundle": "bundles/davidfgarcia__lean-hermite-birkhoff.tar.gz",
+      "bundle_bytes": 220898,
+      "lean_files": 12,
+      "sha256": "768e23d23d3044dc0b20ccb732727ed2e2f93880cbf2d59efaf684ccdbed0764",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:46Z"
+    },
+    "0thernes/erdos142-erdos160-upper-direct4ap": {
+      "full_name": "0thernes/erdos142-erdos160-upper-direct4ap",
+      "head_sha": "1f04550f03996f35bb7157eeead2a8c8041ce66f",
+      "bundle": "bundles/0thernes__erdos142-erdos160-upper-direct4ap.tar.gz",
+      "bundle_bytes": 29774,
+      "lean_files": 8,
+      "sha256": "387b49d653a169dcaffaf68b412785f2aa7ffdc7455f14118249f3c0da339163",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:46Z"
+    },
+    "Zhongyi-Lu/infinite-families-lean": {
+      "full_name": "Zhongyi-Lu/infinite-families-lean",
+      "head_sha": "e20c83d4b6c8e8e9b3c1956064772c046e58eb670fecfeec2216cac425805e4a",
+      "bundle": "bundles/Zhongyi-Lu__infinite-families-lean.tar.gz",
+      "bundle_bytes": 303115,
+      "lean_files": 174,
+      "sha256": "a26b8f35f74bdf8566be59fbe1d3c4c00e7fb1fcce2053d7b325abaa3d1175fd",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:46Z"
+    },
+    "Nicholas-Amirsoleimani/max-cut-planar-cubic": {
+      "full_name": "Nicholas-Amirsoleimani/max-cut-planar-cubic",
+      "head_sha": "ed42f415749424440ca08506d460a2f3b3c4d82e",
+      "bundle": "bundles/Nicholas-Amirsoleimani__max-cut-planar-cubic.tar.gz",
+      "bundle_bytes": 79703,
+      "lean_files": 38,
+      "sha256": "3b7e0175324443402605f231ee4de406724545b1c727ba3b27ce4ae5ccdf40b6",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:46Z"
     }
   }
 }
