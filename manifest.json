@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2027-01-02T06:40:28Z",
+  "updated_at_utc": "2027-01-02T06:40:36Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -14995,13 +14995,13 @@
     },
     "DICTOR-Master/dicto-keyed-stackings-lean": {
       "full_name": "DICTOR-Master/dicto-keyed-stackings-lean",
-      "head_sha": "42bb1b125a35feaa97d9859dd7f8f7c3bd242209",
+      "head_sha": "305589d6922434a6c46f1a880579323841f17ea0",
       "bundle": "bundles/DICTOR-Master__dicto-keyed-stackings-lean.tar.gz",
-      "bundle_bytes": 77731,
+      "bundle_bytes": 77795,
       "lean_files": 44,
-      "sha256": "b8a1477fc2195e99b31c9e6f5e5ff50b3a96dde6f904b0da86ddee0f79d1dea0",
+      "sha256": "634a48759f0e24820a0e582004c82cf04f06c8084ce4716c0c0965cb3b9a1103",
       "status": "updated",
-      "updated_at_utc": "2026-12-12T06:45:56Z"
+      "updated_at_utc": "2027-01-02T06:39:38Z"
     },
     "gdahia/MulticolourRamsey": {
       "full_name": "gdahia/MulticolourRamsey",
@@ -19995,13 +19995,13 @@
     },
     "abdulrahimiqbal/jsp-000755-erdos910": {
       "full_name": "abdulrahimiqbal/jsp-000755-erdos910",
-      "head_sha": "4fe661c5a41903f77f1a1605bdc92bf0c8b61890",
+      "head_sha": "5d7de8da452dff798147cc5e0424d5015a5796d2",
       "bundle": "bundles/abdulrahimiqbal__jsp-000755-erdos910.tar.gz",
-      "bundle_bytes": 119287,
+      "bundle_bytes": 119407,
       "lean_files": 9,
-      "sha256": "8cb688129d906d3662d87f19846cd21833768b63989897f73562b9f741aa8a53",
+      "sha256": "5c657bf37fb79913760c1175e41396904729b8a94aa9866199a6d9a82cdd9306",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T18:34:13Z"
+      "updated_at_utc": "2027-01-02T06:39:37Z"
     },
     "atharva4567/erdos-601-ordinal-graphs": {
       "full_name": "atharva4567/erdos-601-ordinal-graphs",
@@ -26815,13 +26815,13 @@
     },
     "Quasimondo/Quasimondo-Lean": {
       "full_name": "Quasimondo/Quasimondo-Lean",
-      "head_sha": "48f607285e05df8c5bd4082b9da3363e56112f7b",
+      "head_sha": "22605959aba76340ed472f10d20f13eb41e6d4a0",
       "bundle": "bundles/Quasimondo__Quasimondo-Lean.tar.gz",
-      "bundle_bytes": 18491,
-      "lean_files": 10,
-      "sha256": "eb81bf0804e09d58128a9d5ea65e9eb21c106440585c40ab92e86552c08404a7",
+      "bundle_bytes": 24016,
+      "lean_files": 12,
+      "sha256": "6cef57197630832d7405ed7922e6e92da91f3ba859202cbaddcbb919ec2e9522",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T12:34:26Z"
+      "updated_at_utc": "2027-01-02T06:39:37Z"
     },
     "sehoon-prolly/digit-product-chains": {
       "full_name": "sehoon-prolly/digit-product-chains",
@@ -27405,13 +27405,13 @@
     },
     "patators-commits/cover-hellman-deterministic-bandit": {
       "full_name": "patators-commits/cover-hellman-deterministic-bandit",
-      "head_sha": "3ad7ca3de90ee1a90fd92d9916d6a3c1107c16e5",
+      "head_sha": "6cd5bd5234f48d37d3311d1e9f8ea3f0c6711fb7",
       "bundle": "bundles/patators-commits__cover-hellman-deterministic-bandit.tar.gz",
-      "bundle_bytes": 103902,
+      "bundle_bytes": 103929,
       "lean_files": 10,
-      "sha256": "f13dc79c124921cdf31865dfedb9ffd31eecf5adf70a80c8143e4b187010fc4e",
+      "sha256": "8007a8ed04a68d1f9530ca44579390bda43ad7db2b060b61a194183a731dcd08",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T00:44:27Z"
+      "updated_at_utc": "2027-01-02T06:39:38Z"
     },
     "truth-mines/three-color-diagonal-ramsey": {
       "full_name": "truth-mines/three-color-diagonal-ramsey",
@@ -28315,13 +28315,13 @@
     },
     "mathdiscoveries/matching-query-complexity-sharp-constants-converse": {
       "full_name": "mathdiscoveries/matching-query-complexity-sharp-constants-converse",
-      "head_sha": "26c6429b226698eb64d2eafb00df04bab8616dde",
+      "head_sha": "79ed78e0dbcb4863fa8801550053421c38dab3db",
       "bundle": "bundles/mathdiscoveries__matching-query-complexity-sharp-constants-converse.tar.gz",
-      "bundle_bytes": 72865,
+      "bundle_bytes": 74102,
       "lean_files": 11,
-      "sha256": "532855908a9400f9bf5c82deb1c8fbaefebab8e1104a67128428cfb729a58c73",
+      "sha256": "3e1463abc4faf21be8108e74f5d250b3e1536204b29858d00e06cbe32d64af0f",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T06:42:18Z"
+      "updated_at_utc": "2027-01-02T06:39:38Z"
     },
     "mathdiscoveries/arxiv-1711-04292-cyclic-deficiency-graphs": {
       "full_name": "mathdiscoveries/arxiv-1711-04292-cyclic-deficiency-graphs",
@@ -32785,13 +32785,13 @@
     },
     "mathdiscoveries/finite-rank-complex-hardy-quotient": {
       "full_name": "mathdiscoveries/finite-rank-complex-hardy-quotient",
-      "head_sha": "a555f70fdbadd07fbde4ad7e6a3759606edf5132",
+      "head_sha": "bb37f342cb98669f607fdf3e674d6f3d0bc9a009",
       "bundle": "bundles/mathdiscoveries__finite-rank-complex-hardy-quotient.tar.gz",
-      "bundle_bytes": 78538,
+      "bundle_bytes": 78529,
       "lean_files": 12,
-      "sha256": "bf895159a4bda57c3be4e9908b77bb623c35694bbcfa9eb6fee24a7297d22f49",
+      "sha256": "3484f8a161d4fd8ca277676e0de6d2b37a8a1e7837c829924381ed9ed7953d19",
       "status": "updated",
-      "updated_at_utc": "2026-12-27T18:34:19Z"
+      "updated_at_utc": "2027-01-02T06:39:37Z"
     },
     "fireflyprotector/graham-pebbling-lean": {
       "full_name": "fireflyprotector/graham-pebbling-lean",
@@ -39255,13 +39255,13 @@
     },
     "mathdiscoveries/unimodular-traffic-budgets-for-exact-repair": {
       "full_name": "mathdiscoveries/unimodular-traffic-budgets-for-exact-repair",
-      "head_sha": "b329267f5792f0cf5709fb3a7d5cb19eaae68217",
+      "head_sha": "d8dfbccb56d9458a56a3a271f72788e13b7b1915",
       "bundle": "bundles/mathdiscoveries__unimodular-traffic-budgets-for-exact-repair.tar.gz",
-      "bundle_bytes": 54233,
+      "bundle_bytes": 54264,
       "lean_files": 14,
-      "sha256": "a741ee8ab7c9fe229ded32968c5b02ac14735f8cfef155650d9db42e66b744fa",
+      "sha256": "14cbe1c5d0c56811216093d139af38083adec240111e9c4d53dd9b9b32d08826",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T06:42:35Z"
+      "updated_at_utc": "2027-01-02T06:39:37Z"
     },
     "oluceps/restricted-triple-sumset-spectrum-over-z": {
       "full_name": "oluceps/restricted-triple-sumset-spectrum-over-z",
@@ -40675,13 +40675,13 @@
     },
     "mathdiscoveries/dobbins-lee-order-type-three-interior": {
       "full_name": "mathdiscoveries/dobbins-lee-order-type-three-interior",
-      "head_sha": "183f2862af21098a9662cc237b8abe35fcf5cb33",
+      "head_sha": "11ad435ff7de0286120fd9f29c9775c8c6d26313",
       "bundle": "bundles/mathdiscoveries__dobbins-lee-order-type-three-interior.tar.gz",
-      "bundle_bytes": 42170,
+      "bundle_bytes": 42316,
       "lean_files": 10,
-      "sha256": "585518f719376a0150c641edfffee025bb655b3805ad7e5349ab927c65d04d8b",
+      "sha256": "b00143dcbea6ee88cf737efd74b8fc4f9557a4c16f655a0ffaf2e0aa68629887",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T00:45:16Z"
+      "updated_at_utc": "2027-01-02T06:39:38Z"
     },
     "Arthur742Ramos/quantitative-individual-sufficiency-lean": {
       "full_name": "Arthur742Ramos/quantitative-individual-sufficiency-lean",
@@ -43055,13 +43055,13 @@
     },
     "mathdiscoveries/sharp-shrinkage-threshold-against-re-entry": {
       "full_name": "mathdiscoveries/sharp-shrinkage-threshold-against-re-entry",
-      "head_sha": "a5b0d76f5b291cdf3e3bdb683a61cecc531a94ea",
+      "head_sha": "69497ce474b68e03c528f9dc81b35050932f7fac",
       "bundle": "bundles/mathdiscoveries__sharp-shrinkage-threshold-against-re-entry.tar.gz",
-      "bundle_bytes": 60806,
+      "bundle_bytes": 61829,
       "lean_files": 19,
-      "sha256": "0ab4c3701c846b7630679b1fc9b72e898413d1bbcc7602ec51a8dba8c54c4b4f",
+      "sha256": "fe5fe514ea714f4a63b9662a9d435ee7210be8545d237b6ae7b16969f01416df",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T18:34:37Z"
+      "updated_at_utc": "2027-01-02T06:39:38Z"
     },
     "vltanh/lean4-stable-manifold": {
       "full_name": "vltanh/lean4-stable-manifold",
@@ -46655,13 +46655,13 @@
     },
     "jtraverso/pippenger-spencer": {
       "full_name": "jtraverso/pippenger-spencer",
-      "head_sha": "4cca4e3c641619b1622ea60f58c57dc0c28ffdbb",
+      "head_sha": "8611046c3b541db10e6a1842960a8d0bc74c34d9",
       "bundle": "bundles/jtraverso__pippenger-spencer.tar.gz",
-      "bundle_bytes": 109720,
+      "bundle_bytes": 110047,
       "lean_files": 38,
-      "sha256": "30a1e818603a5d7710709d91e45a9546430920e16d6d849521b600f63a9d9e02",
+      "sha256": "396eea4414264d525cf3d686d4f5f14a44458fadda8b13829315e0e739ad42e8",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T12:34:31Z"
+      "updated_at_utc": "2027-01-02T06:39:38Z"
     },
     "JD-Jones-ASES/rr-exact": {
       "full_name": "JD-Jones-ASES/rr-exact",
@@ -75142,6 +75142,56 @@
       "sha256": "2429381f392e85e51ba1b105f0cf84c6e013f2835be9274b927bacc0aa07a361",
       "status": "updated",
       "updated_at_utc": "2027-01-02T06:39:37Z"
+    },
+    "jitrs/worldfold-cert": {
+      "full_name": "jitrs/worldfold-cert",
+      "head_sha": "d306c1331f3149d2abef086f3c0b2f130a4a738d",
+      "bundle": "bundles/jitrs__worldfold-cert.tar.gz",
+      "bundle_bytes": 98163,
+      "lean_files": 27,
+      "sha256": "5a077a9628f983579f1259299e491d13e1fec0de2ec514f5d625b606bdae391d",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:37Z"
+    },
+    "mistarro/local-rings": {
+      "full_name": "mistarro/local-rings",
+      "head_sha": "ec984866a001433b39c0ba93870a0012ea441f38",
+      "bundle": "bundles/mistarro__local-rings.tar.gz",
+      "bundle_bytes": 5738,
+      "lean_files": 4,
+      "sha256": "c19bf1a115e6d49c4684facc37b912c76735befa03d6b6c93c11881b768afaef",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:38Z"
+    },
+    "Kuprel/oqm-a32": {
+      "full_name": "Kuprel/oqm-a32",
+      "head_sha": "869b68d7a6e9826864b63e5ae97741a25567df57",
+      "bundle": "bundles/Kuprel__oqm-a32.tar.gz",
+      "bundle_bytes": 77456,
+      "lean_files": 48,
+      "sha256": "3f45c6489b321ba214d17d25cbf322baa7d1dd67a6e20829faade54212d68585",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:38Z"
+    },
+    "nakanoh/wowii-183": {
+      "full_name": "nakanoh/wowii-183",
+      "head_sha": "1a9f07fa04bf1ad8aa9c730234ed1bf6c80c62f7",
+      "bundle": "bundles/nakanoh__wowii-183.tar.gz",
+      "bundle_bytes": 80542,
+      "lean_files": 2,
+      "sha256": "fd4b0a3ba3ec9fae4222afa1949c50d21f25efd217f8b2adbd78d7270f2140cb",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:38Z"
+    },
+    "DICTOR-Master/tetrapak-five-lean": {
+      "full_name": "DICTOR-Master/tetrapak-five-lean",
+      "head_sha": "084bcaf3b9b8dc673b3ec9b1bb709854eb384adf",
+      "bundle": "bundles/DICTOR-Master__tetrapak-five-lean.tar.gz",
+      "bundle_bytes": 92146,
+      "lean_files": 39,
+      "sha256": "f8a9542032a0bbd464ca754f60b6928dcea4333d71ecad6675a1f9dbdf4ad96f",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:38Z"
     }
   }
 }
