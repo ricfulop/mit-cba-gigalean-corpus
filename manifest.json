@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2027-01-02T06:40:09Z",
+  "updated_at_utc": "2027-01-02T06:40:19Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -19835,13 +19835,13 @@
     },
     "mathdiscoveries/holbrook-quadratic-commuting-product-counterexample": {
       "full_name": "mathdiscoveries/holbrook-quadratic-commuting-product-counterexample",
-      "head_sha": "601be2c32d62f0fce961b189bc96cfe849699ac8",
+      "head_sha": "4f61d1d1c20f42f7991a206d3e4f761a14575752",
       "bundle": "bundles/mathdiscoveries__holbrook-quadratic-commuting-product-counterexample.tar.gz",
-      "bundle_bytes": 21332,
+      "bundle_bytes": 21370,
       "lean_files": 7,
-      "sha256": "4e6e968b0be36cd3e314069084c94912eeefca362d03f0ef1d042a8419cc66e1",
+      "sha256": "715368ba1f28e3da1fddea1ed6d7acee943c796edb2d04c2b9951d363ed816a3",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T18:36:15Z"
+      "updated_at_utc": "2027-01-02T06:39:35Z"
     },
     "tunaovul/erdos41-even-palomar": {
       "full_name": "tunaovul/erdos41-even-palomar",
@@ -20645,13 +20645,13 @@
     },
     "mathdiscoveries/additive-carry-kleitman-popcount-three": {
       "full_name": "mathdiscoveries/additive-carry-kleitman-popcount-three",
-      "head_sha": "c366271c32694b0a0e5cb111b36a4c60a26813cb",
+      "head_sha": "6bd28e5185866a7e418cf30bb458ddc1801c0a88",
       "bundle": "bundles/mathdiscoveries__additive-carry-kleitman-popcount-three.tar.gz",
-      "bundle_bytes": 19874,
+      "bundle_bytes": 20271,
       "lean_files": 7,
-      "sha256": "446b4452ff17d7987b18da32b3ea746ec2e938c291ccb28089aae6c53441ee99",
+      "sha256": "a3fac2aa36bc050e9874ec82939dc6b6165e7133d40091bb400a0518c8ee0be1",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T18:34:42Z"
+      "updated_at_utc": "2027-01-02T06:39:35Z"
     },
     "PalomarRegistry/PalomarTemplate": {
       "full_name": "PalomarRegistry/PalomarTemplate",
@@ -23525,13 +23525,13 @@
     },
     "cpsbvbng26-dotcom/golden-window-palomar": {
       "full_name": "cpsbvbng26-dotcom/golden-window-palomar",
-      "head_sha": "f5f29fc41c341572ab33ea15b55c4bb6ff88cb5b",
+      "head_sha": "6552b412138e8bca3412866943c9e8884b8f18ab",
       "bundle": "bundles/cpsbvbng26-dotcom__golden-window-palomar.tar.gz",
-      "bundle_bytes": 56481,
+      "bundle_bytes": 56700,
       "lean_files": 4,
-      "sha256": "b6c43ba04178bfb71c9379ede3fee8089b14d1c449f2bc0f88ea56a4c21401ea",
+      "sha256": "5ee171938d1854ac27b34a5f9fe5bd34daf01c99c8c3c507b991cef6ab830ee9",
       "status": "updated",
-      "updated_at_utc": "2026-12-23T18:34:56Z"
+      "updated_at_utc": "2027-01-02T06:39:36Z"
     },
     "math-optimization-problems/c53a-davenport-constant": {
       "full_name": "math-optimization-problems/c53a-davenport-constant",
@@ -25455,13 +25455,13 @@
     },
     "patators-commits/hellman-cover-deterministic-converse": {
       "full_name": "patators-commits/hellman-cover-deterministic-converse",
-      "head_sha": "a73911b0be14395fd75cfffeb8336a0870b6c8f9",
+      "head_sha": "1717ecf187d46fefefb002c933f977103a74ea3f",
       "bundle": "bundles/patators-commits__hellman-cover-deterministic-converse.tar.gz",
-      "bundle_bytes": 73628,
+      "bundle_bytes": 73646,
       "lean_files": 9,
-      "sha256": "fe6aac9b32c5227214bcab458ea7c8c53f3f5e719c56d86207d1ea29258b17bd",
+      "sha256": "5b297c1b88891306167044586ca6506fca98167c75e15985a925f022b868b645",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T00:44:26Z"
+      "updated_at_utc": "2027-01-02T06:39:35Z"
     },
     "patators-commits/erdos-64-structural": {
       "full_name": "patators-commits/erdos-64-structural",
@@ -42915,13 +42915,13 @@
     },
     "DICTOR-Master/permutohedron-planes-lean": {
       "full_name": "DICTOR-Master/permutohedron-planes-lean",
-      "head_sha": "cc3d5dcab91a2c9d6ff9e97bb40ba0c40e905763",
+      "head_sha": "bb5085863e90c93ed71cbdcc7df8e74d2e44191a",
       "bundle": "bundles/DICTOR-Master__permutohedron-planes-lean.tar.gz",
-      "bundle_bytes": 69290,
+      "bundle_bytes": 69358,
       "lean_files": 17,
-      "sha256": "bdf86fe8500fec1a8081b3a392c5c171ac2a948e61b4da01c6a9c5876b367212",
+      "sha256": "9a5480520db33ccaa92b9690c43cefb786f13b5ec8582d85772dfac63bc284fd",
       "status": "updated",
-      "updated_at_utc": "2026-12-26T00:44:26Z"
+      "updated_at_utc": "2027-01-02T06:39:35Z"
     },
     "QuanyuTang/bruck-conjecture-formalization": {
       "full_name": "QuanyuTang/bruck-conjecture-formalization",
@@ -57465,13 +57465,13 @@
     },
     "kazah-png/aegis-vmm": {
       "full_name": "kazah-png/aegis-vmm",
-      "head_sha": "4a13850eba88fdbdf9a02684cc3142148684d1e6",
+      "head_sha": "a76d82bad38ebd5ce77fb921e1bb2253965a2743",
       "bundle": "bundles/kazah-png__aegis-vmm.tar.gz",
-      "bundle_bytes": 7198,
+      "bundle_bytes": 7202,
       "lean_files": 5,
-      "sha256": "4c62f1530a30c5e8fc52113fd1874f0249cc4929e27447a1785795f3ad9c9427",
+      "sha256": "c9f81e6341ebd45f07d8d168e131909a981a057be3680648869d47456fb06e9d",
       "status": "updated",
-      "updated_at_utc": "2026-12-29T18:36:16Z"
+      "updated_at_utc": "2027-01-02T06:39:36Z"
     },
     "discrete-conformal/DiscreteWeyl": {
       "full_name": "discrete-conformal/DiscreteWeyl",
@@ -74972,6 +74972,96 @@
       "sha256": "6e3c701eb46317f0bbdf28188f4588ce6be2f7724130a3e8d768df051f0bd620",
       "status": "updated",
       "updated_at_utc": "2027-01-02T06:39:34Z"
+    },
+    "math-optimization-problems/c108a-granville-lumley-constant": {
+      "full_name": "math-optimization-problems/c108a-granville-lumley-constant",
+      "head_sha": "7beec2a82f47f9f22b67455fec60848bf4aa395c",
+      "bundle": "bundles/math-optimization-problems__c108a-granville-lumley-constant.tar.gz",
+      "bundle_bytes": 739975,
+      "lean_files": 13,
+      "sha256": "c8c69deaf7df49185c88aa8d77d95cf85bdc815f8c96def84c82019ebc1d5001",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:34Z"
+    },
+    "bocowgill/newtonian-work-bound": {
+      "full_name": "bocowgill/newtonian-work-bound",
+      "head_sha": "17ec7b5f74acfcb40f565a8628ee90598fe2523b",
+      "bundle": "bundles/bocowgill__newtonian-work-bound.tar.gz",
+      "bundle_bytes": 66218,
+      "lean_files": 30,
+      "sha256": "55c4427dc75c1b2740f7c376bc4249947b51bfd4cc8788421bb842de284656ed",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:35Z"
+    },
+    "math-optimization-problems/c110a-hypercube-slicing": {
+      "full_name": "math-optimization-problems/c110a-hypercube-slicing",
+      "head_sha": "8f3f072d7567d3340bae154976f249a97497548e",
+      "bundle": "bundles/math-optimization-problems__c110a-hypercube-slicing.tar.gz",
+      "bundle_bytes": 89085,
+      "lean_files": 20,
+      "sha256": "fa2bdf51dd959b3c682382320008ec1cc51ab433745a34dc1fafcde37ea5c5d3",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:35Z"
+    },
+    "tokengr1nder/Erdos1035": {
+      "full_name": "tokengr1nder/Erdos1035",
+      "head_sha": "82afd1b17e0e143178484985deef42c77c2f9a96",
+      "bundle": "bundles/tokengr1nder__Erdos1035.tar.gz",
+      "bundle_bytes": 65762,
+      "lean_files": 18,
+      "sha256": "91a9c67541d84a82589eeeeef8b668aa5d97d8d24cc3188ddb2514ed1c6552e9",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:35Z"
+    },
+    "Kinich-11-11/gvozdjak-lean": {
+      "full_name": "Kinich-11-11/gvozdjak-lean",
+      "head_sha": "da89f88ab60968232b580f6693d3e6dc4762b96c",
+      "bundle": "bundles/Kinich-11-11__gvozdjak-lean.tar.gz",
+      "bundle_bytes": 66151,
+      "lean_files": 30,
+      "sha256": "1296a3313dbcc975d9ca791f028163be42800011630afb86749d15dce1ac81fb",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:35Z"
+    },
+    "SebastianThomas/QuantumLeap": {
+      "full_name": "SebastianThomas/QuantumLeap",
+      "head_sha": "0fc30e0973c0b893644f3bfe6156a90bad76ed36",
+      "bundle": "bundles/SebastianThomas__QuantumLeap.tar.gz",
+      "bundle_bytes": 23053,
+      "lean_files": 16,
+      "sha256": "2a90ffc2c133daa29f66687ea8cc17c78db1b9474ef3914bab49054c41a68d39",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:35Z"
+    },
+    "YK-math/lp-zonoid-rogers-shephard": {
+      "full_name": "YK-math/lp-zonoid-rogers-shephard",
+      "head_sha": "b4574029a92ba4bc7028dbf43337da20ee432564",
+      "bundle": "bundles/YK-math__lp-zonoid-rogers-shephard.tar.gz",
+      "bundle_bytes": 75129,
+      "lean_files": 30,
+      "sha256": "02f81c7ed4ad0973a160f6a35ac8905eceb3bf486d78c97e93f4bd45d34b7cde",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:35Z"
+    },
+    "ChironTheCentaur/rh-lab-quadratic-gradient-calderon-log-stability-3d": {
+      "full_name": "ChironTheCentaur/rh-lab-quadratic-gradient-calderon-log-stability-3d",
+      "head_sha": "87ec33afda8bd057c04d37ba94f2dc485c6f16dd",
+      "bundle": "bundles/ChironTheCentaur__rh-lab-quadratic-gradient-calderon-log-stability-3d.tar.gz",
+      "bundle_bytes": 76278,
+      "lean_files": 17,
+      "sha256": "15be0e08f0d6a29b8cba2676912a4d5cbf2b71504e27c0f56aa4dcc751881c37",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:35Z"
+    },
+    "RoaminS/energy-independence-gap-lean4": {
+      "full_name": "RoaminS/energy-independence-gap-lean4",
+      "head_sha": "0fe8d128f3d92c9dcab74f95e3073af3590bbb13",
+      "bundle": "bundles/RoaminS__energy-independence-gap-lean4.tar.gz",
+      "bundle_bytes": 50736,
+      "lean_files": 50,
+      "sha256": "6528e3d1e1ad9100282ec43a55f87dd130bf2b9d1eebafdbc8f96c6bd2ee3e9c",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:36Z"
     }
   }
 }
