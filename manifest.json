@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2027-01-02T06:39:59Z",
+  "updated_at_utc": "2027-01-02T06:40:09Z",
   "repos": {
     "ricfulop/fuzzy-null-cone-gravity": {
       "full_name": "ricfulop/fuzzy-null-cone-gravity",
@@ -21895,13 +21895,13 @@
     },
     "mathdiscoveries/diophantine-graph-hamiltonian-obstruction": {
       "full_name": "mathdiscoveries/diophantine-graph-hamiltonian-obstruction",
-      "head_sha": "49def737896815d0431f15abe39be37e86b7857b",
+      "head_sha": "ffde55b0478833b6c2bf657ef1294fe44494d4ff",
       "bundle": "bundles/mathdiscoveries__diophantine-graph-hamiltonian-obstruction.tar.gz",
-      "bundle_bytes": 20420,
+      "bundle_bytes": 20401,
       "lean_files": 7,
-      "sha256": "edf96c21da0045bd8be47da5cecc3264eb68a9f5ed58dcd87dbae579dd93a039",
+      "sha256": "77f3353f5bb5421a555f6a09e12bc5384167b2137a031c0b0f0c9a3f84c35be9",
       "status": "updated",
-      "updated_at_utc": "2026-12-30T06:42:35Z"
+      "updated_at_utc": "2027-01-02T06:39:34Z"
     },
     "recurshawn/hat-guessing-hourglass": {
       "full_name": "recurshawn/hat-guessing-hourglass",
@@ -21935,13 +21935,13 @@
     },
     "tokengr1nder/Erdos1111": {
       "full_name": "tokengr1nder/Erdos1111",
-      "head_sha": "819e5ed848cedeb481e2258269cbb997a024abd6",
+      "head_sha": "bdb521eedd48a66e2fb9c1ea63f26dc789403b00",
       "bundle": "bundles/tokengr1nder__Erdos1111.tar.gz",
-      "bundle_bytes": 25628,
+      "bundle_bytes": 34760,
       "lean_files": 17,
-      "sha256": "06d5fa8886987ae5dec7b40158a3d94212c479f130f0162ab3fe08f5c29f7a77",
+      "sha256": "6de398eb4f45b1f3921c561e347490c38ff99f8941b301adbca33c8d348dc847",
       "status": "updated",
-      "updated_at_utc": "2026-12-19T12:33:47Z"
+      "updated_at_utc": "2027-01-02T06:39:34Z"
     },
     "nyapicom/erdos82-regular-induced": {
       "full_name": "nyapicom/erdos82-regular-induced",
@@ -23405,13 +23405,13 @@
     },
     "math-optimization-problems/c41b-ambidextrous-sofa": {
       "full_name": "math-optimization-problems/c41b-ambidextrous-sofa",
-      "head_sha": "91ce06d2a370809956263a954c2dfef7c3e738d5",
+      "head_sha": "927654c358f5b59f01d97dba63b8a98bb1c82861",
       "bundle": "bundles/math-optimization-problems__c41b-ambidextrous-sofa.tar.gz",
-      "bundle_bytes": 21036,
-      "lean_files": 7,
-      "sha256": "1be65565fd7ad83a3e2f4b3b70398ffd4cf5f82405b62e973505c860e91cadcf",
+      "bundle_bytes": 61507,
+      "lean_files": 16,
+      "sha256": "c0b5963e53132dbe14c5f53412bdd3ce303bd0f0c86f2e9cd11015096c28b364",
       "status": "updated",
-      "updated_at_utc": "2026-12-20T06:38:15Z"
+      "updated_at_utc": "2027-01-02T06:39:33Z"
     },
     "silverdavi/lonely-runner-barriers-palomar": {
       "full_name": "silverdavi/lonely-runner-barriers-palomar",
@@ -27305,13 +27305,13 @@
     },
     "mathdiscoveries/arxiv-1701-04472-fixed-points-morphisms": {
       "full_name": "mathdiscoveries/arxiv-1701-04472-fixed-points-morphisms",
-      "head_sha": "76fee53ed95f2d232199d1b17342fb3db455dc60",
+      "head_sha": "5d814c43012bf82615a1b863ed3ab92571ec448f",
       "bundle": "bundles/mathdiscoveries__arxiv-1701-04472-fixed-points-morphisms.tar.gz",
-      "bundle_bytes": 27516,
+      "bundle_bytes": 27517,
       "lean_files": 7,
-      "sha256": "6a0122dc7d04d3e22d15f7176c52c52ead9fcbaf1f867cfa2ab75a85055c55f9",
+      "sha256": "973814034a45a33568b5b1eb66734679c1fbfe88dae63b99b273ddf81a5d4659",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T06:49:21Z"
+      "updated_at_utc": "2027-01-02T06:39:33Z"
     },
     "haoruilee/jsp-000728-lean": {
       "full_name": "haoruilee/jsp-000728-lean",
@@ -32625,13 +32625,13 @@
     },
     "ProjectThreefold/ErdosStrausMordell": {
       "full_name": "ProjectThreefold/ErdosStrausMordell",
-      "head_sha": "d038f8ae3275fec6eebbee23a44b111c9c81411e",
+      "head_sha": "47607c031a904405fa0744bec2dda5bb5f35f70b",
       "bundle": "bundles/ProjectThreefold__ErdosStrausMordell.tar.gz",
-      "bundle_bytes": 10916,
+      "bundle_bytes": 10975,
       "lean_files": 4,
-      "sha256": "346b4f8d27b9eb3b4eaed97fd41f11c2d824ea03dcde6c760b2ecf59b6f7ab02",
+      "sha256": "06265d58f704815eb9268ba9d45029bffb8567c8aaaaa02d73ad816b3fb53768",
       "status": "updated",
-      "updated_at_utc": "2026-12-24T18:34:32Z"
+      "updated_at_utc": "2027-01-02T06:39:33Z"
     },
     "haoruilee/jsp-000704-lean": {
       "full_name": "haoruilee/jsp-000704-lean",
@@ -35175,13 +35175,13 @@
     },
     "h-lu/structurally-aligned-switched-dae-lean": {
       "full_name": "h-lu/structurally-aligned-switched-dae-lean",
-      "head_sha": "52ad634b6d1ce786a0d59b8c0ae594afd9dfbb93",
+      "head_sha": "f8678913a00669708911480d6a871de775380765",
       "bundle": "bundles/h-lu__structurally-aligned-switched-dae-lean.tar.gz",
-      "bundle_bytes": 53907,
+      "bundle_bytes": 54039,
       "lean_files": 31,
-      "sha256": "45efd0bb50a25fd6fb3c7764d695030b46d5f8626e24ccddbe97d9f7a5eb7768",
+      "sha256": "38508e901f03759603d627b42e589a86c6f3b366969f85620bcf3ead7a29faf8",
       "status": "updated",
-      "updated_at_utc": "2026-12-25T06:41:09Z"
+      "updated_at_utc": "2027-01-02T06:39:33Z"
     },
     "patators-commits/shannon-dmc-finite-memory-decoder": {
       "full_name": "patators-commits/shannon-dmc-finite-memory-decoder",
@@ -53835,13 +53835,13 @@
     },
     "LeanMachineLearning/bridges": {
       "full_name": "LeanMachineLearning/bridges",
-      "head_sha": "d240e5b8b792172a04c5d769c988dc72e1706f0d",
+      "head_sha": "f2f164070eab83ffbb4ac24b1a0e4dff63aa53f3",
       "bundle": "bundles/LeanMachineLearning__bridges.tar.gz",
-      "bundle_bytes": 1953,
+      "bundle_bytes": 1975,
       "lean_files": 1,
-      "sha256": "5e4706a0e6272f2f906283296c572ffb5cdd813b04125374cf2a7eed0c2a6e83",
+      "sha256": "aaca6687878cdc3b696867ce7ec6d4288ee56d3946779bb53dc72194fbd735c6",
       "status": "updated",
-      "updated_at_utc": "2026-12-28T18:34:43Z"
+      "updated_at_utc": "2027-01-02T06:39:33Z"
     },
     "david-christiansen/ssft24": {
       "full_name": "david-christiansen/ssft24",
@@ -74892,6 +74892,86 @@
       "sha256": "5a6f01fdcc9781142e7daaf79f799b3f4b8c7ac58e9f42c88fb2a8aa2ce7f07f",
       "status": "updated",
       "updated_at_utc": "2027-01-02T06:39:32Z"
+    },
+    "carlok/circulant-mixing-lean": {
+      "full_name": "carlok/circulant-mixing-lean",
+      "head_sha": "1f8a577a62c5a6efa2c8dceea8681eb319c80e65",
+      "bundle": "bundles/carlok__circulant-mixing-lean.tar.gz",
+      "bundle_bytes": 59564,
+      "lean_files": 26,
+      "sha256": "40c31b9f4335299716510fbdf1bbbdd45774f109120e7008d80de7c486d74e10",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:33Z"
+    },
+    "math-optimization-problems/c23c-partial-hadamard-counting": {
+      "full_name": "math-optimization-problems/c23c-partial-hadamard-counting",
+      "head_sha": "7b446170afefebd6c7ac176194b5e3298bca9db4",
+      "bundle": "bundles/math-optimization-problems__c23c-partial-hadamard-counting.tar.gz",
+      "bundle_bytes": 70056,
+      "lean_files": 10,
+      "sha256": "079854bca4084aa01a83d67e28a17c70c50b1ede53ffc2906cf3752970dad8b3",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:33Z"
+    },
+    "nakanoh/kourovka-17-118-sharp-bound": {
+      "full_name": "nakanoh/kourovka-17-118-sharp-bound",
+      "head_sha": "6e3bb9ccae1c578f8d47dc202f784d205c580074",
+      "bundle": "bundles/nakanoh__kourovka-17-118-sharp-bound.tar.gz",
+      "bundle_bytes": 23194,
+      "lean_files": 7,
+      "sha256": "ee391db3a8b4c847435c17dd4e8e6aada824a5a22a310e2b3ef3ae578c317b1a",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:33Z"
+    },
+    "patators-commits/green-44-sieve-disproof": {
+      "full_name": "patators-commits/green-44-sieve-disproof",
+      "head_sha": "52f59936dac9786090af62cb722800be9e7f4f35",
+      "bundle": "bundles/patators-commits__green-44-sieve-disproof.tar.gz",
+      "bundle_bytes": 18091,
+      "lean_files": 5,
+      "sha256": "05a21b36ff189df10c7423c605a31b9222e03421f232098268e18b1f1bc9ddc5",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:33Z"
+    },
+    "bocowgill/exact-transfer-settlement": {
+      "full_name": "bocowgill/exact-transfer-settlement",
+      "head_sha": "c9bae224db78a8983ab70f27683feedf1cee8b10",
+      "bundle": "bundles/bocowgill__exact-transfer-settlement.tar.gz",
+      "bundle_bytes": 62927,
+      "lean_files": 25,
+      "sha256": "38969e321b46912920bc44876320a145f931167533f24d99c87e55aa65413ebe",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:34Z"
+    },
+    "jtraverso/split-clique-rounding-lean": {
+      "full_name": "jtraverso/split-clique-rounding-lean",
+      "head_sha": "7b9fd8c65d4f57ffc4d0961227470e747921ce67",
+      "bundle": "bundles/jtraverso__split-clique-rounding-lean.tar.gz",
+      "bundle_bytes": 76486,
+      "lean_files": 18,
+      "sha256": "b6745999c2185da83e2143f4c3070303d8ef9dd87ad1aefb2823a09c812b097b",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:34Z"
+    },
+    "haolamnm/prime-count": {
+      "full_name": "haolamnm/prime-count",
+      "head_sha": "ef284dc00152ef4e4fd92fcdb62ad45840703226",
+      "bundle": "bundles/haolamnm__prime-count.tar.gz",
+      "bundle_bytes": 22471,
+      "lean_files": 1,
+      "sha256": "00bfdbde2c1e2b728fc647b25b2545e61152d8280abdc156bf6262fea79f1277",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:34Z"
+    },
+    "math-optimization-problems/c21c-davenport-heilbronn-dbn-constant": {
+      "full_name": "math-optimization-problems/c21c-davenport-heilbronn-dbn-constant",
+      "head_sha": "9f09a4b1e12b4308f8e6cc7549404a872502c832",
+      "bundle": "bundles/math-optimization-problems__c21c-davenport-heilbronn-dbn-constant.tar.gz",
+      "bundle_bytes": 82786,
+      "lean_files": 19,
+      "sha256": "6e3c701eb46317f0bbdf28188f4588ce6be2f7724130a3e8d768df051f0bd620",
+      "status": "updated",
+      "updated_at_utc": "2027-01-02T06:39:34Z"
     }
   }
 }
